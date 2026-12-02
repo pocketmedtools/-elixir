@@ -1,0 +1,172 @@
+[
+ {
+  "subject": "pediatrics",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-pediatrics-b01.md",
+  "topics": [
+   {
+    "id": "pediatrics-breastfeeding-problems",
+    "title": "Breastfeeding: Benefits, Technique and Common Problems",
+    "pyq": 8
+   },
+   {
+    "id": "pediatrics-persistent-diarrhoea",
+    "title": "Persistent Diarrhoea in Children",
+    "pyq": 4
+   },
+   {
+    "id": "pediatrics-incessant-cry-infant",
+    "title": "The Excessively Crying Infant",
+    "pyq": 3
+   },
+   {
+    "id": "pediatrics-bronchiolitis-infant-breathlessness",
+    "title": "Bronchiolitis and Acute Breathlessness in Infants",
+    "pyq": 3
+   }
+  ]
+ },
+ {
+  "subject": "pediatrics",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-pediatrics-b02.md",
+  "topics": [
+   {
+    "id": "pediatrics-vitamin-a-deficiency",
+    "title": "Vitamin A Deficiency and Xerophthalmia",
+    "pyq": 3
+   }
+  ]
+ },
+ {
+  "subject": "eye-ent",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-eye-ent-b01.md",
+  "topics": [
+   {
+    "id": "eye-ent-csom",
+    "title": "Chronic Suppurative Otitis Media",
+    "pyq": 8
+   },
+   {
+    "id": "eye-ent-otitis-externa",
+    "title": "Otitis Externa and Malignant Otitis Externa",
+    "pyq": 4
+   }
+  ]
+ },
+ {
+  "subject": "gynaecology",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-gynaecology-b01.md",
+  "topics": [
+   {
+    "id": "gynaecology-emergency-contraception",
+    "title": "Emergency Contraception",
+    "pyq": 7
+   },
+   {
+    "id": "gynaecology-iucd",
+    "title": "Intrauterine Contraceptive Devices",
+    "pyq": 3
+   }
+  ]
+ },
+ {
+  "subject": "preventive",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-preventive-b01.md",
+  "topics": [
+   {
+    "id": "preventive-vaccine-hesitancy-aefi",
+    "title": "Vaccine Hesitancy, AEFI and COVID-19 Vaccination",
+    "pyq": 6
+   },
+   {
+    "id": "preventive-biomedical-waste",
+    "title": "Biomedical Waste Management",
+    "pyq": 4
+   },
+   {
+    "id": "preventive-essential-obstetric-care-fru",
+    "title": "Essential and Emergency Obstetric Care, FRUs and JSSK",
+    "pyq": 4
+   }
+  ]
+ },
+ {
+  "subject": "musculoskeletal",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-musculoskeletal-b01.md",
+  "topics": [
+   {
+    "id": "musculoskeletal-distal-radius-colles-fracture",
+    "title": "Distal Radius (Colles') Fracture",
+    "pyq": 4
+   },
+   {
+    "id": "musculoskeletal-hip-fracture-elderly",
+    "title": "Hip (Neck of Femur) Fracture in the Elderly",
+    "pyq": 4
+   }
+  ]
+ },
+ {
+  "subject": "psychiatry",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-psychiatry-b01.md",
+  "topics": [
+   {
+    "id": "psychiatry-alcohol-withdrawal-intoxication",
+    "title": "Alcohol Withdrawal, Intoxication and Delirium Tremens",
+    "pyq": 4
+   }
+  ]
+ },
+ {
+  "subject": "renal-urology",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-renal-urology-b01.md",
+  "topics": [
+   {
+    "id": "renal-urology-acute-urinary-retention",
+    "title": "Acute Urinary Retention and Urethral Stricture",
+    "pyq": 4
+   }
+  ]
+ },
+ {
+  "subject": "obstetrics",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-obstetrics-b01.md",
+  "topics": [
+   {
+    "id": "obstetrics-hiv-hbv-syphilis-pregnancy",
+    "title": "HIV, Hepatitis B and Syphilis in Pregnancy (EMTCT)",
+    "pyq": 4
+   },
+   {
+    "id": "obstetrics-uti-pregnancy",
+    "title": "Urinary Tract Infection and Asymptomatic Bacteriuria in Pregnancy",
+    "pyq": 3
+   }
+  ]
+ },
+ {
+  "subject": "surgery-office",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-surgery-office-b01.md",
+  "topics": [
+   {
+    "id": "surgery-office-lactational-mastitis-breast-abscess",
+    "title": "Lactational Mastitis and Breast Abscess",
+    "pyq": 3
+   },
+   {
+    "id": "surgery-office-carcinoma-breast",
+    "title": "Carcinoma Breast: Risk, Diagnosis and Follow-up",
+    "pyq": 3
+   }
+  ]
+ }
+]

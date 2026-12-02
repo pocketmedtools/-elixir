@@ -271,6 +271,15 @@ const EXTRA_LOADERS: Record<string, () => Promise<{ default: Topic[] }>> = {
  * library/<subject>/ and appended after the subject's own and extra topics.
  */
 const LIBRARY_LOADERS: Record<string, () => Promise<{ default: Topic[] }>> = {
+  "surgery-office": () => import("./library/surgery-office"),
+  obstetrics: () => import("./library/obstetrics"),
+  "renal-urology": () => import("./library/renal-urology"),
+  psychiatry: () => import("./library/psychiatry"),
+  musculoskeletal: () => import("./library/musculoskeletal"),
+  preventive: () => import("./library/preventive"),
+  gynaecology: () => import("./library/gynaecology"),
+  "eye-ent": () => import("./library/eye-ent"),
+  pediatrics: () => import("./library/pediatrics"),
   cardiovascular: () => import("./library/cardiovascular"),
   respiratory: () => import("./library/respiratory"),
   endocrine: () => import("./library/endocrine"),
