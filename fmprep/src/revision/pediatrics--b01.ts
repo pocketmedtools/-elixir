@@ -213,6 +213,215 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "pediatrics-persistent-diarrhoea": {
+    checked: "2026-10",
+    updated: [
+      "WHO Guideline on wasting and nutritional oedema (2023): ReSoMal and SAM care for children with diarrhoea.",
+      "Zinc Therapeutic Dose Trial (NEJM 2023): lower doses non-inferior; WHO/IMNCI 20 mg dose retained.",
+      "ESPGHAN probiotics position paper (2023) versus AGA (2020): conflicting, weak evidence noted.",
+      "MoHFW Stop Diarrhoea Campaign (2024) replaced the Intensified Diarrhoea Control Fortnight.",
+      "ESPGHAN celiac guideline (2020): no-biopsy diagnosis for chronic diarrhoea work-up.",
+    ],
+    master: {
+      heading: "Master revision table - Persistent diarrhoea",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Diarrhoea of **acute onset lasting 14 days or more**; chronic = insidious, non-infective; **severe persistent** = with dehydration."],
+        ["Burden", "**3-20%** of acute episodes; high share of deaths; NFHS-5 diarrhoea **7.3%**, ORS **60.6%**, zinc **30.5%**."],
+        ["Causes", "**EAEC**, EPEC, Shigella, **Cryptosporidium**, Giardia, E. histolytica; risk - **malnutrition**, under 1 year, not breastfed, zinc/vitamin A deficiency, HIV, antibiotics."],
+        ["Pathogenesis", "Villous injury, **lactase loss**, osmotic diarrhoea, SIBO, slow repair from malnutrition - **vicious cycle**."],
+        ["IMNCI", "With dehydration: **severe persistent - rehydrate, refer**. Without: **persistent - zinc + multivitamin 14 days, follow-up day 5**. Young infant: refer."],
+        ["History", "Exact duration, feeds and milk, bottle, drugs, blood, cough, ear discharge, HIV and TB clues, measles."],
+        ["Examination", "Dehydration signs (unreliable in SAM), **WHZ, MUAC, oedema**, micronutrient signs, associated infection."],
+        ["Investigations", "Usually none; IPD - stool microscopy, **pH under 5.5 + reducing substances over 0.5%**, ZN stain, culture, electrolytes, urine and blood culture, HIV."],
+        ["OPD treatment", "ORS, **continue breastfeeding**, curd or milk-cereal, animal milk **under 50 mL/kg/day**, 6 energy-dense meals, **zinc 20 mg x 14 days**, WHO multivitamin-mineral 2 weeks."],
+        ["Antibiotics", "Only specific: blood - **ciprofloxacin 15 mg/kg BD 3 days**; amoebiasis/giardiasis - metronidazole; no antimotility drugs."],
+        ["IPD", "Admit: dehydration, **under 4 months**, SAM, serious infection; first diet reduced-lactose **110 kcal/kg/day**; **diet failure day 7** - second lactose-free diet."],
+        ["Special groups", "SAM - **ReSoMal**, ten steps; HIV - Cryptosporidium, cotrimoxazole, ART; infant under 6 months - re-establish EBF."],
+        ["Prevention", "EBF, correct acute diarrhoea care, **rotavirus vaccine 6-10-14 weeks**, vitamin A, WASH, **Stop Diarrhoea Campaign 2024**."],
+        ["Latest", "WHO wasting 2023; **ZTDT 2023** low-dose zinc; ESPGHAN 2023 probiotics; Stop Diarrhoea 2024."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Diarrhoea for 14 days or more - IMNCI pathway",
+        steps: [
+          { label: "Diarrhoea 14 days or more", detail: "Check age, dehydration, blood, nutrition" },
+          { label: "Young infant under 2 months?", tone: "decision", detail: "Yes: severe persistent diarrhoea - rehydrate and refer" },
+          { label: "Some or severe dehydration?", tone: "decision", detail: "Yes: severe persistent diarrhoea" },
+          { label: "Treat dehydration, then refer", tone: "warn", detail: "Plan B or C; ReSoMal if SAM" },
+          { label: "No dehydration: persistent diarrhoea", tone: "good", detail: "Feeding advice, zinc 20 mg + multivitamin 14 days" },
+          { label: "Follow up in 5 days", tone: "decision", detail: "Stopped: usual diet + extra meal; not stopped: refer" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Dietary management ladder",
+        steps: [
+          { label: "Home diet", detail: "Breastfeed more, curd or milk-cereal, animal milk under 50 mL/kg/day, 6 meals" },
+          { label: "First hospital diet", detail: "Reduced-lactose starch-based, 110 kcal/kg/day for 7 days" },
+          { label: "Diet failure on day 7?", tone: "decision", detail: "More stools with dehydration, no weight gain, fever" },
+          { label: "Second hospital diet", detail: "Lactose-free, reduced starch: egg or chicken, cereal, oil, glucose" },
+          { label: "Second diet fails", tone: "warn", detail: "Specialist: elemental formula or parenteral nutrition" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Causes behind persistent and chronic diarrhoea",
+        root: "Diarrhoea 14 days or more",
+        arms: [
+          { label: "Infective (post-enteritis)", steps: ["EAEC, EPEC", "Shigella, Campylobacter", "Cryptosporidium, Giardia", "E. histolytica"] },
+          { label: "Nutritional and host", tone: "warn", steps: ["SAM", "Zinc and vitamin A deficiency", "HIV", "Recent measles"] },
+          { label: "Non-infective", tone: "decision", steps: ["Secondary lactose intolerance", "Cow's milk protein allergy", "Celiac disease", "Cystic fibrosis, IBD"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Persistent diarrhoea starts **acutely** and lasts **14 days or more**.",
+            "**Chronic diarrhoea** starts slowly and is usually non-infective.",
+            "**Severe persistent diarrhoea** means persistent diarrhoea with dehydration.",
+            "About **3-20%** of acute episodes become persistent.",
+            "NFHS-5: only **60.6%** got ORS and **30.5%** got zinc.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Germs: **EAEC**, EPEC, Shigella, Cryptosporidium, Giardia, amoeba.",
+            "Biggest host risk is **malnutrition**; also age under 1 and HIV.",
+            "Not breastfeeding and **bottle feeding** raise risk.",
+            "**Unneeded antibiotics** and withholding food during acute diarrhoea cause persistence.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Infection flattens villi and removes **lactase** at the villus tip.",
+            "Unabsorbed lactose ferments, giving **acidic, frothy stools**.",
+            "Malnutrition and zinc lack **slow mucosal repair**.",
+            "Bacterial overgrowth breaks bile salts, causing **fat malabsorption**.",
+            "This makes a **vicious cycle** of diarrhoea and malnutrition.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "IMNCI with dehydration: **severe persistent diarrhoea** - rehydrate and refer.",
+            "IMNCI without dehydration: **persistent diarrhoea** - treat at home.",
+            "Any **young infant** with diarrhoea 14 days or more is referred.",
+            "**Blood in stool** adds dysentery at any duration.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Count the **exact days** from onset.",
+            "Ask about milk, bottles, food withheld and **drugs given**.",
+            "Look for **dehydration**; eye and skin signs mislead in SAM.",
+            "Measure **WHZ, MUAC** and check for oedema.",
+            "Search for **pneumonia, ear infection and UTI**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Home cases usually need **no tests**.",
+            "Stool **pH under 5.5** with reducing substances over 0.5% means lactose intolerance.",
+            "**Modified ZN stain** finds Cryptosporidium.",
+            "In hospital check electrolytes, urine and blood culture, and **HIV**.",
+            "Over 4 weeks: tTG for celiac, sweat chloride, calprotectin.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Give **ORS** after each loose stool.",
+            "**Continue breastfeeding**; swap milk for curd or milk-cereal.",
+            "Keep animal milk **under 50 mL/kg/day**; give 6 energy-dense meals.",
+            "**Zinc 20 mg daily for 14 days** (10 mg under 6 months).",
+            "WHO **multivitamin-mineral** daily for 2 weeks.",
+            "Antibiotics only for **blood, amoeba or Giardia**; never loperamide.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Admit with dehydration, **under 4 months**, SAM or serious infection.",
+            "Use **ReSoMal** in SAM; avoid IV fluids unless shocked.",
+            "First diet: **reduced lactose**, 110 kcal/kg/day for 7 days.",
+            "**Diet failure** on day 7: switch to lactose-free second diet.",
+            "If the second diet fails, refer for **specialist care**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review persistent diarrhoea in **5 days**.",
+            "After recovery give **one extra meal daily** for 2 weeks.",
+            "Prevent with **rotavirus vaccine**, breastfeeding, vitamin A and WASH.",
+            "The **Stop Diarrhoea Campaign** began in 2024.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**WHO 2023** wasting guideline updates SAM with diarrhoea.",
+            "**ZTDT 2023**: 5-10 mg zinc worked as well; 20 mg still advised.",
+            "Probiotic advice differs: **ESPGHAN 2023** weakly for, AGA 2020 against.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs and supplements",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Low-osmolarity ORS", "Oral after each stool", "Until diarrhoea stops", "Use ReSoMal in SAM"],
+            ["Zinc", "20 mg oral daily (10 mg under 6 months)", "14 days", "Vomiting"],
+            ["WHO multivitamin-mineral", "Folate, zinc, vitamin A, iron, copper, magnesium daily", "2 weeks", "Hold iron in SAM until gaining"],
+            ["Ciprofloxacin", "15 mg/kg oral BD", "3 days", "Only for blood in stool"],
+            ["Metronidazole", "7.5-10 mg/kg oral TDS (amoeba); 5 mg/kg TDS (Giardia)", "5 days", "Metallic taste, nausea"],
+            ["Nitazoxanide", "100-200 mg oral BD by age", "3 days", "Abdominal pain"],
+          ],
+        },
+        {
+          heading: "IMNCI classification",
+          columns: ["Signs", "Classify", "Action"],
+          rows: [
+            ["14 days or more + dehydration", "Severe persistent diarrhoea", "Rehydrate, refer"],
+            ["14 days or more, no dehydration", "Persistent diarrhoea", "Feed, zinc + multivitamin 14 days, review day 5"],
+            ["Young infant, 14 days or more", "Severe persistent diarrhoea", "Refer"],
+            ["Blood in stool", "Dysentery", "Ciprofloxacin 3 days"],
+          ],
+        },
+        {
+          heading: "Differential diagnosis",
+          columns: ["Condition", "Clue", "Test"],
+          rows: [
+            ["Lactose intolerance", "Frothy stools after milk", "pH under 5.5, reducing substances"],
+            ["Giardiasis", "Greasy foul stools", "Stool cysts or antigen"],
+            ["Cryptosporidiosis", "HIV or SAM", "Modified ZN stain"],
+            ["Celiac disease", "After gluten, anaemia", "Anti-tTG IgA"],
+            ["Toddler's diarrhoea", "Thriving child", "None needed"],
+          ],
+        },
+      ],
+      remember: [
+        "**Acute onset + 14 days** = persistent; insidious = chronic.",
+        "**Feeding cures** persistent diarrhoea, not antibiotics.",
+        "Severe persistent = **dehydration present** - refer.",
+        "**Curd beats milk** in lactose intolerance.",
+        "Diet failure = **no weight gain by day 7**.",
+        "Supplement: **folate, zinc, vitamin A, iron, copper, magnesium**.",
+        "Look for hidden **UTI and pneumonia**.",
+      ],
+    },
+  },
 };
 
 export default revision;

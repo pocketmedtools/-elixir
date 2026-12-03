@@ -208,6 +208,224 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "surgery-office-carcinoma-breast": {
+    checked: "2026-10",
+    updated: [
+      "USPSTF 2024: biennial screening mammography from age 40 to 74.",
+      "ASCO-SSO 2024: germline BRCA1/2 testing for all newly diagnosed patients aged 65 or younger.",
+      "NCCN 2025: trastuzumab deruxtecan for HER2-low and HER2-ultralow metastatic disease (DESTINY-Breast04 and 06).",
+      "NCCN 2025: adjuvant abemaciclib or ribociclib (NATALEE, 2024) for high-risk HR-positive early cancer; olaparib for gBRCA.",
+      "ESMO 2024: pembrolizumab with neoadjuvant chemotherapy for stage II-III triple-negative cancer (KEYNOTE-522 survival benefit).",
+      "POSITIVE trial 2023: endocrine therapy may be paused to attempt pregnancy.",
+      "NP-NCD 2023 (renamed from NPCDCS): clinical breast examination every 5 years from 30 at Ayushman Arogya Mandirs.",
+    ],
+    master: {
+      heading: "Carcinoma breast - risk, diagnosis and follow-up in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Malignant tumour of ductal or lobular epithelium; IDC-NST 75-80%, lobular 10-15%"],
+        ["Burden", "GLOBOCAN 2022: 2.3 million worldwide; India about 1.9 lakh cases, 1 lakh deaths; 1 in 29 lifetime risk (ICMR-NCRP)"],
+        ["Indian pattern", "A decade younger, over half stage III-IV, more triple-negative; 5-year survival about 66%"],
+        ["Risk factors", "Age, family history, BRCA1/2, early menarche, late menopause, nulliparity, late first birth, HRT, obesity, alcohol, atypia, chest RT"],
+        ["Pathophysiology", "Oestrogen-ER drive, HER2 amplification, BRCA repair defect; lymphatic spread to axilla, blood to bone, lung, liver, brain"],
+        ["Clinical", "Hard irregular painless lump, upper outer quadrant; dimpling, peau d'orange, retraction, Paget's, nodes"],
+        ["Staging", "AJCC 8th TNM plus prognostic stage; molecular subtypes; NPI = 0.2 x size + grade + node stage"],
+        ["Diagnosis", "Triple assessment: clinical, mammogram or ultrasound (BI-RADS), core biopsy with ER, PR, HER2, Ki-67"],
+        ["Metastatic work-up", "None routine in asymptomatic I-II; stage III: CT CAP plus bone scan or PET-CT; symptom-directed tests"],
+        ["Treatment outline", "MDT: BCS plus RT or mastectomy, SLNB; chemo; trastuzumab 1 year; tamoxifen or AI 5-10 years"],
+        ["Chemo counselling", "Plan, alopecia, nausea, neuropathy; febrile neutropenia emergency; fertility, contraception, inactivated vaccines"],
+        ["Survivorship", "Review 3-6 monthly to 3 years, 6-12 monthly to 5, then yearly; annual mammogram; no markers or routine scans"],
+        ["Drug monitoring", "Tamoxifen: bleeding, VTE, no paroxetine; AI: DEXA 1-2 yearly; trastuzumab: LVEF 3-monthly"],
+        ["Prevention", "NP-NCD CBE 5-yearly from 30; BRCA: MRI, risk-reducing surgery; tamoxifen, raloxifene or AI for high risk"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "From breast lump to staging",
+        caption: "What the family physician starts and what the cancer centre completes",
+        steps: [
+          { label: "Breast lump, nipple or skin change", detail: "History, risk profile, examine both breasts and all node groups", tone: "neutral" },
+          { label: "Urgent referral for triple assessment", detail: "Within 2 weeks if suspicious", tone: "warn" },
+          { label: "Imaging", detail: "Mammogram plus ultrasound over 35-40; ultrasound first under 35; BI-RADS", tone: "neutral" },
+          { label: "Core needle biopsy", detail: "Histology, grade, ER, PR, HER2, Ki-67; FNAC of nodes", tone: "neutral" },
+          { label: "Clinical stage I-II and no symptoms?", detail: "Baseline bloods and echo only - no staging scans", tone: "decision" },
+          { label: "Stage III, inflammatory or symptoms", detail: "CT chest, abdomen, pelvis plus bone scan, or PET-CT", tone: "warn" },
+          { label: "Tumour board plan", detail: "Surgery, chemotherapy, radiotherapy, endocrine and anti-HER2 therapy", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Risk-based prevention and screening ladder",
+        steps: [
+          { label: "Average risk woman", detail: "Breast awareness; NP-NCD CBE every 5 years from 30; healthy weight, no alcohol, breastfeed", tone: "good" },
+          { label: "Opportunistic mammography", detail: "Biennial 40-74 where available (USPSTF 2024)", tone: "neutral" },
+          { label: "Raised risk (Gail 5-year 1.67% or more, atypia, LCIS)", detail: "Tamoxifen 20 mg 5 years, low-dose 5 mg 3 years, raloxifene 60 mg or AI", tone: "decision" },
+          { label: "Strong family history", detail: "Genetic counselling and testing; Tyrer-Cuzick risk", tone: "decision" },
+          { label: "BRCA carrier or lifetime risk 20% or more", detail: "Annual MRI from 25 plus mammogram from 30", tone: "warn" },
+          { label: "Risk-reducing surgery", detail: "Bilateral mastectomy; salpingo-oophorectomy at 35-40 (BRCA1) or 40-45 (BRCA2)", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Survivorship care by the family physician",
+        root: "Breast cancer survivor after primary treatment",
+        arms: [
+          { label: "Surveillance", tone: "neutral", steps: ["Review 3-6 monthly to 3 years, 6-12 monthly to 5, then yearly", "Annual mammogram", "No markers or routine scans"] },
+          { label: "Drug monitoring", tone: "decision", steps: ["Tamoxifen: bleeding, VTE, avoid paroxetine", "AI: DEXA every 1-2 years, calcium, vitamin D", "Endocrine adherence 5-10 years"] },
+          { label: "Late effects", tone: "warn", steps: ["Cardiac: BP, lipids, glucose, echo if high risk", "Lymphoedema: compression, exercise", "Hot flushes: venlafaxine or gabapentin"] },
+          { label: "Whole person", tone: "good", steps: ["Depression, fear of recurrence, body image", "Non-hormonal contraception, fertility", "Genetic counselling for family"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Carcinoma breast** is a malignant tumour of breast duct or lobule epithelium.",
+            "It is the **commonest cancer in Indian women**: about 1.9 lakh cases a year (GLOBOCAN 2022).",
+            "Indian women present **a decade younger**, and over half at stage III-IV.",
+            "**Invasive ductal carcinoma (NST)** is 75-80%; lobular is 10-15%.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Age and family history**; one first-degree relative doubles the risk.",
+            "**BRCA1** (about 72% lifetime, triple-negative) and **BRCA2** (about 69%, male breast cancer).",
+            "Long **oestrogen exposure**: early menarche, late menopause, nulliparity, first birth after 30.",
+            "Combined HRT, postmenopausal **obesity**, alcohol, atypia, LCIS and chest radiation before 30.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Oestrogen** drives ER-positive cells, so tamoxifen and aromatase inhibitors work.",
+            "**HER2 amplification** (15-20%) is aggressive but targeted by trastuzumab.",
+            "Lymphatic spread to **axillary nodes** first; blood spread to **bone**, lung, liver and brain.",
+            "Dimpling from **Cooper's ligaments**; peau d'orange from blocked **subdermal lymphatics**.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**AJCC 8th TNM**: T1 up to 2 cm, T2 2-5 cm, T3 over 5 cm, T4 chest wall or skin.",
+            "**N3** means infraclavicular, supraclavicular, or internal mammary plus axillary nodes.",
+            "Molecular: **luminal A, luminal B, HER2-enriched, triple-negative**; HER2-low is now treatable.",
+            "**NPI** = 0.2 x size (cm) + grade + nodal stage.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Hard, irregular, painless lump**, often in the upper outer quadrant.",
+            "Nipple retraction, bloody discharge, skin dimpling, **peau d'orange** and axillary nodes.",
+            "**Paget's disease** starts on the nipple; eczema starts on the areola and is bilateral.",
+            "**Inflammatory carcinoma** mimics mastitis; biopsy if antibiotics fail.",
+            "Ask about bone pain, cough, jaundice and headache for metastasis.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Triple assessment**: examination, mammogram or ultrasound, and core needle biopsy.",
+            "**Core biopsy** gives histology, grade and ER, PR, HER2 status before treatment.",
+            "No staging scans in **asymptomatic stage I-II**; baseline bloods and echo only.",
+            "**Stage III**: CT chest, abdomen and pelvis plus bone scan, or PET-CT.",
+            "Offer **germline testing** to all patients aged 65 or younger (ASCO-SSO 2024).",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Decided by a **tumour board**; family physician refers early and counsels.",
+            "**Breast conservation plus radiotherapy** equals mastectomy for survival in suitable tumours.",
+            "ER-positive: **tamoxifen 20 mg** or an **aromatase inhibitor** for 5-10 years.",
+            "HER2-positive: **trastuzumab for 1 year** with chemotherapy.",
+            "Before chemo: explain alopecia, nausea, neuropathy, fertility, contraception and vaccines.",
+            "**Fever 38.3 once or 38 for an hour** on chemo means same-day hospital.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: biopsy and surgery are safe; chemo after the first trimester; no tamoxifen or trastuzumab.",
+            "**BRCA carriers**: annual MRI from 25, risk-reducing mastectomy and salpingo-oophorectomy.",
+            "**Men**: subareolar lump in an older man; test for BRCA2.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review **3-6 monthly for 3 years**, 6-12 monthly to 5 years, then yearly.",
+            "**Annual mammography**; no routine tumour markers, CT or bone scans when well.",
+            "Tamoxifen: ask about **vaginal bleeding** and VTE; avoid paroxetine and fluoxetine.",
+            "Aromatase inhibitor: **DEXA every 1-2 years**, calcium and vitamin D.",
+            "Manage hot flushes, lymphoedema, cardiac risk, mood and fear of recurrence.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**USPSTF 2024**: biennial mammography from 40 to 74.",
+            "**NP-NCD 2023**: clinical breast examination every 5 years from 30 by trained health workers.",
+            "Adjuvant **ribociclib or abemaciclib** for high-risk HR-positive early cancer.",
+            "**Trastuzumab deruxtecan** for HER2-low metastatic disease; pembrolizumab for early triple-negative.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in breast cancer care",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Tamoxifen", "20 mg oral daily", "5-10 years", "Endometrial cancer, VTE, hot flushes; avoid paroxetine"],
+            ["Letrozole", "2.5 mg oral daily", "5-10 years", "Arthralgia, osteoporosis; postmenopausal only"],
+            ["Anastrozole", "1 mg oral daily", "5-10 years", "Bone loss, joint pain, vaginal dryness"],
+            ["Raloxifene", "60 mg oral daily", "5 years (prevention)", "VTE, leg cramps; no endometrial risk"],
+            ["Trastuzumab", "8 then 6 mg/kg IV 3-weekly", "1 year", "Cardiomyopathy; LVEF every 3 months"],
+            ["Zoledronic acid", "4 mg IV 6-monthly", "3 years adjuvant", "Jaw osteonecrosis, hypocalcaemia"],
+            ["Venlafaxine", "37.5-75 mg oral daily", "As needed", "Nausea, BP rise; safe with tamoxifen"],
+          ],
+        },
+        {
+          heading: "AJCC 8th stage groups",
+          columns: ["Stage", "TNM"],
+          rows: [
+            ["I", "T1 N0"],
+            ["IIA", "T0-1 N1 or T2 N0"],
+            ["IIB", "T2 N1 or T3 N0"],
+            ["IIIA", "T0-2 N2 or T3 N1-2"],
+            ["IIIB", "T4 N0-2"],
+            ["IIIC", "Any T N3"],
+            ["IV", "Any M1"],
+          ],
+        },
+        {
+          heading: "Differential diagnosis of a breast lump",
+          columns: ["Condition", "Age", "Clue"],
+          rows: [
+            ["Carcinoma", "Over 35", "Hard, irregular, fixed, nodes"],
+            ["Fibroadenoma", "15-35", "Smooth, very mobile"],
+            ["Cyst", "35-50", "Fluctuant, anechoic on ultrasound"],
+            ["Fat necrosis", "Any, after trauma", "Hard, may tether skin"],
+            ["Phyllodes", "40-50", "Large, fast-growing"],
+          ],
+        },
+      ],
+      remember: [
+        "**BRCA1 = triple-negative and ovary; BRCA2 = ER-positive, men, prostate, pancreas**.",
+        "**Dimpling = Cooper's; peau d'orange = lymphatics; retraction = duct fibrosis**.",
+        "**Core biopsy beats FNAC**: grade and receptors before treatment.",
+        "**No scans in well stage I-II**; CT plus bone scan or PET-CT from stage III.",
+        "Follow-up **3-6, 6-12, then yearly**, plus annual mammogram; no tumour markers.",
+        "Tamoxifen: **no paroxetine**; AI: **DEXA**.",
+        "**Fever on chemo** = febrile neutropenia; antibiotics within 1 hour.",
+        "NP-NCD: **CBE every 5 years from 30**.",
+      ],
+    },
+  },
 };
 
 export default revision;

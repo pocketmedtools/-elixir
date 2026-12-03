@@ -482,4 +482,448 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "preventive-biomedical-waste",
+  title: "Biomedical Waste Management",
+  oneLiner:
+    "**Biomedical waste** is any waste generated during diagnosis, treatment or immunisation of humans or animals, or in research, and in India it is governed by the **Bio-Medical Waste Management Rules 2016 (amended 2018 and 2019)**, which require **segregation at source into four colour-coded categories - yellow, red, white (translucent) and blue** - pre-treatment of laboratory waste, no storage beyond **48 hours**, treatment through a **Common Bio-medical Waste Treatment Facility (CBWTF)**, bar-coding, and records with an annual report to the State Pollution Control Board.",
+  frequency: "core",
+  keywords: [
+    "BMW Rules 2016",
+    "BMW Amendment Rules 2018",
+    "colour coding",
+    "yellow bag",
+    "red bag",
+    "white translucent sharps container",
+    "blue cardboard box",
+    "CBWTF",
+    "segregation at source",
+    "incineration",
+    "autoclave",
+    "plasma pyrolysis",
+    "deep burial",
+    "needle cutter",
+    "needlestick injury",
+    "post-exposure prophylaxis",
+    "Form IV annual report",
+    "SPCB",
+    "healthcare waste",
+    "Kayakalp",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Bio-medical waste** (BMW Rules 2016): any waste generated during **diagnosis, treatment or immunisation of human beings or animals**, or in research, production or testing of biologicals, or in health camps. [BMW Rules 2016]",
+        "The **BMW Management Rules 2016** were notified on **28 March 2016** by **MoEFCC** under the **Environment (Protection) Act 1986**, replacing the BMW (Management and Handling) Rules 1998, and were amended in **2018** and **2019**. [BMW Rules 2016]",
+        "The rules apply to **all occupiers** - hospitals, nursing homes, clinics, dispensaries, veterinary institutions, labs, blood banks, AYUSH hospitals, **health camps, vaccination camps and first-aid rooms** - so a single-doctor family clinic is covered. [BMW Rules 2016]",
+        "**WHO**: about **85% of healthcare waste is general, non-hazardous** waste and about **15% is hazardous** (infectious, toxic or radioactive) - correct segregation keeps the expensive treatment stream small. [WHO 2024]",
+        "**Unsafe injection and sharps disposal** remains a major source of bloodborne infection worldwide; reuse of syringes and needles from poorly disposed waste transmits **HBV, HCV and HIV**. [WHO 2024]",
+        "India generates roughly **700-800 tonnes of BMW per day** (CPCB annual reports), with a spike during COVID-19, treated mainly through about **200 CBWTFs** and captive facilities. [CPCB 2022]",
+        "**Not covered** by BMW rules: **radioactive waste** (Atomic Energy Act), hazardous chemicals, municipal solid waste, **batteries and e-waste**, which have their own rules. [BMW Rules 2016]",
+      ],
+    },
+    {
+      heading: "Sources and hazards",
+      points: [
+        "**Major generators**: hospitals, nursing homes, labs, blood banks, mortuaries, research centres; **minor generators**: clinics, dental and physician offices, home care, vaccination and health camps. [WHO 2014]",
+        "**Infectious hazard**: sharps carry the greatest risk - risk of infection after a contaminated needlestick is about **HBV 6-30%** (depending on HBeAg), **HCV about 1.8%** and **HIV about 0.3%**. [CDC 2023]",
+        "**Chemical and pharmaceutical hazard**: disinfectants, expired drugs, **cytotoxic (genotoxic) drugs**, mercury from broken thermometers and BP apparatus. [WHO 2014]",
+        "**Environmental hazard**: poorly run incinerators emit **dioxins and furans** (from burning chlorinated plastic such as PVC) and heavy metals; open dumping contaminates groundwater. [WHO 2014]",
+        "**Who is at risk**: nurses, doctors, ward attendants, **waste handlers and rag pickers**, scavengers who reuse syringes, and the community near dumps. [Park 28e]",
+        "**Social hazard**: repackaging and resale of used syringes, gloves and IV sets from unsegregated waste - the main reason for **mutilation** before disposal. [Park 28e]",
+      ],
+    },
+    {
+      heading: "Principles: the waste hierarchy and the duty of the occupier",
+      points: [
+        "The **waste management hierarchy**: **reduce** (avoid unnecessary injections, buy less packaging), **reuse** (sterilisable instruments), **recycle** (treated plastics, glass, metal), then treat and dispose of the remainder. [WHO 2014]",
+        "**Segregation at source** - at the point of generation, by the person who generates it - is the single most important step; once mixed, all waste must be treated as infectious. [BMW Rules 2016]",
+        "The **occupier** (the person with administrative control of the HCF, i.e. the clinic owner) is legally responsible for safe handling until the waste is handed to the **CBWTF operator**. [BMW Rules 2016]",
+        "The **prescribed authority** is the **State Pollution Control Board (SPCB)** or Pollution Control Committee (Union Territories), which grants **authorisation** and monitors compliance; **CPCB** frames guidelines. [BMW Rules 2016]",
+        "**Untreated BMW must not be stored beyond 48 hours**; if longer storage is unavoidable the occupier must take permission from the prescribed authority and ensure it does not harm health. [BMW Rules 2016]",
+        "**On-site treatment is not allowed** where a CBWTF is available within **75 km**; captive treatment needs separate authorisation. [BMW Rules 2016]",
+        "**Deep burial** is allowed only in **rural or remote areas with no access to a CBWTF**, with prior SPCB approval, for anatomical and soiled waste. [BMW Rules 2016]",
+      ],
+    },
+    {
+      heading: "Classification: the four colour-coded categories (BMW Rules 2016, Schedule I)",
+      points: [
+        "**Yellow (non-chlorinated plastic bags)**: human and animal **anatomical waste**, **soiled waste** (dressings, swabs, plaster casts, items contaminated with blood or body fluids), **expired or discarded medicines** including cytotoxic drugs, **chemical waste**, contaminated **linen and mattresses**, and **pre-treated microbiology and lab waste**. [BMW Rules 2016]",
+        "Yellow waste is treated by **incineration, plasma pyrolysis or deep burial** (deep burial only where permitted); chemical liquid waste goes to a separate collection system and effluent treatment. [BMW Rules 2016]",
+        "**Red (non-chlorinated plastic bags or containers)**: **contaminated recyclable waste** - IV tubing and sets, bottles, catheters, urine bags, **syringes without needles**, vacutainers with needles cut, and **gloves**. [BMW Rules 2016]",
+        "Red waste is **autoclaved or microwaved/hydroclaved, then shredded** and sent to **registered recyclers** - it must **never be incinerated or sent to landfill**. [BMW Rules 2016]",
+        "**White (translucent, puncture-proof, leak-proof, tamper-proof container)**: **waste sharps including metals** - needles, syringes with fixed needles, needles from needle cutters or burners, scalpels, blades. [BMW Rules 2016]",
+        "White waste is **autoclaved or dry-heat sterilised, then shredded or encapsulated**, and sent to iron foundries, sanitary landfill or a **concrete sharps pit**. [BMW Rules 2016]",
+        "**Blue (cardboard boxes with blue marking, or puncture-proof containers)**: **glassware** - broken or discarded contaminated glass, **medicine vials and ampoules** (except those with cytotoxic drugs) - and **metallic body implants**. [BMW Rules 2016]",
+        "Blue waste is **disinfected (sodium hypochlorite) or autoclaved/microwaved, then recycled**. [BMW Rules 2016]",
+        "**Microbiology, biotechnology and lab waste, blood bags and cultures** must be **pre-treated on site** by autoclave or chemical disinfection (WHO/NACO standard, log 6 reduction) before going into the yellow stream. [BMW Rules 2016]",
+      ],
+    },
+    {
+      heading: "Segregation at source in a family clinic",
+      points: [
+        "Place a **set of four colour-coded bins with foot-operated lids** plus a **general (municipal) waste bin** at every point of generation - consulting room, dressing room, injection room, lab corner. [CPCB 2018]",
+        "**Injection**: cut the needle immediately with a **needle cutter/hub cutter** (or burn it with a needle destroyer) into the **white container**; the syringe body goes into the **red bag**; the swab goes into the **yellow bag**. [CPCB 2018]",
+        "**Dressing**: soiled gauze, cotton and bandages go into **yellow**; used gloves into **red**; a broken ampoule into **blue**; expired tablets into **yellow** (discarded medicines). [BMW Rules 2016]",
+        "**General waste** - paper, food, packaging, wrappers not contaminated with body fluids - goes into municipal bins under the **Solid Waste Management Rules 2016** (wet and dry separated), not into BMW bags, to keep BMW volume small. [SWM Rules 2016]",
+        "Fill bags and containers to **no more than three-quarters**, tie them, and label each with the **biohazard symbol** (cytotoxic symbol for cytotoxic waste), date, category and generator details. [BMW Rules 2016]",
+        "**Bar-coded bags and containers** are mandatory for waste leaving the premises (2018 amendment) so the CBWTF can trace each bag to its generator. [BMW Amendment Rules 2018]",
+        "Display **colour-coding posters** in local language above bins and **never decant** waste from one bag to another. [CPCB 2018]",
+      ],
+    },
+    {
+      heading: "Collection, storage and transport",
+      points: [
+        "Collect waste from each point at least **daily**, in closed trolleys along routes away from patient areas, by staff wearing **gloves, apron, mask and boots**. [CPCB 2018]",
+        "Keep a **designated, secure, ventilated storage area** with the biohazard sign, away from food and public access, until the CBWTF vehicle collects it - **not beyond 48 hours**. [BMW Rules 2016]",
+        "Hand waste to the **CBWTF vehicle**, which must be a closed, labelled, GPS-fitted vehicle with the CBWTF's authorisation; untreated BMW must **not** be given to municipal collectors or rag pickers. [BMW Rules 2016]",
+        "Use the **transport (manifest) record**: date, quantity by category (kg), bar code and signature of the CBWTF staff - this is the occupier's evidence of compliance. [CPCB 2018]",
+        "**Liquid waste** (blood, body fluids, lab washings) is disinfected - e.g. **1-2% sodium hypochlorite** - and drained through an **effluent treatment plant** or, in a small clinic, the sewer after disinfection as per SPCB norms. [BMW Rules 2016]",
+        "**Spills**: keep a **spill kit** (gloves, absorbent, hypochlorite, scoop, bags); cover with absorbent, apply **1% hypochlorite for 10-20 minutes** (10% for large blood spills), clean from periphery inward. [CDC 2023]",
+      ],
+    },
+    {
+      heading: "Treatment technologies (how and why they work)",
+      points: [
+        "**Incineration** destroys pathogens and organic matter by high-temperature combustion and reduces volume by about 90% - BMW Rules require a **double-chamber incinerator**: primary chamber **800 ± 50 °C**, secondary chamber **1050 ± 50 °C** with **at least 2 seconds gas residence time**. [BMW Rules 2016]",
+        "Incinerator emission limit for **dioxins and furans is 0.1 ng TEQ/Nm3**; **chlorinated plastics must not be burnt**, which is why chlorinated bags and gloves were phased out. [BMW Rules 2016]",
+        "**Autoclaving** uses saturated steam under pressure - typical BMW cycles **121 °C at 15 psi for 60 minutes** (gravity) or **45 minutes** (vacuum), or **135 °C at 31 psi for 30 minutes** - validated with **Geobacillus stearothermophilus spores**. [BMW Rules 2016]",
+        "**Microwave and hydroclave** disinfect by moist heat; microwave is **not** for cytotoxic, radioactive, anatomical waste or large metal items. [BMW Rules 2016]",
+        "**Plasma pyrolysis** decomposes waste at very high temperatures in an oxygen-starved plasma arc, producing little toxic emission - accepted for yellow-category waste. [BMW Rules 2016]",
+        "**Shredding/mutilation** after disinfection prevents reuse and reduces volume; it must never precede disinfection. [BMW Rules 2016]",
+        "**Chemical disinfection** (1-2% hypochlorite, glutaraldehyde) is used for liquid waste, spills, glassware and pre-treatment where autoclaves are unavailable. [WHO 2014]",
+        "**Expired cytotoxic drugs** are returned to the manufacturer or sent to a CBWTF for **incineration at above 1200 °C**. [BMW Rules 2016]",
+      ],
+    },
+    {
+      heading: "Final disposal",
+      points: [
+        "**Incineration ash** is disposed of in a **secured (hazardous waste) landfill** under the Hazardous Waste Rules, not open dumping. [BMW Rules 2016]",
+        "**Deep burial pit** (where allowed): about **2 m deep**, half-filled with waste, covered with lime within 50 cm of the surface and topped with soil; away from water sources and habitation; access restricted. [BMW Rules 2016]",
+        "**Sharps pit (concrete encapsulation)**: treated sharps are placed in a concrete-lined pit or encapsulated in cement in a container, then sealed - the standard in remote PHCs. [CPCB 2018]",
+        "**Treated red-category plastic** goes to **authorised recyclers**; treated glass and metal implants to recyclers or foundries. [BMW Rules 2016]",
+        "**Open burning and dumping** of BMW are prohibited and attract penalties under the Environment (Protection) Act. [BMW Rules 2016]",
+      ],
+    },
+    {
+      heading: "Sharps safety and needlestick injury",
+      points: [
+        "**Never recap needles** (use the one-handed scoop technique only if unavoidable); cut or destroy needles immediately at the point of use. [CDC 2023]",
+        "Use **auto-disable (AD) syringes** for immunisation and **reuse-prevention (RUP) syringes** for therapeutic injections, as recommended by WHO since 2015. [WHO 2015]",
+        "Immediately after a needlestick: **wash with soap and running water**, do not squeeze or scrub, do not apply bleach; flush mucosal splashes with water or saline. [NACO PEP 2021]",
+        "**Assess source and exposure**, test the source (with consent) for HIV, HBsAg and anti-HCV, and test the exposed worker at baseline. [NACO PEP 2021]",
+        "**HIV PEP**: start **within 2 hours, at most 72 hours** - **TDF 300 mg + 3TC 300 mg + DTG 50 mg once daily for 28 days**; follow-up HIV test at 6 weeks and 3 months. [NACO PEP 2021]",
+        "**HBV PEP**: in a vaccinated responder (anti-HBs 10 mIU/mL or more) nothing is needed; in an unvaccinated or non-responder exposed to HBsAg-positive blood give **HBIG 0.06 mL/kg IM within 24 hours** plus the vaccine series. [CDC 2023]",
+        "**HCV**: no PEP; test anti-HCV/HCV RNA at baseline and follow-up, and treat early infection with DAAs. [CDC 2023]",
+        "**Every needlestick must be recorded** in the accident register and reported; major accidents are reported to the prescribed authority in **Form I**. [BMW Rules 2016]",
+      ],
+    },
+    {
+      heading: "Record keeping, authorisation and legal duties of the occupier",
+      points: [
+        "**Authorisation** from the SPCB is obtained in **Form II**; the 2018 amendment provided **one-time authorisation for non-bedded HCFs** such as clinics. [BMW Amendment Rules 2018]",
+        "Maintain a **daily BMW register** (category-wise quantity in kg, handed to CBWTF) and keep records of generation, collection, treatment, training and accidents for **5 years**. [BMW Rules 2016]",
+        "Submit the **annual report in Form IV to the SPCB by 30 June** every year for the previous calendar year; bedded HCFs must display it and monthly records on their **website**. [BMW Amendment Rules 2018]",
+        "**Accident reporting** in **Form I** - spills, needlestick clusters, fire - with remedial action taken. [BMW Rules 2016]",
+        "**Phase out chlorinated plastic bags (except blood bags) and gloves** by **27 March 2019** (2018 amendment). [BMW Amendment Rules 2018]",
+        "**Train all health workers and waste handlers** at induction and **at least once a year**, and **immunise all handlers against hepatitis B and tetanus**. [BMW Rules 2016]",
+        "HCFs with **30 or more beds** must have a **BMW Management Committee** that meets at least **once in six months**. [BMW Rules 2016]",
+        "**Penalties**: violations fall under the Environment (Protection) Act 1986; the **Jan Vishwas Act 2023** replaced imprisonment for many EP Act offences with **monetary penalties** adjudicated under the 2024 rules. [Jan Vishwas Act 2023]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Home care and insulin users**: advise sharps into a rigid, capped plastic bottle and return it to the clinic or pharmacy for BMW disposal - never in household trash. [CPCB 2018]",
+        "**Health and vaccination camps** are occupiers - carry colour-coded bags and sharps boxes and hand waste to the nearest CBWTF or PHC within 48 hours. [BMW Rules 2016]",
+        "**COVID-19** (CPCB guidelines, revision 4, 2020): **double-layered bags**, dedicated labelled bins, daily collection; used PPE in the appropriate category; waste from home isolation handed to municipal BMW collectors. [CPCB 2020]",
+        "**Mercury**: replace mercury thermometers and sphygmomanometers with digital ones; manage spills with a mercury spill kit, never with a vacuum cleaner. [WHO 2014]",
+        "**Rural PHC without CBWTF**: deep burial pit and sharps pit with SPCB approval; Kayakalp and NQAS assessments score BMW compliance. [IPHS 2022]",
+        "**Dental clinics**: amalgam and extracted teeth with amalgam are handled separately (not incinerated) to avoid mercury emission. [CPCB 2018]",
+      ],
+    },
+    {
+      heading: "Family practice responsibilities - a checklist",
+      points: [
+        "Obtain **SPCB authorisation** and a **written agreement with a CBWTF** before opening the clinic. [BMW Rules 2016]",
+        "Provide **colour-coded bins, sharps containers, needle cutters, spill kit** and posters at every point of generation. [CPCB 2018]",
+        "**Segregate at source yourself** and supervise staff - the doctor sets the example. [CPCB 2018]",
+        "Ensure **hepatitis B vaccination** (with post-vaccination anti-HBs) and **tetanus** immunisation of every staff member, and display the **PEP protocol**. [BMW Rules 2016]",
+        "Keep the **daily register, CBWTF manifests, training and accident records** and file the **Form IV annual report** by 30 June. [BMW Rules 2016]",
+        "**Reduce waste**: rational injection use, oral over parenteral where equivalent, reusable sterilisable instruments, and digital thermometers. [WHO 2014]",
+        "Educate patients on **home sharps disposal** and returning unused medicines. [CPCB 2018]",
+      ],
+    },
+    {
+      heading: "Monitoring and audit",
+      points: [
+        "Audit **segregation errors** by periodic bin inspection - the commonest faults are general waste in yellow bags and needles in red bags. [CPCB 2018]",
+        "Validate autoclaves with **chemical indicators every cycle** and **biological (spore) indicators** at least weekly or as per SPCB conditions. [BMW Rules 2016]",
+        "Track **needlestick injury rates** and HBV vaccination coverage of staff as quality indicators. [CDC 2023]",
+        "**Kayakalp** and **NQAS** (National Quality Assurance Standards) assess BMW management in public facilities; NABH entry-level standards do so in private clinics. [MoHFW 2023]",
+        "CPCB and SPCBs run online monitoring - bar-code tracking, GPS on CBWTF vehicles and **online continuous emission monitoring** of incinerators. [CPCB 2022]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates (2023-2026)",
+      points: [
+        "The **BMW Rules 2016 with the 2018 and 2019 amendments** remain the operative rules in 2026; the 2018 amendment's bar-coding and chlorinated-plastic phase-out are now enforced conditions of authorisation. [CPCB 2024]",
+        "The **Jan Vishwas (Amendment of Provisions) Act 2023** and the **Environment Protection (Adjudication of Penalties) Rules 2024** replaced imprisonment under EP Act section 15 with **graded monetary penalties**. [MoEFCC 2024]",
+        "**CPCB guidelines** on bar-code tracking, CBWTF operation and BMW in COVID-19 are the reference documents for inspection; NGT has repeatedly directed states to close compliance gaps. [CPCB 2024]",
+        "**WHO (2024 fact sheet)** reiterates that 85% of healthcare waste is non-hazardous and promotes non-burn technologies to cut dioxin emissions and the climate footprint of healthcare. [WHO 2024]",
+        "**IPHS 2022** and **Kayakalp** scoring make BMW compliance a criterion for Ayushman Arogya Mandir and PHC certification. [IPHS 2022]",
+        "**NACO PEP (2021)** uses **TDF + 3TC + DTG** for 28 days as the preferred regimen after occupational HIV exposure. [NACO 2021]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Write the **colour-coding table** (category, items, container, treatment, disposal) - it carries most of the marks in any BMW question.",
+        "Remember: **4 colours, 48 hours, 75 km, 30 June, 5 years, 30 beds**.",
+        "**Common mistake**: writing the old 1998 **ten categories** or the black bag - the 2016 rules have **four colours**, and the black bin is general municipal waste.",
+        "**Red waste is never incinerated** (recyclable plastics); **yellow waste is never recycled**.",
+        "**Incinerator temperatures**: primary **800 ± 50 °C**, secondary **1050 ± 50 °C**, residence time **2 seconds**.",
+        "Viva: \"Where does a glass vial go?\" - **blue**; \"Syringe with fixed needle?\" - **white**; \"Gloves?\" - **red**; \"Expired tablets?\" - **yellow**.",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "BMW Rules 2016 (amended 2018): colour coding, treatment and disposal",
+      columns: ["Colour and container", "Waste included", "Treatment", "Disposal"],
+      rows: [
+        ["Yellow - non-chlorinated plastic bag", "Anatomical, soiled dressings and swabs, expired/cytotoxic drugs, chemical waste, contaminated linen, pre-treated lab waste", "Incineration, plasma pyrolysis (deep burial in remote areas with permission)", "Ash to secured landfill"],
+        ["Red - non-chlorinated bag or container", "Tubing, IV sets, catheters, urine bags, syringes without needles, gloves", "Autoclave, microwave or hydroclave, then shredding", "Authorised recyclers; never incinerated or landfilled"],
+        ["White (translucent) - puncture-proof, leak-proof, tamper-proof", "Needles, fixed-needle syringes, cut needles, scalpels, blades", "Autoclave or dry heat, then shredding or encapsulation", "Iron foundry, sanitary landfill or concrete sharps pit"],
+        ["Blue - cardboard box with blue marking", "Broken or discarded contaminated glass, vials, ampoules, metallic implants", "Disinfection with hypochlorite or autoclaving", "Recycling"],
+        ["Lab and microbiology waste (any colour after treatment)", "Cultures, stocks, blood bags, specimens", "Pre-treat on site by autoclave or chemical disinfection", "Then into yellow stream"],
+      ],
+    },
+    {
+      heading: "Treatment technologies and their standards",
+      columns: ["Method", "Standard", "Suitable for", "Not suitable for"],
+      rows: [
+        ["Incineration (double chamber)", "Primary 800 ± 50 °C; secondary 1050 ± 50 °C; 2 s residence; dioxin 0.1 ng TEQ/Nm3", "Yellow category", "Chlorinated plastics, red recyclables, mercury, radioactive waste"],
+        ["Autoclave", "121 °C, 15 psi, 60 min (gravity) or 45 min (vacuum); 135 °C, 31 psi, 30 min", "Red, white, lab waste pre-treatment", "Anatomical, cytotoxic, chemical waste"],
+        ["Microwave/hydroclave", "Moist heat, validated by spore test", "Red and lab waste", "Cytotoxic, radioactive, anatomical, metal items"],
+        ["Plasma pyrolysis", "Plasma arc, oxygen-starved", "Yellow category", "Radioactive waste"],
+        ["Chemical disinfection", "1-2% sodium hypochlorite", "Liquid waste, spills, glass", "Bulk solid waste"],
+        ["Deep burial", "2 m pit, lime layers, away from water", "Anatomical and soiled waste in remote areas only", "Sharps, plastics, urban areas with CBWTF"],
+      ],
+    },
+    {
+      heading: "Drugs after occupational exposure to blood (needlestick)",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Tenofovir (TDF) + lamivudine (3TC) + dolutegravir (DTG)", "TDF 300 mg + 3TC 300 mg (FDC) + DTG 50 mg orally once daily", "28 days; start within 2 h, at most 72 h", "Nausea, headache, insomnia; TDF renal toxicity - check creatinine"],
+        ["Hepatitis B immunoglobulin (HBIG)", "0.06 mL/kg IM", "Single dose within 24 h (up to 7 days); second dose at 1 month in non-responders", "Local pain; give at a different site from vaccine"],
+        ["Hepatitis B vaccine", "1 mL (20 microgram) IM deltoid", "0, 1, 6 months; check anti-HBs 1-2 months after", "Local soreness; anaphylaxis rare"],
+        ["Tetanus-diphtheria (Td)", "0.5 mL IM", "If last dose over 5 years for contaminated wound", "Local reaction"],
+      ],
+    },
+    {
+      heading: "Records and timelines for an occupier",
+      columns: ["Duty", "Form or tool", "Timeline", "Note"],
+      rows: [
+        ["Authorisation", "Form II to SPCB", "Before operation; one-time for non-bedded HCF", "Renewal per SPCB for bedded HCF"],
+        ["Daily register", "Category-wise kg handed to CBWTF", "Daily", "Keep 5 years"],
+        ["Accident reporting", "Form I", "Major accidents immediately", "Includes needlestick and spills"],
+        ["Annual report", "Form IV", "By 30 June each year", "Displayed on website (bedded HCF)"],
+        ["Storage limit", "Designated storage area", "Not beyond 48 h", "Longer needs SPCB permission"],
+        ["Training and immunisation", "Training register", "Induction and yearly", "Hepatitis B and tetanus for all handlers"],
+      ],
+    },
+    {
+      heading: "Common segregation errors in a clinic",
+      columns: ["Item", "Wrong bin often used", "Correct bin", "Why it matters"],
+      rows: [
+        ["Syringe with needle attached", "Red", "Cut needle into white; barrel into red", "Shredders and handlers get injured"],
+        ["Used gloves", "Yellow", "Red", "Recyclable plastic; incinerating raises emissions"],
+        ["Glass vial or ampoule", "Yellow or white", "Blue", "Glass damages incinerators; recyclable"],
+        ["Paper and food wrappers", "Yellow", "General municipal waste", "Raises BMW volume and cost"],
+        ["Expired tablets", "General waste", "Yellow", "Pharmaceutical contamination of environment"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Needlestick or splash exposure from an HIV-positive or unknown source - start PEP within 2 hours (no later than 72 hours)",
+    "Needlestick in an unvaccinated worker from an HBsAg-positive source - HBIG within 24 hours plus vaccine",
+    "Large blood or body-fluid spill in a patient area - isolate area, spill kit, hypochlorite",
+    "Untreated BMW stored beyond 48 hours or handed to municipal collectors or rag pickers - legal violation",
+    "Open burning or dumping of BMW near the facility - stop and report to SPCB",
+    "Mercury spill from a broken thermometer or BP apparatus - mercury spill kit, ventilate, no vacuum cleaner",
+  ],
+  pearls: [
+    "**Four colours**: Yellow burns, Red recycles, White sharps, Blue glass.",
+    "Remember **48-75-30**: 48 hours storage, 75 km CBWTF radius, 30 June annual report.",
+    "**Segregation at source** is the single most important step.",
+    "Incinerator: **800 and 1050 °C, 2 seconds**.",
+    "Red category is **never incinerated** - it is recycled after autoclaving and shredding.",
+    "Chlorinated bags and gloves phased out by **27 March 2019**; bar codes mandatory.",
+    "Every waste handler gets **hepatitis B and tetanus** vaccine and yearly training.",
+    "About **85%** of healthcare waste is non-hazardous - keep it out of BMW bags.",
+  ],
+  mcqs: [
+    {
+      id: "preventive-biomedical-waste-q1",
+      stem: "Under the Bio-Medical Waste Management Rules 2016 (as amended), used IV tubing, urine bags and gloves from a clinic should be discarded in:",
+      options: ["Yellow bag", "Blue cardboard box", "White translucent container", "Red bag"],
+      answer: 3,
+      explanation:
+        "IV sets, catheters, urine bags, syringes without needles and gloves are contaminated recyclable waste and go into the red bag for autoclaving and shredding before recycling. The yellow bag is for anatomical, soiled and pharmaceutical waste that is incinerated, the white container is for sharps, and the blue box is for glass and metallic implants.",
+      difficulty: "easy",
+    },
+    {
+      id: "preventive-biomedical-waste-q2",
+      stem: "According to the BMW Rules 2016, untreated biomedical waste should not be stored beyond:",
+      options: ["24 hours", "48 hours", "72 hours", "7 days"],
+      answer: 1,
+      explanation:
+        "The rules state that untreated BMW shall not be stored beyond 48 hours, and longer storage needs permission from the prescribed authority. 72 hours is the outer limit for starting HIV PEP after exposure, which is a common source of confusion, and 24 hours is the AEFI notification window, not a BMW storage limit.",
+      difficulty: "easy",
+    },
+    {
+      id: "preventive-biomedical-waste-q3",
+      stem: "The secondary chamber of a biomedical waste incinerator, as specified in the BMW Rules 2016, must operate at:",
+      options: ["800 ± 50 °C with 1 second residence time", "1050 ± 50 °C with at least 2 seconds residence time", "1200 °C with 10 seconds residence time", "650 °C with 2 seconds residence time"],
+      answer: 1,
+      explanation:
+        "The double-chamber incinerator has a primary chamber at 800 ± 50 °C and a secondary chamber at 1050 ± 50 °C with a gas residence time of at least 2 seconds to destroy dioxins and furans. 800 °C is the primary chamber figure, and over 1200 °C is the temperature specified for incinerating expired cytotoxic drugs, not the routine secondary chamber standard.",
+      difficulty: "moderate",
+    },
+    {
+      id: "preventive-biomedical-waste-q4",
+      stem: "A nurse in a family clinic sustains a deep needlestick from a patient known to be HIV-positive. The correct immediate action is:",
+      options: [
+        "Squeeze the wound and apply bleach, then start PEP after the HIV test report",
+        "Wash with soap and water and start TDF + 3TC + DTG as soon as possible, ideally within 2 hours, for 28 days",
+        "Wash with soap and water and start zidovudine alone for 7 days",
+        "Wait for baseline HIV results before deciding on PEP within 7 days",
+      ],
+      answer: 1,
+      explanation:
+        "After washing with soap and running water (no squeezing or bleach), PEP should begin as early as possible, ideally within 2 hours and no later than 72 hours, with the NACO preferred regimen TDF + 3TC + DTG for 28 days. Waiting for test reports delays PEP unnecessarily, zidovudine monotherapy is obsolete, and 7 days is far beyond the 72-hour window.",
+      difficulty: "moderate",
+    },
+    {
+      id: "preventive-biomedical-waste-q5",
+      stem: "Which of the following is a requirement introduced by the BMW Management (Amendment) Rules 2018?",
+      options: [
+        "Bar-coding of bags and containers and phase-out of chlorinated plastic bags and gloves",
+        "Introduction of ten categories of biomedical waste",
+        "Permission to incinerate red-category waste",
+        "Use of black bags for anatomical waste",
+      ],
+      answer: 0,
+      explanation:
+        "The 2018 amendment mandated a bar-code system for bags and containers leaving the HCF and phase-out of chlorinated plastic bags (except blood bags) and gloves by 27 March 2019. Ten categories belonged to the old 1998 rules, red-category recyclables must never be incinerated, and black bags are not part of the BMW colour code.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "preventive-biomedical-waste-t1",
+      paper: "IV",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "core",
+      question:
+        "Describe the categories, segregation, treatment and disposal of biomedical waste under the BMW Management Rules 2016 (amended 2018). What are the responsibilities of a family physician running a clinic?",
+      openingLines: [
+        "Biomedical waste is any waste generated during diagnosis, treatment or immunisation of humans or animals, or in research and health camps (BMW Rules 2016).",
+        "The 2016 rules, notified by MoEFCC under the Environment (Protection) Act 1986 and amended in 2018 and 2019, mandate segregation at source into four colour-coded categories and treatment through a CBWTF.",
+      ],
+      answer: [
+        {
+          heading: "Hazards",
+          points: ["Infection (needlestick: HBV 6-30%, HCV 1.8%, HIV 0.3%), chemical and cytotoxic hazard, environmental (dioxins), resale of used items."],
+        },
+        {
+          heading: "Categories and colour coding",
+          points: [
+            "Yellow: anatomical, soiled, pharmaceutical, chemical, linen, pre-treated lab waste - incineration or plasma pyrolysis.",
+            "Red: contaminated recyclables - autoclave, shred, recycle.",
+            "White: sharps - autoclave, shred or encapsulate.",
+            "Blue: glassware and implants - disinfect, recycle.",
+          ],
+        },
+        {
+          heading: "Segregation, collection and storage",
+          points: ["At source by generator, bins with foot pedals, three-quarters full, biohazard label, bar code, storage not beyond 48 h, CBWTF vehicle."],
+        },
+        {
+          heading: "Treatment and disposal",
+          points: [
+            "Incinerator 800/1050 °C, 2 s; autoclave 121 °C 15 psi 60 min; microwave; plasma pyrolysis; hypochlorite for liquids; ash to secured landfill; deep burial only in remote areas."],
+        },
+        {
+          heading: "Occupier's responsibilities in a clinic",
+          points: [
+            "SPCB authorisation, CBWTF agreement, bins and sharps boxes, training yearly, hepatitis B and tetanus vaccination, daily register, Form IV by 30 June, Form I accidents, records 5 years, PEP protocol, waste reduction.",
+          ],
+        },
+      ],
+      mustDraw: ["Colour-coding table with category, items, treatment and disposal", "Flow chart of waste from point of generation to final disposal"],
+      markSplit: [
+        { part: "Definition and hazards", marks: 1 },
+        { part: "Categories and colour coding", marks: 3 },
+        { part: "Segregation, storage, treatment, disposal", marks: 3 },
+        { part: "Family physician's responsibilities", marks: 3 },
+      ],
+      keywords: ["BMW Rules 2016", "colour coding", "CBWTF", "48 hours", "incineration", "autoclave", "Form IV", "bar code"],
+    },
+    {
+      id: "preventive-biomedical-waste-t2",
+      paper: "IV",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Write a short note on management of a needlestick injury in a health-care worker and the sharps waste it comes from.",
+      openingLines: [
+        "Sharps are the most hazardous component of biomedical waste; a contaminated needlestick transmits HBV (6-30%), HCV (about 1.8%) and HIV (about 0.3%).",
+        "Under BMW Rules 2016 sharps go into a white, translucent, puncture-proof container after the needle is cut at the point of use.",
+      ],
+      answer: [
+        {
+          heading: "First aid",
+          points: ["Wash with soap and running water; do not squeeze, scrub or use bleach; flush mucosa with water."],
+        },
+        {
+          heading: "Assessment",
+          points: ["Type of exposure and source status; baseline HIV, HBsAg, anti-HBs, anti-HCV of worker; source testing with consent."],
+        },
+        {
+          heading: "Post-exposure prophylaxis",
+          points: [
+            "HIV: TDF + 3TC + DTG for 28 days, within 2 h (max 72 h); HBV: HBIG 0.06 mL/kg and vaccine if non-immune; HCV: follow-up and early DAA treatment.",
+          ],
+        },
+        {
+          heading: "Follow-up and prevention",
+          points: ["Repeat tests at 6 weeks and 3 months; record in Form I register; no recapping, needle cutters, AD/RUP syringes, hepatitis B vaccination of all staff."],
+        },
+      ],
+      mustDraw: ["Flow chart of needlestick management"],
+      markSplit: [
+        { part: "First aid and assessment", marks: 2 },
+        { part: "PEP", marks: 2 },
+        { part: "Prevention and sharps disposal", marks: 1 },
+      ],
+      keywords: ["needlestick", "PEP", "TDF 3TC DTG", "HBIG", "white container", "needle cutter"],
+    },
+  ],
+  references: [
+    "Bio-Medical Waste Management Rules 2016, Ministry of Environment, Forest and Climate Change, Government of India (G.S.R. 343(E), 28 March 2016)",
+    "Bio-Medical Waste Management (Amendment) Rules 2018 and 2019, MoEFCC",
+    "Central Pollution Control Board - Guidelines for Bar Code System and for Handling, Treatment and Disposal of BMW, 2018; COVID-19 BMW guidelines revision 4, 2020",
+    "WHO - Safe management of wastes from health-care activities, 2nd edition, 2014; WHO Health-care waste fact sheet, 2024",
+    "NACO National Guidelines for HIV Care and Treatment (including PEP), 2021",
+    "CDC Guidelines for occupational exposure to HBV, HCV and HIV, updated 2023",
+    "Park's Textbook of Preventive and Social Medicine, 28th edition, 2025",
+  ],
+});
+
 export default topics;

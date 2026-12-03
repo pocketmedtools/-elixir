@@ -525,4 +525,503 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "pediatrics-persistent-diarrhoea",
+  title: "Persistent Diarrhoea in Children",
+  oneLiner:
+    "**Persistent diarrhoea** is an episode of diarrhoea, with or without blood, that **begins acutely and lasts 14 days or more**; it is driven by a **vicious cycle of mucosal injury and malnutrition**, is managed mainly by **continued feeding with a reduced-lactose diet, zinc and multivitamin-mineral supplements**, and becomes **severe persistent diarrhoea (refer)** when dehydration is present.",
+  frequency: "core",
+  keywords: [
+    "persistent diarrhoea",
+    "severe persistent diarrhoea",
+    "chronic diarrhoea",
+    "IMNCI",
+    "secondary lactose intolerance",
+    "post-enteritis enteropathy",
+    "enteroaggregative E. coli",
+    "Cryptosporidium",
+    "Giardia",
+    "reduced-lactose diet",
+    "zinc supplementation",
+    "multivitamin-mineral supplement",
+    "stool reducing substances",
+    "ReSoMal",
+    "low-osmolarity ORS",
+    "Stop Diarrhoea Campaign",
+    "tropical enteropathy",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Persistent diarrhoea**: an episode of diarrhoea (3 or more loose or watery stools in 24 hours) that **starts acutely and lasts 14 days or more**; it is an infectious-nutritional illness, distinct from **chronic diarrhoea**, which is usually insidious and non-infectious. [WHO 2005]",
+        "About **3-20%** of acute diarrhoeal episodes in children under 5 in developing countries become persistent, and these episodes carry a **disproportionately high share of diarrhoeal deaths**, especially with malnutrition. [WHO 2005]",
+        "**Severe persistent diarrhoea** is persistent diarrhoea **with some or severe dehydration**; persistent diarrhoea without dehydration is managed at home. [IMNCI India]",
+        "In India, **NFHS-5 (2019-21)** found diarrhoea in the preceding 2 weeks in **7.3%** of children under 5; only **60.6% received ORS** and **30.5% received zinc**. [NFHS-5 2021]",
+        "Diarrhoea remains among the leading causes of under-5 death in India (roughly **5-9%** of under-5 deaths in recent estimates), concentrated in **undernourished infants** in poorer states. [MoHFW 2024]",
+        "Peak age is **6-24 months**, when complementary feeding begins, maternal antibodies wane and exposure to contaminated food and water rises. [Nelson 22e]",
+        "**Infants under 6 months** with persistent diarrhoea who are **not exclusively breastfed** carry the highest risk of death. [WHO Pocket Book 2013]",
+      ],
+    },
+    {
+      heading: "Aetiology and risk factors",
+      points: [
+        "**Infective triggers**: **enteroaggregative E. coli (EAEC)**, enteropathogenic E. coli, **Shigella**, Campylobacter, non-typhoidal Salmonella, **Cryptosporidium**, **Giardia lamblia** and **Entamoeba histolytica**; often more than one pathogen. [Nelson 22e]",
+        "**Host risk factors**: **malnutrition** (wasting, stunting), age **under 1 year**, **low birth weight**, **zinc and vitamin A deficiency**, **HIV infection** and recent **measles**. [WHO 2005]",
+        "**Feeding risk factors**: **not breastfeeding**, **bottle feeding**, animal milk dilution, **stopping or diluting food** during acute diarrhoea, and early introduction of contaminated foods. [WHO 2005]",
+        "**Iatrogenic factors**: **unnecessary antibiotics** (dysbiosis, C. difficile), antimotility drugs, and prolonged fasting during the acute episode. [WHO 2005]",
+        "**Environmental factors**: unsafe water, poor sanitation, open defecation and poor hand hygiene, which also cause **environmental enteric dysfunction (tropical enteropathy)**. [Harrison 22e]",
+        "A **previous episode** of persistent diarrhoea predicts another; children with **HIV** have persistent diarrhoea in up to a third of diarrhoeal episodes. [WHO 2005]",
+        "Non-infectious causes that may first present as prolonged diarrhoea include **secondary lactose intolerance, cow's milk protein allergy, celiac disease, cystic fibrosis** and intestinal tuberculosis. [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Pathophysiology - the vicious cycle",
+      points: [
+        "Acute infection damages the **small-bowel mucosa**: villous blunting and crypt hyperplasia reduce the **absorptive surface** and the **brush-border enzymes**, especially **lactase**, which sits at the villus tip. [Harrison 22e]",
+        "Unabsorbed **lactose** reaches the colon, is fermented to **short-chain fatty acids and hydrogen**, producing **acidic stools (pH under 5.5)**, gas, perianal excoriation and **osmotic diarrhoea**. [Nelson 22e]",
+        "**Malnutrition** slows enterocyte turnover and repair, weakens local immunity (IgA, T cells) and lowers gastric acid, so mucosal injury persists - the **diarrhoea-malnutrition cycle**. [WHO 2005]",
+        "**Zinc deficiency** impairs **mucosal regeneration, brush-border enzyme activity and immune function**; zinc supplementation restores these, shortening the episode by about **25%** in acute diarrhoea. [WHO-UNICEF 2004]",
+        "**Small intestinal bacterial overgrowth** deconjugates bile salts, causing **fat malabsorption (steatorrhoea)** and a secretory diarrhoea from free bile acids and hydroxylated fatty acids in the colon. [Harrison 22e]",
+        "**EAEC** forms a thick mucus biofilm on the mucosa and releases enterotoxins and cytotoxins; **Cryptosporidium** causes villous atrophy, explaining their link to prolonged diarrhoea in malnourished and HIV-infected children. [Harrison 22e]",
+        "Protein loss through the inflamed gut and reduced intake cause **hypoalbuminaemia, oedema**, and losses of **potassium, magnesium, zinc and copper** - which is why the WHO supplement contains them. [WHO Pocket Book 2013]",
+        "**Tropical enteropathy (environmental enteric dysfunction)** - chronic subclinical inflammation from faecal contamination - predisposes to prolonged episodes and stunting even without frank diarrhoea. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Classification (IMNCI and WHO)",
+      points: [
+        "**Child 2 months-5 years, diarrhoea 14 days or more with some or severe dehydration**: **SEVERE PERSISTENT DIARRHOEA** - treat dehydration before referral (unless another severe classification), then **refer to hospital**. [IMNCI India]",
+        "**Child 2 months-5 years, diarrhoea 14 days or more, no dehydration**: **PERSISTENT DIARRHOEA** - advise on feeding, give **multivitamin-mineral supplement with zinc for 14 days**, follow up in **5 days**. [IMNCI India]",
+        "**Young infant (under 2 months) with diarrhoea 14 days or more**: classify as **severe persistent diarrhoea** and **refer**, after starting rehydration if dehydrated. [IMNCI India]",
+        "**Blood in stool** at any duration adds the classification **DYSENTERY** (treat with ciprofloxacin); dehydration and nutritional status are classified separately. [IMNCI India]",
+        "Duration terms: **acute** under 7 days (usually), **prolonged** 7-13 days, **persistent** 14 days or more of acute onset, **chronic** usually over 4 weeks or insidious onset. [ESPGHAN 2014]",
+        "Clinical-aetiological grouping: **post-enteritis (infective) persistent diarrhoea**, **persistent diarrhoea with SAM**, **persistent diarrhoea with HIV**, and **chronic non-infective diarrhoea** (celiac, CMPA, CF, IBD). [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Clinical features - history",
+      points: [
+        "Confirm **duration from the acute onset** (count the days carefully; mothers often under-report), stool frequency, consistency, **blood or mucus**, and any recurrent episodes. [WHO 2005]",
+        "Ask about **feeding before and during illness**: breastfeeding, animal milk or formula (and dilution), **bottle use**, food withheld or diluted, appetite, and what was given for diarrhoea. [IMNCI India]",
+        "**Watery, frothy, sour-smelling stools with perianal excoriation and distension** after milk suggest **secondary lactose intolerance**; **bulky, pale, greasy** stools suggest fat malabsorption (giardiasis, SIBO, celiac). [Nelson 22e]",
+        "Ask about **drugs already taken** - antibiotics, antimotility agents, antiemetics - and their duration. [WHO 2005]",
+        "Ask for features of **associated infection**: cough and fast breathing (pneumonia), ear discharge, fever, urinary symptoms - these are common and worsen outcome. [WHO Pocket Book 2013]",
+        "Look for clues to **HIV** (recurrent infections, oral thrush, parental HIV) and **TB** (contact, fever, weight loss); ask about **measles** in the last 3 months. [WHO Pocket Book 2013]",
+        "For prolonged or chronic diarrhoea in an older child, ask about **gluten introduction, family history of celiac disease, recurrent chest infections (CF)** and abdominal pain with blood (IBD). [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Examination findings",
+      points: [
+        "Assess **dehydration** using IMNCI signs: general condition, **sunken eyes**, ability to drink, and **skin pinch** (goes back slowly or very slowly) - see the Acute Diarrhoea topic. [IMNCI India]",
+        "In a severely wasted child, sunken eyes and slow skin pinch are **unreliable**; rely on history of fluid loss, thirst, cold extremities, weak pulse and **reduced urine**. [WHO Wasting Guideline 2023]",
+        "Measure **weight, length or height, weight-for-height Z-score and MUAC**, and look for **bilateral pitting oedema** - SAM changes management (ReSoMal, F-75). [WHO Wasting Guideline 2023]",
+        "Look for **micronutrient deficiency**: pallor (iron), **Bitot spots or xerosis** (vitamin A), angular stomatitis, **acrodermatitis-like rash** (zinc), and hair changes. [Nelson 22e]",
+        "Examine for **associated infection**: chest (pneumonia), ears, throat, abdomen, and signs of sepsis. [WHO Pocket Book 2013]",
+        "Examine the **abdomen and perineum**: distension with excess gas and **perianal excoriation** (lactose intolerance), hepatosplenomegaly, masses (TB, lymphoma) and anal fissures or tags (Crohn disease). [Nelson 22e]",
+        "**Oral thrush, generalised lymphadenopathy and parotid enlargement** point to HIV; **clubbing** suggests celiac disease, CF or IBD. [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Secondary lactose intolerance** - worse after milk, acidic stools with **reducing substances**, settles on a reduced-lactose diet. [Nelson 22e]",
+        "**Giardiasis** - foul, greasy stools, bloating, weight loss; cysts or trophozoites on stool microscopy or antigen test. [Harrison 22e]",
+        "**Amoebic colitis and shigellosis** - blood and mucus with tenesmus; dysentery management applies. [Harrison 22e]",
+        "**Cow's milk protein allergy** - infant under 1 year, eczema, blood-streaked stools, response to milk exclusion. [ESPGHAN 2024]",
+        "**Celiac disease** - chronic diarrhoea, distension, faltering growth and anaemia after gluten introduction; **anti-tTG IgA** positive. [ESPGHAN 2020]",
+        "**Functional (toddler's) diarrhoea** - well-growing child of 1-3 years with loose stools containing undigested food and no nocturnal stools; needs only reassurance and dietary advice. [Nelson 22e]",
+        "**HIV enteropathy, abdominal tuberculosis, cystic fibrosis and immunodeficiency** - consider when diarrhoea recurs, fails dietary management or growth falters severely. [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "Most children with persistent diarrhoea **without dehydration need no tests** and are managed with feeding advice and supplements. [WHO 2005]",
+        "**Stool microscopy**: **pus cells and red cells** (invasive infection), **trophozoites or cysts** (Giardia, E. histolytica), **fat globules**; **modified Ziehl-Neelsen stain** for Cryptosporidium. [Nelson 22e]",
+        "**Stool pH under 5.5** and **reducing substances over 0.5%** (Clinitest or Benedict) suggest **carbohydrate malabsorption**, usually secondary lactose intolerance. [Nelson 22e]",
+        "**Stool culture** for Shigella, Salmonella and Campylobacter when blood is present or treatment fails; **multiplex PCR panels** at tertiary centres. [ESPGHAN 2014]",
+        "In admitted children: **haemoglobin, total and differential count, serum sodium, potassium**, glucose, albumin, **blood culture** and **urine culture**; **HIV test** for all with persistent diarrhoea and malnutrition in high-prevalence settings. [WHO Pocket Book 2013]",
+        "**Chest X-ray** if pneumonia is suspected; **Mantoux/IGRA and chest X-ray** if TB is likely. [WHO Pocket Book 2013]",
+        "For chronic diarrhoea not responding to diet: **anti-tTG IgA with total IgA** (celiac), **sweat chloride** (CF), **faecal calprotectin** (IBD), and **upper GI endoscopy with duodenal biopsy** at a tertiary centre. [ESPGHAN 2020]",
+      ],
+    },
+    {
+      heading: "Management in OPD - persistent diarrhoea without dehydration",
+      points: [
+        "**Rehydrate and maintain hydration** with **low-osmolarity ORS** (sodium 75 mmol/L, osmolarity 245 mOsm/L) after each loose stool: about **50-100 mL under 2 years, 100-200 mL from 2 years**. [WHO 2005]",
+        "**Continue breastfeeding** more often and for longer; in infants under 6 months, aim to **re-establish exclusive breastfeeding** and stop other milks. [WHO Pocket Book 2013]",
+        "**Reduce animal milk**: if the child takes other milk, replace with **curd (yoghurt)** or fermented milk, or give milk **mixed with cereal**, limiting animal milk to about **50 mL/kg/day**. [WHO Pocket Book 2013]",
+        "**Feed energy-dense foods**: thick cereal-pulse mixtures (khichdi), with **added oil**, egg, meat or fish, given as **6 small meals a day**, aiming for about **110 kcal/kg/day**. [WHO Pocket Book 2013]",
+        "**Zinc**: **20 mg once daily for 14 days** (10 mg under 6 months), dispersed in breast milk or ORS. [IMNCI India]",
+        "**Multivitamin-mineral supplement for 2 weeks**: daily **folate 50 microgram, zinc 20 mg, vitamin A 400 microgram, iron 10 mg, copper 1 mg, magnesium 80 mg** (iron is held in SAM until the child is gaining weight). [WHO Pocket Book 2013]",
+        "**Antibiotics are not routine**: treat only a specific cause - **blood in stool**: ciprofloxacin **15 mg/kg twice daily for 3 days**; amoebiasis or giardiasis: **metronidazole** for 5 days when trophozoites or cysts are seen. [WHO Pocket Book 2013]",
+        "Avoid **antimotility drugs** (loperamide), antiemetics and 'antidiarrhoeal' mixtures; they are ineffective and harmful in children. [WHO 2005]",
+        "**Follow up in 5 days**: if diarrhoea has stopped (under 3 loose stools a day), resume usual age-appropriate diet; if not, reassess fully and **refer**. [IMNCI India]",
+      ],
+    },
+    {
+      heading: "Management in IPD - severe persistent diarrhoea",
+      points: [
+        "**Admit**: persistent diarrhoea **with dehydration**, **infants under 4 months** (WHO; IMNCI refers all under 2 months), **severe acute malnutrition**, a **serious associated infection** (pneumonia, sepsis), or failure of outpatient care. [WHO 2005]",
+        "**Rehydrate** with ORS or IV **Ringer lactate** (Plan B or C) according to dehydration; in **SAM use ReSoMal** orally (5 mL/kg every 30 minutes for 2 hours, then 5-10 mL/kg/hour) and avoid IV fluids unless in shock. [WHO Wasting Guideline 2023]",
+        "**Search for and treat infections** - urinary infection, pneumonia, otitis, sepsis - with appropriate antibiotics; occult infection is a leading cause of diet failure. [WHO Pocket Book 2013]",
+        "**First diet (reduced lactose, starch-based)**: animal milk replaced or reduced, cereal-milk or curd-rice preparations, about **110 kcal/kg/day in 6 feeds**, given for **7 days**. [WHO Pocket Book 2013]",
+        "**Diet failure** = increased stool frequency causing **dehydration**, **failure to gain weight by day 7**, or new fever; then switch to the **second diet** - **lactose-free, reduced starch** (egg or chicken, cereal, oil, glucose or sugar). [WHO Pocket Book 2013]",
+        "If the second diet fails, refer to a **paediatric gastroenterology centre** for evaluation (celiac, CMPA, immunodeficiency) and consideration of **semi-elemental formula or parenteral nutrition**. [Nelson 22e]",
+        "Give **vitamin A** to children with persistent diarrhoea who have malnutrition or eye signs, as in the SAM protocol; correct **potassium and magnesium** losses. [WHO Wasting Guideline 2023]",
+        "**Monitor daily**: weight, stool frequency and consistency, hydration, intake, temperature and signs of infection; record **weight on a chart**. [WHO Pocket Book 2013]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Persistent diarrhoea with SAM**: follow the **ten steps** - ReSoMal, F-75 then F-100 or RUTF, broad-spectrum antibiotics, warmth, micronutrients - see the Severe Acute Malnutrition topic. [WHO Wasting Guideline 2023]",
+        "**HIV-infected child**: higher risk of Cryptosporidium, Isospora, Microsporidia, CMV and MAC; **cotrimoxazole prophylaxis**, early **ART** and pathogen-specific therapy. [WHO 2021]",
+        "**Infant under 6 months**: the priority is **exclusive breastfeeding** (relactation if stopped); if not possible, use **lactose-free or low-lactose formula** by cup. [WHO Pocket Book 2013]",
+        "**Cryptosporidiosis**: **nitazoxanide** (100 mg twice daily at 1-3 years, 200 mg twice daily at 4-11 years, for 3 days) shortens illness in immunocompetent children; recovery in HIV depends on immune restoration. [Harrison 22e]",
+        "**Post-antibiotic diarrhoea**: test for **C. difficile toxin**; treat with oral metronidazole or vancomycin and stop the offending antibiotic. [IDSA 2021]",
+        "**Resource-limited settings**: home-available foods (curd-rice, khichdi with oil, mashed banana, egg) are as effective as commercial lactose-free formulas. [WHO 2005]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Malnutrition and growth faltering** - each episode worsens nutritional status and stunting. [WHO 2005]",
+        "**Dehydration and electrolyte disturbance**: **hypokalaemia** (weakness, ileus, arrhythmia), hyponatraemia, **metabolic acidosis**, and hypomagnesaemia. [Nelson 22e]",
+        "**Micronutrient deficiencies**: zinc (acrodermatitis-like rash), **vitamin A (xerophthalmia)**, iron and folate anaemia. [WHO Pocket Book 2013]",
+        "**Secondary infections** - pneumonia, sepsis and urinary infection - are the commonest causes of death in hospitalised children with persistent diarrhoea. [WHO Pocket Book 2013]",
+        "**Hypoalbuminaemia**, protein-losing enteropathy and progression to **oedematous malnutrition (kwashiorkor)**. [Nelson 22e]",
+        "With early nutritional rehabilitation, **most children recover within 2 weeks**; mortality is several times higher than in acute diarrhoea and highest with **SAM, HIV and young age**. [WHO 2005]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and monitoring",
+      points: [
+        "**Refer immediately**: severe persistent diarrhoea (with dehydration), young infant with diarrhoea 14 days or more, **SAM with complications**, signs of sepsis, or blood in stool in an infant under 2 months. [IMNCI India]",
+        "**Follow up in 5 days** for persistent diarrhoea; then at **2 weeks** to check weight and completion of supplements. [IMNCI India]",
+        "At each visit record **weight, stool frequency, feeding and hydration**; weight gain is the best sign of success. [WHO Pocket Book 2013]",
+        "After recovery, give an **extra meal a day for 2 weeks** (catch-up feeding) and continue **monthly growth monitoring**. [WHO 2005]",
+        "Refer for specialist work-up if diarrhoea **persists beyond 4 weeks**, recurs repeatedly, or growth falters despite adequate diet. [Nelson 22e]",
+        "Notify **outbreaks** of bloody or watery diarrhoea to the **IDSP** through the IHIP portal. [IDSP 2023]",
+      ],
+    },
+    {
+      heading: "Prevention and national programme link",
+      points: [
+        "**Exclusive breastfeeding for 6 months** and correct, hygienic **complementary feeding** are the strongest preventive measures. [WHO 2023]",
+        "**Correct management of acute diarrhoea** - ORS, zinc, continued feeding, **no unnecessary antibiotics** - prevents progression to persistent diarrhoea. [WHO 2005]",
+        "**Rotavirus vaccine** under UIP (**Rotavac or Rotasiil** at 6, 10 and 14 weeks) and **measles-rubella vaccine** reduce severe diarrhoea - see the Immunisation topic. [MoHFW UIP 2024]",
+        "**Vitamin A prophylaxis** (from 9 months, every 6 months to 5 years) and treatment of **SAM** reduce severity and duration. [MoHFW 2024]",
+        "**WASH**: safe water (**Jal Jeevan Mission**), sanitation (**Swachh Bharat Mission**), and **handwashing with soap** at critical times. [MoHFW 2024]",
+        "The **Stop Diarrhoea Campaign** (launched 2024, replacing the Intensified Diarrhoea Control Fortnight) pre-positions **ORS and zinc co-packs** with ASHAs and promotes WASH during the monsoon months. [MoHFW 2024]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates",
+      points: [
+        "**WHO Guideline on the prevention and management of wasting and nutritional oedema (2023)** updates care of malnourished children with diarrhoea, including ReSoMal use and outpatient management of uncomplicated SAM. [WHO 2023]",
+        "The **Zinc Therapeutic Dose Trial (NEJM 2023)** found **5 mg and 10 mg** zinc **non-inferior to 20 mg** for diarrhoea duration with **less vomiting**; WHO and IMNCI still recommend **20 mg (10 mg under 6 months)**. [NEJM 2023]",
+        "**ESPGHAN 2023 position paper on probiotics** gives weak support to **L. rhamnosus GG, S. boulardii and L. reuteri** in acute gastroenteritis, while **AGA 2020** advises against routine probiotics - evidence in persistent diarrhoea remains weak. [ESPGHAN 2023]",
+        "MoHFW launched the **Stop Diarrhoea Campaign** in **2024** with the goal of **zero child deaths from diarrhoea**, with ORS-zinc co-packs and community distribution. [MoHFW 2024]",
+        "**ESPGHAN 2020 celiac guideline** allows a **no-biopsy diagnosis** when anti-tTG IgA is **10 or more times the upper limit** with positive EMA in a second sample. [ESPGHAN 2020]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Define precisely: **acute onset, 14 days or more** - not 'chronic diarrhoea'. Examiners mark this distinction.",
+        "Classic question: **IMNCI classification and treatment** of persistent and severe persistent diarrhoea (the zinc and multivitamin dose, 5-day follow-up). [IMNCI India]",
+        "Explain the **vicious cycle**: infection, mucosal damage, lactase loss and malnutrition feeding each other.",
+        "**Common mistake**: stopping feeds or giving routine antibiotics and antimotility drugs; the cure is **feeding**. [WHO 2005]",
+        "Know the **diet ladder**: reduced-lactose first diet, lactose-free reduced-starch second diet, and the definition of **diet failure**. [WHO Pocket Book 2013]",
+        "Viva: **stool pH under 5.5 and reducing substances over 0.5%** mean carbohydrate malabsorption. [Nelson 22e]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Drugs and supplements in persistent diarrhoea",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Low-osmolarity ORS", "Oral, 50-100 mL (under 2 years) or 100-200 mL (2 years and over) after each loose stool; Plan B 75 mL/kg over 4 h", "Until diarrhoea stops", "Vomiting - give slowly by spoon; use ReSoMal in SAM"],
+        ["Zinc sulphate dispersible", "20 mg orally once daily (10 mg under 6 months)", "14 days", "Vomiting, metallic taste"],
+        ["Multivitamin-mineral supplement (WHO)", "Daily folate 50 mcg, zinc 20 mg, vitamin A 400 mcg, iron 10 mg, copper 1 mg, magnesium 80 mg", "2 weeks", "Withhold iron in SAM until gaining weight"],
+        ["Ciprofloxacin", "15 mg/kg orally twice daily", "3 days (dysentery/Shigella)", "GI upset; resistance rising - use culture"],
+        ["Metronidazole", "Amoebiasis 7.5-10 mg/kg orally 8-hourly; giardiasis 5 mg/kg 8-hourly", "5 days (7-10 days for invasive amoebiasis)", "Metallic taste, nausea; disulfiram-like reaction"],
+        ["Nitazoxanide", "100 mg twice daily (1-3 years), 200 mg twice daily (4-11 years) orally", "3 days (Cryptosporidium, Giardia)", "Abdominal pain, headache; yellow urine"],
+        ["Vitamin A", "Under 6 months 50,000 IU; 6-12 months 1 lakh IU; over 12 months 2 lakh IU orally", "Single dose (repeat days 2 and 14 if eye signs)", "Bulging fontanelle, vomiting with excess"],
+        ["ReSoMal (SAM)", "5 mL/kg orally every 30 min for 2 h, then 5-10 mL/kg/h", "Up to 10 h until rehydrated", "Overhydration and heart failure - monitor pulse, respiration"],
+      ],
+    },
+    {
+      heading: "IMNCI classification of diarrhoea by duration",
+      columns: ["Signs", "Classification", "Treatment"],
+      rows: [
+        ["Diarrhoea 14 days or more with some or severe dehydration (2 months-5 years)", "Severe persistent diarrhoea", "Treat dehydration before referral unless another severe classification; refer to hospital"],
+        ["Diarrhoea 14 days or more, no dehydration (2 months-5 years)", "Persistent diarrhoea", "Feeding advice, multivitamin-mineral with zinc for 14 days, follow up in 5 days"],
+        ["Diarrhoea 14 days or more in a young infant (under 2 months)", "Severe persistent diarrhoea", "Rehydrate if dehydrated, refer"],
+        ["Blood in stool", "Dysentery", "Ciprofloxacin 3 days, follow up in 2 days"],
+        ["Acute diarrhoea under 14 days", "Classify by dehydration", "Plan A, B or C - see Acute Diarrhoea topic"],
+      ],
+    },
+    {
+      heading: "Differential diagnosis of prolonged and chronic diarrhoea",
+      columns: ["Condition", "Clue in history", "Discriminating test"],
+      rows: [
+        ["Post-enteritis persistent diarrhoea", "Acute onset, malnourished child under 2", "Clinical; improves with diet and zinc"],
+        ["Secondary lactose intolerance", "Watery frothy stools after milk, excoriation", "Stool pH under 5.5, reducing substances over 0.5%"],
+        ["Giardiasis", "Foul greasy stools, bloating", "Stool cysts/trophozoites or antigen"],
+        ["Cryptosporidiosis", "HIV or malnourished, watery stools", "Modified ZN stain of stool"],
+        ["Cow's milk protein allergy", "Infant, eczema, blood-streaked stools", "Improvement on elimination, relapse on challenge"],
+        ["Celiac disease", "After gluten, distension, anaemia, stunting", "Anti-tTG IgA with total IgA; duodenal biopsy"],
+        ["Cystic fibrosis", "Bulky stools, recurrent chest infections", "Sweat chloride 60 mmol/L or more"],
+        ["Toddler's diarrhoea", "Thriving 1-3 year old, undigested food, no night stools", "Normal growth; no tests needed"],
+      ],
+    },
+    {
+      heading: "Investigations and their interpretation",
+      columns: ["Test", "When", "Interpretation"],
+      rows: [
+        ["Stool microscopy", "Admitted child, blood, treatment failure", "Pus/RBC = invasive; cysts/trophozoites = parasite; fat globules = malabsorption"],
+        ["Stool pH and reducing substances", "Suspected sugar intolerance", "pH under 5.5, reducing substances over 0.5% = carbohydrate malabsorption"],
+        ["Modified ZN stain", "HIV, SAM, prolonged watery stools", "Acid-fast oocysts = Cryptosporidium"],
+        ["Stool culture", "Blood in stool, outbreak, failure", "Shigella, Salmonella, Campylobacter with sensitivity"],
+        ["Serum electrolytes", "Dehydration, SAM, IPD", "Hypokalaemia, hyponatraemia, acidosis guide correction"],
+        ["HIV test", "Persistent diarrhoea with malnutrition or recurrence", "Positive: ART, cotrimoxazole, opportunistic pathogens"],
+        ["Anti-tTG IgA, sweat chloride, calprotectin", "Chronic diarrhoea beyond 4 weeks", "Celiac, CF, IBD respectively"],
+      ],
+    },
+    {
+      heading: "Dietary management ladder (WHO)",
+      columns: ["Stage", "Diet", "Target", "Move on when"],
+      rows: [
+        ["Home (no dehydration)", "Breastfeed more; replace milk with curd or milk-cereal; animal milk under 50 mL/kg/day; energy-dense foods with oil", "6 meals/day", "Diarrhoea stops in 5 days: usual diet + extra meal"],
+        ["First hospital diet", "Reduced-lactose, starch-based (cereal-milk, curd-rice)", "About 110 kcal/kg/day for 7 days", "Diet failure (dehydration, no weight gain by day 7, fever)"],
+        ["Second hospital diet", "Lactose-free, reduced starch (egg/chicken, cereal, oil, glucose)", "About 110 kcal/kg/day", "Failure: refer for specialist care"],
+        ["Specialist", "Semi-elemental or amino-acid formula; parenteral nutrition", "Individualised", "Underlying cause identified"],
+      ],
+    },
+  ],
+  redFlags: [
+    "**Some or severe dehydration** with diarrhoea of 14 days or more (severe persistent diarrhoea)",
+    "**Young infant under 2 months** with diarrhoea for 14 days or more",
+    "**Severe acute malnutrition** or bilateral pitting oedema",
+    "Signs of **sepsis or pneumonia** - fast breathing, chest indrawing, lethargy, high fever",
+    "**Diet failure** - worsening stools or no weight gain after 7 days of dietary management",
+    "**Blood in stool** in an infant, or abdominal distension with absent bowel sounds (hypokalaemic ileus)",
+    "Diarrhoea **beyond 4 weeks** with growth faltering - needs specialist evaluation",
+  ],
+  pearls: [
+    "Persistent diarrhoea = **acute onset, 14 days or more**; chronic diarrhoea = insidious, non-infective.",
+    "The cure is **feeding**, not antibiotics: reduced lactose, energy-dense, **6 meals a day**.",
+    "IMNCI: with dehydration = **severe persistent diarrhoea - refer**; without = **zinc + multivitamin 14 days, follow up day 5**.",
+    "**Curd is better tolerated than milk** - bacteria pre-digest lactose.",
+    "Stool **pH under 5.5, reducing substances over 0.5%** = lactose intolerance.",
+    "Occult **UTI and pneumonia** are common reasons for diet failure - look for them.",
+    "In SAM use **ReSoMal**, not standard ORS, and avoid IV fluids unless shocked.",
+    "WHO supplement mnemonic **'Fine Zinc Vitamins In Copper Mugs'** - folate, zinc, vitamin A, iron, copper, magnesium.",
+  ],
+  mcqs: [
+    {
+      id: "pediatrics-persistent-diarrhoea-q1",
+      stem: "According to WHO, persistent diarrhoea is best defined as diarrhoea that:",
+      options: [
+        "Starts insidiously and lasts more than 4 weeks",
+        "Begins acutely and lasts 14 days or more",
+        "Lasts more than 7 days with blood in the stool",
+        "Recurs more than 3 times in 6 months",
+      ],
+      answer: 1,
+      explanation:
+        "WHO defines persistent diarrhoea as an episode that begins acutely and lasts 14 days or more. Insidious onset beyond 4 weeks describes chronic diarrhoea, usually non-infective; blood in stool defines dysentery regardless of duration; recurrent episodes are a risk factor, not the definition.",
+      difficulty: "easy",
+    },
+    {
+      id: "pediatrics-persistent-diarrhoea-q2",
+      stem: "An 18-month-old has had loose stools for 16 days. He is alert, drinks normally, eyes are not sunken and skin pinch goes back immediately. There is no blood. As per IMNCI, the correct management is:",
+      options: [
+        "Refer urgently after the first dose of an antibiotic",
+        "Plan B ORS for 4 hours and then refer",
+        "Feeding advice, multivitamin-mineral supplement with zinc for 14 days and follow-up in 5 days",
+        "Ciprofloxacin for 3 days and follow-up in 2 days",
+      ],
+      answer: 2,
+      explanation:
+        "Diarrhoea for 14 days or more without dehydration is classified as persistent diarrhoea and is treated at home with feeding advice, a multivitamin-mineral supplement containing zinc for 14 days and review in 5 days. Referral with rehydration is for severe persistent diarrhoea (with dehydration), and ciprofloxacin is only for dysentery.",
+      difficulty: "easy",
+    },
+    {
+      id: "pediatrics-persistent-diarrhoea-q3",
+      stem: "In a 10-month-old with persistent watery diarrhoea and perianal excoriation, stool pH is 5.0 with reducing substances of 1%. The most likely mechanism is:",
+      options: [
+        "Loss of brush-border lactase from villous injury",
+        "Enterotoxin-mediated chloride secretion",
+        "Colonic mucosal invasion",
+        "Bile acid malabsorption from ileal resection",
+      ],
+      answer: 0,
+      explanation:
+        "Acidic stools with reducing substances over 0.5% indicate carbohydrate malabsorption; after enteritis the villus-tip lactase is lost first, so lactose is fermented in the colon (secondary lactose intolerance). Toxin-mediated secretion gives neutral stools without reducing sugars, invasion gives blood and pus cells, and ileal resection is not the setting here.",
+      difficulty: "moderate",
+    },
+    {
+      id: "pediatrics-persistent-diarrhoea-q4",
+      stem: "A child admitted with severe persistent diarrhoea on the WHO first (reduced-lactose) diet has not gained weight by day 7 and stools have increased. The next step is:",
+      options: [
+        "Stop all feeds and start IV fluids for 48 hours",
+        "Start loperamide to reduce stool output",
+        "Return to full-strength animal milk",
+        "Switch to the second, lactose-free reduced-starch diet and look for infection",
+      ],
+      answer: 3,
+      explanation:
+        "Failure to gain weight by day 7 or increasing stools defines diet failure; WHO advises moving to the lactose-free, reduced-starch second diet and actively searching for occult infection such as UTI or pneumonia. Starving the child worsens the malnutrition cycle, loperamide is contraindicated in young children, and more animal milk worsens lactose malabsorption.",
+      difficulty: "moderate",
+    },
+    {
+      id: "pediatrics-persistent-diarrhoea-q5",
+      stem: "Which of the following is NOT a component of the WHO daily multivitamin-mineral supplement recommended for 2 weeks in persistent diarrhoea?",
+      options: [
+        "Zinc 20 mg",
+        "Vitamin A 400 microgram",
+        "Vitamin D 1000 IU",
+        "Copper 1 mg",
+      ],
+      answer: 2,
+      explanation:
+        "The WHO Pocket Book supplement contains folate 50 microgram, zinc 20 mg, vitamin A 400 microgram, iron 10 mg, copper 1 mg and magnesium 80 mg daily for 2 weeks - nutrients lost or deficient in mucosal injury. Vitamin D is not part of this regimen; zinc, vitamin A and copper are all included.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "pediatrics-persistent-diarrhoea-t1",
+      paper: "III",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "core",
+      question:
+        "Define persistent diarrhoea. Discuss its aetiology, pathogenesis, IMNCI classification and management in a child under five years.",
+      openingLines: [
+        "Persistent diarrhoea is an episode of diarrhoea that begins acutely and lasts 14 days or more; it is distinct from chronic diarrhoea, which is insidious and usually non-infective.",
+        "It complicates 3-20% of acute episodes, carries a high share of diarrhoeal deaths, and its treatment rests on continued feeding, zinc and micronutrients, not antibiotics.",
+      ],
+      answer: [
+        {
+          heading: "Aetiology and risk factors",
+          points: [
+            "Pathogens: EAEC, EPEC, Shigella, Cryptosporidium, Giardia, E. histolytica.",
+            "Host: malnutrition, age under 1, LBW, zinc and vitamin A deficiency, HIV, recent measles.",
+            "Feeding: not breastfed, bottle and animal milk, food withheld; unnecessary antibiotics.",
+          ],
+        },
+        {
+          heading: "Pathogenesis",
+          points: [
+            "Villous injury, lactase loss, osmotic diarrhoea; malnutrition slows repair; SIBO deconjugates bile salts - the diarrhoea-malnutrition vicious cycle.",
+          ],
+        },
+        {
+          heading: "Assessment",
+          points: [
+            "History of duration, feeds, drugs, blood; dehydration signs; weight, WHZ, MUAC, oedema; associated infections; HIV clues.",
+          ],
+        },
+        {
+          heading: "IMNCI classification",
+          points: [
+            "14 days or more with dehydration: severe persistent diarrhoea - rehydrate and refer.",
+            "14 days or more without dehydration: persistent diarrhoea - home management, follow-up in 5 days.",
+            "Young infant: always refer.",
+          ],
+        },
+        {
+          heading: "Home management",
+          points: [
+            "ORS after each stool; continue breastfeeding; replace milk with curd or milk-cereal, animal milk under 50 mL/kg/day; 6 energy-dense meals.",
+            "Zinc 20 mg/day 14 days; WHO multivitamin-mineral for 2 weeks; antibiotics only for specific causes.",
+          ],
+        },
+        {
+          heading: "Hospital management",
+          points: [
+            "Rehydration (ReSoMal in SAM); treat infections; first diet reduced-lactose 110 kcal/kg/day; diet failure at day 7 - second lactose-free diet; refer if failure.",
+          ],
+        },
+        {
+          heading: "Prevention",
+          points: [
+            "Exclusive breastfeeding, correct acute diarrhoea care, rotavirus and MR vaccines, vitamin A, WASH, Stop Diarrhoea Campaign 2024.",
+          ],
+        },
+      ],
+      mustDraw: [
+        "Vicious cycle of diarrhoea and malnutrition",
+        "IMNCI classification table for persistent diarrhoea",
+      ],
+      markSplit: [
+        { part: "Definition and aetiology", marks: 2 },
+        { part: "Pathogenesis with cycle diagram", marks: 2 },
+        { part: "IMNCI classification", marks: 2 },
+        { part: "Management and prevention", marks: 4 },
+      ],
+      keywords: ["14 days", "severe persistent diarrhoea", "zinc", "reduced-lactose diet", "vicious cycle", "IMNCI"],
+    },
+    {
+      id: "pediatrics-persistent-diarrhoea-t2",
+      paper: "III",
+      kind: "chart-flow",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Draw a flow chart for the dietary management of severe persistent diarrhoea in hospital.",
+      openingLines: [
+        "Severe persistent diarrhoea is diarrhoea of 14 days or more with dehydration and needs hospital care.",
+        "After rehydration and treatment of infection, WHO recommends a stepwise diet - reduced-lactose first, lactose-free second.",
+      ],
+      answer: [
+        {
+          heading: "Step 1",
+          points: ["Rehydrate (ORS or IV; ReSoMal in SAM) and treat associated infection."],
+        },
+        {
+          heading: "Step 2 - first diet",
+          points: ["Reduced-lactose, starch-based diet, 110 kcal/kg/day in 6 meals, with zinc and multivitamin-mineral, for 7 days."],
+        },
+        {
+          heading: "Step 3 - assess on day 7",
+          points: [
+            "Success: weight gain, fewer stools - continue, then age-appropriate diet with an extra meal.",
+            "Failure: more stools with dehydration, no weight gain, fever.",
+          ],
+        },
+        {
+          heading: "Step 4 - second diet",
+          points: ["Lactose-free, reduced-starch diet (egg/chicken, cereal, oil, glucose); if it fails, refer for specialist and elemental or parenteral nutrition."],
+        },
+      ],
+      mustDraw: ["Flow chart: rehydrate, first diet, day-7 assessment, second diet, referral"],
+      markSplit: [
+        { part: "Rehydration and infection step", marks: 1 },
+        { part: "First and second diets", marks: 3 },
+        { part: "Definition of success and failure", marks: 1 },
+      ],
+      keywords: ["first diet", "second diet", "diet failure", "110 kcal/kg/day"],
+    },
+  ],
+  references: [
+    "WHO. The Treatment of Diarrhoea: a manual for physicians and other senior health workers, 4th revision, 2005",
+    "WHO Pocket Book of Hospital Care for Children, 2nd edition, 2013",
+    "MoHFW. Integrated Management of Neonatal and Childhood Illness (IMNCI) Chart Booklet, India",
+    "WHO Guideline on the prevention and management of wasting and nutritional oedema in infants and children under 5 years, 2023",
+    "Nelson Textbook of Pediatrics, 22nd edition, 2024",
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+    "National Family Health Survey (NFHS-5) 2019-21, MoHFW 2021",
+    "MoHFW Stop Diarrhoea Campaign Operational Guidelines, 2024",
+  ],
+});
+
 export default topics;

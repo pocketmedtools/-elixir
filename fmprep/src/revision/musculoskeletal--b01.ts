@@ -219,6 +219,225 @@ const revision: RevisionSet = {
       ],
     },
   },
+
+  "musculoskeletal-hip-fracture-elderly": {
+    checked: "2026-10",
+    updated: [
+      "NICE CG124 (updated 2023): surgery day of or after admission, nerve block, cemented arthroplasty, THA for fit independent patients",
+      "AAOS 2021: regional blocks, surgery within 24-48 hours, cephalomedullary nail for unstable patterns, tranexamic acid",
+      "Australian Hip Fracture Clinical Care Standard 2023: ED nerve block, surgery within 48 hours, secondary prevention before discharge",
+      "ACP 2023 and NOGG 2022: bisphosphonate first-line; recent hip fracture is very high risk",
+      "World Falls Guidelines 2022 and USPSTF 2024: exercise-based fall prevention",
+      "REGAIN 2021 / RAGA 2022: spinal and general anaesthesia equivalent",
+    ],
+    master: {
+      heading: "Master revision table - Hip fracture in the elderly",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Fracture of the proximal femur from the **head to 5 cm below the lesser trochanter**; **intracapsular** vs **extracapsular**."],
+        ["Epidemiology", "1.6 million (2000) to **4.5-6.3 million by 2050**, over half in Asia; Indians fracture about a decade younger; **1-year mortality 20-30%**."],
+        ["Risk factors", "Osteoporosis, prior fragility fracture, steroids, low BMI, vitamin D deficiency; falls - sarcopenia, dementia, sedatives, postural hypotension, wet bathrooms."],
+        ["Blood supply", "**Medial femoral circumflex** via retinacular vessels; displaced neck fracture tears them - **AVN and non-union**; trochanteric bone unites."],
+        ["Classification", "**Garden I-IV** (I-II undisplaced, III-IV displaced); Pauwels (young); **AO/OTA 31A1-A3** trochanteric; subtrochanteric within 5 cm."],
+        ["Clinical", "Fall, cannot bear weight, **shortened externally rotated leg** (45 degrees neck, 90 degrees trochanteric); pain may be in knee; impacted may walk; ask cause of fall, long lie."],
+        ["Investigations", "**AP pelvis + lateral hip**, broken Shenton's line; **MRI if X-ray normal** (CT if MRI not in 24 h); CBC, U&E, glucose, cross-match, ECG, CK if long lie."],
+        ["First aid", "Do not straighten or walk; **splint leg to leg**, log-roll, keep warm, paracetamol + titrated opioid, no NSAIDs, same-day transfer."],
+        ["Analgesia", "Paracetamol 1 g 6-hourly + **fascia iliaca / femoral nerve block** on arrival; opioids sparingly."],
+        ["Surgery", "**Day of or after admission**; undisplaced neck - screws; displaced neck - **cemented hemiarthroplasty** (THA if fit, independent, cognitively intact); A1/A2 **sliding hip screw**; A3/subtrochanteric **nail**."],
+        ["Perioperative", "Correct reversible problems only; warfarin - vitamin K; **enoxaparin 40 mg SC daily 28-35 days**; tranexamic acid; Hb threshold 8 g/dL."],
+        ["Rehabilitation", "**Mobilise day after surgery**, full weight-bearing; orthogeriatric review within 72 h; **4AT delirium**; nutrition; physio and OT; home assessment."],
+        ["Avoid bone-setter / bed rest", "Pneumonia, DVT/PE, pressure sores, UTI, delirium, **non-union, AVN, varus malunion**, skin necrosis - high mortality; non-op only if moribund or declines."],
+        ["Secondary prevention", "FLS; vitamin D repletion; **zoledronate 5 mg IV yearly** from 2 weeks post-op (HORIZON-RFT: fractures down 35%, deaths 28%); falls programme; hip protectors in care homes."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Elderly fall with hip pain: diagnostic pathway",
+        steps: [
+          { label: "Fall, groin pain, cannot bear weight", detail: "Ask cause of fall, long lie, baseline mobility, drugs" },
+          { label: "Shortened, externally rotated leg?", tone: "decision" },
+          { label: "AP pelvis and lateral hip X-ray", detail: "Shenton's line, cortical break, Garden or AO type" },
+          { label: "X-ray normal but cannot bear weight", detail: "MRI; CT if MRI not within 24 hours", tone: "warn" },
+          { label: "Intracapsular or extracapsular?", tone: "decision" },
+          { label: "Pre-op work-up", detail: "CBC, U&E, glucose, cross-match, ECG, CK if long lie" },
+          { label: "Surgery day of or day after admission", tone: "good" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Hip fracture care from home to secondary prevention",
+        steps: [
+          { label: "First aid at home", detail: "Leg-to-leg splint, log-roll, keep warm, paracetamol, no walking" },
+          { label: "Emergency department", detail: "Fascia iliaca block, fluids, pressure care, X-ray" },
+          { label: "Surgery within 36-48 hours", detail: "Screws, hemiarthroplasty/THA, sliding hip screw or nail", tone: "decision" },
+          { label: "Day 1 mobilisation", detail: "Full weight-bearing; enoxaparin 40 mg daily for 28-35 days", tone: "good" },
+          { label: "Orthogeriatric care", detail: "4AT delirium screen, nutrition, bowels, medicines review" },
+          { label: "Bone and falls before discharge", detail: "Vitamin D, zoledronate 5 mg IV yearly, exercise, home hazards", tone: "good" },
+          { label: "Avoid bed rest and bone-setters", detail: "Pneumonia, clots, pressure sores, non-union", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Choosing the operation",
+        root: "Hip fracture in an older adult",
+        arms: [
+          { label: "Intracapsular undisplaced (Garden I-II)", tone: "good", steps: ["Cannulated screws or sliding hip screw", "Hemiarthroplasty in the very frail may be considered"] },
+          { label: "Intracapsular displaced (Garden III-IV)", tone: "decision", steps: ["Cemented hemiarthroplasty", "THA if walks outdoors with stick or less, cognitively intact, fit"] },
+          { label: "Trochanteric A1/A2", tone: "neutral", steps: ["Sliding (dynamic) hip screw", "Tip-apex distance under 25 mm"] },
+          { label: "Reverse oblique A3 or subtrochanteric", tone: "warn", steps: ["Intramedullary (proximal femoral) nail"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Hip fracture**: proximal femur from the head to 5 cm below the lesser trochanter.",
+            "Split into **intracapsular** (neck) and **extracapsular** (trochanteric, subtrochanteric).",
+            "Over 90% follow a **fall from standing height**.",
+            "**One-year mortality** is 20-30%; half never regain previous mobility.",
+            "Indian patients are about **a decade younger** than Western patients.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "The head is supplied by the **medial femoral circumflex artery** through retinacular vessels.",
+            "Displaced neck fractures tear these vessels, causing **AVN and non-union**.",
+            "Synovial fluid and no periosteum slow healing of the **neck**.",
+            "Trochanteric fractures are in **cancellous bone** and unite well but bleed more.",
+            "**Bed rest** causes pneumonia, clots, pressure sores and delirium within days.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Garden I-II** undisplaced; **Garden III-IV** displaced.",
+            "**Pauwels** angle (I under 30, II 30-50, III over 50 degrees) is used in young patients.",
+            "**AO/OTA 31A**: A1 stable, A2 and A3 unstable trochanteric fractures.",
+            "**Subtrochanteric**: within 5 cm below the lesser trochanter.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Fall, groin pain, **cannot bear weight** or lift the heel.",
+            "**Shortened, externally rotated** leg; rotation about 45 degrees neck, up to 90 trochanteric.",
+            "Pain may be felt in the **knee**; impacted fractures may still walk.",
+            "Ask the **cause of the fall** and how long the patient lay on the floor.",
+            "Screen for **delirium** with 4AT and record baseline mobility.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**AP pelvis and lateral hip** X-ray; look at Shenton's line.",
+            "**MRI** if X-ray is normal but suspicion remains; CT if MRI is delayed.",
+            "CBC, U&E, glucose, **cross-match**, ECG; CK after a long lie.",
+            "Do not delay surgery for **echocardiography** unless it changes management.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**First aid**: do not straighten; splint leg to leg; log-roll; keep warm.",
+            "Paracetamol and **fascia iliaca block** on arrival; avoid NSAIDs.",
+            "**Surgery on the day of or day after admission**.",
+            "Undisplaced neck: **screws**; displaced neck: **cemented hemiarthroplasty**.",
+            "**THA** if walks outdoors with a stick or less, cognitively intact and fit.",
+            "A1/A2: **sliding hip screw**; A3 and subtrochanteric: **intramedullary nail**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Correct only **reversible problems**; reverse warfarin with vitamin K.",
+            "**Enoxaparin 40 mg SC daily** for 28-35 days after surgery.",
+            "Tranexamic acid at induction; transfuse if **Hb under 8 g/dL** or symptoms.",
+            "**Mobilise the day after surgery** with full weight-bearing.",
+            "**Orthogeriatric review** within 72 hours; nutrition and delirium prevention.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Medical**: delirium, pneumonia, VTE, pressure ulcers, AKI, UTI.",
+            "**Surgical**: AVN, non-union, screw cut-out (tip-apex over 25 mm), dislocation.",
+            "**Bone cement implantation syndrome**: hypoxia and hypotension at cementing.",
+            "**Bone-setter or bed rest**: non-union, varus malunion, skin necrosis, high mortality.",
+            "Normal X-ray but **cannot bear weight**: never send home without MRI.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Every patient enters a **fracture liaison service**.",
+            "Replete **vitamin D**, then **zoledronate 5 mg IV yearly** from 2 weeks after surgery.",
+            "Alendronate 70 mg weekly or **denosumab** 60 mg 6-monthly are alternatives.",
+            "**Strength and balance** exercise, medication review, vision and home hazards.",
+            "Review at **4 and 12 months** for adherence, mobility and falls.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**NICE CG124 (2023)**: surgery day of or after admission; mobilise next day.",
+            "**AAOS 2021**: nerve blocks, surgery within 24-48 hours, cemented stems, tranexamic acid.",
+            "**REGAIN 2021**: spinal and general anaesthesia give similar outcomes.",
+            "**ACP 2023**: bisphosphonates first-line for osteoporosis.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in hip fracture care",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Paracetamol", "1 g orally or IV 6-hourly", "Admission and after", "Liver toxicity; 15 mg/kg if under 50 kg"],
+            ["Fascia iliaca block", "Bupivacaine or levobupivacaine 0.25%, about 30-40 mL", "On arrival", "Local anaesthetic toxicity"],
+            ["Morphine", "1-2 mg IV boluses, titrated", "Short term", "Delirium, constipation, respiratory depression"],
+            ["Enoxaparin", "40 mg SC once daily (20 mg if CrCl under 30)", "28-35 days", "Bleeding; time with spinal"],
+            ["Zoledronic acid", "5 mg IV over 15 min or more", "Yearly, 3 years", "Hypocalcaemia; avoid if eGFR under 35"],
+            ["Denosumab", "60 mg SC 6-monthly", "Long-term", "Rebound fractures if stopped"],
+            ["Cholecalciferol", "60,000 IU weekly x 8, then 800-2000 IU daily", "Long-term", "Hypercalcaemia if excessive"],
+          ],
+        },
+        {
+          heading: "Intracapsular vs extracapsular",
+          columns: ["Feature", "Intracapsular", "Extracapsular"],
+          rows: [
+            ["External rotation", "About 45 degrees", "Up to 90 degrees"],
+            ["Bruising and blood loss", "Little", "Marked"],
+            ["AVN and non-union", "Common if displaced", "Rare"],
+            ["Classification", "Garden I-IV", "AO/OTA 31A1-A3"],
+            ["Operation", "Screws or arthroplasty", "Sliding hip screw or nail"],
+          ],
+        },
+        {
+          heading: "Differential diagnosis after a fall",
+          columns: ["Condition", "Leg position", "Key test"],
+          rows: [
+            ["Displaced hip fracture", "Shortened, externally rotated", "X-ray"],
+            ["Occult hip fracture", "Near normal", "MRI"],
+            ["Pubic ramus fracture", "Normal, can move leg", "AP pelvis X-ray"],
+            ["Posterior hip dislocation", "Flexed, adducted, internally rotated", "X-ray, urgent reduction"],
+            ["Pathological fracture", "Shortened, rotated", "Lytic lesion, myeloma screen"],
+          ],
+        },
+      ],
+      remember: [
+        "Garden I-II fix; III-IV replace.",
+        "A1/A2 sliding hip screw; A3 and subtrochanteric nail.",
+        "Neck 45 degrees, trochanteric 90 degrees external rotation.",
+        "Block on arrival, knife within 36 hours, walk next day.",
+        "Normal X-ray, cannot stand: MRI.",
+        "Zoledronate after hip fracture saves fractures and lives (HORIZON-RFT).",
+        "Bed rest and bone-setters: pneumonia, clots, sores, non-union.",
+      ],
+    },
+  },
 };
 
 export default revision;

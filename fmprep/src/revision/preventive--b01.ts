@@ -219,6 +219,206 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "preventive-biomedical-waste": {
+    checked: "2026-10",
+    updated: [
+      "BMW Rules 2016 with 2018 and 2019 amendments still operative in 2026",
+      "BMW Amendment Rules 2018: bar-coding, chlorinated plastic phase-out by 27 March 2019, one-time authorisation for non-bedded HCF",
+      "Jan Vishwas Act 2023 and EP (Adjudication of Penalties) Rules 2024: monetary penalties replace imprisonment",
+      "WHO health-care waste fact sheet 2024: 85% non-hazardous; promote non-burn technology",
+      "NACO 2021 PEP: TDF + 3TC + DTG for 28 days",
+    ],
+    master: {
+      heading: "Biomedical waste management on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Waste from diagnosis, treatment or immunisation of humans or animals, research, health camps"],
+        ["Law", "BMW Management Rules 2016 (MoEFCC, EP Act 1986), amended 2018 and 2019; SPCB is prescribed authority"],
+        ["Hazard", "85% non-hazardous, 15% hazardous; needlestick HBV 6-30%, HCV 1.8%, HIV 0.3%"],
+        ["Yellow", "Anatomical, soiled, expired drugs, chemical, linen, pre-treated lab waste: incinerate"],
+        ["Red", "Tubing, catheters, urine bags, syringes without needles, gloves: autoclave, shred, recycle"],
+        ["White", "Sharps in translucent puncture-proof box: autoclave, shred or encapsulate"],
+        ["Blue", "Glass vials, ampoules, metal implants: disinfect, recycle"],
+        ["Key numbers", "48 h storage, 75 km CBWTF, Form IV by 30 June, records 5 years, committee at 30 beds"],
+        ["Incinerator", "Primary 800 ± 50 °C, secondary 1050 ± 50 °C, 2 s residence"],
+        ["Autoclave", "121 °C, 15 psi, 60 min (gravity) or 45 min (vacuum)"],
+        ["2018 amendment", "Bar codes; chlorinated bags and gloves phased out by 27 March 2019"],
+        ["Needlestick", "Wash; PEP TDF + 3TC + DTG 28 days within 2-72 h; HBIG if non-immune"],
+        ["Clinic duties", "Authorisation, CBWTF contract, bins, training, hepatitis B vaccination, register, annual report"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Waste journey in a family clinic",
+        steps: [
+          { label: "Generation at point of care", detail: "Injection, dressing, lab corner" },
+          { label: "Segregate at source into 4 colours", detail: "Yellow, red, white, blue; general waste separate", tone: "decision" },
+          { label: "Label, bar code, fill to three-quarters", detail: "Biohazard or cytotoxic symbol" },
+          { label: "Store in secure area", detail: "Not beyond 48 hours", tone: "warn" },
+          { label: "Hand over to CBWTF vehicle", detail: "Manifest signed; register updated" },
+          { label: "Treatment and disposal at CBWTF", detail: "Incinerate, autoclave and shred, recycle, landfill ash", tone: "good" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Needlestick injury",
+        steps: [
+          { label: "Wash with soap and running water", detail: "Do not squeeze, scrub or apply bleach", tone: "warn" },
+          { label: "Report and assess exposure and source", detail: "Source HIV, HBsAg, anti-HCV with consent", tone: "decision" },
+          { label: "HIV PEP if indicated", detail: "TDF + 3TC + DTG, within 2 h, max 72 h, 28 days" },
+          { label: "HBV protection", detail: "Non-immune: HBIG 0.06 mL/kg plus vaccine" },
+          { label: "Follow-up tests", detail: "HIV, HBV, HCV at 6 weeks and 3 months" },
+          { label: "Record in accident register", detail: "Form I for major accidents; fix the cause", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Which bin? The four colours",
+        root: "Biomedical waste at point of generation",
+        arms: [
+          { label: "Yellow", tone: "warn", steps: ["Anatomical and soiled waste", "Expired and cytotoxic drugs", "Incinerate or plasma pyrolysis"] },
+          { label: "Red", tone: "neutral", steps: ["Tubing, catheters, gloves", "Syringes without needles", "Autoclave, shred, recycle"] },
+          { label: "White", tone: "decision", steps: ["Needles, blades, fixed-needle syringes", "Puncture-proof translucent box", "Autoclave, shred or encapsulate"] },
+          { label: "Blue", tone: "good", steps: ["Glass vials and ampoules", "Metal implants", "Disinfect and recycle"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Biomedical waste**: from diagnosis, treatment, immunisation, research or health camps.",
+            "**BMW Rules 2016** by MoEFCC under EP Act 1986; amended **2018** and 2019.",
+            "Applies to every occupier, including a **single-doctor clinic** and camps.",
+            "About **85%** of healthcare waste is non-hazardous; 15% hazardous.",
+            "Radioactive waste, batteries and e-waste have **separate rules**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Needlestick risk: **HBV 6-30%**, HCV 1.8%, HIV 0.3%.",
+            "Burning chlorinated plastic releases **dioxins and furans**.",
+            "Unsegregated waste allows **resale** of used syringes and gloves.",
+            "At risk: nurses, waste handlers, **rag pickers**, community near dumps.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Yellow**: anatomical, soiled, expired drugs, chemical, linen, pre-treated lab waste.",
+            "**Red**: tubing, catheters, urine bags, syringes without needles, gloves.",
+            "**White**: needles, blades, fixed-needle syringes in translucent puncture-proof box.",
+            "**Blue**: glass vials, ampoules and metal implants in marked cardboard box.",
+            "Lab cultures and blood bags are **pre-treated on site** before yellow.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Segregate at source**, by the person who generates the waste.",
+            "Cut the needle into **white**; syringe barrel into red; swab into yellow.",
+            "Fill bags to **three-quarters**, label with biohazard symbol and bar code.",
+            "Store securely **no more than 48 hours**; hand to CBWTF vehicle.",
+            "Liquid waste and spills: **1-2% sodium hypochlorite**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Incinerator**: primary 800 ± 50 °C, secondary 1050 ± 50 °C, 2 seconds.",
+            "**Autoclave**: 121 °C, 15 psi, 60 minutes gravity or 45 minutes vacuum.",
+            "Red waste is autoclaved, shredded and **recycled**, never incinerated.",
+            "Cytotoxic drugs: return to maker or incinerate above **1200 °C**.",
+            "**Deep burial** only in remote areas without CBWTF, with SPCB approval.",
+            "Incinerator ash goes to a **secured landfill**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Needlestick: **wash with soap and water**; no squeezing or bleach.",
+            "HIV PEP **TDF + 3TC + DTG** for 28 days, within 2 hours, maximum 72.",
+            "Non-immune to HBV: **HBIG 0.06 mL/kg** plus vaccine series.",
+            "No HCV PEP; **follow-up testing** and early DAA treatment.",
+            "Spill: absorbent, **1% hypochlorite** 10-20 minutes, clean periphery inward.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Home insulin users: sharps in a **rigid capped bottle**, returned to clinic.",
+            "**COVID-19** waste: double-layered bags and dedicated bins (CPCB 2020).",
+            "Replace **mercury** thermometers; use a mercury spill kit.",
+            "Dental amalgam is handled separately, **not incinerated**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**SPCB authorisation** (Form II) and CBWTF agreement before opening.",
+            "Daily register; keep records **5 years**.",
+            "**Form IV annual report** by 30 June; Form I for accidents.",
+            "Train staff yearly; **hepatitis B and tetanus** vaccine for all handlers.",
+            "**30 or more beds**: BMW committee meeting every 6 months.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**2018 amendment**: bar codes and chlorinated bag and glove phase-out by March 2019.",
+            "One-time authorisation for **non-bedded** clinics.",
+            "**Jan Vishwas Act 2023**: monetary penalties replace imprisonment under EP Act.",
+            "**Kayakalp, NQAS and IPHS 2022** score BMW compliance.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs after needlestick exposure",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["TDF + 3TC + DTG", "300 mg + 300 mg + 50 mg orally once daily", "28 days, start within 72 h", "Nausea, insomnia; check renal function"],
+            ["HBIG", "0.06 mL/kg IM", "Single dose within 24 h", "Separate site from vaccine"],
+            ["Hepatitis B vaccine", "20 microgram IM deltoid", "0, 1, 6 months", "Check anti-HBs after series"],
+            ["Td", "0.5 mL IM", "Single dose if due", "Local reaction"],
+          ],
+        },
+        {
+          heading: "Colour coding",
+          columns: ["Colour", "Waste", "Treatment"],
+          rows: [
+            ["Yellow", "Anatomical, soiled, drugs, chemical", "Incineration or plasma pyrolysis"],
+            ["Red", "Tubing, catheters, gloves, syringes without needles", "Autoclave, shred, recycle"],
+            ["White", "Needles, blades", "Autoclave, shred or encapsulate"],
+            ["Blue", "Glass vials, ampoules, implants", "Disinfect, recycle"],
+          ],
+        },
+        {
+          heading: "Key numbers",
+          columns: ["Item", "Value"],
+          rows: [
+            ["Maximum storage", "48 hours"],
+            ["CBWTF coverage radius", "75 km"],
+            ["Annual report (Form IV)", "30 June"],
+            ["Record retention", "5 years"],
+            ["Committee required", "30 beds or more"],
+            ["Incinerator chambers", "800 and 1050 °C, 2 s"],
+          ],
+        },
+      ],
+      remember: [
+        "**Yellow burns, Red recycles, White sharps, Blue glass.**",
+        "**48-75-30**: hours, kilometres, June.",
+        "Segregation at source is the **most important step**.",
+        "Red is **never incinerated**.",
+        "Never recap; **cut the needle** at the point of use.",
+        "PEP within **2 hours**, latest 72, for **28 days**.",
+      ],
+    },
+  },
 };
 
 export default revision;

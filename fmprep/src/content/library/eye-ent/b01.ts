@@ -557,4 +557,508 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "eye-ent-otitis-externa",
+  title: "Otitis Externa and Malignant Otitis Externa",
+  frequency: "common",
+  oneLiner:
+    "**Otitis externa** is inflammation of the external auditory canal - **diffuse (acute bacterial, mostly Pseudomonas and Staphylococcus aureus), localised (furunculosis, S. aureus) or fungal (otomycosis, Aspergillus and Candida)** - marked by **pain on tragal pressure or pinna traction with an intact drum**, and treated with **aural toilet, analgesia and topical drops without oral antibiotics**; **malignant (necrotising) otitis externa** is **Pseudomonas osteomyelitis of the temporal bone and skull base in elderly diabetic or immunocompromised patients**, signalled by night pain, granulations on the canal floor and **facial palsy**, and needs admission and **at least 6 weeks of antipseudomonal antibiotics**.",
+  keywords: [
+    "otitis externa",
+    "OE",
+    "AOE",
+    "swimmer's ear",
+    "diffuse otitis externa",
+    "furunculosis",
+    "furuncle",
+    "otomycosis",
+    "Aspergillus niger",
+    "malignant otitis externa",
+    "necrotising otitis externa",
+    "NOE",
+    "skull base osteomyelitis",
+    "ear wick",
+    "ichthammol glycerine",
+    "aural toilet",
+    "ciprofloxacin ear drops",
+    "clotrimazole ear drops",
+    "Cohen Friedman criteria",
+    "fissures of Santorini",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Acute otitis externa (AOE)** is diffuse inflammation of the external ear canal, which may also involve the pinna or the drum, with **rapid onset (within 48 hours) in the last 3 weeks** and symptoms and signs of canal inflammation. [AAO-HNSF OE 2014]",
+        "**Chronic otitis externa** is canal inflammation lasting **more than 3 months**, usually itchy and dermatological (eczema, seborrhoeic dermatitis, psoriasis, contact allergy to drops). [Scott-Brown 8e]",
+        "AOE affects about **1 in 123 people a year** in the USA, with a lifetime incidence of about **10%**; it peaks in summer and humid climates and in swimmers. [AAO-HNSF OE 2014]",
+        "In India's **hot, humid climate**, **otomycosis** is far commoner than in temperate countries and accounts for a large share of OE seen in ENT OPDs, especially in the monsoon. [Dhingra 8e]",
+        "**Malignant (necrotising) otitis externa (NOE)** is **osteomyelitis of the temporal bone and skull base** spreading from the canal; about **90% of patients are diabetic** and most are elderly. [Scott-Brown 8e]",
+        "India has about **101 million adults with diabetes (11.4%)** (ICMR-INDIAB 2023), so NOE is a real risk in every family physician's diabetic clinic. [ICMR-INDIAB 2023]",
+        "OE is asked in DNB FM papers as **otomycosis, furunculosis, the painful ear in a diabetic and malignant otitis externa** - answer the variant asked. [DNB FM PYQ]",
+      ],
+    },
+    {
+      heading: "Aetiology and risk factors",
+      points: [
+        "**Diffuse AOE** is bacterial in about **98%** of cases in published series: **Pseudomonas aeruginosa** and **Staphylococcus aureus** dominate, often polymicrobial. [AAO-HNSF OE 2014]",
+        "**Furunculosis** (localised OE) is a **Staphylococcus aureus** infection of a hair follicle in the **outer cartilaginous third** of the canal - the only part with hair follicles. [Dhingra 8e]",
+        "**Otomycosis**: **Aspergillus niger** (black-grey spores), A. fumigatus and A. flavus, and **Candida albicans** (white curd-like debris) - often after **prolonged antibiotic or antibiotic-steroid drops**. [Scott-Brown 8e]",
+        "**Water and humidity**: swimming, bathing in ponds, sweating and humid weather macerate canal skin (**swimmer's ear**). [AAO-HNSF OE 2014]",
+        "**Trauma**: cotton buds, hairpins, matchsticks, keys, fingernails, **earphones and hearing aids** break the canal skin. [AAO-HNSF OE 2014]",
+        "**Loss of wax** from over-cleaning or syringing removes the acidic, water-repellent, antibacterial barrier. [Scott-Brown 8e]",
+        "**Skin disease and allergy**: eczema, seborrhoeic dermatitis, psoriasis and **contact sensitivity to neomycin**, hair dyes or ear-mould materials. [Scott-Brown 8e]",
+        "**Host factors for NOE**: **diabetes** (especially elderly and poorly controlled), HIV, chemotherapy, transplant immunosuppression, prior **radiotherapy** and, rarely, children with immune deficiency. [Scott-Brown 8e]",
+      ],
+    },
+    {
+      heading: "Pathophysiology",
+      points: [
+        "The canal is about **24 mm long**: the **outer one-third is cartilaginous** (hair, sebaceous and ceruminous glands, loose skin) and the **inner two-thirds is bony** with thin skin tightly bound to periosteum - so swelling in the bony canal is very painful. [Dhingra 8e]",
+        "**Cerumen** is acidic (pH about 5-6), hydrophobic and contains lysozyme and fatty acids; canal skin migrates outwards from the drum, so the canal cleans itself. [Scott-Brown 8e]",
+        "**Sequence of AOE**: loss of wax and moisture raise canal pH and macerate the stratum corneum, itching leads to scratching, the barrier breaks and **Pseudomonas** invades - oedema, exudate and pain follow. [AAO-HNSF OE 2014]",
+        "**Why tragal pressure hurts**: the tragus and pinna move the cartilaginous canal, stretching inflamed skin tied to perichondrium - unlike otitis media, where the canal is not inflamed. [Dhingra 8e]",
+        "**Otomycosis mechanism**: antibacterial drops suppress competing bacteria in a warm, moist canal, and fungi grow on the debris; antibacterial drops therefore make otomycosis worse. [Scott-Brown 8e]",
+        "**NOE in diabetes**: **microangiopathy** reduces blood supply, **neutrophil chemotaxis and phagocytosis are impaired**, and diabetic cerumen is less acidic with less lysozyme - Pseudomonas invades cartilage and then bone. [Scott-Brown 8e]",
+        "**Spread of NOE**: through the **fissures of Santorini** (cartilaginous canal floor) and the bony-cartilaginous junction into the **stylomastoid foramen (facial nerve first)**, then the **jugular foramen (IX, X, XI)**, hypoglossal canal (XII) and petrous apex (V, VI); anteriorly through the **foramen of Huschke** to the parotid and TMJ. [Scott-Brown 8e]",
+        "**Why NOE needs long antibiotics**: infected cortical bone is poorly perfused and forms sequestra, so - as with any osteomyelitis - bacteria are cleared only after **weeks** of high-concentration antibiotics. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Classification and staging",
+      points: [
+        "**By site and cause**: **diffuse bacterial AOE**, **localised (furunculosis)**, **otomycosis**, **eczematous/chronic OE**, **viral** (herpes zoster oticus, bullous myringitis) and **malignant/necrotising OE**. [Dhingra 8e]",
+        "**AOE severity (clinical)**: **mild** - itch, mild discomfort, minimal oedema; **moderate** - pain, canal partly occluded; **severe** - severe pain, **canal completely occluded**, periauricular oedema, lymphadenopathy or fever. [AAO-HNSF OE 2014]",
+        "**Senturia stages** of OE: pre-inflammatory, acute inflammatory (mild, moderate, severe) and chronic inflammatory. [Scott-Brown 8e]",
+        "**Cohen and Friedman criteria for NOE** - **obligatory**: pain, oedema, exudate, granulations, microabscesses at operation, positive Tc-99m bone scan or failure of local treatment for over 1 week; **occasional**: diabetes, cranial nerve involvement, positive radiograph, debilitating condition, old age. [Cohen and Friedman 1987]",
+        "**Clinical staging of NOE** commonly used: **stage I** soft tissue of canal with no bone or nerve involvement; **stage II** osteitis of the temporal bone or a single cranial nerve palsy (facial); **stage III** multiple cranial nerve palsies or skull base spread; **stage IV** intracranial spread (meningitis, sinus thrombosis, abscess). [Scott-Brown 8e]",
+      ],
+    },
+    {
+      heading: "Clinical features - history",
+      points: [
+        "**Otalgia** is the dominant symptom, often severe and **worse on chewing, touching the ear or lying on it**; itching, fullness and reduced hearing from canal swelling. [AAO-HNSF OE 2014]",
+        "**Discharge** is scanty and serous to purulent (not mucoid - the canal has no mucous glands); copious mucoid discharge means a perforated middle ear. [Dhingra 8e]",
+        "**Otomycosis**: intense **itching**, blocked feeling, mild pain and discharge with black, grey or white debris; often after weeks of antibiotic drops or in the monsoon. [Scott-Brown 8e]",
+        "**Furunculosis**: very severe localised pain out of proportion to the small swelling, worse on jaw movement, sometimes fever. [Dhingra 8e]",
+        "**NOE history**: an elderly diabetic with **severe, unrelenting, deep pain worse at night**, purulent discharge and **headache or temporomandibular pain**, not improving despite weeks of drops. [Scott-Brown 8e]",
+        "**NOE nerve symptoms**: facial weakness, **hoarseness, dysphagia and nasal regurgitation** (IX, X), shoulder weakness (XI), tongue deviation (XII), diplopia (VI) - each means skull base spread. [Scott-Brown 8e]",
+        "Ask about **swimming, cotton buds, hearing aids, earphones**, previous drops used, diabetes control, immunosuppression and radiotherapy. [AAO-HNSF OE 2014]",
+      ],
+    },
+    {
+      heading: "Examination findings",
+      points: [
+        "**Tragal tenderness and pain on pulling the pinna** with a **swollen, red canal** and debris - the drum, if seen, is intact. [AAO-HNSF OE 2014]",
+        "**Periauricular oedema and tender lymph nodes** (pre-auricular, post-auricular, infra-auricular) indicate severe AOE or cellulitis spreading beyond the canal. [AAO-HNSF OE 2014]",
+        "**Furuncle**: a tender red swelling in the outer canal, sometimes pointing; post-auricular oedema may obliterate the **retro-auricular sulcus**, unlike mastoiditis where the sulcus is preserved and the mastoid is tender. [Dhingra 8e]",
+        "**Otomycosis**: canal filled with wet newspaper-like debris with **black dots (A. niger)** or white fluffy debris (Candida); the skin underneath is red and raw. [Scott-Brown 8e]",
+        "**NOE**: **granulation tissue on the floor of the canal at the bony-cartilaginous junction**, oedema and pus, with a usually intact drum; check **every cranial nerve**, especially VII. [Scott-Brown 8e]",
+        "**Tuning forks** show a mild conductive loss when the canal is occluded; if the drum is perforated the diagnosis is otitis media with secondary OE. [Dhingra 8e]",
+        "**Look at the skin** of the scalp, face and other ear for eczema, seborrhoeic dermatitis or psoriasis, and for **vesicles** of herpes zoster on the concha. [Scott-Brown 8e]",
+        "**Check capillary blood glucose** in every patient with furunculosis, recurrent OE or a severe painful ear. [Scott-Brown 8e]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Acute otitis media**: deep throbbing pain after a cold with fever, **bulging red drum**, no tragal tenderness. [AAP AOM 2013]",
+        "**CSOM with secondary OE**: mucoid discharge, perforation visible after cleaning (see the CSOM topic). [Scott-Brown 8e]",
+        "**Acute mastoiditis**: tender mastoid, sulcus preserved, pinna pushed down and forward, sagging posterosuperior canal wall, history of AOM. [Dhingra 8e]",
+        "**Herpes zoster oticus (Ramsay Hunt syndrome)**: severe pain, **vesicles on the concha** and canal, facial palsy and sometimes vertigo or SNHL - acyclovir and steroid, not ear drops. [Scott-Brown 8e]",
+        "**Contact dermatitis to drops** (neomycin): worsening itch and redness despite treatment, spreading to the lobule. [Scott-Brown 8e]",
+        "**Perichondritis of the pinna**: painful red swollen pinna **sparing the lobule** (no cartilage), often Pseudomonas after piercing or trauma. [Dhingra 8e]",
+        "**Carcinoma of the external canal**: elderly, blood-stained discharge, granulations, pain - indistinguishable from NOE without **biopsy**. [Scott-Brown 8e]",
+        "**Referred otalgia** with a normal ear: dental, TMJ, tonsil, pharynx, larynx (carcinoma in a smoker), cervical spine. [Dhingra 8e]",
+      ],
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "**Uncomplicated AOE is a clinical diagnosis** - no test is needed before starting drops. [AAO-HNSF OE 2014]",
+        "**Swab for culture and sensitivity and KOH mount** in recurrent, chronic or treatment-resistant OE, and in suspected NOE (before antibiotics). [Scott-Brown 8e]",
+        "**Blood glucose and HbA1c** in every furunculosis, recurrent OE and suspected NOE; **HIV test** where risk factors exist. [Scott-Brown 8e]",
+        "**NOE bloods**: **ESR and CRP** are usually raised and are used to **monitor response**; white cell count is often normal. [Scott-Brown 8e]",
+        "**CT temporal bone** shows bone erosion of the canal floor, mastoid and skull base, but changes lag behind infection and bone remodels slowly - poor for monitoring. [Scott-Brown 8e]",
+        "**MRI with contrast** best shows soft tissue, marrow and skull base spread and intracranial extension; it is the preferred imaging for extent in modern guidance. [Hopkins UK NOE guideline 2020]",
+        "**Nuclear imaging**: **Tc-99m bone scan** is sensitive early but stays positive for months; **gallium-67 or FDG PET-CT** returns to normal with cure and is used to decide when to stop antibiotics. [Scott-Brown 8e]",
+        "**Biopsy of canal granulations** is mandatory in suspected NOE to exclude **squamous cell carcinoma** and to obtain deep culture, including fungal. [Hopkins UK NOE guideline 2020]",
+      ],
+    },
+    {
+      heading: "Management in OPD / primary care",
+      points: [
+        "**Aural toilet** (dry mopping, gentle suction under vision) removes debris so drops reach the canal skin; **avoid syringing** an infected canal. [AAO-HNSF OE 2014]",
+        "**Analgesia matched to severity**: **paracetamol 1 g 6-hourly** (maximum 4 g/day) or **ibuprofen 400 mg 8-hourly** with food; a short course of a stronger analgesic for severe pain. [AAO-HNSF OE 2014]",
+        "**Topical drops are first line for diffuse AOE**: **ciprofloxacin 0.3%** 3-4 drops three times daily, **ofloxacin 0.3%** 10 drops once daily (5 drops in children 6 months-13 years) or **ciprofloxacin-dexamethasone** 4 drops twice daily, for **7 days** (extend to a maximum of 14 days if symptoms persist). [AAO-HNSF OE 2014]",
+        "**Do not prescribe oral antibiotics** for uncomplicated diffuse AOE; use them only if infection spreads beyond the canal (cellulitis) or the host is diabetic or immunocompromised. [AAO-HNSF OE 2014]",
+        "**Ear wick** (ribbon gauze or expandable sponge) soaked in drops or **ichthammol-glycerine (10%)** when the canal is too swollen for drops; replace or remove after **2-3 days**. [AAO-HNSF OE 2014]",
+        "**Use non-ototoxic quinolone drops** if the drum is perforated or a grommet is present; **neomycin-polymyxin-hydrocortisone** drops (3-4 drops three to four times daily) are acceptable only with an intact drum. [AAO-HNSF OE 2014]",
+        "**Otomycosis**: thorough removal of fungal debris (often repeated), stop antibacterial drops, **clotrimazole 1% ear drops** 3-4 drops three to four times daily for about **2-3 weeks**, continuing about a week after the canal is clean; avoid if the drum is perforated without ENT advice. [Scott-Brown 8e]",
+        "**Furunculosis**: analgesia, warm compresses, ichthammol-glycerine wick, oral **cloxacillin 500 mg four times daily** or **amoxicillin-clavulanate 625 mg three times daily** for 5-7 days, and **incision and drainage** if pointing. [Dhingra 8e]",
+        "**Keep the ear dry for 7-10 days**: no swimming, cotton with petroleum jelly while bathing; **review in 48-72 hours** if not better. [AAO-HNSF OE 2014]",
+        "**Chronic eczematous OE**: avoid scratching and cotton buds, topical steroid drops or ointment (e.g. betamethasone 0.1% drops) for short courses, and treat the underlying skin disease. [Scott-Brown 8e]",
+      ],
+    },
+    {
+      heading: "Management in IPD / emergency - malignant otitis externa",
+      points: [
+        "**Admit every suspected NOE** (elderly diabetic, night pain, granulation, failure of drops, cranial nerve palsy) under ENT with infectious disease and endocrine input. [Hopkins UK NOE guideline 2020]",
+        "**Take culture and biopsy before antibiotics** whenever possible, then start **antipseudomonal therapy**: **ciprofloxacin 400 mg IV 8-12-hourly** or **750 mg orally twice daily** (excellent oral bioavailability), or **ceftazidime 2 g IV 8-hourly** or **piperacillin-tazobactam 4.5 g IV 6-8-hourly**. [Scott-Brown 8e]",
+        "**Rising fluoroquinolone resistance** in Pseudomonas means initial IV beta-lactam therapy guided by culture is preferred in many centres; **carbapenems** for resistant organisms and **voriconazole** for Aspergillus NOE. [Hopkins UK NOE guideline 2020]",
+        "**Duration**: at least **6 weeks**, often longer with skull base or cranial nerve involvement, continued until pain settles, **CRP/ESR normalise** and imaging (MRI, gallium or FDG PET-CT) shows resolution. [Hopkins UK NOE guideline 2020]",
+        "**Strict glycaemic control** with insulin, usually a basal-bolus regimen, is part of the treatment, not an afterthought. [Scott-Brown 8e]",
+        "**Local care**: daily aural toilet with removal of debris and topical ciprofloxacin drops; **surgery is limited** to biopsy, debridement of sequestra or drainage of abscess. [Scott-Brown 8e]",
+        "**Hyperbaric oxygen** has been used as an adjunct in refractory disease, but evidence is weak and it is not routine. [Cochrane review, Phillips and Jones]",
+        "**Monitor** pain score, cranial nerves, blood glucose, CRP/ESR weekly, renal function and drug toxicity (ciprofloxacin tendinopathy and QT, beta-lactam rash, voriconazole liver and visual effects). [Hopkins UK NOE guideline 2020]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Diabetes**: every severe or persistent painful ear in a diabetic is NOE until proved otherwise; check glucose, examine the canal floor and cranial nerves, and **refer if not better in 1-2 weeks of drops**. [Scott-Brown 8e]",
+        "**Elderly**: NOE may present with little discharge and only pain and headache; ear syringing of an elderly diabetic is a recognised trigger, so prefer microsuction. [Scott-Brown 8e]",
+        "**Children**: AOE is common in swimmers; quinolone drops are safe topically; distinguish from AOM by tragal tenderness and an intact drum. [AAO-HNSF OE 2014]",
+        "**Pregnancy**: topical drops and paracetamol are safe; avoid systemic fluoroquinolones where possible. [Scott-Brown 8e]",
+        "**Hearing aid users**: clean the mould, stop wearing until the canal heals and consider a vented mould. [AAO-HNSF OE 2014]",
+        "**Immunocompromised (HIV, chemotherapy, transplant)**: fungal NOE (Aspergillus) is more likely - culture and biopsy early. [Scott-Brown 8e]",
+        "**Resource-limited setting**: dry mopping, ciprofloxacin and clotrimazole drops (Jan Aushadhi), ichthammol-glycerine wick, paracetamol, and referral of diabetics with severe pain to the district hospital. [ICMR STW]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Uncomplicated AOE** has clinical cure rates of about **65-90% within 7-10 days** with topical therapy. [AAO-HNSF OE 2014]",
+        "**Complications of AOE**: cellulitis of pinna and face, perichondritis, **canal stenosis** from chronic inflammation, and contact dermatitis from drops. [Scott-Brown 8e]",
+        "**Otomycosis** can perforate the drum in a minority (especially Aspergillus), and recurs if the canal stays wet. [Scott-Brown 8e]",
+        "**NOE complications**: **facial palsy** (commonest nerve), lower cranial nerve palsies with aspiration, **skull base osteomyelitis**, sigmoid/jugular vein thrombosis, meningitis and brain abscess. [Scott-Brown 8e]",
+        "**NOE mortality** was about **50%** before antipseudomonal antibiotics and is much lower now; **multiple cranial nerve palsies** and intracranial spread carry the worst prognosis. [Scott-Brown 8e]",
+        "**NOE relapse** can occur up to a year after stopping antibiotics, so follow-up continues for at least **12 months**. [Hopkins UK NOE guideline 2020]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and monitoring",
+      points: [
+        "**Review at 48-72 hours** if pain is not improving; reassess diagnosis, adherence, drop delivery (canal blocked - insert wick) and look for fungus or contact allergy. [AAO-HNSF OE 2014]",
+        "**Refer to ENT** for microsuction if the canal is blocked, if there is no improvement after 2 weeks, for recurrent or chronic OE, and for otomycosis with a perforation. [ICMR STW]",
+        "**Refer urgently (same day)** an elderly or diabetic patient with severe night pain, granulation on the canal floor, facial or other cranial nerve palsy, or symptoms over 2 weeks despite drops. [Hopkins UK NOE guideline 2020]",
+        "**NOE follow-up**: weekly CRP/ESR during treatment, pain diary, cranial nerve examination, glucose and drug toxicity monitoring; repeat imaging before stopping antibiotics. [Hopkins UK NOE guideline 2020]",
+        "**After NOE**: ENT review every 1-3 months for at least a year, and tight diabetes control through the NP-NCD clinic. [Hopkins UK NOE guideline 2020]",
+      ],
+    },
+    {
+      heading: "Prevention and counselling",
+      points: [
+        "**Leave wax alone** and **avoid cotton buds, hairpins and keys** in the ear; the canal cleans itself. [AAO-HNSF OE 2014]",
+        "**Swimmers**: ear plugs or a swimming cap, tilt and shake water out, dry gently with a hair dryer on low heat, and use **acidifying drops (2% acetic acid)** after swimming if prone to OE. [AAO-HNSF OE 2014]",
+        "**Do not use antibiotic-steroid drops for weeks** without review - they cause otomycosis and contact dermatitis. [Scott-Brown 8e]",
+        "**Diabetics** should be told to report ear pain early; under **NP-NCD** screening at Ayushman Arogya Mandir, good glycaemic control lowers the risk of NOE and furunculosis. [MoHFW NP-NCD]",
+        "**Teach correct drop instillation**: warm the bottle in the hand, lie with the affected ear up, instil drops, press the tragus several times and stay lying for **3-5 minutes**. [AAO-HNSF OE 2014]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates (2023-2026)",
+      points: [
+        "The **AAO-HNSF Clinical Practice Guideline: Acute Otitis Externa (2014)** remains current in 2026: topical drops first, **no oral antibiotics** for uncomplicated AOE, assess modifying factors, non-ototoxic drops with a perforation, reassess at 48-72 hours. [AAO-HNSF OE 2014]",
+        "The **UK multi-specialty evidence-based NOE guideline (Hopkins et al, 2020)** sets a care pathway: suspect in high-risk patients with pain over 2 weeks, **CT plus MRI**, biopsy and culture, **at least 6 weeks** of antibiotics guided by culture, and structured follow-up. [Hopkins UK NOE guideline 2020]",
+        "Recent NOE series (2023-2026) report **more non-Pseudomonas and fungal cases** and **rising ciprofloxacin resistance**, so culture before treatment and avoid empirical oral quinolone monotherapy in severe disease. [Hopkins UK NOE guideline 2020]",
+        "**ICMR-INDIAB (2023)** put Indian diabetes prevalence at **11.4%**, enlarging the population at risk of NOE in primary care. [ICMR-INDIAB 2023]",
+        "**FDG PET-CT** is increasingly used to judge disease activity and the end-point of antibiotic therapy in NOE, replacing gallium scanning where available. [Hopkins UK NOE guideline 2020]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "**Classic short note**: 'Malignant otitis externa' - write organism (Pseudomonas), host (elderly diabetic), sign (granulation on canal floor at bony-cartilaginous junction), nerve (VII first), imaging, 6 weeks of antibiotics. [DNB FM PYQ]",
+        "**Tragal sign**: pain on pressing the tragus favours OE; in AOM the tragus is not tender (except in infants with a short canal). [Dhingra 8e]",
+        "**Mastoiditis versus furunculosis**: in furunculosis the post-auricular sulcus is obliterated and pulling the pinna hurts; in mastoiditis the sulcus is preserved and the mastoid is tender. [Dhingra 8e]",
+        "**Common mistake**: prescribing oral antibiotics for simple AOE - they are ineffective against Pseudomonas at canal skin concentrations and add side effects. [AAO-HNSF OE 2014]",
+        "**Common mistake**: continuing antibacterial drops in otomycosis - they feed the fungus. [Scott-Brown 8e]",
+        "**Common mistake**: calling persistent ear pain in an elderly diabetic 'simple OE' - biopsy and image to rule out NOE and carcinoma. [Hopkins UK NOE guideline 2020]",
+        "**Viva**: 'Why is it called malignant?' - because of its relentless spread and high mortality, not because it is a cancer. [Scott-Brown 8e]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Types of otitis externa",
+      columns: ["Type", "Organism", "Key feature", "Treatment"],
+      rows: [
+        ["Diffuse AOE (swimmer's ear)", "Pseudomonas aeruginosa, S. aureus", "Tragal tenderness, swollen canal, intact drum", "Aural toilet, quinolone or steroid-quinolone drops 7 days"],
+        ["Furunculosis", "S. aureus", "Tender swelling in outer third, pain on chewing", "Oral cloxacillin or co-amoxiclav, ichthammol wick, I and D"],
+        ["Otomycosis", "Aspergillus niger, Candida", "Itching, black or white debris", "Debridement, clotrimazole 1% drops, stop antibacterials"],
+        ["Chronic eczematous OE", "Usually none; dermatological", "Itch over 3 months, scaling", "Steroid drops/ointment, treat skin disease"],
+        ["Herpes zoster oticus", "Varicella zoster virus", "Vesicles on concha, facial palsy", "Acyclovir or valacyclovir plus steroid"],
+        ["Malignant (necrotising) OE", "Pseudomonas (also MRSA, Aspergillus)", "Elderly diabetic, night pain, canal floor granulation, VII palsy", "Admit, antipseudomonal antibiotics 6 weeks or more, glucose control"],
+      ],
+    },
+    {
+      heading: "Drugs in otitis externa",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Ciprofloxacin 0.3% ear drops", "3-4 drops three times daily", "7 days (maximum 14)", "Local irritation; otomycosis with prolonged use"],
+        ["Ofloxacin 0.3% ear drops", "10 drops once daily (children 6 months-13 years 5 drops)", "7 days", "Pruritus, taste change; safe with perforation"],
+        ["Ciprofloxacin-dexamethasone ear drops", "4 drops twice daily", "7 days", "Avoid in fungal infection"],
+        ["Neomycin-polymyxin B-hydrocortisone drops", "3-4 drops three to four times daily", "7 days", "Ototoxic with perforation; neomycin contact allergy"],
+        ["Clotrimazole 1% ear drops", "3-4 drops three to four times daily", "2-3 weeks", "Irritation; ENT advice if drum perforated"],
+        ["Ichthammol-glycerine 10% wick", "Wick inserted into canal", "Change every 2-3 days", "Mild irritation; reduces oedema"],
+        ["Cloxacillin / amoxicillin-clavulanate", "500 mg QID / 625 mg TDS oral", "5-7 days (furunculosis, cellulitis)", "Penicillin allergy, diarrhoea"],
+        ["Ciprofloxacin (NOE)", "400 mg IV 8-12-hourly or 750 mg oral BD", "At least 6 weeks", "Tendinopathy, QT prolongation, resistance"],
+        ["Ceftazidime / piperacillin-tazobactam (NOE)", "2 g IV 8-hourly / 4.5 g IV 6-8-hourly", "At least 6 weeks, culture-guided", "Rash, C. difficile, renal dose adjustment"],
+      ],
+    },
+    {
+      heading: "Differential diagnosis of a painful ear",
+      columns: ["Condition", "Tragal tenderness", "Drum", "Discriminating feature"],
+      rows: [
+        ["Acute otitis externa", "Present", "Intact (may be hard to see)", "Swollen canal, debris, after water or trauma"],
+        ["Furunculosis", "Present, marked", "Normal", "Localised swelling in outer canal, sulcus obliterated"],
+        ["Acute otitis media", "Absent", "Red, bulging", "Fever, URTI, child"],
+        ["Acute mastoiditis", "Absent", "Dull, perforated or bulging", "Mastoid tender, sulcus preserved, pinna pushed forward"],
+        ["Malignant otitis externa", "Present", "Usually intact", "Elderly diabetic, night pain, granulations, cranial nerve palsy"],
+        ["Herpes zoster oticus", "Variable", "May have vesicles", "Vesicles on concha, facial palsy"],
+        ["Referred otalgia", "Absent", "Normal", "Dental, TMJ, throat or laryngeal source"],
+      ],
+    },
+    {
+      heading: "Investigations in suspected malignant otitis externa",
+      columns: ["Test", "Purpose", "Interpretation"],
+      rows: [
+        ["Blood glucose, HbA1c", "Host factor and control", "Often poorly controlled diabetes"],
+        ["ESR and CRP", "Baseline and monitoring", "Raised; fall with response, used to time stopping"],
+        ["Culture and biopsy of granulation", "Organism and exclude carcinoma", "Pseudomonas commonest; fungi in immunocompromised"],
+        ["CT temporal bone", "Bone erosion", "Canal floor and skull base erosion; lags behind disease"],
+        ["MRI with contrast", "Soft tissue, marrow, intracranial extent", "Preferred for extent and complications"],
+        ["Tc-99m bone scan", "Early diagnosis", "Sensitive but stays positive for months"],
+        ["Gallium-67 or FDG PET-CT", "Activity and end of treatment", "Returns to normal with cure"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Severe, unrelenting ear pain worse at night in an elderly or diabetic patient (malignant otitis externa).",
+    "Granulation tissue on the floor of the ear canal at the bony-cartilaginous junction.",
+    "Facial palsy or any other cranial nerve palsy (hoarseness, dysphagia, tongue deviation, diplopia) with ear pain.",
+    "Ear pain and discharge not improving after 2 weeks of topical treatment in a diabetic or immunocompromised patient.",
+    "Spreading cellulitis of the pinna, face or neck, or fever with periauricular swelling.",
+    "Headache, neck stiffness or drowsiness with an infected ear.",
+    "Blood-stained discharge with friable granulations in an elderly patient (exclude carcinoma).",
+  ],
+  pearls: [
+    "**Tragus tender, drum intact = otitis externa.**",
+    "**Drops, not pills** - oral antibiotics have no place in uncomplicated AOE.",
+    "**Black dots in wet paper debris = Aspergillus niger.**",
+    "**Antibacterial drops feed otomycosis** - stop them and clean.",
+    "**Elderly diabetic + night pain + canal floor granulation + VII palsy = malignant otitis externa.**",
+    "**NOE spreads through the fissures of Santorini**; the facial nerve at the stylomastoid foramen is the first nerve hit.",
+    "**ESR/CRP and gallium or PET-CT** tell you when to stop NOE antibiotics; CT bone changes lag.",
+    "**Biopsy every NOE granulation** - carcinoma of the canal looks the same.",
+    "**Malignant means relentless, not cancer.**",
+  ],
+  mcqs: [
+    {
+      id: "eye-ent-otitis-externa-q1",
+      stem: "A 22-year-old swimmer has a painful right ear for 2 days. Pressing the tragus is very painful, the canal is red and swollen with debris, and the drum looks intact. What is the best initial treatment?",
+      options: [
+        "Aural toilet and topical quinolone drops for 7 days",
+        "Oral amoxicillin 500 mg three times daily for 7 days",
+        "Ear syringing followed by oral ciprofloxacin",
+        "Topical clotrimazole drops for 3 weeks",
+      ],
+      answer: 0,
+      explanation:
+        "This is uncomplicated diffuse acute otitis externa, and the AAO-HNSF 2014 guideline recommends aural toilet with topical drops (quinolone or steroid-quinolone) and no oral antibiotic. Oral amoxicillin does not cover Pseudomonas and is unnecessary; syringing an infected canal worsens maceration; clotrimazole is for otomycosis, which presents with itching and fungal debris.",
+      difficulty: "easy",
+    },
+    {
+      id: "eye-ent-otitis-externa-q2",
+      stem: "A 68-year-old man with poorly controlled type 2 diabetes has severe left ear pain, worse at night, for 4 weeks despite drops. There are granulations on the floor of the canal and a left lower motor neurone facial palsy. Which organism is most likely?",
+      options: [
+        "Staphylococcus aureus",
+        "Aspergillus niger",
+        "Streptococcus pneumoniae",
+        "Pseudomonas aeruginosa",
+      ],
+      answer: 3,
+      explanation:
+        "This is malignant (necrotising) otitis externa, an osteomyelitis of the temporal bone and skull base caused by Pseudomonas aeruginosa in the great majority of cases in elderly diabetics. Staphylococcus aureus (including MRSA) and Aspergillus are less common causes, the latter mostly in the immunocompromised; pneumococcus causes acute otitis media, not NOE.",
+      difficulty: "easy",
+    },
+    {
+      id: "eye-ent-otitis-externa-q3",
+      stem: "Through which pathway does infection in malignant otitis externa typically spread from the cartilaginous canal to the skull base?",
+      options: [
+        "Trautmann triangle",
+        "Fissures of Santorini",
+        "Koerner septum",
+        "Macewen triangle",
+      ],
+      answer: 1,
+      explanation:
+        "The fissures of Santorini are clefts in the cartilaginous floor of the external canal that let infection pass into the soft tissue below the temporal bone, reaching the stylomastoid foramen (facial nerve) and then the jugular foramen. Trautmann triangle is the route to the cerebellum in CSOM; Koerner septum separates squamous and petrous mastoid cells; Macewen triangle is the surface landmark for the mastoid antrum.",
+      difficulty: "moderate",
+    },
+    {
+      id: "eye-ent-otitis-externa-q4",
+      stem: "A woman who has used antibiotic-steroid ear drops for 4 weeks now has intense itching of the ear. The canal contains moist debris with black dots. What is the most appropriate next step?",
+      options: [
+        "Switch to a stronger antibiotic-steroid drop",
+        "Start oral ciprofloxacin",
+        "Clean the canal, stop antibacterial drops and use clotrimazole drops",
+        "Refer for CT temporal bone",
+      ],
+      answer: 2,
+      explanation:
+        "Black dots on wet debris after prolonged antibacterial drops is otomycosis due to Aspergillus niger; treatment is thorough debridement, stopping antibacterial drops that suppress competing bacteria, and a topical antifungal such as clotrimazole 1%. A stronger antibacterial drop or oral ciprofloxacin feeds the fungus, and CT is reserved for suspected necrotising disease.",
+      difficulty: "moderate",
+    },
+    {
+      id: "eye-ent-otitis-externa-q5",
+      stem: "A diabetic patient is being treated for malignant otitis externa with antipseudomonal antibiotics. Which investigation is most useful for deciding when to stop treatment?",
+      options: [
+        "Repeat CT temporal bone",
+        "Gallium-67 scan or FDG PET-CT with falling CRP/ESR",
+        "Technetium-99m bone scan",
+        "Pure tone audiometry",
+      ],
+      answer: 1,
+      explanation:
+        "Gallium-67 and FDG PET-CT reflect active inflammation and return to normal with cure, and together with falling ESR/CRP they guide when to stop the at least 6-week course. CT bone changes lag behind and persist after cure; the Tc-99m bone scan reflects osteoblastic activity and stays positive for months; audiometry has no role in judging infection activity.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "eye-ent-otitis-externa-t1",
+      paper: "II",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "common",
+      question:
+        "Classify otitis externa. Discuss the aetiology, clinical features and management of acute diffuse otitis externa and otomycosis. How will you recognise and manage malignant otitis externa in a diabetic patient?",
+      openingLines: [
+        "Otitis externa is inflammation of the external auditory canal, classified as diffuse bacterial, localised (furunculosis), fungal (otomycosis), eczematous, viral and malignant (necrotising) otitis externa.",
+        "Diffuse otitis externa is treated with aural toilet, analgesia and topical drops without oral antibiotics, whereas malignant otitis externa is a Pseudomonas skull base osteomyelitis in elderly diabetics needing admission and at least 6 weeks of antibiotics.",
+      ],
+      answer: [
+        {
+          heading: "Classification",
+          points: [
+            "Diffuse AOE, furunculosis, otomycosis, chronic eczematous OE, viral (zoster, bullous myringitis), malignant/necrotising OE.",
+            "AOE severity: mild, moderate, severe (canal occluded, periauricular oedema, fever).",
+          ],
+        },
+        {
+          heading: "Aetiology",
+          points: [
+            "**Pseudomonas aeruginosa, S. aureus** in AOE; S. aureus in furunculosis; **Aspergillus niger, Candida** in otomycosis.",
+            "Water, humidity, cotton buds, hearing aids, loss of wax, eczema, prolonged antibiotic drops.",
+          ],
+        },
+        {
+          heading: "Clinical features",
+          points: [
+            "Pain worse on chewing, **tragal tenderness**, swollen canal, scanty discharge, intact drum.",
+            "Otomycosis: **itching**, black or white debris like wet newspaper.",
+          ],
+        },
+        {
+          heading: "Management of AOE and otomycosis",
+          points: [
+            "Aural toilet, analgesia, **topical quinolone or steroid-quinolone drops for 7 days**; wick if canal occluded.",
+            "No oral antibiotic unless cellulitis or diabetic/immunocompromised host; keep ear dry; review at 48-72 hours.",
+            "Otomycosis: debridement, stop antibacterial drops, **clotrimazole 1%** for 2-3 weeks.",
+          ],
+        },
+        {
+          heading: "Malignant otitis externa - recognition",
+          points: [
+            "Elderly diabetic, **night pain**, failure of drops, **granulation on canal floor**, **facial palsy** then IX-XII.",
+            "ESR/CRP, glucose, culture and **biopsy**, CT and MRI; gallium or FDG PET-CT for monitoring.",
+          ],
+        },
+        {
+          heading: "Malignant otitis externa - management",
+          points: [
+            "Admit; **ciprofloxacin, ceftazidime or piperacillin-tazobactam** guided by culture for **at least 6 weeks**.",
+            "Insulin for tight glucose control; daily aural toilet; surgery limited to biopsy and debridement.",
+            "Follow up for a year: relapse is common.",
+          ],
+        },
+      ],
+      mustDraw: [
+        "Table classifying types of otitis externa with organism and treatment",
+        "Diagram of spread of malignant otitis externa: fissures of Santorini, stylomastoid foramen (VII), jugular foramen (IX-XI)",
+      ],
+      markSplit: [
+        { part: "Classification and aetiology", marks: 2 },
+        { part: "Clinical features of AOE and otomycosis", marks: 2 },
+        { part: "Management of AOE and otomycosis", marks: 3 },
+        { part: "Malignant otitis externa", marks: 3 },
+      ],
+      keywords: ["otitis externa", "otomycosis", "furunculosis", "aural toilet", "malignant otitis externa", "Pseudomonas", "diabetes"],
+    },
+    {
+      id: "eye-ent-otitis-externa-t2",
+      paper: "II",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Write a short note on malignant (necrotising) otitis externa.",
+      openingLines: [
+        "Malignant otitis externa is a progressive osteomyelitis of the external canal, temporal bone and skull base, caused mostly by Pseudomonas aeruginosa.",
+        "It occurs chiefly in elderly, poorly controlled diabetics and immunocompromised patients and is called malignant because of its relentless spread and mortality.",
+      ],
+      answer: [
+        {
+          heading: "Pathogenesis",
+          points: [
+            "Diabetic microangiopathy and impaired neutrophils; spread via **fissures of Santorini** to stylomastoid and jugular foramina.",
+          ],
+        },
+        {
+          heading: "Clinical features",
+          points: [
+            "Severe night pain, purulent discharge, **granulation on canal floor** at bony-cartilaginous junction.",
+            "**Facial palsy** first; then IX, X, XI, XII; V and VI at the petrous apex.",
+          ],
+        },
+        {
+          heading: "Investigations",
+          points: [
+            "ESR/CRP raised, blood glucose; culture and **biopsy** to exclude carcinoma.",
+            "CT for bone erosion, MRI for extent; Tc-99m to diagnose, gallium or FDG PET-CT to monitor.",
+          ],
+        },
+        {
+          heading: "Treatment",
+          points: [
+            "Admit; antipseudomonal antibiotics (ciprofloxacin, ceftazidime, piperacillin-tazobactam) for **at least 6 weeks**.",
+            "Tight glucose control, daily aural toilet, limited surgical debridement; follow up 12 months.",
+          ],
+        },
+      ],
+      mustDraw: ["Flow chart of spread from canal to cranial nerves"],
+      markSplit: [
+        { part: "Definition and pathogenesis", marks: 1 },
+        { part: "Clinical features", marks: 1.5 },
+        { part: "Investigations", marks: 1 },
+        { part: "Treatment", marks: 1.5 },
+      ],
+      keywords: ["malignant otitis externa", "necrotising otitis externa", "Pseudomonas", "skull base osteomyelitis", "facial palsy"],
+    },
+  ],
+  references: [
+    "Rosenfeld RM et al. Clinical Practice Guideline: Acute Otitis Externa. Otolaryngol Head Neck Surg 2014 (AAO-HNSF)",
+    "Hopkins ME et al. A retrospective review and multi-specialty, evidence-based guideline for the management of necrotising otitis externa. J Laryngol Otol 2020",
+    "Cohen D, Friedman P. The diagnostic criteria of malignant external otitis. J Laryngol Otol 1987",
+    "Scott-Brown's Otorhinolaryngology Head and Neck Surgery, 8th edition, 2018 - Otitis externa and necrotising otitis externa",
+    "Dhingra PL, Dhingra S. Diseases of Ear, Nose and Throat and Head and Neck Surgery, 8th edition, 2022",
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025 - Infections of the upper respiratory tract and ear; osteomyelitis",
+    "Anjana RM et al. Metabolic non-communicable disease health report of India: the ICMR-INDIAB national cross-sectional study (ICMR-INDIAB-17). Lancet Diabetes Endocrinol 2023",
+    "ICMR Standard Treatment Workflows - ENT; MoHFW NP-NCD operational guidelines",
+  ],
+});
+
 export default topics;
