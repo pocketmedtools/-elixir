@@ -193,23 +193,16 @@ topics.push({
       ],
     },
     {
-      heading: "Referral, follow-up and monitoring",
+      heading: "Referral, follow-up, prevention and programme links",
       points: [
         "Every HIV-positive pregnant woman is **linked to the ART centre or Link ART centre** with the ICTC counsellor and an outreach worker; the PPTCT register tracks her and the baby until 18 months (the **mother-baby pair cohort**). [NACO 2021]",
         "Monitor **adherence** at every visit (pill count, missed doses), side effects and viral load; a viral load over 1000 copies/mL calls for **enhanced adherence counselling** and repeat test after 3 months, then switch if still high. [NACO 2021]",
         "**Syphilis follow-up**: repeat quantitative RPR at **28-32 weeks and at delivery** (monthly where reinfection is likely); expect a **fourfold fall within 6-12 months**; a fourfold rise means reinfection or failure - re-treat and retest the partner. [CDC STI guidelines 2021]",
         "**HBsAg-positive woman**: ALT and HBV DNA at 24-28 weeks, ALT monthly while on tenofovir, delivery in a facility with HBIG, and lifelong follow-up every 6-12 months (ALT, HBV DNA; ultrasound and AFP for HCC surveillance if cirrhotic or over 40). [WHO HBV guidelines 2024]",
         "Refer the same day for **labour in a woman with unknown status in a facility without testing**, suspected acute HIV, HIV with suspected opportunistic infection or TB, jaundice or coagulopathy in HBV, and syphilis with fetal hydrops on ultrasound. [MoHFW 2024]",
-        "Track the baby: **NVP adherence, cotrimoxazole, DNA PCR at 6 weeks, immunisation including BCG**, growth monitoring, and final antibody test at 18 months. [NACO 2021]",
-      ],
-    },
-    {
-      heading: "Prevention, counselling and programme links",
-      points: [
         "**The four prongs of PPTCT/EMTCT (WHO)**: (1) primary prevention of HIV and syphilis in women of reproductive age; (2) preventing unintended pregnancy in women with HIV; (3) preventing transmission from women with HIV to their infants; (4) care, treatment and support for the mother, child and family. [WHO 2021]",
         "**Pre-test counselling** is brief and group-based in ANC with an **opt-out** offer; **post-test counselling** covers disclosure, partner testing, ART adherence, infant prophylaxis, feeding choice, family planning and positive living. [NACO 2016]",
         "**Contraception for women with HIV**: dual protection - condoms plus an effective method; all methods are permitted (MEC category 1-2), though rifampicin reduces implant and pill efficacy; dolutegravir has **no significant interaction with hormonal contraception**. [WHO MEC 2015]",
-        "**Hepatitis B vaccination** (birth dose within 24 hours for every baby under UIP, HBIG for exposed babies) is the main tool for HBV elimination; also vaccinate HBsAg-negative high-risk adults, partners and health workers. [MoHFW UIP 2024]",
         "Programme links: **NACP Phase V** (ICTC, ART centres, Targeted Interventions, Suraksha clinics for STI), **NVHCP** (HBV and HCV), **RCH and PMSMA** (ANC screening), **JSSK** (free testing and delivery) and the RCH/MCP card where the results are recorded. [MoHFW 2024]",
         "Stigma reduction and legal protection under the **HIV and AIDS (Prevention and Control) Act 2017** - confidentiality, informed consent for testing and no discrimination in health care. [HIV/AIDS Act 2017]",
       ],

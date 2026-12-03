@@ -200,25 +200,17 @@ topics.push({
       ],
     },
     {
-      heading: "Referral, follow-up and monitoring",
+      heading: "Referral, follow-up, prevention and national programme",
       points: [
         "**Refer urgently (same day)** for any complication sign: headache, vomiting, neck stiffness, drowsiness, vertigo, facial palsy, postauricular swelling, diplopia, seizure, or sudden pain in a chronically discharging ear. [Scott-Brown 8e]",
         "**Refer routinely to ENT** for every **unsafe ear** (attic or marginal perforation, cholesteatoma, polyp, granulation), discharge **persisting after 2-4 weeks** of aural toilet and topical drops, and for myringoplasty once dry. [ICMR STW]",
         "**Review at 2 weeks** after starting treatment: is the ear dry, is the perforation visible, what is the hearing - continuing discharge means culture and ENT review. [WHO CSOM 2004]",
         "**Children with CSOM**: audiometry or age-appropriate hearing assessment, review every **3 months** until dry and operated, and liaise with the school about seating and hearing. [WHO World Report on Hearing 2021]",
         "**After mastoid surgery**: cavity cleaning every **3-6 months**, audiogram, and **non-EPI DWI MRI or second look at about 1 year** after CWU surgery. [Scott-Brown 8e]",
-        "**Teach the family red flags** in writing and the technique of dry mopping and drop instillation. [WHO CSOM 2004]",
-      ],
-    },
-    {
-      heading: "Prevention, counselling and national programme",
-      points: [
         "**Prevent AOM**: breastfeeding, upright feeding, no smoking at home, clean cooking fuel, hand hygiene, and **pneumococcal (PCV) and influenza vaccination** under the Universal Immunization Programme. [WHO World Report on Hearing 2021]",
-        "**Treat AOM promptly** and follow up perforations until healed - the key primary-care step that stops CSOM developing. [WHO CSOM 2004]",
         "**NPPCD** (launched 2006-07) aims at early identification, treatment and rehabilitation of ear problems, with training of health workers and ENT services at district hospitals. [MoHFW NPPCD]",
         "**Ayushman Arogya Mandir** (Comprehensive Primary Health Care) includes an **ENT care service package** - ear discharge recognition, aural toilet and referral. [MoHFW CPHC ENT]",
         "**RBSK** screens children from birth to 18 years for the 4 Ds, including **otitis media** and hearing impairment, and refers to the District Early Intervention Centre. [MoHFW RBSK]",
-        "**WHO H.E.A.R.I.N.G. package** lists infection prevention, ear and hearing assessment, and access to surgery among priority interventions for ear and hearing care. [WHO World Report on Hearing 2021]",
       ],
     },
     {

@@ -926,4 +926,475 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "preventive-essential-obstetric-care-fru",
+  title: "Essential and Emergency Obstetric Care, FRUs and JSSK",
+  oneLiner:
+    "**Emergency obstetric care (EmOC)** is the set of **signal functions** that treat the complications causing most maternal deaths - **basic EmOC (BEmOC)** has seven (parenteral antibiotics, uterotonics and anticonvulsants, manual removal of placenta, removal of retained products, assisted vaginal delivery and neonatal resuscitation) and **comprehensive EmOC (CEmOC)** adds **caesarean section and blood transfusion** - delivered in India at 24x7 PHCs and **First Referral Units**, with **JSY** cash incentives and **JSSK** free, cashless care and transport removing the financial barrier to reach them.",
+  frequency: "core",
+  keywords: [
+    "EmOC",
+    "BEmOC",
+    "CEmOC",
+    "EmONC",
+    "signal functions",
+    "First Referral Unit",
+    "FRU",
+    "Janani Suraksha Yojana",
+    "JSY",
+    "Janani Shishu Suraksha Karyakram",
+    "JSSK",
+    "102 ambulance",
+    "three delays model",
+    "maternal mortality ratio",
+    "LSAS",
+    "delivery points L1 L2 L3",
+    "LaQshya",
+    "SUMAN",
+    "PMSMA",
+    "MPDSR",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Essential obstetric care** is the care every pregnant woman needs - antenatal care, clean and skilled delivery, postnatal care and family planning - while **EmOC** is the care the **about 15% of pregnant women who develop a life-threatening complication** need, usually unpredictably. [WHO 2009]",
+        "**EmOC signal functions** (WHO/UNFPA/UNICEF/AMDD handbook 2009) are a short list of life-saving interventions used to classify a facility as **basic (7 functions)** or **comprehensive (9 functions)** - a facility qualifies only if it performed each function in the last **3 months**. [WHO 2009]",
+        "**Global**: about **260 000 maternal deaths in 2023, MMR 197 per 100 000 live births**, over 90% in low- and lower-middle-income countries; SDG 3.1 target is a global MMR **below 70 by 2030**. [WHO Trends in MMR 2025]",
+        "**India**: MMR fell from **130 (SRS 2014-16)** to **97 (SRS 2018-20)** and **93 (SRS 2019-21)**; India achieved the NHP 2017 target of 100 and is approaching the SDG target, with Kerala lowest and Assam, MP and UP highest. [SRS 2024]",
+        "**Institutional delivery** rose from 38.7% (NFHS-3) to **78.9% (NFHS-4)** and **88.6% (NFHS-5, 2019-21)**, driven largely by JSY and JSSK. [NFHS-5 2021]",
+        "**Causes of maternal death in India** (SRS): **haemorrhage about 38%**, sepsis 11%, abortion 8%, hypertensive disorders 5%, obstructed labour 5%, and other conditions (anaemia, indirect causes) 34% - almost all treatable by EmOC signal functions. [SRS 2001-03]",
+        "The **WHO lifetime risk** of maternal death is about 1 in 210 globally but much higher in sub-Saharan Africa; maternal deaths are the most inequitable health indicator between rich and poor countries. [WHO 2025]",
+      ],
+    },
+    {
+      heading: "Why women die: the three delays and risk factors",
+      points: [
+        "**Three delays model (Thaddeus and Maine 1994)**: **Delay 1** - in deciding to seek care; **Delay 2** - in reaching a facility; **Delay 3** - in receiving adequate care at the facility. [Thaddeus and Maine 1994]",
+        "**Delay 1** comes from not recognising danger signs, low status of women, cost fears and preference for home delivery - countered by birth preparedness, ASHA counselling and JSY/JSSK. [MoHFW 2013]",
+        "**Delay 2** comes from distance, terrain, no transport and cost - countered by **free 102/108 ambulances under JSSK** and birth waiting homes in hilly and tribal areas. [MoHFW 2013]",
+        "**Delay 3** comes from non-functional facilities, absent specialists, no blood or drugs - the delay that **EmOC and functional FRUs** directly target. [WHO 2009]",
+        "**High-risk factors**: age under 18 or over 35, parity 4 or more, short birth interval, **severe anaemia (Hb under 7 g/dL)**, previous caesarean, hypertension, diabetes, twins, malpresentation, previous PPH or stillbirth. [MoHFW PMSMA 2016]",
+        "Most complications cannot be predicted by risk scoring - **every pregnancy is at risk**, which is why access to EmOC for all, not risk screening alone, reduces MMR. [WHO 2009]",
+        "Social determinants - poverty, female illiteracy, early marriage, anaemia (**57% of women 15-49 anaemic in NFHS-5**) - underlie all three delays. [NFHS-5 2021]",
+      ],
+    },
+    {
+      heading: "Mechanism: why the signal functions save lives",
+      points: [
+        "**PPH** kills fastest (median 2 hours from onset to death) - **atonic uterus** accounts for about 70%, so **parenteral uterotonics** (oxytocin) and **manual removal of placenta** address the commonest mechanism. [Williams 26e]",
+        "**Eclampsia**: endothelial dysfunction from placental ischaemia causes cerebral vasospasm and oedema; **magnesium sulfate** stabilises neuronal membranes and cerebral vessels, halving recurrent fits compared with diazepam (Collaborative Eclampsia Trial 1995) and reducing eclampsia by 58% in pre-eclampsia (Magpie 2002). [Williams 26e]",
+        "**Puerperal and post-abortion sepsis** follows ascending polymicrobial infection after prolonged labour, retained products or unsafe abortion - **parenteral antibiotics** and **removal of retained products (MVA)** remove the source. [Williams 26e]",
+        "**Obstructed labour** leads to uterine rupture, sepsis and obstetric fistula - prevented by **partograph use**, **assisted vaginal delivery** and timely **caesarean section**. [WHO 2009]",
+        "**Birth asphyxia** is the third-commonest cause of neonatal death - **bag-and-mask ventilation within the golden minute** is why neonatal resuscitation is a BEmOC function. [NRP 2021]",
+        "**Blood transfusion** is a CEmOC function because severe PPH, abruption and ruptured ectopic need volume and oxygen-carrying capacity that crystalloid alone cannot provide. [WHO 2009]",
+      ],
+    },
+    {
+      heading: "Classification: BEmOC and CEmOC signal functions and delivery points",
+      points: [
+        "**BEmOC (7 signal functions)**: (1) **parenteral antibiotics**, (2) **parenteral uterotonics**, (3) **parenteral anticonvulsants** (MgSO4), (4) **manual removal of placenta**, (5) **removal of retained products** (MVA), (6) **assisted vaginal delivery** (vacuum or forceps), (7) **basic neonatal resuscitation** (bag and mask). [WHO 2009]",
+        "**CEmOC (9 signal functions)**: all seven BEmOC functions plus (8) **caesarean section** and (9) **blood transfusion**. [WHO 2009]",
+        "**UN benchmark**: at least **5 EmOC facilities, including at least 1 CEmOC facility, per 500 000 population**, distributed geographically. [WHO 2009]",
+        "**India's delivery-point levels (RMNCH+A 2013)**: **L1** - sub-centre/PHC conducting normal deliveries; **L2** - 24x7 PHC/non-FRU CHC providing **BEmOC**; **L3** - **FRU** (CHC, SDH, DH, medical college) providing **CEmOC**. [MoHFW RMNCH+A 2013]",
+        "**EmONC** (emergency obstetric and newborn care) is the newer term used by WHO, adding newborn care (warmth, breastfeeding, kangaroo care, antibiotics) to the obstetric signal functions. [WHO 2023]",
+        "In India BEmOC is the expected standard of **24x7 PHCs** and CEmOC of **FRUs**; IPHS 2022 lists these as essential services. [IPHS 2022]",
+      ],
+    },
+    {
+      heading: "Recognising obstetric emergencies at primary care",
+      points: [
+        "**Danger signs in pregnancy** taught to every woman: **vaginal bleeding**, convulsions, severe headache with blurred vision, high fever, severe abdominal pain, fast or difficult breathing, **reduced fetal movements**, leaking fluid, swelling of face and hands. [MoHFW 2016]",
+        "**Labour danger signs**: labour over 12 hours, partograph crossing the **action line**, prolonged second stage, abnormal fetal heart rate (under 110 or over 160/min), meconium, cord prolapse. [WHO 2018]",
+        "**Postpartum danger signs**: bleeding soaking more than one pad in 5 minutes, foul lochia, fever, convulsions, breathlessness, calf pain. [MoHFW 2016]",
+        "**Shock index** (heart rate/systolic BP) **of 1 or more** in PPH predicts need for transfusion and referral; **0.9 or more** is a warning. [WHO 2023]",
+        "**Severe pre-eclampsia**: BP 160/110 or more, proteinuria with headache, epigastric pain, visual symptoms, oliguria or platelets under 100 000. [ACOG 2020]",
+        "**Sepsis**: temperature 38 °C or more with tachycardia, foul lochia, uterine tenderness - use the **qSOFA/maternal early warning** chart to escalate. [WHO 2017]",
+      ],
+    },
+    {
+      heading: "First Referral Unit (FRU): definition, services and staffing",
+      points: [
+        "An **FRU** is a facility - CHC, sub-district or district hospital - **equipped to provide round-the-clock CEmOC**, i.e. all nine signal functions, including caesarean section and blood transfusion. [MoHFW FRU Guidelines 2004]",
+        "**Three critical determinants** of a functional FRU: **(1) surgical intervention (caesarean section) on a 24-hour basis, (2) newborn care on a 24-hour basis, (3) blood storage unit on a 24-hour basis**. [MoHFW FRU Guidelines 2004]",
+        "**Staffing**: **obstetrician or an MBBS doctor trained in EmOC**, **anaesthetist or MO trained in LSAS** (life-saving anaesthesia skills), **paediatrician** or trained MO, staff nurses for 24-hour cover, lab technician. [MoHFW FRU Guidelines 2004]",
+        "**Task sharing**: MoHFW with FOGSI runs **16-week EmOC training** and **18-week LSAS training** for MBBS medical officers so CHCs without specialists can function as FRUs. [MoHFW 2009]",
+        "**Infrastructure**: functional **labour room and operation theatre**, **blood storage unit** (licensed, linked to a blood bank), **newborn care corner and stabilisation unit (NBSU)**, 24-hour lab, ambulance, drugs and equipment. [IPHS 2022]",
+        "**Services**: all antenatal, intranatal and postnatal care, management of all obstetric emergencies, MTP and post-abortion care, family planning including **sterilisation and IUCD**, RTI/STI care and newborn care. [MoHFW FRU Guidelines 2004]",
+        "**Norm**: about **one FRU per 500 000 population** (one CEmOC per 5 lakh, matching the UN benchmark), with priority to districts and blocks with high MMR. [MoHFW RMNCH+A 2013]",
+        "Many CHCs designated as FRUs are not functional because of **shortage of specialists** (Rural Health Statistics shows large vacancies of obstetricians, paediatricians and anaesthetists at CHCs). [RHS 2022-23]",
+      ],
+    },
+    {
+      heading: "Janani Suraksha Yojana (JSY)",
+      points: [
+        "**JSY** was launched on **12 April 2005** under NRHM as a **100% centrally sponsored conditional cash transfer** to promote **institutional delivery** among poor pregnant women, replacing the National Maternity Benefit Scheme. [MoHFW JSY Guidelines 2006]",
+        "States are divided into **Low Performing States (LPS)** - UP, Uttarakhand, Bihar, Jharkhand, MP, Chhattisgarh, Assam, Rajasthan, Odisha and J&K - and **High Performing States (HPS)**. [MoHFW JSY Guidelines 2006]",
+        "**Eligibility**: in **LPS all pregnant women** delivering in government or accredited private facilities; in **HPS, BPL, SC and ST women**; the earlier restriction to age 19 or more and two live births was removed. [MoHFW 2013]",
+        "**Cash (rural)**: LPS - **mother ₹1400, ASHA ₹600**; HPS - mother ₹700, ASHA ₹600. **Cash (urban)**: LPS - mother ₹1000, ASHA ₹400; HPS - mother ₹600, ASHA ₹400. [MoHFW JSY Guidelines 2006]",
+        "**Home delivery**: BPL women choosing home delivery receive **₹500** per delivery, regardless of age and number of children. [MoHFW JSY Guidelines 2006]",
+        "Up to **₹1500** may be used to hire a private specialist for **caesarean section** where none is available in the government facility. [MoHFW JSY Guidelines 2006]",
+        "The **ASHA** is the link worker - registers the woman, ensures **at least 3 ANC visits**, TT/Td and IFA, birth preparedness, escort to the facility and a postnatal visit; payment is made by **DBT** to the mother's bank account. [MoHFW 2013]",
+        "JSY increased institutional delivery but initially also **overloaded facilities and shortened postpartum stay**, which JSSK and the 48-hour stay norm then addressed. [Lancet 2010]",
+      ],
+    },
+    {
+      heading: "Janani Shishu Suraksha Karyakram (JSSK)",
+      points: [
+        "**JSSK** was launched on **1 June 2011** (Mewat, Haryana) to eliminate **out-of-pocket expenditure** for pregnant women and sick newborns in public health institutions. [MoHFW JSSK Guidelines 2011]",
+        "**Entitlements for pregnant women**: **free and cashless delivery**, **free caesarean section**, free drugs and consumables, **free diagnostics** (blood, urine, ultrasound), **free diet** during stay (**up to 3 days normal delivery, 7 days caesarean**), **free blood**. [MoHFW JSSK Guidelines 2011]",
+        "**Free transport**: **home to facility**, **between facilities on referral**, and **drop back home after 48 hours** - plus **exemption from all user charges**. [MoHFW JSSK Guidelines 2011]",
+        "**Entitlements for sick newborns** originally up to 30 days, **extended in 2013 to sick infants up to 1 year**: free treatment, drugs, diagnostics, blood, transport and user-charge exemption. [MoHFW 2013]",
+        "In **2013 JSSK was extended to antenatal and postnatal complications** (up to 6 weeks after delivery), not only delivery. [MoHFW 2013]",
+        "**JSY is a cash incentive; JSSK is a service entitlement** - a woman may receive both, and JSSK applies to **all pregnant women in public facilities irrespective of income or caste**. [MoHFW JSSK Guidelines 2011]",
+        "Free diet, drugs and diagnostics are monitored through grievance redressal (**104 helpline**), display of entitlements at facilities and exit interviews. [MoHFW 2013]",
+      ],
+    },
+    {
+      heading: "Referral transport and linkage",
+      points: [
+        "**102 (Janani/patient transport ambulance)**: free, dial-up transport for pregnant women and sick infants under JSSK - home to facility, inter-facility referral and drop back. [MoHFW 2013]",
+        "**108 Emergency Response Service**: emergency ambulances (basic and advanced life support) for all emergencies including obstetric. [MoHFW 2013]",
+        "State models: **Janani Express (MP)**, **Mamta Vahan**, boat ambulances in Assam, bike ambulances in tribal and hilly areas; **birth waiting homes** near FRUs for remote women. [NHM 2019]",
+        "**Pre-referral treatment** is the responsibility of the referring facility: start IV line, **oxytocin** for PPH, **MgSO4 loading dose** for eclampsia, first dose of antibiotics, keep the woman warm, send a **referral slip** and inform the FRU by phone. [MoHFW SBA 2010]",
+        "**Accompanying health worker** (ANM/ASHA) and **blood donor** from the family travel with the patient; the receiving facility sends back a **feedback note**. [MoHFW 2013]",
+        "**Ambulance response time** targets are about 20-30 minutes in urban areas and longer in rural areas; GPS tracking and call-centre dispatch monitor it. [NHM 2019]",
+      ],
+    },
+    {
+      heading: "Management of the major obstetric emergencies (IPD/FRU protocols)",
+      points: [
+        "**Active management of third stage (AMTSL)** for every birth: **oxytocin 10 IU IM** within 1 minute of delivery, controlled cord traction and uterine assessment - **misoprostol 600 microgram orally** where oxytocin is not available (home or community). [WHO 2018]",
+        "**PPH bundle (E-MOTIVE / WHO 2023)**: early detection with a **calibrated drape**, then uterine massage, **oxytocin 10-40 IU in 1 L infusion**, **tranexamic acid 1 g IV over 10 minutes within 3 hours** of birth (repeat once after 30 minutes if bleeding continues), IV fluids and examination for the cause. [WHO 2023]",
+        "Refractory PPH: **non-pneumatic anti-shock garment (NASG)** and **uterine balloon tamponade** as bridge to surgery (compression sutures, uterine artery ligation, hysterectomy) at the FRU. [WHO 2023]",
+        "**Eclampsia - Pritchard regimen (used in India)**: loading **4 g 20% MgSO4 IV over 15-20 minutes plus 10 g 50% IM (5 g each buttock)**, maintenance **5 g IM 4-hourly** in alternate buttocks for **24 hours** after the last fit or delivery. [MoHFW 2010]",
+        "Monitor MgSO4: **knee jerk present, respiratory rate 16/min or more, urine output 30 mL/h or more**; antidote **calcium gluconate 1 g (10 mL of 10%) IV over 10 minutes**. [MoHFW 2010]",
+        "**Severe hypertension**: **labetalol 20 mg IV** (repeat 40-80 mg every 10 minutes, max 300 mg) or **nifedipine 10 mg oral** every 20-30 minutes; aim for BP below 160/110; deliver after stabilisation. [ACOG 2020]",
+        "**Puerperal sepsis**: **ampicillin 2 g IV 6-hourly + gentamicin 5 mg/kg IV daily + metronidazole 500 mg IV 8-hourly** until afebrile for 48 hours, plus fluids and source control (evacuation of retained products). [WHO 2015]",
+        "**Obstructed labour**: rehydrate, catheterise, antibiotics, and deliver by caesarean section (or vacuum if the head is low and conditions met) - never augment with oxytocin. [WHO 2017]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Severe anaemia in pregnancy** (Hb under 7 g/dL): blood transfusion near term or with heart failure, IV iron (ferric carboxymaltose) in the second and third trimester under **Anaemia Mukt Bharat**; deliver at an FRU. [AMB 2018]",
+        "**Previous caesarean section**: plan delivery at an FRU (CEmOC) - trial of labour only where emergency CS is possible within 30 minutes. [FOGSI 2023]",
+        "**Adolescent pregnancy**: higher risk of eclampsia, obstructed labour and preterm birth - register early under RKSK and ensure institutional delivery. [MoHFW 2014]",
+        "**Hilly, tribal and remote areas**: birth waiting homes, boat or bike ambulances, and **ANMs trained as SBAs** with misoprostol and MgSO4 loading dose. [NHM 2019]",
+        "**Unsafe abortion**: post-abortion care (MVA, antibiotics, contraception) is a BEmOC function; the MTP Amendment Act 2021 widened safe-abortion access up to 24 weeks for special categories. [MTP Act 2021]",
+        "**COVID-19 and other pandemics** disrupted ANC and institutional births; maternal deaths rose in 2021, showing that EmOC services must be protected as essential services. [WHO 2022]",
+      ],
+    },
+    {
+      heading: "Complications of inadequate EmOC and outcome measures",
+      points: [
+        "Without EmOC, a woman with severe PPH, eclampsia, sepsis or obstructed labour has a **high chance of death or long-term morbidity** - fistula, Sheehan syndrome, infertility, chronic pelvic pain. [WHO 2009]",
+        "**Near miss (maternal severe morbidity)**: a woman who nearly died but survived a complication - WHO near-miss criteria are used to audit FRU quality. [WHO 2011]",
+        "**Direct obstetric case fatality rate** in EmOC facilities should be **under 1%**. [WHO 2009]",
+        "**Caesarean section as a proportion of all births** in the population should be **5-15%**; below 5% shows unmet need, above 15% suggests overuse (now high in private and southern states). [WHO 2009]",
+        "**Met need for EmOC**: proportion of women with complications treated in EmOC facilities - target **100%**, estimated as 15% of expected births. [WHO 2009]",
+        "Maternal death has knock-on effects - the baby's risk of dying rises sharply, and older children drop out of school. [WHO 2025]",
+      ],
+    },
+    {
+      heading: "Monitoring: UN process indicators and maternal death review",
+      points: [
+        "**UN EmOC process indicators** (2009): (1) availability of EmOC facilities, (2) geographic distribution, (3) proportion of all births in EmOC facilities, (4) **met need for EmOC**, (5) **CS as a proportion of all births**, (6) **direct obstetric case fatality rate**, (7) intrapartum and very early neonatal death rate, (8) proportion of maternal deaths due to indirect causes. [WHO 2009]",
+        "**Maternal Death Review (MDR, 2010)**, now **MPDSR** (Maternal and Perinatal Death Surveillance and Response): **facility-based** review and **community-based** verbal autopsy for every maternal death, with action on findings. [MoHFW MDSR 2017]",
+        "Every maternal death is **notifiable within 24 hours** to the district; the district MDR committee chaired by the **District Collector** reviews it. [MoHFW MDSR 2017]",
+        "**HMIS indicators**: institutional deliveries, CS rate by facility, number of FRUs and 24x7 PHCs functional, JSY beneficiaries, 102 trips, and **RCH portal** name-based tracking of pregnant women. [MoHFW 2023]",
+        "**LaQshya** (2017) certifies labour rooms and maternity OTs against NQAS; **SUMAN** (2019) assures **zero tolerance for denial of services** and free care. [MoHFW LaQshya 2017]",
+      ],
+    },
+    {
+      heading: "Related programmes and the family physician's role",
+      points: [
+        "**PMSMA** (2016): free, assured ANC by specialists on the **9th of every month** in the second and third trimesters; **extended PMSMA (2022)** gives high-risk women up to 3 additional visits with financial incentives for tracking. [MoHFW PMSMA 2022]",
+        "**SUMAN** (Surakshit Matritva Aashwasan, October 2019): assured, dignified, respectful, free care for every woman and newborn, with **zero tolerance for preventable deaths**. [MoHFW SUMAN 2019]",
+        "**Midwifery initiative (2018)**: **Nurse Practitioners in Midwifery** in midwifery-led care units at FRUs to reduce over-medicalisation and CS rates; first batches deployed from 2023. [MoHFW 2018]",
+        "**PMMVY** (MWCD): **₹5000** maternity benefit for the first child in instalments, and **₹6000 for a second girl child** (Mission Shakti, 2022). [MWCD 2022]",
+        "The family physician **registers early, identifies high-risk women**, ensures birth preparedness and the facility plan (L1, L2 or L3), gives **pre-referral treatment** and follows up mother and baby postnatally (see the Maternal Mortality topic for programme detail). [MoHFW 2016]",
+        "Explain **JSY and JSSK entitlements** to every pregnant woman - many still pay for drugs, diagnostics and transport because they do not know they are free. [MoHFW 2013]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates (2023-2026)",
+      points: [
+        "**WHO Trends in Maternal Mortality (April 2025)**: global MMR **197** in 2023, about **260 000 deaths** - progress has stalled since 2016. [WHO 2025]",
+        "**SRS Special Bulletin**: India MMR **93 per 100 000 (2019-21)**; a later bulletin reported a further fall - India has met the NHP target of 100 and is nearing the SDG target of 70. [SRS 2024]",
+        "**WHO 2023 PPH consensus and E-MOTIVE trial (NEJM 2023)**: objective measurement with a calibrated drape plus the **first-response bundle** reduced severe PPH, laparotomy or death by about **60%**. [E-MOTIVE 2023]",
+        "**WHO/FIGO/ICM consolidated PPH guideline (2025)** endorses early detection, the MOTIVE bundle, tranexamic acid and **heat-stable carbetocin** as an alternative to oxytocin where cold chain is poor. [WHO 2025]",
+        "**IPHS 2022** lists BEmOC at 24x7 PHCs and CEmOC with obstetric HDU at FRUs and district hospitals as essential services. [IPHS 2022]",
+        "**Extended PMSMA (2022)** and **MPDSR guidelines** strengthen tracking of high-risk pregnancies and audit of deaths. [MoHFW 2022]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Classic question: **list BEmOC and CEmOC signal functions** - write all 7, then add CS and blood transfusion for 9; quote the **5 per 500 000 with 1 CEmOC** benchmark.",
+        "**FRU** = three critical determinants: **CS, newborn care and blood storage, all 24 hours** - write them first.",
+        "**Common mistake**: confusing JSY (**cash incentive, 2005**) with JSSK (**free entitlements and transport, 2011**).",
+        "Quote the **three delays model** and link each delay to a programme (birth preparedness, 102 ambulance, functional FRU).",
+        "Know the **JSY cash table** for LPS rural (₹1400 + ₹600) - it is a frequent short question.",
+        "Viva: \"What is the CS rate benchmark?\" - **5-15%**; \"Case fatality rate target?\" - **under 1%**; \"MgSO4 antidote?\" - **calcium gluconate 1 g IV**.",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "EmOC signal functions (WHO 2009)",
+      columns: ["Signal function", "BEmOC", "CEmOC", "Treats"],
+      rows: [
+        ["Parenteral antibiotics", "Yes", "Yes", "Puerperal and post-abortion sepsis"],
+        ["Parenteral uterotonics (oxytocin)", "Yes", "Yes", "PPH"],
+        ["Parenteral anticonvulsants (MgSO4)", "Yes", "Yes", "Eclampsia and severe pre-eclampsia"],
+        ["Manual removal of placenta", "Yes", "Yes", "Retained placenta, PPH"],
+        ["Removal of retained products (MVA)", "Yes", "Yes", "Incomplete abortion, secondary PPH"],
+        ["Assisted vaginal delivery (vacuum/forceps)", "Yes", "Yes", "Prolonged second stage, fetal distress"],
+        ["Basic neonatal resuscitation (bag and mask)", "Yes", "Yes", "Birth asphyxia"],
+        ["Caesarean section", "No", "Yes", "Obstructed labour, fetal distress, placenta praevia"],
+        ["Blood transfusion", "No", "Yes", "Severe haemorrhage, severe anaemia"],
+      ],
+    },
+    {
+      heading: "Delivery points and the First Referral Unit",
+      columns: ["Level", "Facility", "Services", "Minimum staff"],
+      rows: [
+        ["L1", "Sub-centre / PHC", "Normal delivery, AMTSL, pre-referral MgSO4 and antibiotics, newborn care", "ANM/SN trained as SBA"],
+        ["L2", "24x7 PHC / non-FRU CHC", "BEmOC - 7 signal functions, NBCC", "MO, 3 staff nurses for 24 h"],
+        ["L3 (FRU)", "CHC, SDH, DH, medical college", "CEmOC - 9 signal functions, 24 h CS, blood storage, SNCU/NBSU", "Obstetrician or EmOC-trained MO, anaesthetist or LSAS-trained MO, paediatrician, staff nurses, lab technician"],
+      ],
+    },
+    {
+      heading: "JSY cash assistance",
+      columns: ["Category", "Rural - mother", "Rural - ASHA", "Urban - mother / ASHA"],
+      rows: [
+        ["Low Performing States (all women)", "₹1400", "₹600", "₹1000 / ₹400"],
+        ["High Performing States (BPL, SC, ST)", "₹700", "₹600", "₹600 / ₹400"],
+        ["Home delivery (BPL)", "₹500", "-", "₹500 / -"],
+        ["CS in government facility without specialist", "Up to ₹1500 to hire specialist", "-", "Same"],
+      ],
+    },
+    {
+      heading: "JSY versus JSSK",
+      columns: ["Feature", "JSY", "JSSK", "Common ground"],
+      rows: [
+        ["Launched", "12 April 2005 (NRHM)", "1 June 2011", "Both under NHM"],
+        ["Nature", "Conditional cash transfer", "Free service entitlements", "Promote institutional delivery"],
+        ["Beneficiaries", "All women in LPS; BPL/SC/ST in HPS", "All pregnant women and sick infants up to 1 year in public facilities", "ASHA facilitates"],
+        ["Covers", "Cash for mother and ASHA", "Free delivery, CS, drugs, diagnostics, diet, blood, transport both ways", "Reduces out-of-pocket spending"],
+      ],
+    },
+    {
+      heading: "Drugs in emergency obstetric care",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Oxytocin", "10 IU IM (AMTSL); PPH 10-40 IU in 1 L NS/RL IV", "Infusion till uterus contracted", "Water intoxication with large volumes; avoid IV bolus"],
+        ["Misoprostol", "600 microgram oral (prevention); 800 microgram sublingual (treatment)", "Single dose", "Shivering, fever, diarrhoea"],
+        ["Tranexamic acid", "1 g IV over 10 min within 3 h of birth", "Repeat 1 g after 30 min if bleeding continues", "Thrombosis; not after 3 h"],
+        ["Magnesium sulfate (Pritchard)", "4 g IV (20%) over 15-20 min + 10 g IM (50%), then 5 g IM 4-hourly", "24 h after last fit or delivery", "Loss of reflexes, respiratory depression; check knee jerk, RR 16 or more, urine 30 mL/h"],
+        ["Calcium gluconate", "1 g (10 mL of 10%) IV over 10 min", "Single dose, repeat as needed", "Antidote for MgSO4 toxicity; bradycardia if fast"],
+        ["Labetalol", "20 mg IV, then 40-80 mg every 10 min", "Max 300 mg", "Avoid in asthma, heart block"],
+        ["Ampicillin + gentamicin + metronidazole", "2 g IV 6-hourly + 5 mg/kg IV daily + 500 mg IV 8-hourly", "Until afebrile 48 h", "Gentamicin ototoxicity and nephrotoxicity"],
+      ],
+    },
+    {
+      heading: "UN process indicators for EmOC",
+      columns: ["Indicator", "Acceptable level", "What it tells", "Data source"],
+      rows: [
+        ["EmOC facilities per 500 000", "5 or more, at least 1 CEmOC", "Availability", "Facility survey"],
+        ["Proportion of births in EmOC facilities", "Rising towards all births", "Utilisation", "HMIS"],
+        ["Met need for EmOC", "100% of estimated 15% with complications", "Access for complications", "Facility records"],
+        ["CS as proportion of all births", "5-15%", "Access to and overuse of surgery", "HMIS"],
+        ["Direct obstetric case fatality rate", "Under 1%", "Quality of care", "Facility records, MDR"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Vaginal bleeding soaking more than one pad in 5 minutes after delivery, or shock index of 1 or more - PPH: start bundle and refer to FRU",
+    "Convulsions, or BP 160/110 or more with headache or visual disturbance - give MgSO4 loading dose and refer",
+    "Fever over 38 °C with foul lochia or uterine tenderness - puerperal sepsis: IV antibiotics and refer",
+    "Labour over 12 hours or partograph crossing the action line - obstructed labour: refer to FRU for CS",
+    "Retained placenta beyond 30 minutes or with bleeding - manual removal at BEmOC/CEmOC facility",
+    "Hb under 7 g/dL near term or with breathlessness - severe anaemia: deliver at FRU with blood",
+    "Baby not breathing at birth - bag-and-mask ventilation within the golden minute",
+  ],
+  pearls: [
+    "**7 + 2**: seven BEmOC signal functions plus CS and blood transfusion make nine CEmOC functions.",
+    "BEmOC functions mnemonic - **\"AUA-MRAN\"**: Antibiotics, Uterotonics, Anticonvulsants, Manual removal, Retained products, Assisted delivery, Neonatal resuscitation.",
+    "**5 per 5 lakh with 1 CEmOC** is the UN benchmark.",
+    "FRU = **CS + newborn care + blood storage, 24 hours**.",
+    "**JSY = cash (2005); JSSK = free (2011)**.",
+    "JSSK diet: **3 days normal, 7 days CS**; transport **both ways**.",
+    "**Three delays**: decide, reach, receive.",
+    "MgSO4 safety: **knee jerk, RR 16, urine 30 mL/h**; antidote calcium gluconate.",
+    "CS rate benchmark **5-15%**; case fatality under **1%**.",
+  ],
+  mcqs: [
+    {
+      id: "preventive-essential-obstetric-care-fru-q1",
+      stem: "Which of the following signal functions distinguishes comprehensive EmOC from basic EmOC?",
+      options: ["Manual removal of placenta", "Assisted vaginal delivery", "Parenteral anticonvulsants", "Blood transfusion"],
+      answer: 3,
+      explanation:
+        "Comprehensive EmOC adds caesarean section and blood transfusion to the seven basic signal functions. Manual removal of placenta, assisted vaginal delivery and parenteral anticonvulsants (MgSO4) are all among the seven BEmOC functions expected at a 24x7 PHC.",
+      difficulty: "easy",
+    },
+    {
+      id: "preventive-essential-obstetric-care-fru-q2",
+      stem: "The three critical determinants of a functional First Referral Unit are round-the-clock availability of:",
+      options: [
+        "Caesarean section, newborn care and blood storage",
+        "Ultrasound, ICU and blood bank",
+        "Obstetrician, physician and surgeon",
+        "Ambulance, laboratory and pharmacy",
+      ],
+      answer: 0,
+      explanation:
+        "MoHFW FRU guidelines define three critical determinants: surgical intervention (caesarean section), newborn care and a blood storage unit, all on a 24-hour basis. An ICU, ultrasound or a full blood bank are desirable but not required, and the staffing need is an obstetrician (or EmOC-trained MO), anaesthetist (or LSAS-trained MO) and paediatrician, not a physician and surgeon.",
+      difficulty: "easy",
+    },
+    {
+      id: "preventive-essential-obstetric-care-fru-q3",
+      stem: "A rural woman from Bihar delivers in a government PHC. Under the Janani Suraksha Yojana she is entitled to:",
+      options: ["₹700 and the ASHA ₹600", "₹1000 and the ASHA ₹400", "₹1400 and the ASHA ₹600", "₹500 regardless of place of delivery"],
+      answer: 2,
+      explanation:
+        "Bihar is a Low Performing State, where all pregnant women delivering in a public or accredited facility in rural areas receive ₹1400, and the ASHA receives ₹600. ₹700 is the rural amount in High Performing States, ₹1000 with ₹400 is the urban LPS amount, and ₹500 is the home-delivery benefit for BPL women.",
+      difficulty: "moderate",
+    },
+    {
+      id: "preventive-essential-obstetric-care-fru-q4",
+      stem: "Which entitlement is provided under JSSK but NOT under JSY?",
+      options: [
+        "Free diet during stay for up to 3 days after normal delivery and 7 days after caesarean section",
+        "Cash incentive to the ASHA for facilitating institutional delivery",
+        "Cash assistance of ₹500 for home delivery in BPL women",
+        "Cash to hire a private specialist for caesarean section",
+      ],
+      answer: 0,
+      explanation:
+        "JSSK (2011) gives free, cashless services including diet for 3 days after normal delivery and 7 days after caesarean section, free drugs, diagnostics, blood and transport both ways. ASHA incentives, ₹500 for home delivery and up to ₹1500 to hire a specialist for caesarean are all features of the JSY cash-transfer scheme.",
+      difficulty: "moderate",
+    },
+    {
+      id: "preventive-essential-obstetric-care-fru-q5",
+      stem: "In a district of 2 million population, the minimum number of EmOC facilities recommended by the UN benchmark is:",
+      options: ["5 EmOC facilities including 1 CEmOC", "10 EmOC facilities including 2 CEmOC", "20 EmOC facilities including 4 CEmOC", "4 CEmOC facilities only"],
+      answer: 2,
+      explanation:
+        "The benchmark is at least 5 EmOC facilities, including at least 1 CEmOC, per 500 000 population. A district of 2 million therefore needs at least 20 EmOC facilities, of which at least 4 provide CEmOC. Five with one CEmOC is the figure for a single 500 000 unit, and 4 CEmOC alone ignores the basic facilities needed for geographic access.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "preventive-essential-obstetric-care-fru-t1",
+      paper: "IV",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "core",
+      question:
+        "What is emergency obstetric care (EmOC)? Describe the components of BEmOC and CEmOC, the requirements of a First Referral Unit, and the role of JSY and JSSK in reducing maternal mortality in India.",
+      openingLines: [
+        "About 15% of pregnant women develop a life-threatening complication that cannot be predicted; EmOC is the set of signal functions that treats these complications and prevents most maternal deaths.",
+        "India's MMR fell to 93 per 100 000 live births (SRS 2019-21) as institutional delivery rose to 88.6% (NFHS-5), largely through JSY, JSSK and functional FRUs.",
+      ],
+      answer: [
+        {
+          heading: "Burden and causes",
+          points: ["Haemorrhage 38%, sepsis 11%, abortion 8%, hypertension 5%, obstructed labour 5% (SRS); three delays model."],
+        },
+        {
+          heading: "BEmOC and CEmOC",
+          points: [
+            "BEmOC 7: parenteral antibiotics, uterotonics, anticonvulsants, manual removal of placenta, removal of retained products, assisted vaginal delivery, neonatal resuscitation.",
+            "CEmOC 9: plus caesarean section and blood transfusion; benchmark 5 per 500 000 with 1 CEmOC.",
+          ],
+        },
+        {
+          heading: "First Referral Unit",
+          points: [
+            "CHC/SDH/DH with 24 h CS, newborn care and blood storage; obstetrician or EmOC-trained MO, anaesthetist or LSAS-trained MO, paediatrician, nurses, lab; 1 per 5 lakh.",
+          ],
+        },
+        {
+          heading: "JSY",
+          points: ["2005 cash transfer; LPS all women, HPS BPL/SC/ST; rural LPS ₹1400 + ASHA ₹600; home delivery ₹500."],
+        },
+        {
+          heading: "JSSK",
+          points: ["2011 free delivery, CS, drugs, diagnostics, diet (3/7 days), blood, transport both ways; sick infants up to 1 year."],
+        },
+        {
+          heading: "Impact and gaps",
+          points: [
+            "Institutional delivery 38.7% to 88.6%; MMR fall; gaps - specialist shortage, non-functional FRUs, quality (LaQshya, SUMAN), rising CS in private sector; monitor UN process indicators and MPDSR.",
+          ],
+        },
+      ],
+      mustDraw: ["Table of 9 signal functions marking BEmOC and CEmOC", "Three delays model linked to interventions"],
+      markSplit: [
+        { part: "Definition, burden, three delays", marks: 2 },
+        { part: "BEmOC and CEmOC", marks: 3 },
+        { part: "FRU", marks: 2 },
+        { part: "JSY, JSSK and impact", marks: 3 },
+      ],
+      keywords: ["EmOC", "signal functions", "FRU", "JSY", "JSSK", "three delays", "MMR", "LSAS"],
+    },
+    {
+      id: "preventive-essential-obstetric-care-fru-t2",
+      paper: "IV",
+      kind: "differentiate",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Differentiate between Janani Suraksha Yojana (JSY) and Janani Shishu Suraksha Karyakram (JSSK).",
+      openingLines: [
+        "JSY (2005) is a conditional cash transfer to promote institutional delivery; JSSK (2011) is a package of free, cashless entitlements to remove out-of-pocket spending.",
+        "Both are components of the National Health Mission's maternal and child health strategy.",
+      ],
+      answer: [
+        {
+          heading: "Nature and launch",
+          points: ["JSY: cash incentive, 12 April 2005; JSSK: free services, 1 June 2011."],
+        },
+        {
+          heading: "Beneficiaries",
+          points: ["JSY: all women in LPS, BPL/SC/ST in HPS; JSSK: all pregnant women and sick infants up to 1 year in public facilities."],
+        },
+        {
+          heading: "Benefits",
+          points: [
+            "JSY: ₹1400/₹1000 (LPS) and ₹700/₹600 (HPS) to mother, ASHA incentive, ₹500 home delivery.",
+            "JSSK: free delivery, CS, drugs, diagnostics, diet, blood, transport home-facility-home, no user charges.",
+          ],
+        },
+        {
+          heading: "Common goal",
+          points: ["Increase institutional delivery and reduce MMR and IMR; ASHA is the link worker for both."],
+        },
+      ],
+      mustDraw: ["Two-column comparison table of JSY and JSSK"],
+      markSplit: [
+        { part: "Nature and beneficiaries", marks: 2 },
+        { part: "Benefits", marks: 2 },
+        { part: "Common goal and impact", marks: 1 },
+      ],
+      keywords: ["JSY", "JSSK", "LPS", "HPS", "ASHA", "free entitlements", "102 ambulance"],
+    },
+  ],
+  references: [
+    "WHO, UNFPA, UNICEF, AMDD - Monitoring Emergency Obstetric Care: a handbook, 2009",
+    "MoHFW, Government of India - Guidelines for Operationalising First Referral Units, 2004",
+    "MoHFW - Janani Suraksha Yojana Guidelines for Implementation, 2006 (revised 2013); Janani Shishu Suraksha Karyakram Guidelines, 2011 (extended 2013)",
+    "MoHFW - A Strategic Approach to RMNCH+A in India, 2013; Indian Public Health Standards, 2022",
+    "WHO - Trends in Maternal Mortality 2000-2023, 2025; Registrar General of India SRS Special Bulletin on Maternal Mortality 2019-21",
+    "Gallos I et al. E-MOTIVE trial, New England Journal of Medicine, 2023; WHO/FIGO/ICM consolidated guideline on postpartum haemorrhage, 2025",
+    "Williams Obstetrics, 26th edition, 2022",
+    "Park's Textbook of Preventive and Social Medicine, 28th edition, 2025",
+  ],
+});
+
 export default topics;
