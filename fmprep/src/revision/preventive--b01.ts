@@ -419,6 +419,203 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "preventive-essential-obstetric-care-fru": {
+    checked: "2026-10",
+    updated: [
+      "WHO Trends in Maternal Mortality 2025: global MMR 197 (2023)",
+      "SRS Special Bulletin 2019-21: India MMR 93",
+      "E-MOTIVE trial 2023 and WHO 2023 PPH roadmap: calibrated drape and first-response bundle",
+      "WHO/FIGO/ICM consolidated PPH guideline 2025: bundle, tranexamic acid, heat-stable carbetocin",
+      "IPHS 2022: BEmOC at 24x7 PHC, CEmOC with obstetric HDU at FRU",
+      "Extended PMSMA 2022 and MPDSR for high-risk tracking and death audit",
+    ],
+    master: {
+      heading: "EmOC, FRUs, JSY and JSSK on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Essential vs emergency care", "Essential for all pregnancies; EmOC for the 15% with life-threatening complications"],
+        ["Burden", "Global MMR 197 (2023); India 93 (SRS 2019-21); SDG under 70 by 2030"],
+        ["Causes (India)", "Haemorrhage 38%, sepsis 11%, abortion 8%, hypertension 5%, obstructed labour 5%"],
+        ["Three delays", "Deciding, reaching, receiving care (Thaddeus and Maine 1994)"],
+        ["BEmOC (7)", "Antibiotics, uterotonics, anticonvulsants, manual removal, retained products, assisted delivery, neonatal resuscitation"],
+        ["CEmOC (9)", "BEmOC plus caesarean section and blood transfusion"],
+        ["Benchmark", "5 EmOC per 500 000 with at least 1 CEmOC"],
+        ["Delivery points", "L1 SC/PHC normal delivery; L2 24x7 PHC BEmOC; L3 FRU CEmOC"],
+        ["FRU", "24 h CS, newborn care, blood storage; obstetrician/EmOC MO, anaesthetist/LSAS MO, paediatrician"],
+        ["JSY (2005)", "Cash; LPS rural ₹1400 + ASHA ₹600; HPS rural ₹700 + ₹600; home delivery ₹500"],
+        ["JSSK (2011)", "Free delivery, CS, drugs, diagnostics, diet 3/7 days, blood, transport both ways; infants to 1 year"],
+        ["Transport", "102 free for pregnant women and sick infants; 108 emergencies; pre-referral MgSO4, oxytocin, antibiotics"],
+        ["Indicators", "CS 5-15%, case fatality under 1%, met need 100%; MPDSR"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Three delays and the programme that answers each",
+        steps: [
+          { label: "Complication arises in pregnancy or labour", detail: "15% of women, mostly unpredictable", tone: "warn" },
+          { label: "Delay 1: deciding to seek care", detail: "Danger-sign awareness, birth preparedness, ASHA, JSY", tone: "decision" },
+          { label: "Delay 2: reaching a facility", detail: "102/108 free ambulance (JSSK), birth waiting homes", tone: "decision" },
+          { label: "Delay 3: receiving adequate care", detail: "Functional BEmOC at 24x7 PHC, CEmOC at FRU", tone: "decision" },
+          { label: "Woman survives", detail: "Audit with MPDSR; LaQshya and SUMAN for quality", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Levels of obstetric care",
+        steps: [
+          { label: "L1: sub-centre / PHC", detail: "Normal delivery, AMTSL, pre-referral MgSO4 and antibiotics" },
+          { label: "L2: 24x7 PHC (BEmOC)", detail: "7 signal functions; MO and 3 staff nurses" },
+          { label: "L3: FRU (CEmOC)", detail: "Plus CS and blood transfusion; NBSU/SNCU", tone: "decision" },
+          { label: "District hospital / medical college", detail: "Obstetric HDU/ICU, SNCU, blood bank", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "JSY versus JSSK",
+        columns: ["Feature", "JSY", "JSSK"],
+        rows: [
+          ["Launched", "12 April 2005", "1 June 2011"],
+          ["Type", "Conditional cash transfer", "Free service entitlements"],
+          ["Who", "All in LPS; BPL/SC/ST in HPS", "All pregnant women and sick infants in public facilities"],
+          ["Benefit", "₹1400 rural LPS mother; ASHA incentive", "Free delivery, CS, drugs, tests, diet, blood, transport"],
+          ["Home delivery", "₹500 to BPL women", "Not applicable"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Essential obstetric care** is for all; **EmOC** treats the 15% with complications.",
+            "**Signal functions** classify facilities; each must be done in the last 3 months.",
+            "Global **MMR 197** (2023); India **93** (SRS 2019-21).",
+            "Institutional delivery **88.6%** in NFHS-5.",
+            "SDG target: MMR **below 70** by 2030.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "India: **haemorrhage 38%**, sepsis 11%, abortion 8%, hypertension 5%, obstructed labour 5%.",
+            "**Three delays**: deciding, reaching and receiving care.",
+            "High risk: age under 18 or over 35, **Hb under 7**, previous CS, parity 4 or more.",
+            "Every pregnancy is at risk; **access to EmOC** matters more than risk scoring.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**BEmOC (7)**: antibiotics, uterotonics, anticonvulsants, manual removal, retained products, assisted delivery, neonatal resuscitation.",
+            "**CEmOC (9)**: BEmOC plus **caesarean section and blood transfusion**.",
+            "Benchmark: **5 EmOC per 500 000**, at least 1 CEmOC.",
+            "Delivery points: **L1** normal delivery, **L2** BEmOC, **L3** FRU CEmOC.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Danger signs: **bleeding**, fits, severe headache, fever, reduced fetal movements.",
+            "Labour over 12 hours or partograph past the **action line**: refer.",
+            "**Shock index** of 1 or more in PPH: transfuse and refer.",
+            "Severe pre-eclampsia: **BP 160/110** or more with symptoms.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "AMTSL: **oxytocin 10 IU IM** within 1 minute; misoprostol 600 microgram orally if no oxytocin.",
+            "PPH bundle: massage, oxytocin infusion, **tranexamic acid 1 g IV** within 3 hours, fluids.",
+            "Eclampsia: **Pritchard MgSO4** 4 g IV plus 10 g IM, then 5 g IM 4-hourly.",
+            "Check **knee jerk, RR 16 and urine 30 mL/h**; antidote calcium gluconate 1 g.",
+            "Sepsis: **ampicillin, gentamicin, metronidazole** IV till afebrile 48 hours.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**FRU**: 24-hour CS, newborn care and blood storage.",
+            "Staff: obstetrician or **EmOC-trained MO**, anaesthetist or **LSAS-trained MO**, paediatrician.",
+            "About **1 FRU per 5 lakh** population.",
+            "Refractory PPH: **balloon tamponade**, NASG, then surgery.",
+            "**Pre-referral care**: IV line, oxytocin, MgSO4 loading, antibiotics, referral slip.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**JSY** (2005): cash; LPS rural mother ₹1400, ASHA ₹600.",
+            "HPS rural mother ₹700; urban LPS ₹1000; **home delivery ₹500** for BPL.",
+            "**JSSK** (2011): free delivery, CS, drugs, diagnostics, blood, **diet 3 or 7 days**.",
+            "JSSK transport **home to facility, referral and drop back**; sick infants up to 1 year.",
+            "**102** free ambulance; 108 for all emergencies.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "UN indicators: **CS 5-15%**, case fatality under 1%, met need 100%.",
+            "**MPDSR**: every maternal death notified in 24 hours and reviewed.",
+            "**LaQshya** for labour room quality; **SUMAN** for zero denial of care.",
+            "**PMSMA** on the 9th of every month; extended PMSMA for high-risk women.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**E-MOTIVE 2023**: calibrated drape plus bundle cut severe PPH outcomes by about 60%.",
+            "**WHO/FIGO/ICM 2025** PPH guideline endorses bundle, tranexamic acid, heat-stable carbetocin.",
+            "**IPHS 2022**: BEmOC at 24x7 PHC, CEmOC with obstetric HDU at FRU.",
+            "**WHO 2025**: global maternal mortality progress has stalled since 2016.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in EmOC",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Oxytocin", "10 IU IM; PPH 10-40 IU in 1 L IV", "Until uterus firm", "No IV bolus; water intoxication"],
+            ["Misoprostol", "600 microgram oral", "Single dose", "Shivering, fever"],
+            ["Tranexamic acid", "1 g IV over 10 min", "Repeat once after 30 min", "Only within 3 h of birth"],
+            ["MgSO4 (Pritchard)", "4 g IV + 10 g IM, then 5 g IM 4-hourly", "24 h", "Check reflexes, RR, urine"],
+            ["Calcium gluconate", "1 g IV over 10 min", "Single dose", "Antidote for MgSO4"],
+            ["Labetalol", "20 mg IV, then 40-80 mg", "Max 300 mg", "Avoid in asthma"],
+          ],
+        },
+        {
+          heading: "Signal functions",
+          columns: ["Function", "BEmOC", "CEmOC"],
+          rows: [
+            ["Parenteral antibiotics, uterotonics, anticonvulsants", "Yes", "Yes"],
+            ["Manual removal of placenta, removal of retained products", "Yes", "Yes"],
+            ["Assisted vaginal delivery, neonatal resuscitation", "Yes", "Yes"],
+            ["Caesarean section", "No", "Yes"],
+            ["Blood transfusion", "No", "Yes"],
+          ],
+        },
+        {
+          heading: "JSY cash",
+          columns: ["Area", "LPS mother / ASHA", "HPS mother / ASHA"],
+          rows: [
+            ["Rural", "₹1400 / ₹600", "₹700 / ₹600"],
+            ["Urban", "₹1000 / ₹400", "₹600 / ₹400"],
+            ["Home delivery (BPL)", "₹500", "₹500"],
+          ],
+        },
+      ],
+      remember: [
+        "**7 + 2 = 9**: BEmOC plus CS and blood make CEmOC.",
+        "**AUA-MRAN**: Antibiotics, Uterotonics, Anticonvulsants, Manual removal, Retained products, Assisted delivery, Neonatal resuscitation.",
+        "**5 per 5 lakh** with 1 CEmOC.",
+        "FRU: **CS, newborn care, blood storage**, all 24 hours.",
+        "**JSY cash 2005; JSSK free 2011.**",
+        "Three delays: **decide, reach, receive**.",
+        "CS **5-15%**; case fatality under **1%**.",
+      ],
+    },
+  },
 };
 
 export default revision;

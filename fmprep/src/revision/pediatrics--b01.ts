@@ -422,6 +422,217 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "pediatrics-incessant-cry-infant": {
+    checked: "2026-10",
+    updated: [
+      "Rome IV (2016) infant colic criteria used for diagnosis.",
+      "NICE CKS Colic (revised 2023): reassurance; no simethicone, lactase, PPIs or herbal remedies.",
+      "ESPGHAN CMPA position paper (2024): avoid overdiagnosis; time-limited elimination with re-challenge.",
+      "ESPGHAN probiotics guidance (2023): L. reuteri DSM 17938 for breastfed colicky infants.",
+      "NASPGHAN-ESPGHAN GERD guideline (2018): no acid suppression for crying alone.",
+    ],
+    master: {
+      heading: "Master revision table - The excessively crying infant",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Crying perceived as **prolonged or inconsolable**; normal crying **peaks at 6 weeks**, settles by **3-4 months**."],
+        ["Colic criteria", "**Rome IV**: onset and end **before 5 months**, unexplained, unsoothable, **no failure to thrive, fever or illness**; Wessel **3-3-3**."],
+        ["Burden", "Colic in about **1 in 5** infants; organic cause in **fewer than 1 in 20** in primary care; UTI commonest occult cause."],
+        ["Causes", "Physiological, colic, and **IT CRIES** - infection, trauma, cardiac, reflux/reaction, immunisation/intussusception, eye, surgical."],
+        ["Pathophysiology", "Gut immaturity, **dysbiosis**, immature state regulation, CMPA in about 5%; pain gives high-pitched sudden cry."],
+        ["History", "Onset, pattern, evening clusters, **acute vs chronic**, feeds, weight, fever, vomiting, blood in stool, vaccines, remedies, **maternal coping**."],
+        ["Examination", "**Undress fully** - digits, penis (hair tourniquet); vitals, growth; ears, fontanelle; abdomen, groin, testes; **bruises (TEN-4-FACESp)**; eyes."],
+        ["Differential", "Intussusception (6-9 months, pallor, legs up), otitis, UTI/sepsis, tourniquet, CMPA, abusive head trauma, GORD with oesophagitis."],
+        ["Investigations", "Thriving + normal: **none**. Acute unexplained: **urine culture**. Targeted: USG (target sign), ECG, fluorescein, sepsis screen, skeletal survey."],
+        ["Colic treatment", "**Reassure**, crying curve, PURPLE crying, soothing, feeding review, **L. reuteri DSM 17938 21 days** (breastfed), coping plan, EPDS."],
+        ["Avoid", "**Simethicone, gripe water, lactase, PPIs; dicyclomine contraindicated under 6 months**."],
+        ["Emergency", "Tourniquet removal; **amoxicillin 80-90 mg/kg/day** for AOM; intussusception reduction; sepsis antibiotics; **adenosine 0.1 mg/kg** for SVT."],
+        ["Referral", "Fever under 3 months, bilious vomiting, blood in stool, mass, high-pitched cry, bruises, faltering growth, parent not coping; review 1-2 weeks."],
+        ["Prevention", "Anticipatory guidance, **never shake - walk away**, breastfeeding support, safe sleep, HBYC visits."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Approach to the excessively crying infant",
+        steps: [
+          { label: "History: acute new cry or chronic evening crying?", tone: "decision", detail: "Feeds, weight, fever, vomiting, stools, vaccines" },
+          { label: "Vital signs and growth chart", detail: "HR over 220 = SVT; fever under 3 months = sepsis work-up" },
+          { label: "Undress fully and examine head to toe", detail: "Tourniquet, ears, fontanelle, abdomen, groin, testes, bruises" },
+          { label: "Red flag or abnormal finding?", tone: "warn", detail: "Targeted tests and same-day referral" },
+          { label: "Acute and unexplained", tone: "decision", detail: "Urine dipstick and culture; observe" },
+          { label: "Thriving, normal exam, under 5 months: colic", tone: "good", detail: "Reassure, soothe, support, review in 1-2 weeks" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Managing infantile colic",
+        steps: [
+          { label: "Explain and reassure", detail: "Crying curve, PURPLE crying, baby is healthy" },
+          { label: "Soothing and feeding review", detail: "Holding, rocking, white noise, attachment, burping" },
+          { label: "Support the parents", detail: "Coping plan, never shake, EPDS screening" },
+          { label: "Breastfed infant still crying", tone: "decision", detail: "L. reuteri DSM 17938 5 drops daily for 21 days" },
+          { label: "CMPA features present", tone: "warn", detail: "2-4 week dairy exclusion or eHF, then re-challenge" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Colic versus organic cause",
+        columns: ["Feature", "Colic", "Organic cause"],
+        rows: [
+          ["Onset", "Gradual from 2-3 weeks", "Sudden, new"],
+          ["Timing", "Evening clusters", "Any time"],
+          ["Growth", "Normal", "Often faltering"],
+          ["Between episodes", "Well", "Lethargic, poor feeding"],
+          ["Examination", "Normal", "Tourniquet, mass, bulging drum, bruises"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Normal crying **peaks at 6 weeks** and settles by 3-4 months.",
+            "**Colic** affects about 1 in 5 infants.",
+            "Rome IV colic: under 5 months, unsoothable crying, **thriving and well**.",
+            "Wessel rule: **3 hours a day, 3 days a week, 3 weeks**.",
+            "Organic causes are found in **fewer than 1 in 20** in primary care.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Physiological**: hunger, wet nappy, cold, tiredness, overstimulation.",
+            "**IT CRIES**: infection, trauma, cardiac, reflux, immunisation or intussusception, eye, surgical.",
+            "**UTI** is the commonest hidden serious cause.",
+            "Newborns: think **sepsis, hypoglycaemia, jaundice, drug withdrawal**.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Colic is **multifactorial**: gut immaturity, dysbiosis, immature regulation.",
+            "**CMPA** explains only about 5% of cases.",
+            "**High-pitched cry** suggests meningitis, raised ICP or kernicterus.",
+            "**Hoarse cry** suggests hypothyroidism; cat-like cry suggests cri du chat.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Ask whether the cry is **new and sudden** or weeks of evening crying.",
+            "Ask about feeds, weight, fever, vomiting and **blood in stool**.",
+            "Ask about recent **vaccines** and home remedies.",
+            "Ask how the parents are **coping**.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "**Undress the baby fully**.",
+            "Check every toe, finger and the penis for a **hair tourniquet**.",
+            "Plot **growth**; normal growth supports colic.",
+            "Look at **ears, fontanelle, abdomen, groin and testes**.",
+            "Any **bruise** in an infant 4 months or younger is a red flag.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Intussusception**: 6-9 months, episodic screaming, pallor, legs drawn up.",
+            "**Otitis media**: fever, worse lying down, bulging drum.",
+            "**Abusive head trauma**: crying then vomiting, lethargy, seizures.",
+            "**CMPA**: crying with eczema, vomiting or bloody stools.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "A thriving baby with a normal exam needs **no tests**.",
+            "Acute unexplained crying: **urine dipstick and culture**.",
+            "Fever under 3 months: **full sepsis work-up**.",
+            "Ultrasound for intussusception shows a **target sign**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Reassure**: the baby is healthy and parents are not at fault.",
+            "Teach **soothing**: holding, rocking, white noise, less stimulation.",
+            "**L. reuteri** drops for 21 days may help breastfed babies.",
+            "Avoid **simethicone, gripe water and PPIs**.",
+            "**Dicyclomine** is contraindicated under 6 months.",
+            "Coping plan: put baby down safely, walk away, **never shake**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Red flags: **fever under 3 months**, bilious vomiting, blood in stool.",
+            "Also: high-pitched cry, bruises, swollen digit, **faltering growth**.",
+            "Colic can cause **maternal depression** and early weaning.",
+            "Crying is the commonest trigger of **shaken baby syndrome**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review colic in **1-2 weeks** with a cry diary.",
+            "Refer if crying changes, lasts **beyond 4-5 months**, or growth falters.",
+            "Screen mothers with **EPDS**.",
+            "**ESPGHAN 2024** warns against overdiagnosing milk allergy.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs and products",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["L. reuteri DSM 17938", "5 drops oral daily", "21 days", "Breastfed infants only"],
+            ["Paracetamol", "15 mg/kg oral 6-hourly", "For pain causes only", "Overdose liver damage"],
+            ["Amoxicillin (AOM)", "80-90 mg/kg/day oral in 2 doses", "10 days under 2 years", "Rash, diarrhoea"],
+            ["Adenosine (SVT)", "0.1 mg/kg rapid IV, then 0.2 mg/kg", "Single doses", "Transient asystole"],
+            ["Simethicone", "Not recommended", "None", "No benefit"],
+            ["Dicyclomine", "Contraindicated under 6 months", "None", "Apnoea, seizures"],
+          ],
+        },
+        {
+          heading: "Causes by group",
+          columns: ["Group", "Examples", "Clue"],
+          rows: [
+            ["Physiological", "Hunger, cold, wet nappy", "Settles when need met"],
+            ["Colic", "Functional crying", "Thriving, evening clusters"],
+            ["Infection", "Otitis, UTI, sepsis", "Fever, poor feeding"],
+            ["Trauma", "Tourniquet, fracture, abuse", "Swollen digit, bruises"],
+            ["Surgical", "Intussusception, hernia, torsion", "Mass, groin or scrotal swelling"],
+            ["Cardiac", "SVT, heart failure", "HR over 220, sweating with feeds"],
+          ],
+        },
+        {
+          heading: "Rome IV infant colic criteria",
+          columns: ["Criterion", "Requirement"],
+          rows: [
+            ["Age", "Onset and end before 5 months"],
+            ["Crying", "Recurrent, prolonged, no obvious cause"],
+            ["Soothing", "Carers cannot prevent or resolve it"],
+            ["Health", "No failure to thrive, fever or illness"],
+            ["Research only", "3 hours a day, 3 days in 7, by diary"],
+          ],
+        },
+      ],
+      remember: [
+        "**Undress fully** - find the hair tourniquet.",
+        "**IT CRIES** for organic causes.",
+        "Colic: **thriving, under 5 months, normal exam**.",
+        "Crying **peaks at 6 weeks**.",
+        "**UTI** is the commonest hidden cause.",
+        "**No dicyclomine** under 6 months.",
+        "**Never shake** - it is OK to walk away.",
+      ],
+    },
+  },
 };
 
 export default revision;
