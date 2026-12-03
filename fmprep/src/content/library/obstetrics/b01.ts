@@ -733,10 +733,10 @@ topics.push({
         "**IDSA ASB guideline (2019)**: screen and treat ASB in pregnancy for **4-7 days**; it recommends against screening or treating ASB in non-pregnant women, the elderly, diabetics and catheterised patients. [IDSA 2019]",
         "**USPSTF (2019)**: screen all pregnant women with **urine culture** for ASB (grade B), at 12-16 weeks or the first visit. [USPSTF 2019]",
         "**ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes (2nd edition, 2022)** list nitrofurantoin, fosfomycin and oral cephalosporins for ASB and cystitis in pregnancy and ceftriaxone for pyelonephritis, with carbapenem reserved for sepsis or ESBL. [ICMR 2022]",
-        "**WHO AWaRe Antibiotic Book (2022)** classes nitrofurantoin, amoxicillin, cephalexin and amoxicillin-clavulanate as **Access** antibiotics for lower UTI and keeps fosfomycin oral as Watch-sparing; ceftriaxone is a Watch drug for pyelonephritis. [WHO AWaRe 2022]",
+        "**WHO AWaRe Antibiotic Book (2022)** classes nitrofurantoin, amoxicillin, cephalexin and amoxicillin-clavulanate as **Access** antibiotics for lower UTI, while oral fosfomycin and ceftriaxone are **Watch** drugs to be used with stewardship. [WHO AWaRe 2022]",
         "**EAU Urological Infections guidelines (2024)** support short-course therapy for ASB and cystitis in pregnancy and recommend against fluoroquinolones; **IDSA complicated UTI guideline (2025)** favours about 7 days total for patients who improve promptly, but pregnant women were largely excluded, so obstetric protocols still use **10-14 days for pyelonephritis**. [EAU 2024]",
         "**ACOG Committee Opinion 717 (2017, reaffirmed)** keeps nitrofurantoin and sulfonamides as acceptable in the first trimester only when no suitable alternative exists. [ACOG 2017]",
-        "**Debate (2020s)**: a Dutch cohort (Kazemier) found low pyelonephritis rates in untreated low-risk ASB, but guidelines still advise universal screening and treatment in India because of higher baseline risk and limited follow-up. [Lancet Infect Dis 2015]",
+        "**Ongoing debate**: a Dutch cohort (Kazemier, 2015) found low pyelonephritis rates in untreated low-risk ASB, but guidelines still advise universal screening and treatment in India because of higher baseline risk and limited follow-up. [Lancet Infect Dis 2015]",
       ],
     },
     {
