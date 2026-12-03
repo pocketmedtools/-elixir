@@ -633,6 +633,216 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "pediatrics-bronchiolitis-infant-breathlessness": {
+    checked: "2026-10",
+    updated: [
+      "NICE NG9 (updated 2021): oxygen if SpO2 persistently under 92%; no bronchodilators, steroids, hypertonic saline or antibiotics.",
+      "CDC-ACIP and AAP (2023, reaffirmed 2024): nirsevimab single dose for infants entering the first RSV season.",
+      "CDC-ACIP (2023): maternal RSVpreF vaccine at 32-36 weeks of gestation.",
+      "WHO RSV immunisation position paper (2025): maternal vaccine and/or long-acting monoclonal antibody.",
+      "CDC-ACIP (2025): clesrovimab, single dose regardless of weight.",
+      "WHO pneumonia and diarrhoea guideline (2024): pulse oximetry for all children with cough or difficult breathing.",
+    ],
+    master: {
+      heading: "Master revision table - Bronchiolitis and acute breathlessness in infants",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Under 2 years (peak **3-6 months**), **coryza 1-3 days**, then cough + **tachypnoea or recession** + **crackles or wheeze** (NICE NG9)."],
+        ["Burden", "RSV 2019: **33 million** ALRI, **3.6 million** admissions, about **101,000** deaths under 5, over 95% in LMICs; ARI about 14-15% of Indian under-5 deaths."],
+        ["Causes", "**RSV 60-80%**, rhinovirus, hMPV, parainfluenza, adenovirus, influenza, SARS-CoV-2."],
+        ["Risk of severe disease", "**Prematurity**, age **under 3 months**, BPD, significant **CHD**, immunodeficiency, neuromuscular disease, Down syndrome, smoke exposure."],
+        ["Pathophysiology", "Epithelial necrosis, mucus, oedema in narrow bronchioles (**resistance by 1/r^4**); air trapping, atelectasis, V/Q mismatch, hypoxaemia; **not bronchospasm**."],
+        ["Severity", "Severe: **apnoea, grunting, marked recession, RR over 70, cyanosis, SpO2 under 92%, intake under 50%**."],
+        ["Differential", "Pneumonia (focal, high fever), **foreign body** (sudden, unilateral), **heart failure** (murmur, true hepatomegaly), pertussis, metabolic acidosis, asthma."],
+        ["Investigations", "**Clinical diagnosis**; pulse oximetry; X-ray, gas, electrolytes only if severe or atypical; RSV PCR for cohorting."],
+        ["OPD", "Feeds, nasal saline, paracetamol, **safety-net advice**; peak day 3-5, cough 3-4 weeks; pneumonia - **amoxicillin 40 mg/kg BD 5 days**."],
+        ["IPD", "Oxygen to **SpO2 92% (NICE) / 90% (AAP, WHO)**; NG or isotonic IV fluids; suction; **HFNC** rescue; **CPAP** for impending failure."],
+        ["Do not use", "Salbutamol, adrenaline, **steroids**, antibiotics, physiotherapy; **3% saline** - AAP optional in inpatients, NICE no."],
+        ["Prevention", "Hand hygiene, no smoke, breastfeeding; **palivizumab 15 mg/kg monthly** (high-risk); **nirsevimab 50/100 mg single dose**; **maternal RSVpreF 32-36 weeks**."],
+        ["Referral", "Emergency: apnoea, severe distress, cyanosis, SpO2 under 92%; consider: RR over 60, intake 50-75%, dehydration, risk factors."],
+        ["Latest", "Nirsevimab and maternal vaccine **2023**, clesrovimab **2025**, WHO RSV position **2025**, WHO pneumonia **2024**."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Breathless infant - assessment",
+        steps: [
+          { label: "Count RR for 60 s, look for recession, measure SpO2", detail: "Fast breathing: 60+ under 2 months, 50+ at 2-12 months" },
+          { label: "Danger signs, apnoea, cyanosis or SpO2 under 92%?", tone: "warn", detail: "Oxygen and emergency referral" },
+          { label: "Sudden choking with unilateral signs?", tone: "decision", detail: "Foreign body: expiratory film, bronchoscopy" },
+          { label: "Murmur, gallop, true hepatomegaly?", tone: "decision", detail: "Heart failure: furosemide 1 mg/kg, echo" },
+          { label: "High fever with focal signs?", tone: "decision", detail: "Pneumonia: amoxicillin 40 mg/kg BD 5 days" },
+          { label: "Coryza then diffuse crackles and wheeze, under 2 years", tone: "good", detail: "Bronchiolitis: supportive care" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Bronchiolitis - escalation of support",
+        steps: [
+          { label: "Home care", detail: "Small frequent feeds, nasal saline, safety-net advice" },
+          { label: "Admit: oxygen by nasal prongs", detail: "If SpO2 under 92% (NICE) or 90% (WHO)" },
+          { label: "Feeding support", detail: "NG feeds; IV isotonic fluids if not tolerated" },
+          { label: "Failing standard oxygen", tone: "decision", detail: "HFNC about 1-2 L/kg/min" },
+          { label: "Impending respiratory failure", tone: "warn", detail: "CPAP 5-7 cmH2O; ventilation if CPAP fails" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Bronchiolitis versus pneumonia",
+        columns: ["Feature", "Bronchiolitis", "Pneumonia"],
+        rows: [
+          ["Cause", "Viral, RSV", "Often bacterial"],
+          ["Fever", "Low grade", "High, toxic"],
+          ["Chest signs", "Diffuse crackles and wheeze", "Focal crackles, bronchial breathing"],
+          ["X-ray", "Hyperinflation, cuffing", "Consolidation"],
+          ["Treatment", "Supportive, no antibiotics", "Amoxicillin; severe - ampicillin + gentamicin"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Bronchiolitis is a **viral infection of small airways** in children under 2.",
+            "Peak age is **3-6 months**.",
+            "Coryza for 1-3 days, then **cough, fast breathing and crackles or wheeze**.",
+            "**RSV** causes 60-80% of cases.",
+            "Fast breathing: **60+ under 2 months**, 50+ at 2-12 months, 40+ at 1-5 years.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Severe disease risk: **prematurity**, age under 3 months, BPD, heart disease.",
+            "Also immunodeficiency, neuromuscular disease and **Down syndrome**.",
+            "**Smoke exposure** and not breastfeeding increase risk.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "RSV kills **bronchiolar epithelium**; mucus and oedema block narrow airways.",
+            "This causes **air trapping**, atelectasis and low oxygen.",
+            "It is **not bronchospasm**, so bronchodilators do not work.",
+            "Young infants may present with **apnoea** alone.",
+            "Illness peaks on **days 3-5**; cough may last 3-4 weeks.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Look for **recession, flaring, grunting** and count RR for 60 seconds.",
+            "Measure **SpO2** in every breathless infant.",
+            "Ask how much the baby is **feeding** compared with usual.",
+            "Severe: **apnoea, RR over 70**, cyanosis, SpO2 under 92%, intake under 50%.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Pneumonia**: high fever, toxic, focal signs.",
+            "**Foreign body**: sudden choking, one-sided wheeze.",
+            "**Heart failure**: sweating with feeds, murmur, true hepatomegaly.",
+            "**Pertussis**: paroxysms, whoop, apnoea.",
+            "**Acidosis**: deep breathing with a clear chest.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Bronchiolitis is a **clinical diagnosis**.",
+            "No routine X-ray, blood tests or viral tests.",
+            "X-ray and blood gas only if **severe or atypical**.",
+            "Check **sodium** in infants on IV fluids.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Mild: **home care** with small frequent feeds and nasal saline.",
+            "Give clear **safety-net advice** about breathing, feeding and colour.",
+            "Do **not** give salbutamol, steroids or antibiotics.",
+            "Pneumonia: **amoxicillin 40 mg/kg twice daily** for 5 days.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Give **oxygen** if SpO2 under 92% (NICE) or 90% (AAP, WHO).",
+            "Use **NG feeds** or isotonic IV fluids if intake is poor.",
+            "**HFNC** is rescue when standard oxygen fails.",
+            "**CPAP** for rising CO2, apnoea or exhaustion.",
+            "Hypertonic saline: **AAP optional**, NICE against.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Emergency referral for **apnoea, severe distress** or low SpO2.",
+            "Discharge when feeding over 75% and **SpO2 stable in air**.",
+            "Review home cases around the **day 3-5 peak**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**Nirsevimab** (2023): one injection protects for the RSV season.",
+            "**Maternal RSV vaccine** at 32-36 weeks (2023).",
+            "**WHO 2025** advises countries to adopt RSV infant protection.",
+            "These are **not in India's UIP** yet.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs and therapies",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Oxygen", "Nasal prongs 0.5-2 L/min", "Until SpO2 stable in air", "Target 92% (NICE) or 90% (WHO)"],
+            ["HFNC", "1-2 L/kg/min", "Rescue therapy", "Gastric distension"],
+            ["Amoxicillin (pneumonia)", "40 mg/kg/dose oral BD", "5 days", "Rash, diarrhoea"],
+            ["Ampicillin + gentamicin", "50 mg/kg IV 6-hourly + 7.5 mg/kg daily", "At least 5 days", "Gentamicin kidney and ear toxicity"],
+            ["Nirsevimab", "50 mg IM under 5 kg; 100 mg 5 kg or more", "Single dose per season", "Injection-site reaction"],
+            ["Palivizumab", "15 mg/kg IM monthly", "Up to 5 doses", "Cost; prevention only"],
+            ["Furosemide (heart failure)", "1 mg/kg IV or oral", "Titrate", "Hypokalaemia"],
+          ],
+        },
+        {
+          heading: "Severity and setting",
+          columns: ["Feature", "Mild", "Moderate", "Severe"],
+          rows: [
+            ["RR", "Near normal", "Over 60", "Over 70"],
+            ["SpO2", "92% or more", "90-92%", "Under 92% persistently"],
+            ["Feeding", "Over 75%", "50-75%", "Under 50%"],
+            ["Apnoea or cyanosis", "No", "No", "Yes"],
+            ["Setting", "Home", "Consider referral", "Emergency referral"],
+          ],
+        },
+        {
+          heading: "Differential of infant breathlessness",
+          columns: ["Condition", "Key clue", "Key test"],
+          rows: [
+            ["Bronchiolitis", "Coryza, diffuse crackles and wheeze", "Clinical"],
+            ["Pneumonia", "High fever, focal signs", "Chest X-ray"],
+            ["Foreign body", "Sudden choking, one side", "Expiratory film, bronchoscopy"],
+            ["Heart failure", "Murmur, true hepatomegaly", "Echocardiography"],
+            ["Pertussis", "Paroxysms, apnoea", "PCR, lymphocytosis"],
+          ],
+        },
+      ],
+      remember: [
+        "**Under 2, coryza, then crackles or wheeze** = bronchiolitis.",
+        "**Clinical diagnosis** - no routine tests.",
+        "**Supportive care only**: oxygen, feeds, fluids.",
+        "Oxygen: **NICE 92%, WHO 90%**.",
+        "**Debris, not bronchospasm** - salbutamol fails.",
+        "Wheezy infant with **hepatomegaly and murmur** = heart failure.",
+        "**Nirsevimab once; palivizumab monthly**.",
+      ],
+    },
+  },
 };
 
 export default revision;

@@ -1509,4 +1509,495 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "pediatrics-bronchiolitis-infant-breathlessness",
+  title: "Bronchiolitis and Acute Breathlessness in Infants",
+  oneLiner:
+    "**Acute bronchiolitis** is a **viral lower respiratory infection of children under 2 years** (peak **3-6 months**), most often due to **RSV**, presenting after a **coryzal prodrome** with cough, **tachypnoea, chest recession and widespread crackles and/or wheeze**; it is a **clinical diagnosis** treated with **supportive care - oxygen if SpO2 is low, feeding and fluid support** - while bronchodilators, steroids and antibiotics do not help, and pneumonia, foreign body and heart failure must be excluded.",
+  frequency: "common",
+  keywords: [
+    "acute bronchiolitis",
+    "respiratory syncytial virus",
+    "RSV",
+    "wheezy infant",
+    "breathless infant",
+    "acute respiratory infection",
+    "pneumonia in infants",
+    "fast breathing",
+    "chest indrawing",
+    "pulse oximetry",
+    "high-flow nasal cannula",
+    "HFNC",
+    "CPAP",
+    "palivizumab",
+    "nirsevimab",
+    "maternal RSV vaccine",
+    "hypertonic saline",
+    "foreign body aspiration",
+    "congestive heart failure in infants",
+    "SAANS",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Bronchiolitis** (NICE): a child **under 2 years** (usually under 1 year, peak **3-6 months**) with a **1-3 day coryzal prodrome**, then **persistent cough** and **tachypnoea or chest recession**, with **wheeze or crackles** on auscultation. [NICE NG9 2021]",
+        "AAP defines it as the **first episode of wheezing** with viral upper respiratory prodrome in children **1-23 months**; recurrent wheezing episodes are better managed as preschool wheeze or asthma. [AAP 2014]",
+        "**RSV** caused an estimated **33 million** acute lower respiratory infections, **3.6 million hospital admissions** and about **101,000 deaths** in children under 5 in 2019, with over **95% of deaths in low- and middle-income countries**. [Lancet 2022]",
+        "About **2-3%** of all infants are admitted with bronchiolitis in the first year in high-income countries; it is the **commonest cause of infant hospital admission** in winter. [NICE NG9 2021]",
+        "In India, **acute respiratory infection and pneumonia** remain a leading cause of under-5 death (around **14-15%** of deaths), and RSV is the most commonly detected virus in infants hospitalised with ALRI in Indian surveillance studies. [MoHFW SAANS 2019]",
+        "RSV season in India is **variable by region** - mostly **monsoon and post-monsoon to winter (July-February)** in North India, with less defined seasonality in the south. [IAP 2022]",
+        "**Acute breathlessness** in an infant is any new increase in respiratory rate or work of breathing; IMNCI **fast breathing** is **60/min or more under 2 months, 50 or more at 2-12 months and 40 or more at 12 months-5 years**. [IMNCI India]",
+      ],
+    },
+    {
+      heading: "Aetiology and risk factors",
+      points: [
+        "**RSV** causes about **60-80%** of bronchiolitis; others are **rhinovirus**, **human metapneumovirus**, parainfluenza, adenovirus, influenza, bocavirus and **SARS-CoV-2**; co-infection is common. [Nelson 22e]",
+        "**Risk of severe disease**: **prematurity** (especially under 32 weeks), **age under 3 months** (NICE: under 6 weeks corrected), **chronic lung disease (BPD)**, **haemodynamically significant congenital heart disease**, immunodeficiency, neuromuscular disease and **Down syndrome**. [NICE NG9 2021]",
+        "**Environmental risk factors**: exposure to **tobacco smoke** and **indoor biomass smoke**, **crowding**, older siblings in day care, **not breastfed**, and low socioeconomic status. [AAP 2014]",
+        "**Low birth weight and malnutrition** increase both incidence and severity of ALRI in Indian infants. [WHO 2024]",
+        "**Infant pneumonia** is caused by **Streptococcus pneumoniae, Haemophilus influenzae type b**, Staphylococcus aureus (post-measles, skin infection), Gram-negatives in young infants, and **Chlamydia trachomatis** (afebrile pneumonia at 2-19 weeks). [Nelson 22e]",
+        "Other causes of acute infant breathlessness: **foreign body aspiration**, **heart failure** (left-to-right shunts at 6-8 weeks), **SVT**, myocarditis, **pertussis**, sepsis and **metabolic acidosis** (dehydration, inborn errors). [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Pathophysiology - why the infant wheezes and desaturates",
+      points: [
+        "RSV infects **ciliated bronchiolar epithelium**, causing **necrosis and sloughing**, **mucus hypersecretion**, **submucosal oedema** and a **peribronchiolar lymphocytic infiltrate**. [Nelson 22e]",
+        "Infant bronchioles are **narrow**; since airway resistance varies inversely with the **fourth power of the radius (Poiseuille)**, small amounts of oedema and mucus cause **large increases in resistance**. [Nelson 22e]",
+        "Partial obstruction causes **air trapping and hyperinflation** (ball-valve), while complete obstruction causes **patchy atelectasis**; the resulting **ventilation-perfusion mismatch** produces **hypoxaemia**, usually before CO2 rises. [Harrison 22e]",
+        "Obstruction is mainly from **debris and oedema, not smooth-muscle spasm** - which explains why **bronchodilators and steroids do not work** in typical bronchiolitis. [AAP 2014]",
+        "**Apnoea** occurs in **young and preterm infants**, sometimes as the first sign, from immature central respiratory control sensitised by RSV. [Nelson 22e]",
+        "Increased work of breathing raises **calorie and fluid needs** while tachypnoea over about **60-70/min** makes feeding unsafe - leading to **dehydration**, and inflammation may cause **SIADH and hyponatraemia**. [NICE NG9 2021]",
+        "Illness typically **peaks on days 3-5**; epithelial regeneration takes about **2 weeks** and cilia longer, so **cough lasts up to 3-4 weeks** in many infants. [NICE NG9 2021]",
+        "In **heart failure from a left-to-right shunt**, pulmonary vascular resistance falls at **6-8 weeks**, pulmonary blood flow rises and **pulmonary oedema** causes tachypnoea, feeding difficulty, sweating and wheeze ('cardiac asthma'). [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Classification and severity assessment",
+      points: [
+        "**Mild**: alert, feeding over 75% of usual, **SpO2 92% or more** in air, mild recession, no apnoea - manage at home with safety-net advice. [NICE NG9 2021]",
+        "**Moderate**: **RR over 60**, moderate recession, nasal flaring, **feeding 50-75% of usual**, SpO2 around 90-92% - consider hospital referral. [NICE NG9 2021]",
+        "**Severe**: **apnoea**, **grunting**, **marked chest recession**, **RR over 70**, **central cyanosis**, **SpO2 persistently under 92%** in air, intake **under 50%**, or looks seriously unwell - emergency referral. [NICE NG9 2021]",
+        "**IMNCI (2 months-5 years)**: **any general danger sign** (unable to drink or breastfeed, vomits everything, convulsions, lethargic or unconscious) or **stridor in a calm child** = **severe pneumonia or very severe disease** - refer. [IMNCI India]",
+        "**WHO 2014 revision**: **fast breathing and/or chest indrawing** without danger signs = **pneumonia**, treated with **oral amoxicillin**; fast breathing in young infants is classified separately. [WHO 2014]",
+        "Scoring tools (**Wang score, RDAI, ReSViNET**) are used in research and some units, but **no score is validated to predict outcome**; repeated clinical assessment with **pulse oximetry** is what matters. [AAP 2014]",
+      ],
+    },
+    {
+      heading: "Clinical features - history",
+      points: [
+        "**Coryzal prodrome** (running nose, mild fever usually under 39 C) for **1-3 days**, followed by **cough, fast breathing, noisy breathing and feeding difficulty**. [NICE NG9 2021]",
+        "Ask about **feeding**: amount relative to usual (**under 50-75%** matters), breaks during feeds, vomiting, and **wet nappies in the last 12 hours**. [NICE NG9 2021]",
+        "Ask about **apnoea or blue spells**, especially in infants **under 3 months** or born preterm. [NICE NG9 2021]",
+        "**High fever (39 C or more), toxicity and focal chest signs** point to **bacterial pneumonia** rather than bronchiolitis. [NICE NG9 2021]",
+        "**Sudden onset of choking, cough and breathlessness** while playing or eating (nuts, seeds) in an infant over 6 months suggests **foreign body aspiration**. [Nelson 22e]",
+        "**Breathlessness and sweating during feeds, poor weight gain and recurrent chest infections** from 6-8 weeks suggest **heart failure** from a shunt lesion. [Nelson 22e]",
+        "**Paroxysmal cough with whoop, vomiting or apnoea**, and an unimmunised or partly immunised infant, suggests **pertussis**; ask about **previous wheeze**, atopy and family asthma. [Nelson 22e]",
+        "Ask about **risk factors**: gestation, birth weight, BPD, heart disease, immunisation status, **smoke exposure** and day care. [AAP 2014]",
+      ],
+    },
+    {
+      heading: "Examination findings",
+      points: [
+        "Count **respiratory rate for a full 60 seconds** in a calm infant; look for **subcostal and intercostal recession, nasal flaring, head bobbing, grunting and tracheal tug**. [IMNCI India]",
+        "**Pulse oximetry** in every infant with breathing difficulty; **SpO2 under 92%** (NICE) or **under 90%** (AAP, WHO) indicates hypoxaemia needing oxygen. [NICE NG9 2021]",
+        "**Bronchiolitis**: hyperinflated chest, **diffuse fine inspiratory crackles** and/or **expiratory wheeze**, prolonged expiration; liver may be **pushed down** by hyperinflation (not true hepatomegaly). [Nelson 22e]",
+        "**Pneumonia**: fever, **focal crackles, bronchial breathing or dullness**, and an infant who looks toxic. [Nelson 22e]",
+        "**Heart failure**: tachycardia, **gallop rhythm, murmur**, **true hepatomegaly** (firm edge, enlarged span), sweating, cool peripheries, and weak femoral pulses in coarctation. [Nelson 22e]",
+        "**Foreign body**: **unilateral wheeze or reduced air entry**, hyperresonance on one side, and sudden onset. [Nelson 22e]",
+        "**Hydration and danger signs**: dry mucosa, reduced urine, lethargy, inability to feed and **cyanosis**; weigh the infant for fluid calculations. [IMNCI India]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis of acute breathlessness and wheeze in infants",
+      points: [
+        "**Bronchiolitis** - under 2 years, coryzal prodrome, low fever, **diffuse crackles and wheeze**, in winter or RSV season. [NICE NG9 2021]",
+        "**Pneumonia** - higher fever (39 C or more), toxicity, **focal signs**, consolidation on X-ray; amoxicillin-responsive. [WHO 2024]",
+        "**Viral-induced wheeze or early asthma** - recurrent episodes, atopy, response to salbutamol, usually over 1 year. [GINA 2025]",
+        "**Foreign body aspiration** - sudden choking, **unilateral signs**, no prodrome, air trapping on expiratory film. [Nelson 22e]",
+        "**Congestive heart failure** - failure to thrive, sweating with feeds, murmur, gallop, **true hepatomegaly, cardiomegaly**. [Nelson 22e]",
+        "**Pertussis** - paroxysms, whoop, apnoea, subconjunctival haemorrhage, **marked lymphocytosis**. [Nelson 22e]",
+        "**Metabolic acidosis** (severe dehydration, sepsis, inborn errors) - deep, rapid **Kussmaul breathing with clear chest**. [Nelson 22e]",
+        "**Upper airway causes** - croup, laryngomalacia, vascular ring - cause **stridor** rather than wheeze; see the Stridor topic. [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "Bronchiolitis is a **clinical diagnosis**; **routine chest X-ray, blood counts, CRP, blood gases and viral testing are not recommended** in typical cases. [AAP 2014]",
+        "**Pulse oximetry** is the key bedside test; **continuous monitoring** is not needed in stable infants who are not on oxygen. [AAP 2014]",
+        "**Chest X-ray** when the diagnosis is in doubt, the course is atypical, the infant is **deteriorating or needs ICU**, or focal signs suggest pneumonia or foreign body; bronchiolitis shows **hyperinflation, peribronchial cuffing and patchy atelectasis**. [NICE NG9 2021]",
+        "**Capillary or venous blood gas** in severe distress or exhaustion: **rising pCO2** (over about 50-60 mmHg) or acidosis indicates impending respiratory failure. [NICE NG9 2021]",
+        "**Nasopharyngeal RSV or multiplex PCR** helps **cohort** admitted infants and avoid unnecessary antibiotics. [AAP 2014]",
+        "**Serum electrolytes** in infants on IV fluids (hyponatraemia from SIADH); **urine culture** in febrile young infants, as UTI may co-exist. [NICE NG9 2021]",
+        "For alternatives: **ECG and echocardiography** (heart failure, SVT), **inspiratory-expiratory or decubitus films and rigid bronchoscopy** (foreign body), **pertussis PCR** and CBC (lymphocytosis). [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Management in OPD / primary care",
+      points: [
+        "**Mild bronchiolitis**: manage at home with **small, frequent feeds** (continue breastfeeding), **saline nasal drops and gentle suction** before feeds, paracetamol for fever, and **no smoking** at home. [NICE NG9 2021]",
+        "Give **safety-net advice**: return urgently for **fast or laboured breathing, apnoea or blue colour, intake under half of usual, no wet nappy for 12 hours**, or exhaustion; explain the illness **peaks on days 3-5** and cough may last **3-4 weeks**. [NICE NG9 2021]",
+        "**Do not use** salbutamol, ipratropium, **nebulised adrenaline, corticosteroids, montelukast, antibiotics, antivirals or chest physiotherapy** for bronchiolitis. [NICE NG9 2021; AAP 2014]",
+        "**Pneumonia (fast breathing and/or chest indrawing, no danger sign)**: **oral amoxicillin 40 mg/kg/dose twice daily for 5 days** (3 days for fast breathing alone in low-HIV settings) with review in **2-3 days**. [WHO 2014]",
+        "**Wheeze with fast breathing in an older infant**: give a **trial of rapid-acting bronchodilator** (salbutamol via spacer, up to 3 cycles 15-20 minutes apart) and **reassess before classifying** as pneumonia. [WHO 2014]",
+        "**Young infant (under 2 months) with fast breathing 60/min or more**: follow the **PSBI pathway** - see the Newborn Care topic. [WHO PSBI 2024]",
+        "**Pre-referral**: oxygen if available, first dose of antibiotic if pneumonia is suspected, keep warm, continue feeding, and refer with a note. [IMNCI India]",
+      ],
+    },
+    {
+      heading: "Management in IPD / emergency",
+      points: [
+        "**Admit** if **apnoea**, **SpO2 persistently under 92%** (NICE; under 90% AAP/WHO) in air, **oral intake under 50-75%** or dehydration, **severe distress** (grunting, marked recession, RR over 70), or high-risk background with social concerns. [NICE NG9 2021]",
+        "**Oxygen** by nasal prongs (about **0.5-2 L/min**) or hood to keep **SpO2 92% or more** (NICE) or **90% or more** (AAP, WHO); wean when stable. [NICE NG9 2021]",
+        "**Fluids and feeds**: **nasogastric or orogastric feeds** if oral intake is inadequate; **IV isotonic fluids** (e.g. 0.9% saline with 5% dextrose) if NG feeds are not tolerated or distress is severe, with daily sodium checks. [NICE NG9 2021]",
+        "**Nasal suction** of upper airway secretions before feeds; **avoid routine deep suction**, which is linked to longer stay. [AAP 2014]",
+        "**Heated humidified high-flow nasal cannula (HFNC)** at about **1-2 L/kg/min** is a rescue therapy for infants **failing standard oxygen**; it reduces escalation but not length of stay. [PARIS trial NEJM 2018]",
+        "**CPAP** (5-7 cmH2O) for **impending respiratory failure** - rising pCO2, recurrent apnoea, exhaustion; intubation and ventilation if CPAP fails. [NICE NG9 2021]",
+        "**Nebulised 3% hypertonic saline**: AAP 2014 allows it in **hospitalised infants expected to stay over 72 hours**, while NICE advises **against** it - a guideline conflict. [AAP 2014; NICE NG9 2021]",
+        "**Severe pneumonia**: **IV ampicillin 50 mg/kg 6-hourly plus gentamicin 7.5 mg/kg once daily** (or ceftriaxone 80-100 mg/kg/day) with oxygen, for at least 5 days. [WHO 2024]",
+        "**Discharge** when clinically stable, **feeding adequately** (over 75% of usual) and **SpO2 92% or more in air** for several hours, with parental understanding of safety-net advice. [NICE NG9 2021]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Preterm infants and young infants under 6 weeks** may present with **apnoea alone**; monitor with apnoea alarm and admit at a lower threshold. [NICE NG9 2021]",
+        "**Haemodynamically significant CHD**: bronchiolitis can precipitate **heart failure and pulmonary hypertensive crisis**; manage with cardiology input and cautious fluids. [AAP 2014]",
+        "**Heart failure presenting as breathlessness**: oxygen, **furosemide 1 mg/kg** IV or oral, frequent small or NG feeds with higher calories, and urgent echocardiography - see the Congenital Heart Disease topic. [Nelson 22e]",
+        "**Foreign body aspiration**: **back blows and chest thrusts** in a choking infant under 1 year (no abdominal thrusts), then **rigid bronchoscopy** for a retained bronchial foreign body. [AHA PALS 2025]",
+        "**Pertussis in infants under 3 months**: **azithromycin 10 mg/kg once daily for 5 days**, admission for apnoea and cyanotic spells, and prophylaxis for household contacts. [CDC 2024]",
+        "**Resource-limited settings**: pulse oximetry and **oxygen concentrators** at PHCs and Ayushman Arogya Mandirs are the most important tools; bubble CPAP is a low-cost option in district SNCUs and paediatric wards. [WHO 2024]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Apnoea and respiratory failure** - the main causes of ICU admission; about **2-6% of admitted infants** need ICU care, more in high-risk groups. [Nelson 22e]",
+        "**Dehydration and hyponatraemia (SIADH)** from poor intake and inflammation; **hyponatraemic seizures** with hypotonic fluids. [NICE NG9 2021]",
+        "**Secondary bacterial pneumonia** is uncommon in bronchiolitis; **bacterial co-infection** is more frequent in intubated infants. [Nelson 22e]",
+        "Mortality is **under 1%** in high-income countries, concentrated in preterm infants and those with heart or lung disease; it is much higher in LMICs without oxygen. [Lancet 2022]",
+        "**Post-bronchiolitis wheeze**: a substantial minority have **recurrent wheeze** in the following years; severe RSV disease is associated with later asthma, though causation is debated. [Nelson 22e]",
+        "Most infants recover fully; **cough usually resolves within 3-4 weeks**. [NICE NG9 2021]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and monitoring",
+      points: [
+        "**Emergency referral** (with oxygen): apnoea, looks seriously unwell, **grunting, marked recession, RR over 70, central cyanosis, SpO2 persistently under 92%**. [NICE NG9 2021]",
+        "**Consider referral**: **RR over 60**, difficulty breastfeeding or **intake 50-75% of usual**, clinical dehydration, or **risk factors** (prematurity, CHD, CLD, age under 3 months). [NICE NG9 2021]",
+        "In hospital monitor **RR, work of breathing, SpO2, heart rate, feeding and urine output** every **1-4 hours** depending on severity. [NICE NG9 2021]",
+        "Review home-managed infants within **24-48 hours** (or by phone), around the expected **day 3-5 peak**. [NICE NG9 2021]",
+        "Refer for **paediatric cardiology** if heart failure is suspected and for **ENT or bronchoscopy** if a foreign body is suspected or wheeze is persistently unilateral. [Nelson 22e]",
+        "Follow up **recurrent wheeze**, persistent oxygen need or failure to thrive with a paediatrician to look for asthma, CF, aspiration or airway anomalies. [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Prevention and national programme link",
+      points: [
+        "**Hand hygiene**, avoiding contact with people with colds, **no smoking** at home, reducing indoor biomass smoke, and **exclusive breastfeeding** reduce bronchiolitis and pneumonia. [AAP 2014]",
+        "**Palivizumab 15 mg/kg IM monthly** (up to 5 doses through the season) for high-risk infants - preterm under 29 weeks in the first year, BPD, significant CHD - where nirsevimab is unavailable. [AAP 2023]",
+        "**Nirsevimab**, a long-acting monoclonal antibody, is a **single IM dose** before or during the first RSV season: **50 mg if under 5 kg, 100 mg if 5 kg or more**, and **200 mg** in the second season for high-risk children. [CDC-ACIP 2023]",
+        "**Maternal RSV prefusion F vaccine (RSVpreF)** given at **32-36 weeks of pregnancy** protects infants for about 6 months; either maternal vaccine or nirsevimab is recommended, **not usually both**. [CDC-ACIP 2023]",
+        "These RSV products are **not part of India's UIP**; availability and cost in India are limited, so prevention relies on general measures and palivizumab for selected high-risk infants. [IAP 2024]",
+        "**UIP vaccines** against pneumonia causes - **pentavalent (Hib), PCV and measles-rubella**, plus pertussis - and the **SAANS campaign (2019)** for early pneumonia recognition and amoxicillin use reduce infant ALRI deaths. [MoHFW SAANS 2019]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates",
+      points: [
+        "**CDC-ACIP and AAP (2023, reaffirmed 2024)** recommend **nirsevimab for all infants under 8 months** entering their first RSV season (unless the mother received RSV vaccine at least 14 days before birth). [CDC-ACIP 2023]",
+        "**Maternal RSVpreF vaccine** was approved and recommended in **2023** for **32-36 weeks** of gestation, seasonally. [CDC-ACIP 2023]",
+        "**WHO position paper on RSV immunisation (2025)** recommends that countries introduce **maternal RSV vaccine and/or long-acting monoclonal antibody** to protect infants. [WHO 2025]",
+        "**Clesrovimab**, a second long-acting RSV monoclonal antibody given as a **single dose regardless of weight**, was approved and recommended in **2025**. [CDC-ACIP 2025]",
+        "**WHO guideline on management of pneumonia and diarrhoea in children (2024)** reinforces **pulse oximetry for all children with cough or difficult breathing** and oxygen for hypoxaemia. [WHO 2024]",
+        "**NICE NG9 (updated 2021)** retains: no bronchodilators, steroids, hypertonic saline, antibiotics or chest physiotherapy; oxygen if SpO2 persistently under 92%; **CPAP** for impending respiratory failure. [NICE NG9 2021]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Classic question: **'approach to an infant with acute breathlessness'** - list bronchiolitis, pneumonia, foreign body, heart failure, pertussis and metabolic acidosis with their discriminating features. [Nelson 22e]",
+        "Know the **oxygen thresholds**: **NICE 92%**, **AAP and WHO 90%** - quote both and the source.",
+        "Explain **why bronchodilators fail**: obstruction is from **mucus, debris and oedema**, not bronchospasm. [AAP 2014]",
+        "**Common mistakes**: routine X-ray, antibiotics and nebulised salbutamol or steroids in typical bronchiolitis; missing **heart failure** (true hepatomegaly, murmur) in a 'wheezy' infant. [NICE NG9 2021]",
+        "Viva: **palivizumab versus nirsevimab** - monthly dosing for high-risk infants versus a single dose for all infants. [CDC-ACIP 2023]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Drugs and therapies in infant breathlessness",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Oxygen", "Nasal prongs 0.5-2 L/min or hood; target SpO2 92% or more (NICE) / 90% or more (AAP, WHO)", "Wean when stable on air", "Nasal dryness; avoid unmonitored high flows in preterms"],
+        ["Heated humidified high-flow nasal cannula", "About 1-2 L/kg/min, FiO2 titrated", "Rescue when standard oxygen fails; wean over 24-48 h", "Air leak (rare), gastric distension; does not replace CPAP when failing"],
+        ["Nirsevimab", "50 mg IM if under 5 kg; 100 mg if 5 kg or more; 200 mg in second season (high-risk)", "Single dose per season", "Injection-site reaction, rash; hypersensitivity rare"],
+        ["Palivizumab", "15 mg/kg IM monthly", "Up to 5 doses through RSV season (high-risk only)", "Cost; hypersensitivity; not for treatment"],
+        ["Amoxicillin (pneumonia)", "40 mg/kg/dose orally twice daily", "5 days (3 days fast breathing alone)", "Rash, diarrhoea; penicillin allergy"],
+        ["Ampicillin + gentamicin (severe pneumonia)", "Ampicillin 50 mg/kg IV 6-hourly + gentamicin 7.5 mg/kg IV/IM once daily", "At least 5 days", "Nephro- and ototoxicity with gentamicin"],
+        ["Furosemide (heart failure)", "1 mg/kg IV or orally, 1-2 times daily", "Titrate to response", "Hypokalaemia, dehydration, ototoxicity"],
+        ["Salbutamol / 3% saline / steroids", "Not recommended in typical bronchiolitis (3% saline optional in inpatients per AAP)", "Trial of salbutamol only for wheeze with suspected asthma", "Tachycardia, false reassurance, delay of proper care"],
+      ],
+    },
+    {
+      heading: "Severity of bronchiolitis and setting of care",
+      columns: ["Feature", "Mild (home)", "Moderate (consider referral)", "Severe (emergency referral / admit)"],
+      rows: [
+        ["Respiratory rate", "Normal to mildly raised", "Over 60/min", "Over 70/min"],
+        ["Work of breathing", "Mild recession", "Moderate recession, nasal flaring", "Marked recession, grunting, head bobbing"],
+        ["SpO2 in air", "92% or more", "90-92%", "Persistently under 92% (NICE), under 90% (WHO)"],
+        ["Feeding", "Over 75% of usual", "50-75% of usual", "Under 50%, dehydrated"],
+        ["Apnoea / cyanosis", "None", "None", "Present"],
+        ["General", "Alert", "Irritable", "Lethargic, looks seriously unwell"],
+      ],
+    },
+    {
+      heading: "Differential diagnosis of acute breathlessness in infants",
+      columns: ["Condition", "History", "Examination", "Key test"],
+      rows: [
+        ["Bronchiolitis", "Under 2 years, coryza 1-3 days, low fever", "Diffuse crackles and wheeze, hyperinflation", "Clinical; RSV PCR for cohorting"],
+        ["Pneumonia", "High fever, toxic", "Focal crackles, bronchial breathing", "Chest X-ray consolidation"],
+        ["Foreign body", "Sudden choking, no prodrome", "Unilateral wheeze or reduced air entry", "Expiratory film; rigid bronchoscopy"],
+        ["Heart failure (shunt)", "Sweating with feeds, poor weight gain, from 6-8 weeks", "Murmur, gallop, true hepatomegaly", "Chest X-ray cardiomegaly; echocardiography"],
+        ["Pertussis", "Paroxysms, whoop, apnoea, unimmunised", "Normal between paroxysms", "PCR; lymphocytosis"],
+        ["Metabolic acidosis", "Diarrhoea, sepsis, vomiting", "Deep sighing breathing, clear chest", "Blood gas, glucose, ketones"],
+        ["Viral wheeze / asthma", "Recurrent episodes, atopy", "Wheeze, response to salbutamol", "Clinical trial of bronchodilator"],
+      ],
+    },
+    {
+      heading: "Investigations and cut-offs",
+      columns: ["Test", "When", "Interpretation"],
+      rows: [
+        ["Pulse oximetry", "Every infant with breathing difficulty", "Oxygen if under 92% (NICE) or under 90% (AAP, WHO)"],
+        ["Chest X-ray", "Diagnostic doubt, focal signs, deterioration, ICU", "Bronchiolitis: hyperinflation, peribronchial cuffing; pneumonia: consolidation"],
+        ["Blood gas", "Severe distress, exhaustion, apnoea", "pCO2 rising over about 50-60 mmHg or acidosis = impending failure"],
+        ["Serum sodium", "On IV fluids", "Under 135 mmol/L suggests SIADH; restrict and use isotonic fluids"],
+        ["RSV / multiplex PCR", "Admitted infants", "Cohorting; avoids antibiotics"],
+        ["Echocardiography", "Murmur, hepatomegaly, cardiomegaly", "Shunt lesion, myocarditis, structural disease"],
+      ],
+    },
+  ],
+  redFlags: [
+    "**Apnoea** or cyanotic spells",
+    "**SpO2 persistently under 92%** in air (under 90% by WHO criteria)",
+    "**Grunting, marked chest recession or RR over 70/min**",
+    "**Oral intake under 50%** of usual or no wet nappy for 12 hours",
+    "Lethargy, **inability to feed**, or looks seriously unwell (IMNCI general danger sign)",
+    "**Sudden choking** with unilateral signs (foreign body)",
+    "Murmur, gallop and **true hepatomegaly** in a breathless infant (heart failure)",
+  ],
+  pearls: [
+    "Bronchiolitis = **under 2 years, coryza, then cough + tachypnoea/recession + crackles/wheeze**.",
+    "It is a **clinical diagnosis** - no routine X-ray, bloods or viral tests.",
+    "Treatment is **supportive: oxygen, feeds, fluids** - no salbutamol, steroids or antibiotics.",
+    "Oxygen thresholds: **NICE 92%, AAP/WHO 90%**.",
+    "Obstruction is **debris and oedema, not bronchospasm** - why bronchodilators fail.",
+    "Peak on **days 3-5**; cough may last **3-4 weeks**.",
+    "**Nirsevimab**: one dose for the season (50 mg under 5 kg, 100 mg 5 kg or more); **palivizumab**: monthly, high-risk only.",
+    "A 'wheezy' infant with **hepatomegaly and a murmur** has heart failure until proved otherwise.",
+  ],
+  mcqs: [
+    {
+      id: "pediatrics-bronchiolitis-infant-breathlessness-q1",
+      stem: "A 4-month-old has had coryza for 2 days followed by cough and fast breathing. RR is 58/min, there are diffuse fine crackles and wheeze, SpO2 is 95% in air and she is feeding about 80% of usual. The best management is:",
+      options: [
+        "Nebulised salbutamol and oral prednisolone",
+        "Admission for IV antibiotics",
+        "Chest X-ray and complete blood count",
+        "Home care with feeding advice, nasal saline and safety-net advice",
+      ],
+      answer: 3,
+      explanation:
+        "This is mild bronchiolitis: SpO2 above 92%, adequate feeding and no severe distress, so home supportive care with clear return advice is right. Bronchodilators and steroids do not help because obstruction is from debris and oedema, antibiotics are not indicated for a viral illness, and routine X-ray and blood tests are not recommended in typical cases.",
+      difficulty: "easy",
+    },
+    {
+      id: "pediatrics-bronchiolitis-infant-breathlessness-q2",
+      stem: "The most common cause of acute bronchiolitis in infants is:",
+      options: [
+        "Respiratory syncytial virus",
+        "Adenovirus",
+        "Mycoplasma pneumoniae",
+        "Influenza B",
+      ],
+      answer: 0,
+      explanation:
+        "RSV causes about 60-80% of bronchiolitis and is the leading cause of infant ALRI admissions worldwide. Adenovirus causes a minority of cases but can produce severe disease and bronchiolitis obliterans; Mycoplasma affects school-age children, and influenza is a less frequent cause in infants.",
+      difficulty: "easy",
+    },
+    {
+      id: "pediatrics-bronchiolitis-infant-breathlessness-q3",
+      stem: "A 2-month-old presents with breathlessness and sweating during feeds and poor weight gain. RR 64/min, HR 170/min, a pansystolic murmur at the left sternal border and a firm liver 4 cm below the costal margin. The most likely diagnosis is:",
+      options: [
+        "Acute bronchiolitis",
+        "Congestive heart failure from a ventricular septal defect",
+        "Foreign body aspiration",
+        "Pertussis",
+      ],
+      answer: 1,
+      explanation:
+        "Feeding-related sweating and breathlessness, poor weight gain, a pansystolic murmur and true hepatomegaly at 6-8 weeks, when pulmonary vascular resistance falls, point to heart failure from a left-to-right shunt such as VSD. Bronchiolitis has a coryzal prodrome and the liver is only pushed down by hyperinflation; foreign body is sudden with unilateral signs; pertussis causes paroxysmal cough.",
+      difficulty: "moderate",
+    },
+    {
+      id: "pediatrics-bronchiolitis-infant-breathlessness-q4",
+      stem: "According to NICE NG9, which of the following is an indication for emergency referral in an infant with bronchiolitis?",
+      options: [
+        "Respiratory rate of 55/min",
+        "Cough persisting for 2 weeks",
+        "Persistent oxygen saturation below 92% in air",
+        "Feeding 80% of the usual amount",
+      ],
+      answer: 2,
+      explanation:
+        "NICE lists apnoea, a seriously unwell appearance, severe distress (grunting, marked recession, RR over 70), central cyanosis and SpO2 persistently under 92% in air as reasons for emergency referral. A rate of 55/min is below the referral thresholds, cough commonly lasts 3-4 weeks after bronchiolitis, and intake over 75% is adequate.",
+      difficulty: "moderate",
+    },
+    {
+      id: "pediatrics-bronchiolitis-infant-breathlessness-q5",
+      stem: "Regarding prevention of RSV disease in infants, which statement is correct?",
+      options: [
+        "Palivizumab is given as a single dose that protects for the whole season",
+        "Nirsevimab is given as a single intramuscular dose with dosing based on weight",
+        "The maternal RSV vaccine is given in the first trimester",
+        "Nirsevimab is used to treat established bronchiolitis",
+      ],
+      answer: 1,
+      explanation:
+        "Nirsevimab is a long-acting monoclonal antibody given once per season, 50 mg if under 5 kg and 100 mg if 5 kg or more. Palivizumab, by contrast, needs monthly doses, the maternal RSVpreF vaccine is given at 32-36 weeks of gestation, and neither monoclonal antibody treats established infection - both are for prevention only.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "pediatrics-bronchiolitis-infant-breathlessness-t1",
+      paper: "III",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "common",
+      question:
+        "Discuss the differential diagnosis of acute breathlessness in an infant. Describe the clinical features, assessment of severity and management of acute bronchiolitis.",
+      openingLines: [
+        "Acute bronchiolitis is a viral lower respiratory infection of children under 2 years, most often due to RSV, with coryza followed by cough, tachypnoea or recession, and crackles or wheeze.",
+        "It is the commonest cause of infant admission in the RSV season and is managed supportively, after excluding pneumonia, foreign body and heart failure in the breathless infant.",
+      ],
+      answer: [
+        {
+          heading: "Differential diagnosis",
+          points: [
+            "Bronchiolitis, pneumonia, viral wheeze or asthma, foreign body aspiration, heart failure (VSD, PDA), SVT or myocarditis, pertussis, metabolic acidosis, and upper airway causes with stridor.",
+          ],
+        },
+        {
+          heading: "Aetiology and pathophysiology",
+          points: [
+            "RSV 60-80%; rhinovirus, hMPV, others.",
+            "Epithelial necrosis, mucus and oedema in narrow bronchioles; air trapping and atelectasis; V/Q mismatch and hypoxaemia; not bronchospasm.",
+          ],
+        },
+        {
+          heading: "Clinical features",
+          points: [
+            "Coryza 1-3 days, cough, tachypnoea, recession, crackles and wheeze, poor feeding, apnoea in young infants; peak day 3-5.",
+          ],
+        },
+        {
+          heading: "Severity",
+          points: [
+            "Severe: apnoea, grunting, marked recession, RR over 70, cyanosis, SpO2 under 92%, intake under 50%.",
+            "Risk factors: prematurity, under 3 months, BPD, CHD, immunodeficiency.",
+          ],
+        },
+        {
+          heading: "Investigations",
+          points: [
+            "Clinical diagnosis; pulse oximetry; X-ray and gases only if severe or atypical.",
+          ],
+        },
+        {
+          heading: "Management",
+          points: [
+            "Home: feeds, nasal saline, safety-net advice.",
+            "Hospital: oxygen to SpO2 92% or more (90% WHO), NG or IV isotonic fluids, suction, HFNC, CPAP.",
+            "Not recommended: bronchodilators, steroids, antibiotics, physiotherapy; hypertonic saline conflict.",
+          ],
+        },
+        {
+          heading: "Prevention",
+          points: [
+            "Hand hygiene, no smoke, breastfeeding; palivizumab for high-risk; nirsevimab and maternal RSV vaccine (2023); WHO 2025 position.",
+          ],
+        },
+      ],
+      mustDraw: [
+        "Flow chart of severity assessment and setting of care",
+        "Table of differential diagnosis of infant breathlessness",
+      ],
+      markSplit: [
+        { part: "Differential diagnosis", marks: 3 },
+        { part: "Clinical features and severity", marks: 3 },
+        { part: "Management and prevention", marks: 4 },
+      ],
+      keywords: ["bronchiolitis", "RSV", "SpO2 92%", "supportive care", "HFNC", "nirsevimab"],
+    },
+    {
+      id: "pediatrics-bronchiolitis-infant-breathlessness-t2",
+      paper: "III",
+      kind: "differentiate",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Differentiate between acute bronchiolitis and pneumonia in an infant.",
+      openingLines: [
+        "Both present with cough, fast breathing and chest indrawing in infants, but bronchiolitis is viral small-airway obstruction while pneumonia is alveolar infection, often bacterial.",
+        "The distinction decides whether antibiotics are needed.",
+      ],
+      answer: [
+        {
+          heading: "Clinical",
+          points: [
+            "Bronchiolitis: under 2 years, coryza, low fever, diffuse crackles and wheeze, hyperinflation.",
+            "Pneumonia: high fever, toxic, focal crackles or bronchial breathing, dullness.",
+          ],
+        },
+        {
+          heading: "Investigations",
+          points: [
+            "Bronchiolitis: X-ray hyperinflation, peribronchial cuffing, patchy atelectasis; normal counts.",
+            "Pneumonia: lobar or segmental consolidation; raised counts and CRP.",
+          ],
+        },
+        {
+          heading: "Treatment",
+          points: [
+            "Bronchiolitis: supportive - oxygen, feeds; no antibiotics.",
+            "Pneumonia: amoxicillin 40 mg/kg/dose BD 5 days; severe - ampicillin plus gentamicin.",
+          ],
+        },
+      ],
+      mustDraw: ["Two-column comparison table"],
+      markSplit: [
+        { part: "Aetiology and clinical", marks: 2 },
+        { part: "Investigations", marks: 1 },
+        { part: "Treatment and prognosis", marks: 2 },
+      ],
+      keywords: ["bronchiolitis", "pneumonia", "consolidation", "hyperinflation", "amoxicillin"],
+    },
+  ],
+  references: [
+    "NICE Guideline NG9: Bronchiolitis in children - diagnosis and management, 2015, updated 2021",
+    "Ralston SL et al. AAP Clinical Practice Guideline: The Diagnosis, Management and Prevention of Bronchiolitis, Pediatrics 2014",
+    "Nelson Textbook of Pediatrics, 22nd edition, 2024",
+    "WHO Guideline on management of pneumonia and diarrhoea in children up to 10 years of age, 2024",
+    "CDC-ACIP recommendations for nirsevimab and maternal RSVpreF vaccine, MMWR 2023",
+    "WHO position paper on immunization to protect infants against RSV disease, 2025",
+    "Li Y et al. Global burden of RSV-associated acute lower respiratory infection in children under 5 years in 2019, Lancet 2022",
+    "MoHFW SAANS (Social Awareness and Action to Neutralize Pneumonia Successfully) Guidelines, 2019",
+  ],
+});
+
 export default topics;
