@@ -1,171 +1,178 @@
 [
  {
-  "subject": "pediatrics",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-pediatrics-b01.md",
+  "subject": "surgery-office",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-surgery-office-b02.md",
   "topics": [
    {
-    "id": "pediatrics-breastfeeding-problems",
-    "title": "Breastfeeding: Benefits, Technique and Common Problems",
-    "pyq": 8
-   },
-   {
-    "id": "pediatrics-persistent-diarrhoea",
-    "title": "Persistent Diarrhoea in Children",
-    "pyq": 4
-   },
-   {
-    "id": "pediatrics-incessant-cry-infant",
-    "title": "The Excessively Crying Infant",
+    "id": "surgery-office-non-healing-ulcer",
+    "title": "Approach to a Non-Healing Ulcer and Wound Healing",
     "pyq": 3
    },
    {
-    "id": "pediatrics-bronchiolitis-infant-breathlessness",
-    "title": "Bronchiolitis and Acute Breathlessness in Infants",
-    "pyq": 3
+    "id": "surgery-office-intestinal-obstruction",
+    "title": "Intestinal Obstruction and Paralytic Ileus",
+    "pyq": 2
+   },
+   {
+    "id": "surgery-office-phimosis-paraphimosis",
+    "title": "Phimosis, Paraphimosis and Circumcision",
+    "pyq": 2
    }
   ]
  },
  {
-  "subject": "pediatrics",
+  "subject": "musculoskeletal",
   "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-pediatrics-b02.md",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-musculoskeletal-b02.md",
   "topics": [
    {
-    "id": "pediatrics-vitamin-a-deficiency",
-    "title": "Vitamin A Deficiency and Xerophthalmia",
+    "id": "musculoskeletal-heel-foot-pain",
+    "title": "Heel and Foot Pain: Plantar Fasciitis and Beyond",
     "pyq": 3
+   },
+   {
+    "id": "musculoskeletal-immobilisation-pop-splints",
+    "title": "Plaster of Paris, Splints and Immobilisation",
+    "pyq": 3
+   },
+   {
+    "id": "musculoskeletal-compartment-syndrome-volkmann",
+    "title": "Compartment Syndrome and Volkmann's Ischaemic Contracture",
+    "pyq": 2
+   },
+   {
+    "id": "musculoskeletal-upper-limb-fractures",
+    "title": "Common Upper Limb Fractures: Clavicle, Humerus and Non-Union",
+    "pyq": 2
+   }
+  ]
+ },
+ {
+  "subject": "neurology",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-neurology-b01.md",
+  "topics": [
+   {
+    "id": "neurology-carpal-tunnel-entrapment",
+    "title": "Carpal Tunnel Syndrome and Entrapment Neuropathies",
+    "pyq": 3
+   },
+   {
+    "id": "neurology-chronic-subdural-haematoma",
+    "title": "Chronic Subdural Haematoma",
+    "pyq": 2
    }
   ]
  },
  {
   "subject": "eye-ent",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-eye-ent-b01.md",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-eye-ent-b02.md",
   "topics": [
    {
-    "id": "eye-ent-csom",
-    "title": "Chronic Suppurative Otitis Media",
-    "pyq": 8
+    "id": "eye-ent-sudden-vision-loss",
+    "title": "Sudden and Painless Loss of Vision",
+    "pyq": 3
    },
    {
-    "id": "eye-ent-otitis-externa",
-    "title": "Otitis Externa and Malignant Otitis Externa",
-    "pyq": 4
+    "id": "eye-ent-impacted-ear-wax",
+    "title": "Impacted Ear Wax and Ear Syringing",
+    "pyq": 2
    }
   ]
  },
  {
-  "subject": "gynaecology",
+  "subject": "fm-principles",
   "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-gynaecology-b01.md",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-fm-principles-b01.md",
   "topics": [
    {
-    "id": "gynaecology-emergency-contraception",
-    "title": "Emergency Contraception",
-    "pyq": 7
-   },
-   {
-    "id": "gynaecology-iucd",
-    "title": "Intrauterine Contraceptive Devices",
+    "id": "fm-principles-patient-centred-method-ice",
+    "title": "Patient-Centred Clinical Method and Ideas, Concerns, Expectations",
     "pyq": 3
    }
   ]
  },
  {
   "subject": "preventive",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-preventive-b01.md",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-preventive-b02.md",
   "topics": [
    {
-    "id": "preventive-vaccine-hesitancy-aefi",
-    "title": "Vaccine Hesitancy, AEFI and COVID-19 Vaccination",
-    "pyq": 6
-   },
-   {
-    "id": "preventive-biomedical-waste",
-    "title": "Biomedical Waste Management",
-    "pyq": 4
-   },
-   {
-    "id": "preventive-essential-obstetric-care-fru",
-    "title": "Essential and Emergency Obstetric Care, FRUs and JSSK",
-    "pyq": 4
+    "id": "preventive-home-based-newborn-care-bfhi",
+    "title": "Home-Based Newborn Care and Baby Friendly Hospital Initiative",
+    "pyq": 3
    }
   ]
  },
  {
-  "subject": "musculoskeletal",
+  "subject": "symptom-approach",
   "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-musculoskeletal-b01.md",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-symptom-approach-b01.md",
   "topics": [
    {
-    "id": "musculoskeletal-distal-radius-colles-fracture",
-    "title": "Distal Radius (Colles') Fracture",
-    "pyq": 4
+    "id": "symptom-approach-lymphadenopathy",
+    "title": "Lymphadenopathy: Approach to Cervical and Generalised Nodes",
+    "pyq": 3
    },
    {
-    "id": "musculoskeletal-hip-fracture-elderly",
-    "title": "Hip (Neck of Femur) Fracture in the Elderly",
-    "pyq": 4
-   }
-  ]
- },
- {
-  "subject": "psychiatry",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-psychiatry-b01.md",
-  "topics": [
-   {
-    "id": "psychiatry-alcohol-withdrawal-intoxication",
-    "title": "Alcohol Withdrawal, Intoxication and Delirium Tremens",
-    "pyq": 4
-   }
-  ]
- },
- {
-  "subject": "renal-urology",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-renal-urology-b01.md",
-  "topics": [
-   {
-    "id": "renal-urology-acute-urinary-retention",
-    "title": "Acute Urinary Retention and Urethral Stricture",
-    "pyq": 4
+    "id": "symptom-approach-vitamin-b12-folate-deficiency",
+    "title": "Vitamin B12 and Folate Deficiency",
+    "pyq": 2
    }
   ]
  },
  {
   "subject": "obstetrics",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-obstetrics-b01.md",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-obstetrics-b02.md",
   "topics": [
    {
-    "id": "obstetrics-hiv-hbv-syphilis-pregnancy",
-    "title": "HIV, Hepatitis B and Syphilis in Pregnancy (EMTCT)",
-    "pyq": 4
-   },
-   {
-    "id": "obstetrics-uti-pregnancy",
-    "title": "Urinary Tract Infection and Asymptomatic Bacteriuria in Pregnancy",
-    "pyq": 3
+    "id": "obstetrics-ectopic-pregnancy",
+    "title": "Ectopic Pregnancy",
+    "pyq": 2
    }
   ]
  },
  {
-  "subject": "surgery-office",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-surgery-office-b01.md",
+  "subject": "renal-urology",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-renal-urology-b02.md",
   "topics": [
    {
-    "id": "surgery-office-lactational-mastitis-breast-abscess",
-    "title": "Lactational Mastitis and Breast Abscess",
-    "pyq": 3
+    "id": "renal-urology-erectile-dysfunction",
+    "title": "Erectile Dysfunction",
+    "pyq": 2
+   }
+  ]
+ },
+ {
+  "subject": "psychiatry",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-psychiatry-b02.md",
+  "topics": [
+   {
+    "id": "psychiatry-bipolar-mania",
+    "title": "Bipolar Disorder and Mania",
+    "pyq": 2
+   }
+  ]
+ },
+ {
+  "subject": "pediatrics",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-pediatrics-b03.md",
+  "topics": [
+   {
+    "id": "pediatrics-breath-holding-spells",
+    "title": "Breath-Holding Spells",
+    "pyq": 2
    },
    {
-    "id": "surgery-office-carcinoma-breast",
-    "title": "Carcinoma Breast: Risk, Diagnosis and Follow-up",
-    "pyq": 3
+    "id": "pediatrics-paediatric-surgical-conditions",
+    "title": "Common Paediatric Surgical Conditions: Hernia, Hydrocele, Undescended Testis, Umbilical Hernia",
+    "pyq": 2
    }
   ]
  }
