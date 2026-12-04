@@ -223,6 +223,203 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "eye-ent-impacted-ear-wax": {
+    checked: "2026-10",
+    updated: [
+      "AAO-HNSF Earwax guideline update 2017: treat only impacted wax; no ear candling or cotton buds; examine hearing aid users regularly.",
+      "NICE NG98 2018: wax removal in primary or community care by electronic irrigation, microsuction or manual removal; no manual syringing.",
+      "Cochrane 2018: softening drops beat no treatment, but no drop beats water or saline.",
+      "WHO World Report on Hearing 2021 and Primary ear and hearing care manual 2023: wax removal is core primary ear care.",
+    ],
+    master: {
+      heading: "Master revision table - Impacted ear wax and ear syringing",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Wax causing symptoms or preventing ear examination, or both (AAO-HNSF 2017)"],
+        ["Burden", "10% of children, 5% of adults, up to 57% of nursing home residents, 36% with intellectual disability"],
+        ["Physiology", "Made in outer cartilaginous third; epithelial migration 0.05 mm/day; protective, antibacterial"],
+        ["Causes", "Cotton buds, hearing aids, ear plugs, narrow canals, exostoses, old age, dementia"],
+        ["Symptoms", "Hearing loss (sudden after bath), fullness, tinnitus, itch, otalgia, reflex cough, vertigo"],
+        ["Signs", "Plug on otoscopy; Rinne negative, Weber to the blocked ear; up to 40 dB conductive loss"],
+        ["Children", "Inattention, poor marks, speech delay; RBSK and school screening"],
+        ["Softening", "Sodium bicarbonate, olive oil, water or saline 3-4 times daily for 3-5 days"],
+        ["Removal", "Electronic irrigation, microsuction or manual (Jobson Horne probe, wax hook)"],
+        ["Syringing technique", "Water at 37 C, pinna up and back, jet on posterosuperior wall, stop if pain or vertigo, dry-mop"],
+        ["Contraindications", "POSED-C: Perforation, Operated ear, Single hearing ear, External/middle ear infection, Diabetes, Cleft palate"],
+        ["Complications", "Otitis externa, perforation 1 in 1000, vertigo, trauma, syncope, failure"],
+        ["Referral", "Two failed attempts, contraindication, discharge, mass, persistent hearing loss"],
+        ["Prevention", "No cotton buds or oils; regular drops for recurrent impaction; check hearing aid users"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Diagnostic and treatment flow: wax in the ear canal",
+        steps: [
+          { label: "Otoscopy shows wax", detail: "Is it causing symptoms or blocking the view?", tone: "decision" },
+          { label: "Asymptomatic, drum visible", detail: "Leave alone; counsel no cotton buds", tone: "good" },
+          { label: "Impacted: check contraindications", detail: "Perforation, surgery, infection, only ear, diabetes, cleft palate", tone: "warn" },
+          { label: "Soften for 3-5 days", detail: "Sodium bicarbonate, olive oil, water or saline 3-4 times daily", tone: "neutral" },
+          { label: "Remove", detail: "Electronic irrigation at 37 C, microsuction or manual removal", tone: "neutral" },
+          { label: "Inspect drum and recheck hearing", detail: "Persistent loss: audiometry; failure after two attempts: ENT", tone: "decision" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Removal ladder",
+        steps: [
+          { label: "Reassure and leave asymptomatic wax", detail: "Wax is protective", tone: "good" },
+          { label: "Cerumenolytic drops alone", detail: "3-5 days; may clear wax without removal", tone: "neutral" },
+          { label: "Irrigation after softening", detail: "Electronic irrigator preferred over metal syringe", tone: "neutral" },
+          { label: "Repeat softening then re-irrigate", detail: "If first attempt fails", tone: "decision" },
+          { label: "Microsuction or manual removal by ENT", detail: "Failed removal or any contraindication", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Choosing the method",
+        root: "Impacted wax after softening",
+        arms: [
+          { label: "No contraindication", tone: "good", steps: ["Irrigation at 37 C", "Bulb self-irrigation acceptable", "Dry-mop afterwards"] },
+          { label: "Perforation, operated ear, only ear", tone: "warn", steps: ["No water", "Microsuction by ENT"] },
+          { label: "Diabetes or immunosuppression", tone: "warn", steps: ["Avoid irrigation", "Microsuction or manual removal", "Watch for malignant otitis externa"] },
+          { label: "Infection present", tone: "decision", steps: ["Treat otitis externa first", "Remove wax once canal settles"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Impacted wax** causes symptoms or blocks examination of the ear.",
+            "Asymptomatic wax is **protective** and needs no treatment.",
+            "Affects **10% of children** and up to 57% of nursing home residents.",
+            "Commonest ear finding in **Indian school screening**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Wax is made only in the **outer cartilaginous third** of the canal.",
+            "**Cotton buds** push wax deep and break epithelial migration.",
+            "**Hearing aids** and ear plugs block natural clearance.",
+            "Old age, narrow canals, exostoses and dementia predispose.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Hearing loss, often **sudden after bathing** as wax swells.",
+            "Fullness, tinnitus, itch, earache and **reflex cough** (Arnold nerve).",
+            "Children seem **inattentive** and fall behind at school.",
+            "Elderly may seem confused; hearing aids whistle.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Pull pinna **up and back** in adults, down and back in infants.",
+            "Tuning forks: **Rinne negative, Weber to the blocked ear**.",
+            "Weber to the other ear suggests **hidden sensorineural loss**.",
+            "Always inspect the **drum after removal**.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Otomycosis**: wet newspaper debris with black or white spores.",
+            "**Keratosis obturans**: young, painful, dense keratin, widened canal.",
+            "**Canal cholesteatoma**: elderly, discharge, bony erosion.",
+            "Foreign body, otitis externa and CSOM must not be syringed blindly.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Soften for 3-5 days** with sodium bicarbonate, olive oil, water or saline.",
+            "No drop is better than **water or saline** (Cochrane 2018).",
+            "Then **electronic irrigation**, microsuction or manual removal.",
+            "Water at **37 C**; jet along the **posterosuperior wall**.",
+            "Stop if **pain, vertigo or bleeding**; dry-mop afterwards.",
+            "**No ear candling** and no cotton buds.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Contraindications **POSED-C**: perforation, operated ear, single ear, infection, diabetes, cleft palate.",
+            "**Otitis externa** is the commonest complication of irrigation.",
+            "Perforation occurs in about **1 in 1000** irrigations.",
+            "Cold water causes **caloric vertigo** and vomiting.",
+            "Diabetic with canal granulations: suspect **malignant otitis externa**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer to **ENT** after two failed attempts or any contraindication.",
+            "**Audiometry** if hearing loss persists with a clear canal.",
+            "Recurrent impaction: **drops once or twice weekly** or removal every 6-12 months.",
+            "Check hearing aid users' canals **at every visit**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**AAO-HNSF 2017**: treat only impacted wax; no candling or swabs.",
+            "**NICE NG98 2018**: no manual metal syringing; use electronic irrigation or microsuction.",
+            "**WHO 2021 and 2023**: wax removal is core primary ear care.",
+            "**NPPCD, RBSK and Ayushman Arogya Mandirs** deliver screening and removal in India.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Cerumenolytic drops",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Sodium bicarbonate 5-10% drops", "2-4 drops 3-4 times daily", "3-5 days", "Dryness; avoid in perforation"],
+            ["Olive or almond oil", "2-3 drops 2-3 times daily", "3-5 days; weekly for prevention", "Irritation; almond in nut allergy"],
+            ["Water or saline", "Instil 15 min before irrigation", "Single session", "Safe, as effective as others"],
+            ["Hydrogen peroxide 3% / carbamide peroxide 6.5%", "5-10 drops twice daily", "Up to 4 days", "Fizzing, irritation"],
+            ["Paradichlorobenzene combination (Waxolve)", "4-5 drops twice daily", "1-3 days", "Contact dermatitis; not with perforation"],
+          ],
+        },
+        {
+          heading: "Contraindications to irrigation",
+          columns: ["Contraindication", "Risk", "Use instead"],
+          rows: [
+            ["Perforation or grommets", "Middle ear infection, vertigo", "Microsuction"],
+            ["Previous ear surgery", "Infection, vertigo", "Microsuction"],
+            ["Only-hearing ear", "Total deafness if injured", "ENT removal"],
+            ["Otitis externa or media", "Pain, spread of infection", "Treat infection first"],
+            ["Diabetes, immunosuppression", "Malignant otitis externa", "Microsuction or manual"],
+            ["Cleft palate", "Middle ear complications", "Manual or microsuction"],
+          ],
+        },
+        {
+          heading: "Removal methods",
+          columns: ["Method", "Best for", "Limitation"],
+          rows: [
+            ["Electronic irrigation", "Softened wax, intact drum", "Not with contraindications"],
+            ["Manual metal syringe", "Where nothing else exists", "Uncontrolled pressure; NICE advises against"],
+            ["Microsuction", "Perforation, mastoid cavity, diabetes", "Needs microscope and training"],
+            ["Manual instruments", "Hard flakes, foreign bodies", "Needs still patient; canal trauma"],
+          ],
+        },
+      ],
+      remember: [
+        "**POSED-C**: Perforation, Operated ear, Single hearing ear, External/middle ear infection, Diabetes, Cleft palate.",
+        "Water at **37 C** prevents caloric vertigo.",
+        "Aim at the **posterosuperior wall**, not the plug.",
+        "**Rinne negative, Weber to the blocked side** in wax.",
+        "Nothing smaller than your **elbow** in your ear.",
+        "Cough during syringing: **Arnold nerve**.",
+        "Wax deep in the bony canal means **cotton buds**.",
+      ],
+    },
+  },
 };
 
 export default revision;
