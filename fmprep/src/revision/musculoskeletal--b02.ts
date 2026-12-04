@@ -406,6 +406,205 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "musculoskeletal-compartment-syndrome-volkmann": {
+    checked: "2026-10",
+    updated: [
+      "BOAST compartment syndrome (2016) still current: delta pressure under 30 mmHg, fasciotomy within 1 hour of decision, re-look at 48 hours.",
+      "BOAST paediatric supracondylar fracture (2020): avoid hyperflexion casts; white pulseless hand needs exploration.",
+      "MoHFW NAPSE 2024: no tourniquet in snakebite; fasciotomy only with proven raised pressure after correcting coagulopathy.",
+      "Rhabdomyolysis: early isotonic fluids; routine bicarbonate and mannitol not supported (KDIGO AKI and recent reviews).",
+    ],
+    master: {
+      heading: "Compartment syndrome and Volkmann contracture - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Raised pressure in a closed osteofascial compartment reduces capillary perfusion below tissue need"],
+        ["Epidemiology", "3.1 per 100,000/year; young men; tibial shaft 36-40%, forearm next; supracondylar in children"],
+        ["Causes", "Tight cast or bandage, fracture bleeding, crush, reperfusion, burns, snakebite, anticoagulants"],
+        ["Pathophysiology", "AV gradient collapses; ischaemia-oedema vicious cycle; muscle necrosis 6-8 hours; pulse persists"],
+        ["Clinical", "Pain out of proportion, pain on passive stretch (earliest), paraesthesia; 3 As in children"],
+        ["5 Ps", "Pain, paraesthesia, pallor, paralysis, pulselessness - last three are late"],
+        ["Diagnosis", "Clinical; pressure if unreliable; delta pressure (diastolic minus compartment) under 30 mmHg"],
+        ["First action", "Split cast and padding to skin, limb at heart level, oxygen, fluids, reassess 30-60 minutes"],
+        ["Fasciotomy", "Within 1 hour of decision; leg two-incision four-compartment; forearm volar Henry plus dorsal"],
+        ["After fasciotomy", "Wounds open, re-look 48-72 hours, delayed closure or graft"],
+        ["Crush syndrome", "Saline 1-1.5 L/hour early, urine 200-300 mL/hour, treat hyperkalaemia, dialysis if needed"],
+        ["Volkmann", "FDP and FPL infarct; wrist and finger flexion; Volkmann sign; Tsuge mild, moderate, severe"],
+        ["Volkmann treatment", "Splinting; infarct excision and Max Page slide; free gracilis transfer"],
+        ["Prevention", "Slab first, no elbow hyperflexion, hourly neurovascular charts, patient education"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Suspected compartment syndrome - action pathway",
+        steps: [
+          { label: "High-risk injury with escalating pain", detail: "Tibia, forearm, supracondylar, crush, tight cast", tone: "warn" },
+          { label: "Pain on passive stretch or paraesthesia?", detail: "Pulse may be present", tone: "decision" },
+          { label: "Split all dressings to skin, limb at heart level", detail: "Oxygen, IV fluids, reduce elbow flexion" },
+          { label: "Reassess in 30-60 minutes", detail: "Measure pressure if patient unreliable", tone: "decision" },
+          { label: "Delta pressure under 30 mmHg or signs persist", detail: "Diastolic minus compartment pressure", tone: "warn" },
+          { label: "Emergency fasciotomy within 1 hour", detail: "Re-look at 48-72 hours", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Volkmann contracture - treatment by severity",
+        steps: [
+          { label: "Prevention: early fasciotomy", detail: "The only way to a normal hand", tone: "good" },
+          { label: "Mild: splinting and physiotherapy", detail: "FDP of 2-3 fingers" },
+          { label: "Mild-moderate: tendon lengthening", detail: "Selected FDP tendons" },
+          { label: "Moderate: infarct excision, neurolysis, Max Page slide", detail: "Flexor-pronator origin slid distally" },
+          { label: "Severe: free gracilis transfer, tendon transfers", detail: "All flexors and extensors involved", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Compartment syndrome vs arterial injury vs nerve injury",
+        columns: ["Feature", "Compartment syndrome", "Arterial injury", "Nerve injury"],
+        rows: [
+          ["Onset", "Hours, escalating", "Immediate", "Immediate"],
+          ["Pain on passive stretch", "Yes - key sign", "Variable", "No"],
+          ["Pulse", "Usually present", "Absent", "Present"],
+          ["Colour and warmth", "Normal until late", "Pale, cold", "Normal"],
+          ["Test", "Compartment pressure", "Doppler, angiography", "Clinical, nerve conduction"],
+          ["Treatment", "Fasciotomy", "Vascular repair plus fasciotomy", "Observe, explore if open"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Compartment syndrome** is raised pressure in a closed osteofascial space cutting off capillary flow.",
+            "It is a **surgical emergency**; muscle dies within 6-8 hours.",
+            "Commonest after **tibial shaft fractures**; anterior leg compartment most often.",
+            "In children, the classic cause is a displaced **supracondylar fracture**.",
+            "**Volkmann contracture** is the end result of missed forearm compartment syndrome.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Smaller compartment**: tight cast or bandage, burn eschar.",
+            "**More content**: fracture bleeding, crush, reperfusion, snakebite, anticoagulants.",
+            "Missed in the **unconscious**, sedated, children and after nerve blocks.",
+            "Traditional **bone-setter bandaging** is a cause still seen in India.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Rising pressure collapses the **arteriovenous gradient**; capillaries stop flowing.",
+            "Ischaemia causes oedema, which raises pressure further - a **vicious cycle**.",
+            "Large arteries stay open, so the **pulse is usually present**.",
+            "Dead muscle releases **myoglobin and potassium**, causing AKI and arrhythmia.",
+            "Forearm infarct centres on **FDP and FPL**, the deep flexors.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Pain out of proportion** to injury is the earliest symptom.",
+            "**Pain on passive stretch** of the compartment muscles is the earliest sign.",
+            "Paraesthesia follows; **first web-space numbness** for the anterior leg.",
+            "Pallor, paralysis and pulselessness are **late** signs.",
+            "Children show the **3 As**: anxiety, agitation, analgesic need.",
+            "**Volkmann sign**: fingers straighten only when the wrist is flexed.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Diagnosis is **clinical**; do not delay surgery for tests.",
+            "Measure pressure when the patient **cannot be assessed** reliably.",
+            "**Delta pressure** (diastolic minus compartment) under 30 mmHg means fasciotomy.",
+            "Check **CK, potassium, creatinine** and urine for myoglobin.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Split cast and padding to skin**, full length.",
+            "Keep the limb at **heart level**, not elevated.",
+            "Give oxygen, correct hypotension, reassess in **30-60 minutes**.",
+            "**Fasciotomy within 1 hour** of decision; leg needs two incisions for four compartments.",
+            "Wounds left open; **re-look at 48-72 hours**, then closure or graft.",
+            "Crush syndrome: saline early, aim **urine 200-300 mL/hour**, treat hyperkalaemia.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Mild Volkmann**: dynamic splinting and physiotherapy.",
+            "**Moderate**: excise infarct, free nerves, **Max Page flexor-pronator slide**.",
+            "**Severe**: free **gracilis** muscle transfer and tendon transfers.",
+            "No reconstruction restores a normal hand - **prevention is the treatment**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**White pulseless hand** after supracondylar reduction needs vascular exploration.",
+            "**Viper bite** swelling is rarely true compartment syndrome; give ASV first.",
+            "**Unconscious patients** need continuous pressure monitoring.",
+            "Correct **coagulopathy** in haemophilia or anticoagulated patients.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**BOAST 2016**: delta pressure under 30 mmHg, fasciotomy within 1 hour of decision.",
+            "**BOAST 2020**: no hyperflexion casts in supracondylar fractures.",
+            "**NAPSE 2024**: no tourniquet; fasciotomy only for proven high pressure.",
+            "Routine **bicarbonate and mannitol** are not supported in rhabdomyolysis.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs and fluids",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["0.9% saline", "1-1.5 L/hour IV early in crush", "Until myoglobinuria clears", "Overload in oliguric AKI"],
+            ["Calcium gluconate 10%", "10 mL IV over 5-10 minutes", "Repeat if ECG changes", "Extravasation necrosis"],
+            ["Insulin with dextrose", "10 units in 50 mL 50% dextrose IV", "Recheck K in 1 hour", "Hypoglycaemia"],
+            ["Morphine", "2.5-5 mg IV titrated", "As needed", "Masks pain, respiratory depression"],
+            ["Cefazolin", "2 g IV within 1 hour (open fracture)", "Up to 72 hours", "Allergy"],
+          ],
+        },
+        {
+          heading: "Leg compartments",
+          columns: ["Compartment", "Nerve", "Early sensory clue"],
+          rows: [
+            ["Anterior", "Deep peroneal", "First web space"],
+            ["Lateral", "Superficial peroneal", "Dorsum of foot"],
+            ["Superficial posterior", "Sural", "Lateral foot"],
+            ["Deep posterior", "Tibial", "Sole of foot"],
+          ],
+        },
+        {
+          heading: "Tsuge classification of Volkmann contracture",
+          columns: ["Type", "Involvement", "Treatment"],
+          rows: [
+            ["Mild", "FDP of 2-3 fingers", "Splinting, physiotherapy"],
+            ["Moderate", "All FDP and FPL, nerve deficit", "Infarct excision, Max Page slide"],
+            ["Severe", "All flexors and extensors", "Free gracilis transfer"],
+          ],
+        },
+      ],
+      remember: [
+        "**Passive stretch pain first; pulse goes last.**",
+        "**Split to skin, heart level, reassess, cut.**",
+        "**Delta under 30 = fasciotomy.**",
+        "**Anterior leg compartment** commonest; first web-space numbness.",
+        "**FDP and FPL die first** in the forearm.",
+        "**Volkmann sign**: fingers extend only with the wrist flexed.",
+        "**3 As in children**: anxiety, agitation, analgesia.",
+      ],
+    },
+  },
 };
 
 export default revision;

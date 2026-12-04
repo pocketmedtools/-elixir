@@ -433,6 +433,210 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "surgery-office-phimosis-paraphimosis": {
+    checked: "2026-10",
+    updated: [
+      "EAU/ESPU Paediatric Urology 2024: topical steroid 0.05-0.1% BD for 4-8 weeks first-line for primary phimosis; ballooning not an indication.",
+      "EAU 2024: paraphimosis an emergency; dorsal incision if manual reduction fails; histology of foreskin in suspected BXO.",
+      "WHO VMMC guideline 2020: VMMC for 15 years and older in high HIV-prevalence settings; ShangRing prequalified.",
+      "EAU-ASCO Penile Cancer 2023/2024: phimosis and lichen sclerosus major risk factors; childhood circumcision protective.",
+    ],
+    master: {
+      heading: "Phimosis, paraphimosis and circumcision - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Phimosis: foreskin cannot retract; paraphimosis: retracted foreskin cannot return, constricting band"],
+        ["Natural history", "Non-retractile in 96% at birth; 50% retract by 1 year, 90% by 3 years; 1% tight at 17"],
+        ["Physiological vs pathological", "Supple pouting tip vs white scarred ring (BXO), peak 8-11 years"],
+        ["Causes", "BXO, forced retraction, recurrent balanoposthitis, diabetes (adults); paraphimosis after catheterisation"],
+        ["Grading", "Kikiros 0-5 retractility; paraphimosis early, established, ischaemic"],
+        ["Examination", "Gentle retraction only; look at tip; check glans colour; exclude hypospadias, buried penis"],
+        ["Investigations", "Clinical; glucose in adults; swab, KOH; histology of excised foreskin"],
+        ["Phimosis treatment", "Reassure; betamethasone 0.05-0.1% BD 4-8 weeks; clobetasol for early BXO; circumcision if scarred"],
+        ["Paraphimosis", "Penile block (no adrenaline), compression, Dundee punctures, manual reduction; dorsal slit if fails"],
+        ["Circumcision indications", "Pathological phimosis, recurrent paraphimosis or balanoposthitis, UTI with anomaly, VMMC, religious"],
+        ["Contraindications", "Acute infection, hypospadias, chordee, buried or webbed penis, bleeding disorder"],
+        ["Complications", "Bleeding, infection, meatal stenosis, excess skin removal, fistula; 1.5% neonates, 6% older"],
+        ["Referral", "Irreducible paraphimosis, dusky glans, retention, suspected carcinoma, BXO"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Boy with a non-retractile foreskin",
+        steps: [
+          { label: "Foreskin does not retract", detail: "Gentle retraction only; look at the tip", tone: "neutral" },
+          { label: "Supple, pouting, unscarred tip?", detail: "Physiological phimosis", tone: "decision" },
+          { label: "Asymptomatic: reassure", detail: "No forcible retraction; hygiene", tone: "good" },
+          { label: "Symptomatic or persistent", detail: "Betamethasone 0.05-0.1% BD 4-8 weeks", tone: "neutral" },
+          { label: "White scarred ring or steroid failure", detail: "Pathological phimosis, BXO", tone: "warn" },
+          { label: "Circumcision with histology", detail: "Follow meatus for stenosis", tone: "neutral" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Paraphimosis reduction",
+        steps: [
+          { label: "Retracted foreskin, swollen glans", detail: "Check glans colour and urine retention", tone: "warn" },
+          { label: "Analgesia", detail: "Penile block, plain 1% lignocaine max 3 mg/kg", tone: "neutral" },
+          { label: "Reduce oedema", detail: "Compress 5 min, ice, sugar, 21-26 G punctures", tone: "neutral" },
+          { label: "Manual reduction", detail: "Thumbs push glans, fingers pull foreskin", tone: "good" },
+          { label: "Fails or glans dusky", detail: "Dorsal slit under local anaesthesia", tone: "warn" },
+          { label: "Follow-up", detail: "Elective circumcision if recurrent", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Physiological vs pathological phimosis",
+        columns: ["Feature", "Physiological", "Pathological"],
+        rows: [
+          ["Age", "Under 5", "Over 5, peak 8-11; adults"],
+          ["Tip", "Supple, pouting", "White, scarred ring"],
+          ["Symptoms", "Ballooning only", "Dysuria, fissures, spraying"],
+          ["Cause", "Normal adhesions", "BXO, scarring, diabetes"],
+          ["Treatment", "Reassure or steroid", "Circumcision"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Phimosis**: foreskin cannot be retracted over the glans.",
+            "**Paraphimosis**: retracted foreskin cannot be returned; a urological emergency.",
+            "**90%** of foreskins retract by 3 years; only 1% stay tight at 17.",
+            "True pathological phimosis affects about **0.6%** of boys by age 15.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**BXO (lichen sclerosus)** causes most pathological phimosis.",
+            "Forced retraction and recurrent **balanoposthitis** cause scarring.",
+            "Adult phimosis: think **diabetes** and candida.",
+            "Paraphimosis: foreskin left retracted after **catheterisation** or examination.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Physiological adhesions separate naturally with **smegma** and erections.",
+            "BXO forms a **white sclerotic ring** that may narrow the meatus.",
+            "Paraphimosis band blocks **venous and lymphatic** return, then arterial flow.",
+            "Untreated paraphimosis can cause **glans gangrene**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Physiological: supple, **pouting** tip; ballooning is harmless.",
+            "Pathological: **white scarred ring**, dysuria, fissures, spraying.",
+            "Paraphimosis: oedematous **doughnut** of foreskin behind the corona.",
+            "Check for **hypospadias** and buried penis before any circumcision.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Diagnosis is **clinical**.",
+            "Check **blood glucose** in every adult with balanoposthitis.",
+            "Swab and **KOH mount** in recurrent balanoposthitis.",
+            "Send excised foreskin for **histology** in suspected BXO.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Physiological phimosis: **reassure**; never retract forcibly.",
+            "Symptomatic: **betamethasone 0.05-0.1% BD** for 4-8 weeks; over 90% success.",
+            "Candida: **clotrimazole 1%** BD for 2 weeks; fluconazole 150 mg in adults.",
+            "Early BXO: **clobetasol 0.05%** ointment for 1-3 months.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Paraphimosis: **penile block** with plain lignocaine, never adrenaline.",
+            "Reduce oedema by **compression**, ice, sugar or needle punctures.",
+            "**Thumbs push glans**, fingers pull foreskin forward.",
+            "Failure or ischaemia: **dorsal slit**, then elective circumcision.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Circumcision for **pathological phimosis**, recurrent paraphimosis or balanoposthitis.",
+            "Also for recurrent **UTI with urinary tract anomaly**.",
+            "**Contraindicated** in hypospadias, chordee, buried penis, acute infection.",
+            "Use **bipolar** cautery only; complications include bleeding and meatal stenosis.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Emergency: **irreducible paraphimosis**, dusky glans, retention.",
+            "Refer **suspected penile carcinoma** under a tight foreskin.",
+            "Review steroid response at **4-8 weeks**; follow BXO meatus yearly.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**EAU/ESPU 2024**: topical steroid first-line; ballooning is not an indication.",
+            "**WHO 2020**: VMMC for 15 years and older in high HIV settings.",
+            "**AAP 2012**: neonatal circumcision benefits exist, but not routine; analgesia mandatory.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in phimosis and paraphimosis",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Betamethasone 0.05-0.1% cream", "Topical to preputial tip BD", "4-8 weeks", "Rare atrophy; stop if infected"],
+            ["Clobetasol 0.05% ointment", "Topical OD-BD to BXO", "1-3 months, taper", "Atrophy with long use"],
+            ["Clotrimazole 1% cream", "Topical BD", "2 weeks", "Local irritation"],
+            ["Fluconazole", "150 mg oral once (adult)", "Single dose", "Drug interactions"],
+            ["Amoxicillin-clavulanate", "625 mg TDS adult; 25-45 mg/kg/day child", "5-7 days", "Diarrhoea, allergy"],
+            ["Lignocaine 1% plain", "Penile block, max 3 mg/kg", "Single use", "Never with adrenaline"],
+          ],
+        },
+        {
+          heading: "Circumcision indications and contraindications",
+          columns: ["Indications", "Contraindications"],
+          rows: [
+            ["Pathological phimosis or BXO", "Acute local infection"],
+            ["Recurrent paraphimosis", "Hypospadias or chordee"],
+            ["Recurrent balanoposthitis", "Buried or webbed penis, megaprepuce"],
+            ["Recurrent UTI with urinary tract anomaly", "Uncorrected bleeding disorder"],
+            ["HIV prevention in high-prevalence settings", "Unwell neonate"],
+          ],
+        },
+        {
+          heading: "Kikiros grading of retractility",
+          columns: ["Grade", "Finding"],
+          rows: [
+            ["0", "Full retraction"],
+            ["1", "Full, tight behind glans"],
+            ["2", "Partial glans exposure"],
+            ["3", "Meatus just visible"],
+            ["4", "Slight retraction, nothing exposed"],
+            ["5", "No retraction"],
+          ],
+        },
+      ],
+      remember: [
+        "**Pouting tip** = physiological; **white ring** = BXO.",
+        "**Ballooning is not** an indication for circumcision.",
+        "**No adrenaline** in penile blocks.",
+        "**Hypospadias**: never circumcise; keep the foreskin.",
+        "**Replace the foreskin** after every catheterisation.",
+        "Adult balanoposthitis: **check the sugar**.",
+        "**Steroid 4-8 weeks** before considering surgery for primary phimosis.",
+      ],
+    },
+  },
 };
 
 export default revision;

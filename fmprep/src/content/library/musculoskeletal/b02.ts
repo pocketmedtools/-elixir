@@ -1052,4 +1052,530 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "musculoskeletal-compartment-syndrome-volkmann",
+  title: "Compartment Syndrome and Volkmann's Ischaemic Contracture",
+  frequency: "common",
+  oneLiner:
+    "**Acute compartment syndrome** is a **surgical emergency** in which **raised pressure within a closed osteofascial compartment** falls below what capillary perfusion needs, causing muscle and nerve ischaemia; it follows **tibial and forearm fractures, supracondylar fractures in children, crush injury and tight casts**, is diagnosed by **pain out of proportion and pain on passive stretch** (pulses are usually present) or a **delta pressure (diastolic minus compartment) under 30 mmHg**, and is treated by **splitting all dressings to skin and urgent fasciotomy**; untreated forearm ischaemia ends as **Volkmann's ischaemic contracture**.",
+  keywords: [
+    "acute compartment syndrome",
+    "ACS",
+    "compartment pressure",
+    "delta pressure",
+    "fasciotomy",
+    "Volkmann ischaemic contracture",
+    "Volkmann sign",
+    "5 Ps",
+    "pain on passive stretch",
+    "supracondylar fracture",
+    "crush syndrome",
+    "rhabdomyolysis",
+    "Whitesides technique",
+    "Stryker monitor",
+    "Tsuge classification",
+    "Max Page muscle slide",
+    "chronic exertional compartment syndrome",
+    "3 As",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Compartment syndrome** is a condition in which **increased pressure within a closed osteofascial space reduces capillary perfusion below the level needed for tissue viability**. [Rockwood and Green 9e]",
+        "Annual incidence of acute compartment syndrome is about **3.1 per 100,000**, roughly **7.3 per 100,000 in men and 0.7 in women**, with a mean age around **30 years in men** - young men have large muscle bulk inside an unyielding fascia. [Rockwood and Green 9e]",
+        "About **two-thirds follow fractures**: **tibial shaft fractures account for about 36-40%**, with an incidence of **2-9% after tibial fracture**; **distal radius and forearm fractures** are next. [Rockwood and Green 9e]",
+        "About **one-quarter follow soft-tissue injury without fracture** (crush, prolonged compression, burns, reperfusion), and these are the cases most often missed. [BOAST 2016]",
+        "In children the classic cause is the **displaced supracondylar fracture of the humerus**, with forearm compartment syndrome in **under 1%** of cases but devastating consequences. [BOAST 2020]",
+        "**Volkmann's ischaemic contracture** was described by **Richard von Volkmann in 1881** as paralysis and contracture after tight bandages; it is the **end result of untreated forearm compartment syndrome**. [Bailey and Love 28e]",
+        "In India, **road traffic crushes, building collapses, prolonged limb compression in unconscious patients, snakebite and quack bone-setter tight splints (traditional bandaging)** are recognised causes; Volkmann contracture after native bandaging is still seen in district practice. [Maheshwari 6e]",
+      ],
+    },
+    {
+      heading: "Applied anatomy of compartments",
+      points: [
+        "**Leg has four compartments**: **anterior** (tibialis anterior, EHL, EDL, **deep peroneal nerve**), **lateral** (peronei, **superficial peroneal nerve**), **superficial posterior** (gastrocnemius, soleus, sural nerve) and **deep posterior** (tibialis posterior, FDL, FHL, **tibial nerve**). [Gray's Anatomy 42e]",
+        "The **anterior compartment is the commonest** affected; an early clue is **numbness in the first web space** (deep peroneal nerve). [Apley 10e]",
+        "**Forearm** has the **volar (flexor)**, **dorsal (extensor)** and **mobile wad** (brachioradialis, ECRL, ECRB) compartments; the **deep volar muscles - flexor digitorum profundus and flexor pollicis longus** - lie nearest the bone and are most vulnerable. [Gray's Anatomy 42e]",
+        "**Thigh** has three (anterior, posterior, medial); the **hand has 10** and the **foot 9** compartments; the gluteal compartment is affected after prolonged immobility (drug overdose, long surgery). [Rockwood and Green 9e]",
+        "**Normal resting compartment pressure is 0-8 mmHg**; capillary perfusion pressure is about 25 mmHg. [Rockwood and Green 9e]",
+        "**Seddon described the forearm infarct as ellipsoid**, centred on the **anterior interosseous artery** territory in the middle of the forearm, with the deep flexors at its core. [Apley 10e]",
+      ],
+    },
+    {
+      heading: "Aetiology - causes",
+      points: [
+        "**Decreased compartment size**: **tight casts, bandages or splints**, closure of fascial defects, **circumferential burns with eschar**, prolonged lying on a limb. [Apley 10e]",
+        "**Increased compartment content - bleeding**: fractures, vascular injury, **anticoagulants and bleeding disorders (haemophilia)**. [Rockwood and Green 9e]",
+        "**Increased content - oedema**: **crush injury, reperfusion after arterial repair or embolectomy** (ischaemia over about 4-6 hours), burns, **snake envenoming (viper)**, intense exercise, IV fluid or contrast extravasation, intra-arterial drug injection. [Rockwood and Green 9e]",
+        "**High-risk fractures**: **tibial shaft (especially proximal third), forearm both-bone, distal radius in young adults, supracondylar humerus in children, calcaneal and Lisfranc fractures (foot)**, and high-energy comminuted fractures. [BOAST 2016]",
+        "**Intramedullary nailing of the tibia** and **lithotomy or prolonged surgical positioning** are iatrogenic causes. [Rockwood and Green 9e]",
+        "**Risk factors for being missed**: **altered consciousness, intoxication, regional anaesthesia or epidural**, children, polytrauma, and patient-controlled opioid analgesia masking pain. [BOAST 2016]",
+        "**Chronic exertional compartment syndrome** is a separate, reversible condition of runners and soldiers with reproducible leg pain during exercise that settles with rest. [Campbell 14e]",
+      ],
+    },
+    {
+      heading: "Pathophysiology",
+      points: [
+        "**Arteriovenous gradient theory**: local blood flow = (arterial pressure - venous pressure) / resistance; as compartment pressure rises, venous pressure must rise to stay above it, so the **AV gradient narrows and capillary flow stops** while large arteries stay open. [Rockwood and Green 9e]",
+        "**Why the pulse is usually present**: systolic pressure in the main artery (120 mmHg) far exceeds compartment pressure (30-60 mmHg), so the distal pulse persists while the microcirculation inside the compartment fails. [Apley 10e]",
+        "**Vicious cycle**: ischaemia increases capillary permeability, oedema further raises pressure, which worsens ischaemia - which is why the process is self-perpetuating and needs decompression. [Rockwood and Green 9e]",
+        "**Muscle tolerance**: reversible changes up to about **4 hours**; irreversible **necrosis by 6-8 hours** of ischaemia. **Nerve** shows conduction loss within about **1-2 hours** and irreversible damage by about **8 hours**. [Rockwood and Green 9e]",
+        "**Why pain on passive stretch is the key sign**: stretching ischaemic muscle within a tense compartment further raises pressure and strains ischaemic fibres. [Apley 10e]",
+        "**Systemic effects (crush syndrome)**: necrotic muscle releases **myoglobin, potassium, phosphate, urate and lactate** - causing **AKI from myoglobinuric tubular obstruction**, **hyperkalaemia and arrhythmia**, metabolic acidosis and hypovolaemia from fluid sequestration. [Harrison 22e]",
+        "**Volkmann pathology**: infarcted muscle is replaced by **fibrous tissue that shortens**, producing fixed flexion contracture; nerves (median more than ulnar) are trapped in the scar, causing sensory loss and intrinsic paralysis. [Apley 10e]",
+        "In a **supracondylar fracture**, the **brachial artery** is kinked, contused, compressed by the proximal fragment or in spasm; added **swelling and elbow flexion beyond 90 degrees in a tight cast** raises forearm pressure. [BOAST 2020]",
+      ],
+    },
+    {
+      heading: "Classification",
+      points: [
+        "**By time course**: **acute** (trauma, emergency), **chronic exertional** (exercise-induced, reversible) and **established/late** (missed syndrome with necrosis and contracture). [Rockwood and Green 9e]",
+        "**By site**: leg (commonest), forearm, thigh, gluteal, hand, foot, abdomen (abdominal compartment syndrome is a separate entity with intra-abdominal pressure over 20 mmHg and new organ failure). [Rockwood and Green 9e]",
+        "**Tsuge classification of established Volkmann contracture**: **mild (localised)** - deep flexors of 2-3 fingers (usually middle and ring), little or no nerve deficit; **moderate (classic)** - all FDP and FPL, partial FDS, sensory deficit in median (and ulnar) territory; **severe** - all flexors and extensors involved, with severe nerve palsy. [Campbell 14e]",
+        "**Holden classification**: **type I** - injury proximal to the ischaemic area (supracondylar fracture with brachial artery damage); **type II** - injury at the site of ischaemia (forearm fracture, crush). [Apley 10e]",
+        "**Volkmann deformity pattern**: **elbow flexion, forearm pronation, wrist flexion, thumb adduction, MCP extension and IP flexion** (claw), with intrinsic-minus hand when median and ulnar nerves are involved. [Apley 10e]",
+        "**Leg equivalent**: deep posterior compartment contracture gives **claw toes and equinus (pes cavus)**; anterior compartment necrosis gives **foot drop**. [Apley 10e]",
+      ],
+    },
+    {
+      heading: "Clinical features - history and symptoms",
+      points: [
+        "**Pain out of proportion to the injury** - increasing, severe and **not relieved by usual analgesia, splintage or elevation** - is the earliest and most important symptom. [BOAST 2016]",
+        "**Rising analgesic requirement** in the hours after injury, after fixation or cast application is a warning sign; morphine that once worked and no longer does should prompt review. [BOAST 2016]",
+        "**Paraesthesia or numbness** in the distribution of nerves crossing the compartment (first web space for the anterior leg; median distribution for the volar forearm) follows. [Apley 10e]",
+        "**Children** often cannot localise pain - watch for the **3 As: anxiety, agitation and increasing analgesic requirement**, which precede other signs by hours. [Bae 2001]",
+        "**Unconscious or anaesthetised patients** cannot report pain, so suspicion must rest on the **mechanism, swelling and pressure measurement**. [BOAST 2016]",
+        "**Chronic exertional compartment syndrome**: aching, tightness or numbness at a **reproducible distance or time of running**, resolving within minutes of stopping. [Campbell 14e]",
+      ],
+    },
+    {
+      heading: "Examination - the 5 Ps and bedside signs",
+      points: [
+        "**The 5 Ps: Pain, Paraesthesia, Pallor, Paralysis, Pulselessness** (some add **Poikilothermia**); **only pain and pain on passive stretch are early** - pallor, paralysis and pulselessness are late signs of established damage. [Apley 10e]",
+        "**Pain on passive stretch** of the muscles in the compartment: passive finger extension for the volar forearm, passive toe flexion and ankle plantarflexion for the anterior leg, passive toe extension for the deep posterior compartment. [Apley 10e]",
+        "**Tense, woody or shiny swelling** of the compartment on palpation is supportive but subjective - its sensitivity is low. [Rockwood and Green 9e]",
+        "**A palpable pulse and normal capillary refill do not exclude compartment syndrome**; a pulseless limb suggests arterial injury, which may coexist. [BOAST 2016]",
+        "Individual clinical signs have **low sensitivity (about 13-19%) but high negative predictive value (about 98%)**; the combination of pain, passive stretch pain and paraesthesia raises the probability of compartment syndrome to over 90%. [Ulmer 2002]",
+        "**Established Volkmann contracture - Volkmann sign**: fingers can be fully extended **only when the wrist is flexed**; extending the wrist pulls the fingers into flexion (tenodesis of the shortened flexors). [Apley 10e]",
+        "Examine for **wasting of the forearm flexors, claw hand, sensory loss in median and ulnar territories**, and trophic changes in established cases. [Apley 10e]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Arterial injury**: pulseless, pale, cold limb from the outset; compartment pressure may be normal initially - confirm with Doppler or angiography; both may coexist after reperfusion. [Rockwood and Green 9e]",
+        "**Peripheral nerve injury (neurapraxia)**: sensory or motor deficit present **immediately after injury** without escalating pain or pain on passive stretch. [Apley 10e]",
+        "**Simple fracture pain**: settles with immobilisation, elevation and usual analgesia, no pain on passive stretch. [Apley 10e]",
+        "**Deep vein thrombosis**: calf swelling and tenderness, usually days later, with **no pain on passive toe stretch** and soft compartments. [Harrison 22e]",
+        "**Cellulitis and necrotising fasciitis**: fever, erythema, systemic toxicity; necrotising fasciitis also has pain out of proportion and needs surgical exploration. [Harrison 22e]",
+        "**Late contracture mimics**: **Dupuytren contracture** (palmar fascia, no tenodesis effect), **ulnar or median nerve palsy claw** (no flexor shortening), **cerebral palsy spasticity**. [Apley 10e]",
+        "**Chronic exertional compartment syndrome vs medial tibial stress syndrome (shin splints) vs tibial stress fracture**: CECS pain stops with rest; shin splints have diffuse posteromedial tenderness; stress fracture has focal bony tenderness and MRI signal. [Campbell 14e]",
+      ],
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "Acute compartment syndrome is **primarily a clinical diagnosis**; do not delay fasciotomy for measurement in a clear-cut case. [BOAST 2016]",
+        "**Compartment pressure measurement** is indicated when clinical assessment is unreliable (unconscious, sedated, regional block, child, equivocal signs) using a **handheld device (Stryker)**, slit catheter or the **Whitesides needle-manometer technique**. [BOAST 2016]",
+        "**Diagnostic threshold**: **delta pressure (diastolic BP minus compartment pressure) under 30 mmHg** (McQueen and Court-Brown) is preferred over an **absolute pressure above 30 mmHg** because it accounts for the patient's perfusion pressure. [BOAST 2016]",
+        "Measure **within 5 cm of the fracture** where pressure is highest, in all compartments at risk; **continuous monitoring** is useful in high-risk unconscious patients, and the trend matters more than a single reading. [Rockwood and Green 9e]",
+        "Note that **diastolic pressure falls under general anaesthesia**, so use the **pre-operative diastolic** value when calculating delta pressure intra-operatively. [BOAST 2016]",
+        "**Bloods**: **creatine kinase** (over 5 times normal suggests rhabdomyolysis; over 5000 U/L raises AKI risk), **urea, creatinine, potassium, calcium, phosphate, ABG/lactate**, urine dipstick positive for blood without red cells (myoglobin). [Harrison 22e]",
+        "**X-ray** for fracture; **Doppler or CT angiography** if arterial injury is suspected. [BOAST 2016]",
+        "**Chronic exertional**: pressure before and after exercise - **pre-exercise 15 mmHg or more, 1 minute post-exercise 30 mmHg or more, or 5 minutes post-exercise 20 mmHg or more** (Pedowitz criteria). [Campbell 14e]",
+        "**Established contracture**: nerve conduction and EMG for nerve involvement; MRI to map fibrosis before reconstruction. [Campbell 14e]",
+      ],
+    },
+    {
+      heading: "Immediate management - first actions (any doctor)",
+      points: [
+        "**Remove or split all circumferential dressings, bandages and casts down to skin** along the full length and spread the edges - splitting cast and padding reduces pressure substantially. [BOAST 2016]",
+        "**Place the limb at the level of the heart - do not elevate**; elevation reduces arterial inflow and the AV gradient. [BOAST 2016]",
+        "In a supracondylar fracture, **reduce elbow flexion to below 90 degrees** (extend until the pulse and pain improve). [BOAST 2020]",
+        "**Correct hypotension** with IV fluids and give **oxygen** to maximise perfusion pressure; avoid hypotension from excess opioids. [BOAST 2016]",
+        "**Reassess within 30-60 minutes**; if pain and signs do not resolve promptly, call the orthopaedic surgeon for **emergency fasciotomy**. [BOAST 2016]",
+        "**Do not refer by phone and wait**: in primary care or a CHC, split the cast, keep limb at heart level, start IV fluids and **transfer immediately** to a centre that can operate, with a referral note stating the time of onset. [Maheshwari 6e]",
+      ],
+    },
+    {
+      heading: "Definitive management - fasciotomy",
+      points: [
+        "**Emergency fasciotomy** of all involved compartments is the only definitive treatment; BOAST recommends that it be performed **within 1 hour of the decision**, and ideally within **6 hours of onset**. [BOAST 2016]",
+        "**Leg - two-incision four-compartment fasciotomy**: an **anterolateral incision** (about 2 cm anterior to the fibula) decompresses the anterior and lateral compartments, protecting the superficial peroneal nerve; a **posteromedial incision** (about 2 cm posterior to the medial tibial border) decompresses the superficial and deep posterior compartments, protecting the saphenous vein and nerve. [BOAST 2016]",
+        "**Forearm**: a **volar curvilinear (Henry-type) incision** from medial to the biceps tendon to the wrist, releasing the **lacertus fibrosus, superficial and deep flexor compartments and the carpal tunnel**; a **dorsal incision** if dorsal pressure remains high. [Campbell 14e]",
+        "**Skin incisions must be long** - the skin itself can constrict; excise only clearly dead muscle (colour, consistency, contractility, capacity to bleed - the **4 Cs**). [Rockwood and Green 9e]",
+        "**Wounds are left open**, dressed or covered with **negative-pressure wound therapy**, and returned to theatre at **48-72 hours** for re-look, debridement and **delayed primary closure or split-skin grafting**. [BOAST 2016]",
+        "**Stabilise any fracture** (external or internal fixation) at the same sitting, and repair arterial injury with a prophylactic fasciotomy if ischaemia was prolonged. [BOAST 2016]",
+        "**Late presentation (over 24-48 hours with established necrosis)**: fasciotomy may cause infection of dead muscle without functional gain, so the decision is individual; manage systemic rhabdomyolysis and plan reconstruction. [Rockwood and Green 9e]",
+      ],
+    },
+    {
+      heading: "IPD care, crush syndrome and monitoring",
+      points: [
+        "Admit all **high-risk fractures** for **hourly neurovascular observations for at least 24 hours** (pain score, passive stretch, sensation, analgesic use), documented on a chart. [BOAST 2016]",
+        "**Crush syndrome**: start **IV isotonic saline early, ideally before extrication**, about **1-1.5 L per hour initially**, then titrate to a **urine output of about 200-300 mL per hour** in adults until myoglobinuria clears. [Harrison 22e]",
+        "**Hyperkalaemia**: ECG monitoring, **10 mL of 10% calcium gluconate IV** for membrane stabilisation, insulin-dextrose (10 units regular insulin in 50 mL of 50% dextrose), and dialysis if refractory. [Harrison 22e]",
+        "**Bicarbonate and mannitol** for myoglobinuria are no longer routinely recommended - volume is what protects the kidney; use bicarbonate only for severe acidosis or hyperkalaemia. [KDIGO AKI]",
+        "**Haemodialysis** for refractory hyperkalaemia, fluid overload, severe acidosis or oliguric AKI; in disasters, plan dialysis capacity early (renal disaster relief). [Harrison 22e]",
+        "**Avoid** regional nerve blocks and high-dose patient-controlled opioids in high-risk limbs without close monitoring, as they may mask ischaemic pain; if a block is used, measure compartment pressures. [BOAST 2016]",
+        "**Antibiotics and tetanus** prophylaxis for open fractures and fasciotomy wounds; physiotherapy and splinting in a functional position after fasciotomy. [BOAST 2016]",
+      ],
+    },
+    {
+      heading: "Management of established Volkmann contracture",
+      points: [
+        "**Mild (Tsuge)**: **dynamic and static splinting** with physiotherapy, and, if needed, **tendon lengthening** of involved FDP. [Campbell 14e]",
+        "**Moderate**: **excision of infarcted muscle, neurolysis of median and ulnar nerves**, and the **flexor-pronator muscle slide (Max Page operation)** in which the flexor origin is released from the medial epicondyle and slid distally. [Campbell 14e]",
+        "**Severe**: excision of necrotic muscle with **tendon transfers** (for example brachioradialis to FPL, ECRL to FDP) or **free functioning muscle transfer (gracilis)** with nerve coaptation; salvage is limited. [Campbell 14e]",
+        "**Bony procedures** - **proximal row carpectomy or shortening of forearm bones** - are reserved for severe contracture in older patients. [Campbell 14e]",
+        "**Leg sequelae**: claw toes and equinus treated with tendon release, lengthening or arthrodesis; foot drop with an **ankle-foot orthosis** or tendon transfer. [Apley 10e]",
+        "Outcome depends on **early decompression** - no reconstruction restores a normal hand, which is why prevention is everything. [Apley 10e]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Children**: rely on the **3 As**; avoid tight above-elbow casts and elbow flexion over 90 degrees in a swollen supracondylar fracture; a **pink pulseless hand** after reduction needs close observation, a **white pulseless hand** needs vascular exploration. [BOAST 2020]",
+        "**Snakebite (viper)**: tense swelling is usually **subcutaneous oedema, not true compartment syndrome**; give **adequate anti-snake venom**, correct coagulopathy, and perform fasciotomy **only if raised pressure is measured** and haemostasis is restored. [NAPSE 2024]",
+        "**Unconscious, intoxicated or ICU patients**: **continuous pressure monitoring** in high-risk limbs, especially after prolonged immobility (drug overdose, alcohol, stroke on the floor). [BOAST 2016]",
+        "**Anticoagulated patients and haemophilia**: minor trauma or injections can bleed into a compartment; correct coagulopathy (factor replacement) urgently while assessing. [Harrison 22e]",
+        "**Burns**: circumferential full-thickness burns need **escharotomy**; fasciotomy if pressure remains high afterwards or with electrical burns. [Bailey and Love 28e]",
+        "**Diabetes and neuropathy**: reduced pain perception masks symptoms - lower the threshold for pressure measurement. [Rockwood and Green 9e]",
+        "**Disasters (earthquakes, building collapse)**: field fluid resuscitation and dialysis planning reduce crush-syndrome deaths; prophylactic fasciotomy in the field is not advised. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Fasciotomy within 6 hours** gives near-complete functional recovery in most; delay beyond **12 hours** is associated with permanent deficit in a large majority. [Rockwood and Green 9e]",
+        "**Local complications**: muscle necrosis, **infection of necrotic muscle**, contracture, nerve palsy, chronic pain, **foot drop, claw toes**, cosmetic scarring and skin-graft problems. [Rockwood and Green 9e]",
+        "**Systemic**: **rhabdomyolysis, AKI, hyperkalaemic cardiac arrest**, sepsis, and in severe cases **amputation** or death. [Harrison 22e]",
+        "**Fasciotomy complications**: wound infection, altered sensation around scars, venous insufficiency, tethered tendons and chronic swelling. [Rockwood and Green 9e]",
+        "**Missed compartment syndrome** is one of the commonest causes of **orthopaedic medicolegal litigation**; contemporaneous documentation of hourly assessment is essential. [BOAST 2016]",
+      ],
+    },
+    {
+      heading: "Prevention, referral and counselling",
+      points: [
+        "**Slab before cast** after acute fractures; split any circumferential cast applied within 48 hours of injury if swelling is likely. [BOAST 2016]",
+        "**Elevate** fractures without compartment syndrome; switch to heart level once compartment syndrome is suspected. [BOAST 2016]",
+        "**Supracondylar fractures**: early closed reduction and pinning, avoid hyperflexion casting, and **document neurovascular status before and after reduction**. [BOAST 2020]",
+        "**Educate patients and families** to return immediately for increasing pain, numbness or inability to move fingers or toes, and to avoid traditional bone-setter tight bandaging. [Maheshwari 6e]",
+        "**Train staff** in hourly neurovascular charts and the instruction to **split, lower, reassess, call** - many units use a compartment syndrome care pathway. [BOAST 2016]",
+        "**Refer urgently** any suspected compartment syndrome from primary care, with the time of onset; **refer routinely** established contracture to a hand or plastic surgeon. [BOAST 2016]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates",
+      points: [
+        "**BOAST - Diagnosis and Management of Compartment Syndrome of the Limbs (2016)** remains the operative UK standard: clinical diagnosis, pressure monitoring for at-risk patients who cannot be assessed, **delta pressure under 30 mmHg**, fasciotomy **within 1 hour of decision**, re-look at 48 hours. [BOAST 2016]",
+        "**BOAST - Supracondylar fractures of the humerus in children (2020 revision)**: urgent reduction for the pulseless or neurologically compromised limb, **immediate exploration of the perfused-but-pulseless limb if it becomes white or develops compartment signs**, and avoiding casts in hyperflexion. [BOAST 2020]",
+        "**MoHFW National Action Plan for Prevention and Control of Snakebite Envenoming (NAPSE, 2024)** with the Indian snakebite protocol: **no tourniquets**, ASV first, and fasciotomy only for proven raised compartment pressure after coagulopathy correction. [NAPSE 2024]",
+        "**KDIGO AKI practice (2012, under revision)** and recent rhabdomyolysis reviews: early aggressive isotonic fluids; **routine bicarbonate and mannitol are not supported** by trials. [KDIGO AKI]",
+        "Recent research (2023-2025) explores **near-infrared spectroscopy and continuous intramuscular pressure monitoring**, but neither has replaced clinical diagnosis and pressure measurement in guidelines. [Rockwood and Green 9e]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "**Earliest sign?** - pain on passive stretch; **earliest symptom?** - pain out of proportion; **pulselessness is late and often absent**.",
+        "**Most commonly involved compartment?** - anterior compartment of the leg; in the forearm, the deep volar (FDP, FPL).",
+        "**Volkmann sign** - fingers extend only with the wrist flexed.",
+        "**Pressure threshold** - delta pressure (diastolic minus compartment) under 30 mmHg, or absolute over 30 mmHg.",
+        "**Common mistake**: elevating a limb with suspected compartment syndrome, or being reassured by a palpable pulse.",
+        "**Common mistake**: splitting only the plaster but not the padding; all layers must be divided to skin.",
+        "**Viva**: describe the two-incision four-compartment fasciotomy and name the structure at risk in each incision.",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Drugs and fluids in compartment syndrome and crush syndrome",
+      columns: ["Drug", "Dose and route", "Duration / titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["0.9% sodium chloride (crush syndrome)", "1-1.5 L/hour IV initially, ideally started before extrication", "Titrate to urine output about 200-300 mL/hour until myoglobinuria clears", "Fluid overload in oliguric AKI or heart failure; monitor closely"],
+        ["Calcium gluconate 10%", "10 mL IV over 5-10 minutes", "Repeat if ECG changes persist", "Tissue necrosis on extravasation; caution with digoxin"],
+        ["Regular insulin with dextrose", "10 units IV in 50 mL of 50% dextrose", "Recheck potassium in 1 hour; repeat as needed", "Hypoglycaemia - monitor blood glucose"],
+        ["Morphine", "2.5-5 mg IV titrated (0.1 mg/kg in children)", "Reassess pain; rising need is itself a warning sign", "Respiratory depression, hypotension, masks ischaemic pain"],
+        ["Sodium bicarbonate 8.4%", "50 mL IV for severe acidosis or hyperkalaemia only", "Guided by ABG", "Not routine for myoglobinuria; hypernatraemia, hypocalcaemia"],
+        ["Cefazolin (open fracture / fasciotomy)", "2 g IV within 1 hour, then 8-hourly", "Up to 72 hours or 24 hours after wound closure", "Beta-lactam allergy - use clindamycin"],
+        ["Anti-snake venom (polyvalent)", "10 vials IV infusion initially in haemotoxic bite", "Repeat per 20-minute whole blood clotting test at 6 hours", "Anaphylaxis - adrenaline 0.5 mg IM ready"],
+      ],
+    },
+    {
+      heading: "Compartments of the leg and forearm",
+      columns: ["Compartment", "Muscles", "Nerve and early sensory clue", "Passive stretch test"],
+      rows: [
+        ["Leg - anterior (commonest)", "Tibialis anterior, EHL, EDL", "Deep peroneal - first web space numbness", "Passive toe and ankle plantarflexion"],
+        ["Leg - lateral", "Peroneus longus and brevis", "Superficial peroneal - dorsum of foot", "Passive foot inversion"],
+        ["Leg - superficial posterior", "Gastrocnemius, soleus", "Sural - lateral foot", "Passive ankle dorsiflexion"],
+        ["Leg - deep posterior", "Tibialis posterior, FDL, FHL", "Tibial - sole of foot", "Passive toe extension"],
+        ["Forearm - volar", "FDP, FPL (deep), FDS, wrist flexors", "Median and ulnar - palm and fingers", "Passive finger and wrist extension"],
+        ["Forearm - dorsal", "Finger and wrist extensors", "Posterior interosseous - motor only", "Passive finger and wrist flexion"],
+      ],
+    },
+    {
+      heading: "Tsuge classification of Volkmann contracture",
+      columns: ["Type", "Muscles involved", "Nerve involvement", "Treatment"],
+      rows: [
+        ["Mild (localised)", "FDP of 2-3 fingers (middle, ring)", "None or minimal", "Dynamic splinting, physiotherapy, tendon lengthening"],
+        ["Moderate (classic)", "All FDP and FPL, partial FDS and wrist flexors", "Median, often ulnar sensory loss", "Infarct excision, neurolysis, flexor-pronator slide (Max Page)"],
+        ["Severe", "All flexors and extensors", "Severe median and ulnar palsy", "Free functioning gracilis transfer, tendon transfers, bony shortening"],
+      ],
+    },
+    {
+      heading: "Differential diagnosis of the painful swollen limb after injury",
+      columns: ["Condition", "Onset", "Discriminating feature", "Confirmation"],
+      rows: [
+        ["Compartment syndrome", "Hours after injury, escalating", "Pain on passive stretch, pain out of proportion", "Delta pressure under 30 mmHg"],
+        ["Arterial injury", "Immediate", "Pale, cold, pulseless from the start", "Doppler, CT angiography"],
+        ["Nerve injury", "Immediate", "Deficit without escalating pain", "Clinical, later nerve conduction"],
+        ["DVT", "Days later", "Calf tenderness, soft compartments", "Compression ultrasound"],
+        ["Necrotising fasciitis", "Hours to days", "Fever, toxicity, crepitus, skin changes", "Surgical exploration, LRINEC score"],
+      ],
+    },
+    {
+      heading: "Pressure thresholds and timings",
+      columns: ["Parameter", "Value", "Meaning", "Source"],
+      rows: [
+        ["Normal compartment pressure", "0-8 mmHg", "Resting muscle", "Rockwood and Green 9e"],
+        ["Absolute pressure", "Over 30 mmHg", "Older fasciotomy threshold", "Mubarak / Whitesides"],
+        ["Delta pressure", "Diastolic minus compartment under 30 mmHg", "Preferred fasciotomy threshold", "BOAST 2016"],
+        ["Muscle ischaemia", "Reversible under 4 hours, necrosis by 6-8 hours", "Why fasciotomy is urgent", "Rockwood and Green 9e"],
+        ["Decision to fasciotomy", "Within 1 hour", "Standard of care", "BOAST 2016"],
+        ["Chronic exertional (Pedowitz)", "Pre 15 or more; 1 min post 30 or more; 5 min post 20 or more mmHg", "Diagnostic of CECS", "Campbell 14e"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Pain out of proportion to the injury or rising analgesic need in a patient with a fracture or crush injury.",
+    "Pain on passive stretch of the fingers or toes.",
+    "New numbness or tingling distal to a fracture or under a cast.",
+    "A child with a supracondylar fracture who becomes anxious, agitated and needs more analgesia (3 As).",
+    "A white, pulseless hand after supracondylar fracture reduction.",
+    "Dark (cola-coloured) urine, rising creatine kinase or hyperkalaemia after crush injury - crush syndrome.",
+    "Unconscious or sedated patient with a tense swollen limb - measure compartment pressure.",
+  ],
+  pearls: [
+    "**Pain on passive stretch is the earliest sign; pulselessness is a late and unreliable sign.**",
+    "**A palpable pulse does not exclude compartment syndrome.**",
+    "**Split everything to skin, limb at heart level, reassess in 30-60 minutes, then fasciotomy.**",
+    "**Delta pressure under 30 mmHg** (diastolic minus compartment) is the fasciotomy threshold.",
+    "**Anterior compartment of the leg** is the commonest; first web-space numbness is the early clue.",
+    "**FDP and FPL** are the first forearm muscles to die - the core of Volkmann contracture.",
+    "**Volkmann sign**: fingers straighten only when the wrist is flexed.",
+    "**3 As in children**: anxiety, agitation, analgesic requirement.",
+    "**Viper bite swelling is rarely true compartment syndrome** - give ASV and measure before cutting.",
+  ],
+  mcqs: [
+    {
+      id: "musculoskeletal-compartment-syndrome-volkmann-q1",
+      stem: "A 24-year-old motorcyclist with a closed tibial shaft fracture in an above-knee back slab complains 6 hours later of severe leg pain despite morphine. The dorsalis pedis pulse is palpable. Which finding is the most reliable early sign of compartment syndrome?",
+      options: [
+        "Absent dorsalis pedis pulse",
+        "Pallor of the foot",
+        "Pain on passive plantarflexion of the toes",
+        "Paralysis of ankle dorsiflexion",
+      ],
+      answer: 2,
+      explanation:
+        "Pain on passive stretch of the muscles in the affected (anterior) compartment is the earliest and most reliable sign. Pulselessness, pallor and paralysis are late signs of established ischaemia; the large artery usually stays patent because systolic pressure exceeds compartment pressure, so a palpable pulse should never reassure.",
+      difficulty: "easy",
+    },
+    {
+      id: "musculoskeletal-compartment-syndrome-volkmann-q2",
+      stem: "In an unconscious polytrauma patient with a forearm fracture, the diastolic blood pressure is 70 mmHg and the volar compartment pressure is 48 mmHg. What is the correct interpretation?",
+      options: [
+        "Delta pressure is 22 mmHg - fasciotomy is indicated",
+        "Absolute pressure is below 50 mmHg - observe",
+        "Delta pressure is 118 mmHg - normal perfusion",
+        "Pressure cannot be interpreted without a mean arterial pressure",
+      ],
+      answer: 0,
+      explanation:
+        "Delta pressure is diastolic minus compartment pressure: 70 - 48 = 22 mmHg, which is below the 30 mmHg threshold and indicates fasciotomy. Waiting for an absolute value of 50 mmHg is outdated, adding the values is a calculation error, and the BOAST threshold uses the diastolic pressure rather than requiring a mean arterial pressure.",
+      difficulty: "moderate",
+    },
+    {
+      id: "musculoskeletal-compartment-syndrome-volkmann-q3",
+      stem: "Which muscle is most vulnerable to ischaemia in forearm compartment syndrome and is chiefly responsible for Volkmann's ischaemic contracture?",
+      options: [
+        "Flexor carpi ulnaris",
+        "Brachioradialis",
+        "Pronator teres",
+        "Flexor digitorum profundus",
+      ],
+      answer: 3,
+      explanation:
+        "The deep volar muscles, flexor digitorum profundus and flexor pollicis longus, lie closest to the bone in the centre of Seddon's ellipsoid infarct and are affected first. Brachioradialis lies in the mobile wad, and pronator teres and flexor carpi ulnaris are more superficial and less often infarcted.",
+      difficulty: "moderate",
+    },
+    {
+      id: "musculoskeletal-compartment-syndrome-volkmann-q4",
+      stem: "A 7-year-old boy with a displaced supracondylar fracture in an above-elbow cast becomes agitated with increasing pain. What is the first action?",
+      options: [
+        "Elevate the arm on two pillows and give more analgesia",
+        "Split the cast and padding to skin, reduce elbow flexion and keep the arm at heart level",
+        "Order an MRI of the forearm",
+        "Reassure the parents and review the next morning",
+      ],
+      answer: 1,
+      explanation:
+        "Anxiety, agitation and rising analgesic need (the 3 As) suggest compartment syndrome in a child. The first step is to split all layers to skin, reduce elbow flexion below 90 degrees and keep the limb at heart level, then reassess and proceed to fasciotomy if not relieved. Elevation reduces arterial inflow, MRI wastes time, and delay risks Volkmann contracture.",
+      difficulty: "easy",
+    },
+    {
+      id: "musculoskeletal-compartment-syndrome-volkmann-q5",
+      stem: "In a two-incision four-compartment fasciotomy of the leg, which nerve is at risk through the anterolateral incision?",
+      options: [
+        "Superficial peroneal nerve",
+        "Saphenous nerve",
+        "Sural nerve",
+        "Tibial nerve",
+      ],
+      answer: 0,
+      explanation:
+        "The anterolateral incision decompresses the anterior and lateral compartments, and the superficial peroneal nerve emerges through the fascia near the intermuscular septum. The saphenous nerve and vein are at risk in the posteromedial incision; the sural and tibial nerves lie posteriorly and are not exposed through the anterolateral approach.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "musculoskeletal-compartment-syndrome-volkmann-t1",
+      paper: "I",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "common",
+      question:
+        "Define compartment syndrome. Describe its causes, pathophysiology, clinical features, diagnosis and management. Add a note on its prevention.",
+      openingLines: [
+        "Acute compartment syndrome is a surgical emergency in which raised pressure within a closed osteofascial compartment reduces capillary perfusion below the level needed for tissue viability.",
+        "It commonly follows tibial and forearm fractures, crush injuries and tight casts, and untreated forearm compartment syndrome results in Volkmann's ischaemic contracture.",
+      ],
+      answer: [
+        {
+          heading: "Causes",
+          points: [
+            "Decreased compartment size: tight cast or bandage, burns eschar, closure of fascial defects.",
+            "Increased content: fracture haematoma, crush, reperfusion, snakebite, bleeding disorders, extravasation.",
+          ],
+        },
+        {
+          heading: "Pathophysiology",
+          points: [
+            "Arteriovenous gradient theory: rising pressure narrows AV gradient, capillary flow stops.",
+            "Ischaemia, oedema and rising pressure form a vicious cycle; muscle necrosis by 6-8 hours, nerve damage by about 8 hours.",
+            "Myoglobin and potassium release cause crush syndrome.",
+          ],
+        },
+        {
+          heading: "Clinical features",
+          points: [
+            "Pain out of proportion, pain on passive stretch (earliest), paraesthesia, tense compartment.",
+            "Pallor, paralysis and pulselessness are late; 3 As in children.",
+          ],
+        },
+        {
+          heading: "Diagnosis",
+          points: [
+            "Clinical; pressure measurement in unreliable patients; delta pressure under 30 mmHg.",
+            "CK, potassium, creatinine, urine myoglobin; X-ray and Doppler.",
+          ],
+        },
+        {
+          heading: "Management",
+          points: [
+            "Split dressings to skin, limb at heart level, oxygen, correct hypotension, reassess in 30-60 minutes.",
+            "Emergency fasciotomy within 1 hour of decision: leg two-incision four-compartment; forearm volar Henry and dorsal.",
+            "Wounds open, re-look at 48-72 hours, delayed closure or graft; IV fluids for crush syndrome.",
+          ],
+        },
+        {
+          heading: "Complications",
+          points: [
+            "Volkmann contracture, foot drop, claw toes, infection, AKI, hyperkalaemia, amputation.",
+          ],
+        },
+        {
+          heading: "Prevention",
+          points: [
+            "Slab first, avoid tight casts and elbow hyperflexion, hourly neurovascular charts in high-risk fractures, patient education.",
+          ],
+        },
+      ],
+      mustDraw: [
+        "Cross-section of the leg showing the four compartments with nerves",
+        "Flow chart: suspected compartment syndrome to fasciotomy",
+      ],
+      markSplit: [
+        { part: "Definition and causes", marks: 2 },
+        { part: "Pathophysiology", marks: 2 },
+        { part: "Clinical features and diagnosis", marks: 2 },
+        { part: "Management including fasciotomy", marks: 3 },
+        { part: "Prevention", marks: 1 },
+      ],
+      keywords: ["compartment syndrome", "delta pressure", "fasciotomy", "pain on passive stretch", "crush syndrome"],
+    },
+    {
+      id: "musculoskeletal-compartment-syndrome-volkmann-t2",
+      paper: "I",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Write a short note on Volkmann's ischaemic contracture.",
+      openingLines: [
+        "Volkmann's ischaemic contracture is the fixed flexion deformity of the wrist and fingers that results from ischaemic necrosis and fibrosis of the forearm flexor muscles after untreated compartment syndrome.",
+        "It classically follows a supracondylar fracture of the humerus in a child with brachial artery injury or a tight cast.",
+      ],
+      answer: [
+        {
+          heading: "Causes and pathology",
+          points: [
+            "Supracondylar fracture with brachial artery injury, forearm fractures, tight cast, crush.",
+            "Ellipsoid infarct centred on FDP and FPL; fibrosis shortens muscle; median and ulnar nerves trapped.",
+          ],
+        },
+        {
+          heading: "Clinical features",
+          points: [
+            "Elbow flexion, forearm pronation, wrist flexion, claw fingers, thumb adduction.",
+            "Volkmann sign: fingers extend only when wrist flexed; sensory loss in median territory.",
+          ],
+        },
+        {
+          heading: "Classification (Tsuge)",
+          points: ["Mild - FDP of 2-3 fingers; moderate - all FDP and FPL with nerve deficit; severe - all flexors and extensors."],
+        },
+        {
+          heading: "Treatment",
+          points: [
+            "Mild: dynamic splinting, physiotherapy; moderate: infarct excision, neurolysis, Max Page flexor-pronator slide; severe: free gracilis transfer, tendon transfers.",
+            "Prevention: early recognition and fasciotomy of the impending compartment syndrome.",
+          ],
+        },
+      ],
+      mustDraw: ["Diagram of the Volkmann hand posture", "Table of Tsuge classification"],
+      markSplit: [
+        { part: "Definition and causes", marks: 1 },
+        { part: "Pathology and clinical features", marks: 2 },
+        { part: "Classification and treatment", marks: 2 },
+      ],
+      keywords: ["Volkmann contracture", "Volkmann sign", "Tsuge", "Max Page slide", "supracondylar fracture"],
+    },
+  ],
+  references: [
+    "BOAST: Diagnosis and Management of Compartment Syndrome of the Limbs, British Orthopaedic Association, 2016",
+    "BOAST: Supracondylar Fractures of the Humerus in Children, British Orthopaedic Association, 2020",
+    "Rockwood and Green's Fractures in Adults, 9th edition, 2019",
+    "Apley and Solomon's System of Orthopaedics and Trauma, 10th edition, 2017",
+    "Campbell's Operative Orthopaedics, 14th edition, 2021",
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+    "MoHFW. National Action Plan for Prevention and Control of Snakebite Envenoming (NAPSE), 2024",
+    "Maheshwari J. Essential Orthopaedics, 6th edition, 2019",
+  ],
+});
+
 export default topics;
