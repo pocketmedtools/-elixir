@@ -217,6 +217,221 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "neurology-chronic-subdural-haematoma": {
+    checked: "2026-10",
+    updated: [
+      "EMBOLISE, MAGIC-MT and STEM trials 2024: adjunctive middle meningeal artery embolisation reduces recurrence or progression.",
+      "NICE NG232 Head injury 2023: CT head within 8 hours for adults on anticoagulants after head injury.",
+      "AHA/ASA ICH guideline 2022: 4F-PCC over FFP, idarucizumab, andexanet or PCC for factor Xa inhibitors; no routine platelets for antiplatelets.",
+      "Dex-CSDH 2020: dexamethasone not recommended.",
+    ],
+    master: {
+      heading: "Master revision table - chronic subdural haematoma",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Encapsulated liquefied blood **between dura and arachnoid, over 3 weeks old**; acute under 3 days, subacute 3 days-3 weeks"],
+        ["Epidemiology", "About **50-60 per 100,000/yr over 65**; mean age 75 (younger in India), men 2-3:1, **bilateral 15-25%**; trauma recalled in only 50-75%"],
+        ["Risk factors", "**Age with atrophy, alcohol, anticoagulants/antiplatelets**, falls, epilepsy, coagulopathy, dialysis, **VP shunt or intracranial hypotension**, arachnoid cyst"],
+        ["Pathogenesis", "Torn **bridging veins**; inflammatory **neomembrane** with VEGF-driven leaky capillaries; repeated microbleeds and hyperfibrinolysis enlarge it"],
+        ["Clinical features", "**Great mimic**: headache, **fluctuating confusion**, falls, gait change, mild hemiparesis, dysphasia, seizures; **no lucid interval**"],
+        ["Grading", "**Markwalder 0-4** (normal to coma); **Nakaguchi**: separated type recurs most"],
+        ["CT", "**Hypodense crescent crossing sutures, not midline**; isodense at 1-3 weeks (effaced sulci, buckled grey-white junction); mixed = acute-on-chronic"],
+        ["Bloods", "CBC, platelets, **PT/INR, aPTT**, LFT, renal, **sodium**, glucose; DOAC name and last dose"],
+        ["Reversal", "Warfarin: **vitamin K 10 mg IV + 4F-PCC 25-50 IU/kg**; dabigatran: **idarucizumab 5 g**; Xa inhibitors: andexanet or **PCC 50 IU/kg**"],
+        ["Conservative", "Small, asymptomatic: stop antiplatelets, **repeat CT 2-4 weeks**; **no dexamethasone** (Dex-CSDH 2020)"],
+        ["Surgery", "Symptomatic, **over about 10 mm or shift over 5 mm**: **burr-hole drainage + subdural drain 24-48 h** (recurrence 24% to 9%); twist-drill if frail; craniotomy if recurrent"],
+        ["MMA embolisation", "**Adjunct** reducing recurrence: EMBOLISE **4.1% vs 11.3%** (2024)"],
+        ["Complications", "**Recurrence 10-20%**, tension pneumocephalus (**Mount Fuji sign**), seizures, empyema, pneumonia, VTE"],
+        ["Family physician", "CT for elderly confusion after falls; **CT within 8 h on anticoagulants (NICE NG232 2023)**; same-day referral; falls prevention under NPHCE"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Suspected chronic subdural haematoma - OPD to theatre",
+        steps: [
+          { label: "Elderly with subacute confusion, falls or weakness", detail: "Ask about falls, alcohol, anticoagulants and antiplatelets", tone: "decision" },
+          { label: "Chart GCS and pupils", detail: "Falling GCS or unequal pupils = emergency transfer", tone: "warn" },
+          { label: "Non-contrast CT head", detail: "Hypodense crescent; isodense at 1-3 weeks - look for effaced sulci" },
+          { label: "Bloods and reversal", detail: "INR, platelets, sodium; vitamin K 10 mg IV + 4F-PCC; idarucizumab for dabigatran", tone: "warn" },
+          { label: "Same-day neurosurgical referral", detail: "Send CT images, drug list and last dose time" },
+          { label: "Treat by size and symptoms", detail: "Small, asymptomatic: repeat CT 2-4 weeks; symptomatic: burr-hole + drain", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "CSDH management ladder",
+        steps: [
+          { label: "Observation with repeat CT", detail: "Small, Markwalder 0-1, no shift; stop antiplatelets" },
+          { label: "Reverse anticoagulation", detail: "Vitamin K + 4F-PCC 25-50 IU/kg; PCC 50 IU/kg or andexanet for Xa inhibitors" },
+          { label: "Twist-drill craniostomy", detail: "Bedside, frail patient, liquefied collection" },
+          { label: "Burr-hole drainage + subdural drain", detail: "Drain 24-48 h; recurrence 24% to 9%", tone: "good" },
+          { label: "Adjunct MMA embolisation", detail: "Reduces recurrence (EMBOLISE 2024)" },
+          { label: "Craniotomy", detail: "Recurrent, solid or multi-membraned collections", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Extradural versus chronic subdural haematoma",
+        columns: ["Feature", "Extradural (EDH)", "Chronic subdural (CSDH)"],
+        rows: [
+          ["Space", "Skull and dura", "Dura and arachnoid"],
+          ["Source", "Middle meningeal artery", "Bridging veins"],
+          ["Patient", "Young, major trauma, fracture", "Elderly, alcohol, anticoagulants, trivial trauma"],
+          ["Tempo", "Lucid interval, decline over hours", "Insidious, fluctuating over weeks"],
+          ["CT shape", "Biconvex, limited by sutures", "Crescent, crosses sutures, not midline"],
+          ["CT density", "Hyperdense", "Hypodense (isodense at 1-3 weeks)"],
+          ["Surgery", "Emergency craniotomy", "Burr-hole drainage with drain"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**CSDH** is liquefied blood between dura and arachnoid, more than **3 weeks** old.",
+            "Acute is under 3 days; subacute is 3 days to 3 weeks.",
+            "Incidence is about **50-60 per 100,000 a year** over 65; men outnumber women.",
+            "It is **bilateral** in 15-25% of patients.",
+            "A head injury is recalled in only **50-75%**; it is often trivial.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Old age**: atrophy stretches bridging veins.",
+            "**Alcohol**: atrophy, falls, low platelets and liver coagulopathy.",
+            "**Anticoagulants and antiplatelets** raise both incidence and recurrence.",
+            "Low CSF pressure: **VP shunt**, intracranial hypotension, after lumbar puncture.",
+            "Dialysis, epilepsy and arachnoid cysts also predispose.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Torn **bridging veins** cause a small first bleed.",
+            "Inflammation forms a **neomembrane** with leaky new capillaries.",
+            "Repeated microbleeds and **hyperfibrinolysis** make the collection grow.",
+            "Atrophy gives room, so symptoms come on **slowly over weeks**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "It is the **great mimic** of dementia and stroke.",
+            "Headache, **fluctuating confusion**, falls and unsteady gait.",
+            "Mild hemiparesis, speech difficulty, drowsiness, sometimes seizures.",
+            "There is **no lucid interval**; that belongs to extradural haematoma.",
+            "**Markwalder grade 0-4** describes severity, from normal to coma.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Non-contrast CT**: hypodense crescent crossing sutures but not the midline.",
+            "At 1-3 weeks it is **isodense**; look for effaced sulci and midline shift.",
+            "Bilateral isodense collections may show no shift; use **MRI** if in doubt.",
+            "Bloods: platelets, **INR**, aPTT, liver and kidney tests, sodium.",
+            "Note the **anticoagulant name and last dose** time.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Small and symptom-free**: stop antiplatelets and repeat CT in 2-4 weeks.",
+            "Warfarin: **vitamin K 10 mg IV plus 4-factor PCC**.",
+            "Dabigatran: **idarucizumab 5 g IV**.",
+            "Factor Xa inhibitors: andexanet or **PCC 50 IU/kg**.",
+            "**No dexamethasone**: it worsened outcomes in Dex-CSDH.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Chart **GCS and pupils** 1-2 hourly.",
+            "**Burr-hole drainage** is the standard operation for symptomatic CSDH.",
+            "A **subdural drain** for 24-48 hours cuts recurrence from 24% to 9%.",
+            "Twist-drill for frail patients; craniotomy for recurrent or solid collections.",
+            "**MMA embolisation** added to surgery reduces recurrence.",
+            "Mobilise early; no routine seizure prophylaxis.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Recurrence** in 10-20%, mostly within 3 months.",
+            "**Mount Fuji sign** on CT means tension pneumocephalus.",
+            "Red flag: **falling GCS or unequal pupils** means herniation.",
+            "Red flag: head injury on anticoagulants needs **CT within 8 hours**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer every confirmed CSDH to **neurosurgery the same day**.",
+            "Review at 6-12 weeks: cognition, gait and falls.",
+            "Plan when to **restart antithrombotics** with neurosurgeon and cardiologist.",
+            "Prevent falls under **NPHCE** and counsel on alcohol.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**EMBOLISE, MAGIC-MT, STEM 2024**: MMA embolisation reduces recurrence.",
+            "**NICE NG232 2023**: CT within 8 hours for head injury on anticoagulants.",
+            "**AHA/ASA 2022**: prefer 4F-PCC over FFP for warfarin reversal.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in CSDH",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Vitamin K", "10 mg IV slowly", "Single; recheck INR", "Slow onset; give with PCC"],
+            ["4-factor PCC", "25-50 IU/kg IV by INR; 50 IU/kg for Xa inhibitors", "Single dose", "Thrombosis"],
+            ["Idarucizumab", "5 g IV", "Single dose", "Dabigatran only"],
+            ["Andexanet alfa", "IV bolus then 2-hour infusion", "Single course", "Thrombosis; scarce in India"],
+            ["Fresh frozen plasma", "10-15 mL/kg IV", "Only if no PCC", "Fluid overload, TRALI"],
+            ["Levetiracetam", "500 mg twice daily IV or oral", "If seizures occur", "Irritability; reduce in CKD"],
+          ],
+        },
+        {
+          heading: "Markwalder grading",
+          columns: ["Grade", "Description", "Action"],
+          rows: [
+            ["0", "Neurologically normal", "Observe if small"],
+            ["1", "Alert, headache or mild deficit", "Surgery if large or progressing"],
+            ["2", "Drowsy or disoriented, hemiparesis", "Surgery"],
+            ["3", "Stuporous, localises pain, hemiplegia", "Urgent surgery"],
+            ["4", "Comatose, posturing or no response", "Emergency surgery; poor outlook"],
+          ],
+        },
+        {
+          heading: "Subacute confusion in the elderly - differentials",
+          columns: ["Condition", "Tempo", "Clue", "Test"],
+          rows: [
+            ["Chronic subdural", "Weeks, fluctuating", "Fall, alcohol, anticoagulant", "CT head"],
+            ["Stroke", "Sudden", "Deficit maximal at onset", "CT/MRI"],
+            ["Delirium", "Hours to days", "Inattention, infection, low sodium", "Sodium, urine, cultures"],
+            ["Dementia", "Months to years", "Gradual, no focal signs", "Cognitive tests, MRI"],
+            ["Normal pressure hydrocephalus", "Months", "Gait, incontinence, dementia", "CT: large ventricles"],
+          ],
+        },
+      ],
+      remember: [
+        "**Crescent crosses sutures = subdural; lens respects sutures = extradural.**",
+        "Chronic means **over 3 weeks**.",
+        "Elderly + confusion + fall = **CT before a dementia label**.",
+        "Isodense at **1-3 weeks**: look for effaced sulci.",
+        "**Drain after burr holes** halves recurrence.",
+        "Dexamethasone out (2020); **MMA embolisation** in as an adjunct (2024).",
+        "Warfarin bleed: **vitamin K plus PCC**, not FFP alone.",
+        "Mount Fuji sign = tension pneumocephalus.",
+      ],
+    },
+  },
 };
 
 export default revision;

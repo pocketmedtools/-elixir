@@ -212,6 +212,227 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "surgery-office-intestinal-obstruction": {
+    checked: "2026-10",
+    updated: [
+      "WSES Bologna 2017 update (current): 72-hour non-operative trial for adhesive SBO, water-soluble contrast diagnostic and therapeutic.",
+      "ASCRS 2021: endoscopic detorsion then same-admission sigmoid colectomy; neostigmine for Ogilvie syndrome.",
+      "ACR Appropriateness Criteria 2019: CT with IV contrast first-line for suspected SBO.",
+      "ERAS Society 2019: opioid-sparing analgesia, early feeding and no routine NG tube to prevent postoperative ileus.",
+    ],
+    master: {
+      heading: "Intestinal obstruction and paralytic ileus - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Block to onward passage of bowel contents; mechanical (dynamic) or functional (adynamic)"],
+        ["Burden", "80% small bowel; adhesions 60-75% of SBO (West); India adds hernia, TB, sigmoid volvulus, Ascaris"],
+        ["Causes", "Lumen: gallstone, bezoar, worms; wall: TB, Crohn's, cancer; outside: adhesions, hernia, volvulus; intussusception"],
+        ["Pathophysiology", "Distension, third-space loss, electrolyte loss, venous then arterial compromise, strangulation, perforation"],
+        ["Classification", "Dynamic vs adynamic; simple vs strangulated; acute, chronic, subacute; open vs closed loop"],
+        ["Clinical", "Colic, vomiting, distension, absolute constipation; strangulation = constant pain, fever, tachycardia, tenderness"],
+        ["Examination", "Dehydration, scars, hernial orifices, visible peristalsis, tinkling or silent abdomen, DRE"],
+        ["X-ray", "SBO central over 3 cm, valvulae conniventes, step-ladder; LBO over 6 cm, haustra; caecum over 9 cm; coffee bean"],
+        ["CT and contrast", "CT with IV contrast: transition point, strangulation; Gastrografin in colon by 24 h predicts resolution"],
+        ["Drip and suck", "NBM, Ryle's tube, Ringer lactate with KCl, catheter 0.5 mL/kg/h, chart, analgesia, ondansetron"],
+        ["Surgery", "Strangulation, peritonitis, obstructed hernia, closed loop, caecal volvulus, failure at 72 h"],
+        ["Paralytic ileus", "Postop, peritonitis, low K+/Mg2+, opioids, sepsis; treat cause, correct electrolytes, ERAS"],
+        ["Ogilvie", "Colonic pseudo-obstruction; neostigmine 2 mg IV with atropine ready; colonoscopic decompression"],
+        ["Referral", "All mechanical obstruction after starting drip and suck; emergency if hernia, peritonism or shock"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Suspected intestinal obstruction - first hours",
+        steps: [
+          { label: "Colic, vomiting, distension, constipation", detail: "Check vitals, hernial orifices, scars, DRE", tone: "neutral" },
+          { label: "Start drip and suck", detail: "NBM, Ryle's 16-18 Fr, Ringer lactate, catheter, chart", tone: "good" },
+          { label: "Bloods and erect plus supine X-ray", detail: "CBC, electrolytes, creatinine, lactate, ABG", tone: "neutral" },
+          { label: "Strangulation, peritonitis or obstructed hernia?", detail: "Constant pain, fever, guarding, high lactate", tone: "decision" },
+          { label: "Yes: antibiotics and emergency surgery", detail: "Ceftriaxone plus metronidazole; refer now", tone: "warn" },
+          { label: "No: CT with IV contrast", detail: "Cause, transition point, closed loop", tone: "neutral" },
+          { label: "Adhesive SBO: 72-hour conservative trial", detail: "Gastrografin 100 mL; colon by 24 h predicts success", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Escalation in adhesive small bowel obstruction",
+        steps: [
+          { label: "Drip and suck with potassium replacement", detail: "Urine at least 0.5 mL/kg/h", tone: "good" },
+          { label: "Water-soluble contrast challenge", detail: "X-ray at 4-24 hours", tone: "neutral" },
+          { label: "Serial examination and lactate", detail: "Same surgeon, 4-6 hourly", tone: "decision" },
+          { label: "No resolution by 72 hours", detail: "Or contrast not in colon by 24 h", tone: "warn" },
+          { label: "Laparoscopy or laparotomy", detail: "Adhesiolysis, resect non-viable bowel", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Mechanical obstruction vs paralytic ileus",
+        root: "Distended abdomen with vomiting",
+        arms: [
+          {
+            label: "Mechanical",
+            tone: "warn",
+            steps: [
+              "Colicky pain, tinkling bowel sounds",
+              "Gas only above the block, transition point on CT",
+              "Drip and suck; surgery if strangulated or not settling",
+            ],
+          },
+          {
+            label: "Paralytic ileus",
+            tone: "neutral",
+            steps: [
+              "Painless, silent abdomen, after surgery or with low K+",
+              "Gas throughout small and large bowel to rectum",
+              "Treat cause, correct K+ and Mg2+, reduce opioids",
+            ],
+          },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Intestinal obstruction** is a block to the onward passage of bowel contents.",
+            "**Mechanical** (dynamic) or **functional** (adynamic, paralytic ileus).",
+            "About **80%** involve the small bowel.",
+            "India: **adhesions and hernias** lead; TB, sigmoid volvulus and Ascaris are common.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Lumen**: gallstone, bezoar, worm bolus, faecal impaction.",
+            "**Wall**: TB or Crohn's stricture, carcinoma, atresia.",
+            "**Outside**: adhesions, obstructed hernia, volvulus.",
+            "Children: **intussusception**, malrotation, Hirschsprung disease.",
+            "Ileus: **postoperative**, peritonitis, low potassium, opioids, sepsis.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Gas and fluid distend the bowel; fluid is **sequestered**, causing hypovolaemia.",
+            "Vomiting causes **hypokalaemic alkalosis**; strangulation causes acidosis.",
+            "Pressure blocks veins then arteries: **strangulation**, gangrene, perforation.",
+            "**Closed loop** cannot decompress; caecum perforates over 9-12 cm.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Cardinal four: **colic, vomiting, distension, absolute constipation**.",
+            "High SBO vomits early; **LBO** distends and stops stool early.",
+            "Check **all hernial orifices**, scars and do a rectal examination.",
+            "Tinkling sounds in mechanical; **silent abdomen** in ileus or late strangulation.",
+            "**Strangulation**: constant pain, fever, tachycardia, tenderness, raised lactate.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Bloods: **electrolytes**, creatinine, CBC, lactate, ABG, cross-match.",
+            "X-ray **3-6-9 rule**: small bowel 3 cm, colon 6 cm, caecum 9 cm.",
+            "**Valvulae conniventes** cross the whole width; haustra cross part.",
+            "**Coffee bean** sign means sigmoid volvulus.",
+            "**CT with IV contrast** is the test of choice; USG target sign for intussusception.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Drip and suck**: nil by mouth, Ryle's tube, IV Ringer lactate.",
+            "Add **potassium 20-40 mmol/L** once urine flows.",
+            "Catheter for urine output of at least **0.5 mL/kg/h**; keep a fluid chart.",
+            "Give analgesia and **ondansetron**; avoid metoclopramide in mechanical obstruction.",
+            "Adhesive SBO: **72-hour trial** with Gastrografin 100 mL.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Emergency surgery** for strangulation, peritonitis, obstructed hernia, closed loop.",
+            "Sigmoid volvulus: **endoscopic detorsion**, then colectomy in the same admission.",
+            "Malignant LBO: resection, stoma or **metal stent** as bridge.",
+            "Ogilvie: **neostigmine 2 mg IV** with atropine ready.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Neonate** with bilious vomiting: malrotation until proved otherwise.",
+            "**Elderly**: carcinoma, volvulus, femoral hernia, faecal impaction.",
+            "**Pregnancy**: adhesions and volvulus; use ultrasound and MRI.",
+            "Ascaris bolus: drip and suck, then **albendazole 400 mg** after resolution.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Shock, AKI** and electrolyte disturbance.",
+            "**Aspiration pneumonia** from vomiting.",
+            "Strangulation, **perforation** and faecal peritonitis.",
+            "Short bowel syndrome after massive resection.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer **every mechanical obstruction** after starting drip and suck.",
+            "Emergency for **irreducible hernia**, peritonism, shock or neonatal bilious vomiting.",
+            "Prevent with **elective hernia repair** and National Deworming Day albendazole.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in intestinal obstruction",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Ringer lactate", "500 mL IV boluses, then maintenance plus losses", "Until oral intake", "Overload in heart failure, CKD"],
+            ["Potassium chloride", "20-40 mmol/L in IV fluid", "Guided by K+ levels", "Max 10 mmol/h peripheral"],
+            ["Ondansetron", "4 mg IV 8-hourly", "While vomiting", "QT prolongation"],
+            ["Ceftriaxone + metronidazole", "1-2 g IV OD + 500 mg IV 8-hourly", "If strangulation or surgery", "Allergy"],
+            ["Gastrografin", "100 mL via NG tube", "Single dose", "Aspiration; not if strangulation"],
+            ["Neostigmine", "2 mg IV over 3-5 min", "Once, may repeat", "Bradycardia; not in mechanical block"],
+          ],
+        },
+        {
+          heading: "SBO vs LBO vs paralytic ileus",
+          columns: ["Feature", "SBO", "LBO", "Paralytic ileus"],
+          rows: [
+            ["Pain", "Central colic", "Lower colic", "Little"],
+            ["Vomiting", "Early", "Late", "Effortless"],
+            ["Bowel sounds", "Tinkling", "Hyperactive", "Silent"],
+            ["X-ray", "Central, valvulae, over 3 cm", "Peripheral, haustra, over 6 cm", "Gas to rectum"],
+          ],
+        },
+        {
+          heading: "Simple vs strangulated obstruction",
+          columns: ["Feature", "Simple", "Strangulated"],
+          rows: [
+            ["Pain", "Colicky", "Constant"],
+            ["Vitals", "Near normal", "Fever, tachycardia"],
+            ["Abdomen", "Non-tender between colic", "Tender, guarding"],
+            ["Labs", "Normal lactate", "High lactate, leucocytosis, acidosis"],
+            ["Plan", "Drip and suck trial", "Urgent surgery"],
+          ],
+        },
+      ],
+      remember: [
+        "**Cardinal four**: colic, vomiting, distension, constipation.",
+        "**3-6-9 rule** for bowel diameters on X-ray.",
+        "**Never** treat an obstructed hernia conservatively.",
+        "Ileus causes **6 Ps**: postop, peritonitis, potassium, pancreatitis, pneumonia, pills.",
+        "**Coffee bean** = sigmoid volvulus.",
+        "**Rigler's triad** = gallstone ileus.",
+        "**Gastrografin in colon by 24 hours** predicts resolution.",
+      ],
+    },
+  },
 };
 
 export default revision;

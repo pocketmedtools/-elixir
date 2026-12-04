@@ -550,4 +550,506 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "musculoskeletal-immobilisation-pop-splints",
+  title: "Plaster of Paris, Splints and Immobilisation",
+  frequency: "common",
+  oneLiner:
+    "**Plaster of Paris (POP)** is **calcium sulphate hemihydrate (CaSO4)2.H2O**, made by heating gypsum, which on wetting recrystallises to **gypsum in an exothermic reaction** and sets in minutes; it is applied as a **slab (non-circumferential, allows swelling - used first)** or a **cast (circumferential)**, always including the **joint above and below** a shaft fracture, and its care centres on **elevation, finger-toe movement and early recognition of a tight cast, pressure sore, compartment syndrome and venous thromboembolism**.",
+  keywords: [
+    "plaster of Paris",
+    "POP",
+    "calcium sulphate hemihydrate",
+    "gypsum",
+    "slab",
+    "back slab",
+    "cast",
+    "fibreglass cast",
+    "Thomas splint",
+    "U-slab",
+    "functional brace",
+    "Sarmiento brace",
+    "cock-up splint",
+    "collar and cuff",
+    "figure-of-eight bandage",
+    "thumb spica",
+    "pelvic binder",
+    "cast syndrome",
+    "plaster sore",
+    "TRiP(cast) score",
+  ],
+  sections: [
+    {
+      heading: "Definition, history and burden",
+      points: [
+        "**Immobilisation** holds a fractured or injured part still to relieve pain, maintain reduction, protect soft tissue and allow healing; it is achieved by **splints, slabs, casts, braces, traction or internal fixation**. [Apley 10e]",
+        "**Plaster of Paris** is named after the large **gypsum deposits of Montmartre, Paris**; **Antonius Mathijsen**, a Dutch army surgeon, introduced the plaster-impregnated bandage in **1852**. [Bailey and Love 28e]",
+        "A **splint** is any rigid or semi-rigid device that immobilises a part; a **slab** is a non-circumferential plaster splint; a **cast** is a circumferential plaster or synthetic shell. [Apley 10e]",
+        "**Hugh Owen Thomas** introduced the **Thomas splint** (1870s); its use in the First World War cut the mortality of open femoral fractures from about **80% to under 20%**. [Bailey and Love 28e]",
+        "In India **road traffic injuries** are the leading cause of fractures; MoRTH reported over **4.6 lakh road crashes and about 1.7 lakh deaths in 2022**, and most surviving limb fractures are first immobilised by a primary or district doctor. [MoRTH 2022]",
+        "POP remains the **workhorse in Indian district and primary care** because it is cheap, available, mouldable and radiolucent enough for check X-rays; synthetic casts are used where affordable. [Maheshwari 6e]",
+        "The family physician must be able to **apply a slab, recognise a dangerous cast, and choose the right emergency splint** before transfer. [ATLS 11e]",
+      ],
+    },
+    {
+      heading: "Chemistry and properties of POP",
+      points: [
+        "Gypsum is **calcium sulphate dihydrate (CaSO4.2H2O)**; heating it to about **120-130 degrees C** drives off water to give **calcium sulphate hemihydrate (CaSO4)2.H2O** - plaster of Paris. [Bailey and Love 28e]",
+        "On adding water the hemihydrate **recrystallises back to gypsum**: (CaSO4)2.H2O + 3H2O gives 2(CaSO4.2H2O) + **heat** - the interlocking needle crystals give rigidity. [Bailey and Love 28e]",
+        "**Setting time** (becomes rigid) is about **3-9 minutes** depending on the bandage grade and water temperature; it reaches **full strength only when dry, in about 24-72 hours** (lower limb weight-bearing casts need at least 48 hours). [Apley 10e]",
+        "**Accelerators**: warm water, **common salt in low concentration, alum, potassium sulphate** and old used plaster water. **Retarders**: cold water, **sugar, borax, glue and starch**. [Maheshwari 6e]",
+        "**Water temperature** should be **lukewarm, about 20-25 degrees C**; hot water speeds setting and raises the temperature under the cast, and thick casts with hot water can cause **thermal burns**. [Apley 10e]",
+        "**Exothermic heat** is greater with **more layers, warmer water and covering the setting cast** with pillows or blankets - leave a fresh cast exposed to air. [Apley 10e]",
+        "POP is **cheap, easy to mould, conforms well, does not irritate skin and is radiolucent enough** for check X-rays; it is **heavy, weak when wet, slow to dry, breaks and is affected by water**. [Maheshwari 6e]",
+        "**Synthetic casts (fibreglass or polyester with polyurethane resin)** are **lighter, about 3-5 times stronger, water-resistant, more radiolucent and set in minutes**, but cost more, mould less well and have sharp edges. [Rockwood and Green 9e]",
+      ],
+    },
+    {
+      heading: "Principles and functions of immobilisation",
+      points: [
+        "**Purposes**: relief of pain, maintenance of reduction, prevention of further soft-tissue and neurovascular damage, correction of deformity, rest to inflamed tissue and support during healing. [Apley 10e]",
+        "**Joint above and joint below** must be included for **diaphyseal fractures** so that muscle pull across the joints does not displace the fragments. [Apley 10e]",
+        "**Three-point fixation (Charnley)**: a moulded cast applies pressure at three points against an **intact soft-tissue hinge** on the concave side to hold the reduction. [Apley 10e]",
+        "**Position of function** is used when stiffness is a risk: wrist **20-30 degrees extended**; hand in the **safe (James) position - MCP joints flexed 70-90 degrees, IP joints extended, thumb abducted**; elbow 90 degrees; ankle **neutral (90 degrees)**; knee **slight flexion 5-10 degrees**. [Apley 10e]",
+        "The **safe hand position** keeps the MCP collateral ligaments and IP volar plates at full length so they cannot contract and stiffen. [Bailey and Love 28e]",
+        "**Exceptions** where a non-functional position is used deliberately: Colles cast in slight flexion and ulnar deviation for reduction, equinus for Achilles rupture, and flexion for extension supracondylar fractures. [Apley 10e]",
+        "**Immobilise only as long as needed**: prolonged immobilisation causes stiffness, muscle wasting and disuse osteoporosis - so convert to a **functional brace** or start movement as soon as the fracture is stable. [Apley 10e]",
+      ],
+    },
+    {
+      heading: "Slab versus cast",
+      points: [
+        "A **slab** is a **non-circumferential** strip of POP (usually **6-8 layers for the upper limb, 10-12 layers for the lower limb**) held with a crepe or gauze bandage; it **allows swelling** and is used in the **first 24-72 hours** after injury or surgery. [Apley 10e]",
+        "A **cast** is **circumferential**, stronger and controls rotation better, but cannot expand - applied when swelling has settled, usually **at 5-10 days**, or applied immediately and **split down to skin** if swelling is expected. [Apley 10e]",
+        "**Back slab** = posterior slab (for example below-knee back slab for ankle injury, above-elbow back slab for elbow injury); **dorsal or volar slab** for wrist injuries; **U-slab (sugar-tong or coaptation)** for humeral shaft fractures. [Maheshwari 6e]",
+        "**Splitting (univalving or bivalving)** a cast through all layers including padding reduces compartment pressure substantially and is the first action for a tight cast. [Rockwood and Green 9e]",
+        "**Completing** a slab into a cast at 1 week, after the swelling subsides, is the usual practice for forearm and ankle fractures; a check X-ray is taken after completion. [Apley 10e]",
+        "**Windowing** a cast allows wound inspection; **wedging** a cast corrects residual angulation without remanipulation. [Maheshwari 6e]",
+        "**Walking (weight-bearing) casts** need a heel or cast shoe and must be dry before load, typically **after 48 hours for POP and about 30 minutes for fibreglass**. [Apley 10e]",
+      ],
+    },
+    {
+      heading: "Technique of applying a POP slab or cast",
+      points: [
+        "**Explain, consent and give analgesia**; examine and **document distal neurovascular status** before and after application. [ATLS 11e]",
+        "**Remove rings, bangles and watches** from the injured limb before swelling makes removal impossible. [Apley 10e]",
+        "**Protect the skin** with stockinette and **one or two layers of cotton wool padding**, extra over bony prominences (olecranon, ulnar styloid, malleoli, heel, fibular head); too much padding makes a loose cast. [Apley 10e]",
+        "**Measure the slab** on the uninjured limb; dip the roll or slab in lukewarm water **until bubbles stop**, squeeze gently from the ends so plaster is not lost. [Maheshwari 6e]",
+        "**Roll without tension**, each turn **overlapping the previous by one-half to one-third**, and pleat rather than reverse on tapering limbs to avoid ridges. [Apley 10e]",
+        "**Mould with the palms, never the fingertips** - fingertip dents become pressure points under the cast. [Apley 10e]",
+        "Leave the **MCP joints free in a forearm cast** (end at the distal palmar crease) and the toes visible in a leg cast, so movement and circulation can be checked. [Apley 10e]",
+        "**Trim and turn back the edges**, label the cast with the date of injury and application, and take a **check X-ray** after reduction. [Maheshwari 6e]",
+        "Give **written cast-care advice** and a return plan, and **re-check neurovascular status before the patient leaves**. [BOA Casting Standards]",
+      ],
+    },
+    {
+      heading: "Emergency and transport splints",
+      points: [
+        "**Splint before moving**: immobilise fractures in the position found unless the limb is pulseless, when gentle in-line traction to realign it is justified. [ATLS 11e]",
+        "**Thomas splint**: for **fracture shaft of femur** - the padded ring rests against the **ischial tuberosity** and traction on the leg against it reduces pain, blood loss and fat embolism; it is **contraindicated in hip, pelvic and knee-region fractures**. [Apley 10e]",
+        "**Traction splints (Hare, Sager, Kendrick)** are the pre-hospital versions for isolated femoral shaft fractures. [ATLS 11e]",
+        "**Pelvic binder** or a folded sheet tied **at the level of the greater trochanters (not the iliac crests)** for suspected open-book pelvic fracture with shock. [ATLS 11e]",
+        "**Spinal motion restriction**: a rigid cervical collar (Philadelphia) with head blocks; the **long spine board is only for extrication** and should be removed early to avoid pressure sores. [ATLS 11e]",
+        "**Improvised splints**: rolled newspaper, cardboard, bamboo or a pillow for limbs, and **strapping the injured leg to the good leg** (anatomical splint) when nothing else is available. [Maheshwari 6e]",
+        "**Vacuum and pneumatic (inflatable) splints** and **malleable aluminium (SAM) splints** are useful for transport; inflatable splints can cause pressure if over-inflated. [ATLS 11e]",
+        "**Upper limb in emergencies**: a **broad arm sling** or body strapping for clavicle and shoulder, **collar and cuff** for humeral injuries, above-elbow back slab for elbow and forearm. [Apley 10e]",
+      ],
+    },
+    {
+      heading: "Common splints, casts and braces - by region",
+      points: [
+        "**Clavicle**: broad arm sling (preferred) or **figure-of-eight bandage** - comparable outcomes, the sling is more comfortable and has fewer complications. [Rockwood and Green 9e]",
+        "**Humeral shaft**: **U-slab (coaptation)** or **hanging cast** for the first 1-2 weeks, then a **Sarmiento functional brace** until union. [Rockwood and Green 9e]",
+        "**Supracondylar humerus and elbow**: above-elbow posterior slab at about 90 degrees (less if swollen) with **collar and cuff**. [BOAST 2020]",
+        "**Forearm and wrist**: above-elbow cast for both-bone forearm fractures, **below-elbow (Colles) cast** for distal radius, **scaphoid (thumb spica) cast** or splint for scaphoid fractures. [Apley 10e]",
+        "**Hand**: **mallet (Stack) splint** holding the DIP joint in extension for **6-8 weeks continuously**, **buddy strapping** for stable finger fractures, **ulnar gutter slab** for boxer fracture. [Apley 10e]",
+        "**Nerve palsy splints**: **cock-up splint for radial nerve palsy (wrist drop)**, **knuckle-bender for ulnar claw hand**, **foot-drop splint (ankle-foot orthosis) for common peroneal palsy**, **aeroplane splint** for brachial plexus injury. [Maheshwari 6e]",
+        "**Lower limb**: Thomas splint (femur), **cylinder cast** for patella and knee injuries, **above-knee cast** for tibial shaft, **below-knee cast** for ankle, **Bohler-Braun frame** for elevation and traction. [Maheshwari 6e]",
+        "**Paediatric**: **Pavlik harness** for developmental dysplasia of hip, **Dennis Browne splint** after Ponseti casting for CTEV, **gallows (Bryant) traction** for femoral fracture under 2 years (under about 12-15 kg), **hip spica** in older infants. [Apley 10e]",
+        "**Spine**: Minerva cast or halo vest for cervical injuries, Taylor brace and thoracolumbosacral orthosis for thoracolumbar fractures. [Maheshwari 6e]",
+      ],
+    },
+    {
+      heading: "Usual duration of immobilisation",
+      points: [
+        "Healing times follow the **Perkins rule of thumb**: an upper-limb spiral fracture unites in about **3 weeks** and consolidates in **6 weeks**; double for the lower limb, and double again for transverse fractures. [Apley 10e]",
+        "**Children heal roughly twice as fast** as adults, so immobilisation periods are shorter. [Apley 10e]",
+        "Typical adult periods: **clavicle sling 2-6 weeks; distal radius cast about 6 weeks; scaphoid waist 6-12 weeks; humeral shaft brace 8-12 weeks; ankle cast or boot about 6 weeks; tibial shaft cast 12-16 weeks or longer**. [Apley 10e]",
+        "**Mallet finger** needs **6-8 weeks** of continuous DIP extension splinting (longer for tendon injury than bony mallet), and any flexion restarts the clock. [Apley 10e]",
+        "**Clinical union** (no tenderness or movement at the fracture) guides cast removal more than the calendar; radiological union lags behind. [Apley 10e]",
+        "**Check X-rays** for reduced fractures are taken at **1 week and 2 weeks**, when loss of reduction can still be corrected. [Apley 10e]",
+      ],
+    },
+    {
+      heading: "Cast care and patient instructions",
+      points: [
+        "**Elevate** the limb above heart level for **48-72 hours** (hand above elbow, elbow above shoulder; foot above hip) to limit swelling. [Apley 10e]",
+        "**Move the free fingers or toes and the joints not included** (shoulder, knee) every hour while awake to prevent stiffness and oedema. [Apley 10e]",
+        "Keep the cast **dry**; cover with a plastic bag when bathing; do not walk on a POP cast until told and until it is dry. [BOA Casting Standards]",
+        "**Never push objects inside the cast** to scratch; itching is relieved by cool air from a fan or hair dryer on the cool setting. [Apley 10e]",
+        "**Return immediately** for increasing pain, pain not relieved by elevation and analgesia, numbness or tingling, blue, white or cold digits, inability to move fingers or toes, a burning spot, foul smell, discharge, or a cracked, soft or loose cast. [BOA Casting Standards]",
+        "Check at each visit: **capillary refill under 2 seconds, colour, warmth, sensation, active and passive movement** of digits, and the cast edges. [Apley 10e]",
+        "**Cast removal** uses an **oscillating plaster saw** (vibrates rather than rotates, so it cuts rigid plaster but not mobile skin - yet it can burn or cut over bony prominences) or plaster shears and a **Bohler spreader**. [Maheshwari 6e]",
+      ],
+    },
+    {
+      heading: "Complications of casts and immobilisation",
+      points: [
+        "**Tight cast and compartment syndrome**: pain out of proportion and pain on passive stretch of digits - **split the cast and padding to skin along the whole length**, place limb at heart level, and escalate if no relief within 30-60 minutes. [BOAST 2016]",
+        "**Volkmann ischaemic contracture** is the end result of a missed forearm compartment syndrome, classically after a tight above-elbow cast for supracondylar fracture. [Apley 10e]",
+        "**Plaster (pressure) sores**: a localised **burning pain** over a bony prominence, then a foul smell or discharge - **window the cast** at that point; sores occur over the heel, malleoli, olecranon and ulnar styloid. [Apley 10e]",
+        "**Nerve palsy**: **common peroneal nerve at the fibular neck** from a tight above-knee cast (foot drop), ulnar nerve at the elbow. [Apley 10e]",
+        "**Venous thromboembolism** with lower-limb casts: symptomatic VTE occurs in roughly **1-2%** without prophylaxis, higher with obesity, previous VTE, oestrogen, cancer and Achilles rupture. [NICE NG89 2019]",
+        "**Joint stiffness, muscle wasting, disuse osteoporosis and complex regional pain syndrome** follow prolonged immobilisation; early mobilisation and functional bracing reduce them. [Apley 10e]",
+        "**Loss of reduction** as swelling settles and the cast loosens - hence the 1-week and 2-week check X-rays. [Apley 10e]",
+        "**Cast syndrome** (superior mesenteric artery syndrome) after a hip spica or body jacket: vomiting and abdominal distension from duodenal compression - remove or window the cast. [Maheshwari 6e]",
+        "**Skin problems**: maceration, plaster dermatitis, **thermal burns** from hot water or thick casts, and **saw burns or cuts** during removal. [Rockwood and Green 9e]",
+      ],
+    },
+    {
+      heading: "Management in IPD / emergency",
+      points: [
+        "Primary survey first (**ATLS ABCDE**): splinting a femur or binding a pelvis is part of **C - circulation with haemorrhage control**. [ATLS 11e]",
+        "**Open fractures**: photograph, remove gross contamination, cover with saline-moistened dressing, splint, give **IV antibiotics within 1 hour** (co-amoxiclav or cefuroxime in BOAST, cefazolin in US practice; add gentamicin for heavy contamination) and **tetanus prophylaxis**; definitive debridement in theatre. [BOAST 2017]",
+        "Admit for **elevation and observation** fractures at high risk of compartment syndrome - tibial shaft, forearm, displaced supracondylar, crush injuries - with **hourly neurovascular charting** for at least 24 hours. [BOAST 2016]",
+        "**Skin and skeletal traction** in the ward: skin traction up to about **4-5 kg** (Buck traction), skeletal traction through a **Steinmann or Denham pin** for larger weights (upper tibia for femur). [Apley 10e]",
+        "Keep a **traction chart and pin-site care** routine; check for pressure areas under the Thomas splint ring and heel. [Apley 10e]",
+        "**Analgesia**: paracetamol plus a short NSAID course or opioid as needed; a **fascia iliaca block** is useful for femoral fractures. [NICE CG124 2023]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Children**: avoid circumferential casts in the first 48 hours if swelling is expected; the **3 As (anxiety, agitation, rising analgesic need)** signal compartment syndrome in a child who cannot describe pain. [BOAST 2016]",
+        "**Buckle (torus) fracture of the distal radius in children** does not need a cast: a **removable splint or soft bandage** with no routine follow-up is adequate. [FORCE Trial 2022]",
+        "**Elderly**: thin skin and poor sensation increase pressure sores; use more padding over bony prominences and lighter synthetic casts to aid mobility. [Apley 10e]",
+        "**Diabetes and neuropathy**: patients may not feel a sore; check the skin under the cast more often and teach warning signs; the **total contact cast** for neuropathic ulcers and Charcot foot needs specialist application. [IWGDF 2023]",
+        "**Pregnancy**: VTE risk is higher, so lower-limb immobilisation needs risk assessment for **LMWH prophylaxis**. [NICE NG89 2019]",
+        "**Resource-limited setting**: POP is the default; train staff in slab application, use improvised splints for transport, and refer via the **108 ambulance** network. [MoHFW]",
+      ],
+    },
+    {
+      heading: "VTE prophylaxis in lower-limb immobilisation",
+      points: [
+        "**NICE NG89**: consider **LMWH or fondaparinux** for people with lower-limb immobilisation when the **VTE risk outweighs bleeding risk**, and review when immobilisation stops. [NICE NG89 2019]",
+        "The **TRiP(cast) score** (Thrombosis Risk Prediction for patients with cast immobilisation) stratifies risk; a score of **7 or more** identifies higher-risk patients who benefit from prophylaxis. [TRiP(cast) 2020]",
+        "Typical regimen: **enoxaparin 40 mg subcutaneously once daily** for the duration of the cast; reduce dose in severe CKD (creatinine clearance under 30 mL/min: 20 mg). [NICE NG89 2019]",
+        "The **POT-CAST trial (NEJM 2017)** found no benefit of routine LMWH for all patients with below-knee casts - supporting **risk-based**, not universal, prophylaxis. [POT-CAST 2017]",
+        "**Upper-limb casts** do not need routine VTE prophylaxis. [NICE NG89 2019]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and counselling",
+      points: [
+        "**Refer urgently** any cast with a compromised distal circulation, suspected compartment syndrome, open fracture, or a fracture that is displaced and cannot be held in a slab. [BOAST 2016]",
+        "**Fracture clinic review within 72 hours** of an emergency-department slab, and check X-ray at 1 and 2 weeks for reduced fractures. [BOA Casting Standards]",
+        "**Physiotherapy after cast removal**: active range of motion, strengthening and gait retraining; warn patients that **stiffness, swelling and dry, flaky skin** are normal for a few weeks. [Apley 10e]",
+        "**Fragility fracture** (fall from standing height) in an adult over 50 needs **osteoporosis assessment** - see the Osteoporosis topic. [NICE CG146]",
+        "**Road safety counselling**: helmet use for two-wheelers, seat belts and child restraints - the main prevention for the injuries that need splints. [MoRTH 2022]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates",
+      points: [
+        "**FORCE trial (Lancet 2022)**: in children with distal radius torus fractures, a **soft bandage and immediate discharge** was non-inferior to rigid immobilisation for pain - casting these is no longer needed. [FORCE Trial 2022]",
+        "**NICE NG89 (updated 2019, surveillance confirmed)** remains the reference for VTE in lower-limb immobilisation: **individual risk assessment** rather than universal LMWH. [NICE NG89 2019]",
+        "**ATLS 11th edition (2025)** keeps early splinting and pelvic binders within circulation control and endorses limiting spine-board time. [ATLS 11e]",
+        "**NICE CG124 hip fracture (updated 2023)** recommends **nerve blocks** (fascia iliaca) for analgesia at presentation - also used before applying traction splints. [NICE CG124 2023]",
+        "**MoHFW National Action Plan for Snakebite (NAPSE) 2024** reminds that a tight bandage or tourniquet is **not** applied to bitten limbs - immobilise with a loose splint instead. [NAPSE 2024]",
+        "Synthetic and **waterproof cast liners** are increasingly used; they cost more but allow bathing and improve hygiene in children. [Rockwood and Green 9e]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "**Viva classic**: chemical formula of POP and what happens on setting - (CaSO4)2.H2O + 3H2O gives 2(CaSO4.2H2O) + heat.",
+        "**Name accelerators and retarders** - salt, alum, warm water versus sugar, borax, glue, cold water.",
+        "**Slab or cast first?** - slab, because swelling increases for 48-72 hours.",
+        "**Why include the joint above and below?** - to neutralise muscles that displace a shaft fracture.",
+        "**Thomas splint** - parts (ring, side bars, W-shaped end), indication (femoral shaft), contraindication (hip, pelvis).",
+        "**Common mistake**: elevating a limb high when compartment syndrome is suspected - keep it at heart level.",
+        "**Common mistake**: moulding with fingertips, leaving MCP joints in a forearm cast, or covering a setting cast with a blanket.",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Drugs used around immobilisation",
+      columns: ["Drug", "Dose and route", "Duration / titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Paracetamol", "1 g orally or IV every 6 hours (15 mg/kg in children), max 4 g/day", "During acute phase", "Hepatotoxicity in overdose, reduce in low weight and liver disease"],
+        ["Ibuprofen", "400 mg orally three times daily with food (10 mg/kg in children)", "3-7 days", "GI bleed, AKI, avoid in CKD, peptic ulcer, late pregnancy"],
+        ["Tramadol", "50-100 mg orally every 6-8 hours, max 400 mg/day", "Short course for severe pain", "Nausea, dizziness, seizures, serotonin syndrome with SSRIs"],
+        ["Enoxaparin (VTE prophylaxis)", "40 mg subcutaneously once daily; 20 mg if CrCl under 30 mL/min", "For duration of lower-limb immobilisation in at-risk patients", "Bleeding, heparin-induced thrombocytopenia; avoid with active bleeding"],
+        ["Cefazolin (open fracture)", "2 g IV (3 g if over 120 kg) within 1 hour, then 8-hourly", "Until 72 hours or 24 hours after wound closure", "Allergy; use clindamycin if beta-lactam allergy"],
+        ["Gentamicin (heavily contaminated open fracture)", "5 mg/kg IV once daily", "Short course with cefazolin", "Nephrotoxicity, ototoxicity; monitor renal function"],
+        ["Tetanus toxoid (Td) with or without TIG", "0.5 mL IM; human TIG 250 IU IM for tetanus-prone wounds if not fully immunised", "Single dose", "Local reaction"],
+      ],
+    },
+    {
+      heading: "POP versus synthetic (fibreglass) cast",
+      columns: ["Property", "Plaster of Paris", "Fibreglass / synthetic", "Practical point"],
+      rows: [
+        ["Composition", "Calcium sulphate hemihydrate", "Fibreglass or polyester with polyurethane resin", "Both activated by water"],
+        ["Setting time", "3-9 minutes", "3-5 minutes", "Fibreglass sets faster"],
+        ["Full strength", "24-72 hours", "About 30 minutes", "Weight-bear on POP only when dry"],
+        ["Weight and strength", "Heavy, weaker", "Light, 3-5 times stronger", "Synthetic better for elderly and children"],
+        ["Water", "Softens when wet", "Water-resistant (liner may not be)", "Keep POP dry"],
+        ["Moulding", "Excellent", "Less mouldable", "POP preferred for fracture reduction"],
+        ["Radiolucency", "Moderate", "High", "Synthetic gives clearer check X-rays"],
+        ["Cost", "Cheap, widely available", "Several times costlier", "POP is the default in Indian district care"],
+      ],
+    },
+    {
+      heading: "Common splints and their indications",
+      columns: ["Splint / cast", "Indication", "Key feature", "Caution"],
+      rows: [
+        ["Thomas splint", "Fracture shaft of femur", "Ring on ischial tuberosity, fixed traction", "Not for hip, pelvic or knee fractures"],
+        ["U-slab (coaptation)", "Humeral shaft fracture", "Medial axilla round elbow to lateral shoulder", "Then functional brace at 1-2 weeks"],
+        ["Collar and cuff", "Supracondylar, proximal and shaft humerus", "Gravity traction", "Check radial pulse"],
+        ["Figure-of-eight / broad arm sling", "Fracture clavicle", "Sling equally effective, more comfortable", "Figure-of-eight can compress axillary vessels"],
+        ["Cock-up splint", "Radial nerve palsy, wrist drop", "Wrist held extended", "Keep fingers free"],
+        ["Mallet (Stack) splint", "Mallet finger", "DIP in extension 6-8 weeks", "Any flexion restarts treatment"],
+        ["Thumb spica", "Scaphoid fracture", "Includes thumb to IP joint", "Repeat X-ray or MRI if clinical suspicion"],
+        ["Pelvic binder", "Unstable pelvic fracture with shock", "At greater trochanters", "Not over iliac crests"],
+        ["Pavlik harness", "Developmental dysplasia of hip (infant)", "Hips flexed and abducted", "Avoid forced abduction (AVN)"],
+      ],
+    },
+    {
+      heading: "Complications of casts - recognition and action",
+      columns: ["Complication", "Early clue", "Action", "Prevention"],
+      rows: [
+        ["Tight cast / compartment syndrome", "Pain out of proportion, pain on passive stretch", "Split cast and padding to skin, limb at heart level, urgent review", "Slab first, elevation, hourly checks"],
+        ["Pressure sore", "Burning spot, smell, discharge", "Window cast, dress sore", "Pad bony points, mould with palms"],
+        ["Common peroneal palsy", "Foot drop, numb first web dorsum", "Relieve pressure at fibular neck", "Pad fibular head"],
+        ["DVT / PE", "Calf swelling, breathlessness", "Doppler, CTPA, anticoagulate", "TRiP(cast) risk score, LMWH if high risk"],
+        ["Loss of reduction", "Loose cast, deformity", "Remanipulate or fix", "X-ray at 1 and 2 weeks"],
+        ["Joint stiffness / CRPS", "Pain, swelling, shiny skin after removal", "Physiotherapy, analgesia", "Move free joints, shortest immobilisation"],
+        ["Cast syndrome", "Vomiting, distension in body cast", "Remove or window cast, NG decompression", "Avoid excessive lordosis in spica"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Severe pain under a cast out of proportion to the injury or pain on passive finger or toe stretch - split the cast to skin and treat as compartment syndrome.",
+    "Cold, pale or blue digits with delayed capillary refill beyond 2 seconds after application.",
+    "Numbness, tingling or inability to move fingers or toes.",
+    "Localised burning pain, foul smell or discharge from under the cast - pressure sore or infection.",
+    "Calf swelling or breathlessness during lower-limb immobilisation - suspect DVT or pulmonary embolism.",
+    "Persistent vomiting and abdominal distension in a hip spica or body cast - cast syndrome.",
+    "Open fracture or a reduction that cannot be held in a slab.",
+  ],
+  pearls: [
+    "**POP = (CaSO4)2.H2O**; setting is the exothermic return to gypsum CaSO4.2H2O.",
+    "**Salt, alum, warm water accelerate; sugar, borax, glue, cold water retard.**",
+    "**Slab first, cast later** - swelling peaks at 48-72 hours.",
+    "**Joint above and joint below** for every shaft fracture.",
+    "**Mould with palms, never fingertips**; leave MCP joints free in a forearm cast.",
+    "**Safe hand position**: MCP flexed 70-90 degrees, IP extended, thumb abducted.",
+    "**Pelvic binder at the greater trochanters**, not the iliac crests.",
+    "**Thomas splint ring rests on the ischial tuberosity** - for femoral shaft only.",
+    "**Torus fracture in a child needs no cast** (FORCE 2022).",
+  ],
+  mcqs: [
+    {
+      id: "musculoskeletal-immobilisation-pop-splints-q1",
+      stem: "Plaster of Paris is chemically:",
+      options: [
+        "Calcium sulphate dihydrate",
+        "Calcium sulphate hemihydrate",
+        "Anhydrous calcium carbonate",
+        "Calcium phosphate dihydrate",
+      ],
+      answer: 1,
+      explanation:
+        "POP is calcium sulphate hemihydrate, (CaSO4)2.H2O, produced by heating gypsum; adding water converts it back to calcium sulphate dihydrate (gypsum) with release of heat. The dihydrate is the starting material and the set product, not POP itself, and carbonate and phosphate salts are unrelated.",
+      difficulty: "easy",
+    },
+    {
+      id: "musculoskeletal-immobilisation-pop-splints-q2",
+      stem: "Which of the following added to the water retards the setting of plaster of Paris?",
+      options: [
+        "Common salt in small amounts",
+        "Alum",
+        "Warm water",
+        "Sugar",
+      ],
+      answer: 3,
+      explanation:
+        "Sugar, borax, glue and cold water retard setting. Common salt in low concentration, alum, potassium sulphate and warm water all accelerate setting, and warm water also increases the heat produced under the cast.",
+      difficulty: "moderate",
+    },
+    {
+      id: "musculoskeletal-immobilisation-pop-splints-q3",
+      stem: "A 30-year-old man has a closed ankle fracture reduced in the emergency department 6 hours after injury. What is the most appropriate immobilisation now?",
+      options: [
+        "Below-knee back slab, elevation and review within 72 hours",
+        "Complete circumferential below-knee walking cast",
+        "Crepe bandage and immediate weight-bearing",
+        "Above-knee circumferential cast without padding",
+      ],
+      answer: 0,
+      explanation:
+        "In the acute phase swelling continues for 48-72 hours, so a non-circumferential back slab with elevation is applied and converted to a cast later. A complete cast now risks a tight cast and compartment syndrome, a crepe bandage will not hold a reduced fracture, and an unpadded cast invites pressure sores.",
+      difficulty: "easy",
+    },
+    {
+      id: "musculoskeletal-immobilisation-pop-splints-q4",
+      stem: "A Thomas splint is indicated for which injury?",
+      options: [
+        "Fracture neck of femur in an elderly woman",
+        "Open-book pelvic fracture",
+        "Fracture shaft of femur",
+        "Fracture of the patella",
+      ],
+      answer: 2,
+      explanation:
+        "The Thomas splint applies traction against the ischial tuberosity and is used for femoral shaft fractures to relieve pain and reduce blood loss. It is contraindicated in hip and pelvic fractures because the ring presses on the injured region, and a patella fracture is managed with a cylinder cast or fixation.",
+      difficulty: "easy",
+    },
+    {
+      id: "musculoskeletal-immobilisation-pop-splints-q5",
+      stem: "A 45-year-old woman in a below-knee cast for a fractured fibula has a body mass index of 34, takes the combined oral contraceptive and had a previous DVT. What is the best approach to VTE prophylaxis?",
+      options: [
+        "No prophylaxis because cast immobilisation carries no VTE risk",
+        "Aspirin 75 mg alone for 6 weeks",
+        "Compression stockings over the cast",
+        "Risk assessment showing high risk, and LMWH such as enoxaparin 40 mg daily for the immobilisation period",
+      ],
+      answer: 3,
+      explanation:
+        "NICE NG89 recommends considering LMWH for lower-limb immobilisation when VTE risk outweighs bleeding risk; obesity, oestrogen and previous VTE give a high TRiP(cast) score. Cast immobilisation does carry VTE risk, aspirin is not the recommended agent here, and stockings cannot be worn on a casted leg.",
+      difficulty: "moderate",
+    },
+  ],
+  theory: [
+    {
+      id: "musculoskeletal-immobilisation-pop-splints-t1",
+      paper: "I",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "common",
+      question:
+        "Describe the properties of plaster of Paris. Discuss the technique of application of a POP cast, the instructions to the patient and the complications of plaster casts.",
+      openingLines: [
+        "Plaster of Paris is calcium sulphate hemihydrate, (CaSO4)2.H2O, obtained by heating gypsum to 120-130 degrees C; on wetting it recrystallises to gypsum in an exothermic reaction and sets rigid.",
+        "It is the commonest material for immobilising fractures in India because it is cheap, mouldable and widely available.",
+      ],
+      answer: [
+        {
+          heading: "Properties",
+          points: [
+            "Setting 3-9 minutes; full strength when dry in 24-72 hours; exothermic.",
+            "Accelerators: warm water, salt, alum; retarders: sugar, borax, glue, cold water.",
+            "Advantages: cheap, mouldable, non-irritant; disadvantages: heavy, weak when wet, slow drying.",
+          ],
+        },
+        {
+          heading: "Slab versus cast",
+          points: [
+            "Slab non-circumferential, allows swelling, used first 48-72 hours; cast circumferential, applied when swelling settles.",
+            "Joint above and below for shaft fractures; functional position unless reduction needs otherwise.",
+          ],
+        },
+        {
+          heading: "Technique of application",
+          points: [
+            "Consent, analgesia, document neurovascular status, remove rings.",
+            "Stockinette and padding over bony prominences; dip till bubbles stop; roll without tension with half overlap.",
+            "Mould with palms, three-point fixation; leave MCP joints and toes free; trim edges; check X-ray.",
+          ],
+        },
+        {
+          heading: "Instructions to patient",
+          points: [
+            "Elevate 48-72 hours, move free joints, keep dry, nothing inside the cast.",
+            "Return for increasing pain, numbness, colour change, burning spot, smell, discharge, loose or broken cast.",
+          ],
+        },
+        {
+          heading: "Complications",
+          points: [
+            "Early: tight cast, compartment syndrome, Volkmann contracture, pressure sores, nerve palsy (common peroneal), burns.",
+            "Late: stiffness, wasting, disuse osteoporosis, CRPS, DVT/PE, loss of reduction, cast syndrome.",
+          ],
+        },
+        {
+          heading: "Synthetic casts",
+          points: [
+            "Fibreglass: light, strong, water-resistant, radiolucent, costly, less mouldable.",
+          ],
+        },
+      ],
+      mustDraw: [
+        "Chemical equation of setting of POP",
+        "Diagram of a below-elbow cast showing free MCP joints and padding over bony points",
+        "Table of complications with prevention",
+      ],
+      markSplit: [
+        { part: "Properties and chemistry", marks: 2 },
+        { part: "Technique of application", marks: 3 },
+        { part: "Patient instructions", marks: 2 },
+        { part: "Complications", marks: 3 },
+      ],
+      keywords: ["plaster of Paris", "calcium sulphate hemihydrate", "slab", "cast", "compartment syndrome", "pressure sore"],
+    },
+    {
+      id: "musculoskeletal-immobilisation-pop-splints-t2",
+      paper: "I",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Write a short note on splints used in emergency orthopaedic trauma.",
+      openingLines: [
+        "A splint is a rigid or semi-rigid device that immobilises an injured part to relieve pain, prevent further damage and allow safe transport.",
+        "Every fracture should be splinted before the patient is moved, in the position found unless the limb is pulseless.",
+      ],
+      answer: [
+        {
+          heading: "Principles",
+          points: [
+            "ABCDE first; splint as part of circulation control; include joint above and below; pad bony points; check distal pulses before and after.",
+          ],
+        },
+        {
+          heading: "Lower limb and pelvis",
+          points: [
+            "Thomas splint or traction splint for femoral shaft; pelvic binder at the greater trochanters; below-knee back slab for ankle; anatomical splinting to the good leg.",
+          ],
+        },
+        {
+          heading: "Upper limb",
+          points: [
+            "Broad arm sling for clavicle and shoulder; collar and cuff or U-slab for humerus; above-elbow back slab for elbow and forearm; volar slab for wrist.",
+          ],
+        },
+        {
+          heading: "Spine and others",
+          points: [
+            "Rigid cervical collar with head blocks; spine board only for extrication; vacuum, inflatable and SAM splints; improvised splints from cardboard, bamboo or newspaper.",
+          ],
+        },
+      ],
+      mustDraw: ["Labelled Thomas splint", "Table of splint versus indication"],
+      markSplit: [
+        { part: "Definition and principles", marks: 1 },
+        { part: "Lower limb and pelvis splints", marks: 2 },
+        { part: "Upper limb and spine splints", marks: 2 },
+      ],
+      keywords: ["Thomas splint", "pelvic binder", "cervical collar", "U-slab", "collar and cuff"],
+    },
+  ],
+  references: [
+    "Apley and Solomon's System of Orthopaedics and Trauma, 10th edition, 2017",
+    "Bailey and Love's Short Practice of Surgery, 28th edition, 2023",
+    "Rockwood and Green's Fractures in Adults, 9th edition, 2019",
+    "American College of Surgeons. Advanced Trauma Life Support (ATLS), 11th edition, 2025",
+    "NICE NG89: Venous thromboembolism in over 16s - reducing the risk of hospital-acquired DVT or PE, 2018 (updated 2019)",
+    "Perry DC et al. Immobilisation of torus fractures of the wrist in children (FORCE): a randomised controlled equivalence trial. Lancet, 2022",
+    "BOAST: Diagnosis and Management of Compartment Syndrome of the Limbs, British Orthopaedic Association, 2016",
+    "Maheshwari J. Essential Orthopaedics, 6th edition, 2019",
+  ],
+});
+
 export default topics;

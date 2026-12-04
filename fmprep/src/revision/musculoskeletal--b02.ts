@@ -204,6 +204,208 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "musculoskeletal-immobilisation-pop-splints": {
+    checked: "2026-10",
+    updated: [
+      "FORCE trial (Lancet 2022): paediatric torus fractures of the distal radius need only a soft bandage, not a cast.",
+      "NICE NG89 (2018, updated 2019): risk-assessed LMWH for lower-limb immobilisation; TRiP(cast) score 7 or more is high risk.",
+      "ATLS 11th edition (2025): early splinting and pelvic binder as part of circulation control; limit spine-board time.",
+      "NICE CG124 hip fracture (updated 2023): fascia iliaca block for analgesia at presentation.",
+    ],
+    master: {
+      heading: "POP, splints and immobilisation - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "POP = calcium sulphate hemihydrate (CaSO4)2.H2O from heating gypsum to 120-130 degrees C"],
+        ["Setting", "Hemihydrate + water gives gypsum + heat; sets in 3-9 minutes; full strength dry in 24-72 hours"],
+        ["Accelerators / retarders", "Warm water, salt, alum, potassium sulphate / cold water, sugar, borax, glue"],
+        ["Principles", "Joint above and below, three-point fixation, functional position, shortest effective duration"],
+        ["Slab vs cast", "Slab first 48-72 hours (allows swelling), cast later or split; slab 6-8 layers arm, 10-12 leg"],
+        ["Technique", "Neurovascular check, remove rings, pad bony points, lukewarm water, roll without tension, mould with palms"],
+        ["Emergency splints", "Thomas splint femur, pelvic binder at trochanters, collar and spine board, sling, back slabs, improvised splints"],
+        ["Regional splints", "Figure-of-eight or sling clavicle, U-slab then brace humerus, cock-up radial palsy, mallet splint, thumb spica"],
+        ["Cast care", "Elevate 48-72 hours, move free joints, keep dry, nothing inside, return for pain, numbness, smell"],
+        ["Complications", "Tight cast, compartment syndrome, Volkmann, pressure sore, peroneal palsy, DVT, stiffness, cast syndrome"],
+        ["VTE", "Risk-assess lower-limb casts; enoxaparin 40 mg daily if high risk; none for upper-limb casts"],
+        ["Synthetic casts", "Fibreglass: light, strong, water-resistant, costly, less mouldable"],
+        ["Latest", "FORCE 2022 torus fracture bandage; NICE NG89 risk-based LMWH; ATLS 11e"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Applying a POP back slab - step by step",
+        steps: [
+          { label: "Consent, analgesia, check and record neurovascular status", detail: "Remove rings and bangles" },
+          { label: "Stockinette and padding", detail: "Extra over malleoli, heel, olecranon, ulnar styloid" },
+          { label: "Measure slab on good limb", detail: "6-8 layers arm, 10-12 layers leg" },
+          { label: "Dip in lukewarm water till bubbles stop", detail: "About 20-25 degrees C; hot water burns", tone: "warn" },
+          { label: "Apply, bandage without tension, mould with palms", detail: "Never fingertips", tone: "decision" },
+          { label: "Re-check circulation, X-ray, written advice", detail: "Review within 72 hours", tone: "good" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Painful cast - what to do",
+        steps: [
+          { label: "Patient in cast with increasing pain", detail: "Pain out of proportion or on passive stretch", tone: "warn" },
+          { label: "Split cast and padding to skin, full length", detail: "Bivalve; spread the edges" },
+          { label: "Keep limb at heart level", detail: "Not high elevation", tone: "decision" },
+          { label: "Reassess in 30-60 minutes", detail: "Pain, sensation, passive stretch, capillary refill" },
+          { label: "Not relieved: compartment syndrome", detail: "Measure pressure or proceed to fasciotomy", tone: "warn" },
+          { label: "Relieved: reapply padded slab, monitor hourly", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Slab vs cast vs synthetic cast",
+        columns: ["Feature", "POP slab", "POP cast", "Fibreglass cast"],
+        rows: [
+          ["Shape", "Non-circumferential", "Circumferential", "Circumferential"],
+          ["When used", "First 48-72 hours", "After swelling settles", "Definitive, lighter"],
+          ["Allows swelling", "Yes", "No unless split", "No unless split"],
+          ["Strength", "Least", "Good when dry", "3-5 times POP"],
+          ["Water", "Softens", "Softens", "Resistant"],
+          ["Cost", "Lowest", "Low", "High"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**POP** is calcium sulphate hemihydrate, made by heating gypsum to 120-130 degrees C.",
+            "Water converts it back to **gypsum** with heat - an exothermic reaction.",
+            "It **sets in 3-9 minutes** but reaches full strength only when dry, in 24-72 hours.",
+            "**Mathijsen** introduced the plaster bandage in 1852; the name comes from Paris gypsum.",
+            "**Accelerators**: warm water, salt, alum. **Retarders**: sugar, borax, glue, cold water.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Slab**: non-circumferential, allows swelling, used first.",
+            "**Cast**: circumferential, stronger, applied once swelling settles or split.",
+            "**Splint**: any rigid support, including improvised and transport splints.",
+            "**Brace**: allows joint movement while controlling the fracture, such as the Sarmiento brace.",
+            "**Synthetic casts** are lighter, stronger and water-resistant but costly.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Principles: include the **joint above and below** a shaft fracture.",
+            "Use **three-point moulding** against the intact soft-tissue hinge.",
+            "Hand in **safe position**: MCP flexed 70-90 degrees, IP joints straight.",
+            "Ankle neutral, wrist 20-30 degrees extended, elbow 90 degrees unless swollen.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Record **neurovascular status** before and after applying any cast.",
+            "Remove rings, pad bony prominences, use **lukewarm water**.",
+            "Roll without tension with half overlap; **mould with palms**, not fingertips.",
+            "Leave **MCP joints free** in a forearm cast and toes visible in a leg cast.",
+            "Check X-ray after reduction, again at **1 and 2 weeks**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Splint before moving; **pelvic binder at the greater trochanters**.",
+            "**Thomas splint** for femoral shaft; never for hip or pelvic fractures.",
+            "Open fracture: dressing, splint, **IV antibiotics within 1 hour**, tetanus.",
+            "Admit high-risk fractures for **hourly neurovascular checks** for 24 hours.",
+            "Spine board only for extrication; remove early to avoid sores.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Tight cast: pain on **passive stretch**; split cast and padding to skin.",
+            "Keep the limb at **heart level**, not high, when compartment syndrome is feared.",
+            "**Burning spot** under a cast means a pressure sore; window it.",
+            "Above-knee cast can compress the **common peroneal nerve** causing foot drop.",
+            "Body cast with vomiting: **cast syndrome** from duodenal compression.",
+            "Late: stiffness, wasting, disuse osteoporosis and **CRPS**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Children**: anxiety, agitation, rising analgesia mean compartment syndrome.",
+            "Paediatric **torus fracture** needs a soft bandage, not a cast.",
+            "**Diabetics** may not feel a sore; inspect more often.",
+            "Lower-limb cast: assess **VTE risk**; enoxaparin 40 mg daily if high risk.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**Fracture clinic within 72 hours** of an emergency slab.",
+            "Elevate 48-72 hours, move free joints, keep the cast **dry**.",
+            "Return for pain, numbness, colour change, smell, discharge or a loose cast.",
+            "Physiotherapy after removal; assess **osteoporosis** after fragility fracture.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**FORCE 2022**: torus fractures in children managed with a bandage.",
+            "**NICE NG89**: risk-based, not universal, LMWH for leg casts.",
+            "**ATLS 11e**: early splinting, binders, minimal spine-board time.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs around immobilisation",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Paracetamol", "1 g oral or IV 6-hourly; 15 mg/kg child", "Acute phase", "Liver toxicity in overdose"],
+            ["Ibuprofen", "400 mg oral three times daily; 10 mg/kg child", "3-7 days", "GI bleed, AKI"],
+            ["Enoxaparin", "40 mg SC daily; 20 mg if CrCl under 30", "Duration of leg cast if high risk", "Bleeding, HIT"],
+            ["Cefazolin", "2 g IV within 1 hour of open fracture", "Up to 72 hours", "Allergy"],
+            ["Td vaccine", "0.5 mL IM; TIG 250 IU if tetanus-prone", "Single dose", "Local reaction"],
+          ],
+        },
+        {
+          heading: "Splints and indications",
+          columns: ["Splint", "Indication", "Caution"],
+          rows: [
+            ["Thomas splint", "Femoral shaft fracture", "Not hip or pelvis"],
+            ["Pelvic binder", "Unstable pelvis with shock", "At greater trochanters"],
+            ["U-slab then functional brace", "Humeral shaft fracture", "Watch radial nerve"],
+            ["Cock-up splint", "Radial nerve palsy", "Keep fingers free"],
+            ["Mallet splint", "Mallet finger", "6-8 weeks continuous"],
+            ["Thumb spica", "Scaphoid fracture", "Repeat imaging if suspected"],
+          ],
+        },
+        {
+          heading: "Cast complications and action",
+          columns: ["Complication", "Clue", "Action"],
+          rows: [
+            ["Compartment syndrome", "Pain on passive stretch", "Split to skin, heart level, fasciotomy"],
+            ["Pressure sore", "Burning spot, smell", "Window the cast"],
+            ["Peroneal palsy", "Foot drop", "Relieve fibular neck pressure"],
+            ["DVT", "Calf swelling", "Doppler, anticoagulate"],
+            ["Cast syndrome", "Vomiting in body cast", "Remove cast, NG tube"],
+          ],
+        },
+      ],
+      remember: [
+        "**(CaSO4)2.H2O + water = gypsum + heat.**",
+        "**Salt and alum speed; sugar and borax slow.**",
+        "**Slab first, cast later.**",
+        "**Joint above and joint below** for shaft fractures.",
+        "**Palms, not fingertips.**",
+        "**Binder at the trochanters, Thomas ring at the ischial tuberosity.**",
+        "**Painful cast = split to skin**, limb at heart level.",
+      ],
+    },
+  },
 };
 
 export default revision;
