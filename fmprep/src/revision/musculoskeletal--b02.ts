@@ -605,6 +605,204 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "musculoskeletal-upper-limb-fractures": {
+    checked: "2026-10",
+    updated: [
+      "BOAST paediatric supracondylar fracture (2020): lateral-entry pins preferred, emergency surgery for white pulseless hand, no hyperflexion casts.",
+      "NICE NG38 (2016, re-confirmed on surveillance): sling for clavicle fractures and early fracture clinic review.",
+      "FISH trial (JAMA 2020) and meta-analyses to 2024: functional bracing remains acceptable first line for humeral shaft; about 30% need surgery for non-union.",
+      "Displaced midshaft clavicle: ORIF lowers non-union but long-term function similar - shared decision-making.",
+    ],
+    master: {
+      heading: "Upper limb fractures and non-union - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Clavicle - facts", "2.6-4% of adult fractures; fall on shoulder; middle third 80% (Allman I)"],
+        ["Clavicle - displacement", "Medial fragment up (sternocleidomastoid); lateral down and forward (arm weight, pectoralis)"],
+        ["Clavicle - treatment", "Broad arm sling 2-6 weeks; ORIF if open, tenting, neurovascular, shortening over 2 cm, floating shoulder"],
+        ["Lateral clavicle", "Neer type II unstable - fixation"],
+        ["Humeral shaft - facts", "1-3% of fractures; radial nerve palsy about 12%; Holstein-Lewis distal-third spiral"],
+        ["Humeral shaft - treatment", "U-slab 1-2 weeks then Sarmiento brace; accept 20 degrees anterior, 30 varus, 3 cm short"],
+        ["Radial nerve palsy", "Neurapraxia; cock-up splint; EMG at 6 weeks; explore if no recovery by 4-6 months or open"],
+        ["Supracondylar - facts", "Commonest child elbow fracture, 5-7 years, 95-98% extension type, FOOSH"],
+        ["Gartland", "I undisplaced; II posterior cortex intact (A, B); III displaced; IV multidirectional"],
+        ["Supracondylar - treatment", "I slab at 90 degrees 3 weeks; IIB and III CRPP with lateral pins; pins out 3-4 weeks"],
+        ["Pulseless hand", "Pink: reduce, observe 48 hours; white: emergency exploration"],
+        ["Supracondylar complications", "AIN commonest nerve; ulnar iatrogenic; Volkmann; cubitus varus commonest late"],
+        ["Non-union", "9 months, no progress for 3 months; hypertrophic needs stability, atrophic needs biology"],
+        ["Non-union treatment", "Correct causes; compression plate; excise and bone graft; infected - debride, Ilizarov"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Supracondylar fracture in a child - management flow",
+        steps: [
+          { label: "Painful swollen elbow after fall on outstretched hand", detail: "Age 5-7 years" },
+          { label: "Neurovascular check and X-ray", detail: "Pulse, refill, AIN OK sign, radial, ulnar; fat pad sign", tone: "decision" },
+          { label: "White pulseless hand or compartment signs", detail: "Emergency reduction and exploration", tone: "warn" },
+          { label: "Gartland I", detail: "Above-elbow slab at 90 degrees, 3 weeks", tone: "good" },
+          { label: "Gartland IIB or III", detail: "CRPP with 2-3 lateral K-wires, next list", tone: "decision" },
+          { label: "Pins out at 3-4 weeks", detail: "Watch for cubitus varus", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Non-union - type decides treatment",
+        root: "Non-union: no healing progress for 3 months",
+        arms: [
+          { label: "Hypertrophic", tone: "decision", steps: ["Abundant callus, elephant foot", "Biology good, stability poor", "Rigid compression plating or exchange nail"] },
+          { label: "Atrophic", tone: "warn", steps: ["No callus, tapered ends", "Biology poor", "Excise, stabilise, iliac crest bone graft"] },
+          { label: "Infected", tone: "warn", steps: ["Sinus, raised CRP", "Debridement, culture-guided antibiotics", "Ilizarov, bone transport or Masquelet"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Clavicle vs humeral shaft vs supracondylar fracture",
+        columns: ["Feature", "Clavicle", "Humeral shaft", "Supracondylar"],
+        rows: [
+          ["Typical patient", "Young man, fall on shoulder", "Young man or elderly woman", "Child 5-7 years"],
+          ["Classification", "Allman, Neer", "AO/OTA 12", "Gartland"],
+          ["Nerve at risk", "Brachial plexus (rare)", "Radial nerve", "AIN, radial, ulnar"],
+          ["First-line treatment", "Broad arm sling", "U-slab then functional brace", "Slab (I) or CRPP (II-III)"],
+          ["Key complication", "Malunion, non-union", "Radial palsy, non-union", "Volkmann, cubitus varus"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Clavicle fracture**: 80% in the middle third, usually from a fall on the shoulder.",
+            "**Humeral shaft fracture**: radial nerve palsy in about 12%.",
+            "**Supracondylar fracture**: commonest child elbow fracture, peak 5-7 years.",
+            "95-98% of supracondylar fractures are **extension type** from a fall on the outstretched hand.",
+            "**Non-union**: 9 months from injury with no progress for 3 months.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Allman**: I middle third, II lateral, III medial clavicle.",
+            "**Neer type II** lateral clavicle is unstable and needs fixation.",
+            "**Gartland**: I undisplaced, II posterior cortex intact, III completely displaced.",
+            "**Non-union**: hypertrophic, oligotrophic, atrophic and infected.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Clavicle: step, tenderness; check **skin tenting**, pulses and breath sounds.",
+            "Humerus: test **wrist extension** and first dorsal web space before any manipulation.",
+            "Supracondylar: swelling, puckered skin, **three-point relationship preserved**.",
+            "Test the **OK sign** for anterior interosseous nerve injury.",
+            "**Pink pulseless** hand is perfused; **white pulseless** hand is ischaemic.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Clavicle: AP plus **cephalic tilt** view; shortening over 2 cm matters.",
+            "Humerus: full-length views including shoulder and elbow.",
+            "Elbow: **posterior fat pad** sign means a fracture.",
+            "**Anterior humeral line** should cross the middle third of the capitellum.",
+            "Non-union: CT, **CRP and ESR** for infection, vitamin D and HbA1c.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Clavicle: **broad arm sling** 2-6 weeks; figure-of-eight adds nothing.",
+            "Humerus: **U-slab** 1-2 weeks, then **Sarmiento functional brace**.",
+            "Radial palsy: **cock-up splint** and observe; most recover in 3-4 months.",
+            "Gartland I: above-elbow slab at 90 degrees for **3 weeks**.",
+            "Gartland IIB and III: **closed reduction and lateral K-wire pinning**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Clavicle ORIF: open, tenting, neurovascular injury, **shortening over 2 cm**.",
+            "Humerus surgery: open, floating elbow, polytrauma, pathological, failed brace.",
+            "Explore radial nerve if **no recovery by 4-6 months**.",
+            "**Hypertrophic non-union**: rigid compression fixation.",
+            "**Atrophic non-union**: excise, stabilise and add iliac crest graft.",
+            "Infected non-union: debride, antibiotics, **Ilizarov**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**White pulseless hand**: emergency exploration.",
+            "Pain on passive finger stretch: **compartment syndrome**.",
+            "**Cubitus varus** is the commonest late supracondylar complication.",
+            "Medial pins risk **iatrogenic ulnar nerve** injury.",
+            "Forced passive elbow stretching causes **myositis ossificans**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Birth fracture clavicle** heals in 2 weeks; mimics Erb palsy.",
+            "Suspect **non-accidental injury** with spiral humeral fracture in a non-walking infant.",
+            "**Smoking** roughly doubles non-union risk.",
+            "Low-energy humeral fracture in the elderly: check **bone health**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**BOAST 2020**: lateral pins, no hyperflexion casts, explore white pulseless hand.",
+            "**FISH 2020**: bracing acceptable; about 30% later need surgery.",
+            "**NICE NG38**: sling for clavicle fractures.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in upper limb fractures",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Paracetamol", "1 g oral 6-hourly; 15 mg/kg child", "1-2 weeks", "Liver toxicity in overdose"],
+            ["Ibuprofen", "400 mg oral three times daily; 10 mg/kg child", "Up to 1 week", "GI bleed; avoid long use in non-union"],
+            ["Intranasal fentanyl", "1.5 microgram/kg in children", "Single emergency dose", "Respiratory depression"],
+            ["Cefazolin", "2 g IV within 1 hour (open fracture)", "Up to 72 hours", "Allergy"],
+            ["Cholecalciferol", "60,000 IU oral weekly for 8 weeks", "Then monthly", "Hypercalcaemia if excess"],
+          ],
+        },
+        {
+          heading: "Classifications",
+          columns: ["Fracture", "System", "Key types"],
+          rows: [
+            ["Clavicle", "Allman", "I middle 80%, II lateral 15%, III medial 5%"],
+            ["Lateral clavicle", "Neer", "Type II unstable"],
+            ["Supracondylar", "Gartland", "I, IIA, IIB, III, IV"],
+            ["Non-union", "Weber-Cech", "Hypertrophic, oligotrophic, atrophic"],
+          ],
+        },
+        {
+          heading: "Nerve injuries in upper limb fractures",
+          columns: ["Fracture", "Nerve", "Test", "Outcome"],
+          rows: [
+            ["Humeral shaft (distal third)", "Radial", "Wrist and finger extension", "70-90% recover"],
+            ["Supracondylar posterolateral", "Anterior interosseous (median)", "OK sign", "Recovers in 6-12 weeks"],
+            ["Supracondylar posteromedial", "Radial", "Thumb extension", "Usually recovers"],
+            ["Medial K-wire", "Ulnar (iatrogenic)", "Finger abduction", "Remove pin, usually recovers"],
+          ],
+        },
+      ],
+      remember: [
+        "**Clavicle: sling beats figure-of-eight.**",
+        "**Holstein-Lewis = distal-third spiral humerus + radial palsy.**",
+        "**Gartland II = posterior cortex intact.**",
+        "**AIN commonest, ulnar iatrogenic** in supracondylar fracture.",
+        "**Pink pulseless: watch; white pulseless: explore.**",
+        "**Gunstock deformity** = cubitus varus, commonest late complication.",
+        "**Hypertrophic needs stability; atrophic needs biology.**",
+      ],
+    },
+  },
 };
 
 export default revision;
