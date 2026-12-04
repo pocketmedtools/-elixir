@@ -14,9 +14,11 @@ import { BackBar, Chip } from "./ui";
 export default function LibraryScreen({
   onBack,
   onOpenSubject,
+  onOpenTool,
 }: {
   onBack: () => void;
   onOpenSubject: (id: string) => void;
+  onOpenTool?: () => void;
 }) {
   useSyncExternalStore(subscribe, getVersion);
   useSyncExternalStore(subscribeContent, contentVersion);
@@ -63,6 +65,21 @@ export default function LibraryScreen({
                 </button>
               );
             })}
+            {group.heading === "Medicine and allied" && onOpenTool && (
+              <button
+                type="button"
+                onClick={onOpenTool}
+                className="rounded-xl border-2 border-emerald-700 bg-white p-4 text-left shadow-sm transition hover:shadow"
+              >
+                <span className="flex items-baseline justify-between gap-2">
+                  <span className="text-[17px] font-bold text-slate-900">eGFR calculator</span>
+                  <Chip tone="teal">Tool</Chip>
+                </span>
+                <span className="mt-1.5 block text-[13.5px] leading-[1.55] text-slate-600">
+                  CKD-EPI 2021 (KDIGO 2024 standard), cystatin C, Cockcroft-Gault, children, KDIGO stage and risk.
+                </span>
+              </button>
+            )}
           </div>
         </section>
       ))}

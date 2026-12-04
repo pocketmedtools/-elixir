@@ -26,6 +26,7 @@ import MyDocuments from "./MyDocuments";
 import DocReader from "./DocReader";
 import SearchScreen from "./SearchScreen";
 import ProgressScreen from "./ProgressScreen";
+import EgfrTool from "./EgfrTool";
 
 export type StudyView =
   | { name: "home" }
@@ -44,7 +45,8 @@ export type StudyView =
   | { name: "doc"; id: string; q?: string }
   | { name: "search"; query?: string }
   | { name: "charts"; q?: string; chartId?: string }
-  | { name: "progress" };
+  | { name: "progress" }
+  | { name: "egfr" };
 
 // A thousand past questions and their text are worth their own chunk: the app
 // opens without them and fetches them the first time the bank is opened.
@@ -64,7 +66,7 @@ function subjectsForTopic(topicId: string): string[] | "all" {
 const NAV_KEY = "FMPREP_NAV_V1";
 const RESTORABLE = new Set([
   "home", "library", "subject", "topic", "theory", "pyq", "cases", "case", "presentation",
-  "pattern", "quizSetup", "docs", "doc", "search", "charts", "progress",
+  "pattern", "quizSetup", "docs", "doc", "search", "charts", "progress", "egfr",
 ]);
 
 function loadNav(): { stack: StudyView[]; scrollY: number } {
@@ -197,7 +199,16 @@ export default function StudyModule() {
   const screen = (() => {
   switch (view.name) {
     case "library":
-      return <LibraryScreen onBack={back} onOpenSubject={(id) => go({ name: "subject", id })} />;
+      return (
+        <LibraryScreen
+          onBack={back}
+          onOpenSubject={(id) => go({ name: "subject", id })}
+          onOpenTool={() => go({ name: "egfr" })}
+        />
+      );
+
+    case "egfr":
+      return <EgfrTool onBack={back} />;
 
     case "subject":
       return (
