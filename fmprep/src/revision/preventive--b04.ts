@@ -218,6 +218,212 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "preventive-cold-chain": {
+    checked: "2026-10",
+    updated: [
+      "U-WIN national rollout 2024, linked with eVIN stock and temperature data.",
+      "National single-dose HPV vaccination from 28 February 2026: another freeze-sensitive vaccine in the ILR.",
+      "WHO PQS catalogue 2022 onwards: solar direct-drive and remote temperature monitoring favoured.",
+      "Open vial policy (MoHFW 2015) as listed in current UIP guidance 2023, including fIPV, PCV and liquid rotavirus.",
+    ],
+    master: {
+      heading: "Master revision table - Cold chain and vaccine logistics",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "**Cold chain** = personnel, equipment and procedures keeping vaccine at **+2 to +8 degrees C** from manufacturer to beneficiary; -15 to -25 for ice packs and bulk OPV."],
+        ["Levels", "**GMSD** (WIC, WIF), **state/regional** (WIC, WIF), **district** (large ILR, DF), **PHC cold chain point** (ILR + DF), **session site** (vaccine carrier)."],
+        ["Equipment", "**ILR** +2 to +8 with 8 hours power a day; **DF** -15 to -25 freezes ice packs; cold box; carrier with **4 conditioned ice packs**; SDD fridge; loggers."],
+        ["Sensitivity", "Heat: **OPV most**, Td least. Freeze: **HepB, Penta, DPT, Td, PCV, IPV, HPV**. Light: **BCG, MR, JE**."],
+        ["ILR arrangement", "In baskets, never floor; **freeze-sensitive on top**, OPV/MR/BCG/JE at bottom; diluents cooled 24 hours; **no drugs or food**."],
+        ["Monitoring", "Temperature log **twice daily, 7 days a week**; eVIN loggers with SMS alerts; excursion = above +8 or below +2."],
+        ["VVM", "Square in circle; **stages 1-2 use** (2 first), **3-4 discard**; VVM2/7/14/30; shows heat only."],
+        ["Shake test", "Adsorbed vaccines only; **frozen control same batch**; shake 10-15 seconds; **slower than control = use**, same or faster = discard."],
+        ["Open vial policy", "**28 days** for OPV, DPT, Td, HepB, Penta, PCV, fIPV, liquid rota if conditions met; **BCG, MR, JE discard at 4 hours** or session end."],
+        ["Reverse cold chain", "Specimens and unused vials back at +2 to +8; **AFP stool x2, 24 hours apart, within 14 days, lab within 72 hours**."],
+        ["Logistics", "Requirement = target x doses x **WMF** + 25% buffer; WMF = 100/(100 - wastage %); **EEFO**; bundling; max-min stock."],
+        ["Systems", "**eVIN** (2015, UNDP), **U-WIN** (2024), NCCMIS, NCCVMRC at NIHFW, **EVM** target 80% or more."],
+        ["Failure response", "Keep ILR shut, shift to alternate point, check VVM, **shake-test suspect frozen stock**, report; never use doubtful vaccine."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Vaccine journey from manufacturer to child",
+        steps: [
+          { label: "Manufacturer to GMSD", detail: "Walk-in coolers +2 to +8; walk-in freezers -15 to -25" },
+          { label: "State and regional vaccine store", detail: "WIC, WIF; refrigerated vans" },
+          { label: "District vaccine store", detail: "Large ILR, DF; monthly supply" },
+          { label: "PHC cold chain point", detail: "ILR stores vaccines; DF freezes ice packs; log twice daily", tone: "decision" },
+          { label: "Session site", detail: "Carrier with 4 conditioned ice packs, foam pad, shade" },
+          { label: "Leftover vials back the same day", detail: "AVD; OVP vials reused up to 28 days", tone: "good" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Is this vial safe to use?",
+        steps: [
+          { label: "Expiry date passed?", detail: "Yes: discard", tone: "decision" },
+          { label: "VVM stage 3 or 4?", detail: "Yes: discard; stage 2 use first", tone: "decision" },
+          { label: "Freeze-sensitive and possibly frozen?", detail: "Shake test against frozen control of same batch", tone: "decision" },
+          { label: "Reconstituted BCG, MR or JE over 4 hours?", detail: "Yes: discard", tone: "warn" },
+          { label: "Opened vial: OVP conditions met?", detail: "Under 28 days, labelled, septum dry, kept cold", tone: "decision" },
+          { label: "Use the vial", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "VVM against shake test",
+        columns: ["Feature", "Vaccine vial monitor", "Shake test"],
+        rows: [
+          ["Detects", "Cumulative heat exposure", "Freezing"],
+          ["Applies to", "All vials with a VVM", "Aluminium-adsorbed vaccines only"],
+          ["How read", "Square compared with circle", "Sedimentation compared with frozen control"],
+          ["Use if", "Stage 1 or 2", "Suspect settles slower than control"],
+          ["Discard if", "Stage 3 or 4", "Settles same or faster, with flakes"],
+          ["Cannot detect", "Freezing, expiry, contamination", "Heat damage"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Cold chain** keeps vaccines at the right temperature from manufacturer to beneficiary.",
+            "Its three elements are **personnel, equipment and procedures**.",
+            "All UIP vaccines are stored at **+2 to +8 degrees C** at the point of use.",
+            "**-15 to -25 degrees C** freezers make ice packs and hold bulk OPV at state level.",
+            "**Reverse cold chain** carries specimens and unused vials back at the same temperature.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**OPV** is the most heat-sensitive vaccine; **Td** is the least.",
+            "**Freeze-sensitive**: HepB, pentavalent, DPT, Td, PCV, IPV and HPV.",
+            "**BCG, MR and JE** are light-sensitive and come in amber vials.",
+            "Freezing is caused by **rock-hard ice packs** and vials against the ILR walls.",
+            "Damage is **cumulative, irreversible and invisible**.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**GMSD and state stores** use walk-in coolers and walk-in freezers.",
+            "**District stores** use large ILRs and deep freezers.",
+            "**PHC cold chain point**: ILR stores vaccines, deep freezer freezes ice packs.",
+            "**Session site**: vaccine carrier with 4 conditioned ice packs for one day.",
+            "**Solar direct-drive** fridges serve areas with under 8 hours of power.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**VVM** stages 1-2 use, stage 2 first; stages 3-4 discard.",
+            "The VVM shows **heat only**, not freezing, expiry or contamination.",
+            "**Shake test**: compare suspect with a frozen control from the same batch.",
+            "Suspect **settling slower** than control is usable; same or faster means discard.",
+            "Shake test is **not valid for IPV** or live vaccines.",
+            "Log temperature **twice daily, 7 days a week**; eVIN loggers send alerts.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "ILR: vaccines in baskets, **freeze-sensitive on top**, OPV, MR, BCG, JE at bottom.",
+            "Cool **diluents for 24 hours**; use only the manufacturer's matched diluent.",
+            "Carrier: **4 conditioned ice packs**, foam pad, lid closed, kept in shade.",
+            "**Open vial policy**: liquid multi-dose vials usable up to **28 days** if conditions met.",
+            "**BCG, MR, JE**: discard 4 hours after reconstitution or at session end.",
+            "Use stock by **VVM stage 2 first, then early expiry first out**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Power cut: **keep the ILR closed**; shift stock if outage exceeds holdover.",
+            "Above +8 degrees C: **check every VVM** and use exposed usable vials first.",
+            "Below +2 degrees C: **quarantine and shake-test** freeze-sensitive vaccines.",
+            "Never use doubtful vaccine; report the excursion to the district.",
+            "Set aside any vial linked to a **serious AEFI** for investigation.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Campaigns** need extra cold boxes, freezing capacity and temporary storage points.",
+            "**Controlled temperature chain** lets some vaccines reach 40 degrees C briefly before use.",
+            "**Ultra-cold chain** (minus 70 degrees C) was needed only for mRNA COVID vaccines.",
+            "Private clinics need a **dedicated vaccine fridge**, not a domestic refrigerator.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**AFP stool**: two samples 24 hours apart within 14 days of onset.",
+            "Each sample about **8 g**, kept cold, at the lab within **72 hours**.",
+            "**Specimens never go** in the vaccine ILR.",
+            "Requirement = target x doses x **wastage multiplication factor** + 25% buffer.",
+            "**EVM assessment** targets 80% or more on each criterion.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**eVIN** (2015, UNDP) gives real-time stock and temperature at every cold chain point.",
+            "**U-WIN** rolled out nationally in 2024, linking doses given to stock.",
+            "**HPV vaccine** (February 2026) adds a freeze-sensitive vaccine to the ILR.",
+            "WHO PQS favours **solar direct-drive** and remote temperature monitoring.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "UIP vaccines and cold chain rules",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["BCG", "0.05 mL ID (0.1 mL after 1 month)", "4 hours after reconstitution", "Heat- and light-sensitive"],
+            ["OPV", "2 drops oral", "OVP 28 days", "Most heat-sensitive (VVM2)"],
+            ["Hepatitis B / Pentavalent", "0.5 mL IM thigh", "OVP 28 days", "Freeze-sensitive; shake test"],
+            ["fIPV", "0.1 mL ID right arm", "OVP 28 days", "Freeze-sensitive; shake test not valid"],
+            ["PCV", "0.5 mL IM thigh", "OVP 28 days", "Freeze-sensitive; shake test"],
+            ["MR / JE", "0.5 mL SC", "4 hours after reconstitution", "Toxic shock if kept longer"],
+            ["Td / DPT", "0.5 mL IM", "OVP 28 days", "Freeze-sensitive; Td least heat-sensitive"],
+            ["HPV", "0.5 mL IM deltoid, single dose", "Single-dose vial", "Freeze-sensitive; upper basket"],
+          ],
+        },
+        {
+          heading: "Cold chain levels and equipment",
+          columns: ["Level", "Equipment", "Temperature"],
+          rows: [
+            ["GMSD / state store", "Walk-in cooler and freezer", "+2 to +8 / -15 to -25 degrees C"],
+            ["District store", "Large ILR, deep freezer", "+2 to +8 / -15 to -25 degrees C"],
+            ["PHC cold chain point", "ILR and deep freezer", "+2 to +8 / -15 to -25 degrees C"],
+            ["Session site", "Vaccine carrier, 4 conditioned ice packs", "+2 to +8 degrees C"],
+          ],
+        },
+        {
+          heading: "Cold chain failures - how to tell them apart",
+          columns: ["Problem", "Detected by", "Action"],
+          rows: [
+            ["Heat exposure", "VVM stage 3-4", "Discard"],
+            ["Freezing", "Shake test, freeze indicator", "Discard if test fails"],
+            ["Light damage", "Not detectable", "Amber vials, shade"],
+            ["Contamination after reconstitution", "Not visible", "4-hour discard rule"],
+          ],
+        },
+      ],
+      remember: [
+        "**VVM shows heat, shake test shows freezing.**",
+        "VVM **stage 3: square equals circle** - discard point.",
+        "**OPV** most heat-sensitive; **Td** least; **HepB and Penta** most freeze-sensitive.",
+        "PHC deep freezer **only freezes ice packs**.",
+        "**28 days** open vial policy; **4 hours** for BCG, MR, JE.",
+        "AFP stool: **2 samples, 24 hours apart, 14 days, 72 hours**.",
+        "Ice packs in carriers must be **conditioned** - water sloshes.",
+      ],
+    },
+  },
 };
 
 export default revision;
