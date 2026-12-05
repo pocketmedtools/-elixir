@@ -614,6 +614,213 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "preventive-balanced-diet-nutrients": {
+    checked: "2026-10",
+    updated: [
+      "ICMR-NIN Dietary Guidelines for Indians 2024: 17 guidelines, My Plate for the Day, cereals capped at 45% of energy, added sugar under 5%.",
+      "ICMR-NIN Nutrient Requirements 2020: EAR and RDA; reference man 65 kg, woman 55 kg; protein 0.83 g/kg.",
+      "WHO carbohydrate guideline 2023: at least 25 g fibre and 400 g vegetables and fruit daily for adults.",
+      "WHO total fat guideline 2023: fat 30% or less, saturated under 10%, trans under 1%.",
+      "WHO non-sugar sweetener guideline 2023: not recommended for weight control.",
+      "EAT-Lancet Commission 2.0 (2025): plant-forward planetary health diet reaffirmed.",
+    ],
+    master: {
+      heading: "Master revision table - Balanced diet, macronutrients and fibre",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "**Variety of foods** in quantities and proportions meeting all nutrient needs, with a **small margin for leanness** (Park)."],
+        ["Burden", "**56.4%** of India's disease burden from unhealthy diets (ICMR-NIN 2024); triple burden - stunting 35.5%, anaemia, obesity."],
+        ["Energy and reference", "CHO and protein 4, fat 9, alcohol 7 kcal/g; **reference man 65 kg, woman 55 kg** (ICMR 2020); sedentary man 2,110 kcal."],
+        ["Carbohydrate classification", "**Sugars (DP 1-2)**, **oligosaccharides (3-9)**, **polysaccharides (10+)**: starch and NSP; available vs unavailable."],
+        ["Carbohydrate quality", "**GI** low 55 or less, high 70+; **GL** low 10 or less, high 20+; resistant starch RS1-RS5; free sugars under 5-10%."],
+        ["Dietary fibre definition", "Codex 2009: **CHO polymers of 10+ units not digested in the small intestine**; lignin included."],
+        ["Fibre types", "**Soluble** (pectin, gums, beta-glucan, psyllium) - glucose and LDL; **insoluble** (cellulose, hemicellulose, lignin) - bulk, transit."],
+        ["Fibre mechanism", "Gel, bile-acid binding, **SCFA (butyrate)**, bulk; 25-29 g/day linked to **15-30% lower** mortality, CHD, T2DM, CRC."],
+        ["Fibre sources and target", "**Isabgol, wheat bran, flaxseed, whole pulses, millets**, whole wheat, oats, guava; **25 g/day (WHO)**, about 40 g/2,000 kcal (ICMR)."],
+        ["Protein", "**0.83 g/kg** (54 g man, 46 g woman); pregnancy +9.5 / +22 g; cereal-pulse **3:1** mutual supplementation; no protein powders."],
+        ["Fat", "Total **30% or less**, SFA under 10%, trans under 1%; visible oil 20-30 g; rotate oils; FSSAI trans fat **2%** limit."],
+        ["My Plate (2,000 kcal)", "Vegetables 400 g, fruit 100 g, cereals 250 g, pulses/flesh 85 g, nuts 35 g, milk 300 mL, oil 27 g; salt under 5 g."],
+        ["Special groups", "Pregnancy +350 kcal; lactation +600/+520; elderly protein 1-1.2 g/kg; CKD 0.8 g/kg; B12 for vegetarians."],
+        ["Programmes", "Eat Right India, fortification (rice, salt, oil), PM POSHAN, POSHAN 2.0, NP-NCD counselling, millets."],
+      ],
+    },
+    flows: [
+      {
+        kind: "branch",
+        heading: "Classification of carbohydrates by degree of polymerisation",
+        root: "Dietary carbohydrates",
+        arms: [
+          { label: "Sugars (DP 1-2)", steps: ["Monosaccharides: glucose, fructose, galactose", "Disaccharides: sucrose, lactose, maltose", "Polyols: sorbitol, xylitol"] },
+          { label: "Oligosaccharides (DP 3-9)", steps: ["Maltodextrins", "Raffinose, stachyose, FOS, GOS"] },
+          { label: "Polysaccharides (DP 10+)", steps: ["Starch: amylose, amylopectin, resistant starch", "Non-starch polysaccharides: cellulose, pectin, gums"] },
+          { label: "Dietary fibre", tone: "good", steps: ["NSP + resistant starch + resistant oligosaccharides + lignin"] },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Diet counselling in the OPD",
+        steps: [
+          { label: "Take diet history", detail: "24-hour recall or FFQ; cereal type, dal, vegetables, oil, sugar, packaged food" },
+          { label: "Measure BMI and waist", detail: "Asian cut-offs: overweight 23, obese 25; waist 90 cm men, 80 cm women", tone: "decision" },
+          { label: "Compare with My Plate", detail: "Vegetables 400 g, fruit 100 g, cereals 250 g, pulses 85 g, oil 27 g" },
+          { label: "Agree small changes", detail: "Whole grain or millet roti, extra vegetable serving, less oil and sugar" },
+          { label: "Add fibre gradually", detail: "Target 25 g or more; 2-3 litres fluid; isabgol if needed" },
+          { label: "Review in 3 months", detail: "Weight, waist; yearly lipids and HbA1c if at risk", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Soluble versus insoluble fibre",
+        columns: ["Feature", "Soluble", "Insoluble"],
+        rows: [
+          ["Components", "Pectin, gums, beta-glucan, psyllium", "Cellulose, hemicellulose, lignin"],
+          ["Sources", "Oats, pulses, isabgol, apple, guava", "Wheat bran, whole grains, millets"],
+          ["Action", "Gel; slows emptying", "Bulk; faster transit"],
+          ["Fermentation", "High - butyrate", "Low"],
+          ["Main benefit", "Lower glucose and LDL", "Relieves constipation"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Balanced diet**: varied foods meeting all nutrient needs plus a small margin for leanness.",
+            "It varies with **age, sex, activity and physiological state**; not a fixed menu.",
+            "**56.4%** of India's disease burden is linked to unhealthy diets (ICMR-NIN 2024).",
+            "India has a **triple burden**: undernutrition, micronutrient deficiency, obesity.",
+            "Energy: carbohydrate and protein **4 kcal/g**, fat 9, alcohol 7.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Sugars** (DP 1-2): monosaccharides, disaccharides, polyols.",
+            "**Oligosaccharides** (DP 3-9): maltodextrins, raffinose, stachyose, FOS.",
+            "**Polysaccharides** (DP 10+): starch and non-starch polysaccharides.",
+            "Nutritional split: **available** (digested) and **unavailable** (fibre) carbohydrate.",
+            "**Free sugars**: added sugars plus honey, syrups and fruit juice.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**GI** low 55 or less, high 70 or more; **GL** high 20 or more.",
+            "Soluble fibre gels, slows glucose absorption and **binds bile acids**, lowering LDL.",
+            "Colonic fermentation makes **butyrate**, the main fuel of colonocytes.",
+            "Insoluble fibre adds bulk and **shortens transit time**.",
+            "Fructose excess drives **fatty liver** and high triglycerides.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Diet history: **24-hour recall**, food frequency questionnaire, diet diary, weighment.",
+            "BMI Asian cut-offs: overweight **23**, obese **25** kg/m2.",
+            "Waist risk: **90 cm** men, **80 cm** women.",
+            "Yearly lipids and HbA1c in at-risk adults.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "My Plate: vegetables **400 g**, fruit 100 g, cereals 250 g, pulses 85 g.",
+            "Nuts 35 g, milk 300 mL, oil **27 g** per 2,000 kcal.",
+            "Cereals **not more than 45%** of energy; prefer whole grains and millets.",
+            "Salt **under 5 g**; added sugar **under 5%** of energy.",
+            "Fat 30% or less; saturated under 10%; trans under 1%.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Fibre target **25 g/day** (WHO 2023); about 40 g per 2,000 kcal (ICMR).",
+            "Best sources: **isabgol, wheat bran, flaxseed**, whole pulses, millets, guava.",
+            "Increase fibre slowly with **2-3 litres of fluid**.",
+            "Protein **0.83 g/kg**; mix cereal and pulse 3:1.",
+            "Avoid **protein powders**; rotate cooking oils; never reuse frying oil.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Pregnancy: **+350 kcal** and extra protein in 2nd and 3rd trimesters.",
+            "Lactation: **+600 kcal** for 0-6 months, +520 for 6-12 months.",
+            "Elderly: protein **1-1.2 g/kg**, B12, vitamin D, fibre and water.",
+            "CKD not on dialysis: protein about **0.8 g/kg**.",
+            "Vegetarians and vegans: watch **vitamin B12**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Too much fibre too fast: **bloating**, phytate mineral binding, obstruction.",
+            "Separate fibre supplements from **levothyroxine** and other drugs by 2 hours.",
+            "New bowel change or bleeding over 45: investigate, do not just add fibre.",
+            "SAM in a child: refer to **NRC**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ICMR-NIN Dietary Guidelines 2024**: 17 guidelines and My Plate for the Day.",
+            "**ICMR-NIN RDA 2020**: reference 65 kg man, 55 kg woman.",
+            "**WHO 2023**: fibre 25 g, fat 30% or less, no sweeteners for weight control.",
+            "CBSE **sugar boards** in schools (2025) and Eat Right India campaigns.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Supplements used with diet counselling",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Ispaghula husk", "3.5-7 g orally in 200-250 mL water once or twice daily", "As needed; build up over 1-2 weeks", "Bloating; never take dry; separate other drugs"],
+            ["Iron-folic acid", "60 mg iron + 500 mcg folic acid orally weekly", "Through reproductive age (WIFS)", "GI upset, constipation"],
+            ["Calcium + vitamin D3", "500 mg calcium + 250-500 IU D3 orally once or twice daily", "Pregnancy, lactation, elderly", "Constipation; avoid with iron dose"],
+            ["Vitamin D3", "60,000 IU orally weekly", "8 weeks, then maintenance", "Hypercalcaemia in excess"],
+            ["Vitamin B12", "500-1,000 mcg orally daily or 1,000 mcg IM", "Until replete; monthly IM maintenance", "Rare allergy"],
+            ["Folic acid", "400 mcg orally daily; 4-5 mg if high risk", "Preconception to 12 weeks", "Masks B12 deficiency"],
+          ],
+        },
+        {
+          heading: "Carbohydrate classification",
+          columns: ["Class", "Examples", "Fate"],
+          rows: [
+            ["Monosaccharides", "Glucose, fructose, galactose", "Absorbed directly"],
+            ["Disaccharides", "Sucrose, lactose, maltose", "Brush-border digestion"],
+            ["Oligosaccharides", "Raffinose, stachyose, FOS", "Colonic fermentation"],
+            ["Starch", "Amylose, amylopectin", "Mostly digested"],
+            ["Resistant starch", "Cooled rice, green banana", "Fermented in colon"],
+            ["Non-starch polysaccharides", "Cellulose, pectin, gums", "Dietary fibre"],
+          ],
+        },
+        {
+          heading: "Fibre-rich foods",
+          columns: ["Food", "Approximate fibre per 100 g", "Fibre type"],
+          rows: [
+            ["Isabgol husk", "About 80 g", "Soluble"],
+            ["Wheat bran", "About 40 g", "Insoluble"],
+            ["Flaxseed", "About 27 g", "Mixed"],
+            ["Whole Bengal gram, rajma", "About 15-25 g", "Mixed"],
+            ["Ragi, bajra, jowar", "About 10-12 g", "Mostly insoluble"],
+            ["Guava", "About 8-9 g", "Soluble (pectin)"],
+            ["Polished rice", "About 3 g", "Low fibre"],
+          ],
+        },
+      ],
+      remember: [
+        "DP rule: **1-2 sugars, 3-9 oligosaccharides, 10+ polysaccharides**.",
+        "**Soluble for the blood, insoluble for the bowel**.",
+        "Fibre **25 g** (WHO 2023); ICMR about 40 g per 2,000 kcal.",
+        "ICMR 2024 limits: cereals **45%**, added sugar **5%**, salt **5 g**, fat **30%**.",
+        "Reference Indian 2020: **65 kg man, 55 kg woman**; protein 0.83 g/kg.",
+        "Cereal lacks **lysine**, pulse lacks **methionine** - mix 3:1.",
+        "Butyrate feeds colonocytes; fibre fights colorectal cancer.",
+      ],
+    },
+  },
 };
 
 export default revision;
