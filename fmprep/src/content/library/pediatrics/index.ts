@@ -2,8 +2,9 @@ import type { Topic } from "../../../lib/types";
 import b01 from "./b01";
 import b02 from "./b02";
 import b03 from "./b03";
+import b04 from "./b04";
 
 /** pediatrics master library: textbook-depth topics, written in batches. */
-const topics: Topic[] = [...b01, ...b02, ...b03];
+const topics: Topic[] = [...b01, ...b02, ...b03, ...b04];
 
 export default topics;

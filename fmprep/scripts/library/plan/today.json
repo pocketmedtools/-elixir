@@ -1,178 +1,171 @@
 [
  {
-  "subject": "surgery-office",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-surgery-office-b02.md",
-  "topics": [
-   {
-    "id": "surgery-office-non-healing-ulcer",
-    "title": "Approach to a Non-Healing Ulcer and Wound Healing",
-    "pyq": 3
-   },
-   {
-    "id": "surgery-office-intestinal-obstruction",
-    "title": "Intestinal Obstruction and Paralytic Ileus",
-    "pyq": 2
-   },
-   {
-    "id": "surgery-office-phimosis-paraphimosis",
-    "title": "Phimosis, Paraphimosis and Circumcision",
-    "pyq": 2
-   }
-  ]
- },
- {
   "subject": "musculoskeletal",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-musculoskeletal-b02.md",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-musculoskeletal-b03.md",
   "topics": [
    {
-    "id": "musculoskeletal-heel-foot-pain",
-    "title": "Heel and Foot Pain: Plantar Fasciitis and Beyond",
-    "pyq": 3
-   },
-   {
-    "id": "musculoskeletal-immobilisation-pop-splints",
-    "title": "Plaster of Paris, Splints and Immobilisation",
-    "pyq": 3
-   },
-   {
-    "id": "musculoskeletal-compartment-syndrome-volkmann",
-    "title": "Compartment Syndrome and Volkmann's Ischaemic Contracture",
+    "id": "musculoskeletal-knee-ligament-meniscal-injury",
+    "title": "Knee Ligament and Meniscal Injuries",
     "pyq": 2
    },
    {
-    "id": "musculoskeletal-upper-limb-fractures",
-    "title": "Common Upper Limb Fractures: Clavicle, Humerus and Non-Union",
+    "id": "musculoskeletal-lateral-epicondylitis-elbow-pain",
+    "title": "Elbow Pain: Lateral and Medial Epicondylitis",
     "pyq": 2
    }
   ]
  },
  {
-  "subject": "neurology",
+  "subject": "geriatrics-ethics",
   "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-neurology-b01.md",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-geriatrics-ethics-b01.md",
   "topics": [
    {
-    "id": "neurology-carpal-tunnel-entrapment",
-    "title": "Carpal Tunnel Syndrome and Entrapment Neuropathies",
-    "pyq": 3
-   },
-   {
-    "id": "neurology-chronic-subdural-haematoma",
-    "title": "Chronic Subdural Haematoma",
+    "id": "geriatrics-ethics-care-of-bedridden",
+    "title": "Care of the Bedridden Patient at Home",
     "pyq": 2
-   }
-  ]
- },
- {
-  "subject": "eye-ent",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-eye-ent-b02.md",
-  "topics": [
-   {
-    "id": "eye-ent-sudden-vision-loss",
-    "title": "Sudden and Painless Loss of Vision",
-    "pyq": 3
    },
    {
-    "id": "eye-ent-impacted-ear-wax",
-    "title": "Impacted Ear Wax and Ear Syringing",
+    "id": "geriatrics-ethics-research-ethics-trials",
+    "title": "Research Ethics and Clinical Trials in Practice",
     "pyq": 2
    }
   ]
  },
  {
   "subject": "fm-principles",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-fm-principles-b01.md",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-fm-principles-b02.md",
   "topics": [
    {
-    "id": "fm-principles-patient-centred-method-ice",
-    "title": "Patient-Centred Clinical Method and Ideas, Concerns, Expectations",
-    "pyq": 3
+    "id": "fm-principles-rational-prescribing-interactions",
+    "title": "Rational Prescribing, Drug Interactions and Self-Medication",
+    "pyq": 2
    }
   ]
  },
  {
   "subject": "preventive",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-preventive-b02.md",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-preventive-b03.md",
   "topics": [
    {
-    "id": "preventive-home-based-newborn-care-bfhi",
-    "title": "Home-Based Newborn Care and Baby Friendly Hospital Initiative",
-    "pyq": 3
+    "id": "preventive-health-indicators",
+    "title": "Health Indicators: Mortality and Morbidity Measures",
+    "pyq": 2
+   },
+   {
+    "id": "preventive-urban-health-nuhm",
+    "title": "Urban Health and the National Urban Health Mission",
+    "pyq": 2
+   },
+   {
+    "id": "preventive-genetic-counselling",
+    "title": "Genetic Counselling and Genetic Disorders",
+    "pyq": 2
+   },
+   {
+    "id": "preventive-balanced-diet-nutrients",
+    "title": "Balanced Diet, Macronutrients and Dietary Fibre",
+    "pyq": 2
    }
   ]
  },
  {
-  "subject": "symptom-approach",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-symptom-approach-b01.md",
+  "subject": "preventive",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-preventive-b04.md",
   "topics": [
    {
-    "id": "symptom-approach-lymphadenopathy",
-    "title": "Lymphadenopathy: Approach to Cervical and Generalised Nodes",
-    "pyq": 3
+    "id": "preventive-anaemia-mukt-bharat",
+    "title": "Anaemia Mukt Bharat and Community Anaemia Control",
+    "pyq": 2
    },
    {
-    "id": "symptom-approach-vitamin-b12-folate-deficiency",
-    "title": "Vitamin B12 and Folate Deficiency",
+    "id": "preventive-cold-chain",
+    "title": "Cold Chain and Vaccine Logistics",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "gynaecology",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-gynaecology-b02.md",
+  "topics": [
+   {
+    "id": "gynaecology-adnexal-mass-ovarian-torsion",
+    "title": "Adnexal Masses, Ovarian Cysts and Torsion",
+    "pyq": 2
+   },
+   {
+    "id": "gynaecology-postpartum-contraception",
+    "title": "Postpartum and Post-Abortion Contraception",
     "pyq": 2
    }
   ]
  },
  {
   "subject": "obstetrics",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-obstetrics-b02.md",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-obstetrics-b03.md",
   "topics": [
    {
-    "id": "obstetrics-ectopic-pregnancy",
-    "title": "Ectopic Pregnancy",
-    "pyq": 2
-   }
-  ]
- },
- {
-  "subject": "renal-urology",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-renal-urology-b02.md",
-  "topics": [
-   {
-    "id": "renal-urology-erectile-dysfunction",
-    "title": "Erectile Dysfunction",
-    "pyq": 2
-   }
-  ]
- },
- {
-  "subject": "psychiatry",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-psychiatry-b02.md",
-  "topics": [
-   {
-    "id": "psychiatry-bipolar-mania",
-    "title": "Bipolar Disorder and Mania",
+    "id": "obstetrics-mtp-act-abortion",
+    "title": "Medical Termination of Pregnancy and the MTP Act",
     "pyq": 2
    }
   ]
  },
  {
   "subject": "pediatrics",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-pediatrics-b03.md",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-pediatrics-b04.md",
   "topics": [
    {
-    "id": "pediatrics-breath-holding-spells",
-    "title": "Breath-Holding Spells",
+    "id": "pediatrics-childhood-tuberculosis",
+    "title": "Tuberculosis in Children",
     "pyq": 2
+   }
+  ]
+ },
+ {
+  "subject": "neurology",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-neurology-b02.md",
+  "topics": [
+   {
+    "id": "neurology-neurocysticercosis",
+    "title": "Neurocysticercosis and Ring-Enhancing Lesions",
+    "pyq": 1
    },
    {
-    "id": "pediatrics-paediatric-surgical-conditions",
-    "title": "Common Paediatric Surgical Conditions: Hernia, Hydrocele, Undescended Testis, Umbilical Hernia",
-    "pyq": 2
+    "id": "neurology-guillain-barre-syndrome",
+    "title": "Guillain-Barre Syndrome and Acute Flaccid Paralysis",
+    "pyq": 1
+   },
+   {
+    "id": "neurology-stroke-rehabilitation",
+    "title": "Stroke Rehabilitation and Post-Stroke Care",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "symptom-approach",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-symptom-approach-b02.md",
+  "topics": [
+   {
+    "id": "symptom-approach-bleeding-disorders",
+    "title": "Approach to a Bleeding Patient: Haemophilia, VWD and Platelet Disorders",
+    "pyq": 1
+   },
+   {
+    "id": "symptom-approach-chronic-fatigue-syndrome",
+    "title": "Chronic Fatigue Syndrome",
+    "pyq": 1
    }
   ]
  }
