@@ -227,6 +227,217 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "musculoskeletal-lateral-epicondylitis-elbow-pain": {
+    checked: "2026-10",
+    updated: [
+      "JOSPT Clinical Practice Guideline on Lateral Elbow Pain (2022): education, resistive exercise, manual therapy and orthoses as core care.",
+      "ICON 2019 tendinopathy consensus terminology: 'lateral elbow tendinopathy' preferred over 'epicondylitis'.",
+      "Corticosteroid injection repositioned as short-term relief only, after counselling on worse 1-year outcome (NICE CKS, Coombes JAMA 2013).",
+      "PRP not recommended routinely: no consistent benefit over placebo in high-quality trials.",
+    ],
+    master: {
+      heading: "Master revision table - Lateral and medial epicondylitis",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "**Lateral epicondylitis (tennis elbow)** - degenerative tendinopathy of the **ECRB origin**; **medial (golfer's elbow)** - flexor-pronator origin (pronator teres, FCR)."],
+        ["Epidemiology", "**1-3% of adults**, peak **40-55 y**, dominant arm; medial **0.4%**; **under 10% play tennis**; India - homemakers, masons, carpenters, tailors, computer users."],
+        ["Risk factors", "Repetitive **gripping, wrist extension, supination/pronation**, loads over 20 kg, vibration, smoking, obesity, diabetes, **fluoroquinolones**, faulty backhand."],
+        ["Pathology", "**Angiofibroblastic hyperplasia** (Nirschl), neovessels with nerve fibres, **no inflammatory cells** - tendinosis; Nirschl stages 1-4; Cook continuum reactive-disrepair-degenerative."],
+        ["Causes of elbow pain", "Lateral, medial, posterior (**olecranon bursitis**), anterior (**distal biceps rupture**), articular (OA, RA, gout, septic); children - **pulled elbow, supracondylar fracture**, OCD capitellum."],
+        ["History", "Lateral pain down the forearm on **gripping, wringing clothes, lifting palm down**, weak grip; medial pain on flexion-pronation with **ring and little finger tingling**."],
+        ["Examination", "Tenderness **1-2 cm distal to epicondyle**, **full range**; **Cozen** (resisted extension), **Mill** (passive flexion), **Maudsley** (middle finger); medial - resisted flexion-pronation; ulnar Tinel."],
+        ["Differentials", "**Radial tunnel** (3-5 cm distal, no weakness), **PIN palsy** (weak finger extension), **C6-7 radiculopathy**, cubital tunnel, PLRI, elbow OA."],
+        ["Investigations", "**Clinical diagnosis**; X-ray if trauma, restricted motion, refractory; USG (hypoechoic, neovascular), MRI if refractory; NCS for nerve entrapment."],
+        ["First-line treatment", "**Education, activity modification (lift palm up)**, topical diclofenac 3-4 times daily, short NSAID course; **progressive loading physiotherapy 6-12 weeks**; counterforce brace."],
+        ["Injection", "**Methylprednisolone 40 mg** or triamcinolone 10-20 mg with lignocaine, deep; **best at 6 weeks, worse at 1 year**; recurrence **54% vs 12%** (Coombes 2013); max 2-3."],
+        ["Refractory", "PRP, ESWT, GTN patch, botulinum toxin - limited evidence; **ECRB release after 6-12 months** - no better than sham in one RCT (2018)."],
+        ["Special groups", "Diabetes - glucose rise after steroid; darker skin - **hypopigmentation**; pregnancy - no NSAIDs after 20 weeks; children - OCD capitellum, pulled elbow (hyperpronation)."],
+        ["Prognosis and follow-up", "**80-90% recover in 1 year**; review at **4-6 weeks** with pain-free grip; refer after 6-12 months of failed care; urgent for septic bursitis, biceps rupture, nerve deficit."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Elbow pain in the OPD: diagnostic approach",
+        steps: [
+          { label: "Red flags? Fever, hot joint, trauma, night pain, deficit", detail: "Aspirate, X-ray, urgent referral", tone: "warn" },
+          { label: "Locate the pain: lateral, medial, posterior, anterior", tone: "decision" },
+          { label: "Lateral: point tenderness, full range, Cozen positive", detail: "Tennis elbow - clinical diagnosis", tone: "good" },
+          { label: "Tender 3-5 cm distal, no weakness", detail: "Radial tunnel syndrome" },
+          { label: "Medial: resisted flexion-pronation painful", detail: "Golfer's elbow; examine ulnar nerve" },
+          { label: "Posterior fluctuant swelling", detail: "Olecranon bursitis; aspirate if hot" },
+          { label: "Effusion or lost extension", detail: "Arthritis - X-ray, ESR/CRP, aspiration", tone: "decision" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment ladder for lateral epicondylitis",
+        steps: [
+          { label: "Education and activity modification", detail: "Lift palm up, larger handles, ergonomic changes", tone: "good" },
+          { label: "Topical diclofenac, short oral NSAID course", detail: "Diclofenac gel 3-4 times daily; ibuprofen 400 mg TDS 7-14 days" },
+          { label: "Progressive loading physiotherapy", detail: "Isometric then eccentric (Tyler twist) for 6-12 weeks; brace" },
+          { label: "Steroid injection for short-term relief only", detail: "Methylprednisolone 40 mg + lignocaine; max 2-3", tone: "warn" },
+          { label: "Refractory: PRP, ESWT, botulinum toxin", detail: "Limited evidence" },
+          { label: "Surgery after 6-12 months of failed care", detail: "ECRB release and debridement", tone: "decision" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Tennis elbow versus golfer's elbow",
+        columns: ["Feature", "Lateral epicondylitis", "Medial epicondylitis"],
+        rows: [
+          ["Tendon", "ECRB (common extensor origin)", "Pronator teres, FCR (flexor-pronator origin)"],
+          ["Frequency", "1-3% of adults", "About 0.4%, 4-7 times rarer"],
+          ["Provoking movement", "Gripping, wrist extension, supination", "Wrist flexion, pronation, throwing"],
+          ["Key tests", "Cozen, Mill, Maudsley", "Resisted flexion-pronation"],
+          ["Nerve to check", "Radial / PIN (radial tunnel)", "Ulnar nerve (23-60% coexist)"],
+          ["Injection caution", "Inject deep, avoid fat atrophy", "Anterior to epicondyle, elbow extended"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Tennis elbow** is degenerative tendinopathy of the **ECRB origin** at the lateral epicondyle.",
+            "**Golfer's elbow** is the same process at the **flexor-pronator origin** medially.",
+            "Tennis elbow affects **1-3% of adults**, peak 40-55 years; medial is about 0.4%.",
+            "**Under 10%** of patients play tennis; homemakers and manual workers dominate.",
+            "**80-90% recover within a year**, whatever the treatment.",
+          ],
+        },
+        {
+          title: "Causes and pathophysiology",
+          points: [
+            "Repetitive **gripping, wrist extension and forearm rotation** overload the tendon.",
+            "Histology: **angiofibroblastic hyperplasia**, neovessels, **no inflammatory cells**.",
+            "New vessels carry nerve fibres, which explain the pain.",
+            "Steroid suppresses pain briefly but **inhibits collagen repair**, so relapse follows.",
+            "**Fluoroquinolones**, smoking, obesity and diabetes increase risk.",
+          ],
+        },
+        {
+          title: "Clinical features and examination",
+          points: [
+            "Lateral pain on **gripping, wringing clothes, lifting palm down**; weak grip.",
+            "Tenderness **1-2 cm distal** to the lateral epicondyle with **full elbow range**.",
+            "**Cozen**: resisted wrist extension; **Mill**: passive wrist flexion; **Maudsley**: resisted middle finger.",
+            "Medial: pain on **resisted wrist flexion and pronation**.",
+            "Medial with ring and little finger tingling means **ulnar neuritis**.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Radial tunnel syndrome**: tender 3-5 cm distal over supinator, no weakness.",
+            "**PIN palsy**: weak finger and thumb extension, no sensory loss.",
+            "**C6-7 radiculopathy**: neck pain, dermatomal signs; examine the neck.",
+            "**Olecranon bursitis**: posterior swelling; aspirate if hot.",
+            "Children: **pulled elbow**, supracondylar fracture, OCD capitellum.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Diagnosis is **clinical**; no tests in a typical case.",
+            "**X-ray** for trauma, lost movement, effusion or refractory pain.",
+            "**Ultrasound** shows a thick hypoechoic tendon with Doppler neovascularity.",
+            "**MRI** for refractory cases; **NCS** for suspected nerve entrapment.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Educate**: self-limiting overload; load management is the treatment.",
+            "**Lift palm up**, use larger handles, two hands and ergonomic changes.",
+            "**Diclofenac gel** 3-4 times daily; short course of ibuprofen or naproxen.",
+            "**Progressive loading physiotherapy** (isometric then eccentric) for 6-12 weeks.",
+            "**Counterforce brace** two finger-breadths below the epicondyle for activity.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Steroid injection** gives relief at 6 weeks but worse results at 1 year.",
+            "Recurrence after injection **54% versus 12%** with placebo (Coombes 2013).",
+            "Use **methylprednisolone 40 mg** with lignocaine, deep; maximum 2-3 injections.",
+            "**PRP and ESWT** have inconsistent evidence; not routine.",
+            "**Surgery** only after 6-12 months of failed care; sham trial showed no benefit.",
+          ],
+        },
+        {
+          title: "Special groups and complications",
+          points: [
+            "Diabetics: steroid raises **blood glucose for 2-5 days**.",
+            "Darker skin: superficial steroid causes **hypopigmentation and fat atrophy**.",
+            "Pregnancy: **no oral NSAIDs after 20 weeks**; paracetamol and brace.",
+            "Repeated injections can cause **posterolateral rotatory instability**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review at **4-6 weeks** using pain-free grip strength.",
+            "Refer to physiotherapy if self-directed exercise fails over 6 weeks.",
+            "Refer to orthopaedics after **6-12 months** of failed conservative care.",
+            "**Urgent**: septic bursitis, distal biceps rupture, progressive nerve deficit.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**JOSPT 2022** guideline: education, loading exercise, manual therapy and orthoses are core care.",
+            "**'Lateral elbow tendinopathy'** is the preferred term (ICON 2019 consensus).",
+            "Steroid injection is **no longer routine first line**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for epicondylitis",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Diclofenac gel", "1% gel 3-4 times daily topically", "2-4 weeks", "Skin irritation; safest option"],
+            ["Ibuprofen / naproxen", "400 mg TDS / 250-500 mg BD orally after food", "7-14 days", "GI bleed, AKI; avoid in eGFR under 30"],
+            ["Paracetamol", "1 g orally 6-8 hourly, max 4 g/day", "1-2 weeks", "Liver toxicity in overdose"],
+            ["Methylprednisolone acetate", "40 mg with 1 mL 1% lignocaine, local injection", "Single; max 2-3 total", "Recurrence, atrophy, hypopigmentation, glucose rise"],
+            ["Glyceryl trinitrate patch", "1.25 mg/24 h over tender point", "Up to 12 weeks", "Headache; avoid with PDE-5 inhibitors"],
+          ],
+        },
+        {
+          heading: "Elbow pain by site",
+          columns: ["Site", "Common causes", "Key clue"],
+          rows: [
+            ["Lateral", "Tennis elbow, radial tunnel, OCD capitellum, C6-7 radiculopathy", "Cozen positive, full range"],
+            ["Medial", "Golfer's elbow, cubital tunnel, UCL injury", "Ulnar paraesthesia, valgus pain"],
+            ["Posterior", "Olecranon bursitis, triceps tendinopathy", "Fluctuant swelling"],
+            ["Anterior", "Distal biceps rupture, pronator syndrome", "Weak supination, hook test"],
+            ["Articular", "OA, RA, gout, septic arthritis", "Effusion, lost extension"],
+          ],
+        },
+        {
+          heading: "Tennis elbow versus radial tunnel syndrome",
+          columns: ["Feature", "Tennis elbow", "Radial tunnel syndrome"],
+          rows: [
+            ["Tender site", "1-2 cm distal to epicondyle", "3-5 cm distal over supinator"],
+            ["Provoking test", "Cozen, Mill", "Resisted supination, middle finger"],
+            ["Weakness", "Pain-limited grip only", "None"],
+            ["Nerve conduction", "Normal", "Usually normal"],
+          ],
+        },
+      ],
+      remember: [
+        "Tennis elbow = ECRB tendinosis, not inflammation.",
+        "Cozen resists, Mill stretches, Maudsley tests the middle finger.",
+        "Steroid: best at 6 weeks, worst at 1 year.",
+        "Load, don't rest - eccentric wrist extensor exercise.",
+        "Lift with the palm up.",
+        "Golfer's elbow plus ring-finger tingling = ulnar neuritis.",
+        "Tender 3-5 cm distal with no weakness = radial tunnel.",
+      ],
+    },
+  },
 };
 
 export default revision;
