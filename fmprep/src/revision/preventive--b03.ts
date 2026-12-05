@@ -204,6 +204,213 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "preventive-urban-health-nuhm": {
+    checked: "2026-10",
+    updated: [
+      "Ayushman Arogya Mandir renaming (MoHFW 2023): all UPHCs and urban wellness centres now UPHC-AAM.",
+      "15th Finance Commission health grants 2021-26: Urban Health and Wellness Centres for 15,000-20,000 population.",
+      "PM-ABHIM 2021-26: 11,024 urban health and wellness centres supported.",
+      "PM-JAY extension to all aged 70 and above (October 2024).",
+      "TB Mukt Bharat 100-day campaign (December 2024) targeting slums and vulnerable groups.",
+      "IPHS 2022 standards for UPHC-AAM staffing and services.",
+    ],
+    master: {
+      heading: "Master revision table - Urban health and NUHM",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Urbanisation", "Urban **31.2% (Census 2011)**, about 39% by 2036; census town = **5,000 people, 75% non-farm male workers, 400 per sq km**."],
+        ["Slum", "Notified, recognised, identified (**300 people or 60-70 households**); **65.5 million** slum dwellers in 2011."],
+        ["Core idea", "**Urban penalty / intra-urban inequity** - city averages hide the poor; inverse care law."],
+        ["Vulnerable groups", "Homeless, rag pickers, street children, rickshaw pullers, construction workers, sex workers, migrants; vulnerability **residential, occupational, social**."],
+        ["Communicable problems", "**TB**, diarrhoea, typhoid, hepatitis A/E, **dengue**, urban malaria (**An. stephensi**), leptospirosis, ARI, HIV."],
+        ["NCD and other problems", "Hypertension, diabetes, obesity, COPD; mental illness and substance use; road and work injuries; heat; air pollution; violence."],
+        ["MCH and nutrition", "Home births, low immunisation, stunting 30.1% urban (NFHS-5), anaemia over 50%; **double burden**."],
+        ["NUHM basics", "Cabinet **1 May 2013**; towns **over 50,000**, state capitals, district HQs; **60:40** (90:10 NE/hill)."],
+        ["Community level", "Urban ASHA **1 per 1,000-2,500**; **MAS 50-100 households, Rs 5,000**; ANM **1 per 10,000**; monthly **UHND**."],
+        ["Facilities", "UHWC 15,000-20,000; **UPHC-AAM 1 per 50,000, noon to 8 pm**; **U-CHC 30-50 beds per 2.5 lakh** (75-100 per 5 lakh metros)."],
+        ["Services", "RMNCH+A, NTEP, vector control, **NCD screening 30+**, 12-service CPHC, free drugs and diagnostics, PM-JAY."],
+        ["Convergence", "SBM-Urban, AMRUT, PMAY-U, DAY-NULM, Smart Cities, ICDS; PPPs; City PIP."],
+        ["Challenges", "Unlisted slums, migrants without documents, staffing, weak ULBs, private dominance, fragmented data."],
+        ["Family physician", "Know catchment map, evening clinics, outreach, opportunistic screening, ABHA continuity, early outbreak alerts."],
+      ],
+    },
+    flows: [
+      {
+        kind: "ladder",
+        heading: "NUHM structure from community to referral",
+        steps: [
+          { label: "Mahila Arogya Samiti", detail: "10-12 women per 50-100 households; Rs 5,000 yearly grant" },
+          { label: "Urban ASHA and ANM outreach", detail: "ASHA 1 per 1,000-2,500; ANM 1 per 10,000; monthly UHND" },
+          { label: "Urban Health and Wellness Centre", detail: "15,000-20,000 population; MO, staff nurse, MPW" },
+          { label: "UPHC - Ayushman Arogya Mandir", detail: "1 per 50,000; noon to 8 pm; free drugs and tests", tone: "decision" },
+          { label: "Urban CHC", detail: "30-50 beds per 2.5 lakh; 75-100 beds per 5 lakh in metros" },
+          { label: "District hospital or medical college", detail: "Tertiary care, PM-JAY empanelled", tone: "good" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Planning urban health for a city",
+        steps: [
+          { label: "Map listed and unlisted slums", detail: "Include pavements, construction sites, railway settlements" },
+          { label: "Vulnerability assessment", detail: "Residential, occupational, social scores; GIS maps", tone: "decision" },
+          { label: "Place facilities by need", detail: "UPHC near the most vulnerable pockets; UHWC gaps" },
+          { label: "Build community processes", detail: "Select urban ASHAs, form MAS, schedule UHND" },
+          { label: "Converge and partner", detail: "SBM-U, AMRUT, PMAY-U, NGOs, private providers" },
+          { label: "Monitor disaggregated indicators", detail: "Slum IMR, immunisation, TB, NCD coverage, OOPE", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "NRHM versus NUHM",
+        columns: ["Feature", "NRHM", "NUHM"],
+        rows: [
+          ["Launched", "12 April 2005", "1 May 2013"],
+          ["Coverage", "Villages and towns under 50,000", "Cities over 50,000, capitals, district HQs"],
+          ["Community worker", "ASHA per 1,000", "Urban ASHA per 1,000-2,500"],
+          ["Community group", "VHSNC", "Mahila Arogya Samiti"],
+          ["Outreach day", "VHSND", "UHND"],
+          ["Facilities", "SHC-AAM, PHC, CHC", "UHWC, UPHC-AAM, U-CHC"],
+          ["Implementer", "State health department", "ULBs in 7 metros; health department elsewhere"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "India was **31.2% urban** in Census 2011, projected about 39% by 2036.",
+            "**Census town**: 5,000 people, 75% non-farm male workers, density 400 per sq km.",
+            "**Identified slum**: at least 300 people or 60-70 households, congested and unsanitary.",
+            "About **65.5 million** people lived in slums in 2011.",
+            "**Urban penalty**: city averages hide poor health of slum dwellers.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Overcrowding, kutcha housing, unsafe water and **poor sanitation**.",
+            "**Informal hazardous work** with no sick leave delays treatment.",
+            "Migrants lack **identity documents**, losing scheme benefits.",
+            "Air pollution, heat island, traffic and **lifestyle transition**.",
+            "Inverse care law: good care is least available where need is greatest.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Slums: **notified, recognised, identified**; plus unlisted settlements.",
+            "Vulnerable groups: homeless, rag pickers, street children, rickshaw pullers, construction workers, sex workers, migrants.",
+            "Vulnerability types: **residential, occupational, social**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Communicable: **TB**, diarrhoea, typhoid, hepatitis A/E, dengue, urban malaria, leptospirosis.",
+            "NCDs: **hypertension, diabetes**, obesity, COPD rising in slums.",
+            "Mental illness, alcohol and solvent abuse, violence.",
+            "Road and occupational injuries, **heat stroke**.",
+            "MCH gaps: home births, zero-dose children, stunting, anaemia.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**NUHM** approved 1 May 2013 as sub-mission of NHM.",
+            "Covers towns **over 50,000**, state capitals and district headquarters.",
+            "Funding **60:40**; 90:10 for NE and Himalayan states.",
+            "Urban ASHA **1 per 1,000-2,500**; MAS per **50-100 households**.",
+            "ANM 1 per 10,000; monthly **Urban Health and Nutrition Day**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**UPHC-AAM** 1 per 50,000, open noon to 8 pm.",
+            "**U-CHC** 30-50 beds per 2.5 lakh; 75-100 beds per 5 lakh in metros.",
+            "UHWC for 15,000-20,000 population under 15th Finance Commission.",
+            "Services: RMNCH+A, TB, vector control, **NCD screening at 30+**, free drugs.",
+            "Convergence: SBM-Urban, AMRUT, PMAY-Urban, DAY-NULM, ICDS.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Fever clusters with low platelets suggest **dengue outbreak**.",
+            "Fever with jaundice and oliguria after floods suggests **leptospirosis**.",
+            "Watery diarrhoea or jaundice clusters suggest pipeline contamination.",
+            "Heat stroke: temperature over 40 degrees C with confusion.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer upward: UHWC, UPHC, U-CHC, then district hospital.",
+            "Use **eSanjeevani** teleconsultation and two-way referral slips.",
+            "Use **ABHA** and Ni-kshay so records follow migrants.",
+            "Alert city surveillance unit early about clusters.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "All UPHCs renamed **Ayushman Arogya Mandirs** in 2023.",
+            "**PM-ABHIM** supports 11,024 urban wellness centres.",
+            "PM-JAY covers everyone aged **70 and above** since October 2024.",
+            "TB Mukt Bharat 100-day campaign targeted slum dwellers.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Common UPHC treatments",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Amlodipine", "5 mg orally daily, then 10 mg", "Long term; add telmisartan next", "Ankle oedema"],
+            ["Metformin", "500 mg orally once or twice daily", "Long term; up to 2 g/day", "GI upset; avoid eGFR under 30"],
+            ["TB FDC HRZE", "3-4 tablets daily by weight band", "2 months HRZE, 4 months HRE", "Hepatitis, rash, eye toxicity"],
+            ["Doxycycline", "200 mg weekly prophylaxis; 100 mg twice daily treatment", "Exposure period; 7 days", "Avoid in pregnancy, under 8 years"],
+            ["ORS + zinc", "ORS after each stool; zinc 20 mg daily", "Zinc 14 days", "Vomiting"],
+            ["Paracetamol", "15 mg/kg orally up to 4 times daily", "Until afebrile", "No NSAIDs in dengue"],
+          ],
+        },
+        {
+          heading: "NUHM norms",
+          columns: ["Unit", "Population norm", "Note"],
+          rows: [
+            ["Urban ASHA", "1,000-2,500 (200-500 households)", "Community link"],
+            ["Mahila Arogya Samiti", "50-100 households", "10-12 women; Rs 5,000 grant"],
+            ["ANM", "About 10,000", "Outreach and UHND"],
+            ["UHWC", "15,000-20,000", "15th FC funded"],
+            ["UPHC-AAM", "About 50,000", "Noon to 8 pm"],
+            ["U-CHC", "2.5 lakh (5 lakh metros)", "30-50 beds (75-100 metros)"],
+          ],
+        },
+        {
+          heading: "Rural versus urban-poor health",
+          columns: ["Feature", "Rural", "Urban poor"],
+          rows: [
+            ["Mission", "NRHM", "NUHM"],
+            ["Outreach day", "VHSND", "UHND"],
+            ["Community group", "VHSNC", "MAS"],
+            ["Disease pattern", "Infections, undernutrition", "Triple burden"],
+            ["Malaria vector", "An. culicifacies", "An. stephensi"],
+            ["Barrier", "Distance", "Timing, documents, cost"],
+          ],
+        },
+      ],
+      remember: [
+        "NUHM **1 May 2013**; towns over **50,000**.",
+        "UPHC **50,000**; U-CHC **2.5 lakh** (5 lakh metros).",
+        "MAS: **50-100 households**, 10-12 women, Rs 5,000.",
+        "Three vulnerabilities: **R-O-S** - residential, occupational, social.",
+        "Urban malaria is **An. stephensi** in overhead tanks.",
+        "**UHND** in cities, VHSND in villages.",
+        "Open with the **urban penalty**: averages hide the poor.",
+      ],
+    },
+  },
 };
 
 export default revision;

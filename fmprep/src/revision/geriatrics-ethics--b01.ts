@@ -220,6 +220,225 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "geriatrics-ethics-research-ethics-trials": {
+    checked: "2026-10",
+    updated: [
+      "Declaration of Helsinki October 2024: 'participants' not 'subjects', vulnerability, community engagement, sustainability, data research.",
+      "ICH E6(R3) GCP January 2025: risk-proportionate, quality-by-design approach; decentralised and digital trials.",
+      "SPIRIT 2025 and CONSORT 2025: updated protocol and trial-reporting checklists with data sharing.",
+      "ICMR AI ethics guidelines 2023 and DPDP Act 2023: privacy and accountability in data and AI research.",
+      "NMC RMP (Professional Conduct) Regulations 2023: research must follow national ethical guidelines; declare conflicts.",
+      "WHO Guidance for best practices for clinical trials 2024: include older adults and pregnant women.",
+    ],
+    master: {
+      heading: "Master revision table - Research ethics and clinical trials",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Systematic study for **generalisable knowledge**; trial = prospective assignment to an intervention; participant welfare over science."],
+        ["History", "Nuremberg 1947, Helsinki 1964 (revised **2024**), Belmont 1979 after Tuskegee, CIOMS 2016; India HPV project 2009-10."],
+        ["Principles", "**Autonomy, beneficence, non-maleficence, justice**; Belmont: respect for persons, beneficence, justice; equipoise; scientific validity."],
+        ["ICMR 2017", "12 general principles from essentiality and voluntariness to environmental protection; risk categories decide review type."],
+        ["Phases", "0 microdose; I 20-80 healthy; II 100-300 patients; III 1000-3000+ RCT; IV post-marketing (PSUR 6-monthly for 2 years)."],
+        ["Ethics committee", "**At least 7**, 50% non-affiliated, outside chair, woman, lay, legal, social scientist; **quorum 5**; registered CDSCO or DHR."],
+        ["Review", "Exempt, expedited, full; EC grants exemption; annual continuing review; can suspend; records 5 years."],
+        ["Consent", "Disclosure, comprehension, voluntariness; local language; withdraw any time; witness for illiterate; LAR; child assent."],
+        ["AV consent", "Vulnerable participants in **NCE/NME trials**; audio only for HIV and leprosy drug trials."],
+        ["Regulation", "NDCT Rules 2019; CDSCO permission via SUGAM in 90 working days (30 for India-developed drugs)."],
+        ["CTRI", "**ICMR-NIMS**, 2007; mandatory 2009; prospective only since April 2018; WHO ICTRP primary register."],
+        ["SAE and compensation", "Report in **24 hours**, detailed in 14 days, EC opinion 30 days; free treatment; formula compensation for death or disability."],
+        ["Vaccine trials", "Healthy children, lower risk threshold, placebo rules, challenge trials, DSMB, AEFI, community engagement, post-trial access."],
+        ["Latest updates", "Helsinki 2024; ICH E6(R3) 2025; SPIRIT/CONSORT 2025; ICMR AI 2023; DPDP Act 2023."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "From idea to first participant: the Indian pathway",
+        steps: [
+          { label: "Write protocol and consent documents", detail: "SPIRIT 2025; local-language information sheet" },
+          { label: "Is it research or audit/QI?", detail: "Even exemption must be granted by the EC", tone: "decision" },
+          { label: "Ethics committee review", detail: "Exempt, expedited or full; EC registered with CDSCO or DHR" },
+          { label: "New drug, vaccine or device trial?", detail: "Needs CDSCO permission via SUGAM", tone: "decision" },
+          { label: "Register prospectively in CTRI", detail: "Before the first participant is enrolled", tone: "warn" },
+          { label: "Take informed consent", detail: "Witness for illiterate; AV recording for vulnerable in NCE trials" },
+          { label: "Enrol, monitor, report SAEs", detail: "24 hours, 14 days, EC opinion 30 days", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Who consents in research",
+        root: "Participant",
+        arms: [
+          { label: "Competent adult", tone: "good", steps: ["Written informed consent", "Right to withdraw any time"] },
+          { label: "Illiterate adult", steps: ["Thumb impression", "Impartial literate witness signs", "AV recording if vulnerable in NCE trial"] },
+          { label: "Adult lacking capacity", tone: "decision", steps: ["Legally acceptable representative consents", "Assent sought, refusal respected"] },
+          { label: "Child", tone: "decision", steps: ["Parental consent", "Verbal assent 7-12 years", "Written assent 12-18 years"] },
+          { label: "Emergency or minimal-risk records", tone: "warn", steps: ["Waiver or deferred consent", "Only with EC approval"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Vaccine trial versus therapeutic drug trial",
+        columns: ["Feature", "Vaccine trial", "Therapeutic drug trial"],
+        rows: [
+          ["Participants", "Healthy people, often children", "Patients with the disease"],
+          ["Acceptable risk", "Very low; benefit is preventive and uncertain", "Higher, balanced by direct benefit"],
+          ["Size of phase III", "Thousands to tens of thousands", "Hundreds to a few thousand"],
+          ["Control", "Placebo only if no proven vaccine available", "Placebo only if no proven treatment"],
+          ["Special issues", "Challenge trials, cluster consent, AEFI, post-trial access", "Equipoise, therapeutic misconception"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Research** is a systematic study aiming at generalisable knowledge.",
+            "A **clinical trial** prospectively assigns participants to an intervention to study health outcomes.",
+            "The participant's welfare always comes **before the interests of science** (Helsinki 2024).",
+            "India: **ICMR 2017 guidelines** for all research; **NDCT Rules 2019** for drug and vaccine trials.",
+            "The **2013 Supreme Court case** on trial deaths led to stricter consent and compensation rules.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Ethics codes grew from abuses: **Nazi experiments** gave the Nuremberg Code 1947.",
+            "**Tuskegee syphilis study** (1932-72) gave the Belmont Report 1979.",
+            "Declaration of Helsinki 1964 is the physicians' code; latest revision **October 2024**.",
+            "**CIOMS 2016** adapts research ethics to low- and middle-income countries.",
+            "India's **HPV demonstration project 2009-10** used wardens' consent for tribal girls.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Four principles**: autonomy, beneficence, non-maleficence and justice.",
+            "**Belmont three**: respect for persons, beneficence and justice.",
+            "ICMR has **12 general principles**, from essentiality to environmental protection.",
+            "Risk: less than minimal, minimal, minor increase, more than minimal; this sets the **review type**.",
+            "Phases: **I** 20-80 healthy, **II** 100-300 patients, **III** 1000-3000+, **IV** post-marketing.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Here this means the **ethics committee** at work.",
+            "EC: **at least 7 members**, 50% non-affiliated, chair from outside the institution.",
+            "Must include a woman, lay person, legal expert, social scientist, clinician and scientist.",
+            "**Quorum 5**; a member with conflict of interest leaves the decision.",
+            "Review: exempt, expedited or full; **only the EC grants exemption**.",
+            "EC does annual review, reviews SAEs and can **suspend or stop** a study.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Here this means the **informed consent** process.",
+            "Three parts: **disclosure, comprehension and voluntariness**.",
+            "Explain purpose, risks, benefits, alternatives, compensation and the **right to withdraw**.",
+            "Illiterate: thumb impression with an **impartial witness**.",
+            "**AV recording** for vulnerable people in new-entity trials; audio only for HIV and leprosy.",
+            "Children: parental consent plus **assent**, verbal at 7-12 and written at 12-18 years.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Research** seeks generalisable knowledge; **practice** aims to help the individual patient.",
+            "**Audit** compares practice with a standard; it usually needs no EC unless published.",
+            "**Quality improvement** goes to the EC if it randomises, adds risk or will be published.",
+            "Off-label use for one patient is practice; systematic evaluation in many is research.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Steps: protocol, **EC approval**, CDSCO permission for new drugs, **CTRI registration**, consent.",
+            "CDSCO decides within **90 working days**, or 30 for drugs developed in India.",
+            "**CTRI** is run by ICMR-NIMS; mandatory since 2009, prospective only since April 2018.",
+            "Follow **GCP** (ICH E6(R3) 2025); large trials need a **DSMB**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Here this means **serious adverse events** during a trial.",
+            "Report an SAE to regulator, sponsor and EC within **24 hours**.",
+            "Send the detailed report within **14 days**; EC gives its opinion within 30 days.",
+            "Give **free medical care** for trial injury at once, before causality is decided.",
+            "Death or permanent disability gets compensation by a **fixed formula**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Vaccine trials** involve healthy children, so the acceptable risk is lower.",
+            "Use placebo only if **no proven vaccine** is available locally.",
+            "**Human challenge trials** need treatable infection, rescue therapy and strong consent.",
+            "**Older adults** must not be excluded by age alone; use LAR consent in dementia.",
+            "Cluster trials need **community engagement** as well as individual consent.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**Helsinki 2024**: 'participants' replaces 'subjects'; adds community engagement and sustainability.",
+            "**ICH E6(R3) 2025**: risk-proportionate GCP and digital, decentralised trials.",
+            "**SPIRIT and CONSORT 2025** updated protocol and reporting checklists.",
+            "**ICMR AI guidelines 2023** and the **DPDP Act 2023** govern data and AI research.",
+            "**NMC 2023** regulations require doctors to follow national research guidelines.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Phases of clinical trials",
+          columns: ["Phase", "Who", "Aim"],
+          rows: [
+            ["0", "10-15 people, microdose", "Pharmacokinetics"],
+            ["I", "20-80 healthy volunteers", "Safety, dose, PK"],
+            ["II", "100-300 patients", "Efficacy and dose-finding"],
+            ["III", "1000-3000+ patients", "Confirm efficacy and safety"],
+            ["IV", "General use", "Rare and long-term effects"],
+          ],
+        },
+        {
+          heading: "Ethics committee rules",
+          columns: ["Item", "Rule", "Source"],
+          rows: [
+            ["Members", "At least 7", "NDCT 2019"],
+            ["Independence", "50% non-affiliated; outside chair", "NDCT 2019"],
+            ["Quorum", "At least 5", "NDCT 2019"],
+            ["Registration", "CDSCO for trials; DHR for other research", "NDCT 2019"],
+            ["Review types", "Exempt, expedited, full", "ICMR 2017"],
+            ["Records", "At least 5 years after completion", "NDCT 2019"],
+          ],
+        },
+        {
+          heading: "Key timelines",
+          columns: ["Event", "Deadline", "Who"],
+          rows: [
+            ["SAE first report", "24 hours", "Investigator"],
+            ["SAE detailed report", "14 days", "Investigator"],
+            ["EC opinion on SAE", "30 days", "Ethics committee"],
+            ["CDSCO decision", "90 working days (30 if India-developed)", "Licensing authority"],
+            ["CTRI registration", "Before first enrolment", "Investigator or sponsor"],
+          ],
+        },
+      ],
+      remember: [
+        "**Four principles**: autonomy, beneficence, non-maleficence, justice; Belmont has three.",
+        "**CTRI**: ICMR-NIMS, 2007, mandatory 2009, prospective since 2018.",
+        "EC: **7 members, quorum 5**, outside chair, 50% non-affiliated.",
+        "SAE: **24 hours, 14 days, 30 days**.",
+        "AV consent: **vulnerable in NCE trials**; audio only for HIV and leprosy.",
+        "**Only the EC grants exemption** from review.",
+        "Poor science is **unethical science**.",
+      ],
+    },
+  },
 };
 
 export default revision;

@@ -535,4 +535,501 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "symptom-approach-chronic-fatigue-syndrome",
+  title: "Chronic Fatigue Syndrome",
+  oneLiner:
+    "**Chronic fatigue syndrome / myalgic encephalomyelitis (ME/CFS)** is a chronic, multisystem illness of **profound, unexplained fatigue lasting 6 months or more** (CDC Fukuda 1994; IOM 2015) that is **not relieved by rest** and is defined by **post-exertional malaise**, unrefreshing sleep and cognitive or orthostatic symptoms; it is a **diagnosis after exclusion of organic and psychiatric causes**, and is managed with **energy management (pacing), symptom control and support** rather than fixed incremental exercise.",
+  frequency: "less-common",
+  keywords: [
+    "ME/CFS",
+    "myalgic encephalomyelitis",
+    "chronic fatigue syndrome",
+    "systemic exertion intolerance disease",
+    "SEID",
+    "post-exertional malaise",
+    "PEM",
+    "Fukuda criteria",
+    "CDC 1994 criteria",
+    "IOM 2015 criteria",
+    "Canadian Consensus Criteria",
+    "post-viral fatigue syndrome",
+    "pacing energy envelope",
+    "graded exercise therapy",
+    "CBT",
+    "orthostatic intolerance POTS",
+    "long COVID",
+    "NICE NG206",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**ME/CFS** is a serious, chronic, multisystem disease whose hallmark is **post-exertional malaise (PEM)** - a worsening of symptoms after physical, cognitive or emotional exertion that is typically **delayed 12-48 hours** and lasts days to weeks. [IOM 2015; CDC 2024]",
+        "**Chronic fatigue** (fatigue over 6 months) is common - about 10% of primary care attenders - but only a small fraction meets criteria for **ME/CFS**; the two terms must not be used interchangeably. [Harrison 22e]",
+        "Prevalence is estimated at about **0.2-0.4% of adults** by strict criteria (higher, about 1%, in recent US survey data using self-report of diagnosis), with **women affected 2-3 times as often** as men and peaks of onset at **10-19 and 30-39 years**. [IOM 2015; CDC NCHS 2023]",
+        "An estimated **over 90%** of people with ME/CFS have not been diagnosed, and about **25%** are housebound or bedbound at some point. [IOM 2015]",
+        "**India**: there is no national prevalence survey; hospital-based studies report chronic fatigue in a substantial share of OPD attenders, and post-infective fatigue after **dengue, chikungunya, typhoid and COVID-19** is now a frequent primary care problem. [ICMR Long COVID 2022]",
+        "**Long COVID** has renewed interest: a proportion of people with post-COVID condition (estimates vary widely between cohorts) fulfil ME/CFS criteria, making SARS-CoV-2 the largest known trigger of ME/CFS. [WHO Post COVID-19 condition 2023; RECOVER 2025]",
+        "ME/CFS is classified as a **neurological disease** - ICD-10 **G93.3** and ICD-11 **8E49 (postviral fatigue syndrome)** - not as a psychiatric disorder. [WHO ICD-11]",
+      ],
+    },
+    {
+      heading: "Aetiology and risk factors",
+      points: [
+        "**Infection is the commonest reported trigger** (about 60-75% describe an infectious onset): **EBV (glandular fever)**, enteroviruses, HHV-6, Q fever (Coxiella), Ross River virus, Giardia and **SARS-CoV-2**. [IOM 2015; Harrison 22e]",
+        "The prospective **Dubbo cohort** found that about **11%** of people with EBV, Q fever or Ross River virus infection met CFS criteria at 6 months, irrespective of the pathogen - pointing to a **host response** rather than one organism. [Hickie 2006 BMJ]",
+        "**Female sex**, age in adolescence or early middle age, a **severe initial infection**, and a family history of ME/CFS increase risk; twin and family studies show heritability. [Harrison 22e]",
+        "Other reported triggers: surgery, trauma, pregnancy, vaccination (no causal link established) and major life stress. [NICE NG206 2021]",
+        "**Genetics**: the **DecodeME** genome-wide study (2025) identified several risk loci involving **immune and nervous system** genes, supporting a biological basis. [DecodeME 2025]",
+        "**Predisposing - precipitating - perpetuating** model: personality traits (perfectionism, high activity before illness), an acute trigger, and perpetuators such as boom-bust activity cycles, sleep disruption and deconditioning - a framework that guides supportive care, not a statement that the illness is psychological. [Murtagh 8e]",
+      ],
+    },
+    {
+      heading: "Pathogenesis theories",
+      points: [
+        "**Immune dysregulation**: reduced **natural killer cell cytotoxicity**, T-cell exhaustion, altered cytokine profiles in early disease, and autoantibodies against **beta2-adrenergic and muscarinic M3/M4 receptors** in a subset. [Harrison 22e; NIH Walitt 2024]",
+        "**Post-infective persistence**: viral reactivation (EBV, HHV-6), persistent viral antigen or immune activation after the infection is cleared - the leading model for long COVID-related ME/CFS. [Harrison 22e]",
+        "**Impaired energy metabolism**: reduced oxidative phosphorylation, shift to anaerobic glycolysis and early lactate rise; on a **2-day cardiopulmonary exercise test**, peak VO2 and workload at the ventilatory threshold **fall on day 2**, which healthy and deconditioned people do not show - the objective signature of PEM. [Harrison 22e]",
+        "**Autonomic dysfunction**: orthostatic intolerance, **POTS**, low blood volume and **reduced cerebral blood flow on standing** (shown by Doppler) explain light-headedness, brain fog and tachycardia. [IOM 2015]",
+        "**Neuroendocrine**: mild **hypocortisolism** with blunted HPA-axis responsiveness and enhanced negative feedback - real but not severe enough to explain the illness, and not an indication for steroids. [Harrison 22e]",
+        "**Neuroinflammation and central changes**: PET evidence of microglial activation in some studies, altered brain connectivity, and in the **NIH intramural study (2024)** reduced **catecholamine metabolites in CSF** and altered effort-related brain activity in post-infective ME/CFS. [NIH Walitt 2024]",
+        "**Central sensitisation** explains widespread pain, headache and sensory hypersensitivity (light, noise), and the overlap with **fibromyalgia and irritable bowel syndrome**. [Harrison 22e]",
+        "**Psychosocial (cognitive-behavioural) model**: illness beliefs and avoidance behaviour perpetuate disability; it underpinned CBT and GET trials (PACE 2011) but is now judged **insufficient as a cause**, and NICE 2021 rated the trial evidence for cure as of low quality. [NICE NG206 2021]",
+      ],
+    },
+    {
+      heading: "Diagnostic criteria and classification",
+      points: [
+        "**CDC 1994 (Fukuda) criteria**: clinically evaluated, unexplained, persistent or relapsing fatigue for **6 months or more** that is of new or definite onset, not the result of ongoing exertion, **not substantially relieved by rest**, and causes substantial reduction in activity - **plus 4 or more of 8** symptoms present concurrently for 6 months. [CDC Fukuda 1994]",
+        "The **8 Fukuda symptoms**: (1) impaired memory or concentration, (2) sore throat, (3) tender cervical or axillary nodes, (4) muscle pain, (5) multi-joint pain without swelling or redness, (6) **headaches of a new type**, (7) **unrefreshing sleep**, (8) **post-exertional malaise lasting over 24 hours**. [CDC Fukuda 1994]",
+        "**IOM 2015 criteria** (now used by CDC; proposed name systemic exertion intolerance disease, SEID): three required - (1) substantial reduction in activity for **over 6 months** with profound, new, unexplained fatigue not relieved by rest, (2) **post-exertional malaise**, (3) **unrefreshing sleep** - plus at least one of **cognitive impairment** or **orthostatic intolerance**. [IOM 2015; CDC 2024]",
+        "In IOM 2015, symptoms must be present **at least half the time** with at least moderate intensity; Fukuda criteria do not require PEM, which is their main weakness - they capture people with depression and other fatigue states. [IOM 2015]",
+        "**NICE NG206 (2021)**: suspect ME/CFS if debilitating fatigue worsened by activity, PEM, unrefreshing sleep and cognitive difficulties persist for **6 weeks in adults (4 weeks in children)**; **diagnose after 3 months** if symptoms persist and are not explained by another condition. [NICE NG206 2021]",
+        "Other research criteria: **Canadian Consensus Criteria (2003)** and the **International Consensus Criteria for ME (2011)**, both of which make PEM mandatory and are stricter. [Carruthers 2003, 2011]",
+        "**Severity (NICE)**: **mild** - self-caring, reduced activity, may still work with rest days; **moderate** - reduced mobility, mostly stopped work, rests in the afternoon; **severe** - mostly housebound, wheelchair for outside; **very severe** - bedbound, dependent for care, hypersensitive to light and sound. [NICE NG206 2021]",
+      ],
+    },
+    {
+      heading: "Clinical features - history",
+      points: [
+        "Typical story: a previously **active, high-functioning** person has a viral illness and never recovers; fatigue is unlike ordinary tiredness - **profound, not relieved by sleep**, and out of proportion to effort. [Harrison 22e]",
+        "**Post-exertional malaise**: a walk to the market, a family function or a mentally demanding day is followed **1-2 days later** by a crash - flu-like feeling, sore throat, pain, worse brain fog - that lasts days; ask \"what happens the day after you do more than usual?\" [IOM 2015]",
+        "**Unrefreshing sleep** despite long hours, with hypersomnia or insomnia and disturbed circadian rhythm. [NICE NG206 2021]",
+        "**Cognitive difficulty (brain fog)**: slowed processing, word-finding problems, poor short-term memory and difficulty concentrating, worse with fatigue and on standing. [IOM 2015]",
+        "**Orthostatic intolerance**: light-headedness, palpitations, nausea, blurred vision or needing to sit or lie down when standing - worse in heat and after meals. [IOM 2015]",
+        "**Associated symptoms**: myalgia, arthralgia without swelling, new headaches, sore throat, tender nodes, temperature dysregulation, alcohol intolerance, sensitivity to light, sound and smell, IBS-like bowel symptoms. [NICE NG206 2021]",
+        "Assess **function in numbers** - hours upright per day, steps, school or work attendance - and the **boom-and-bust** pattern of over-activity on good days followed by crashes. [NICE NG206 2021]",
+        "Ask about **mood and suicidality**: secondary depression is common in chronic illness; screen with PHQ-9 - but anhedonia and guilt are less prominent than in primary depression, and the patient usually **wants to do more but cannot**. [NICE NG222 2022]",
+      ],
+    },
+    {
+      heading: "Examination findings",
+      points: [
+        "Examination is **usually normal**; its purpose is to **find another explanation** - any objective abnormality points away from ME/CFS. [Harrison 22e]",
+        "Record **weight, BMI, temperature, pulse and BP**; objective fever, weight loss over 5% or **lymph nodes over 1-2 cm** are not features of ME/CFS and need investigation. [Harrison 22e]",
+        "Do an **active stand or NASA lean test**: lying for 5-10 minutes then standing for 10 minutes; a **sustained heart rate rise of 30 bpm or more** (40 or more at age 12-19) without hypotension suggests **POTS**, and a systolic fall of 20 mmHg suggests orthostatic hypotension. [NICE NG206 2021]",
+        "Look for **pallor, goitre, pigmentation** (Addison), synovitis, rash (SLE), muscle weakness or wasting (myopathy), fatigable ptosis (myasthenia) and neurological signs (MS, Parkinson disease). [Harrison 22e]",
+        "**Tender cervical or axillary nodes** that are small and mobile are part of the Fukuda criteria; large, hard or progressive nodes are not and need biopsy. [CDC Fukuda 1994]",
+        "**Tender points** across the body suggest overlapping **fibromyalgia**; screen for joint hypermobility (Beighton score), which is associated with POTS. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis and exclusion of organic causes",
+      points: [
+        "**Endocrine and metabolic**: hypothyroidism, diabetes, **Addison disease**, hypercalcaemia, hypopituitarism, CKD, liver disease and **vitamin B12 or D deficiency**. [NICE NG206 2021]",
+        "**Haematological and malignant**: anaemia, iron deficiency, lymphoma, leukaemia and occult solid tumours - weight loss, night sweats or nodes demand work-up (see the Fatigue and Weight loss topics). [Harrison 22e]",
+        "**Infections, especially in India**: **tuberculosis**, HIV, hepatitis B and C, brucellosis, and **post-dengue or post-chikungunya** fatigue and arthritis, which usually improve over weeks to months. [Harrison 22e]",
+        "**Sleep disorders**: **obstructive sleep apnoea** (snoring, STOP-BANG 3 or more), narcolepsy and restless legs - a sleep study is needed if suspected. [NICE NG206 2021]",
+        "**Psychiatric**: **major depression** (anhedonia, pervasive low mood, fatigue worst in morning, improves with activity), generalised anxiety and somatic symptom disorder - depression and ME/CFS can co-exist. [NICE NG222 2022]",
+        "**Neuromuscular and rheumatological**: myasthenia gravis, multiple sclerosis, myopathy, polymyalgia rheumatica, SLE, Sjogren syndrome, **fibromyalgia** (pain dominant, overlaps in up to half), coeliac disease. [Harrison 22e]",
+        "**Drugs and lifestyle**: beta-blockers, sedatives, antihistamines, statins, alcohol, cannabis, sleep deprivation, overwork and **deconditioning** (improves steadily with graded exercise, no PEM). [BNF 2025]",
+        "**Discriminating feature**: in ME/CFS, activity is followed by a **delayed crash**; in depression and deconditioning, activity **improves** energy and mood. [IOM 2015]",
+      ],
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "There is **no diagnostic test**; investigations exclude other causes and should be done **once, together**, guided by history - repeated testing reinforces uncertainty. [NICE NG206 2021]",
+        "**Standard panel (NICE)**: urinalysis for protein, blood and glucose; **CBC**; urea, creatinine and electrolytes; **LFT**; **TSH**; **ESR or CRP**; calcium and phosphate; **HbA1c**; **serum ferritin**; **creatine kinase**. [NICE NG206 2021]",
+        "**Add as indicated**: vitamin D, **B12 and folate**, coeliac serology (tTG-IgA) with GI symptoms, HIV, HBsAg, anti-HCV, chest X-ray and sputum NAAT for TB, morning cortisol for Addison, and pregnancy test. [NICE NG206 2021]",
+        "**Interpretation**: ferritin under 30 ng/mL indicates iron deficiency, TSH over 10 mIU/L is overt hypothyroidism, ESR or CRP elevation is **not a feature of ME/CFS** and needs explanation. [NICE NG206 2021]",
+        "**Specialist tests** (not routine): 2-day CPET (objective PEM), head-up tilt test for POTS, polysomnography, neuroimaging only for focal signs; NK-cell function, cytokines and viral serology are research tools. [IOM 2015]",
+        "Do **not** order broad, unfocused panels (EBV serology, Lyme, heavy metals, food intolerance tests) without indication - false positives drive harm. [NICE NG206 2021]",
+      ],
+    },
+    {
+      heading: "Management in OPD and primary care",
+      points: [
+        "**Acknowledge and validate**: tell the patient the illness is **real**, give a named diagnosis, explain the uncertainty about cause, and set realistic goals - therapeutic alliance is itself a treatment. [NICE NG206 2021]",
+        "**Energy management (pacing)**: help the patient find their **energy envelope** - the level of physical, cognitive and emotional activity they can do without triggering PEM - plan the day in short blocks with **rest before exhaustion**, and avoid boom-and-bust cycles; use an activity diary or heart-rate monitor. [NICE NG206 2021]",
+        "**Graded activity / graded exercise therapy (GET)**: the older approach (PACE 2011, CDC Fukuda era) of fixed incremental increases in exercise is **no longer recommended** - NICE 2021 says **do not offer GET or any programme based on fixed increments**, because it can worsen PEM. [NICE NG206 2021]",
+        "**Physical activity is still encouraged within limits**: only through an ME/CFS-trained physiotherapist, starting **below the current baseline**, increasing flexibly only when stable, and reducing during flares - an individualised, symptom-contingent approach. [NICE NG206 2021]",
+        "**CBT** may be offered as **supportive therapy** to help cope with symptoms and distress, **not as a cure** and not based on the assumption that the illness is psychological. [NICE NG206 2021]",
+        "**Sleep**: regular wake time, limit daytime naps to 30 minutes, avoid caffeine and screens late; **low-dose amitriptyline 10 mg at night** (titrate to 25-50 mg) can help sleep and pain. [NICE NG206 2021; BNF 2025]",
+        "**Pain**: paracetamol; for neuropathic or widespread pain, **amitriptyline**, **duloxetine 30-60 mg daily** or **pregabalin 75 mg twice daily** (titrate) per chronic pain guidance; avoid long-term opioids. [NICE NG193 2021]",
+        "**Orthostatic intolerance**: **2-3 L fluid and extra salt** daily (if no hypertension or heart failure), compression garments, rising slowly, avoiding heat and large meals; specialist may add **fludrocortisone, midodrine or ivabradine** for POTS. [NICE NG206 2021]",
+        "**Depression or anxiety** coexisting: treat with standard therapy - SSRI such as **sertraline 50 mg daily** - starting low as patients are often drug-sensitive. [NICE NG222 2022]",
+        "**No drug cures ME/CFS**: NICE advises **not** to offer medicines or supplements (including antivirals, steroids, thyroxine, low-dose naltrexone, vitamin B12 injections) as a cure. [NICE NG206 2021]",
+      ],
+    },
+    {
+      heading: "Management in IPD, severe and very severe disease",
+      points: [
+        "Admission is rarely needed for ME/CFS itself; admit for **another diagnosis** or for complications - inadequate oral intake, weight loss, dehydration, pressure sores or suicidal risk. [NICE NG206 2021]",
+        "**Severe and very severe ME/CFS**: provide **home visits**, a single named coordinator, low-stimulus environment (dim light, quiet, few visitors), and plan any hospital stay with a single room and adjusted ward routines. [NICE NG206 2021]",
+        "**Nutrition**: monitor weight, consider dietitian input for nausea, swallowing difficulty or restricted diet; enteral feeding may be needed in very severe disease. [NICE NG206 2021]",
+        "**Pressure care, contracture prevention and bladder/bowel care** for bedbound patients; gentle passive movement as tolerated. [NICE NG206 2021]",
+        "Avoid **unnecessary investigations, frequent observations and exertion** during admission, as these can trigger a severe relapse. [NICE NG206 2021]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Children and adolescents**: suspect at **4 weeks** of persistent symptoms and refer to a paediatrician; plan **flexible school attendance** (part-time, rest breaks, home tuition, online learning) with an education health care plan; prognosis is better than in adults. [NICE NG206 2021]",
+        "**Child safeguarding**: do not assume abuse or fabricated illness simply because a child has ME/CFS or parents disagree with a management plan. [NICE NG206 2021]",
+        "**Pregnancy**: course is variable - some improve, some worsen postpartum; plan rest, support and medication review; stop drugs with fetal risk. [NICE NG206 2021]",
+        "**Elderly**: ME/CFS is uncommon as a new diagnosis after 60; new fatigue in the elderly is much more likely to be **malignancy, polymyalgia, heart failure, depression or drugs**. [Harrison 22e]",
+        "**Long COVID**: assess with the same principles - exclude organ damage (CBC, CRP, BNP, troponin, chest X-ray, ECG as indicated), screen for **PEM and POTS**, and use pacing rather than exercise programmes when PEM is present. [WHO Post COVID-19 condition 2023; NICE NG188]",
+        "**Resource-limited setting in India**: the full diagnostic panel above is available at district hospitals; physiotherapy guidance on pacing and family education can be delivered at **Ayushman Arogya Mandir** level; use **Tele-MANAS (14416)** for comorbid distress. [MoHFW 2023]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Disability**: many patients reduce or stop work or school; about a quarter are housebound or bedbound at some stage. [IOM 2015]",
+        "**Secondary depression, social isolation, financial loss and family strain**; suicide risk is increased compared with the general population, so screen regularly. [NICE NG206 2021]",
+        "**Deconditioning, orthostatic intolerance, weight change and nutritional deficiency** in severe disease; pressure sores and contractures in the bedbound. [NICE NG206 2021]",
+        "**Prognosis in adults**: full recovery is uncommon (median about **5%** in systematic review), though about **40%** improve; symptoms fluctuate with relapses and remissions. [Cairns and Hotopf 2005]",
+        "**Prognosis in children and adolescents** is better: most improve substantially over several years. [NICE NG206 2021]",
+        "**Better prognosis**: young age, shorter illness duration, milder severity and early diagnosis with pacing; **worse**: older age, long duration, severe disease and repeated crashes from over-exertion. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and monitoring",
+      points: [
+        "Refer to a **specialist ME/CFS team** (physician, physiotherapist, occupational therapist, psychologist) when the diagnosis is suspected and confirmed, or to medicine or neurology to exclude alternatives. [NICE NG206 2021]",
+        "Refer urgently for **red-flag features**: weight loss, fever, nodes, focal neurology, raised inflammatory markers, or suicidal ideation. [NICE NG206 2021]",
+        "Agree a **personalised care and support plan**, with review at least **every 6 months** in primary care (more often for children and severe disease), covering symptoms, function, mood, medication and support needs. [NICE NG206 2021]",
+        "**Re-assess the diagnosis** if new symptoms appear - do not attribute everything to ME/CFS (diagnostic overshadowing). [NICE NG206 2021]",
+        "Provide **fit-for-work certification**, workplace adjustments (reduced hours, home working, rest breaks) and social welfare support. [NICE NG206 2021]",
+      ],
+    },
+    {
+      heading: "Prevention and counselling",
+      points: [
+        "After a viral illness, advise **gradual return** to activity guided by symptoms and adequate rest - pushing through persistent post-infective fatigue may increase the risk of PEM. [NICE NG206 2021]",
+        "Explain the **energy envelope** with the \"battery\" or \"spoon\" analogy: daily energy is limited and spent on priorities, with reserve kept. [NICE NG206 2021]",
+        "Educate family and employers that ME/CFS is a **recognised physical illness**, not laziness or malingering. [NICE NG206 2021]",
+        "Discourage expensive **unproven therapies** (multivitamin injections, detox, \"immune boosters\") and promote balanced diet, hydration and sleep hygiene. [NICE NG206 2021]",
+        "There is **no specific national programme** for ME/CFS in India; link care to NP-NCD/Ayushman Arogya Mandir follow-up and National Mental Health Programme services for comorbid distress. [MoHFW 2023]",
+        "Prevent the triggers you can: **COVID-19 and influenza vaccination**, dengue vector control and prompt treatment of infections. [WHO 2023]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates and exam angle",
+      points: [
+        "**NICE NG206 (2021)**: diagnose after 3 months; PEM central; **removed GET**; CBT only as supportive therapy; detailed care for severe and very severe disease - still the current guideline. [NICE NG206 2021]",
+        "**CDC**: removed CBT and GET recommendations from its clinician pages (2017) and now uses the **IOM 2015 criteria** for diagnosis in its clinical guidance. [CDC 2024]",
+        "**NIH intramural deep-phenotyping study (2024)** and **DecodeME (2025)** provide immunological, neurological and genetic evidence for a biological disease. [NIH Walitt 2024; DecodeME 2025]",
+        "**Long COVID** research (RECOVER 2025) shows a substantial share of post-COVID patients develop ME/CFS, bringing it into mainstream practice. [RECOVER 2025]",
+        "Exam pitfall: the PYQ asks about **graded activity** - describe it, then state that current guidelines replace fixed GET with **individualised pacing and flexible activity** because of PEM risk. [NICE NG206 2021]",
+        "Viva: **Fukuda requires 6 months and 4 of 8 symptoms; IOM requires PEM, unrefreshing sleep and cognitive impairment or orthostatic intolerance** - know both. [CDC Fukuda 1994; IOM 2015]",
+        "Common mistake: diagnosing ME/CFS **without excluding** anaemia, hypothyroidism, diabetes, TB, depression and sleep apnoea. [NICE NG206 2021]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Diagnostic criteria compared",
+      columns: ["Feature", "CDC Fukuda 1994", "IOM 2015 (SEID)", "NICE NG206 2021"],
+      rows: [
+        ["Duration", "6 months or more", "Over 6 months", "3 months (suspect at 6 weeks adults, 4 weeks children)"],
+        ["Fatigue", "Unexplained, new onset, not relieved by rest, substantial functional reduction", "Profound, new, not from exertion, not relieved by rest, with substantial impairment", "Debilitating fatigue worsened by activity, not caused by excess exertion"],
+        ["Post-exertional malaise", "Optional (one of 8 symptoms)", "Mandatory", "Mandatory"],
+        ["Other required", "4 or more of 8 symptoms", "Unrefreshing sleep plus cognitive impairment or orthostatic intolerance", "Unrefreshing sleep and cognitive difficulties"],
+        ["Main weakness", "Over-inclusive; captures depression", "Less specific exclusions list", "UK-focused; 3-month cut-off shorter"],
+      ],
+    },
+    {
+      heading: "Differential diagnosis - what to exclude and how",
+      columns: ["Condition", "Discriminating feature", "Test"],
+      rows: [
+        ["Iron deficiency / anaemia", "Pallor, menorrhagia, pica", "CBC, ferritin under 30 ng/mL"],
+        ["Hypothyroidism", "Weight gain, cold intolerance, constipation", "TSH"],
+        ["Diabetes", "Polyuria, weight loss", "HbA1c 6.5% or more"],
+        ["Tuberculosis", "Fever, night sweats, cough, weight loss", "Chest X-ray, sputum NAAT"],
+        ["Major depression", "Anhedonia, low mood, morning worst, improves with activity", "PHQ-9 10 or more"],
+        ["Obstructive sleep apnoea", "Snoring, witnessed apnoea, obesity", "STOP-BANG, polysomnography"],
+        ["Addison disease", "Pigmentation, postural hypotension, hyponatraemia", "Morning cortisol, ACTH"],
+        ["Fibromyalgia", "Widespread pain dominant, tender points; PEM less prominent", "Clinical (ACR 2016)"],
+        ["Deconditioning", "Improves steadily with exercise, no delayed crash", "Clinical"],
+      ],
+    },
+    {
+      heading: "Drugs for symptom management in ME/CFS (none is curative)",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Amitriptyline", "10 mg oral at night", "Increase by 10 mg every 1-2 weeks to 25-50 mg", "Drowsiness, dry mouth, weight gain, worsens orthostatic symptoms; avoid in arrhythmia"],
+        ["Paracetamol", "500 mg-1 g oral 6-8 hourly, max 4 g/day", "As needed", "Hepatotoxicity in overdose"],
+        ["Duloxetine", "30 mg oral daily, increase to 60 mg", "Review at 4-8 weeks", "Nausea, hypertension, sweating; avoid in liver disease"],
+        ["Pregabalin", "75 mg oral twice daily", "Titrate to 150 mg twice daily", "Dizziness, sedation, weight gain, misuse potential"],
+        ["Sertraline (comorbid depression)", "25-50 mg oral daily", "Up to 200 mg; continue 6 months after remission", "GI upset, sleep disturbance; start low"],
+        ["Fludrocortisone (POTS, specialist)", "0.1 mg oral daily", "Up to 0.2 mg", "Hypokalaemia, oedema, supine hypertension"],
+        ["Midodrine (orthostatic intolerance, specialist)", "2.5-10 mg oral three times daily, daytime only", "Last dose 4 hours before bed", "Supine hypertension, piloerection, urinary retention"],
+        ["Melatonin (sleep onset, specialist)", "2-3 mg oral 1-2 hours before bed", "Review after 4-6 weeks", "Daytime drowsiness, headache"],
+      ],
+    },
+    {
+      heading: "Severity of ME/CFS (NICE 2021)",
+      columns: ["Severity", "Function", "Care implication"],
+      rows: [
+        ["Mild", "Self-caring; reduced activity; may work with rest days off", "Primary care with specialist advice"],
+        ["Moderate", "Reduced mobility, limited daily activities, usually stopped work", "Specialist team; home adaptations"],
+        ["Severe", "Mostly housebound; wheelchair outside; cognitive difficulty marked", "Home visits; carer support"],
+        ["Very severe", "Bedbound; dependent for personal care; light and sound hypersensitivity", "Home-based care, nutrition, pressure care"],
+      ],
+    },
+    {
+      heading: "Graded exercise versus pacing",
+      columns: ["Aspect", "Graded exercise therapy (older model)", "Pacing / energy management (current)"],
+      rows: [
+        ["Basis", "Deconditioning and avoidance perpetuate illness", "Limited energy envelope; PEM after overexertion"],
+        ["Method", "Fixed baseline, fixed incremental increases regardless of symptoms", "Stay within envelope; increase only when stable; reduce in flares"],
+        ["Evidence", "PACE 2011 showed modest benefit; quality judged low", "Recommended by NICE 2021 and CDC"],
+        ["Risk", "Can trigger PEM and relapse", "Slower progress but fewer crashes"],
+        ["Guideline status", "Not recommended (NICE 2021)", "First-line"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Unintentional weight loss over 5% in 6 months, fever or night sweats - investigate for TB, lymphoma or malignancy",
+    "Lymph nodes over 1-2 cm, hard or progressive, or hepatosplenomegaly",
+    "Focal neurological signs, fatigable weakness, ptosis or diplopia - consider MS or myasthenia",
+    "Raised ESR/CRP, abnormal CBC, renal or liver tests - these are not explained by ME/CFS",
+    "Suicidal ideation or severe depression",
+    "Very severe ME/CFS with inadequate oral intake, dehydration or weight loss",
+    "New fatigue in a patient over 60 years - organic disease more likely",
+  ],
+  pearls: [
+    "**Post-exertional malaise is the hallmark** - ask what happens the day after doing more than usual.",
+    "**Fukuda 1994: 6 months plus 4 of 8 symptoms**; IOM 2015: fatigue, PEM, unrefreshing sleep plus cognitive impairment or orthostatic intolerance.",
+    "Fukuda 8 symptoms - **\"4 S and 4 P\"**: Sore throat, Sleep unrefreshing, Short-term memory/concentration loss, Sore (tender) nodes; Pain in muscles, Pain in joints, Pain in head (new headache), PEM over 24 hours.",
+    "**ME/CFS is a diagnosis of exclusion** - CBC, ferritin, TSH, HbA1c, renal, liver, CRP, calcium, CK, urine first.",
+    "**Depression improves with activity; ME/CFS crashes after it.**",
+    "**NICE 2021 removed graded exercise therapy**; pacing within the energy envelope is first-line.",
+    "**CBT is supportive, not curative**, in ME/CFS.",
+    "**NASA lean test**: heart rate rise of 30 bpm or more on standing for 10 minutes suggests POTS.",
+    "ME/CFS is coded as a **neurological disease** (ICD-11 8E49), not psychiatric.",
+  ],
+  mcqs: [
+    {
+      id: "symptom-approach-chronic-fatigue-syndrome-q1",
+      stem: "According to the CDC (Fukuda 1994) criteria, chronic fatigue syndrome requires unexplained fatigue for at least how long, together with how many of the eight listed symptoms?",
+      options: [
+        "3 months and 2 symptoms",
+        "6 months and 4 symptoms",
+        "6 months and 6 symptoms",
+        "12 months and 4 symptoms",
+      ],
+      answer: 1,
+      explanation:
+        "Fukuda 1994 requires clinically evaluated, unexplained fatigue of 6 months or more plus at least 4 of 8 concurrent symptoms (memory impairment, sore throat, tender nodes, myalgia, arthralgia, new headache, unrefreshing sleep, PEM over 24 hours). Three months is the NICE 2021 threshold, and 12 months or six symptoms are not part of any standard criteria.",
+      difficulty: "easy",
+    },
+    {
+      id: "symptom-approach-chronic-fatigue-syndrome-q2",
+      stem: "Which feature is mandatory in the IOM 2015 criteria for ME/CFS but only optional in the Fukuda 1994 criteria?",
+      options: [
+        "Sore throat",
+        "Tender cervical lymph nodes",
+        "Multi-joint pain without swelling",
+        "Post-exertional malaise",
+      ],
+      answer: 3,
+      explanation:
+        "The IOM 2015 criteria make post-exertional malaise mandatory, along with substantial functional impairment for over 6 months and unrefreshing sleep, plus cognitive impairment or orthostatic intolerance. In Fukuda it is only one of eight optional symptoms. Sore throat, tender nodes and arthralgia are Fukuda minor symptoms and are not required by IOM.",
+      difficulty: "moderate",
+    },
+    {
+      id: "symptom-approach-chronic-fatigue-syndrome-q3",
+      stem: "A 28-year-old teacher has had profound fatigue for 8 months since a febrile illness. Each time she attends a wedding or marks exams late, she is bedbound for 2-3 days afterwards. Investigations are normal. According to NICE 2021, which management approach is most appropriate?",
+      options: [
+        "Energy management (pacing) within her energy envelope, with symptom control",
+        "Graded exercise therapy with fixed weekly increments in walking time",
+        "Oral prednisolone for 4 weeks",
+        "Vitamin B12 injections weekly",
+      ],
+      answer: 0,
+      explanation:
+        "Delayed crashes after exertion are post-exertional malaise, and NICE 2021 recommends individualised energy management within the patient's envelope. It advises against GET or any programme with fixed increments, because these can trigger PEM. Steroids and B12 injections have no evidence as cures, and NICE advises against offering them for ME/CFS.",
+      difficulty: "moderate",
+    },
+    {
+      id: "symptom-approach-chronic-fatigue-syndrome-q4",
+      stem: "Which finding most helps to distinguish ME/CFS from major depression in a patient with chronic fatigue?",
+      options: [
+        "Unrefreshing sleep",
+        "Difficulty concentrating",
+        "Worsening of symptoms 1-2 days after exertion, with a wish to be more active",
+        "Female sex and age 30-40 years",
+      ],
+      answer: 2,
+      explanation:
+        "Delayed post-exertional malaise in a patient who wants to do more but cannot is typical of ME/CFS; in depression, activity tends to improve mood and energy and anhedonia is prominent. Unrefreshing sleep and poor concentration occur in both conditions, and the age and sex profile is shared, so they do not discriminate.",
+      difficulty: "moderate",
+    },
+    {
+      id: "symptom-approach-chronic-fatigue-syndrome-q5",
+      stem: "Which objective test abnormality is most characteristic of post-exertional malaise in ME/CFS?",
+      options: [
+        "Raised ESR above 50 mm/h",
+        "Low serum creatine kinase at rest",
+        "Raised TSH with low free T4",
+        "Fall in peak VO2 and ventilatory threshold workload on day 2 of a 2-day cardiopulmonary exercise test",
+      ],
+      answer: 3,
+      explanation:
+        "On a 2-day CPET, people with ME/CFS show a reproducible fall in peak oxygen uptake and threshold workload on the second day, which healthy or simply deconditioned people do not. A raised ESR or abnormal thyroid tests point to another diagnosis that must be excluded, and resting CK is normal or unhelpful in ME/CFS.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "symptom-approach-chronic-fatigue-syndrome-t1",
+      paper: "IV",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "less-common",
+      question:
+        "Define chronic fatigue syndrome. Describe the CDC diagnostic criteria, theories of pathogenesis, the exclusion of organic causes, and the role of graded activity and support in its management.",
+      openingLines: [
+        "Chronic fatigue syndrome (myalgic encephalomyelitis, ME/CFS) is a chronic multisystem illness of profound, unexplained fatigue lasting 6 months or more, not relieved by rest, with post-exertional malaise, unrefreshing sleep and cognitive or orthostatic symptoms.",
+        "It affects about 0.2-0.4% of adults, women 2-3 times more than men, often after an infection, and is diagnosed only after organic and psychiatric causes are excluded.",
+      ],
+      answer: [
+        {
+          heading: "CDC criteria",
+          points: [
+            "Fukuda 1994: unexplained, new-onset fatigue 6 months or more, not relieved by rest, substantial functional reduction, plus 4 or more of 8 symptoms.",
+            "Eight: memory/concentration, sore throat, tender nodes, myalgia, multi-joint pain, new headache, unrefreshing sleep, PEM over 24 hours.",
+            "IOM 2015 (current CDC): functional impairment over 6 months, PEM, unrefreshing sleep, plus cognitive impairment or orthostatic intolerance.",
+          ],
+        },
+        {
+          heading: "Pathogenesis theories",
+          points: [
+            "Post-infective (EBV, Q fever, Ross River, SARS-CoV-2; 11% at 6 months in Dubbo cohort).",
+            "Immune dysregulation: low NK-cell function, T-cell exhaustion, autoantibodies to adrenergic receptors.",
+            "Energy metabolism: impaired oxidative phosphorylation; day-2 fall on 2-day CPET.",
+            "Autonomic: POTS, reduced cerebral blood flow; neuroendocrine: mild hypocortisolism; neuroinflammation.",
+            "Genetic susceptibility (DecodeME 2025); psychosocial perpetuating factors (boom-bust, deconditioning).",
+          ],
+        },
+        {
+          heading: "Exclusion of organic causes",
+          points: [
+            "History and examination for red flags: weight loss, fever, nodes, focal signs.",
+            "Panel: urine, CBC, ferritin, renal, LFT, TSH, ESR/CRP, calcium, phosphate, HbA1c, CK; add B12, vitamin D, HIV, TB tests, coeliac serology as indicated.",
+            "Screen for depression (PHQ-9) and sleep apnoea (STOP-BANG); review drugs.",
+          ],
+        },
+        {
+          heading: "Graded activity and current approach",
+          points: [
+            "Graded exercise therapy: fixed baseline with incremental increases (PACE 2011) - now not recommended by NICE 2021 because it can cause PEM.",
+            "Current: energy management (pacing) within the energy envelope; flexible, symptom-contingent activity via specialist physiotherapist.",
+          ],
+        },
+        {
+          heading: "Support and symptom management",
+          points: [
+            "Validate the illness, explain, personalised care plan; CBT as supportive therapy only.",
+            "Sleep hygiene, low-dose amitriptyline for sleep and pain; fluids, salt and compression for orthostatic intolerance.",
+            "Treat comorbid depression; school and work adjustments; home visits in severe disease; review every 6 months.",
+          ],
+        },
+        {
+          heading: "Prognosis",
+          points: [
+            "Full recovery in adults uncommon (about 5%), about 40% improve; children do better.",
+          ],
+        },
+      ],
+      mustDraw: [
+        "Table comparing Fukuda 1994, IOM 2015 and NICE 2021 criteria",
+        "Flow chart: chronic fatigue to red flags to exclusion panel to criteria to pacing and support",
+      ],
+      markSplit: [
+        { part: "Definition and CDC criteria", marks: 3 },
+        { part: "Pathogenesis theories", marks: 2 },
+        { part: "Exclusion of organic causes", marks: 2 },
+        { part: "Graded activity, pacing and support", marks: 3 },
+      ],
+      keywords: ["Fukuda 1994", "IOM 2015", "post-exertional malaise", "pacing", "graded exercise therapy", "CBT", "NICE NG206", "energy envelope"],
+    },
+    {
+      id: "symptom-approach-chronic-fatigue-syndrome-t2",
+      paper: "IV",
+      kind: "differentiate",
+      marks: 5,
+      minutes: 9,
+      frequency: "less-common",
+      question: "Differentiate between chronic fatigue syndrome and depression.",
+      openingLines: [
+        "ME/CFS is a multisystem illness defined by post-exertional malaise, whereas major depression is a mood disorder defined by persistent low mood or anhedonia for at least 2 weeks.",
+        "Fatigue is common to both and the two can coexist, so features rather than fatigue itself discriminate.",
+      ],
+      answer: [
+        {
+          heading: "Core feature",
+          points: [
+            "ME/CFS: post-exertional malaise; wants to be active but cannot.",
+            "Depression: anhedonia, pervasive low mood, loss of motivation.",
+          ],
+        },
+        {
+          heading: "Pattern and associated features",
+          points: [
+            "ME/CFS: crash 12-48 hours after exertion; sore throat, tender nodes, orthostatic intolerance, sensory hypersensitivity.",
+            "Depression: fatigue worst in morning and improves with activity; guilt, worthlessness, suicidal ideation, appetite change.",
+          ],
+        },
+        {
+          heading: "Assessment",
+          points: [
+            "ME/CFS: Fukuda or IOM criteria, active stand test, 2-day CPET (research).",
+            "Depression: PHQ-9 score 10 or more; ICD-11 criteria.",
+          ],
+        },
+        {
+          heading: "Treatment",
+          points: [
+            "ME/CFS: pacing, symptom control, supportive CBT; avoid graded exercise.",
+            "Depression: SSRI and psychotherapy; behavioural activation and exercise help.",
+          ],
+        },
+      ],
+      mustDraw: ["Comparison table: core feature, response to activity, associated symptoms, tools, treatment"],
+      markSplit: [
+        { part: "Core feature and pattern", marks: 2 },
+        { part: "Associated features and assessment", marks: 2 },
+        { part: "Treatment", marks: 1 },
+      ],
+      keywords: ["post-exertional malaise", "anhedonia", "PHQ-9", "behavioural activation", "pacing"],
+    },
+  ],
+  references: [
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025 - Chronic fatigue syndrome (ME/CFS)",
+    "Fukuda K et al. The chronic fatigue syndrome: a comprehensive approach to its definition and study. Annals of Internal Medicine 1994 (CDC criteria)",
+    "Institute of Medicine. Beyond Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: Redefining an Illness, 2015",
+    "NICE guideline NG206: Myalgic encephalomyelitis (or encephalopathy)/chronic fatigue syndrome - diagnosis and management, 2021",
+    "CDC. ME/CFS clinical care guidance for healthcare providers, updated 2024",
+    "Walitt B et al. Deep phenotyping of post-infectious ME/CFS. Nature Communications 2024",
+    "Murtagh's General Practice, 8th edition, 2021",
+    "WHO. Clinical management of COVID-19 including post COVID-19 condition, 2023",
+  ],
+});
+
 export default topics;

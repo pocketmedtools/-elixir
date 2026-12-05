@@ -513,4 +513,493 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "gynaecology-postpartum-contraception",
+  title: "Postpartum and Post-Abortion Contraception",
+  oneLiner:
+    "**Postpartum family planning (PPFP)** is the prevention of unintended pregnancy and closely spaced births in the **first 12 months after childbirth**; because a non-breastfeeding woman can ovulate from about **day 25-28**, contraception must start by **day 21**, using **LAM** (only if all three criteria are met), **PPIUCD within 48 hours** (or after 4-6 weeks), **progestogen-only methods** (safe in breastfeeding), **postpartum sterilisation within 7 days**, and combined oestrogen methods only from **6 months if breastfeeding**; after **abortion**, ovulation returns within **2 weeks**, so almost every method can be started **immediately**.",
+  frequency: "common",
+  keywords: [
+    "PPFP",
+    "postpartum family planning",
+    "post-abortion family planning",
+    "PAFP",
+    "LAM",
+    "lactational amenorrhoea method",
+    "PPIUCD",
+    "PAIUCD",
+    "post-placental IUCD",
+    "intra-caesarean IUCD",
+    "progestogen-only pill",
+    "desogestrel 75 mcg",
+    "DMPA",
+    "Antara",
+    "Chhaya",
+    "centchroman",
+    "etonogestrel implant",
+    "postpartum sterilisation",
+    "tubectomy",
+    "birth spacing",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Postpartum family planning** is the prevention of unintended and closely spaced pregnancies during the **first 12 months after childbirth**; **post-abortion family planning** starts contraception at the time of abortion care. [WHO FP Handbook 2022]",
+        "WHO recommends an interval of **at least 24 months from a live birth** and **at least 6 months after a miscarriage or abortion** before the next conception. [WHO 2005]",
+        "**Birth intervals under 18-24 months** raise the risk of **preterm birth, low birth weight, small-for-gestational-age, neonatal and infant death**, and maternal anaemia. [WHO FP Handbook 2022]",
+        "**India**: NFHS-5 reports an **unmet need for family planning of 9.4%**, with **female sterilisation (37.9%)** dominating and spacing methods lagging - IUCD **2.1%**, injectables **0.6%**. [NFHS-5 2021]",
+        "Most women in the first postpartum year want to delay or limit the next pregnancy but use no method - the **extended postpartum period is the largest pocket of unmet need**. [MoHFW PPFP]",
+        "Over **80% of Indian births now occur in institutions**, giving a one-time opportunity for counselling and for **PPIUCD and postpartum sterilisation before discharge**. [NFHS-5 2021]",
+        "Unsafe and unintended pregnancies soon after delivery or abortion drive **repeat abortion**; comprehensive abortion care therefore includes **contraception before discharge**. [MoHFW CAC 2018]",
+      ],
+    },
+    {
+      heading: "Return of fertility - why timing matters",
+      points: [
+        "**Non-breastfeeding women** can ovulate as early as **day 25-28 postpartum** (mean about 45 days), so contraception is not needed before **day 21** but must be in place by then. [FSRH 2017]",
+        "**Ovulation may precede the first period** - waiting for menses to return before starting contraception is unsafe. [WHO FP Handbook 2022]",
+        "**Breastfeeding women** remain anovulatory longer, but the duration varies with suckling frequency; once feeds space out or supplements start, ovulation returns. [Speroff 9e]",
+        "**After first-trimester abortion** (surgical or medical) ovulation returns within **2-3 weeks**, as early as **day 8-10**; contraception is needed from **day 5** after the abortion. [FSRH 2017]",
+        "**After second-trimester abortion**, return of fertility is similar to the postpartum non-breastfeeding woman. [WHO FP Handbook 2022]",
+        "**Sexual activity resumes** in most couples by 6-8 weeks postpartum - the traditional 6-week check is often too late for the first method. [FSRH 2017]",
+      ],
+    },
+    {
+      heading: "Pathophysiology",
+      points: [
+        "**Lactational anovulation**: nipple stimulation drives **prolactin** release and suppresses hypothalamic **kisspeptin and GnRH pulsatility**, so LH pulses are too weak to grow a follicle - the basis of LAM. [Speroff 9e]",
+        "The effect depends on **frequent suckling, including at night**; intervals over **4 hours by day or 6 hours at night**, or regular supplements, let GnRH pulses recover. [WHO FP Handbook 2022]",
+        "**Oestrogen suppresses lactation** by antagonising prolactin's action on the breast, reducing milk volume - the reason COCs are avoided in breastfeeding women. [WHO MEC]",
+        "**Progestogens do not reduce milk volume or quality**, and infant growth is unaffected; small amounts pass into milk without proven harm. [WHO FP Handbook 2022]",
+        "**Postpartum hypercoagulability**: raised fibrinogen and factors VII, VIII and X, reduced protein S and venous stasis make **VTE risk highest in the first 3 weeks**, falling towards baseline by **6 weeks** (still raised to 12 weeks) - adding oestrogen early multiplies this risk. [RCOG GTG 37a 2015]",
+        "**Postpartum uterus**: involution over 6 weeks; a soft, large cavity in the first 48 hours accepts an IUCD at the fundus, but insertion between **48 hours and 4 weeks** carries higher **expulsion and perforation** risk. [WHO MEC]",
+        "**Puerperal sepsis** contraindicates IUCD insertion because introducing a device into an infected uterus worsens endometritis. [WHO MEC]",
+      ],
+    },
+    {
+      heading: "Classification: methods by timing (what examiners ask)",
+      points: [
+        "**Immediately after placenta (within 10 minutes)**: **post-placental IUCD** (vaginal birth, by Kelly placental forceps or hand) and **intra-caesarean IUCD**. [MoHFW PPIUCD Manual]",
+        "**Within 48 hours**: immediate PPIUCD; **implant and progestogen-only pill** before discharge; non-breastfeeding women may also start DMPA. [WHO MEC]",
+        "**Within 7 days**: **postpartum tubal ligation** by subumbilical minilaparotomy (modified Pomeroy), or at caesarean. [MoHFW Sterilisation Standards 2014]",
+        "**From day 21 (non-breastfeeding, no VTE risk)**: combined pill, patch or ring; **from 6 weeks** if extra VTE risk factors. [WHO MEC]",
+        "**From 4-6 weeks**: interval IUCD (WHO 4 weeks; Indian programme 6 weeks), DMPA in breastfeeding women, interval sterilisation (laparoscopic after 6 weeks). [MoHFW FP 2024]",
+        "**From 6 months (breastfeeding)**: combined oral contraceptives (Mala-N); LAM ends at 6 months in any case. [WHO MEC]",
+        "**Any time**: condoms, centchroman (Chhaya), vasectomy for the partner (effective after 3 months and azoospermia). [MoHFW FP 2024]",
+      ],
+    },
+    {
+      heading: "WHO Medical Eligibility Criteria - postpartum categories",
+      points: [
+        "**COC, breastfeeding**: under 6 weeks **category 4**, 6 weeks to 6 months **category 3**, 6 months or more **category 2**. [WHO MEC]",
+        "**COC, not breastfeeding**: under 21 days **category 4**; 21-42 days with other VTE risk factors **category 3**, without **category 2**; over 42 days **category 1**. [WHO MEC]",
+        "**Additional VTE risk factors** postpartum: age 35 or over, previous VTE, thrombophilia, immobility, **transfusion at delivery**, BMI 30 or over, **postpartum haemorrhage, caesarean**, pre-eclampsia, smoking. [WHO MEC]",
+        "**POP and implant, breastfeeding under 6 weeks**: **category 2**; after 6 weeks **category 1**; not breastfeeding - **category 1** at any time. [WHO MEC]",
+        "**DMPA, breastfeeding under 6 weeks**: **category 3** in WHO MEC (theoretical concern about neonatal exposure); after 6 weeks category 1; non-breastfeeding category 1 at any time. [WHO MEC]",
+        "**Copper IUCD and LNG-IUS**: under 48 hours **category 1** (Cu) and 1-2 (LNG); **48 hours to under 4 weeks category 3**; 4 weeks or more **category 1**; **puerperal sepsis category 4**. [WHO MEC]",
+        "**Post-abortion IUCD**: first trimester **category 1**, second trimester **category 2**, immediately after **septic abortion category 4**. [WHO MEC]",
+      ],
+    },
+    {
+      heading: "History and counselling assessment",
+      points: [
+        "**Counsel antenatally** (third trimester ANC visits) and again before discharge - consent given in active labour or under pain is not considered free and informed. [MoHFW PPIUCD Manual]",
+        "**Ask**: feeding plan (exclusive breastfeeding?), desired spacing or limiting, number and ages of living children, partner's views, previous method experience. [WHO FP Handbook 2022]",
+        "**Screen for medical eligibility**: hypertension or pre-eclampsia, previous VTE, **postpartum cardiomyopathy**, diabetes, migraine with aura, liver disease, HIV and its drugs, epilepsy and enzyme-inducing drugs. [WHO MEC]",
+        "**Delivery details**: vaginal or caesarean, **PPH**, transfusion, prolonged rupture of membranes, chorioamnionitis or fever (IUCD contraindications). [MoHFW PPIUCD Manual]",
+        "**After abortion**: gestation, method (medical or surgical), complete or not, signs of infection, and whether the pregnancy was itself a contraceptive failure. [WHO Abortion Care 2022]",
+        "Use a structured approach such as **GATHER** (Greet, Ask, Tell, Help, Explain, Return) or the **Balanced Counselling Strategy Plus** used in Indian facilities. [MoHFW FP 2024]",
+        "**Respect choice**: no target-driven coercion, no withholding of services for refusing a method, and **written consent for sterilisation**. [MoHFW Sterilisation Standards 2014]",
+      ],
+    },
+    {
+      heading: "Examination and checks before a method",
+      points: [
+        "**Blood pressure** is the only measurement needed before a combined hormonal method; none is required for progestogen-only methods or condoms. [WHO SPR 2016]",
+        "**Before PPIUCD**: confirm placenta complete, no **PPH, chorioamnionitis or rupture of membranes over 18 hours**, no uterine anomaly, and that the woman was counselled and agrees. [MoHFW PPIUCD Manual]",
+        "**Before interval IUCD after 4-6 weeks**: check involution, rule out infection and pregnancy (unprotected intercourse after day 21). [WHO SPR 2016]",
+        "**Pregnancy can be reasonably excluded** postpartum if she is **under 4 weeks postpartum**, or fully breastfeeding, amenorrhoeic and under 6 months, or **within 7 days of abortion**. [WHO SPR 2016]",
+        "**Before sterilisation**: Hb (8 g/dL or more for elective procedures per Indian standards), fitness for anaesthesia, abdominal examination for involution; defer if febrile or severely anaemic. [MoHFW Sterilisation Standards 2014]",
+        "**Breast examination** is not a prerequisite for any method; do not delay a method for it. [WHO SPR 2016]",
+      ],
+    },
+    {
+      heading: "Lactational amenorrhoea method (LAM)",
+      points: [
+        "**Three criteria, all required**: (1) **no return of menses** (bleeding before day 56 is ignored), (2) **fully or nearly fully breastfeeding** day and night, (3) baby **under 6 months**. [WHO FP Handbook 2022]",
+        "With all three met, LAM is **about 98% effective** (under 2 pregnancies per 100 women in 6 months). [WHO FP Handbook 2022]",
+        "**Fully breastfeeding** means no gaps of more than **4 hours by day or 6 hours at night**, and supplements make up a small fraction of feeds. [WHO FP Handbook 2022]",
+        "**Switch to another method** as soon as **any** criterion fails: menses return, feeds are reduced or supplemented, or the baby reaches 6 months. [WHO FP Handbook 2022]",
+        "**Expressing milk** or long separations (working mothers) reduce effectiveness - counsel an additional method. [FSRH 2017]",
+        "**LAM is a bridge**, not a long-term method: plan the next method (POP, implant, IUCD) at the same visit. [MoHFW FP 2024]",
+      ],
+    },
+    {
+      heading: "Management in OPD / primary care - methods and doses",
+      points: [
+        "**Progestogen-only pill**: **desogestrel 75 mcg** orally daily without a break (12-hour window) or **levonorgestrel 30 mcg** daily (3-hour window); start any time postpartum; if started after day 21, add condoms for **2 days**. [FSRH 2017]",
+        "**DMPA (Antara) 150 mg deep IM every 3 months**: breastfeeding women from **6 weeks**, non-breastfeeding any time; may be given **2 weeks early or up to 4 weeks late**; fertility return is delayed by a median of about 9-10 months after the last injection. [MoHFW FP 2024]",
+        "**Etonogestrel implant (68 mg single rod, 3 years)**: insert before discharge or any time; most effective reversible hormonal method (failure about 0.05%); irregular bleeding is the main reason for removal. [FSRH 2017]",
+        "**Centchroman (Chhaya) 30 mg**: twice a week for 3 months, then once a week; non-hormonal SERM, **safe in breastfeeding**, may delay periods. [MoHFW FP 2024]",
+        "**Combined pill (Mala-N: levonorgestrel 0.15 mg + ethinyl oestradiol 0.03 mg)**: one daily (21 active + 7 iron tablets); from **day 21** in non-breastfeeding women without VTE risk, **6 months** in breastfeeding women. [WHO MEC]",
+        "**Interval IUCD** (Cu-T 380A for 10 years, Cu-375 for 5 years) from 6 weeks in the Indian programme; **LNG-IUS 52 mg** in the private sector (see the IUCD topic for technique). [MoHFW FP 2024]",
+        "**Condoms** from the first intercourse, also for STI protection; **emergency contraception** is not needed before day 21 postpartum. [FSRH 2017]",
+        "**Partner vasectomy (NSV)**: simple, safe, done under local anaesthesia; use condoms for **3 months** until semen analysis shows azoospermia. [MoHFW Sterilisation Standards 2014]",
+      ],
+    },
+    {
+      heading: "Management in IPD - PPIUCD and postpartum sterilisation",
+      points: [
+        "**Post-placental PPIUCD**: within **10 minutes** of placental delivery, Cu-T 380A held in **Kelly placental forceps** placed at the **fundus** and released; strings are not trimmed at insertion. [MoHFW PPIUCD Manual]",
+        "**Intra-caesarean IUCD**: placed by hand or forceps at the fundus through the uterine incision before closure, strings directed towards the lower segment - **do not push strings through the cervix**. [MoHFW PPIUCD Manual]",
+        "**Immediate PPIUCD (up to 48 hours)** is acceptable but has a higher expulsion rate than post-placental; **expulsion is higher than with interval insertion**, lowest with fundal and intra-caesarean placement. [WHO MEC]",
+        "**PPIUCD follow-up at 6 weeks**: check strings (they may have descended and need trimming), expulsion and infection; teach the woman to check for expulsion. [MoHFW PPIUCD Manual]",
+        "**Postpartum sterilisation**: within **7 days** of delivery by subumbilical minilaparotomy with **modified Pomeroy** technique, or at caesarean; otherwise wait until **6 weeks** (interval). [MoHFW Sterilisation Standards 2014]",
+        "**Defer sterilisation** in sepsis, severe pre-eclampsia or eclampsia, severe PPH, Hb under 8 g/dL, prolonged rupture of membranes (24 hours or more), or an unwell newborn. [WHO MEC]",
+        "**Indian eligibility for sterilisation**: married, aged **22-49 years**, at least one living child over one year old (unless medically indicated), and written informed consent; failure rate about **0.5%**. [MoHFW Sterilisation Standards 2014]",
+        "**Opportunistic bilateral salpingectomy** at caesarean is an alternative to tubal ligation that also lowers ovarian cancer risk, where the surgeon is trained. [ACOG CO 774 2019]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**After caesarean section**: intra-caesarean IUCD or tubal ligation at surgery; caesarean is a VTE risk factor, so in a non-breastfeeding woman **delay combined methods to 6 weeks**. [WHO MEC]",
+        "**Hypertension or pre-eclampsia**: avoid oestrogen while BP is raised (140/90 or more **category 3**, 160/100 or more **category 4**); progestogen-only methods and IUCD are first choices. [WHO MEC]",
+        "**Postpartum cardiomyopathy, previous VTE, thrombophilia**: **no oestrogen**; copper IUCD, implant or POP. [WHO MEC]",
+        "**Gestational diabetes**: no restriction on any method; progestogens do not cause diabetes. [WHO MEC]",
+        "**HIV**: all methods usable; **efavirenz and rifampicin reduce implant and pill efficacy** - prefer DMPA or an IUCD; **dolutegravir** has no significant interaction. [WHO MEC]",
+        "**Adolescent mothers**: highest risk of rapid repeat pregnancy - offer LARC (implant or PPIUCD) before discharge. [WHO FP Handbook 2022]",
+        "**Epilepsy on enzyme inducers** (carbamazepine, phenytoin): DMPA or IUCD; avoid relying on pills or implants. [FSRH 2017]",
+        "**Resource-limited setting**: PPIUCD and LAM need no extra visit or supply chain - prioritise them where follow-up is uncertain. [MoHFW FP 2024]",
+      ],
+    },
+    {
+      heading: "Post-abortion contraception",
+      points: [
+        "**After surgical abortion (MVA or D and E)**: all methods, including **IUCD and sterilisation**, can be started **at the same sitting** if there is no infection. [WHO Abortion Care 2022]",
+        "**After medical abortion**: hormonal methods (pill, injectable, implant) may be started **on the day of mifepristone**; the **IUCD is inserted once complete abortion is confirmed**. [WHO Abortion Care 2022]",
+        "**DMPA on the day of mifepristone** may slightly increase the chance of ongoing pregnancy - counsel and confirm completion. [WHO Abortion Care 2022]",
+        "**Post-abortion IUCD (PAIUCD)**: first trimester category 1, second trimester category 2; never after **septic abortion** (category 4). [WHO MEC]",
+        "**Combined pills** can be started immediately after first- or second-trimester abortion (category 1). [WHO MEC]",
+        "**Fertility awareness methods** are unreliable until regular cycles return - avoid in the early post-abortion period. [WHO FP Handbook 2022]",
+        "**MTP (Amendment) Act 2021**: termination on **contraceptive failure** is now available to **any woman or her partner**, not only married women, and up to **24 weeks** for special categories on two RMPs' opinion. [MTP Amendment Act 2021]",
+        "**Contraception is offered, never made a condition** of abortion services. [MoHFW CAC 2018]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**PPIUCD expulsion** (often unnoticed) - the main drawback; counsel the woman to feel for strings or a device in the pad. [MoHFW PPIUCD Manual]",
+        "**Perforation** is uncommon but risk is higher in **breastfeeding women and within 36 weeks of delivery** at interval insertion. [EURAS-IUD 2015]",
+        "**Progestogen-only methods**: irregular or prolonged bleeding (implant, POP), amenorrhoea and weight gain (DMPA), **reduced bone density with DMPA**, recovering after stopping. [FSRH 2017]",
+        "**Oestrogen too early**: VTE (highest in first 3 weeks) and reduced milk supply. [WHO MEC]",
+        "**Sterilisation**: anaesthetic and wound complications, failure about 0.5% with a high proportion **ectopic**, and **regret** (higher if done under 30 years or at a time of stress such as delivery). [MoHFW Sterilisation Standards 2014]",
+        "**LAM failure** occurs mainly when criteria lapse unnoticed - give a back-up method in advance. [WHO FP Handbook 2022]",
+        "**Benefit**: adequate spacing reduces maternal anaemia, preterm birth and child mortality - each averted short-interval birth improves survival of the previous child. [WHO FP Handbook 2022]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and programme link",
+      points: [
+        "**Follow-up**: PPIUCD and sterilisation at **6 weeks** (and sterilisation suture review at 7 days); DMPA every 3 months; implant users only if problems. [MoHFW FP 2024]",
+        "**Refer** if IUCD strings are missing and pregnancy is excluded (ultrasound), suspected perforation, pelvic infection, or a pregnancy after sterilisation (ectopic risk). [MoHFW PPIUCD Manual]",
+        "**Postnatal visits** (ASHA home visits under HBNC on days 3, 7, 14, 21, 28 and 42) are opportunities to reinforce LAM and plan the next method. [MoHFW HBNC]",
+        "**National Family Planning Programme** provides PPIUCD, Antara, Chhaya, condoms, Mala-N and sterilisation free; **Mission Parivar Vikas** (2016) focuses on high-fertility districts. [MoHFW FP 2024]",
+        "**Family Planning Indemnity Scheme** compensates for death, complications or failure after sterilisation in public and accredited facilities. [MoHFW FPIS 2013]",
+        "**Ayushman Arogya Mandirs** stock spacing methods and offer counselling closer to home; ASHAs deliver condoms, pills and pregnancy kits door to door. [MoHFW FP 2024]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates (2022-2026)",
+      points: [
+        "**WHO MEC 6th edition (2025)** is the current reference; the postpartum time windows (48 hours, 4 weeks, 6 weeks, 6 months) remain the framework for timing. [WHO MEC 2025]",
+        "**US MEC 2024 (CDC)** is more permissive than WHO for early progestogen use: it places progestogen-only methods, including DMPA, in an unrestricted category for breastfeeding women soon after delivery. [US MEC 2024]",
+        "**WHO Abortion Care Guideline (2022)** endorses starting hormonal contraception with mifepristone and IUCD once success is confirmed. [WHO Abortion Care 2022]",
+        "**WHO FP Global Handbook (2022 edition)** updated LAM and postpartum guidance and added DMPA-SC self-injection. [WHO FP Handbook 2022]",
+        "**MTP (Amendment) Act and Rules 2021** extended the contraceptive-failure ground to unmarried women and the upper limit to 24 weeks for specified categories. [MTP Amendment Act 2021]",
+        "**India's basket** is widening: the **subdermal implant and DMPA-SC** are being introduced in selected states alongside PPIUCD, Antara and Chhaya. [MoHFW FP 2024]",
+        "**Guideline difference**: India's programme schedules interval IUCD at **6 weeks**, WHO MEC from **4 weeks**; both accept insertion within 48 hours. [MoHFW FP 2024] [WHO MEC]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "**LAM criteria** (amenorrhoea, full breastfeeding, under 6 months) - the commonest short question. [WHO FP Handbook 2022]",
+        "**PPIUCD windows**: within 10 minutes (post-placental), within 48 hours, or after 4-6 weeks - **never between 48 hours and 4 weeks**. [WHO MEC]",
+        "**Contraception needed from day 21** in non-breastfeeding women and from **day 5** after abortion. [FSRH 2017]",
+        "**COCs in breastfeeding** only after 6 months (WHO) - a classic trap. [WHO MEC]",
+        "**Postpartum sterilisation within 7 days**, else after 6 weeks. [MoHFW Sterilisation Standards 2014]",
+        "**Common mistake**: waiting for the first period to start contraception - ovulation can come first. [WHO FP Handbook 2022]",
+        "**Common mistake**: refusing IUCD after first-trimester surgical abortion - it can go in at the same sitting. [WHO Abortion Care 2022]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Postpartum and post-abortion methods - doses and timing",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Desogestrel POP", "75 mcg orally daily, no break", "Continuous; 12-hour window; start any time postpartum", "Irregular bleeding; reduced efficacy with enzyme inducers"],
+        ["Levonorgestrel POP", "30 mcg orally daily, no break", "Continuous; 3-hour window", "Irregular bleeding; strict timing"],
+        ["DMPA (Antara)", "150 mg deep IM", "Every 3 months; 2 weeks early to 4 weeks late; from 6 weeks if breastfeeding", "Amenorrhoea, weight gain, delayed return of fertility, bone density loss"],
+        ["Etonogestrel implant", "68 mg single rod subdermal, inner upper arm", "3 years; insert before discharge or any time", "Irregular bleeding; efficacy cut by efavirenz, rifampicin, carbamazepine"],
+        ["Centchroman (Chhaya)", "30 mg orally twice weekly", "3 months, then once weekly", "Delayed periods; avoid in PCOS, liver disease, cervical hyperplasia"],
+        ["Mala-N (LNG 0.15 mg + EE 0.03 mg)", "1 tablet orally daily", "From day 21 non-breastfeeding (6 weeks with VTE risk); 6 months if breastfeeding", "VTE, reduced milk; avoid with BP 160/100 or more, migraine with aura, cardiomyopathy"],
+        ["Copper IUCD (Cu-T 380A / Cu-375)", "Intrauterine; post-placental, intra-caesarean or up to 48 h; else from 4-6 weeks", "10 years / 5 years", "Expulsion, heavier periods; contraindicated in puerperal or post-abortion sepsis"],
+        ["Levonorgestrel EC (if needed after day 21)", "1.5 mg orally single dose", "Within 72 hours of unprotected sex", "Nausea, cycle disturbance; not needed before day 21 postpartum"],
+      ],
+    },
+    {
+      heading: "WHO MEC categories by postpartum time",
+      columns: ["Method", "Under 48 h", "48 h to under 4 weeks", "4-6 weeks", "6 weeks to 6 months", "Over 6 months"],
+      rows: [
+        ["COC - breastfeeding", "4", "4", "4", "3", "2"],
+        ["COC - not breastfeeding", "4", "4 under 21 days; 2-3 from day 21", "2 (3 with VTE risk)", "1", "1"],
+        ["POP / implant - breastfeeding", "2", "2", "2", "1", "1"],
+        ["DMPA - breastfeeding", "3", "3", "3", "1", "1"],
+        ["Copper IUCD", "1", "3", "1", "1", "1"],
+        ["Any IUCD with puerperal sepsis", "4", "4", "4", "4", "4"],
+      ],
+    },
+    {
+      heading: "Choosing a method - comparison",
+      columns: ["Method", "Effectiveness (typical use, first year)", "Effect on breastfeeding", "Best for"],
+      rows: [
+        ["LAM", "About 98% while criteria met", "Requires it", "Exclusively breastfeeding mother under 6 months, as a bridge"],
+        ["PPIUCD (copper)", "Over 99%", "None", "Long-term spacing with no further visit; institutional delivery"],
+        ["Implant", "Over 99%", "None", "Adolescents, rapid repeat pregnancy risk"],
+        ["DMPA", "About 96%", "None", "Women preferring injections, enzyme inducers, HIV on efavirenz"],
+        ["POP", "About 93%", "None", "Breastfeeding women wanting a pill"],
+        ["Postpartum sterilisation", "About 99.5%", "None", "Family complete, consent given antenatally"],
+        ["COC", "About 93%", "Reduces milk supply", "Non-breastfeeding women after day 21 without VTE risk"],
+      ],
+    },
+    {
+      heading: "Post-abortion contraception - when to start",
+      columns: ["Method", "After surgical abortion", "After medical abortion", "Key caution"],
+      rows: [
+        ["Combined pill / POP", "Same day", "Day of mifepristone or misoprostol", "None specific"],
+        ["Implant", "Same day", "Day of mifepristone", "None specific"],
+        ["DMPA", "Same day", "Day of mifepristone", "May slightly raise ongoing-pregnancy risk; confirm completion"],
+        ["Copper IUCD / LNG-IUS", "Same sitting (first trimester cat 1, second cat 2)", "Once complete abortion confirmed", "Category 4 after septic abortion"],
+        ["Sterilisation", "Same sitting", "After completion confirmed", "Defer with sepsis, haemorrhage, severe anaemia"],
+        ["Fertility awareness", "Not until regular cycles", "Not until regular cycles", "Unreliable early"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Fever, foul lochia or uterine tenderness - puerperal sepsis; do not insert an IUCD, treat and admit.",
+    "Severe abdominal pain or missing strings after PPIUCD with a positive pregnancy test - rule out ectopic or perforation.",
+    "Pregnancy after sterilisation - ectopic until proved otherwise.",
+    "Calf swelling, chest pain or breathlessness in a postpartum woman on a combined pill - VTE, stop and refer.",
+    "BP 160/100 mmHg or more postpartum - no oestrogen, manage hypertension urgently.",
+    "Heavy bleeding or fever after abortion - retained products or sepsis; assess before any IUCD.",
+  ],
+  pearls: [
+    "LAM needs all three: no menses, full breastfeeding, baby under 6 months.",
+    "PPIUCD: 10 minutes, 48 hours, or wait 4-6 weeks - never in between.",
+    "Day 21 postpartum and day 5 post-abortion: contraception must be in place.",
+    "Breastfeeding plus oestrogen: wait 6 months (WHO).",
+    "Progestogens do not reduce milk; oestrogen does.",
+    "Sterilisation: within 7 days or after 6 weeks.",
+    "After first-trimester surgical abortion, every method can start the same day.",
+    "After medical abortion: hormones with mifepristone, IUCD after completion.",
+    "Ovulation may precede the first period - never wait for menses.",
+  ],
+  mcqs: [
+    {
+      id: "gynaecology-postpartum-contraception-q1",
+      stem: "A woman 4 months after delivery is exclusively breastfeeding day and night and has not had a period. She asks whether she needs contraception. Which change would mean the lactational amenorrhoea method is no longer reliable?",
+      options: [
+        "Her baby starts regular formula feeds in addition to breastfeeding",
+        "She had a bloody vaginal loss on day 40 postpartum",
+        "Her baby is now 4 months old",
+        "She started iron and folic acid tablets",
+      ],
+      answer: 0,
+      explanation:
+        "LAM requires amenorrhoea, full or nearly full breastfeeding and a baby under 6 months. Regular formula supplementation means feeds are no longer full, so prolactin-driven suppression weakens and ovulation can return. Bleeding before day 56 is ignored, 4 months is within the 6-month limit, and iron tablets have no effect on lactational anovulation.",
+      difficulty: "easy",
+    },
+    {
+      id: "gynaecology-postpartum-contraception-q2",
+      stem: "A 28-year-old breastfeeding mother at her 6-week postnatal visit requests the combined oral contraceptive pill. According to WHO MEC, what is the correct advice?",
+      options: [
+        "Start now; breastfeeding does not affect COC eligibility after 6 weeks",
+        "Start now with condoms for 7 days",
+        "COC is category 3 until 6 months; offer a progestogen-only method instead",
+        "COC is category 1 once lochia stops",
+      ],
+      answer: 2,
+      explanation:
+        "In breastfeeding women the COC is category 4 before 6 weeks and category 3 from 6 weeks to 6 months, because oestrogen reduces milk volume. A POP, implant, DMPA or IUCD is preferred. Starting the COC now ignores the lactation concern, and the end of lochia has no bearing on the category.",
+      difficulty: "moderate",
+    },
+    {
+      id: "gynaecology-postpartum-contraception-q3",
+      stem: "A woman who delivered vaginally 5 days ago (no complications) asks for a copper IUCD before going home. What is the best response?",
+      options: [
+        "Insert now; any time in the first week is acceptable",
+        "Insert after 4-6 weeks, offering a progestogen-only method or condoms meanwhile",
+        "IUCD is contraindicated for 6 months after delivery",
+        "Insert now with prophylactic antibiotics",
+      ],
+      answer: 1,
+      explanation:
+        "Insertion between 48 hours and 4 weeks postpartum is WHO MEC category 3 because expulsion and perforation risks are higher in the involuting uterus. The windows are within 48 hours (ideally within 10 minutes of the placenta) or from 4 weeks (6 weeks in the Indian programme). Antibiotics do not change this, and there is no 6-month restriction.",
+      difficulty: "moderate",
+    },
+    {
+      id: "gynaecology-postpartum-contraception-q4",
+      stem: "A 22-year-old takes mifepristone at 7 weeks for medical abortion and wants a long-acting method. Which plan follows WHO 2022 abortion care guidance?",
+      options: [
+        "Insert a copper IUCD on the day of mifepristone",
+        "Wait for the first menstrual period before any method",
+        "Avoid all hormonal methods for 6 weeks",
+        "Insert an etonogestrel implant on the day of mifepristone",
+      ],
+      answer: 3,
+      explanation:
+        "After medical abortion, hormonal methods including the implant can be started on the day of mifepristone without affecting the abortion. An IUCD is inserted only once complete abortion is confirmed, not on the day of mifepristone. Waiting for a period is unsafe because ovulation returns within 2-3 weeks, and there is no reason to delay hormones for 6 weeks.",
+      difficulty: "hard",
+    },
+    {
+      id: "gynaecology-postpartum-contraception-q5",
+      stem: "A non-breastfeeding woman with no VTE risk factors delivered 2 weeks ago. By when must she have started contraception?",
+      options: ["Day 42 postpartum", "Day 7 postpartum", "Day 21 postpartum", "Return of the first period"],
+      answer: 2,
+      explanation:
+        "Non-breastfeeding women can ovulate from about day 25-28, so contraception is not required before day 21 but must be in place by then. Day 7 is unnecessarily early, day 42 (the traditional postnatal check) is too late, and waiting for the first period is unsafe because ovulation precedes it.",
+      difficulty: "easy",
+    },
+  ],
+  theory: [
+    {
+      id: "gynaecology-postpartum-contraception-t1",
+      paper: "III",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "common",
+      question:
+        "Discuss postpartum contraception. Describe the methods available with their timing after vaginal delivery and caesarean section, and outline the role of the family physician in counselling.",
+      openingLines: [
+        "Postpartum family planning is the prevention of unintended and closely spaced pregnancies in the first 12 months after childbirth; WHO advises an interval of at least 24 months before the next conception.",
+        "As a non-breastfeeding woman can ovulate from about day 25, contraception must be started by day 21; the method and its timing depend on breastfeeding, mode of delivery and medical eligibility.",
+      ],
+      answer: [
+        {
+          heading: "Importance and return of fertility",
+          points: [
+            "Short intervals raise preterm birth, low birth weight, infant death and maternal anaemia; postpartum year has the highest unmet need (NFHS-5 unmet need 9.4%).",
+            "Non-breastfeeding: ovulation from day 25-28; breastfeeding: delayed while LAM criteria are met; ovulation precedes first period.",
+          ],
+        },
+        {
+          heading: "Methods by timing",
+          points: [
+            "Within 10 min / 48 h: post-placental or intra-caesarean PPIUCD; implant or POP before discharge.",
+            "Within 7 days: postpartum tubal ligation (minilap, modified Pomeroy) or at caesarean.",
+            "Day 21: COC in non-breastfeeding without VTE risk (6 weeks with risk, including caesarean).",
+            "4-6 weeks: interval IUCD, DMPA in breastfeeding women, interval sterilisation.",
+            "6 months: COC in breastfeeding women; LAM ends.",
+          ],
+        },
+        {
+          heading: "LAM",
+          points: [
+            "No menses, full breastfeeding (gaps under 4 h day, 6 h night), baby under 6 months; 98% effective; switch when any criterion fails.",
+          ],
+        },
+        {
+          heading: "Progestogen-only methods",
+          points: [
+            "Desogestrel 75 mcg daily, LNG 30 mcg daily; DMPA 150 mg IM 3-monthly; etonogestrel implant 3 years; do not affect milk.",
+            "Centchroman 30 mg twice weekly x 3 months then weekly - safe in lactation.",
+          ],
+        },
+        {
+          heading: "After caesarean section",
+          points: [
+            "Intra-caesarean IUCD or tubal ligation; COC delayed to 6 weeks if not breastfeeding (VTE); progestogens any time.",
+          ],
+        },
+        {
+          heading: "Counselling role",
+          points: [
+            "Antenatal counselling in third trimester, repeat before discharge; GATHER/BCS+; informed written consent for sterilisation; never in active labour.",
+            "Screen eligibility (BP, VTE, cardiomyopathy, HIV drugs); follow-up at 6 weeks; use HBNC visits; link to free programme methods.",
+          ],
+        },
+      ],
+      mustDraw: [
+        "Timeline from delivery to 6 months showing when each method may start",
+        "Table of WHO MEC categories by postpartum time and breastfeeding",
+      ],
+      markSplit: [
+        { part: "Importance and return of fertility", marks: 2 },
+        { part: "Methods with timing (including LAM and PPIUCD)", marks: 4 },
+        { part: "Caesarean-specific points", marks: 1 },
+        { part: "Counselling and follow-up", marks: 3 },
+      ],
+      keywords: ["PPFP", "LAM", "PPIUCD", "progestogen-only", "postpartum sterilisation", "WHO MEC"],
+    },
+    {
+      id: "gynaecology-postpartum-contraception-t2",
+      paper: "III",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Write a short note on post-abortion contraception.",
+      openingLines: [
+        "Ovulation returns within 2-3 weeks of a first-trimester abortion (as early as day 8-10), so contraception should be started at the time of abortion care.",
+        "Nearly all methods can be started immediately after surgical abortion; after medical abortion, hormonal methods start with mifepristone and the IUCD after completion is confirmed.",
+      ],
+      answer: [
+        {
+          heading: "Why immediately",
+          points: [
+            "Early return of fertility; repeat unintended pregnancy and repeat abortion are common; the woman is already in contact with services.",
+          ],
+        },
+        {
+          heading: "Methods and timing",
+          points: [
+            "Surgical: pill, injectable, implant, IUCD and sterilisation at the same sitting.",
+            "Medical: pill, implant, DMPA on day of mifepristone (DMPA may slightly raise failure of abortion); IUCD after confirmed completion.",
+            "IUCD category 1 first trimester, 2 second trimester, 4 after septic abortion.",
+            "Fertility awareness unreliable until cycles are regular.",
+          ],
+        },
+        {
+          heading: "Counselling and law",
+          points: [
+            "Voluntary, never a condition of abortion; MTP (Amendment) Act 2021 allows termination for contraceptive failure for any woman.",
+            "Follow-up at 2 weeks to confirm completion and method satisfaction.",
+          ],
+        },
+      ],
+      mustDraw: ["Table: method versus timing after surgical and medical abortion"],
+      markSplit: [
+        { part: "Rationale and return of fertility", marks: 1 },
+        { part: "Methods with timing", marks: 3 },
+        { part: "Counselling and legal points", marks: 1 },
+      ],
+      keywords: ["PAFP", "PAIUCD", "mifepristone", "MTP Act 2021", "WHO abortion care 2022"],
+    },
+  ],
+  references: [
+    "World Health Organization. Medical Eligibility Criteria for Contraceptive Use, 6th edition, 2025",
+    "WHO/Johns Hopkins CCP. Family Planning: A Global Handbook for Providers, 2022 edition",
+    "World Health Organization. Abortion Care Guideline, 2022",
+    "FSRH Clinical Guideline: Contraception After Pregnancy, 2017 (amended 2020)",
+    "CDC. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024",
+    "Ministry of Health and Family Welfare, Government of India. Standards for Female and Male Sterilization Services, 2014; Postpartum IUCD Reference Manual",
+    "International Institute for Population Sciences. National Family Health Survey (NFHS-5), 2019-21",
+    "Speroff's Clinical Gynecologic Endocrinology and Infertility, 9th edition, 2019",
+  ],
+});
+
 export default topics;

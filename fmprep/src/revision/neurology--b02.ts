@@ -217,6 +217,220 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "neurology-guillain-barre-syndrome": {
+    checked: "2026-10",
+    updated: [
+      "EAN/PNS GBS guideline 2023: IVIG within 2 weeks or PE within 4 weeks if unable to walk unaided; no second IVIG; no steroids; EGRIS and mEGOS for prognosis",
+      "SID-GBS trial 2021: second IVIG course not beneficial and more thrombotic events",
+      "MoHFW 2025: Pune Campylobacter-linked GBS cluster and outbreak response",
+      "US FDA 2025: GBS warning added to RSV vaccines for older adults",
+    ],
+    master: {
+      heading: "Master revision table - Guillain-Barre syndrome and AFP",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Acute immune-mediated **polyradiculoneuropathy**; progressive symmetrical **flaccid weakness with areflexia**, nadir **within 4 weeks**; commonest cause of AFP."],
+        ["Epidemiology", "**1-2 per 100,000/year**, male 1.5:1; axonal forms common in India; **Pune 2025 cluster** over 200 cases linked to C. jejuni in water."],
+        ["Triggers", "Infection in **two-thirds** within 6 weeks: **C. jejuni** (25-30%), CMV, EBV, Mycoplasma, hepatitis E, Zika; rarely influenza, adenovector COVID or RSV vaccines."],
+        ["Pathophysiology", "**Molecular mimicry** - anti-GM1/GD1a (AMAN), anti-GQ1b (Miller Fisher); complement and macrophage attack on node or myelin; root inflammation gives CSF protein rise."],
+        ["Variants", "**AIDP, AMAN, AMSAN, Miller Fisher** (ophthalmoplegia, ataxia, areflexia), Bickerstaff, pharyngeal-cervical-brachial, paraparetic."],
+        ["Clinical features", "Distal paraesthesia, **ascending weakness**, areflexia, back pain, **facial palsy 50%**, bulbar weakness, respiratory failure, **dysautonomia**."],
+        ["Against GBS", "Sensory level, early bladder failure, marked asymmetry, fever at onset, **CSF cells over 50**, progression beyond 4 weeks (think CIDP)."],
+        ["Investigations", "**CSF**: protein raised, cells under 50 (normal in week 1 in up to half); **NCS** demyelinating or axonal, sural sparing; K+, HIV, ECG; MRI spine if atypical."],
+        ["Respiratory monitoring", "**FVC every 4-6 h**; **20/30/40 rule** (VC under 20 mL/kg, MIP weaker than -30, MEP under 40 cmH2O); single-breath count under 20; **EGRIS**; SpO2 is late."],
+        ["Specific treatment", "If unable to walk 10 m: **IVIG 0.4 g/kg/day x 5 days** within 2 weeks or **PE 200-250 mL/kg** over 1-2 weeks within 4 weeks; never combine; **no steroids**."],
+        ["Supportive care", "Enoxaparin 40 mg SC daily, ECG and BP monitoring, atropine for bradycardia, NG feed if bulbar, turning, eye care, gabapentin for pain, early physiotherapy."],
+        ["Prognosis", "Ventilation **20-30%**; mortality **3-7%**; **80% walk at 6 months**; **mEGOS** predicts; fatigue common; recurrence 2-5%; TRF in 6-10%."],
+        ["AFP surveillance", "Child **under 15** with AFP: notify **within 24 h**, **two stools 24 h apart within 14 days**, 2-8 degrees C, **60-day follow-up**; non-polio AFP rate 2 or more per 100,000; stool adequacy 80%."],
+        ["Polio context", "India polio-free certified **27 March 2014**; last case **13 January 2011**; risks cVDPV and importation; OPV plus fractional IPV under UIP."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Suspected GBS - diagnosis and triage",
+        steps: [
+          { label: "Ascending symmetrical weakness with areflexia", detail: "Ask about diarrhoea or infection in last 6 weeks", tone: "neutral" },
+          { label: "Exclude mimics", detail: "Sensory level, early bladder, low K+, ptosis with dilated pupils, snake bite", tone: "decision" },
+          { label: "Admit; FVC, single-breath count, ECG, BP", detail: "Every suspected GBS is admitted", tone: "warn" },
+          { label: "CSF and nerve conduction", detail: "Protein raised, cells under 50; demyelinating or axonal NCS", tone: "neutral" },
+          { label: "Child under 15? Notify as AFP", detail: "Within 24 h; two stools 24 h apart within 14 days", tone: "decision" },
+          { label: "Unable to walk 10 m: IVIG or PE", detail: "IVIG 2 g/kg over 5 days within 2 weeks; PE within 4 weeks", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "GBS respiratory escalation",
+        steps: [
+          { label: "Ward: FVC every 4-6 h", detail: "MRC sum score daily, swallow check, ECG", tone: "neutral" },
+          { label: "Falling FVC or EGRIS 5 or more", detail: "Move to HDU/ICU; 2-hourly FVC", tone: "decision" },
+          { label: "Bulbar weakness or weak cough", detail: "Nil by mouth, NG tube, suction, upright", tone: "warn" },
+          { label: "20/30/40 rule breached", detail: "VC under 20 mL/kg, MIP weaker than -30, MEP under 40 cmH2O", tone: "warn" },
+          { label: "Elective intubation and ventilation", detail: "Avoid suxamethonium; consider tracheostomy if ventilated over 2 weeks", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "GBS versus mimics of acute flaccid paralysis",
+        columns: ["Feature", "GBS", "Polio / AFM", "Transverse myelitis", "Hypokalaemic paralysis"],
+        rows: [
+          ["Onset", "Days, ascending", "Fever then paralysis", "Hours to days", "Sudden, on waking"],
+          ["Symmetry", "Symmetrical", "Asymmetric", "Symmetrical", "Symmetrical"],
+          ["Sensory", "Mild distal loss", "None", "Sensory level", "None"],
+          ["Bladder", "Late, mild", "Spared", "Early retention", "Spared"],
+          ["CSF", "Protein raised, cells normal", "Pleocytosis", "Pleocytosis or normal", "Normal"],
+          ["Key test", "NCS", "Stool for virus, MRI cord", "MRI spine", "Serum K+"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**GBS** is an acute immune attack on peripheral nerves and roots after an infection.",
+            "Weakness is **ascending, symmetrical and flaccid**, with lost reflexes, peaking within 4 weeks.",
+            "It is the **commonest cause of acute flaccid paralysis** worldwide.",
+            "Incidence is **1-2 per 100,000** a year; axonal forms are common in India.",
+            "**Pune 2025** saw over 200 cases linked to Campylobacter in drinking water.",
+          ],
+        },
+        {
+          title: "Causes and pathophysiology",
+          points: [
+            "Two-thirds follow an infection, most often **Campylobacter jejuni** diarrhoea.",
+            "**Molecular mimicry**: antibodies against bacteria cross-react with nerve gangliosides.",
+            "**Anti-GM1** goes with AMAN; **anti-GQ1b** with Miller Fisher syndrome.",
+            "Root inflammation leaks protein into CSF without cells: **albuminocytological dissociation**.",
+            "**Autonomic** nerve involvement causes arrhythmia, labile BP and ileus.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**AIDP**: demyelinating, sensorimotor, commonest in the West.",
+            "**AMAN**: pure motor axonal, after Campylobacter, common in Asia.",
+            "**AMSAN**: severe sensorimotor axonal, slow recovery.",
+            "**Miller Fisher**: ophthalmoplegia, ataxia, areflexia, with anti-GQ1b.",
+            "**GBS disability score 3 or more** (cannot walk 10 m unaided) means treat.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Tingling toes and fingers, then **leg weakness climbing upwards**.",
+            "**Back pain** often comes first and is mistaken for disc disease.",
+            "**Facial weakness** in half, often both sides.",
+            "Weak cough, nasal voice and breathlessness mean **bulbar and respiratory** involvement.",
+            "A **sensory level or early bladder failure** suggests a cord lesion instead.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**CSF**: high protein, cells under 50; may be normal in week one.",
+            "**NCS**: demyelinating or axonal pattern; may be normal early.",
+            "Check **potassium**, HIV, renal function and ECG.",
+            "**MRI spine** if sensory level, early bladder failure or marked asymmetry.",
+            "Measure **FVC** at the bedside; oxygen saturation drops late.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Admit every suspected GBS**, even if still walking.",
+            "**IVIG 0.4 g/kg/day for 5 days** within 2 weeks of onset.",
+            "Or **plasma exchange**, 4-5 exchanges within 4 weeks; equally effective.",
+            "**Do not combine** PE and IVIG; do not give a second IVIG course.",
+            "**Steroids do not help** in GBS.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Check **FVC every 4-6 hours** in the early phase.",
+            "**20/30/40 rule**: VC under 20 mL/kg, MIP weaker than -30, MEP under 40 - intubate.",
+            "Continuous **ECG**; atropine for bradycardia.",
+            "**Enoxaparin 40 mg daily** until walking; turning, eye care, NG feeding if bulbar.",
+            "Treat pain with **gabapentin or pregabalin**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Children** present with pain and refusal to walk; same IVIG dose.",
+            "**Pregnancy**: IVIG and plasma exchange are both safe.",
+            "**Elderly** have more ventilation and deaths.",
+            "Use **PE where IVIG is unaffordable**; outcomes are equal.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**20-30%** need ventilation; mortality is **3-7%**.",
+            "About **80% walk by 6 months**; fatigue often persists.",
+            "Worsening after improvement within 8 weeks is **treatment-related fluctuation**; repeat IVIG.",
+            "Worsening **after 8 weeks** suggests acute-onset CIDP.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**AFP**: any child under 15 with flaccid paralysis is notified within 24 hours.",
+            "Send **two stools 24 hours apart within 14 days** in a cold chain.",
+            "Do a **60-day follow-up** for residual paralysis.",
+            "Targets: **non-polio AFP rate 2 or more per 100,000** and 80% stool adequacy.",
+            "**EAN/PNS 2023** is the current GBS guideline.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "GBS drugs at a glance",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["IVIG", "0.4 g/kg/day IV (total 2 g/kg)", "5 days, within 2 weeks of onset", "Headache, AKI, thrombosis, IgA-deficiency anaphylaxis"],
+            ["Plasma exchange", "4-5 exchanges, about 200-250 mL/kg total", "1-2 weeks, within 4 weeks of onset", "Hypotension, line sepsis, hypocalcaemia"],
+            ["Enoxaparin", "40 mg SC once daily", "Until walking independently", "Bleeding; reduce in CKD"],
+            ["Gabapentin", "300 mg at night to 300-600 mg TDS", "Weeks to months", "Sedation, dizziness"],
+            ["Atropine", "0.6 mg IV", "For symptomatic bradycardia", "Tachycardia, urinary retention"],
+          ],
+        },
+        {
+          heading: "GBS variants and antibodies",
+          columns: ["Variant", "Features", "Antibody"],
+          rows: [
+            ["AIDP", "Sensorimotor, demyelinating", "Usually none"],
+            ["AMAN", "Pure motor, after Campylobacter", "Anti-GM1, GD1a"],
+            ["AMSAN", "Severe axonal sensorimotor", "Anti-GM1, GD1a"],
+            ["Miller Fisher", "Ophthalmoplegia, ataxia, areflexia", "Anti-GQ1b"],
+            ["Pharyngeal-cervical-brachial", "Bulbar, neck, arm weakness", "Anti-GT1a"],
+          ],
+        },
+        {
+          heading: "AFP differential",
+          columns: ["Condition", "Clue", "Test"],
+          rows: [
+            ["GBS", "Ascending, symmetrical, areflexia", "CSF, NCS"],
+            ["Polio / AFM", "Fever, asymmetric, no sensory loss", "Stool for virus"],
+            ["Transverse myelitis", "Sensory level, early bladder", "MRI spine"],
+            ["Hypokalaemic paralysis", "Sudden, normal sensation", "Serum potassium"],
+            ["Botulism", "Descending, dilated pupils", "Clinical, toxin assay"],
+            ["Krait bite", "Night bite, ptosis, descending", "History, normal clotting"],
+          ],
+        },
+      ],
+      remember: [
+        "GBS: ascending, symmetrical, areflexic, nadir within 4 weeks.",
+        "Normal CSF in week one does not rule out GBS.",
+        "20/30/40 rule decides intubation; oxygen saturation falls late.",
+        "IVIG within 2 weeks, PE within 4 weeks; never both; no steroids.",
+        "Miller Fisher: eyes, ataxia, areflexia, anti-GQ1b.",
+        "AFP under 15: report in 24 hours, two stools in 14 days, review at 60 days.",
+        "Descending paralysis with dilated pupils is botulism.",
+      ],
+    },
+  },
 };
 
 export default revision;

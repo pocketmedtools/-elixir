@@ -226,6 +226,219 @@ const revision: RevisionSet = {
       ],
     },
   },
+
+  "symptom-approach-chronic-fatigue-syndrome": {
+    checked: "2026-10",
+    updated: [
+      "NICE NG206 2021: diagnose at 3 months; PEM central; graded exercise therapy removed; CBT only supportive",
+      "CDC clinical guidance 2024: IOM 2015 criteria used for diagnosis; CBT/GET recommendations withdrawn",
+      "NIH intramural deep-phenotyping study 2024 and DecodeME genetics 2025: biological evidence base",
+      "WHO post COVID-19 condition 2023 and RECOVER 2025: long COVID as a major trigger of ME/CFS",
+    ],
+    master: {
+      heading: "Chronic fatigue syndrome (ME/CFS) - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Chronic multisystem illness: profound unexplained fatigue 6 months or more, not relieved by rest, with PEM, unrefreshing sleep, cognitive or orthostatic symptoms"],
+        ["Epidemiology", "0.2-0.4% adults; women 2-3 times; peaks 10-19 and 30-39 years; over 90% undiagnosed; 25% housebound at some stage"],
+        ["Triggers", "Infection in 60-75% (EBV, Q fever, Ross River, SARS-CoV-2; 11% at 6 months in Dubbo); female sex, genetics"],
+        ["Pathogenesis", "Immune (low NK function, autoantibodies), post-infective, energy metabolism (day-2 CPET fall), autonomic (POTS), HPA, neuroinflammation, central sensitisation, perpetuating behaviours"],
+        ["CDC Fukuda 1994", "6 months plus 4 of 8: memory, sore throat, tender nodes, myalgia, arthralgia, new headache, unrefreshing sleep, PEM over 24 h"],
+        ["IOM 2015", "Impairment over 6 months, PEM, unrefreshing sleep, plus cognitive impairment or orthostatic intolerance"],
+        ["NICE 2021", "Suspect at 6 weeks (4 in children), diagnose at 3 months; severity mild, moderate, severe, very severe"],
+        ["Examination", "Usually normal; NASA lean test (HR rise 30 or more = POTS); any objective sign points elsewhere"],
+        ["Exclusion panel", "Urine, CBC, ferritin, renal, LFT, TSH, ESR/CRP, calcium, phosphate, HbA1c, CK; add B12, vitamin D, HIV, TB, coeliac as indicated"],
+        ["Differentials", "Anaemia, hypothyroidism, diabetes, TB, depression, sleep apnoea, Addison, fibromyalgia, deconditioning"],
+        ["Management", "Validate; pacing within energy envelope; no fixed GET; supportive CBT; sleep, pain, orthostatic measures; treat depression"],
+        ["Severe disease", "Home visits, low-stimulus care, nutrition, pressure care; avoid unnecessary exertion in hospital"],
+        ["Prognosis", "Adults: full recovery about 5%, 40% improve; children better"],
+        ["Latest", "NICE 2021 removed GET; CDC uses IOM 2015; NIH 2024, DecodeME 2025; long COVID link"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Chronic fatigue - diagnostic pathway to ME/CFS",
+        steps: [
+          { label: "Fatigue over 6 weeks with functional impact", detail: "Describe a typical day; record function in numbers", tone: "neutral" },
+          { label: "Red flags?", detail: "Weight loss, fever, nodes, focal signs, raised CRP, age over 60, suicidal ideation", tone: "warn" },
+          { label: "Exclusion panel once, together", detail: "Urine, CBC, ferritin, renal, LFT, TSH, ESR/CRP, calcium, HbA1c, CK; PHQ-9, STOP-BANG" },
+          { label: "Is post-exertional malaise present?", detail: "Crash 12-48 h after exertion, lasting days", tone: "decision" },
+          { label: "Apply criteria", detail: "Fukuda: 6 months plus 4 of 8; IOM: PEM, unrefreshing sleep, cognitive or orthostatic; NICE: 3 months" },
+          { label: "Diagnose ME/CFS and plan care", detail: "Pacing, symptom control, support; review every 6 months", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "ME/CFS management ladder",
+        steps: [
+          { label: "Validate, explain, care plan", detail: "Named diagnosis; real illness; realistic goals", tone: "good" },
+          { label: "Energy management (pacing)", detail: "Stay inside energy envelope; rest before exhaustion; activity diary" },
+          { label: "Symptom control", detail: "Sleep hygiene; amitriptyline 10-25 mg at night; fluids 2-3 L, salt, compression for POTS" },
+          { label: "Supportive CBT and treat comorbid depression", detail: "CBT not curative; sertraline 50 mg if depressed" },
+          { label: "Specialist ME/CFS team", detail: "Flexible physiotherapy below baseline; fludrocortisone or midodrine for POTS" },
+          { label: "Severe or very severe", detail: "Home visits, low stimulus, nutrition, pressure care", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "ME/CFS versus depression versus deconditioning",
+        columns: ["Feature", "ME/CFS", "Depression", "Deconditioning"],
+        rows: [
+          ["Response to activity", "Delayed crash (PEM)", "Mood and energy improve", "Steady improvement"],
+          ["Motivation", "Wants to do more but cannot", "Anhedonia, low drive", "Normal"],
+          ["Key extra features", "Unrefreshing sleep, brain fog, orthostatic intolerance", "Guilt, worthlessness, suicidal thoughts", "Recent bed rest or illness"],
+          ["Treatment", "Pacing, symptom control", "SSRI, psychotherapy, activation", "Graded exercise"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**ME/CFS** is a chronic multisystem illness with profound fatigue not relieved by rest.",
+            "Its hallmark is **post-exertional malaise**: symptoms worsen 12-48 hours after exertion.",
+            "Affects about **0.2-0.4%** of adults; women 2-3 times more than men.",
+            "Over **90%** are undiagnosed; about a quarter become housebound at some stage.",
+            "Coded as a **neurological disease** (ICD-11 8E49), not a psychiatric one.",
+          ],
+        },
+        {
+          title: "Causes and pathophysiology",
+          points: [
+            "**Infection** triggers most cases: EBV, Q fever, Ross River virus, SARS-CoV-2.",
+            "About **11%** develop CFS 6 months after these infections (Dubbo cohort).",
+            "**Immune**: low NK-cell function, T-cell exhaustion, receptor autoantibodies.",
+            "**Energy metabolism**: peak VO2 falls on day 2 of a 2-day exercise test.",
+            "**Autonomic**: POTS and reduced cerebral blood flow on standing.",
+            "Also mild **hypocortisolism**, neuroinflammation, central sensitisation and genetic risk.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Fukuda 1994 (CDC)**: fatigue 6 months or more plus 4 of 8 symptoms.",
+            "The 8: memory, sore throat, tender nodes, muscle pain, joint pain, new headache, unrefreshing sleep, **PEM**.",
+            "**IOM 2015**: impairment over 6 months, PEM, unrefreshing sleep, plus cognitive or orthostatic symptoms.",
+            "**NICE 2021**: suspect at 6 weeks, diagnose at 3 months.",
+            "Severity: **mild, moderate, severe** (housebound), very severe (bedbound).",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Previously active person who **never recovers** after a viral illness.",
+            "Ask: **what happens the day after** you do more than usual?",
+            "**Unrefreshing sleep**, brain fog, myalgia, new headaches, sore throat.",
+            "**Orthostatic intolerance**: dizziness and palpitations on standing.",
+            "Examination is **usually normal**; NASA lean test HR rise 30 or more suggests POTS.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "Exclude **anaemia, hypothyroidism, diabetes**, CKD, liver disease, Addison disease.",
+            "In India always consider **TB**, HIV, hepatitis and post-dengue or post-chikungunya fatigue.",
+            "**Depression**: anhedonia, and activity improves mood; ME/CFS crashes after activity.",
+            "**Sleep apnoea**: snoring, STOP-BANG 3 or more.",
+            "**Fibromyalgia** overlaps; pain dominates.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**No diagnostic test**; do one exclusion panel, not repeated testing.",
+            "Panel: **urine, CBC, ferritin, renal, LFT, TSH, ESR/CRP**, calcium, phosphate, HbA1c, CK.",
+            "Add B12, vitamin D, HIV, **TB tests**, coeliac serology only as indicated.",
+            "Raised **CRP or ESR** is not ME/CFS; look for another cause.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Validate**: tell the patient the illness is real and give the diagnosis.",
+            "**Pacing**: stay inside the energy envelope; rest before exhaustion; avoid boom-bust.",
+            "**Graded exercise therapy** with fixed increments is no longer recommended (NICE 2021).",
+            "Activity only via specialist physio, **flexible**, starting below baseline.",
+            "**CBT** is supportive, not curative.",
+            "Sleep hygiene; **amitriptyline 10 mg** at night for sleep and pain.",
+            "**Fluids 2-3 L and salt** with compression for orthostatic intolerance.",
+          ],
+        },
+        {
+          title: "Special groups and severe disease",
+          points: [
+            "**Children**: suspect at 4 weeks; flexible school plan; better prognosis.",
+            "**Severe disease**: home visits, low-stimulus room, nutrition, pressure care.",
+            "**Elderly**: new fatigue after 60 is usually organic; investigate.",
+            "**Long COVID**: exclude organ damage, then screen for PEM and POTS; pace.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer to a **specialist ME/CFS team** or physician to confirm.",
+            "Urgent referral for **red flags**: weight loss, fever, nodes, focal signs, suicidal thoughts.",
+            "Review **every 6 months**; reassess diagnosis if new symptoms appear.",
+            "Adults: full recovery about **5%**, 40% improve; children do better.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**NICE NG206 2021** removed GET and made PEM central.",
+            "**CDC** now uses IOM 2015 criteria and dropped CBT/GET advice.",
+            "**NIH 2024** and **DecodeME 2025** support a biological basis.",
+            "**Long COVID** is now the largest known trigger.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Symptom drugs in ME/CFS (none curative)",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Amitriptyline", "10 mg oral at night, up to 25-50 mg", "Review at 4-6 weeks", "Drowsiness, dry mouth, worsens orthostasis"],
+            ["Paracetamol", "500 mg-1 g oral 6-8 hourly", "As needed", "Max 4 g/day"],
+            ["Duloxetine", "30-60 mg oral daily", "Review at 4-8 weeks", "Nausea, raised BP"],
+            ["Pregabalin", "75-150 mg oral twice daily", "Titrate", "Dizziness, sedation, misuse"],
+            ["Sertraline", "25-50 mg oral daily", "6 months after remission", "GI upset; start low"],
+            ["Fludrocortisone", "0.1 mg oral daily (specialist)", "Long-term for POTS", "Hypokalaemia, oedema"],
+            ["Midodrine", "2.5-10 mg oral three times daily (specialist)", "Daytime only", "Supine hypertension"],
+          ],
+        },
+        {
+          heading: "Criteria compared",
+          columns: ["Feature", "Fukuda 1994", "IOM 2015", "NICE 2021"],
+          rows: [
+            ["Duration", "6 months", "Over 6 months", "3 months"],
+            ["PEM", "Optional", "Mandatory", "Mandatory"],
+            ["Other", "4 of 8 symptoms", "Unrefreshing sleep plus cognitive or orthostatic", "Unrefreshing sleep and cognitive difficulty"],
+          ],
+        },
+        {
+          heading: "Graded exercise versus pacing",
+          columns: ["Aspect", "Graded exercise (old)", "Pacing (current)"],
+          rows: [
+            ["Basis", "Deconditioning model", "Limited energy envelope"],
+            ["Method", "Fixed increments", "Flexible, symptom-led"],
+            ["Risk", "PEM and relapse", "Fewer crashes"],
+            ["Status", "Not recommended (NICE 2021)", "First-line"],
+          ],
+        },
+      ],
+      remember: [
+        "**PEM is the hallmark**: the crash comes 1-2 days after exertion.",
+        "Fukuda: **6 months plus 4 of 8**; IOM: PEM, sleep, plus cognitive or orthostatic.",
+        "Fukuda 8 - **\"4 S and 4 P\"**: sore throat, sleep, short-term memory, sore nodes; muscle, joint, head pain, PEM.",
+        "**Exclude first**: CBC, ferritin, TSH, HbA1c, renal, liver, CRP, calcium, CK, urine.",
+        "**Depression improves with activity; ME/CFS crashes after it.**",
+        "**No GET; yes pacing** (NICE 2021).",
+        "**CBT supports, it does not cure.**",
+      ],
+    },
+  },
 };
 
 export default revision;
