@@ -969,4 +969,495 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "preventive-genetic-counselling",
+  title: "Genetic Counselling and Genetic Disorders",
+  oneLiner:
+    "**Genetic disorders** are classified as **chromosomal, single-gene (Mendelian), multifactorial and mitochondrial**; **genetic counselling** is the process of helping people understand and adapt to the medical, psychological and familial implications of genetic contributions to disease - **prospective** when carriers are identified before an affected child is born (premarital or antenatal thalassaemia and sickle cell screening) and **retrospective** after a disorder has occurred in the family - delivered **non-directively**, with informed consent and confidentiality, and within the **PCPNDT and MTP Acts** in India.",
+  frequency: "common",
+  keywords: [
+    "genetic counselling",
+    "prospective genetic counselling",
+    "retrospective genetic counselling",
+    "chromosomal disorders",
+    "Down syndrome",
+    "thalassaemia",
+    "sickle cell disease",
+    "haemophilia",
+    "autosomal recessive",
+    "X-linked",
+    "multifactorial inheritance",
+    "mitochondrial inheritance",
+    "consanguinity",
+    "pedigree",
+    "prenatal diagnosis",
+    "NIPT",
+    "chorionic villus sampling",
+    "amniocentesis",
+    "NSCAEM",
+    "eugenics",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Genetic counselling** (NSGC 2006): the process of helping people **understand and adapt to the medical, psychological and familial implications** of genetic contributions to disease - integrating risk assessment from family history, education about inheritance, testing and prevention, and counselling for informed choice. [NSGC 2006]",
+        "Park's working definition: a communication process dealing with the **occurrence or risk of recurrence of a genetic disorder in a family**, to help the family make decisions appropriate to their risk and goals. [Park 28e]",
+        "Globally about **6% of births (around 8 million a year)** have a serious birth defect of wholly or partly genetic origin, and genetic disorders account for a large share of infant deaths once infections are controlled. [March of Dimes 2006] [WHO 2023]",
+        "In India **beta-thalassaemia carrier frequency is about 3-4%** (varying from 1% to over 15% between communities), with an estimated **10,000-15,000 children born with thalassaemia major each year**. [MoHFW Haemoglobinopathies 2016]",
+        "**Sickle cell gene** is concentrated in tribal populations of central, western and southern India (trait prevalence up to 20-40% in some groups), the basis of the **National Sickle Cell Anaemia Elimination Mission (2023)**. [NSCAEM 2023]",
+        "**Down syndrome** occurs in about **1 in 800-1,000 live births**, congenital hypothyroidism in about **1 in 1,100-1,200 newborns** in Indian studies, and Duchenne muscular dystrophy in about **1 in 3,500-5,000 male births**. [ICMR 2018] [Harrison 22e]",
+        "**Consanguineous marriage** (about one in ten marriages in India, much higher in parts of South India and some communities) raises the risk of autosomal recessive disease. [NFHS-5]",
+        "As infant mortality falls (India IMR 27, SRS 2021), the **relative share of congenital and genetic causes rises** - genetic services become a public health priority. [SRS 2021]",
+      ],
+    },
+    {
+      heading: "Classification of genetic disorders",
+      points: [
+        "**Chromosomal disorders**: numerical (aneuploidy - **trisomy 21, 18, 13; Turner 45,X; Klinefelter 47,XXY**) and structural (deletion, duplication, translocation, inversion, ring, and **microdeletions** such as 22q11.2 DiGeorge). [Harrison 22e]",
+        "**Single-gene (Mendelian) disorders**: **autosomal dominant** (Huntington disease, ADPKD, Marfan, NF1, familial hypercholesterolaemia, achondroplasia), **autosomal recessive** (thalassaemia, sickle cell disease, cystic fibrosis, PKU, SMA, Wilson disease, CAH). [Harrison 22e]",
+        "**X-linked recessive** (haemophilia A and B, Duchenne and Becker muscular dystrophy, **G6PD deficiency**, red-green colour blindness), **X-linked dominant** (hypophosphataemic rickets, Rett syndrome) and **Y-linked** (some male infertility genes). [Harrison 22e]",
+        "**Multifactorial (polygenic plus environment)**: **neural tube defects, cleft lip and palate, congenital heart disease, pyloric stenosis, club foot, developmental dysplasia of hip**, and adult diseases such as type 2 diabetes, hypertension and schizophrenia. [Park 28e]",
+        "**Mitochondrial disorders**: maternally inherited mtDNA mutations - **LHON, MELAS, MERRF** - with variable severity due to **heteroplasmy**. [Harrison 22e]",
+        "**Somatic genetic disorders**: acquired mutations in somatic cells causing **cancer**; germline cancer syndromes (BRCA1/2, Lynch, Li-Fraumeni) are single-gene disorders with cancer predisposition. [Harrison 22e]",
+        "Special mechanisms are classed separately in some texts: **trinucleotide repeat disorders** (fragile X, Huntington, myotonic dystrophy) and **imprinting disorders** (Prader-Willi, Angelman). [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Mechanisms that shape inheritance and risk",
+      points: [
+        "**Autosomal dominant**: one mutant allele causes disease; each child of an affected parent has a **50% risk**; vertical transmission; male-to-male transmission possible; often **gain-of-function or haploinsufficiency**. [Harrison 22e]",
+        "**Autosomal recessive**: both alleles mutant, usually **loss of enzyme function**; two carrier parents have **25% affected, 50% carrier, 25% unaffected** children each pregnancy; horizontal pattern; consanguinity increases risk. [Harrison 22e]",
+        "**X-linked recessive**: carrier mother - **50% of sons affected and 50% of daughters carriers**; affected father - **all daughters carriers, no sons affected** (no male-to-male transmission). [Harrison 22e]",
+        "**Penetrance** (proportion of gene carriers who show disease) and **variable expressivity** (range of severity) explain skipped generations and mild cases in AD disorders such as NF1 and BRCA. [Harrison 22e]",
+        "**Anticipation**: earlier onset and greater severity in successive generations from **expanding trinucleotide repeats** (Huntington - paternal; myotonic dystrophy and fragile X - maternal expansion). [Harrison 22e]",
+        "**Genomic imprinting**: parent-of-origin expression - loss of paternal 15q11-13 gives **Prader-Willi**, loss of maternal gives **Angelman** syndrome. [Harrison 22e]",
+        "**Lyonisation (X-inactivation)** explains **manifesting female carriers** of haemophilia or DMD; **germline mosaicism** explains recurrence after an apparently new mutation (counsel a small recurrence risk). [Harrison 22e]",
+        "**Nondisjunction** in maternal meiosis I increases with maternal age - Down syndrome risk is about **1 in 1,250 at 25, 1 in 350 at 35, 1 in 100 at 40 and 1 in 30 at 45 years**. [Williams Obstetrics 26e]",
+      ],
+    },
+    {
+      heading: "Clinical recognition - when to suspect a genetic disorder",
+      points: [
+        "**Dysmorphic features** with developmental delay or intellectual disability - Down syndrome (upslanting palpebral fissures, flat nasal bridge, single palmar crease, hypotonia, sandal gap). [Harrison 22e]",
+        "**Multiple congenital anomalies**, ambiguous genitalia, short stature or failure to thrive without an obvious cause. [Harrison 22e]",
+        "**Chronic anaemia from infancy** needing transfusion with hepatosplenomegaly and frontal bossing (thalassaemia major), or painful crises, dactylitis and recurrent infection (sickle cell disease). [MoHFW Haemoglobinopathies 2016]",
+        "**Bleeding into joints or after circumcision** in a boy (haemophilia), **proximal weakness with calf pseudohypertrophy and Gowers sign** in a boy of 3-5 years (DMD), and **drug-induced haemolysis** after primaquine or dapsone (G6PD deficiency). [Harrison 22e]",
+        "**Recurrent pregnancy loss, stillbirth or infertility** (balanced translocation in a parent, Klinefelter, Y-chromosome microdeletion). [RCOG 2023]",
+        "Adult clues: **cancer at a young age or multiple relatives with the same cancer** (BRCA, Lynch), **premature coronary disease with tendon xanthomas** (familial hypercholesterolaemia), progressive movement disorder with family history (Huntington). [Harrison 22e]",
+        "**Unexplained neonatal death, seizures, metabolic acidosis or hypoglycaemia** - inborn errors of metabolism. [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Genetic counselling - principles and components",
+      points: [
+        "**Accurate diagnosis** of the proband is the foundation - counselling on a wrong diagnosis gives a wrong risk. [Park 28e]",
+        "**Three-generation pedigree** with consanguinity, miscarriages, stillbirths and deaths records the inheritance pattern. [NSGC 2022]",
+        "**Risk estimation and communication** in plain language with numbers and their meaning (for example '1 in 4 each pregnancy, every pregnancy'), using visual aids. [NSGC 2022]",
+        "**Non-directiveness**: present all options - accept the risk, avoid pregnancy, adopt, use donor gametes, prenatal diagnosis with or without termination, PGT - and **support the couple's own decision**. [WHO 1998] [NSGC 2022]",
+        "**Autonomy, voluntariness, informed consent, confidentiality and equity** are the ethical principles; testing is never coerced. [ICMR Ethical Guidelines 2017]",
+        "**Psychological support** for guilt, blame (often directed at the woman), grief and stigma, and **follow-up counselling** after results. [NSGC 2022]",
+        "**Cascade testing** - offering carrier testing to relatives of a carrier or affected person - is the most efficient way to find at-risk couples. [MoHFW Haemoglobinopathies 2016]",
+      ],
+    },
+    {
+      heading: "Prospective and retrospective genetic counselling",
+      points: [
+        "**Prospective genetic counselling** identifies **heterozygous carriers before an affected child is born** and explains the risk of having affected children if they marry or reproduce with another carrier of the same gene. [Park 28e]",
+        "Prospective counselling works best for **common recessive disorders with a reliable carrier test** - thalassaemia (HbA2 on HPLC), sickle cell (solubility test, HPLC) and Tay-Sachs - through **premarital, school or college and antenatal screening**. [Park 28e]",
+        "Options in prospective counselling: **avoid carrier-carrier marriage** (Sardinia and Cyprus models; sickle cell genetic status cards in India), or, for carrier couples, **prenatal diagnosis in every pregnancy**. [NSCAEM 2023]",
+        "**Retrospective genetic counselling** is given **after a hereditary disorder has already occurred** in the family - most counselling in India is still retrospective. [Park 28e]",
+        "Options in retrospective counselling (Park): **contraception, sterilisation, termination of pregnancy after prenatal diagnosis**, and **artificial insemination by donor**; modern additions are **PGT with IVF, donor gametes and adoption**. [Park 28e] [ART Act 2021]",
+        "Prospective counselling is truly **preventive** (primary prevention of affected births), while retrospective counselling prevents **recurrence** in the same family. [Park 28e]",
+      ],
+    },
+    {
+      heading: "Indications for genetic counselling in India",
+      points: [
+        "**Maternal age 35 years or more** at delivery (now all pregnant women are offered aneuploidy screening regardless of age). [ACOG 2020] [PCPNDT Act]",
+        "**Previous child or fetus with a chromosomal abnormality, neural tube defect, congenital anomaly or known genetic disease**. [PCPNDT Act]",
+        "**Known carrier status** - thalassaemia or sickle cell trait in one or both partners, or a carrier of an X-linked disorder such as haemophilia or DMD. [MoHFW Haemoglobinopathies 2016]",
+        "**Family history** of intellectual disability, physical deformity, spasticity, muscular dystrophy, bleeding disorder or other genetic disease in either partner. [PCPNDT Act]",
+        "**Two or more spontaneous abortions, stillbirths or neonatal deaths**, and **exposure to teratogens** (valproate, isotretinoin, warfarin, methotrexate, radiation, rubella, CMV) - these are the PCPNDT Section 4(3) indications for prenatal diagnosis. [PCPNDT Act]",
+        "**Abnormal screening result** - raised risk on combined or quadruple test, high-risk NIPT, increased nuchal translucency (3.5 mm or more) or anomalies on ultrasound. [FOGSI 2023]",
+        "**Consanguineous couples**, infertile couples (azoospermia, premature ovarian insufficiency), and adults with **familial cancer, cardiomyopathy, familial hypercholesterolaemia or Huntington disease** in relatives. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Pedigree analysis and recurrence risk",
+      points: [
+        "Standard pedigree symbols: **square male, circle female, filled = affected, half-filled = carrier, dot in circle = X-linked carrier, double line = consanguinity, arrow = proband, diagonal line = deceased**. [NSGC 2022]",
+        "**Down syndrome recurrence**: free trisomy 21 about **1%** (or the age risk if higher); **Robertsonian translocation carrier mother 10-15%**, carrier father about 2-5%; **21;21 translocation carrier 100%**. [Harrison 22e]",
+        "**Neural tube defect recurrence** after one affected child is about **2-5% (roughly 10-fold the background)** and about 10% after two, reduced by high-dose periconceptional folic acid. [Park 28e]",
+        "**Multifactorial recurrence** is higher when the proband is severely affected, when more relatives are affected, and when the proband is of the **less commonly affected sex** (for example a girl with pyloric stenosis). [Harrison 22e]",
+        "**First-cousin marriage** adds about **2-3% to the background 2-3% risk** of a serious birth defect, because first cousins share one-eighth of their genes. [NSGC 2002]",
+        "**Sporadic AD disorder in a child of unaffected parents** (achondroplasia, NF1): recurrence is low (around 1%) but not zero because of germline mosaicism. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Investigations - carrier, prenatal and newborn testing",
+      points: [
+        "**Thalassaemia carrier screening**: CBC with **MCV under 80 fL and MCH under 27 pg**, NESTROFT as a cheap field screen, and **HbA2 over 3.5% on HPLC** to confirm beta-thalassaemia trait (iron deficiency can lower HbA2). [MoHFW Haemoglobinopathies 2016]",
+        "**Sickle cell screening**: **solubility test or point-of-care test** in the field, confirmed by **HPLC or electrophoresis**; screen the partner when one is positive. [NSCAEM 2023]",
+        "**First-trimester combined screening (11 to 13+6 weeks)**: nuchal translucency + free beta-hCG + PAPP-A detects about **85-90% of trisomy 21 at 5% false-positive rate**; the **quadruple test (15-20 weeks)** detects about 80%. [ACOG 2020]",
+        "**Cell-free DNA (NIPT)** from 10 weeks detects **over 99% of trisomy 21** with false-positive rate under 0.1%, but it is still a **screening test - a positive result needs invasive confirmation**. [ACMG 2023]",
+        "**Chorionic villus sampling at 10-13 weeks** and **amniocentesis from 15 weeks** give fetal DNA for karyotype, QF-PCR, FISH, chromosomal microarray or mutation analysis; procedure-related loss is about **0.1-0.3%** in experienced hands. [ACOG 2020]",
+        "**Chromosomal microarray** is first-line for a fetus with structural anomalies and for children with unexplained developmental delay or multiple anomalies; **exome sequencing** follows a non-diagnostic microarray. [ACMG 2021]",
+        "**Newborn screening** in India is state-led - congenital hypothyroidism (TSH), G6PD deficiency, CAH, galactosaemia, PKU and haemoglobinopathies - and **RBSK screens children 0-18 years for 32 conditions (4Ds)** with District Early Intervention Centres. [RBSK 2013]",
+        "**Preimplantation genetic testing (PGT-M, PGT-A, PGT-SR)** on IVF embryos is permitted under the ART Act 2021 only for genetic disease, **never for sex selection**. [ART Act 2021]",
+      ],
+    },
+    {
+      heading: "Management of common genetic disorders in primary care",
+      points: [
+        "**Thalassaemia major**: regular transfusion every 2-5 weeks to keep **pre-transfusion Hb 9.5-10.5 g/dL**, with **iron chelation** once serum ferritin exceeds about 1,000 ng/mL or after 10-20 transfusions (see the drug table). [TIF 2021]",
+        "**Sickle cell disease**: **hydroxyurea** for all children from 9 months and adults with frequent crises, **penicillin prophylaxis to 5 years**, pneumococcal and other vaccines, folic acid, hydration, and early treatment of fever. [NSCAEM 2023] [NHLBI 2014]",
+        "**Haemophilia**: factor VIII or IX replacement (free under NHM in many states), avoid IM injections and NSAIDs, prophylaxis in severe disease; **emicizumab** for prophylaxis in haemophilia A. [WFH 2020]",
+        "**Down syndrome**: echocardiography at birth, **thyroid function at birth, 6 months, 12 months and then yearly**, hearing and vision checks, early intervention, and screening for atlantoaxial instability symptoms. [AAP 2022]",
+        "**G6PD deficiency**: avoid **primaquine (test before radical cure), dapsone, nitrofurantoin, sulfonamides and fava beans**; India's malaria policy requires G6PD testing where available. [NCVBDC 2023]",
+        "**Inborn errors**: dietary therapy - phenylalanine-restricted diet in PKU, lactose-free diet in galactosaemia - started early prevents intellectual disability (euthenics). [Nelson 22e]",
+        "**Curative options**: **haematopoietic stem cell transplant** for thalassaemia and sickle cell (Thalassaemia Bal Sewa Yojana funds HSCT), and **gene therapy** now approved abroad for sickle cell and haemophilia. [FDA 2023]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Pregnancy in a carrier couple**: counsel at the first visit, offer **CVS at 10-13 weeks** for mutation analysis, and discuss MTP options before results arrive. [MoHFW Haemoglobinopathies 2016]",
+        "**Pregnancy on antiepileptics**: **valproate** carries about 10% malformation risk and neurodevelopmental harm - switch before conception where possible (MHRA and EMA restrictions) and give folic acid 5 mg. [MHRA 2024]",
+        "**Diabetes in pregnancy**: poor periconceptional glycaemic control raises congenital heart disease and NTD risk - aim for HbA1c under 6.5% before conception. [ADA 2025]",
+        "**Testing children**: predictive testing for **adult-onset untreatable disorders (Huntington) is deferred** until the child can consent; testing for childhood-onset treatable disease is done. [ASHG 2015]",
+        "**Low-resource settings**: NESTROFT, solubility tests and point-of-care sickle tests allow community screening without HPLC; referral to NIDAN Kendras or medical college genetic units for confirmation and prenatal diagnosis. [DBT UMMID 2019]",
+        "**Elderly and adults**: late-onset genetic disease (FH, hereditary cancers, ADPKD) needs cascade screening of relatives. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Ethical and legal framework in India",
+      points: [
+        "**PCPNDT Act 1994 (amended 2003)**: prenatal diagnostic techniques only in **registered facilities for listed conditions** - chromosomal abnormalities, genetic metabolic disease, haemoglobinopathies, sex-linked disease, congenital anomalies - with **written consent (Form G)** and **sex determination strictly prohibited** (see the Sex ratio and PCPNDT topic). [PCPNDT Act]",
+        "**MTP (Amendment) Act 2021**: up to 20 weeks on one doctor's opinion, **20-24 weeks** for special categories including fetal anomaly on two doctors' opinion, and **beyond 24 weeks for substantial fetal abnormalities** on the decision of a State Medical Board. [MTP Amendment 2021]",
+        "**ART (Regulation) Act 2021**: regulates IVF, gamete donation and PGT, prohibits sex selection and sale of embryos. [ART Act 2021]",
+        "**Confidentiality versus duty to relatives**: encourage the patient to inform at-risk relatives; disclosure without consent is justified only to prevent serious harm, after counselling. [ICMR Ethical Guidelines 2017]",
+        "**Incidental (secondary) findings** from exome or genome sequencing must be handled under prior consent, following the **ACMG secondary findings list** of actionable genes. [ACMG 2023]",
+        "**Eugenics** (positive - encouraging reproduction of the 'fit'; negative - discouraging carriers) is historically discredited and coercive; modern genetic counselling rests on **individual autonomy**, while **euthenics** improves the environment so genotypes express less disease (PKU diet). [Park 28e]",
+      ],
+    },
+    {
+      heading: "Prevention and national programme links",
+      points: [
+        "**Primary prevention**: periconceptional **folic acid**, rubella vaccination (MR in UIP), avoiding teratogens, **completing childbearing before 35**, avoiding consanguinity where the family carries a recessive disorder, and **carrier screening with prospective counselling**. [Park 28e]",
+        "**Secondary prevention**: prenatal diagnosis, newborn screening (hypothyroidism, CAH, G6PD) and early treatment to prevent disability. [Park 28e]",
+        "**Tertiary prevention**: transfusion and chelation, physiotherapy in DMD, early intervention in Down syndrome, and rehabilitation through DEICs. [RBSK 2013]",
+        "**National Sickle Cell Anaemia Elimination Mission** (launched 1 July 2023, Shahdol): screening **7 crore people aged 0-40 years in 17 states** by 2025-26, **genetic status cards**, counselling and care, aiming to eliminate sickle cell as a public health problem by **2047**. [NSCAEM 2023]",
+        "**MoHFW Prevention and Control of Haemoglobinopathies in India (2016)**: antenatal screening at the first visit, partner testing, prenatal diagnosis, and free transfusion and chelation. [MoHFW Haemoglobinopathies 2016]",
+        "**DBT UMMID initiative (2019)**: **NIDAN Kendras** for counselling, prenatal testing and diagnosis, and newborn screening in aspirational districts; **National Policy for Rare Diseases 2021** gives up to **Rs 50 lakh per patient** at Centres of Excellence. [DBT UMMID 2019] [NPRD 2021]",
+      ],
+    },
+    {
+      heading: "Latest updates (2023-2026)",
+      points: [
+        "**NSCAEM (July 2023)** - India's first national mission on a genetic disorder; population screening, genetic status cards and hydroxyurea access at AAMs. [NSCAEM 2023]",
+        "**ACMG 2023 practice guideline** recommends **cfDNA screening over traditional serum screening** for trisomies 21, 18 and 13 in all singleton and twin pregnancies. [ACMG 2023]",
+        "**ACMG 2021** recommends **tiered carrier screening** - offering all pregnant patients and those planning pregnancy screening for conditions with carrier frequency of 1 in 200 or more (Tier 3), irrespective of ethnicity. [ACMG 2021]",
+        "**First CRISPR-based therapy (exa-cel) and lentiviral gene therapy** were approved by the US FDA in December 2023 for sickle cell disease, and later for transfusion-dependent beta-thalassaemia. [FDA 2023]",
+        "**Genome India Project** released data from about **10,000 whole genomes** of Indians in January 2025, supporting population-specific carrier and variant databases. [DBT Genome India 2025]",
+        "**NPRD 2021** support was raised to **Rs 50 lakh per patient** for notified rare diseases treated at Centres of Excellence, with a digital portal for crowdfunding. [NPRD 2021]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Most asked: **classification of genetic disorders with examples**, **prospective versus retrospective counselling**, and **indications for genetic counselling**. [Park 28e]",
+        "Prospective = **carriers identified before an affected child** (premarital thalassaemia screening); retrospective = **after the first affected child** - do not reverse them. [Park 28e]",
+        "Always say counselling is **non-directive**, and mention **PCPNDT and MTP Act 2021** limits - examiners penalise answers that ignore the law. [PCPNDT Act]",
+        "Know the recurrence risks: **AD 50%, AR 25%, X-linked carrier mother 50% of sons, NTD 2-5%, free trisomy 21 about 1%**. [Harrison 22e]",
+        "Viva favourite: **'Is NIPT diagnostic?'** - no, a positive cfDNA result must be confirmed by CVS or amniocentesis. [ACMG 2023]",
+        "Draw a **pedigree with standard symbols** and a table of inheritance patterns - it secures easy marks. [Park 28e]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Classification of genetic disorders with examples",
+      columns: ["Category", "Mechanism", "Examples", "Recurrence risk"],
+      rows: [
+        ["Chromosomal - numerical", "Nondisjunction (aneuploidy)", "Trisomy 21, 18, 13; Turner 45,X; Klinefelter 47,XXY", "Free trisomy 21 about 1% or age risk"],
+        ["Chromosomal - structural", "Deletion, translocation, inversion, microdeletion", "Robertsonian Down syndrome, cri du chat, 22q11.2 deletion", "Up to 10-15% if mother carries translocation"],
+        ["Autosomal dominant", "One mutant allele", "Huntington, ADPKD, Marfan, NF1, FH, achondroplasia", "50% each child of affected parent"],
+        ["Autosomal recessive", "Two mutant alleles", "Thalassaemia, sickle cell, cystic fibrosis, PKU, SMA, Wilson", "25% when both parents carriers"],
+        ["X-linked recessive", "Mutant allele on X; males hemizygous", "Haemophilia, DMD, G6PD deficiency, colour blindness", "50% of sons of carrier mother"],
+        ["Multifactorial", "Many genes plus environment", "NTD, cleft lip/palate, CHD, pyloric stenosis, club foot", "2-5% after one affected child"],
+        ["Mitochondrial", "mtDNA mutation, maternal transmission", "LHON, MELAS, MERRF", "Variable (heteroplasmy); not from father"],
+      ],
+    },
+    {
+      heading: "Prospective versus retrospective genetic counselling",
+      columns: ["Feature", "Prospective", "Retrospective"],
+      rows: [
+        ["Timing", "Before any affected child is born", "After a disorder has occurred in the family"],
+        ["Who is counselled", "Carriers found by screening", "Parents and relatives of an affected person"],
+        ["Typical disorders", "Thalassaemia, sickle cell, Tay-Sachs (reliable carrier test)", "Any genetic disorder, including chromosomal and multifactorial"],
+        ["Setting", "Premarital, school, college, antenatal screening", "Paediatric, obstetric or genetic clinic"],
+        ["Options", "Avoid carrier-carrier marriage; prenatal diagnosis in each pregnancy", "Contraception, sterilisation, PND and MTP, donor insemination, PGT, adoption"],
+        ["Level of prevention", "Primary - prevents first affected birth", "Prevents recurrence"],
+        ["Indian example", "Sickle cell genetic status cards (NSCAEM)", "Couple with a thalassaemic child offered CVS in next pregnancy"],
+      ],
+    },
+    {
+      heading: "Prenatal screening and diagnostic tests",
+      columns: ["Test", "Timing", "Detection / accuracy", "Key point"],
+      rows: [
+        ["Combined test (NT + free beta-hCG + PAPP-A)", "11 to 13+6 weeks", "About 85-90% of trisomy 21 at 5% FPR", "Screening; NT 3.5 mm or more needs further work-up"],
+        ["Quadruple test (AFP, hCG, uE3, inhibin A)", "15-20 weeks", "About 80% of trisomy 21", "High AFP suggests open NTD"],
+        ["Cell-free DNA (NIPT)", "From 10 weeks", "Over 99% of trisomy 21; FPR under 0.1%", "Still screening; confirm positives invasively"],
+        ["Anomaly scan", "18-22 weeks", "Detects most major structural anomalies", "Soft markers alter aneuploidy risk"],
+        ["Chorionic villus sampling", "10-13 weeks", "Diagnostic; karyotype, DNA analysis", "Loss about 0.1-0.3%; best for haemoglobinopathies"],
+        ["Amniocentesis", "From 15 weeks", "Diagnostic; karyotype, microarray, DNA", "Loss about 0.1-0.3%"],
+        ["Carrier screen for thalassaemia", "First ANC visit or premarital", "HbA2 over 3.5% on HPLC confirms trait", "MCV under 80 fL, MCH under 27 pg prompt HPLC"],
+      ],
+    },
+    {
+      heading: "Inheritance patterns - telling them apart on a pedigree",
+      columns: ["Pattern", "Pedigree clue", "Sex ratio", "Discriminating feature"],
+      rows: [
+        ["Autosomal dominant", "Vertical, every generation", "Equal", "Male-to-male transmission occurs"],
+        ["Autosomal recessive", "Horizontal, siblings affected, parents normal", "Equal", "Consanguinity common"],
+        ["X-linked recessive", "Affected males related through females", "Mostly males", "No male-to-male transmission"],
+        ["X-linked dominant", "Affected father gives it to all daughters", "More females", "No male-to-male transmission; affected males severe"],
+        ["Mitochondrial", "Transmitted by mothers to all children", "Equal", "Never transmitted by affected father"],
+        ["Multifactorial", "Clusters in families without Mendelian ratio", "Often unequal", "Risk falls sharply with distance of relationship"],
+      ],
+    },
+    {
+      heading: "Drugs used in common genetic disorders and their prevention",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Folic acid (NTD prevention)", "400 mcg orally daily; 4-5 mg daily if previous NTD, on antiepileptics or diabetic", "From at least 1 month before conception to 12 weeks", "Safe; can mask B12 deficiency at high dose"],
+        ["Hydroxyurea (sickle cell)", "Start 15 mg/kg orally once daily (10 mg/kg in CKD)", "Increase by 5 mg/kg every 8 weeks to max 35 mg/kg if counts allow", "Neutropenia, thrombocytopenia - CBC monthly; avoid in pregnancy"],
+        ["Penicillin V (sickle cell)", "125 mg orally twice daily under 3 years; 250 mg twice daily 3-5 years", "From diagnosis to 5 years", "Allergy; use erythromycin if allergic"],
+        ["Deferasirox (thalassaemia)", "Film-coated 14-28 mg/kg orally once daily", "Start at ferritin over 1,000 ng/mL; adjust to ferritin", "Raised creatinine, hepatitis, GI upset - monitor renal and liver tests"],
+        ["Desferrioxamine", "20-60 mg/kg SC infusion over 8-12 hours", "5-7 nights a week", "Ototoxicity, retinopathy, Yersinia infection, growth delay"],
+        ["Levothyroxine (congenital hypothyroidism)", "10-15 mcg/kg orally once daily", "Start within 2 weeks of birth; lifelong, adjust to TSH and T4", "Over-replacement causes tachycardia, craniosynostosis"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Pregnant woman found to be a thalassaemia or sickle cell carrier whose partner is untested - test the partner urgently; CVS window is 10-13 weeks.",
+    "High-risk screening result or fetal anomaly on ultrasound - refer to a fetal medicine or genetic centre the same week; MTP time limits apply.",
+    "Newborn with ambiguous genitalia, vomiting and dehydration - suspect salt-wasting CAH; admit.",
+    "Sickle cell patient with fever over 38.5 degrees C, chest pain, stroke signs or splenic sequestration - emergency admission.",
+    "Boy with haemarthrosis, intracranial bleeding signs or bleeding after trauma - factor replacement now; no IM injections.",
+    "Acute haemolysis with dark urine after primaquine, dapsone or fava beans - suspect G6PD deficiency; stop drug and admit.",
+    "Neonate with unexplained encephalopathy, seizures, metabolic acidosis or hypoglycaemia - suspect inborn error of metabolism; refer to NICU.",
+  ],
+  pearls: [
+    "**Prospective** = carriers found before an affected child; **retrospective** = after the first affected child.",
+    "Counselling is **non-directive** - give options, the couple decides.",
+    "Park's retrospective options: **contraception, sterilisation, MTP after PND, AID**.",
+    "**AD 50%, AR 25%, XLR carrier mother: 50% sons affected, 50% daughters carriers**.",
+    "No **male-to-male** transmission in X-linked disorders; no paternal transmission in **mitochondrial** disease.",
+    "**HbA2 over 3.5%** on HPLC = beta-thalassaemia trait; MCV under 80, MCH under 27 prompts HPLC.",
+    "**NIPT is screening, not diagnosis**; confirm by CVS (10-13 weeks) or amniocentesis (15 weeks+).",
+    "NSCAEM: **7 crore, 0-40 years, 17 states, eliminate by 2047**.",
+    "Folic acid **400 mcg** for all; **4-5 mg** after a previous NTD.",
+  ],
+  mcqs: [
+    {
+      id: "preventive-genetic-counselling-q1",
+      stem: "College students in a tribal district are screened for sickle cell trait and carriers are advised about the risk of marrying another carrier. This is an example of:",
+      options: [
+        "Retrospective genetic counselling",
+        "Prospective genetic counselling",
+        "Tertiary prevention",
+        "Eugenics by sterilisation",
+      ],
+      answer: 1,
+      explanation:
+        "Prospective genetic counselling identifies heterozygous carriers before any affected child is born and explains the risk of a carrier-carrier union - exactly the NSCAEM genetic status card approach. Retrospective counselling begins only after an affected child is born, the activity is primary not tertiary prevention, and coercive sterilisation-based eugenics is not part of modern counselling.",
+      difficulty: "easy",
+    },
+    {
+      id: "preventive-genetic-counselling-q2",
+      stem: "A man with haemophilia A marries a woman who is not a carrier. What is the risk for their children?",
+      options: [
+        "All sons affected, daughters normal",
+        "50% of sons affected and 50% of daughters carriers",
+        "All daughters carriers and no sons affected",
+        "25% of all children affected",
+      ],
+      answer: 2,
+      explanation:
+        "In X-linked recessive inheritance an affected father passes his X to every daughter (all obligate carriers) and his Y to every son (none affected) - there is no male-to-male transmission. Half of sons affected and half of daughters carriers is the pattern for a carrier mother, and 25% of all children affected describes two autosomal recessive carriers.",
+      difficulty: "moderate",
+    },
+    {
+      id: "preventive-genetic-counselling-q3",
+      stem: "A couple who are both beta-thalassaemia carriers present at 8 weeks of pregnancy. Which test gives the earliest definitive prenatal diagnosis?",
+      options: [
+        "Amniocentesis at 16 weeks",
+        "Maternal serum quadruple test",
+        "Cell-free DNA screening at 10 weeks",
+        "Chorionic villus sampling at 10-13 weeks with mutation analysis",
+      ],
+      answer: 3,
+      explanation:
+        "CVS at 10-13 weeks gives fetal DNA for mutation analysis, providing a definitive first-trimester diagnosis and allowing earlier, safer MTP if chosen. Amniocentesis is also diagnostic but only from 15 weeks; the quadruple test screens for aneuploidy and NTD, not haemoglobinopathies; and routine cfDNA screening targets aneuploidy and is not diagnostic.",
+      difficulty: "moderate",
+    },
+    {
+      id: "preventive-genetic-counselling-q4",
+      stem: "A woman whose previous baby had anencephaly plans another pregnancy. The recommended folic acid regimen is:",
+      options: [
+        "4-5 mg daily from at least 1 month before conception to 12 weeks",
+        "400 mcg daily from the second trimester",
+        "5 mg weekly throughout pregnancy",
+        "400 mcg daily only after a positive pregnancy test",
+      ],
+      answer: 0,
+      explanation:
+        "After a previous NTD-affected pregnancy the recurrence risk is 2-5%, and high-dose folic acid 4 mg (5 mg tablet in India) daily from at least a month before conception to 12 weeks reduces recurrence by about 70%. The neural tube closes by day 28, so starting in the second trimester or only after a positive test is too late, and a weekly dose is not the evidence-based regimen.",
+      difficulty: "easy",
+    },
+    {
+      id: "preventive-genetic-counselling-q5",
+      stem: "A disorder is transmitted by affected mothers to all their sons and daughters with variable severity, but never by affected fathers. The most likely mode of inheritance and example is:",
+      options: [
+        "X-linked dominant - hypophosphataemic rickets",
+        "Autosomal dominant - Huntington disease",
+        "Mitochondrial - Leber hereditary optic neuropathy",
+        "Genomic imprinting - Angelman syndrome",
+      ],
+      answer: 2,
+      explanation:
+        "Mitochondria come from the ovum, so mtDNA disorders such as LHON pass from mothers to all children, never from fathers, with variable severity due to heteroplasmy. In X-linked dominant disease affected fathers do transmit to all daughters, autosomal dominant disease passes through either parent, and imprinting disorders depend on which parent's allele is lost rather than strict maternal transmission.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "preventive-genetic-counselling-t1",
+      paper: "IV",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "common",
+      question:
+        "Classify genetic disorders with examples. Define genetic counselling, describe prospective and retrospective genetic counselling, and list the indications for genetic counselling in India.",
+      openingLines: [
+        "Genetic disorders are diseases caused wholly or partly by abnormalities of the genome and are classified as chromosomal, single-gene, multifactorial and mitochondrial disorders.",
+        "Genetic counselling is the process of helping people understand and adapt to the medical, psychological and familial implications of genetic contributions to disease (NSGC 2006), and is prospective or retrospective depending on whether an affected child has yet been born.",
+      ],
+      answer: [
+        {
+          heading: "Burden in India",
+          points: [
+            "Beta-thalassaemia carriers 3-4%, 10,000-15,000 thalassaemia major births a year; sickle cell in tribal belts; Down syndrome 1 in 800-1,000.",
+            "Relative share of genetic causes rises as IMR falls.",
+          ],
+        },
+        {
+          heading: "Classification (table)",
+          points: [
+            "Chromosomal - numerical and structural; single-gene - AD, AR, XLR, XLD; multifactorial; mitochondrial; somatic.",
+          ],
+        },
+        {
+          heading: "Genetic counselling - definition and principles",
+          points: [
+            "Accurate diagnosis, pedigree, risk estimation, communication, options, non-directive support, follow-up.",
+            "Ethics: autonomy, informed consent, confidentiality, voluntariness.",
+          ],
+        },
+        {
+          heading: "Prospective counselling",
+          points: [
+            "Carrier detection before an affected birth - premarital, school, antenatal screening for thalassaemia and sickle cell.",
+            "Options: avoid carrier-carrier marriage; prenatal diagnosis in each pregnancy.",
+          ],
+        },
+        {
+          heading: "Retrospective counselling",
+          points: [
+            "After an affected child; options: contraception, sterilisation, MTP after prenatal diagnosis, donor insemination, PGT, adoption.",
+          ],
+        },
+        {
+          heading: "Indications in India",
+          points: [
+            "Maternal age 35+, previous affected child, carrier status, family history, recurrent abortion or stillbirth, teratogen exposure, abnormal screening, consanguinity.",
+            "Legal limits: PCPNDT Act (no sex determination), MTP Amendment Act 2021.",
+          ],
+        },
+        {
+          heading: "Programmes",
+          points: ["NSCAEM 2023, haemoglobinopathy guidelines 2016, RBSK, UMMID NIDAN Kendras, NPRD 2021."],
+        },
+      ],
+      mustDraw: ["Table classifying genetic disorders with examples", "Pedigree of an autosomal recessive disorder with standard symbols"],
+      markSplit: [
+        { part: "Classification with examples", marks: 3 },
+        { part: "Definition and principles of counselling", marks: 2 },
+        { part: "Prospective and retrospective counselling", marks: 3 },
+        { part: "Indications and legal framework", marks: 2 },
+      ],
+      keywords: ["genetic counselling", "prospective", "retrospective", "chromosomal", "Mendelian", "multifactorial", "PCPNDT", "thalassaemia"],
+    },
+    {
+      id: "preventive-genetic-counselling-t2",
+      paper: "IV",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Write a short note on prevention of thalassaemia in India.",
+      openingLines: [
+        "Beta-thalassaemia is an autosomal recessive haemoglobinopathy with a carrier frequency of 3-4% in India and about 10,000-15,000 affected births a year.",
+        "Since treatment is lifelong transfusion and chelation, prevention by carrier screening, prospective counselling and prenatal diagnosis is the main strategy.",
+      ],
+      answer: [
+        {
+          heading: "Carrier detection",
+          points: [
+            "Screen at premarital, school or college, and first antenatal visit: CBC (MCV under 80 fL, MCH under 27 pg), NESTROFT, confirm HbA2 over 3.5% on HPLC.",
+            "Partner testing when one is positive; cascade testing of relatives.",
+          ],
+        },
+        {
+          heading: "Counselling and prenatal diagnosis",
+          points: [
+            "Carrier couple: 25% affected risk each pregnancy; non-directive counselling.",
+            "CVS at 10-13 weeks with mutation analysis; MTP if affected and chosen; PGT with IVF as an option.",
+          ],
+        },
+        {
+          heading: "Programme support",
+          points: [
+            "MoHFW haemoglobinopathy guidelines 2016; NHM free transfusion and chelation; Thalassaemia Bal Sewa Yojana for HSCT; UMMID NIDAN Kendras.",
+          ],
+        },
+        {
+          heading: "Care of the affected",
+          points: ["Transfusion to pre-transfusion Hb 9.5-10.5 g/dL; chelation when ferritin over 1,000 ng/mL."],
+        },
+      ],
+      mustDraw: ["Flow chart: screen woman, test partner, counsel carrier couple, CVS, decision"],
+      markSplit: [
+        { part: "Carrier screening", marks: 2 },
+        { part: "Counselling and prenatal diagnosis", marks: 2 },
+        { part: "Programmes and care", marks: 1 },
+      ],
+      keywords: ["thalassaemia", "HbA2", "NESTROFT", "CVS", "carrier screening", "prospective counselling"],
+    },
+  ],
+  references: [
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025 (Principles of Human Genetics; Genetic Counselling)",
+    "Park's Textbook of Preventive and Social Medicine, 28th edition, 2025",
+    "MoHFW - Prevention and Control of Haemoglobinopathies in India: Thalassaemias, Sickle Cell Disease and other Variant Haemoglobins, 2016",
+    "MoHFW - National Sickle Cell Anaemia Elimination Mission guidelines, 2023",
+    "ACMG - Screening for chromosomal abnormalities by cell-free DNA: clinical practice guideline, Genetics in Medicine, 2023",
+    "ACOG Practice Bulletin 226 - Screening for Fetal Chromosomal Abnormalities, 2020",
+    "Thalassaemia International Federation - Guidelines for the Management of Transfusion Dependent Thalassaemia, 4th edition, 2021",
+    "Government of India - PCPNDT Act 1994 (amended 2003) and MTP (Amendment) Act 2021; National Policy for Rare Diseases 2021",
+  ],
+});
+
 export default topics;

@@ -431,6 +431,217 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "neurology-stroke-rehabilitation": {
+    checked: "2026-10",
+    updated: [
+      "NICE NG236 Stroke rehabilitation in adults 2023: at least 3 hours a day, 5 days a week of therapy if tolerated; early supported discharge; structured reviews",
+      "AHA/ASA 2021 secondary prevention: BP under 130/80 mmHg, LDL under 70 mg/dL, short DAPT only after minor stroke or high-risk TIA",
+      "ELAN 2023 and OPTIMAS 2024 (ESO 2024): early DOAC start after AF-related stroke",
+      "FOCUS, AFFINITY and EFFECTS 2019-2020: fluoxetine not used for motor recovery",
+      "GBD 2021 stroke burden figures (Lancet Neurology 2024)",
+    ],
+    master: {
+      heading: "Master revision table - stroke rehabilitation and post-stroke care",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Goal-directed **multidisciplinary** process to restore function, prevent complications and return the survivor to community; **starts on admission**."],
+        ["Burden", "GBD 2021: **11.9 million** new strokes, **93.8 million** survivors; India over 1 million strokes a year; about **a third dependent** at 6 months."],
+        ["Recovery biology", "Early: oedema resolution, penumbra, **diaschisis**; later: **neuroplasticity** driven by repetitive task-specific practice; most gain in **first 3 months**."],
+        ["Scales", "**mRS 0-6** (3 walks unaided, 4 cannot walk without help); **Barthel 0-100** (under 20 total dependence); NIHSS, modified Ashworth, PHQ-9, MoCA."],
+        ["Swallow and nutrition", "**Swallow screen before any oral intake**; NG feed if unsafe; **PEG** if beyond about 4 weeks."],
+        ["Bladder and bowel", "**Avoid indwelling catheter**, remove early; timed voiding, intermittent catheterisation for retention; laxatives."],
+        ["Mobilisation", "Early, short, frequent sessions after 24 h; **AVERT**: no high-dose mobilisation within 24 h; **3 h/day, 5 days/week** if tolerated (NICE 2023)."],
+        ["Motor therapy", "Task-specific training, **CIMT**, mirror therapy, treadmill or robotic gait, **FES**, ankle-foot orthosis."],
+        ["Spasticity and shoulder", "Stretching, splints; **botulinum toxin** for focal; **baclofen 5-20 mg TDS**, tizanidine; support arm, **never pull it**."],
+        ["VTE and skin", "**Intermittent pneumatic compression** (CLOTS 3), LMWH if immobile ischaemic; **no stockings** (CLOTS 1); 2-hourly turning."],
+        ["Secondary prevention", "**Aspirin or clopidogrel** (DAPT 21 days for minor stroke); **DOAC for AF** started early; **atorvastatin 40-80 mg** (LDL under 70); **BP under 130/80**; CEA within 2 weeks for 70-99%."],
+        ["Mood and pain", "Depression in **a third** - PHQ-9, **sertraline or escitalopram**; fluoxetine not for motor recovery; central pain - amitriptyline, pregabalin."],
+        ["Discharge and caregiver", "MDT plan, **caregiver training**, home aids, early supported discharge; **UDID** under RPwD Act 2016; ATTEND: family-led rehab not superior to usual care."],
+        ["Follow-up", "Review at **2 weeks, 6 weeks, 3 months, 6 months, yearly**: BP, rhythm, lipids, glucose, mood, mRS/Barthel; NP-NCD and Ayushman Arogya Mandir."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "From stroke ward to home - the rehabilitation pathway",
+        steps: [
+          { label: "Day 1: swallow screen before any oral intake", detail: "Unsafe: NG feed; remove or avoid urinary catheter", tone: "warn" },
+          { label: "After 24 h: early short mobilisation sessions", detail: "Positioning, IPC for DVT, 2-hourly turning", tone: "neutral" },
+          { label: "Set goals with MDT and family", detail: "Barthel, mRS, PHQ-9, MoCA, modified Ashworth", tone: "decision" },
+          { label: "Intensive therapy", detail: "Up to 3 h/day, 5 days/week: physio, OT, speech therapy", tone: "neutral" },
+          { label: "Discharge: caregiver trained, secondary prevention", detail: "Antiplatelet or DOAC, statin, BP under 130/80", tone: "good" },
+          { label: "Community follow-up", detail: "2 weeks, 6 weeks, 3 and 6 months, then yearly", tone: "neutral" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Spasticity management ladder",
+        steps: [
+          { label: "Positioning and stretching", detail: "Daily passive range of motion; avoid pulling the arm", tone: "neutral" },
+          { label: "Splints and orthoses", detail: "Resting hand splint, ankle-foot orthosis", tone: "neutral" },
+          { label: "Botulinum toxin A for focal spasticity", detail: "Repeat every 3-4 months with therapy", tone: "decision" },
+          { label: "Oral drugs for generalised spasticity", detail: "Baclofen 5 mg TDS up to 20 mg TDS; tizanidine 2-8 mg TDS", tone: "neutral" },
+          { label: "Specialist options", detail: "Intrathecal baclofen, tendon surgery", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Secondary prevention by stroke mechanism",
+        root: "Ischaemic stroke or TIA",
+        arms: [
+          { label: "Non-cardioembolic", tone: "neutral", steps: ["Aspirin 75-150 mg or clopidogrel 75 mg lifelong", "DAPT 21 days only if minor stroke or high-risk TIA"] },
+          { label: "Atrial fibrillation", tone: "decision", steps: ["DOAC (apixaban 5 mg BD) over warfarin", "Start early: about 48 h minor, day 6-7 severe"] },
+          { label: "Symptomatic carotid stenosis", tone: "warn", steps: ["70-99%: endarterectomy within 2 weeks", "50-69%: selected patients"] },
+          { label: "All patients", tone: "good", steps: ["Atorvastatin 40-80 mg, LDL under 70 mg/dL", "BP under 130/80 mmHg", "Stop smoking, exercise, diabetes control"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Stroke rehabilitation** restores function and prevents complications; it starts on admission.",
+            "GBD 2021 counted **11.9 million** new strokes worldwide.",
+            "About **a third of survivors** remain dependent at 6 months.",
+            "Most recovery happens in the **first 3 months**.",
+            "In India, most care after discharge is given by the **family**.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Early gains come from resolving oedema and **diaschisis**.",
+            "Later gains come from **neuroplasticity**, driven by repetitive task practice.",
+            "**Learned non-use** of the weak arm is reversed by constraint-induced therapy.",
+            "**Spasticity** follows loss of descending inhibition, over weeks.",
+            "**Silent aspiration** is common, so a swallow screen is essential.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**mRS 0-6**: 3 walks unaided, 4 cannot walk without help, 6 dead.",
+            "**Barthel 0-100**: 10 ADL items; under 20 is total dependence.",
+            "**Modified Ashworth** grades spasticity from 0 to 4.",
+            "Recovery phases: acute, early subacute to 3 months, late subacute to 6 months, chronic.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Ask about **ADL**, falls, swallowing, bladder and bowel.",
+            "Ask about **mood, fatigue and emotionalism**.",
+            "Examine tone, power, gait, **shoulder subluxation** and pressure areas.",
+            "Screen speech, visual fields, **neglect** and cognition.",
+            "Check **BP, pulse rhythm** and glucose at every visit.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Swallow screen** before any food, fluid or tablet.",
+            "**Avoid indwelling catheters**; remove early; use timed voiding.",
+            "Mobilise early in **short, frequent sessions** after 24 hours.",
+            "Offer up to **3 hours a day, 5 days a week** of therapy if tolerated.",
+            "Use **task-specific training**, CIMT, mirror therapy and FES.",
+            "Support the weak arm; **never pull it**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Antiplatelet: **aspirin 75-150 mg** or **clopidogrel 75 mg** lifelong.",
+            "AF: **DOAC**, started early after the stroke.",
+            "**Atorvastatin 40-80 mg** to LDL under 70 mg/dL.",
+            "BP target **under 130/80 mmHg**.",
+            "Spasticity: **botulinum toxin** for focal, baclofen for generalised.",
+            "Depression: **sertraline or escitalopram**; fluoxetine does not aid motor recovery.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Aspiration pneumonia** is the commonest medical complication.",
+            "Prevent DVT with **intermittent pneumatic compression**, not stockings.",
+            "**Pressure ulcers**: turn every 2 hours, use an air mattress.",
+            "New deficit means **recurrent stroke** or bleed; image urgently.",
+            "Drowsiness after a fall on antithrombotics suggests **subdural haematoma**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**Train the caregiver** in transfers, feeding and positioning before discharge.",
+            "Review at **2 weeks, 6 weeks, 3 and 6 months**, then yearly.",
+            "Refer for **botulinum toxin**, orthoses and resistant depression.",
+            "Help obtain a **UDID disability card** under the RPwD Act 2016.",
+            "Link follow-up to **NP-NCD** clinics and Ayushman Arogya Mandirs.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**NICE NG236 (2023)**: 3 hours a day, 5 days a week of therapy.",
+            "**AHA/ASA 2021**: BP under 130/80, LDL under 70.",
+            "**ELAN and OPTIMAS**: early DOAC start after AF stroke is safe.",
+            "**Fluoxetine trials**: no benefit for recovery, more fractures.",
+            "Indian **ATTEND** trial: family-led rehab no better than usual care.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Post-stroke drugs at a glance",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Aspirin", "75-150 mg oral OD", "Lifelong", "GI bleed, dyspepsia"],
+            ["Clopidogrel", "75 mg oral OD", "Lifelong; with aspirin 21 days after minor stroke", "Bleeding"],
+            ["Apixaban", "5 mg oral BD (2.5 mg BD if 2 dose criteria)", "Lifelong for AF", "Bleeding; not with mechanical valves"],
+            ["Atorvastatin", "40-80 mg oral at night", "Lifelong", "Myalgia, raised transaminases"],
+            ["Baclofen", "5 mg TDS up to 20 mg TDS", "Taper slowly", "Drowsiness; accumulates in CKD"],
+            ["Sertraline", "50 mg OD up to 200 mg", "6 months after remission", "Hyponatraemia, bleeding with antiplatelets"],
+            ["Amitriptyline", "10-75 mg at night", "Central post-stroke pain", "Anticholinergic effects, falls"],
+          ],
+        },
+        {
+          heading: "Modified Rankin scale",
+          columns: ["Score", "Meaning"],
+          rows: [
+            ["0", "No symptoms"],
+            ["1", "No significant disability"],
+            ["2", "Slight disability, independent"],
+            ["3", "Moderate disability, walks unaided"],
+            ["4", "Cannot walk or self-care without help"],
+            ["5", "Bedridden, constant care"],
+            ["6", "Dead"],
+          ],
+        },
+        {
+          heading: "Complications - prevention",
+          columns: ["Complication", "Prevention", "Pitfall"],
+          rows: [
+            ["Aspiration pneumonia", "Swallow screen, upright feeding", "Tablets before screen"],
+            ["Catheter UTI", "Avoid or remove catheter early", "Catheter for convenience"],
+            ["DVT", "Intermittent pneumatic compression, LMWH", "Graduated stockings"],
+            ["Pressure ulcer", "2-hourly turning, air mattress", "Ignoring heels"],
+            ["Shoulder pain", "Arm support, no pulling", "Overhead pulleys"],
+            ["Depression", "PHQ-9 at each review", "Called poor motivation"],
+          ],
+        },
+      ],
+      remember: [
+        "Swallow screen before any food, fluid or tablet.",
+        "No catheter unless essential; out within 24-48 hours.",
+        "AVERT: early yes, very early and intense no.",
+        "IPC yes, stockings no.",
+        "mRS 3 walks unaided; mRS 4 cannot.",
+        "NICE 2023: 3 hours a day, 5 days a week.",
+        "Fluoxetine for depression, not for recovery.",
+        "Discharge planning starts on admission and trains the caregiver.",
+      ],
+    },
+  },
 };
 
 export default revision;

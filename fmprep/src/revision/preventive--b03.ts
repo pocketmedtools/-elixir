@@ -411,6 +411,209 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "preventive-genetic-counselling": {
+    checked: "2026-10",
+    updated: [
+      "National Sickle Cell Anaemia Elimination Mission (July 2023): screen 7 crore aged 0-40 in 17 states; genetic status cards.",
+      "ACMG 2023 guideline: cfDNA screening preferred over serum screening for trisomies 21, 18, 13.",
+      "ACMG 2021: tiered carrier screening (Tier 3, carrier frequency 1 in 200 or more) offered to all.",
+      "US FDA December 2023: first CRISPR (exa-cel) and lentiviral gene therapies for sickle cell disease.",
+      "Genome India Project data release January 2025: about 10,000 Indian genomes.",
+      "National Policy for Rare Diseases 2021: support up to Rs 50 lakh per patient.",
+    ],
+    master: {
+      heading: "Master revision table - Genetic counselling and genetic disorders",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "**Genetic counselling** (NSGC 2006): helping people understand and adapt to medical, psychological and familial implications of genetic disease."],
+        ["Burden in India", "Beta-thal carriers **3-4%**, 10,000-15,000 thal major births a year; sickle cell in tribal belts; Down syndrome **1 in 800-1,000**."],
+        ["Classification", "**Chromosomal** (numerical, structural), **single-gene** (AD, AR, XLR, XLD, Y), **multifactorial**, **mitochondrial**, somatic."],
+        ["Mechanisms", "Penetrance, expressivity, **anticipation**, **imprinting**, Lyonisation, germline mosaicism, maternal-age nondisjunction."],
+        ["Recurrence risks", "**AD 50%, AR 25%**, XLR carrier mother 50% of sons; NTD **2-5%**; free trisomy 21 about 1%; maternal Robertsonian 10-15%."],
+        ["Principles", "Accurate diagnosis, 3-generation pedigree, risk communication, **non-directive**, consent, confidentiality, support, cascade testing."],
+        ["Prospective", "Carriers found **before an affected child** (premarital, school, antenatal); avoid carrier-carrier union or PND each pregnancy."],
+        ["Retrospective", "**After an affected child**: contraception, sterilisation, PND and MTP, donor insemination, PGT, adoption."],
+        ["Indications", "Age 35+, previous affected child, carriers, family history, 2+ abortions or stillbirths, teratogen, abnormal screen, consanguinity."],
+        ["Tests", "HbA2 over 3.5% (HPLC); combined test 11-13+6 wk; quad 15-20 wk; **NIPT from 10 wk (screening)**; **CVS 10-13 wk**; amnio 15 wk+."],
+        ["Law and ethics", "**PCPNDT** (no sex determination, Form G), **MTP 2021** (beyond 24 wk for fetal anomaly via Medical Board), **ART Act 2021**."],
+        ["Programmes", "**NSCAEM 2023**, haemoglobinopathy guidelines 2016, RBSK 4Ds, UMMID NIDAN Kendras, NPRD 2021."],
+        ["Treatment links", "Transfusion + chelation (thal), **hydroxyurea** (SCD), factor replacement (haemophilia), PKU diet, HSCT, gene therapy."],
+        ["Exam trap", "Do not reverse prospective and retrospective; NIPT is **not diagnostic**."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Antenatal haemoglobinopathy screening pathway",
+        steps: [
+          { label: "First antenatal visit: CBC", detail: "MCV under 80 fL or MCH under 27 pg; NESTROFT or solubility test" },
+          { label: "Confirm with HPLC", detail: "HbA2 over 3.5% = beta-thal trait; HbS on HPLC = sickle trait", tone: "decision" },
+          { label: "Test the partner", detail: "Same day where possible; cascade test relatives" },
+          { label: "Both carriers? Counsel", detail: "25% affected risk each pregnancy; non-directive", tone: "warn" },
+          { label: "CVS at 10-13 weeks", detail: "Mutation analysis of fetal DNA" },
+          { label: "Couple decides", detail: "Continue with care plan, or MTP within MTP Act 2021", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Classification of genetic disorders",
+        root: "Genetic disorders",
+        arms: [
+          { label: "Chromosomal", steps: ["Numerical: trisomy 21, 18, 13, Turner, Klinefelter", "Structural: translocation, deletion, 22q11.2"] },
+          { label: "Single-gene", steps: ["AD: Huntington, ADPKD, Marfan, FH", "AR: thalassaemia, sickle cell, PKU, SMA", "XLR: haemophilia, DMD, G6PD"] },
+          { label: "Multifactorial", steps: ["NTD, cleft lip/palate, CHD", "Pyloric stenosis, club foot, DDH"] },
+          { label: "Mitochondrial", steps: ["LHON, MELAS, MERRF", "Maternal transmission only"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Prospective versus retrospective counselling",
+        columns: ["Feature", "Prospective", "Retrospective"],
+        rows: [
+          ["Timing", "Before an affected birth", "After an affected birth"],
+          ["Who", "Carriers from screening", "Family of affected person"],
+          ["Disorders", "Thalassaemia, sickle cell, Tay-Sachs", "Any genetic disorder"],
+          ["Options", "Avoid carrier marriage; PND each pregnancy", "Contraception, sterilisation, PND and MTP, AID, PGT"],
+          ["Prevention level", "Primary", "Prevents recurrence"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Genetic counselling** helps families understand and adapt to genetic disease and its risks.",
+            "Beta-thalassaemia carriers are **3-4%** of Indians.",
+            "About **10,000-15,000** thalassaemia major births occur yearly in India.",
+            "Sickle cell gene is concentrated in **tribal populations**.",
+            "Genetic causes grow in importance as **IMR falls**.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Chromosomal**: trisomy 21, 18, 13, Turner, Klinefelter, translocations.",
+            "**Autosomal dominant**: Huntington, ADPKD, Marfan, NF1, FH.",
+            "**Autosomal recessive**: thalassaemia, sickle cell, cystic fibrosis, PKU, SMA.",
+            "**X-linked recessive**: haemophilia, DMD, G6PD deficiency.",
+            "**Multifactorial**: NTD, cleft lip, CHD, pyloric stenosis; **mitochondrial**: LHON.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "AD: **50%** risk per child; AR carrier couple: **25%** affected.",
+            "XLR carrier mother: half of sons affected, half of daughters carriers.",
+            "**Anticipation** comes from expanding trinucleotide repeats.",
+            "**Imprinting**: Prader-Willi (paternal loss) and Angelman (maternal loss).",
+            "Down syndrome risk rises with **maternal age**: 1 in 350 at 35.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Dysmorphism with developmental delay suggests **chromosomal disorder**.",
+            "Transfusion-dependent anaemia from infancy suggests **thalassaemia major**.",
+            "Haemarthrosis in a boy suggests **haemophilia**; Gowers sign suggests DMD.",
+            "Recurrent miscarriage may mean a **balanced translocation** in a parent.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**HbA2 over 3.5%** on HPLC confirms beta-thalassaemia trait.",
+            "Combined test at **11 to 13+6 weeks**; quadruple test at 15-20 weeks.",
+            "**NIPT** from 10 weeks detects over 99% of trisomy 21 but is screening.",
+            "**CVS** at 10-13 weeks; amniocentesis from 15 weeks; loss risk 0.1-0.3%.",
+            "Chromosomal microarray is first-line for fetal structural anomalies.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Counselling is **non-directive**: offer all options, the couple decides.",
+            "**Prospective**: carriers found before an affected birth, by screening.",
+            "**Retrospective**: after an affected child; contraception, sterilisation, PND with MTP, AID.",
+            "Draw a **three-generation pedigree** and offer cascade testing.",
+            "Folic acid **400 mcg** for all; **4-5 mg** after a previous NTD.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Carrier couple in pregnancy: counsel at first visit, **CVS at 10-13 weeks**.",
+            "Valproate in pregnancy: about **10% malformation risk**; switch before conception.",
+            "Defer predictive testing of children for **untreatable adult-onset** disease.",
+            "Low resource: NESTROFT and solubility tests for field screening.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**PCPNDT Act**: listed conditions only, Form G consent, no sex determination.",
+            "**MTP Act 2021**: beyond 24 weeks for substantial fetal anomaly via Medical Board.",
+            "**ART Act 2021**: PGT allowed only for genetic disease.",
+            "Refer to NIDAN Kendras or medical college genetic units.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**NSCAEM 2023**: screen 7 crore aged 0-40 in 17 states; eliminate by 2047.",
+            "**ACMG 2023**: cfDNA preferred for trisomy screening.",
+            "FDA approved **CRISPR therapy** for sickle cell in December 2023.",
+            "Genome India released about **10,000 genomes** in 2025.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in genetic disorders",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Folic acid", "400 mcg daily; 4-5 mg if previous NTD", "1 month before conception to 12 weeks", "Masks B12 deficiency at high dose"],
+            ["Hydroxyurea", "15 mg/kg orally daily, up to 35 mg/kg", "Long term; titrate 8-weekly", "Cytopenias; monthly CBC"],
+            ["Penicillin V", "125-250 mg orally twice daily", "Until 5 years in SCD", "Allergy"],
+            ["Deferasirox", "14-28 mg/kg orally daily", "Long term when ferritin over 1,000", "Renal and liver toxicity"],
+            ["Desferrioxamine", "20-60 mg/kg SC over 8-12 hours", "5-7 nights weekly", "Ototoxicity, retinopathy"],
+            ["Levothyroxine", "10-15 mcg/kg orally daily", "Lifelong, from first 2 weeks", "Over-replacement"],
+          ],
+        },
+        {
+          heading: "Inheritance patterns",
+          columns: ["Pattern", "Risk", "Clue"],
+          rows: [
+            ["Autosomal dominant", "50% per child", "Vertical; male-to-male transmission"],
+            ["Autosomal recessive", "25% if both carriers", "Siblings affected; consanguinity"],
+            ["X-linked recessive", "50% of carrier mother's sons", "No male-to-male transmission"],
+            ["Mitochondrial", "Mother to all children", "Never from father"],
+            ["Multifactorial", "2-5% after one affected", "Family clustering"],
+          ],
+        },
+        {
+          heading: "Prenatal tests",
+          columns: ["Test", "Timing", "Note"],
+          rows: [
+            ["Combined test", "11 to 13+6 weeks", "85-90% detection of trisomy 21"],
+            ["Quadruple test", "15-20 weeks", "About 80%; AFP for NTD"],
+            ["NIPT", "From 10 weeks", "Screening; over 99% sensitive"],
+            ["CVS", "10-13 weeks", "Diagnostic; best for haemoglobinopathy"],
+            ["Amniocentesis", "From 15 weeks", "Diagnostic"],
+          ],
+        },
+      ],
+      remember: [
+        "**Prospective = before** the first affected child; **retrospective = after**.",
+        "Park's retrospective options: **C-S-M-A** - contraception, sterilisation, MTP after PND, AID.",
+        "**AD 50, AR 25, XLR 50% of sons**.",
+        "No male-to-male in X-linked; no father-to-child in mitochondrial.",
+        "**HbA2 over 3.5%** = beta-thal trait.",
+        "NIPT screens; **CVS or amnio diagnoses**.",
+        "NSCAEM: **7 crore, 0-40 years, 2047**.",
+      ],
+    },
+  },
 };
 
 export default revision;
