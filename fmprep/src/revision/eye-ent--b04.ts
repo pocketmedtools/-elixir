@@ -417,6 +417,208 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "eye-ent-periorbital-swelling": {
+    checked: "2026-10",
+    updated: [
+      "NICE NG141 2019: urgent hospital referral for orbital or severe periorbital cellulitis.",
+      "ECMM/MSG-ERC 2019 mucormycosis guideline: liposomal amphotericin B first line, early debridement.",
+      "ICMR/MoHFW 2021 advisory: COVID-associated mucormycosis - glucose control, judicious steroids, early endoscopy.",
+      "Paediatric practice (Nelson 22e, 2024): add vancomycin or clindamycin for severe disease where MRSA is common.",
+      "PCV nationwide in UIP from 2021, adding to Hib (pentavalent, 2011) in preventing sinogenic orbital infection.",
+    ],
+    master: {
+      heading: "Master revision table - Periorbital swelling and orbital cellulitis",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "**Preseptal** = infection anterior to orbital septum; **orbital** = posterior to septum; periorbital swelling is a sign with many causes."],
+        ["Burden", "Preseptal 80-90%, under 5 years; orbital in older children; **commonest cause of unilateral proptosis in children**; 45,000+ mucormycosis cases in India 2021."],
+        ["Causes of swelling", "Infective (stye, dacryocystitis, cellulitis, HZO), allergic (**angioedema**), systemic (**nephrotic, GN, myxoedema**), trauma, tumours (**dermoid**), TED, dermatomyositis."],
+        ["Source and organisms", "**Ethmoid sinusitis** (60-90%), dental, trauma; S. pneumoniae, S. aureus/MRSA, S. pyogenes, H. influenzae, anaerobes; mucor in diabetics."],
+        ["Anatomy", "Septum from arcus marginalis to levator/tarsus; **lamina papyracea**; **valveless ophthalmic veins** to cavernous sinus."],
+        ["Chandler", "**I preseptal, II orbital, III subperiosteal abscess, IV orbital abscess, V cavernous sinus thrombosis**."],
+        ["Bedside checks", "**Acuity, pupils (RAPD), motility and pain, proptosis, colour vision**; chemosis; any abnormal = orbital; cannot examine = orbital."],
+        ["Investigations", "None in simple preseptal; CBC, CRP, culture, glucose; **contrast CT orbit-sinus-brain** for orbital signs or no response 24-48 h; MRI/MRV for CST."],
+        ["Preseptal treatment", "**Co-amoxiclav** adult 625 mg TDS, child 40-45 mg/kg/day x 7-10 days; review 24-48 h; admit infants and unwell."],
+        ["Orbital treatment", "Admit; **IV ceftriaxone 50-75 mg/kg/day (100 if CNS) + metronidazole**; vancomycin for MRSA; decongestant; oral step-down to 2-3 weeks total."],
+        ["Surgery", "Drain abscess if vision affected, large, non-medial, CNS spread, no response 48-72 h; **lateral canthotomy** for compartment syndrome."],
+        ["Mucormycosis", "Glucose control, stop steroids, **liposomal amphotericin B 5 mg/kg/day**, radical debridement; step-down isavuconazole/posaconazole."],
+        ["Complications", "Visual loss, abscess, **cavernous sinus thrombosis**, meningitis, brain abscess, subdural empyema, Pott puffy tumour, sepsis."],
+        ["Dermoid", "Choristoma at **frontozygomatic suture**, painless, firm, mobile, from infancy; CT if deep; complete excision without rupture."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Child with a swollen eyelid",
+        steps: [
+          { label: "Examine: acuity, pupils, motility, proptosis, colour", detail: "Retract lids if needed", tone: "decision" },
+          { label: "All normal, well child over 1 year", detail: "Preseptal: oral co-amoxiclav, review 24-48 h", tone: "good" },
+          { label: "Any orbital sign or cannot examine", detail: "Admit, IV ceftriaxone + metronidazole", tone: "warn" },
+          { label: "Contrast CT orbit, sinuses, brain", detail: "Abscess? Intracranial spread?", tone: "decision" },
+          { label: "Abscess with visual threat or no response 48-72 h", detail: "Drain with ENT", tone: "warn" },
+          { label: "Improving 24-48 h", detail: "Oral co-amoxiclav to complete 2-3 weeks", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Chandler stages and escalation",
+        steps: [
+          { label: "I - Preseptal cellulitis", detail: "Oral antibiotics; IV if infant or toxic" },
+          { label: "II - Orbital cellulitis", detail: "Admit, IV antibiotics, CT", tone: "decision" },
+          { label: "III - Subperiosteal abscess", detail: "IV antibiotics; drain if large or vision affected", tone: "warn" },
+          { label: "IV - Orbital abscess", detail: "Surgical drainage", tone: "warn" },
+          { label: "V - Cavernous sinus thrombosis", detail: "ICU, IV antibiotics, consider anticoagulation", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Causes of periorbital swelling",
+        root: "Periorbital swelling",
+        arms: [
+          { label: "Infective", tone: "warn", steps: ["Stye, chalazion", "Dacryocystitis, dacryoadenitis", "Preseptal and orbital cellulitis", "Mucormycosis, HZO"] },
+          { label: "Allergic", steps: ["Angioedema", "Contact dermatitis (hair dye)", "Insect bite"] },
+          { label: "Systemic oedema", tone: "decision", steps: ["Nephrotic syndrome", "Acute glomerulonephritis", "Myxoedema", "Heart failure, SVC obstruction"] },
+          { label: "Mass or trauma", steps: ["Dermoid cyst", "Haemangioma, rhabdomyosarcoma", "Black eye, orbital fracture", "Raccoon eyes"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Preseptal cellulitis** lies in front of the orbital septum; orbital lies behind it.",
+            "Preseptal is far commoner and affects children **under 5 years**.",
+            "**Orbital cellulitis** is the commonest cause of unilateral proptosis in children.",
+            "India saw over **45,000 mucormycosis** cases in 2021.",
+            "**Dermoid cyst** is the commonest orbital tumour of childhood.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Orbital cellulitis usually spreads from **ethmoid sinusitis**.",
+            "Preseptal follows skin breaks, stye, dacryocystitis or a cold.",
+            "Organisms: pneumococcus, **Staph aureus including MRSA**, Strep pyogenes, anaerobes.",
+            "**Mucormycosis**: uncontrolled diabetes, steroids, neutropenia.",
+            "Non-infective: **angioedema, nephrotic syndrome**, myxoedema, trauma, tumours.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "The **orbital septum** runs from the orbital rim to the levator and tarsus.",
+            "Thin **lamina papyracea** lets ethmoid infection reach the orbit.",
+            "**Valveless ophthalmic veins** carry infection to the cavernous sinus.",
+            "Pus collects under periosteum first: **subperiosteal abscess**.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Chandler I**: preseptal cellulitis.",
+            "**Chandler II**: orbital cellulitis without abscess.",
+            "**Chandler III**: subperiosteal abscess; **IV**: orbital abscess.",
+            "**Chandler V**: cavernous sinus thrombosis with bilateral signs.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Check **acuity, pupils, motility, proptosis and colour vision**.",
+            "Any abnormality, or an eye you cannot examine, means **orbital** cellulitis.",
+            "**Chemosis** and painful eye movement point to orbital disease.",
+            "Bilateral morning puffiness suggests **nephrotic syndrome**: dip the urine.",
+            "Black nasal eschar in a diabetic means **mucormycosis**.",
+            "Dermoid: painless firm mobile lump at the **upper outer orbital rim**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Simple preseptal cellulitis needs **no tests**.",
+            "**Contrast CT** orbit, sinuses and brain for any orbital sign.",
+            "CT also if no improvement after **24-48 hours** of IV antibiotics.",
+            "**MRI with venography** for cavernous sinus thrombosis.",
+            "Nasal endoscopy, biopsy and **KOH** for suspected mucormycosis.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Preseptal: **oral co-amoxiclav** for 7-10 days and review in 24-48 hours.",
+            "Admit **infants under 1 year** and any unwell child.",
+            "Orbital: admit, **IV ceftriaxone plus metronidazole**.",
+            "Add **vancomycin** for suspected MRSA or severe disease.",
+            "Check vision and pupils **every 2-4 hours** at first.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Drain** an abscess if vision falls, it is large, or no response at 48-72 hours.",
+            "Small medial abscess in a child under 9 may settle on antibiotics.",
+            "**Lateral canthotomy** for orbital compartment syndrome.",
+            "Mucormycosis: **liposomal amphotericin B** and radical debridement.",
+            "Step down to oral co-amoxiclav for **2-3 weeks** in total.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Visual loss** from optic nerve compression or ischaemia.",
+            "**Cavernous sinus thrombosis**: bilateral signs, cranial nerve palsies, sepsis.",
+            "Meningitis, **brain abscess** and subdural empyema can kill.",
+            "Mucormycosis mortality is about **30-50%**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in periorbital and orbital cellulitis",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Co-amoxiclav (oral)", "Adult 625 mg TDS; child 40-45 mg/kg/day in 3 doses", "7-10 days", "Diarrhoea, rash, cholestasis"],
+            ["Ceftriaxone IV", "50-75 mg/kg/day; 100 mg/kg/day if CNS", "Until improving 24-48 h", "Biliary sludge; not with IV calcium in neonates"],
+            ["Metronidazole IV", "7.5 mg/kg (adult 500 mg) 8-hourly", "With ceftriaxone", "Metallic taste, disulfiram reaction"],
+            ["Vancomycin IV", "15 mg/kg 6-8 hourly", "MRSA or severe disease", "Nephrotoxicity; monitor levels"],
+            ["Liposomal amphotericin B", "5 mg/kg/day IV (10 if CNS)", "Weeks, then azole step-down", "Kidney injury, low potassium"],
+          ],
+        },
+        {
+          heading: "Preseptal vs orbital cellulitis",
+          columns: ["Feature", "Preseptal", "Orbital"],
+          rows: [
+            ["Vision and pupils", "Normal", "Reduced, RAPD possible"],
+            ["Eye movements", "Full, painless", "Painful, restricted"],
+            ["Proptosis and chemosis", "Absent", "Present"],
+            ["Source", "Skin, stye, URTI", "Ethmoid sinusitis"],
+            ["Treatment", "Oral antibiotics", "Admit, IV antibiotics, CT"],
+          ],
+        },
+        {
+          heading: "Chandler classification",
+          columns: ["Group", "Name", "Action"],
+          rows: [
+            ["I", "Preseptal cellulitis", "Oral antibiotics"],
+            ["II", "Orbital cellulitis", "IV antibiotics, CT"],
+            ["III", "Subperiosteal abscess", "IV antibiotics; drain if needed"],
+            ["IV", "Orbital abscess", "Surgical drainage"],
+            ["V", "Cavernous sinus thrombosis", "ICU care"],
+          ],
+        },
+      ],
+      remember: [
+        "**Septum** is the dividing line between preseptal and orbital.",
+        "**Five checks**: acuity, pupils, motility, proptosis, colour vision.",
+        "Cannot examine the eye? Treat as **orbital cellulitis**.",
+        "**Chandler**: preseptal, orbital, subperiosteal, orbital abscess, cavernous sinus.",
+        "**Lamina papyracea** and valveless veins explain the spread.",
+        "**Dermoid** sits at the frontozygomatic suture.",
+        "Diabetes plus steroids plus black eschar: **mucor**.",
+      ],
+    },
+  },
 };
 
 export default revision;

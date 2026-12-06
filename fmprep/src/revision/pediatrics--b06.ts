@@ -413,6 +413,209 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "pediatrics-rickets-dentition": {
+    checked: "2026-10",
+    updated: [
+      "Global Consensus on Nutritional Rickets (2016): 25-OH D cut-offs 30/50 nmol/L, 12-week daily therapy, calcium 500 mg/day.",
+      "IAP Vitamin D and Calcium Guideline (2017): daily dosing preferred; 400 IU/day infant prophylaxis.",
+      "Endocrine Society Vitamin D Guideline (2024): empirical vitamin D for ages 1-18; no routine 25-OH D testing in healthy people.",
+      "International XLH recommendations (2025): burosumab first-line in children where available.",
+      "WHO Preterm and LBW Guideline (2022): vitamin D and mineral fortification for small babies.",
+    ],
+    master: {
+      heading: "Master revision table - Rickets and delayed dentition",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "**Defective growth-plate mineralisation** in growing children; osteomalacia is defective osteoid mineralisation at any age."],
+        ["Vitamin D status", "25-OH D: deficient **under 30 nmol/L (12 ng/mL)**, insufficient 30-50, sufficient **over 50 nmol/L (20 ng/mL)**."],
+        ["India", "**CNNS 2016-18**: vitamin D deficiency 14% (1-4 y), 18% (5-9 y), 24% (10-19 y)."],
+        ["Types", "**Calcipenic** (nutritional, calcium deficiency, VDDR, liver, CKD, drugs) versus **phosphopenic** (XLH, Fanconi, RTA)."],
+        ["Mechanism", "Low vitamin D, low calcium absorption, **high PTH**, phosphaturia, **low phosphate**, failed chondrocyte apoptosis."],
+        ["Clinical", "**Craniotabes**, bossing, open fontanelle, delayed teeth, **rosary, Harrison sulcus**, wrist widening, genu varum or valgum, tetany."],
+        ["Biochemistry", "Calcium low or normal, **phosphate low, ALP high, PTH high, 25-OH D low**."],
+        ["X-ray", "Wrist or knee: **cupping, fraying, splaying**; healing line at 2-4 weeks."],
+        ["Treatment", "Vitamin D3 **12 weeks**: 2000 IU (under 1 y), 3000-6000 IU (1-12 y), 6000 IU (over 12 y); or stoss; **calcium 500 mg/day**."],
+        ["Emergency", "Hypocalcaemic seizure: **10% calcium gluconate 0.5 mL/kg IV over 10 min** with ECG."],
+        ["Prevention", "**400 IU/day** for all infants; 600 IU/day after 1 year if at risk; calcium at least 500 mg/day."],
+        ["Dentition", "20 primary teeth, first at **6 months**, all by 2.5-3 years; **teeth = age in months - 6**; 32 permanent, first molar at 6 years."],
+        ["Delayed dentition", "No tooth by **13 months**; familial commonest; rickets, hypothyroidism, hypopituitarism, Down, cleidocranial dysplasia."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Work-up of suspected rickets",
+        steps: [
+          { label: "Clinical signs of rickets", detail: "Wrist widening, rosary, bowing, open fontanelle" },
+          { label: "Calcium, phosphate, ALP, PTH, 25-OH D, creatinine", detail: "Plus wrist or knee X-ray" },
+          { label: "Low 25-OH D, high PTH, high ALP?", tone: "decision", detail: "Nutritional rickets" },
+          { label: "Treat 12 weeks with vitamin D + calcium", tone: "good", detail: "Review ALP and X-ray at 3 months" },
+          { label: "No healing or normal 25-OH D", tone: "warn", detail: "Check adherence, TmP/GFR, 1,25-(OH)2 D, FGF23, refer" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Classification of rickets",
+        root: "Rickets",
+        arms: [
+          { label: "Calcipenic", steps: ["Nutritional vitamin D deficiency", "Dietary calcium deficiency", "VDDR type 1 and 2", "Liver disease, anticonvulsants", "CKD"] },
+          { label: "Phosphopenic", tone: "warn", steps: ["X-linked hypophosphataemia (FGF23 high)", "Fanconi syndrome", "Distal RTA", "Tumour-induced osteomalacia"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Rachitic rosary versus scorbutic rosary",
+        columns: ["Feature", "Rachitic rosary", "Scorbutic rosary"],
+        rows: [
+          ["Cause", "Vitamin D or calcium deficiency", "Vitamin C deficiency"],
+          ["Shape", "Smooth, rounded beading", "Sharp, angulated step"],
+          ["Tenderness", "Non-tender", "Tender"],
+          ["Associated", "Wrist widening, bowing", "Gum bleeding, pseudoparalysis"],
+          ["X-ray", "Cupping, fraying", "Wimberger ring, Frankel line"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Rickets** is defective mineralisation of the growth plate in growing children.",
+            "**Nutritional rickets** is due to low vitamin D, low calcium or both.",
+            "Vitamin D **deficiency** is 25-OH D under 30 nmol/L (12 ng/mL).",
+            "**CNNS**: vitamin D deficiency in 14-24% of Indian children.",
+            "Peaks at **6-24 months** and in adolescence.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Calcipenic**: nutritional, calcium deficiency, VDDR, liver disease, CKD, anticonvulsants.",
+            "**Phosphopenic**: X-linked hypophosphataemia, Fanconi syndrome, renal tubular acidosis.",
+            "Risks: **exclusive breastfeeding** without vitamin D, dark skin, little sun, LBW.",
+            "**Maternal deficiency** causes neonatal hypocalcaemia and congenital rickets.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Low vitamin D cuts **calcium absorption** from the gut.",
+            "**PTH rises**, mobilising bone calcium and wasting phosphate in urine.",
+            "**Low phosphate** stops chondrocyte apoptosis, widening the growth plate.",
+            "Soft bones **bend** under weight; ALP rises from osteoblast activity.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Craniotabes** is the earliest sign in infants.",
+            "Frontal bossing, **delayed fontanelle closure** and delayed teeth.",
+            "**Rachitic rosary**, Harrison sulcus and pigeon chest.",
+            "**Wrist widening**, bow legs or knock knees, waddling gait.",
+            "Hypocalcaemia causes **tetany**, laryngospasm and seizures.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Phosphate **low**, ALP **high**, PTH **high**, 25-OH D **low**.",
+            "Wrist X-ray shows **cupping, fraying and splaying**.",
+            "**Healing line** appears 2-4 weeks after treatment.",
+            "No healing in 3 months: look for **hypophosphataemic** or vitamin D-dependent rickets.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Vitamin D3 daily for 12 weeks**: 2000, 3000-6000 or 6000 IU by age.",
+            "**Stoss** option: 50,000, 150,000 or 300,000 IU once; not under 3 months.",
+            "Always add **calcium 500 mg/day**.",
+            "Then **maintenance** 400 IU (under 1 year) or 600 IU daily.",
+            "The old **6 lakh IU** megadose is obsolete.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Calcium gluconate 10%** 0.5 mL/kg IV over 10 minutes for seizures.",
+            "Monitor **ECG**; avoid extravasation.",
+            "Correct **magnesium** if low.",
+            "**XLH**: phosphate plus calcitriol, or burosumab.",
+          ],
+        },
+        {
+          title: "Delayed dentition",
+          points: [
+            "First tooth at **6 months**; all 20 primary teeth by 2.5-3 years.",
+            "Teeth equal **age in months minus 6** up to 2 years.",
+            "**Delayed**: no tooth by 13 months.",
+            "Causes: **familial**, hypothyroidism, rickets, hypopituitarism, Down syndrome, cleidocranial dysplasia.",
+            "First permanent tooth is the **first molar** at 6 years.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Check **ALP and X-ray** at 3 months.",
+            "Refer if **no healing**, normal 25-OH D or family history.",
+            "Refer **no teeth by 18 months** for dental X-ray and endocrine tests.",
+            "Prevent with **400 IU/day** for every infant.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**Global Consensus 2016** remains the treatment standard.",
+            "**Endocrine Society 2024**: empirical vitamin D at 1-18 years; no routine testing.",
+            "**Burosumab** preferred for XLH where available (2025).",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for rickets",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Vitamin D3 daily", "2000 IU (under 1 y), 3000-6000 IU (1-12 y), 6000 IU (over 12 y) oral", "12 weeks", "Hypercalcaemia with overdose"],
+            ["Vitamin D3 stoss", "50,000 / 150,000 / 300,000 IU oral once", "Single dose", "Not under 3 months"],
+            ["Calcium", "500 mg/day elemental oral", "With vitamin D therapy", "Constipation"],
+            ["Calcium gluconate 10%", "0.5 mL/kg IV over 10 minutes", "Acute hypocalcaemia", "Arrhythmia, extravasation"],
+            ["Calcitriol", "20-50 ng/kg/day oral", "VDDR, XLH, CKD", "Hypercalcaemia, nephrocalcinosis"],
+          ],
+        },
+        {
+          heading: "Biochemistry by type",
+          columns: ["Type", "Calcium", "Phosphate", "PTH", "25-OH D"],
+          rows: [
+            ["Nutritional", "Low or normal", "Low", "High", "Low"],
+            ["VDDR type 1", "Low", "Low", "High", "Normal"],
+            ["XLH", "Normal", "Low", "Normal", "Normal"],
+            ["Renal rickets", "Low", "High", "High", "Normal"],
+          ],
+        },
+        {
+          heading: "Primary tooth eruption",
+          columns: ["Tooth", "Age of eruption"],
+          rows: [
+            ["Central incisors", "6-12 months"],
+            ["Lateral incisors", "9-16 months"],
+            ["First molars", "13-19 months"],
+            ["Canines", "16-22 months"],
+            ["Second molars", "25-33 months"],
+          ],
+        },
+      ],
+      remember: [
+        "**Craniotabes** first in infants; **wrist widening** first in limbs.",
+        "**Rachitic rosary smooth**, scorbutic rosary sharp and tender.",
+        "**Vitamin D 12 weeks + calcium 500 mg**.",
+        "**400 IU/day** prophylaxis for every infant.",
+        "**Teeth = months minus 6**; 20 primary, 32 permanent.",
+        "**No tooth by 13 months** = delayed dentition.",
+        "**Low phosphate, normal calcium, normal PTH** = XLH.",
+      ],
+    },
+  },
 };
 
 export default revision;
