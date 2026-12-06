@@ -630,6 +630,212 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "eye-ent-quinsy-tonsillectomy": {
+    checked: "2026-10",
+    updated: [
+      "NATTINA RCT (Lancet 2023): tonsillectomy cut sore throat days by about 47% in adults with recurrent tonsillitis.",
+      "AAO-HNS Tonsillectomy in Children CPG 2019 update remains current: 7-5-3 watchful waiting, dexamethasone, no routine antibiotics.",
+      "FDA 2017 / MHRA 2013: codeine and tramadol contraindicated after paediatric tonsillectomy (still in force).",
+      "WHO 2024 guideline on rheumatic fever and RHD: treat streptococcal pharyngitis and continue secondary prophylaxis.",
+    ],
+    master: {
+      heading: "Master revision table - Peritonsillar abscess and tonsillectomy",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Pus between **tonsillar capsule and superior constrictor**, usually upper pole; cellulitis = no pus. Commonest deep neck infection in adults, age 15-30."],
+        ["Aetiology", "Spread of tonsillitis or **Weber gland** infection; polymicrobial - **S. pyogenes, S. anginosus, Fusobacterium necrophorum**, anaerobes; smoking, diabetes."],
+        ["Applied anatomy", "Trismus = **medial pterygoid**; otalgia = **glossopharyngeal (Jacobson)**; internal carotid **2.5 cm posterolateral**; tonsillar branch of facial artery; paratonsillar vein."],
+        ["Clinical features", "Severe unilateral sore throat, drooling, **trismus, hot potato voice**, otalgia, fever; supratonsillar bulge, **uvula to opposite side**, jugulodigastric node."],
+        ["Differentials", "Tonsillitis, IM, parapharyngeal and retropharyngeal abscess, diphtheria, epiglottitis, **tonsillar malignancy**, carotid aneurysm (pulsatile - never incise)."],
+        ["Investigations", "Clinical; **needle aspiration** diagnostic and therapeutic; CBC, CRP, glucose, monospot; contrast CT if trismus, deep spread or child."],
+        ["Antibiotics", "**Benzylpenicillin 1.2 g IV 6-hourly + metronidazole 500 mg IV 8-hourly** (or co-amoxiclav 1.2 g; clindamycin 600 mg if allergic); oral to complete 10 days."],
+        ["Drainage", "**Guarded 18-19 G needle**, 1 cm protrusion, medially; incision at junction of uvula-base and anterior pillar lines or maximal bulge; Hilton method; dexamethasone 8-10 mg IV."],
+        ["Tonsillectomy timing", "**Quinsy (hot) tonsillectomy** if drainage fails or child under GA; **interval tonsillectomy 6-8 weeks** for recurrent quinsy or recurrent tonsillitis."],
+        ["Indications", "**7-5-3** (Paradise/SIGN 117); OSA with hypertrophy; 2+ quinsies; unilateral enlargement (malignancy); PFAPA; diphtheria carrier; UPPP, Eagle syndrome."],
+        ["Contraindications", "Hb under 10 g/dL, acute URI, bleeding disorder, uncontrolled systemic disease, **submucous cleft palate**, age under 3 (relative)."],
+        ["Complications of quinsy", "Airway obstruction, parapharyngeal/retropharyngeal abscess, mediastinitis, **Lemierre syndrome**, carotid erosion, aspiration, rheumatic fever, PSGN."],
+        ["Complications of tonsillectomy", "**Primary haemorrhage** under 24 h (slipped tie); **secondary 5-10 days** (infection); pain, otalgia, VPI, Grisel syndrome; overall bleed 3-5%."],
+        ["Post-op care", "Paracetamol + ibuprofen; **no codeine** in children; no routine antibiotics; white slough is normal; return for any bleeding."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Quinsy - from OPD to discharge",
+        steps: [
+          { label: "Airway first: stridor, drooling, posture, SpO2", detail: "Stridor or neck swelling: emergency referral", tone: "warn" },
+          { label: "Unilateral bulge, uvula deviated, trismus?", detail: "Yes: same-day ENT; cellulitis only: oral antibiotics and review 24-48 h", tone: "decision" },
+          { label: "IV fluids, analgesia, IV antibiotics", detail: "Benzylpenicillin 1.2 g 6-hourly + metronidazole 500 mg 8-hourly; dexamethasone 8-10 mg" },
+          { label: "Needle aspiration or incision and drainage", detail: "Guarded needle, 1 cm, directed medially; CT if dry tap with high suspicion", tone: "decision" },
+          { label: "Oral antibiotics to complete 10 days", detail: "Penicillin V + metronidazole or co-amoxiclav", tone: "good" },
+          { label: "Interval tonsillectomy if recurrent", detail: "Second quinsy or recurrent tonsillitis: at 6-8 weeks" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Tonsillectomy - who qualifies?",
+        root: "Child or adult with tonsil problems",
+        arms: [
+          { label: "Recurrent tonsillitis", tone: "decision", steps: ["7 in 1 year", "5 per year for 2 years", "3 per year for 3 years", "Below this: watchful waiting"] },
+          { label: "Obstruction", tone: "good", steps: ["OSA with tonsillar hypertrophy", "Polysomnography if high-risk child", "Adenotonsillectomy first-line"] },
+          { label: "Quinsy", steps: ["Two or more episodes", "One with recurrent tonsillitis", "Hot tonsillectomy if drainage fails"] },
+          { label: "Suspected malignancy", tone: "warn", steps: ["Unilateral enlargement in adult", "Ulcer or firm node", "Excision biopsy tonsillectomy"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Primary versus secondary post-tonsillectomy haemorrhage",
+        columns: ["Feature", "Primary", "Secondary"],
+        rows: [
+          ["Timing", "Within 24 hours", "Days 5-10"],
+          ["Cause", "Slipped tie, unsecured vessel", "Infection, slough separation"],
+          ["Frequency", "About 0.5-1%", "About 2-4%"],
+          ["Treatment", "Return to theatre", "Admit, IV antibiotics, tranexamic acid, theatre if persistent"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Quinsy** is pus between the tonsil capsule and the superior constrictor.",
+            "**Peritonsillar cellulitis** is the same area inflamed without pus.",
+            "Commonest deep neck abscess in **young adults** aged 15-30.",
+            "Recurs in 10-15%, more with **recurrent tonsillitis**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Spread from tonsillitis or blocked **Weber glands** above the tonsil.",
+            "Mixed bacteria: **Strep pyogenes**, Strep anginosus, Fusobacterium and anaerobes.",
+            "**Smoking**, diabetes and recurrent tonsillitis raise the risk.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Pus pushes the palate forward and the **uvula to the other side**.",
+            "Irritated **medial pterygoid** causes trismus.",
+            "**Glossopharyngeal nerve** refers pain to the ear.",
+            "**Internal carotid** lies 2.5 cm behind and outside the tonsil.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Severe **one-sided sore throat**, drooling and painful swallowing.",
+            "**Hot potato voice**, trismus, ear pain and fever.",
+            "Bulge above the tonsil with the **uvula pushed away**.",
+            "Stridor, neck swelling or chest pain are **danger signs**.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Tonsillitis**: both sides, no bulge, no trismus.",
+            "**Parapharyngeal abscess**: swelling below the jaw angle.",
+            "**Retropharyngeal abscess**: child under 5, back-wall bulge.",
+            "**Tonsil cancer or lymphoma**: one big tonsil in an adult without fever.",
+            "**Pulsatile swelling** may be an aneurysm; never incise.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Diagnosis is **clinical**; aspiration confirms pus.",
+            "CBC, CRP, **glucose** and monospot if glandular fever suspected.",
+            "**Contrast CT neck** if trismus blocks the view or deep spread suspected.",
+            "Before tonsillectomy: **haemoglobin at least 10 g/dL**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Same-day referral; IV fluids and **analgesia**.",
+            "**Benzylpenicillin 1.2 g IV** 6-hourly plus metronidazole 500 mg 8-hourly.",
+            "**Dexamethasone 8-10 mg IV** once eases pain and trismus.",
+            "**Guarded-needle aspiration** or incision at the point of maximal bulge.",
+            "Complete **10 days** of oral antibiotics.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Hot tonsillectomy** if drainage fails or GA needed.",
+            "**Interval tonsillectomy** at 6-8 weeks for recurrent quinsy.",
+            "Tonsillectomy for tonsillitis needs **7-5-3** episodes.",
+            "Children with **OSA** and big tonsils: adenotonsillectomy.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Quinsy: **airway block**, deep neck spread, mediastinitis, Lemierre syndrome.",
+            "Tonsillectomy bleed: **primary** within 24 hours, **secondary** at 5-10 days.",
+            "Children hide blood loss by **swallowing it**; tachycardia comes before hypotension.",
+            "**Submucous cleft** risks nasal speech after surgery.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Emergency: **stridor**, drooling, neck swelling, chest pain.",
+            "After tonsillectomy: **paracetamol plus ibuprofen**; never codeine in children.",
+            "No routine antibiotics; **white slough** in the fossa is normal.",
+            "Return at once for **any bleeding** after tonsillectomy.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for quinsy and after tonsillectomy",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Benzylpenicillin + metronidazole", "1.2 g IV 6-hourly + 500 mg IV 8-hourly", "Until swallowing, total 10 days", "Penicillin allergy; no alcohol"],
+            ["Amoxicillin-clavulanate", "1.2 g IV 8-hourly, then 625 mg orally TDS", "Total 10 days", "Rash with EBV, diarrhoea"],
+            ["Clindamycin", "600 mg IV 6-hourly or 300-450 mg orally QID", "Total 10 days", "C. difficile colitis"],
+            ["Dexamethasone", "8-10 mg IV once (child 0.6 mg/kg)", "Single dose", "Raises glucose"],
+            ["Paracetamol", "1 g 6-hourly (child 15 mg/kg)", "7-10 days post-op", "Maximum 4 g/day"],
+            ["Ibuprofen", "400 mg 8-hourly (child 10 mg/kg)", "7-10 days post-op", "Avoid in NSAID asthma, CKD"],
+            ["Tranexamic acid", "1 g IV 8-hourly (15 mg/kg)", "During haemorrhage", "Thrombosis"],
+          ],
+        },
+        {
+          heading: "Tonsillectomy indications and contraindications",
+          columns: ["Indications", "Contraindications"],
+          rows: [
+            ["Recurrent tonsillitis 7-5-3", "Haemoglobin under 10 g/dL"],
+            ["OSA with tonsillar hypertrophy", "Acute upper respiratory infection"],
+            ["Two or more quinsies", "Bleeding disorder or anticoagulation"],
+            ["Unilateral enlargement (malignancy)", "Cleft or submucous cleft palate"],
+            ["PFAPA, diphtheria carrier", "Uncontrolled systemic disease"],
+          ],
+        },
+        {
+          heading: "Unilateral throat swelling - tell them apart",
+          columns: ["Condition", "Clue", "Action"],
+          rows: [
+            ["Quinsy", "Supratonsillar bulge, uvula pushed away, trismus", "Drain, IV antibiotics"],
+            ["Parapharyngeal abscess", "Swelling below jaw angle", "CT, external drainage"],
+            ["Retropharyngeal abscess", "Child under 5, posterior wall bulge", "CT, drainage"],
+            ["Tonsil malignancy", "Adult, firm, no acute infection", "Biopsy"],
+            ["Carotid aneurysm", "Pulsatile", "Never incise; vascular imaging"],
+          ],
+        },
+      ],
+      remember: [
+        "Quinsy: **uvula points away** from the pus.",
+        "**Guarded needle, medial, 1 cm** - spare the carotid.",
+        "**Penicillin plus metronidazole** - cover Fusobacterium.",
+        "**7-5-3** for tonsillectomy.",
+        "Bleed **within 24 hours** = technical; **5-10 days** = infection.",
+        "**No codeine** for children after tonsillectomy.",
+        "Bifid uvula = look for **submucous cleft**.",
+      ],
+    },
+  },
 };
 
 export default revision;
