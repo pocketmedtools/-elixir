@@ -619,6 +619,219 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "eye-ent-uveitis": {
+    checked: "2026-10",
+    updated: [
+      "SUN classification criteria 2021: standard criteria for 25 uveitic diseases.",
+      "COTS consensus 2021: phenotype-based indications for ATT in tubercular uveitis.",
+      "ASAS-EULAR 2022: monoclonal anti-TNF preferred for recurrent AAU in axial spondyloarthritis.",
+      "ACR/Arthritis Foundation 2019: 3-monthly screening of high-risk JIA; methotrexate then adalimumab.",
+      "FAST trial 2019 and MUST follow-up 2017: methotrexate or mycophenolate first; systemic therapy beats implant long term.",
+    ],
+    master: {
+      heading: "Master revision table - Uveitis",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Inflammation of **iris, ciliary body and choroid**; SUN: **anterior, intermediate, posterior, panuveitis**."],
+        ["Burden", "17-52/100,000/year, age 20-50; 10% of working-age blindness; anterior commonest; **HLA-B27 in 50% of AAU**; India: TB, HLA-B27, VKH, toxo."],
+        ["Causes", "Idiopathic 30-50%; **HLA-B27 SpA**, JIA, sarcoid, **TB, syphilis, herpes, toxoplasma**, Behcet, VKH, TINU, drugs (rifabutin, bisphosphonates), masquerades."],
+        ["Pathophysiology", "**Blood-aqueous barrier** breakdown: flare, cells, KPs, hypopyon; synechiae; ciliary spasm; CMO from prostaglandins and VEGF."],
+        ["SUN grading", "Cells 0 (under 1) to 4+ (over 50) per 1 mm field; flare 0-4+; limited vs persistent (3 months); acute, recurrent, chronic."],
+        ["Granulomatous", "**Mutton-fat KPs, Koeppe and Busacca nodules**: TB, sarcoid, syphilis, VKH, sympathetic ophthalmia."],
+        ["Symptoms", "Painful red eye, **photophobia** (consensual), watering, blurred vision, no discharge; JIA uveitis painless and white."],
+        ["Signs", "**Ciliary flush, small irregular sluggish pupil**, KPs, cells, flare, hypopyon, synechiae; IOP low or high; fundus for posterior disease."],
+        ["Differential", "Conjunctivitis (discharge, normal vision), **angle closure (fixed mid-dilated pupil, hazy cornea, IOP 40-80)**, keratitis (stains), scleritis, endophthalmitis."],
+        ["Investigations", "None for first unilateral non-granulomatous AAU; else CBC, ESR, **HLA-B27, TPHA/VDRL, CXR, IGRA, ACE**; aqueous PCR; OCT, FFA."],
+        ["Treatment AAU", "**Prednisolone acetate 1% 1-2 hourly, taper 4-6 weeks** + cyclopentolate 1% TDS or homatropine 2%; atropine if severe; timolol for IOP, **no pilocarpine**."],
+        ["Chronic / posterior", "Sub-Tenon triamcinolone 40 mg, implants, oral prednisolone 1 mg/kg; **methotrexate 15-25 mg weekly**, mycophenolate; **adalimumab**; treat infections specifically."],
+        ["Complications", "**Complicated cataract**, glaucoma, **CMO (commonest cause of visual loss)**, band keratopathy, synechiae, hypotony, phthisis."],
+        ["Referral", "**Same day** for painful red eye with photophobia or reduced vision; never start steroid drops without slit lamp; rheumatology for back pain."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Painful red eye: is it uveitis?",
+        steps: [
+          { label: "Painful red eye with photophobia", detail: "Check acuity, pattern of redness, pupil, cornea", tone: "decision" },
+          { label: "Fluorescein staining?", detail: "Yes: keratitis or abrasion - not uveitis", tone: "decision" },
+          { label: "Fixed mid-dilated pupil, hazy cornea, hard eye?", detail: "Angle closure: acetazolamide and refer now", tone: "warn" },
+          { label: "Small irregular pupil, ciliary flush, clear cornea", detail: "Suspect anterior uveitis", tone: "decision" },
+          { label: "Same-day ophthalmology", detail: "Slit lamp: KPs, cells, flare, hypopyon; IOP", tone: "warn" },
+          { label: "Steroid + cycloplegic by ophthalmologist", detail: "Systemic workup if recurrent, bilateral or granulomatous", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment ladder in non-infectious uveitis",
+        steps: [
+          { label: "Topical steroid + cycloplegic", detail: "Prednisolone acetate 1% 1-2 hourly; cyclopentolate 1% TDS" },
+          { label: "Periocular steroid", detail: "Posterior sub-Tenon triamcinolone 40 mg" },
+          { label: "Intravitreal implant", detail: "Dexamethasone 0.7 mg or fluocinolone; cataract and IOP risk" },
+          { label: "Oral corticosteroid", detail: "Prednisolone 1 mg/kg/day, taper under 7.5 mg by 3 months", tone: "decision" },
+          { label: "Steroid-sparing agent", detail: "Methotrexate 15-25 mg weekly or mycophenolate 1-1.5 g BD" },
+          { label: "Biologic", detail: "Adalimumab 80 mg then 40 mg 2-weekly; screen TB and hepatitis B first", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Granulomatous vs non-granulomatous uveitis",
+        columns: ["Feature", "Granulomatous", "Non-granulomatous"],
+        rows: [
+          ["Onset", "Insidious, chronic", "Acute"],
+          ["KPs", "Large mutton-fat", "Small, fine"],
+          ["Iris nodules", "Koeppe, Busacca", "Absent"],
+          ["Posterior segment", "Often involved", "Usually spared"],
+          ["Causes", "TB, sarcoid, syphilis, VKH, sympathetic ophthalmia", "HLA-B27, Behcet, JIA, Fuchs"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Uveitis** is inflammation of the iris, ciliary body and choroid.",
+            "**Anterior uveitis** is the commonest type and causes a painful red eye.",
+            "About **50% of acute anterior uveitis** is HLA-B27 positive.",
+            "In India, **TB** is a leading identifiable cause.",
+            "Uveitis causes about **10%** of working-age blindness.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**HLA-B27 diseases**: ankylosing spondylitis, reactive and psoriatic arthritis, IBD.",
+            "Infections: **TB, syphilis, herpes**, toxoplasmosis, CMV in HIV.",
+            "Systemic: **sarcoidosis**, Behcet, VKH, JIA, TINU.",
+            "Drugs: rifabutin, bisphosphonates, checkpoint inhibitors.",
+            "**Masquerades**: lymphoma in elderly, retinoblastoma in children.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Breakdown of the **blood-aqueous barrier** lets protein and cells into aqueous.",
+            "Cells stick to the cornea as **keratic precipitates**; pus settles as hypopyon.",
+            "Iris sticks to lens: **posterior synechiae**; 360 degrees causes iris bombe.",
+            "**Ciliary spasm** causes pain and photophobia.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**SUN**: anterior, intermediate, posterior, panuveitis.",
+            "Course: **acute, recurrent or chronic**; duration limited or persistent (3 months).",
+            "AC cells graded **0 to 4+** in a 1 mm by 1 mm beam.",
+            "**Granulomatous**: mutton-fat KPs and iris nodules.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Painful red eye, **photophobia**, watering and blurred vision, no discharge.",
+            "**Ciliary flush** at the limbus that does not blanch.",
+            "**Small, irregular, sluggish pupil**; festooned after dilation.",
+            "IOP usually low; high in **herpes** and Posner-Schlossman.",
+            "**JIA uveitis** is white and painless: screen every 3 months.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Conjunctivitis**: normal vision, discharge, normal pupil.",
+            "**Angle closure**: fixed mid-dilated pupil, hazy cornea, IOP 40-80 mmHg.",
+            "**Keratitis**: fluorescein-staining defect.",
+            "**Scleritis**: night pain, tender globe, no blanching with phenylephrine.",
+            "**Endophthalmitis**: hypopyon after surgery or injury.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "First unilateral non-granulomatous AAU: **no tests** needed.",
+            "Recurrent or granulomatous: **HLA-B27, TPHA/VDRL, chest X-ray, IGRA, ACE**.",
+            "**Aqueous PCR** for herpes, CMV, toxoplasma and TB.",
+            "**OCT** detects cystoid macular oedema.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Never start steroid drops** without a slit-lamp diagnosis.",
+            "**Prednisolone acetate 1%** 1-2 hourly, tapered over 4-6 weeks.",
+            "**Cyclopentolate 1%** or homatropine 2% relieves pain and prevents synechiae.",
+            "Raised IOP: timolol or acetazolamide; **avoid pilocarpine**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Periocular **triamcinolone 40 mg** for CMO or intermediate uveitis.",
+            "**Oral prednisolone 1 mg/kg** for sight-threatening posterior disease.",
+            "Steroid-sparing: **methotrexate** 15-25 mg weekly or mycophenolate.",
+            "**Adalimumab** for refractory disease; screen TB and hepatitis B first.",
+            "Treat infections: **acyclovir** for herpes, penicillin for syphilis, ATT for TB.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Cataract**, glaucoma and **CMO** threaten vision.",
+            "CMO is the **commonest cause** of visual loss in uveitis.",
+            "Hypopyon or post-surgery red eye needs **emergency** referral.",
+            "Refer **same day** for any painful red eye with photophobia.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in uveitis",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Prednisolone acetate 1%", "1 drop 1-2 hourly while awake", "Taper over 4-6 weeks", "IOP rise, cataract, worsens keratitis"],
+            ["Cyclopentolate 1%", "1 drop three times daily", "Until quiet", "Blurred near vision; shallow angle caution"],
+            ["Atropine 1%", "1 drop twice daily", "Severe AAU", "Prolonged blur, systemic effects in children"],
+            ["Oral prednisolone", "1 mg/kg/day (max 60-80 mg)", "Taper by 3 months", "Glucose, BP, bone, infection"],
+            ["Methotrexate", "15-25 mg once weekly + folic acid", "Long term", "Liver, marrow, teratogenic"],
+            ["Adalimumab", "80 mg SC, then 40 mg 2-weekly", "Long term", "TB reactivation, infection"],
+          ],
+        },
+        {
+          heading: "Uveitis vs other red eyes",
+          columns: ["Feature", "Uveitis", "Angle closure", "Conjunctivitis"],
+          rows: [
+            ["Vision", "Mildly reduced", "Markedly reduced", "Normal"],
+            ["Injection", "Ciliary", "Ciliary or mixed", "Conjunctival"],
+            ["Cornea", "Clear, KPs", "Hazy", "Clear"],
+            ["Pupil", "Small, irregular", "Mid-dilated, fixed", "Normal"],
+            ["IOP", "Low or normal", "40-80 mmHg", "Normal"],
+          ],
+        },
+        {
+          heading: "Systemic associations",
+          columns: ["Disease", "Uveitis type", "Clue"],
+          rows: [
+            ["HLA-B27 SpA", "Acute anterior, alternating", "Back pain, hypopyon"],
+            ["JIA", "Chronic anterior, white eye", "ANA+ girl under 7"],
+            ["Sarcoidosis / TB", "Granulomatous", "Mutton-fat KPs, chest lesions"],
+            ["Behcet", "Panuveitis", "Oral and genital ulcers"],
+            ["VKH", "Bilateral panuveitis", "Poliosis, tinnitus, meningism"],
+            ["Herpes", "Anterior with high IOP", "Iris atrophy, facial zoster"],
+          ],
+        },
+      ],
+      remember: [
+        "Pupil: **small in uveitis**, mid-dilated in angle closure.",
+        "**Mutton-fat KPs** = granulomatous: TB, sarcoid, syphilis, VKH.",
+        "**HLA-B27**: unilateral, alternating, recurrent AAU with hypopyon.",
+        "**JIA** uveitis is white: screen, do not wait for symptoms.",
+        "**No pilocarpine** in uveitis.",
+        "**CMO** = commonest cause of visual loss in uveitis.",
+        "No steroid drops without a **slit lamp**.",
+      ],
+    },
+  },
 };
 
 export default revision;
