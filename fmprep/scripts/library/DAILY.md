@@ -5,7 +5,7 @@ day; most important DNB FM PYQ topics first, then the rest; the app must update 
 update - NEVER ask the user to install an APK; only web content changes, no native changes);
 after each day's topics are finished, post the list of topics added to the user.
 
-S = /tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad
+S = this session's current scratchpad directory (it can change after a container restart; check the environment note). If node_modules is missing, run `npm ci` in fmprep/ first.
 
 ## Each firing
 1. If $S/library_prompt.md is missing: `mkdir -p $S && cp fmprep/scripts/library/* $S/` (from repo root).
