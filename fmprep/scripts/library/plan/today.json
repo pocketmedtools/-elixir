@@ -1,170 +1,142 @@
 [
  {
   "subject": "musculoskeletal",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-musculoskeletal-b03.md",
-  "topics": [
-   {
-    "id": "musculoskeletal-knee-ligament-meniscal-injury",
-    "title": "Knee Ligament and Meniscal Injuries",
-    "pyq": 2
-   },
-   {
-    "id": "musculoskeletal-lateral-epicondylitis-elbow-pain",
-    "title": "Elbow Pain: Lateral and Medial Epicondylitis",
-    "pyq": 2
-   }
-  ]
- },
- {
-  "subject": "geriatrics-ethics",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-geriatrics-ethics-b01.md",
-  "topics": [
-   {
-    "id": "geriatrics-ethics-care-of-bedridden",
-    "title": "Care of the Bedridden Patient at Home",
-    "pyq": 2
-   },
-   {
-    "id": "geriatrics-ethics-research-ethics-trials",
-    "title": "Research Ethics and Clinical Trials in Practice",
-    "pyq": 2
-   }
-  ]
- },
- {
-  "subject": "fm-principles",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-fm-principles-b02.md",
-  "topics": [
-   {
-    "id": "fm-principles-rational-prescribing-interactions",
-    "title": "Rational Prescribing, Drug Interactions and Self-Medication",
-    "pyq": 2
-   }
-  ]
- },
- {
-  "subject": "preventive",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-preventive-b03.md",
-  "topics": [
-   {
-    "id": "preventive-health-indicators",
-    "title": "Health Indicators: Mortality and Morbidity Measures",
-    "pyq": 2
-   },
-   {
-    "id": "preventive-urban-health-nuhm",
-    "title": "Urban Health and the National Urban Health Mission",
-    "pyq": 2
-   },
-   {
-    "id": "preventive-genetic-counselling",
-    "title": "Genetic Counselling and Genetic Disorders",
-    "pyq": 2
-   },
-   {
-    "id": "preventive-balanced-diet-nutrients",
-    "title": "Balanced Diet, Macronutrients and Dietary Fibre",
-    "pyq": 2
-   }
-  ]
- },
- {
-  "subject": "preventive",
   "batch": "b04",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-preventive-b04.md",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b04.md",
   "topics": [
    {
-    "id": "preventive-anaemia-mukt-bharat",
-    "title": "Anaemia Mukt Bharat and Community Anaemia Control",
-    "pyq": 2
+    "id": "musculoskeletal-chronic-pain-management",
+    "title": "Chronic Pain: Approach and Management in Primary Care",
+    "pyq": 1
    },
    {
-    "id": "preventive-cold-chain",
-    "title": "Cold Chain and Vaccine Logistics",
+    "id": "musculoskeletal-pathological-fracture",
+    "title": "Pathological Fractures",
     "pyq": 1
    }
   ]
  },
  {
-  "subject": "gynaecology",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-gynaecology-b02.md",
+  "subject": "eye-ent",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b03.md",
   "topics": [
    {
-    "id": "gynaecology-adnexal-mass-ovarian-torsion",
-    "title": "Adnexal Masses, Ovarian Cysts and Torsion",
-    "pyq": 2
+    "id": "eye-ent-oral-ulcers-leukoplakia",
+    "title": "Oral Ulcers, Leukoplakia and Halitosis",
+    "pyq": 1
    },
    {
-    "id": "gynaecology-postpartum-contraception",
-    "title": "Postpartum and Post-Abortion Contraception",
-    "pyq": 2
+    "id": "eye-ent-nasal-polyps",
+    "title": "Nasal Polyps and Nasal Obstruction",
+    "pyq": 1
+   },
+   {
+    "id": "eye-ent-nasal-fracture",
+    "title": "Nasal Bone Fracture and Facial Trauma",
+    "pyq": 1
+   },
+   {
+    "id": "eye-ent-quinsy-tonsillectomy",
+    "title": "Peritonsillar Abscess and Tonsillectomy",
+    "pyq": 1
    }
   ]
  },
  {
-  "subject": "obstetrics",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-obstetrics-b03.md",
+  "subject": "eye-ent",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b04.md",
   "topics": [
    {
-    "id": "obstetrics-mtp-act-abortion",
-    "title": "Medical Termination of Pregnancy and the MTP Act",
-    "pyq": 2
+    "id": "eye-ent-trachoma",
+    "title": "Trachoma",
+    "pyq": 1
+   },
+   {
+    "id": "eye-ent-proptosis-thyroid-eye",
+    "title": "Proptosis and Thyroid Eye Disease",
+    "pyq": 1
+   },
+   {
+    "id": "eye-ent-periorbital-swelling",
+    "title": "Periorbital Swelling and Orbital Cellulitis",
+    "pyq": 1
+   },
+   {
+    "id": "eye-ent-uveitis",
+    "title": "Uveitis",
+    "pyq": 1
    }
   ]
  },
  {
   "subject": "pediatrics",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b05.md",
+  "topics": [
+   {
+    "id": "pediatrics-foreign-body-aspiration",
+    "title": "Foreign Body Aspiration in Children",
+    "pyq": 1
+   },
+   {
+    "id": "pediatrics-childhood-obesity",
+    "title": "Childhood Obesity",
+    "pyq": 1
+   },
+   {
+    "id": "pediatrics-adhd-behaviour",
+    "title": "ADHD and Disruptive Behaviour in Children",
+    "pyq": 1
+   },
+   {
+    "id": "pediatrics-epilepsy-children",
+    "title": "Epilepsy in Children Including Absence Seizures",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "pediatrics",
+  "batch": "b06",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b06.md",
+  "topics": [
+   {
+    "id": "pediatrics-complementary-feeding",
+    "title": "Complementary Feeding and Weaning",
+    "pyq": 1
+   },
+   {
+    "id": "pediatrics-functional-constipation-child",
+    "title": "Functional Constipation in Children",
+    "pyq": 1
+   },
+   {
+    "id": "pediatrics-rickets-dentition",
+    "title": "Rickets and Delayed Dentition",
+    "pyq": 1
+   },
+   {
+    "id": "pediatrics-neonatal-sepsis-hypothermia",
+    "title": "Neonatal Sepsis and Hypothermia",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "obstetrics",
   "batch": "b04",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-pediatrics-b04.md",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b04.md",
   "topics": [
    {
-    "id": "pediatrics-childhood-tuberculosis",
-    "title": "Tuberculosis in Children",
-    "pyq": 2
-   }
-  ]
- },
- {
-  "subject": "neurology",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-neurology-b02.md",
-  "topics": [
-   {
-    "id": "neurology-neurocysticercosis",
-    "title": "Neurocysticercosis and Ring-Enhancing Lesions",
+    "id": "obstetrics-acute-abdomen-pregnancy",
+    "title": "Acute Abdominal Pain in Pregnancy",
     "pyq": 1
    },
    {
-    "id": "neurology-guillain-barre-syndrome",
-    "title": "Guillain-Barre Syndrome and Acute Flaccid Paralysis",
-    "pyq": 1
-   },
-   {
-    "id": "neurology-stroke-rehabilitation",
-    "title": "Stroke Rehabilitation and Post-Stroke Care",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "symptom-approach",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/-home-user--elixir/5eaee560-9a19-5fbb-bbf7-32cb85808f7d/scratchpad/lib-symptom-approach-b02.md",
-  "topics": [
-   {
-    "id": "symptom-approach-bleeding-disorders",
-    "title": "Approach to a Bleeding Patient: Haemophilia, VWD and Platelet Disorders",
-    "pyq": 1
-   },
-   {
-    "id": "symptom-approach-chronic-fatigue-syndrome",
-    "title": "Chronic Fatigue Syndrome",
+    "id": "obstetrics-prescribing-pregnancy-lactation",
+    "title": "Prescribing in Pregnancy and Lactation",
     "pyq": 1
    }
   ]
