@@ -624,6 +624,221 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "pediatrics-epilepsy-children": {
+    checked: "2026-10",
+    updated: [
+      "ILAE 2022 childhood syndrome classification: SeLECTS, SeLEAS, infantile epileptic spasms syndrome",
+      "ILAE 2025 updated seizure classification refining 2017 terms",
+      "NICE NG217 (2022): ethosuximide first for absences; lamotrigine or levetiracetam first for focal seizures",
+      "MHRA 2024: valproate not started under 55 unless two specialists agree; male precautions added",
+      "ESETT and ConSEPT/EcLiPSE 2019: levetiracetam equals phenytoin and valproate as second line in status",
+    ],
+    master: {
+      heading: "Epilepsy in children and absence seizures - what to write",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "2 unprovoked seizures over 24 h apart, or 1 with 60% recurrence risk, or a syndrome (ILAE 2014)"],
+        ["Burden", "50 million worldwide; India 10-12 million, treatment gap 50-70%; NCC commonest acquired cause"],
+        ["Aetiology", "Structural, genetic, infectious, metabolic, immune, unknown (ILAE 2017)"],
+        ["Absence mechanism", "Thalamic T-type calcium channels drive 3 Hz thalamocortical oscillation"],
+        ["Classification", "Focal, generalised, unknown onset; syndromes by age (ILAE 2022)"],
+        ["CAE history", "Girls 4-10 y, 3-20 s stares, many a day, abrupt on/off, eyelid flutter, no post-ictal"],
+        ["Bedside test", "Hyperventilation for 3 minutes reproduces the absence"],
+        ["Differentials", "Daydreaming (interruptible), focal impaired-awareness seizure, syncope, breath-holding, ADHD"],
+        ["EEG", "Generalised 3 Hz spike-and-wave on normal background; MRI not needed for typical CAE"],
+        ["Drug choice", "CAE: ethosuximide, then valproate or lamotrigine; focal: lamotrigine or levetiracetam"],
+        ["Drugs to avoid in absence", "Carbamazepine, oxcarbazepine, phenytoin, vigabatrin, gabapentin, tiagabine"],
+        ["Status epilepticus", "5 min: buccal midazolam 0.3 mg/kg; then levetiracetam 40-60 mg/kg or phenytoin 20 mg/kg"],
+        ["School advice", "Care plan, repeat instructions, supervised swimming, helmet, regular sleep, rescue midazolam"],
+        ["Prognosis", "70% seizure-free; CAE remits in 60-70%; stop after 2 years seizure-free"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Child with staring spells - diagnostic path",
+        steps: [
+          { label: "Teacher or parent reports staring spells", tone: "neutral" },
+          { label: "Interruptible by touch or voice?", detail: "Yes: likely daydreaming", tone: "decision" },
+          { label: "Hyperventilation test for 3 minutes", detail: "Reproduces brief stare with eyelid flutter", tone: "neutral" },
+          { label: "EEG with hyperventilation", detail: "Generalised 3 Hz spike-and-wave", tone: "neutral" },
+          { label: "Focal features, aura, post-ictal confusion?", detail: "Yes: focal seizure, MRI", tone: "warn" },
+          { label: "Diagnosis: childhood absence epilepsy", detail: "Start ethosuximide", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Status epilepticus ladder in children",
+        steps: [
+          { label: "0-5 min: ABC, oxygen, glucose, IV access", detail: "10% dextrose 2 mL/kg if low", tone: "neutral" },
+          { label: "5 min: first benzodiazepine", detail: "Buccal midazolam 0.3 mg/kg or IV lorazepam 0.1 mg/kg", tone: "decision" },
+          { label: "10-20 min: repeat benzodiazepine once", tone: "neutral" },
+          { label: "20-40 min: second-line drug", detail: "Levetiracetam 40-60 mg/kg, phenytoin 20 mg/kg or valproate 40 mg/kg", tone: "decision" },
+          { label: "Over 40 min: refractory - PICU", detail: "Midazolam infusion, intubation, EEG", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Absence versus focal impaired-awareness seizure versus daydreaming",
+        columns: ["Feature", "Absence", "Focal impaired awareness", "Daydreaming"],
+        rows: [
+          ["Duration", "3-20 s", "30 s to 2 min", "Variable"],
+          ["Frequency", "Many a day", "Few", "When bored"],
+          ["Interruptible", "No", "No", "Yes"],
+          ["Post-ictal", "None", "Confusion", "None"],
+          ["EEG", "3 Hz spike-wave", "Focal discharges", "Normal"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Epilepsy**: 2 unprovoked seizures over 24 hours apart, or 1 with 60% risk, or a syndrome.",
+            "India has about **10-12 million** people with epilepsy; treatment gap 50-70%.",
+            "**Neurocysticercosis** is the commonest acquired cause in Indian children.",
+            "**CAE** affects girls more, with onset at 4-10 years.",
+            "Febrile and other **provoked seizures** are not epilepsy.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Seizures: **focal, generalised or unknown** onset (ILAE 2017).",
+            "**Idiopathic generalised**: CAE, JAE, JME, GTCS alone.",
+            "**Self-limited focal**: SeLECTS (rolandic), SeLEAS (Panayiotopoulos).",
+            "**DEE**: infantile spasms (West), Dravet, Lennox-Gastaut.",
+            "**Drug-resistant**: failure of two appropriate tolerated drugs.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Seizures reflect too much **glutamate excitation** or too little GABA inhibition.",
+            "Absences arise from **thalamic T-type calcium channels** firing at 3 Hz.",
+            "**Ethosuximide** blocks T-type channels, so it treats absences.",
+            "**Carbamazepine and phenytoin** enhance thalamic oscillation and worsen absences.",
+            "**Hyperventilation** lowers CO2 and provokes absences.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Get an **eyewitness account** and a phone video.",
+            "**Absence**: blank stare 3-20 seconds, eyelid flutter, instant recovery.",
+            "Absences occur **many times a day** and look like daydreaming.",
+            "**JME**: morning jerks, dropping objects, GTCS after sleep loss.",
+            "**SeLECTS**: night-time face twitching, drooling, speech arrest.",
+            "Look for **neurocutaneous markers** and focal deficits.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Daydreaming** is interruptible and not provoked by hyperventilation.",
+            "**Focal seizures** last longer, have aura and post-ictal confusion.",
+            "**Syncope** has a trigger and pallor; ECG if exercise-triggered.",
+            "**Breath-holding spells** start with crying or pain.",
+            "Absences are often **mistaken for ADHD**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Diagnosis is **clinical**; a normal EEG does not exclude epilepsy.",
+            "**CAE EEG**: generalised 3 Hz spike-and-wave on normal background.",
+            "**MRI** for focal seizures, under 2 years, delay or drug resistance.",
+            "**CT with contrast** shows neurocysticercosis in district hospitals.",
+            "**ECG** for seizures with exercise, startle or water.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Start after a **second unprovoked seizure**, or first if high risk.",
+            "**Monotherapy**, start low, titrate slowly.",
+            "**CAE**: ethosuximide first; valproate if GTCS too; lamotrigine alternative.",
+            "**Focal**: lamotrigine or levetiracetam first line (NICE 2022).",
+            "**Avoid** carbamazepine, oxcarbazepine and phenytoin in absences.",
+            "**NCC**: albendazole 15 mg/kg/day with prednisolone plus an antiseizure drug.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Status** is a seizure lasting 5 minutes or more.",
+            "**Buccal midazolam 0.3 mg/kg** (max 10 mg) at 5 minutes.",
+            "Second line: **levetiracetam 40-60 mg/kg**, phenytoin 20 mg/kg or valproate 40 mg/kg.",
+            "Refractory status needs **PICU** and midazolam infusion.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**No valproate** for girls who may become pregnant unless nothing else works.",
+            "Give **folic acid** to adolescent girls on antiseizure drugs.",
+            "**HLA-B*15:02** carriers risk SJS with carbamazepine.",
+            "Valproate under 2 years risks **fatal liver failure**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer **infantile spasms**, regression, focal deficits and drug resistance.",
+            "**School care plan**: first aid, rescue midazolam, call 108 after 5 minutes.",
+            "**Supervised swimming**, cycling helmet, regular sleep, normal sport.",
+            "Review **3-6 monthly**; stop after 2 years seizure-free, tapering over 2-3 months.",
+            "**CAE remits** in 60-70% by adolescence.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Antiseizure drugs in children",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Ethosuximide", "250-500 mg/day oral, up to 20-30 mg/kg/day", "Until 2 years seizure-free", "GI upset, hiccups; no GTCS cover"],
+            ["Sodium valproate", "10-15 mg/kg/day, up to 20-30 mg/kg/day oral", "Until 2 years seizure-free", "Weight gain, tremor, liver injury, teratogenic"],
+            ["Lamotrigine", "0.3 mg/kg/day, slow increase to 1-15 mg/kg/day", "Long-term", "Rash, SJS if fast titration"],
+            ["Levetiracetam", "10 mg/kg twice daily, up to 30 mg/kg twice daily", "Long-term", "Irritability, mood change"],
+            ["Buccal midazolam", "0.3 mg/kg, max 10 mg", "At 5 minutes; repeat once", "Respiratory depression"],
+          ],
+        },
+        {
+          heading: "Childhood epilepsy syndromes",
+          columns: ["Syndrome", "Age", "Key feature", "EEG"],
+          rows: [
+            ["West (infantile spasms)", "3-12 months", "Spasms in clusters, regression", "Hypsarrhythmia"],
+            ["Lennox-Gastaut", "1-8 years", "Tonic, atonic, atypical absences", "Slow spike-wave under 2.5 Hz"],
+            ["Childhood absence epilepsy", "4-10 years", "Many brief stares", "3 Hz spike-wave"],
+            ["SeLECTS", "4-10 years", "Night-time face seizures", "Centrotemporal spikes"],
+            ["JME", "10-20 years", "Morning myoclonic jerks", "4-6 Hz polyspike-wave"],
+          ],
+        },
+        {
+          heading: "Absence versus focal seizure versus daydreaming",
+          columns: ["Feature", "Absence", "Focal impaired awareness", "Daydreaming"],
+          rows: [
+            ["Duration", "3-20 s", "30 s to 2 min", "Variable"],
+            ["Aura", "None", "Often", "None"],
+            ["Interruptible", "No", "No", "Yes"],
+            ["Post-ictal", "None", "Confusion", "None"],
+            ["Hyperventilation", "Provokes", "Rarely", "No effect"],
+          ],
+        },
+      ],
+      remember: [
+        "**Absence: brief, many, abrupt, no post-ictal, 3 Hz.**",
+        "**Hyperventilate for 3 minutes** in the OPD.",
+        "**Ethosuximide for absence; valproate if GTCS too.**",
+        "**CBZ, OXC, PHT worsen absences.**",
+        "**Status = 5 minutes; buccal midazolam 0.3 mg/kg.**",
+        "**NCC** is the commonest acquired cause in India.",
+        "**Two years seizure-free** before tapering.",
+      ],
+    },
+  },
 };
 
 export default revision;

@@ -616,6 +616,212 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "pediatrics-neonatal-sepsis-hypothermia": {
+    checked: "2026-10",
+    updated: [
+      "WHO Preterm and LBW Guideline (2022): immediate KMC for babies under 2000 g, even before stabilisation.",
+      "WHO serious bacterial infection recommendations for infants 0-59 days (2024): simplified outpatient regimens consolidated.",
+      "ICMR Antimicrobial Treatment Guidelines (2022): antibiogram-based empiric therapy, de-escalation at 48 hours.",
+      "AAP EOS clinical reports (2018): risk calculator or serial observation for 35 weeks or more.",
+      "NNF India CPG (2020): stop antibiotics at 36-48 hours if cultures negative; shorter courses.",
+    ],
+    master: {
+      heading: "Master revision table - Neonatal sepsis and hypothermia",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Systemic infection in first **28 days**; **EOS under 72 h** (vertical), **LOS after 72 h** (nosocomial/community)."],
+        ["Burden", "India NMR **about 19-20** (SRS); **DeNIS**: sepsis 14.3%, Klebsiella, Acinetobacter, E. coli, high MDR."],
+        ["Risk factors", "EOS: maternal fever, **PROM over 18 h**, chorioamnionitis, preterm. LOS: LBW, devices, bottle feeds, poor hand hygiene."],
+        ["Mechanism", "Low IgG, weak neutrophils; heat loss by **evaporation, conduction, convection, radiation**; **brown fat** non-shivering thermogenesis."],
+        ["Hypothermia grades", "Normal **36.5-37.5 °C**; cold stress 36.0-36.4; moderate 32-35.9; **severe under 32 °C**."],
+        ["Danger signs (PSBI)", "Not feeding, convulsions, **RR 60+** (0-6 days), chest indrawing, **temp 37.5+ or under 35.5 °C**, movement only on stimulation."],
+        ["Examination", "Temperature, glucose, RR, CRT, fontanelle, umbilicus, skin, abdomen, **sclerema**."],
+        ["Investigations", "Blood culture; **sepsis screen** (TLC under 5000, ANC, **I/T 0.2+**, CRP over 10 mg/L, micro-ESR) - **2+ positive**; LP if indicated."],
+        ["First level", "**Warm (KMC)**, feed EBM, treat low glucose, **first-dose ampicillin 50 mg/kg + gentamicin 5 mg/kg IM**, refer warm."],
+        ["No referral possible", "Clinical severe infection: **gentamicin IM 2 days + oral amoxicillin 7 days**; fast breathing 7-59 days: amoxicillin 7 days."],
+        ["Hospital", "Ampicillin + gentamicin or antibiogram-based (cefotaxime/pip-taz + amikacin); shock: NS 10 mL/kg; 7-14 days by culture."],
+        ["Severe hypothermia", "Radiant warmer or incubator, **10% dextrose 2 mL/kg**, oxygen, treat sepsis, monitor every 15-30 min."],
+        ["Prevention", "Six cleans, **warm chain 10 steps**, bath after 24 h, exclusive breastfeeding, KMC, HBNC visits."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Cold baby refusing feeds at the PHC",
+        steps: [
+          { label: "Check danger signs and axillary temperature", detail: "Not feeding, lethargy, convulsions, RR 60+, temp under 35.5 °C" },
+          { label: "Check blood glucose", tone: "decision", detail: "Under 45 mg/dL: EBM by tube or IV 10% dextrose 2 mL/kg" },
+          { label: "Warm the baby", detail: "Skin-to-skin KMC, cap, socks, warm room" },
+          { label: "First-dose antibiotics", tone: "warn", detail: "Ampicillin 50 mg/kg + gentamicin 5 mg/kg IM" },
+          { label: "Refer urgently in warm chain", tone: "good", detail: "With mother, KMC position, 102/108 (JSSK), referral note" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Hypothermia - escalation by grade",
+        steps: [
+          { label: "Cold stress 36.0-36.4 °C", detail: "Skin-to-skin, breastfeed, recheck in 1 hour" },
+          { label: "Moderate 32.0-35.9 °C", tone: "decision", detail: "KMC or radiant warmer, glucose check, recheck every 30-60 min" },
+          { label: "Severe under 32 °C", tone: "warn", detail: "Radiant warmer or incubator, IV dextrose, oxygen, antibiotics" },
+          { label: "Normal 36.5-37.5 °C reached", tone: "good", detail: "Continue KMC and feeds; look for the cause" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Early-onset versus late-onset sepsis",
+        columns: ["Feature", "Early-onset", "Late-onset"],
+        rows: [
+          ["Onset", "Under 72 hours", "After 72 hours"],
+          ["Source", "Maternal (vertical)", "Nosocomial or community"],
+          ["Risk factors", "Maternal fever, PROM, chorioamnionitis", "LBW, devices, bottle feeds"],
+          ["Presentation", "Respiratory distress, shock", "Meningitis, focal infection"],
+          ["Organisms (India)", "Klebsiella, E. coli, S. aureus", "Klebsiella, Acinetobacter, CoNS, Candida"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Neonatal sepsis** is systemic infection in the first 28 days.",
+            "**Early-onset** under 72 hours; **late-onset** after 72 hours.",
+            "**Hypothermia** is axillary temperature under 36.5 °C.",
+            "India **NMR** is about 19-20; sepsis is a top-three cause.",
+            "**DeNIS**: Klebsiella, Acinetobacter and E. coli lead, with high resistance.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "EOS: **maternal fever**, PROM over 18 hours, chorioamnionitis, preterm labour.",
+            "LOS: **LBW**, devices, poor hand hygiene, bottle and prelacteal feeds.",
+            "Hypothermia: **early bathing**, wet baby, separation from mother, LBW, cold season.",
+            "**Refusal to feed** in a baby who fed well means sepsis until proven otherwise.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Newborns have **low IgG** and weak neutrophils, so infection spreads fast.",
+            "Heat lost by **evaporation, conduction, convection and radiation**.",
+            "Newborns cannot shiver; **brown fat** produces heat via thermogenin.",
+            "Cold raises oxygen and glucose use, causing **hypoglycaemia and acidosis**.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Cold stress** 36.0-36.4 °C; moderate 32.0-35.9 °C; severe under 32 °C.",
+            "**Warm trunk, cold feet** means cold stress.",
+            "**PSBI**: not feeding, convulsions, fast breathing, chest indrawing, abnormal temperature, low movement.",
+            "**Critical illness**: unconscious, no movement, unable to feed, convulsions.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Poor feeding** and lethargy are the earliest signs.",
+            "Temperature instability, **apnoea**, grunting, distension, jaundice.",
+            "**Bulging fontanelle** or seizures suggest meningitis.",
+            "**Sclerema** means advanced sepsis and grave prognosis.",
+            "Always check **glucose**; treat below 45 mg/dL.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Blood culture** before antibiotics is the gold standard.",
+            "**Sepsis screen** positive if 2 or more of five tests abnormal.",
+            "**I/T ratio** 0.2 or more is the most sensitive component.",
+            "**CRP** over 10 mg/L; repeat at 24-48 hours.",
+            "**Lumbar puncture** if culture positive or meningitis suspected.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Warm** with skin-to-skin; avoid hot-water bottles.",
+            "**Feed** breast milk by spoon or tube to prevent hypoglycaemia.",
+            "**Ampicillin 50 mg/kg + gentamicin 5 mg/kg** IM before referral.",
+            "**Refer** with mother in KMC position by 102/108.",
+            "If referral impossible: **gentamicin 2 days + amoxicillin 7 days**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Radiant warmer**, oxygen to SpO2 91-95%, IV access.",
+            "Empiric antibiotics by **unit antibiogram**; meropenem kept in reserve.",
+            "Septic shock: **saline 10 mL/kg** boluses, then inotropes.",
+            "Duration: **5-7 days** culture-negative, 10-14 days culture-positive, 14-21 days meningitis.",
+            "Severe hypothermia: **10% dextrose 2 mL/kg**, rewarm, monitor every 15-30 minutes.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Chain: **NBSU** at CHC, **SNCU** at district hospital, NICU at medical college.",
+            "Outpatient regimen: review on **days 2, 4 and 8**.",
+            "**HBNC** visits on days 1, 3, 7, 14, 21, 28, 42.",
+            "Prevent with **six cleans**, warm chain and delayed bathing for 24 hours.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**WHO 2022**: immediate KMC for babies under 2000 g.",
+            "**WHO 2024**: simplified outpatient regimens for young-infant infection.",
+            "**ICMR 2022**: antibiogram-based therapy and de-escalation at 48 hours.",
+            "**Shorter courses** and stopping at 36-48 hours if cultures negative.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in neonatal sepsis",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Ampicillin", "50 mg/kg IV or IM 12-hourly (week 1)", "7-14 days by culture", "Resistance common"],
+            ["Gentamicin", "5 mg/kg IV or IM once daily (4 mg/kg LBW)", "2 days outpatient or full course", "Nephro- and ototoxicity"],
+            ["Amikacin", "15 mg/kg IV once daily", "As per culture", "Nephro- and ototoxicity"],
+            ["Cefotaxime", "50 mg/kg IV 12-hourly (week 1)", "Meningitis 14-21 days", "Selects resistant organisms"],
+            ["Oral amoxicillin", "50 mg/kg twice daily", "7 days", "Diarrhoea, rash"],
+            ["10% dextrose", "2 mL/kg IV bolus", "Then infusion", "Hyperglycaemia"],
+          ],
+        },
+        {
+          heading: "WHO hypothermia grades",
+          columns: ["Grade", "Temperature", "Action"],
+          rows: [
+            ["Cold stress", "36.0-36.4 °C", "Skin-to-skin, recheck in 1 hour"],
+            ["Moderate", "32.0-35.9 °C", "Warm, glucose, frequent checks"],
+            ["Severe", "Under 32 °C", "Warmer, IV dextrose, refer"],
+          ],
+        },
+        {
+          heading: "Sepsis screen",
+          columns: ["Test", "Abnormal"],
+          rows: [
+            ["TLC", "Under 5000/mm3"],
+            ["ANC", "Below age reference"],
+            ["I/T ratio", "0.2 or more"],
+            ["CRP", "Over 10 mg/L"],
+            ["Micro-ESR", "Over 15 mm first hour"],
+          ],
+        },
+      ],
+      remember: [
+        "**Refusal to feed = sepsis** until proven otherwise.",
+        "**Cold baby**: warm, glucose, antibiotics, refer.",
+        "Grades: **36.5 / 36 / 32** are the cut-offs.",
+        "Heat loss: **evaporation, conduction, convection, radiation**.",
+        "**Sepsis screen 2 of 5** = positive.",
+        "**Never refer a cold baby**; use KMC.",
+        "**First bath after 24 hours**.",
+      ],
+    },
+  },
 };
 
 export default revision;

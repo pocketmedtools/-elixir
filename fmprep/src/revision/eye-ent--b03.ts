@@ -425,6 +425,211 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "eye-ent-nasal-fracture": {
+    checked: "2026-10",
+    updated: [
+      "NICE NG232 Head injury 2023: revised CT head and CT cervical spine criteria used in facial trauma.",
+      "ATLS 11th edition 2025: x-ABCDE with catastrophic haemorrhage control first.",
+      "Bharatiya Nyaya Sanhita 2023 (from July 2024): bone fracture is grievous hurt under Section 116 (was IPC 320).",
+      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025: up to Rs 1.5 lakh for 7 days.",
+    ],
+    master: {
+      heading: "Master revision table - Nasal bone fracture and facial trauma",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Fracture of nasal bones with or without septum; **commonest facial fracture** (40-50%); young men; assault, sport, falls, road crashes (leading cause of maxillofacial trauma in India)."],
+        ["Pathophysiology", "Septal cartilage is **avascular**, fed by mucoperichondrium; haematoma strips it, necrosis in **48-72 h**, abscess, **saddle nose**; bones unite by about 3 weeks."],
+        ["Classification", "**Stranc-Robertson** plane I (tip), II (nasal bones and septum), III (NOE). Le Fort I palate, II pyramidal, III craniofacial dysjunction; zygoma, blowout, mandible."],
+        ["History", "Mechanism, LOC, vomiting, epistaxis, blockage, **clear watery discharge**, diplopia, malocclusion, numbness, old photo, anticoagulants, tetanus, MLC."],
+        ["Examination", "ATLS first; deformity, crepitus; **rhinoscopy for septal haematoma**; eyes, intercanthal distance, midface mobility, occlusion, sublingual haematoma."],
+        ["Investigations", "**No nasal X-ray** for isolated fracture; CT face for NOE, orbit, zygoma, Le Fort, mandible; CT head per NICE NG232; beta-2 transferrin for CSF."],
+        ["Septal haematoma", "Bilateral boggy fluctuant septal swelling, does not shrink; **same-day drainage**, packs or quilting, co-amoxiclav 5-7 days, review 24 h."],
+        ["First aid", "Lean forward, pinch 10-15 min, ice, paracetamol 1 g 6-hourly, no nose blowing, head up; ENT review at **5-7 days**."],
+        ["Timing of reduction", "Within **3 h** or at **5-10 days**; adults by **14 days**, children by **7 days**; after 3 weeks, septorhinoplasty at **6 months**."],
+        ["Technique", "Closed reduction under LA or GA; **Walsham** forceps (bones), **Asch** forceps (septum); external splint 7 days; no contact sport 6 weeks."],
+        ["Admit / emergency", "Airway threat, uncontrolled epistaxis (TXA 1 g), CSF leak, NOE/Le Fort/orbit/mandible fracture, head injury, retrobulbar haemorrhage (canthotomy)."],
+        ["Complications", "Deformity, saddle nose, obstruction, perforation, synechiae, anosmia, CSF leak, meningitis, cavernous sinus thrombosis, telecanthus, epiphora."],
+        ["Medico-legal", "Register MLC; fracture = **grievous hurt (BNS 116)**; document verbatim history and photographs."],
+        ["Exam one-liners", "Always look inside the nose; X-ray does not change management; white-eyed blowout in child = urgent surgery; sublingual haematoma = mandible fracture."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Nasal injury - assessment in the emergency room",
+        steps: [
+          { label: "ATLS x-ABCDE with C-spine protection", detail: "Airway, bleeding, GCS; head injury per NICE NG232", tone: "warn" },
+          { label: "Control epistaxis", detail: "Pinch 10-15 minutes, lean forward, ice; pack if persistent" },
+          { label: "Look inside: septal haematoma?", detail: "Bilateral boggy fluctuant swelling, does not shrink", tone: "decision" },
+          { label: "Check eyes, CSF leak, midface, occlusion", detail: "Any positive: CT face and maxillofacial referral", tone: "decision" },
+          { label: "Isolated nasal fracture: no X-ray", detail: "Analgesia, MLC documentation, ENT review at 5-7 days", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Timing of nasal fracture reduction",
+        steps: [
+          { label: "Immediate reduction", detail: "Within about 3 hours, before swelling" },
+          { label: "Reassess at 5-7 days", detail: "Swelling settled, deformity visible", tone: "decision" },
+          { label: "Closed reduction at 5-10 days", detail: "Adults before 14 days; children before 7 days", tone: "good" },
+          { label: "Missed window over 3 weeks", detail: "Bones united; do not manipulate", tone: "warn" },
+          { label: "Septorhinoplasty at about 6 months", detail: "For residual deformity or obstruction" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Which facial fracture? Sign to site",
+        root: "Facial injury findings",
+        arms: [
+          { label: "Nose", steps: ["Deviation, crepitus, epistaxis", "Septal haematoma check", "Closed reduction at 5-10 days"] },
+          { label: "NOE", tone: "warn", steps: ["Telecanthus over 35 mm", "Flat bridge, CSF leak", "CT and maxillofacial repair"] },
+          { label: "Orbit or zygoma", tone: "decision", steps: ["Diplopia on upgaze, enophthalmos", "Infraorbital numbness, cheek flattening", "CT; urgent if entrapment"] },
+          { label: "Maxilla or mandible", tone: "warn", steps: ["Malocclusion, mobile midface", "Sublingual haematoma", "Airway watch, CT, fixation"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Nasal fracture is the **commonest facial fracture**.",
+            "Most are from **assault, sport, falls** and road crashes.",
+            "In India, **road crashes** lead maxillofacial trauma; helmets prevent most.",
+            "**Septal haematoma** is the emergency that must never be missed.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Septal cartilage has **no blood supply** of its own; it relies on perichondrium.",
+            "Blood under the perichondrium starves cartilage; necrosis begins in **48-72 hours**.",
+            "Infected haematoma becomes an **abscess** and collapses the septum: saddle nose.",
+            "Nasal bones unite by about **3 weeks**, so reduction is time-limited.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Stranc-Robertson** plane I tip, plane II nasal bones and septum, plane III NOE.",
+            "**Le Fort I** palate floats; **II** pyramid with nose; **III** whole face off skull.",
+            "**Zygoma**: cheek flattening, trismus, infraorbital numbness.",
+            "**Blowout**: restricted upgaze, enophthalmos, inferior rectus trapped.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Pain, swelling, **epistaxis**, blockage and a bent nose.",
+            "**Clear watery drip** on leaning forward suggests CSF leak.",
+            "Double vision, numb cheek or bite change means **another facial fracture**.",
+            "Fever and rising blockage at **2-3 days** suggest septal abscess.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Primary survey first: **airway, C-spine, bleeding, GCS**.",
+            "Look at the nose from the front and **from above**.",
+            "**Rhinoscopy in every case**: bilateral boggy septal swelling is haematoma.",
+            "Check eyes, intercanthal distance, **midface mobility** and occlusion.",
+            "**Sublingual haematoma** means mandibular fracture.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**No nasal X-ray** for an isolated nasal fracture.",
+            "**CT face** if NOE, orbit, zygoma, Le Fort or mandible fracture suspected.",
+            "**CT head** by NICE NG232 criteria in head injury.",
+            "**Beta-2 transferrin** confirms CSF; glucose strips are unreliable.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Pinch the nose **10-15 minutes**, lean forward, ice packs.",
+            "**Paracetamol 1 g** six-hourly; NSAIDs only after bleeding stops.",
+            "Drain a septal haematoma **the same day**; give co-amoxiclav 5-7 days.",
+            "No nose blowing; **ENT review at 5-7 days**.",
+            "Td vaccine for open wounds if not up to date.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Reduce within **3 hours** or at **5-10 days**.",
+            "Adults by **14 days**; children by **7 days**.",
+            "**Walsham** forceps for bones, **Asch** for septum; splint 7 days.",
+            "Missed window: **septorhinoplasty at 6 months**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Admit for **airway risk**, heavy bleeding, CSF leak or complex fractures.",
+            "Heavy bleeding: packs and **tranexamic acid 1 g IV** within 3 hours.",
+            "Retrobulbar haemorrhage: **lateral canthotomy** within 90 minutes.",
+            "Child with trapped muscle and bradycardia: **surgery within 24-48 hours**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Same-day ENT for **septal haematoma**, compound fracture, CSF leak.",
+            "No contact sport for **6 weeks** after reduction.",
+            "Register an **MLC**; fracture is grievous hurt under BNS Section 116.",
+            "Review at 3 months for shape and **nasal airway**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in nasal and facial trauma",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Paracetamol", "1 g orally every 6 hours (child 15 mg/kg)", "3-5 days", "Maximum 4 g/day; liver disease"],
+            ["Ibuprofen", "400 mg orally three times daily", "3-5 days after bleeding stops", "Avoid in bleeding, anticoagulation, CKD"],
+            ["Lidocaine 2% with adrenaline", "Local infiltration", "Single procedure", "Maximum 7 mg/kg; toxicity"],
+            ["Amoxicillin-clavulanate", "625 mg orally three times daily", "5-7 days", "Diarrhoea; penicillin allergy"],
+            ["Xylometazoline 0.1%", "2 drops each nostril up to three times daily", "Maximum 5 days", "Rebound congestion"],
+            ["Tranexamic acid", "1 g IV over 10 min, then 1 g over 8 h", "Start within 3 hours", "Thrombosis risk"],
+          ],
+        },
+        {
+          heading: "Facial fractures at a glance",
+          columns: ["Fracture", "Key sign", "Action"],
+          rows: [
+            ["Nasal", "Deviation, crepitus, epistaxis", "Review 5-7 days, reduce by 14 days"],
+            ["NOE", "Telecanthus, CSF leak", "CT, maxillofacial repair"],
+            ["Le Fort I/II/III", "Mobile palate, nose-maxilla or whole midface", "Airway, CT, fixation"],
+            ["Zygoma", "Flat cheek, trismus, numb cheek", "CT, elevation and fixation"],
+            ["Orbital blowout", "Restricted upgaze, enophthalmos", "CT; urgent if entrapment"],
+            ["Mandible", "Malocclusion, sublingual haematoma", "OPG or CT, fixation"],
+          ],
+        },
+        {
+          heading: "Swelling inside the nose after injury",
+          columns: ["Condition", "Clue", "Action"],
+          rows: [
+            ["Mucosal oedema", "Shrinks with decongestant", "Review 5-7 days"],
+            ["Septal haematoma", "Bilateral, boggy, fluctuant, does not shrink", "Same-day drainage"],
+            ["Septal abscess", "Haematoma plus fever and tip tenderness", "Urgent drainage, IV antibiotics"],
+            ["Septal deviation", "Unilateral firm bend", "Reduction or later septoplasty"],
+          ],
+        },
+      ],
+      remember: [
+        "**Look inside every broken nose** for septal haematoma.",
+        "**X-ray does not change management** of an isolated nasal fracture.",
+        "**3 hours or 5-10 days**; adults 14, children 7.",
+        "**3 weeks** united; **6 months** septorhinoplasty.",
+        "**Walsham** bones, **Asch** septum.",
+        "Le Fort: **I palate, II pyramid, III whole face**.",
+        "Fracture from assault is **grievous hurt** (BNS 116).",
+      ],
+    },
+  },
 };
 
 export default revision;

@@ -1461,4 +1461,493 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "pediatrics-neonatal-sepsis-hypothermia",
+  title: "Neonatal Sepsis and Hypothermia",
+  oneLiner:
+    "**Neonatal sepsis** is a clinical syndrome of **systemic bacterial infection in the first 28 days** (early-onset under 72 hours, late-onset after 72 hours) that typically presents as **refusal to feed, lethargy and temperature instability**; **hypothermia** (axillary temperature **under 36.5 °C**) is both a sign and a cause of sepsis, and first-level care rests on **recognising danger signs, warming (skin-to-skin), preventing hypoglycaemia, giving the first dose of antibiotics and referring early in a warm chain**.",
+  frequency: "less-common",
+  keywords: [
+    "neonatal sepsis",
+    "early-onset sepsis",
+    "late-onset sepsis",
+    "possible serious bacterial infection",
+    "PSBI",
+    "refusal to feed",
+    "cold baby",
+    "neonatal hypothermia",
+    "cold stress",
+    "warm chain",
+    "kangaroo mother care",
+    "sepsis screen",
+    "ampicillin gentamicin",
+    "sclerema neonatorum",
+    "IMNCI young infant",
+    "HBNC",
+    "SNCU",
+    "danger signs newborn",
+    "brown fat",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Neonatal sepsis** is a clinical syndrome of systemic signs of infection with or without bacteraemia in the first **28 days of life**; **culture-proven sepsis** has a pathogen isolated from blood or CSF. [Nelson 22e]",
+        "**Early-onset sepsis (EOS)** starts **within 72 hours** (vertical, maternal genital tract organisms); **late-onset sepsis (LOS)** starts **after 72 hours** (nosocomial or community-acquired). Western texts use 7 days as the cut-off. [NNF India CPG 2020]",
+        "Globally about **2.3 million newborns died in 2022**; infections (sepsis, meningitis, pneumonia) cause roughly **one-fifth to one-quarter** of neonatal deaths. [UN IGME 2023]",
+        "India's **neonatal mortality rate is about 19-20 per 1000 live births** (SRS 2020-21), and sepsis is among the top three causes along with prematurity and birth asphyxia. [SRS 2021]",
+        "The **Delhi Neonatal Infection Study (DeNIS)** found sepsis in **14.3%** of inborn neonates in tertiary units, with **Acinetobacter, Klebsiella and E. coli** commonest and **high multidrug resistance**. [DeNIS, Lancet Glob Health 2016]",
+        "**Hypothermia** (under 36.5 °C) affects a large share of newborns in low-resource settings, especially home-born and LBW babies, and is independently associated with **higher mortality**. [WHO Thermal Protection 1997]",
+        "India's **INAP (2014)** targets a **single-digit NMR by 2030**, and SDG 3.2 targets an NMR of **12 or less** by 2030. [MoHFW INAP 2014]",
+      ],
+    },
+    {
+      heading: "Aetiology and risk factors",
+      points: [
+        "**EOS organisms** in India: **Klebsiella, E. coli, Acinetobacter and Staphylococcus aureus** predominate; **Group B Streptococcus** is less common than in the West. [DeNIS 2016]",
+        "**LOS organisms**: Klebsiella, Acinetobacter, Pseudomonas, coagulase-negative staphylococci (with lines), S. aureus and **Candida** in sick preterm babies. [NNF India CPG 2020]",
+        "**EOS risk factors**: **maternal fever (38 °C or more) in labour**, **PROM over 18 hours**, **foul-smelling liquor or chorioamnionitis**, prolonged labour, more than 3 unclean vaginal examinations, preterm labour, and birth asphyxia. [NNF India CPG 2020]",
+        "**LOS risk factors**: prematurity and LBW, prolonged hospital stay, invasive devices, poor hand hygiene, **prelacteal and bottle feeds**, formula feeding, and harmful **cord applications**. [NNF India CPG 2020]",
+        "**Hypothermia risk factors**: **LBW and preterm birth**, home birth, early bathing, delayed drying, wet clothing, separation from mother, cold season, sickness (sepsis, asphyxia) and transport without warmth. [WHO Thermal Protection 1997]",
+        "**Refusal to feed** in a baby who was feeding well is a **sepsis sign until proven otherwise**; other causes include hypoglycaemia, hypothermia, HIE, meningitis, NEC, congenital heart disease, inborn errors and oral or nasal obstruction. [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Pathophysiology: why newborns get septic and cold",
+      points: [
+        "Neonates have **low IgG (especially preterms, since most maternal IgG crosses after 32 weeks)**, low complement, poor neutrophil reserve and chemotaxis, so infection spreads quickly and localising signs are absent. [Nelson 22e]",
+        "**Neutropenia** in sepsis reflects exhaustion of the small neutrophil storage pool and is a poor-prognosis sign. [Nelson 22e]",
+        "Heat is lost by **evaporation (wet skin at birth), conduction (cold surfaces), convection (draughts) and radiation (cold walls)**; a wet newborn can lose **2-4 °C in the first hour**. [WHO Thermal Protection 1997]",
+        "Newborns have a **large surface area-to-weight ratio, thin skin, little subcutaneous fat** and **cannot shiver**; they rely on **non-shivering thermogenesis in brown fat** via norepinephrine and **uncoupling protein-1 (thermogenin)**. [Nelson 22e]",
+        "Cold stress raises **oxygen and glucose consumption**, causing **hypoglycaemia, hypoxia and metabolic acidosis**; pulmonary vasoconstriction worsens hypoxia. [Nelson 22e]",
+        "**Sepsis causes temperature instability** (hypothermia more often than fever in preterms), and **hypothermia impairs immunity**, creating a vicious cycle of cold, infection and death. [WHO Thermal Protection 1997]",
+        "Septic shock in neonates is often **'cold shock'** with poor perfusion, prolonged capillary refill and low cardiac output. [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Classification: temperature and IMNCI young infant",
+      points: [
+        "**Normal axillary temperature: 36.5-37.5 °C**. [WHO Thermal Protection 1997]",
+        "**Cold stress (mild hypothermia): 36.0-36.4 °C**; **moderate hypothermia: 32.0-35.9 °C**; **severe hypothermia: under 32.0 °C**. [WHO Thermal Protection 1997]",
+        "**Hand-touch method**: **warm trunk with cold feet = cold stress**; **cold trunk and cold feet = hypothermia** - useful where thermometers are unavailable. [IMNCI India 2019]",
+        "**Possible serious bacterial infection (PSBI)** under WHO/IMNCI: any of **not feeding well, convulsions, fast breathing (60 or more/min) in 0-6 days, severe chest indrawing, temperature 37.5 °C or more or under 35.5 °C, movement only when stimulated or no movement**. [WHO PSBI Guideline 2015]",
+        "**Critical illness** (subset of PSBI): **unconscious, convulsions, unable to feed at all, no movement at all** - always needs hospital care. [WHO PSBI Guideline 2015]",
+        "**Fast breathing alone in a 7-59-day-old** is classified as pneumonia and can be treated with oral amoxicillin when referral is not possible. [WHO PSBI Guideline 2015]",
+        "**Local bacterial infection** (umbilicus red or draining pus, skin pustules) is treated at home with **oral amoxicillin for 5 days** and local care. [IMNCI India 2019]",
+        "Under IMNCI India, **low body temperature (35.5-36.4 °C)** is classified as **hypothermia** and is warmed by **skin-to-skin contact for 1 hour** and reassessed. [IMNCI India 2019]",
+      ],
+    },
+    {
+      heading: "Clinical features - history",
+      points: [
+        "**Refusal to feed or poor suck** is the commonest and earliest symptom of neonatal sepsis reported by mothers. [NNF India CPG 2020]",
+        "**Lethargy, excessive sleepiness or 'not doing well'** in the mother's words is a sensitive warning. [IMNCI India 2019]",
+        "**Cold baby or fever**, **fast or difficult breathing, grunting, apnoea**, **vomiting, abdominal distension**, diarrhoea and **jaundice** (especially after day 7). [NNF India CPG 2020]",
+        "**Convulsions or high-pitched cry** suggest **meningitis**, which complicates up to a quarter of culture-positive sepsis. [Nelson 22e]",
+        "Ask about **maternal fever, PROM, foul liquor, place and mode of delivery**, resuscitation, **prelacteal feeds, cord applications**, bathing practice and contact with sick people. [NNF India CPG 2020]",
+        "For hypothermia ask **when the baby was bathed, dried and wrapped**, room temperature, and whether the baby was kept with the mother. [WHO Thermal Protection 1997]",
+      ],
+    },
+    {
+      heading: "Examination findings",
+      points: [
+        "**Axillary temperature** for 3-5 minutes (low-reading thermometer if possible); rectal temperature is avoided in routine care. [WHO Thermal Protection 1997]",
+        "**Activity and tone**: movement only on stimulation or no movement, **hypotonia, weak cry**. [WHO PSBI Guideline 2015]",
+        "**Breathing**: count for a full minute; **rate 60 or more**, severe chest indrawing, grunting, apnoea and **central cyanosis**. [IMNCI India 2019]",
+        "**Perfusion**: **capillary refill over 3 seconds**, cold mottled skin, weak pulses, tachycardia over 180/min or bradycardia - **septic shock**. [NNF India CPG 2020]",
+        "**Focal signs**: **bulging fontanelle** (meningitis), umbilical redness extending to skin (**omphalitis**), pustules, **abdominal distension** (NEC or ileus), swollen joint or reduced limb movement (**osteomyelitis or septic arthritis**). [Nelson 22e]",
+        "**Sclerema neonatorum** - diffuse, hard, non-pitting skin in a cold, very sick baby - indicates advanced sepsis and **very poor prognosis**. [Nelson 22e]",
+        "**Neonatal cold injury**: a baby with severe hypothermia may look **deceptively red-faced** ('pink and cold') with oedema and bleeding. [WHO Thermal Protection 1997]",
+        "Check **blood glucose** by glucometer in every sick or cold baby; **under 45 mg/dL** needs treatment. [NNF India CPG 2020]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Hypoglycaemia** - jitteriness, lethargy, poor feeding; corrects with glucose (see the Neonatal Seizures and Common Problems topic). [NNF India CPG 2020]",
+        "**Environmental hypothermia without sepsis** - baby improves quickly with warming and feeds well; still observe closely. [WHO Thermal Protection 1997]",
+        "**Hypoxic-ischaemic encephalopathy** - history of birth asphyxia, onset from birth, seizures in first 24 hours. [Nelson 22e]",
+        "**Duct-dependent congenital heart disease** - shock or cyanosis at days 3-14 as the duct closes, with **absent femoral pulses** or poor response to oxygen. [Nelson 22e]",
+        "**Inborn errors of metabolism** - well at birth, then poor feeding, vomiting, encephalopathy, **acidosis or hyperammonaemia**, often after starting milk feeds. [Nelson 22e]",
+        "**Dehydration fever and hypernatraemia** in breastfed babies with poor intake - weight loss over 10%, fever, irritability. [Nelson 22e]",
+        "**Neonatal hyperthermia** from overwrapping or a hot environment - trunk and feet both hot, settles when unwrapped. [WHO Thermal Protection 1997]",
+      ],
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "**Blood culture** (at least **1 mL**, before antibiotics) is the gold standard, though positive in only about a third of clinical sepsis in India. [NNF India CPG 2020]",
+        "**Sepsis screen**: **TLC under 5000/mm3**, **low absolute neutrophil count**, **immature-to-total neutrophil ratio 0.2 or more**, **CRP over 10 mg/L (1 mg/dL)**, **micro-ESR over 15 mm in the first hour**; **2 or more abnormal = positive screen**. [NNF India CPG 2020]",
+        "**CRP** rises 12-24 hours after onset, so a **repeat at 24-48 hours** improves sensitivity; two normal CRPs help stop antibiotics. [NNF India CPG 2020]",
+        "**Lumbar puncture** in all culture-positive sepsis, clinical signs of meningitis, or poor response to treatment; delay if unstable. [NNF India CPG 2020]",
+        "**Blood glucose, electrolytes, blood gas, platelet count, coagulation** in sick babies; **chest X-ray** for respiratory distress; **abdominal X-ray** for distension (NEC). [Nelson 22e]",
+        "**Urine culture** in late-onset sepsis (by suprapubic aspiration or catheter); not useful in EOS. [Nelson 22e]",
+        "**Procalcitonin** and molecular tests are adjuncts in tertiary centres; none replaces clinical judgement. [Nelson 22e]",
+        "The **Kaiser EOS calculator** combines maternal risk factors and clinical state for babies of **34 weeks or more**, and reduces unnecessary antibiotics in high-income settings. [AAP Clinical Report 2018]",
+      ],
+    },
+    {
+      heading: "First-level management (sub-centre, PHC, OPD)",
+      points: [
+        "**Keep the baby warm**: **skin-to-skin (KMC)** with the mother, cap, socks and wrap, warm room; avoid hot-water bottles and heated bricks (burns). [IMNCI India 2019]",
+        "**Prevent hypoglycaemia**: continue breastfeeding; if unable to suck, give **expressed breast milk by spoon, paladai or nasogastric tube** (about **20 mL** before referral), or sugar water if milk is unavailable. [IMNCI India 2019]",
+        "Give the **first dose of IM antibiotics** before referral: **inj. ampicillin 50 mg/kg + inj. gentamicin 5 mg/kg** (4 mg/kg if LBW) IM. [IMNCI India 2019]",
+        "Treat **convulsions** and **hypoglycaemia** if present, and give **oxygen** if cyanosed or in severe distress. [IMNCI India 2019]",
+        "**Refer urgently** with mother, in KMC position, by **102/108 ambulance** (free under **JSSK** for sick infants up to 1 year), with a referral note. [MoHFW JSSK 2013]",
+        "**When referral is refused or impossible**, clinical severe infection can be treated with **IM gentamicin once daily for 2 days plus oral amoxicillin 50 mg/kg twice daily for 7 days**, with daily review. [WHO PSBI Guideline 2015]",
+        "India permits **ANMs to give gentamicin** for young-infant sepsis under specific situations when referral is not feasible. [MoHFW Gentamicin Operational Guidelines 2014]",
+        "**Cold stress only** (36.0-36.4 °C) in a well baby: skin-to-skin, breastfeed, recheck temperature in 1 hour; if still low or any danger sign, refer. [IMNCI India 2019]",
+      ],
+    },
+    {
+      heading: "Management in IPD (NBSU, SNCU, NICU)",
+      points: [
+        "**Stabilise**: airway and breathing, **oxygen to SpO2 91-95%**, IV access, warmth under a **radiant warmer**, and glucose check. [NNF India CPG 2020]",
+        "**Empiric antibiotics**: **ampicillin (or cloxacillin) + gentamicin** first-line where resistance is low; **cefotaxime or piperacillin-tazobactam + amikacin** where unit antibiograms show resistance; **meropenem** as reserve. [ICMR Antimicrobial Treatment Guidelines 2022]",
+        "**Neonatal doses (first week)**: **ampicillin 50 mg/kg IV 12-hourly** (8-hourly after week 1; 100 mg/kg/dose for meningitis), **gentamicin 5 mg/kg IV once daily**, **amikacin 15 mg/kg once daily**, **cefotaxime 50 mg/kg 12-hourly** (8-hourly after week 1). [NNF India CPG 2020]",
+        "**Duration**: stop at **36-48 hours** if cultures are negative and the baby is well; **culture-negative clinical sepsis 5-7 days**; **culture-positive 10-14 days**; **meningitis 14-21 days**. [NNF India CPG 2020]",
+        "**Septic shock**: **normal saline 10 mL/kg boluses** (up to 40-60 mL/kg with reassessment), then **dopamine or adrenaline** infusion; correct glucose and calcium. [NNF India CPG 2020]",
+        "**Severe hypothermia (under 32 °C)**: rewarm under a radiant warmer or incubator, warm IV fluids, **10% dextrose 2 mL/kg** if glucose is low followed by infusion, oxygen, treat sepsis, monitor temperature every 15-30 minutes. [WHO Thermal Protection 1997]",
+        "**Moderate hypothermia (32-35.9 °C)**: skin-to-skin or radiant warmer, warm clothing, continue feeds, check glucose, recheck temperature every 30-60 minutes until normal. [WHO Thermal Protection 1997]",
+        "**Feeding**: breastfeed or give EBM by tube when stable; maintenance IV fluids **60-80 mL/kg/day on day 1** in term babies, increasing daily, if not fed. [NNF India CPG 2020]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Preterm and LBW babies** have more hypothermia, apnoea and LOS; **immediate KMC** for babies under 2000 g, including unstable babies, reduces mortality. [WHO Preterm and LBW Guideline 2022]",
+        "**Home-born babies**: ASHA visits on **day 1, 3, 7, 14, 21, 28 and 42** under **HBNC** to check temperature, feeding and danger signs. [MoHFW HBNC 2014]",
+        "**Transport**: follow the **STABLE** approach - **S**ugar, **T**emperature, **A**irway, **B**lood pressure, **L**ab work, **E**motional support - and transport in KMC position or a transport incubator. [STABLE Program 2013]",
+        "**Maternal intrapartum antibiotics** for preterm PROM and chorioamnionitis reduce EOS; inform the receiving neonatal team. [NNF India CPG 2020]",
+        "**Candida sepsis** in preterms on long antibiotics: **fluconazole prophylaxis** is used in selected high-risk units; treat with amphotericin B or fluconazole. [Nelson 22e]",
+        "In **winter months and hill areas**, cold injury rises; reinforce warm-chain counselling at discharge. [WHO Thermal Protection 1997]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Meningitis** (in up to a quarter of culture-positive sepsis), **septic shock, DIC, NEC, AKI** and **osteomyelitis or septic arthritis**. [Nelson 22e]",
+        "**Hypothermia complications**: hypoglycaemia, metabolic acidosis, **pulmonary haemorrhage**, persistent pulmonary hypertension, coagulopathy, **sclerema** and death. [WHO Thermal Protection 1997]",
+        "In very low birth weight infants, each **1 °C fall in admission temperature** is associated with about a **28% rise in mortality**. [Laptook, Pediatrics 2007]",
+        "Survivors of sepsis and meningitis may have **cerebral palsy, hearing loss, hydrocephalus and developmental delay**; arrange follow-up. [Nelson 22e]",
+        "**Antimicrobial resistance** (ESBL, carbapenem-resistant Klebsiella and Acinetobacter) drives treatment failure and mortality in Indian units. [DeNIS 2016]",
+        "Poor prognostic signs: **sclerema, shock, neutropenia, low platelets, severe hypothermia and very low birth weight**. [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and the facility chain",
+      points: [
+        "**Refer immediately** any baby with a danger sign or PSBI; **critical illness** must reach an SNCU or NICU. [IMNCI India 2019]",
+        "Facility chain: **Newborn Care Corner** (all delivery points), **NBSU** (FRU/CHC, 4 beds), **SNCU** (district hospital, 12 or more beds), and **NICU** (medical colleges). [MoHFW FBNC 2011]",
+        "After outpatient antibiotic treatment, review on **day 2 and day 4 (and day 8)**; refer if worse or not improving. [WHO PSBI Guideline 2015]",
+        "After discharge from SNCU, follow up at **1 week and monthly**, with **hearing screen, ROP screen** in preterms, growth and developmental checks. [MoHFW SNCU Follow-up 2014]",
+        "Counsel the mother on **danger signs to return for**: not feeding, cold or hot, fast breathing, lethargy, convulsions, yellow palms and soles. [MoHFW HBNC 2014]",
+      ],
+    },
+    {
+      heading: "Prevention and counselling",
+      points: [
+        "**Clean birth practices** - the **'six cleans'** (hands, surface, blade, cord tie, cord care, perineum) - and **clean dry cord care**; **chlorhexidine 4% (7.1% chlorhexidine digluconate)** to the cord in high-mortality home-birth settings. [WHO 2014]",
+        "**Warm chain - WHO 10 steps**: warm delivery room (**25-28 °C**), immediate drying, skin-to-skin, early breastfeeding, **delayed bathing (at least 24 hours)**, appropriate clothing, mother and baby together, warm transport, warm resuscitation, training. [WHO Thermal Protection 1997]",
+        "**Early and exclusive breastfeeding**, no prelacteal feeds and no bottles. [WHO 2023]",
+        "**Hand hygiene** for all carers and staff, and antimicrobial stewardship in units. [ICMR Antimicrobial Treatment Guidelines 2022]",
+        "**Kangaroo mother care** for LBW babies, continued at home. [WHO Preterm and LBW Guideline 2022]",
+        "**Maternal care**: treat UTI and chorioamnionitis, avoid unnecessary vaginal examinations, and give **antenatal corticosteroids** where indicated to reduce preterm morbidity. [MoHFW 2023]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates",
+      points: [
+        "**WHO recommendations for care of the preterm or low-birth-weight infant (2022)** advise **immediate KMC** for all babies under 2000 g as soon as possible after birth, even before stabilisation. [WHO 2022]",
+        "**WHO recommendations for management of serious bacterial infections in infants 0-59 days (2024)** consolidate the simplified outpatient regimens (IM gentamicin + oral amoxicillin) for clinical severe infection when hospital care is not possible, and oral amoxicillin for fast-breathing pneumonia. [WHO 2024]",
+        "The **ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes (2022)** emphasise antibiogram-based empiric therapy and **de-escalation at 48 hours**. [ICMR 2022]",
+        "The **AAP clinical reports (2018, updated recommendations for 35 weeks or more)** support **risk-calculator or serial clinical observation** approaches to EOS to reduce antibiotic exposure. [AAP 2018]",
+        "**Shorter antibiotic courses** (7 days for uncomplicated culture-positive sepsis, 36-48 hours for rule-out sepsis) are supported by trials and adopted in many Indian units. [NNF India CPG 2020]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Classic question: **'A 10-day-old baby refuses feeds and is cold to touch - how will you manage at a PHC?'** - danger signs, temperature, glucose, KMC warming, EBM, first-dose ampicillin + gentamicin, warm referral. [IMNCI India 2019]",
+        "Know the **temperature grading**: 36.5-37.5 normal, 36.0-36.4 cold stress, 32.0-35.9 moderate, under 32 severe. [WHO Thermal Protection 1997]",
+        "Know the **sepsis screen** components and that **2 or more positive** is a positive screen. [NNF India CPG 2020]",
+        "**Four modes of heat loss** (evaporation, conduction, convection, radiation) and **brown fat** physiology are favourite viva questions. [Nelson 22e]",
+        "Common mistake: waiting for blood culture or lab reports before giving antibiotics, or **referring a baby cold** without KMC. [IMNCI India 2019]",
+        "Common mistake: forgetting **hypoglycaemia** - every cold or septic baby needs a glucose check and feeds. [NNF India CPG 2020]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Antibiotics and drugs in neonatal sepsis",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Ampicillin", "50 mg/kg/dose IV or IM, 12-hourly in week 1, 8-hourly after; 100 mg/kg/dose in meningitis", "With gentamicin; 7-14 days by culture", "Rash, diarrhoea; resistance common in India"],
+        ["Gentamicin", "5 mg/kg IV or IM once daily (4 mg/kg if LBW)", "2 days outpatient (PSBI) or full course", "Nephrotoxicity, ototoxicity; avoid with other nephrotoxins"],
+        ["Amikacin", "15 mg/kg IV once daily", "Second-line aminoglycoside", "Nephro- and ototoxicity"],
+        ["Cefotaxime", "50 mg/kg IV 12-hourly in week 1, 8-hourly after", "Meningitis or resistant gram-negative sepsis", "Selects ESBL organisms; avoid ceftriaxone with calcium IV and in jaundice"],
+        ["Piperacillin-tazobactam", "100 mg/kg (piperacillin) IV 8-12-hourly", "Antibiogram-guided", "Hypokalaemia, diarrhoea"],
+        ["Meropenem", "20 mg/kg IV 8-12-hourly (40 mg/kg for meningitis)", "Reserve for resistant infection", "Seizures, C. difficile; stewardship drug"],
+        ["Oral amoxicillin", "50 mg/kg/dose twice daily oral", "7 days (PSBI regimen); 5 days for local infection", "Diarrhoea, rash"],
+        ["10% dextrose", "2 mL/kg IV bolus, then 60-80 mL/kg/day infusion", "Until feeds established and glucose stable", "Hyperglycaemia; extravasation"],
+      ],
+    },
+    {
+      heading: "Classification of neonatal hypothermia (WHO)",
+      columns: ["Grade", "Axillary temperature", "Clinical clue", "Management"],
+      rows: [
+        ["Normal", "36.5-37.5 °C", "Warm trunk and feet", "Routine warm chain"],
+        ["Cold stress (mild)", "36.0-36.4 °C", "Warm trunk, cold feet", "Skin-to-skin, cover head, breastfeed, recheck in 1 hour"],
+        ["Moderate hypothermia", "32.0-35.9 °C", "Cold trunk and feet, poor feeding", "Skin-to-skin or radiant warmer, check glucose, recheck every 30-60 minutes"],
+        ["Severe hypothermia", "Under 32.0 °C", "Lethargic, bradycardia, sclerema, red cold skin", "Radiant warmer or incubator, IV dextrose, oxygen, antibiotics, refer"],
+      ],
+    },
+    {
+      heading: "Early-onset versus late-onset neonatal sepsis",
+      columns: ["Feature", "Early-onset sepsis", "Late-onset sepsis"],
+      rows: [
+        ["Onset (Indian definition)", "Within 72 hours", "After 72 hours"],
+        ["Source", "Maternal genital tract (vertical)", "Nosocomial or community"],
+        ["Risk factors", "Maternal fever, PROM over 18 h, chorioamnionitis, preterm labour", "Prematurity, devices, poor hand hygiene, bottle feeds"],
+        ["Common organisms in India", "Klebsiella, E. coli, Acinetobacter, S. aureus", "Klebsiella, Acinetobacter, Pseudomonas, CoNS, Candida"],
+        ["Typical presentation", "Respiratory distress, shock, pneumonia", "Meningitis, focal infection, feed intolerance"],
+        ["Meningitis", "Less common", "More common"],
+      ],
+    },
+    {
+      heading: "Sepsis screen and cut-offs",
+      columns: ["Test", "Abnormal value", "Comment"],
+      rows: [
+        ["Total leucocyte count", "Under 5000/mm3", "High counts are less specific"],
+        ["Absolute neutrophil count", "Below age-specific reference (Manroe or Mouzinho charts)", "Neutropenia is a poor-prognosis sign"],
+        ["Immature-to-total neutrophil ratio", "0.2 or more", "Most sensitive component"],
+        ["C-reactive protein", "Over 10 mg/L (1 mg/dL)", "Rises 12-24 h after onset; repeat at 24-48 h"],
+        ["Micro-ESR", "Over 15 mm in first hour", "Cheap bedside test"],
+        ["Interpretation", "2 or more abnormal = positive screen", "Blood culture remains the gold standard"],
+      ],
+    },
+    {
+      heading: "Causes of refusal to feed in a newborn",
+      columns: ["Cause", "Discriminating feature", "First step"],
+      rows: [
+        ["Sepsis or meningitis", "Previously fed well, lethargy, temperature instability", "Sepsis screen, culture, antibiotics"],
+        ["Hypoglycaemia", "LBW, IDM, jitteriness, low glucometer reading", "Glucose check, feeds or IV dextrose"],
+        ["Hypothermia", "Cold trunk and feet", "Warm with skin-to-skin, check glucose"],
+        ["Birth asphyxia (HIE)", "From birth, seizures in first day", "Supportive care, refer"],
+        ["Congenital heart disease", "Sweating, fast breathing with feeds, murmur, weak femorals", "Pulse oximetry, echo"],
+        ["Inborn error of metabolism", "Well at first, then vomiting, encephalopathy", "Blood gas, ammonia, stop milk feeds, refer"],
+        ["Local causes", "Oral thrush, cleft palate, blocked nose", "Examine mouth and nose, treat cause"],
+      ],
+    },
+  ],
+  redFlags: [
+    "**Not feeding at all**, unable to suck, or a baby who fed well and now refuses feeds.",
+    "**Convulsions, unconsciousness or no movement at all** - critical illness.",
+    "**Temperature under 35.5 °C or 37.5 °C or more**; severe hypothermia under 32 °C.",
+    "**Fast breathing (60 or more/min), severe chest indrawing, grunting or apnoea**.",
+    "**Capillary refill over 3 seconds, mottled cold skin or weak pulses** - septic shock.",
+    "**Bulging fontanelle, abdominal distension with vomiting, or sclerema**.",
+    "**Blood glucose under 45 mg/dL** in a sick or cold newborn.",
+    "**Umbilical redness spreading to the skin** or many skin pustules.",
+  ],
+  pearls: [
+    "**Refusal to feed is sepsis until proven otherwise** in a baby who fed well before.",
+    "**Cold baby = check glucose + check for sepsis**.",
+    "Temperature grades: **36.5-37.5 normal, 36.0-36.4 cold stress, 32-35.9 moderate, under 32 severe**.",
+    "**Warm trunk, cold feet = cold stress**; both cold = hypothermia.",
+    "Heat loss: **evaporation, conduction, convection, radiation**; newborns cannot shiver - **brown fat** does the work.",
+    "**Sepsis screen positive if 2 or more** of TLC, ANC, I/T ratio, CRP, micro-ESR.",
+    "**First dose ampicillin + gentamicin, keep warm, feed, refer** - the PHC formula.",
+    "**Never refer a cold baby** - transport in KMC position with mother.",
+    "**Sclerema** means advanced sepsis and a grave prognosis.",
+    "Delay the **first bath for at least 24 hours**.",
+  ],
+  mcqs: [
+    {
+      id: "pediatrics-neonatal-sepsis-hypothermia-q1",
+      stem: "A 9-day-old home-born baby has stopped breastfeeding since yesterday. Axillary temperature is 35.2 °C and the baby moves only when stimulated. The PHC is 2 hours from the district SNCU. What is the most appropriate first action?",
+      options: [
+        "Bathe the baby in warm water and discharge with oral amoxicillin",
+        "Give first-dose IM ampicillin and gentamicin, keep warm skin-to-skin, give expressed breast milk and refer urgently",
+        "Wait for the sepsis screen result before deciding on antibiotics",
+        "Give oral paracetamol and review after 24 hours",
+      ],
+      answer: 1,
+      explanation:
+        "Not feeding, temperature under 35.5 °C and movement only on stimulation are signs of possible serious bacterial infection, so the baby needs pre-referral IM ampicillin and gentamicin, warmth by skin-to-skin, milk to prevent hypoglycaemia, and urgent referral. Bathing worsens hypothermia, waiting for a sepsis screen delays life-saving antibiotics, and paracetamol has no role in a cold baby.",
+      difficulty: "easy",
+    },
+    {
+      id: "pediatrics-neonatal-sepsis-hypothermia-q2",
+      stem: "According to WHO, an axillary temperature of 35.0 °C in a newborn is classified as:",
+      options: ["Cold stress", "Moderate hypothermia", "Severe hypothermia", "Normal"],
+      answer: 1,
+      explanation:
+        "WHO grades hypothermia as cold stress at 36.0-36.4 °C, moderate hypothermia at 32.0-35.9 °C and severe hypothermia under 32.0 °C, with 36.5-37.5 °C normal. A temperature of 35.0 °C therefore lies in the moderate band; cold stress is milder and severe hypothermia needs a temperature below 32 °C.",
+      difficulty: "easy",
+    },
+    {
+      id: "pediatrics-neonatal-sepsis-hypothermia-q3",
+      stem: "Which component of the neonatal sepsis screen is generally considered the most sensitive?",
+      options: [
+        "Total leucocyte count over 20,000/mm3",
+        "Platelet count under 1.5 lakh/mm3",
+        "Serum bilirubin over 15 mg/dL",
+        "Immature-to-total neutrophil ratio of 0.2 or more",
+      ],
+      answer: 3,
+      explanation:
+        "An I/T ratio of 0.2 or more is the most sensitive single component of the sepsis screen. A low (not high) leucocyte count under 5000/mm3 is the screen criterion because high counts are non-specific; thrombocytopenia is a late sign; and bilirubin is not part of the screen.",
+      difficulty: "moderate",
+    },
+    {
+      id: "pediatrics-neonatal-sepsis-hypothermia-q4",
+      stem: "A 30-day-old infant has a respiratory rate of 66/min with no other signs. Referral is not possible. Under the WHO PSBI guideline the recommended treatment is:",
+      options: [
+        "Oral amoxicillin for 7 days",
+        "IM gentamicin for 7 days alone",
+        "IV ceftriaxone for 10 days at home",
+        "No antibiotics; observe",
+      ],
+      answer: 0,
+      explanation:
+        "In infants aged 7-59 days, fast breathing alone is classified as pneumonia and, when referral is not feasible, WHO recommends oral amoxicillin 50 mg/kg twice daily for 7 days with follow-up. Gentamicin plus amoxicillin is for clinical severe infection; home IV ceftriaxone is not part of the guideline; and withholding antibiotics is unsafe.",
+      difficulty: "hard",
+    },
+    {
+      id: "pediatrics-neonatal-sepsis-hypothermia-q5",
+      stem: "The main mechanism of heat production in a hypothermic term newborn is:",
+      options: ["Shivering of skeletal muscle", "Increased physical activity and crying", "Non-shivering thermogenesis in brown adipose tissue", "Peripheral vasodilatation"],
+      answer: 2,
+      explanation:
+        "Newborns cannot shiver effectively and depend on non-shivering thermogenesis in brown fat, where norepinephrine activates uncoupling protein-1 (thermogenin) to release energy as heat; this raises oxygen and glucose consumption. Activity contributes little, and peripheral vasoconstriction rather than vasodilatation conserves heat.",
+      difficulty: "moderate",
+    },
+  ],
+  theory: [
+    {
+      id: "pediatrics-neonatal-sepsis-hypothermia-t1",
+      paper: "III",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "less-common",
+      question:
+        "A 12-day-old baby is brought to the PHC with refusal to feed and is cold to touch. Discuss the causes, danger signs, first-level management and referral of such a baby.",
+      openingLines: [
+        "Refusal to feed with a cold body in a newborn is possible serious bacterial infection until proven otherwise; hypothermia (axillary temperature under 36.5 °C) is both a sign and a cause of neonatal sepsis.",
+        "Neonatal sepsis is among the top three causes of India's neonatal mortality of about 20 per 1000 live births, and early warming, feeding, first-dose antibiotics and warm referral save lives.",
+      ],
+      answer: [
+        {
+          heading: "Causes",
+          points: [
+            "Sepsis and meningitis (commonest), hypoglycaemia, environmental hypothermia, HIE, NEC, duct-dependent heart disease, inborn errors, dehydration, local causes (thrush, cleft, blocked nose).",
+          ],
+        },
+        {
+          heading: "Danger signs (PSBI)",
+          points: [
+            "Not feeding well, convulsions, fast breathing 60 or more, severe chest indrawing, temperature 37.5 °C or more or under 35.5 °C, movement only on stimulation or none.",
+            "Others: grunting, cyanosis, bulging fontanelle, distension, jaundice on palms and soles, umbilical redness spreading, CRT over 3 seconds.",
+          ],
+        },
+        {
+          heading: "Assessment",
+          points: [
+            "Axillary temperature and hand-touch method; grade: cold stress 36.0-36.4, moderate 32-35.9, severe under 32 °C.",
+            "Glucometer glucose; respiratory rate, perfusion, activity, focal infection.",
+          ],
+        },
+        {
+          heading: "First-level management",
+          points: [
+            "Warm: skin-to-skin KMC, cap, socks, warm room; no hot bottles.",
+            "Feed: breastfeed or EBM by spoon or NG tube; treat glucose under 45 mg/dL.",
+            "First dose IM ampicillin 50 mg/kg + gentamicin 5 mg/kg; oxygen if needed; treat convulsions.",
+          ],
+        },
+        {
+          heading: "Referral",
+          points: [
+            "Urgent referral to SNCU with mother in KMC position by 102/108 (JSSK free), referral note, maintain warm chain; STABLE approach.",
+            "If referral refused: gentamicin IM 2 days + oral amoxicillin 7 days with follow-up on days 2, 4 and 8 (WHO PSBI).",
+          ],
+        },
+        {
+          heading: "Hospital care in brief",
+          points: [
+            "Sepsis screen and blood culture; ampicillin + gentamicin or antibiogram-based therapy; LP if indicated; manage shock; 7-14 days by culture.",
+          ],
+        },
+        {
+          heading: "Prevention",
+          points: [
+            "Clean birth and cord care, warm chain 10 steps, delayed bath 24 hours, exclusive breastfeeding, hand hygiene, KMC, HBNC visits.",
+          ],
+        },
+      ],
+      mustDraw: ["Flow chart: cold baby refusing feeds - assess, warm, feed, antibiotics, refer", "Table of WHO hypothermia grades"],
+      markSplit: [
+        { part: "Causes and danger signs", marks: 3 },
+        { part: "Assessment and grading of hypothermia", marks: 2 },
+        { part: "First-level management", marks: 3 },
+        { part: "Referral and prevention", marks: 2 },
+      ],
+      keywords: ["neonatal sepsis", "hypothermia", "PSBI", "KMC", "ampicillin gentamicin", "warm chain", "JSSK", "SNCU"],
+    },
+    {
+      id: "pediatrics-neonatal-sepsis-hypothermia-t2",
+      paper: "III",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "less-common",
+      question: "Write a short note on the warm chain and management of neonatal hypothermia.",
+      openingLines: [
+        "The warm chain is a set of ten linked procedures at birth and in the following hours and days that minimise heat loss in newborns.",
+        "Hypothermia is an axillary temperature under 36.5 °C, graded by WHO as cold stress, moderate and severe.",
+      ],
+      answer: [
+        {
+          heading: "Ten steps of the warm chain",
+          points: [
+            "Warm delivery room (25-28 °C), immediate drying, skin-to-skin, early breastfeeding, bathing delayed at least 24 hours, appropriate clothing and bedding, mother and baby together, warm transport, warm resuscitation, training and awareness.",
+          ],
+        },
+        {
+          heading: "Grades",
+          points: ["Cold stress 36.0-36.4 °C; moderate 32-35.9 °C; severe under 32 °C."],
+        },
+        {
+          heading: "Management",
+          points: [
+            "Cold stress: skin-to-skin, cover head, breastfeed, recheck in 1 hour.",
+            "Moderate: skin-to-skin or radiant warmer, check glucose, feeds, recheck every 30-60 minutes.",
+            "Severe: radiant warmer or incubator, IV 10% dextrose, oxygen, look for sepsis, refer.",
+            "Avoid hot-water bottles; never transport a cold baby.",
+          ],
+        },
+      ],
+      mustDraw: ["Diagram of the four modes of heat loss"],
+      markSplit: [
+        { part: "Warm chain", marks: 2 },
+        { part: "Grading", marks: 1 },
+        { part: "Management by grade", marks: 2 },
+      ],
+      keywords: ["warm chain", "hypothermia", "skin-to-skin", "radiant warmer", "brown fat"],
+    },
+  ],
+  references: [
+    "WHO Guideline: Managing possible serious bacterial infection in young infants when referral is not feasible, 2015",
+    "WHO Thermal Protection of the Newborn: A Practical Guide, 1997",
+    "WHO Recommendations for Care of the Preterm or Low-Birth-Weight Infant, 2022",
+    "National Neonatology Forum of India, Clinical Practice Guidelines (Neonatal sepsis; Hypothermia), 2020",
+    "ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes, 2nd edition, 2022",
+    "Integrated Management of Neonatal and Childhood Illness (IMNCI), MoHFW India, 2019",
+    "Investigators of the Delhi Neonatal Infection Study (DeNIS) collaboration, Lancet Global Health 2016",
+    "Nelson Textbook of Pediatrics, 22nd edition, 2024",
+  ],
+});
+
 export default topics;
