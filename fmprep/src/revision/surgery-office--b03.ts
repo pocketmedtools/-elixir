@@ -205,6 +205,205 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "surgery-office-lumps-bumps-ganglion": {
+    checked: "2026-10",
+    updated: [
+      "WHO Classification of Soft Tissue and Bone Tumours 5th edition 2020: atypical lipomatous tumour defined by MDM2 amplification",
+      "NICE NG12 (current version): urgent ultrasound within 2 weeks for an unexplained enlarging lump",
+      "ESMO-EURACAN-GENTURIS sarcoma guideline 2021: MRI then core biopsy before surgery for lumps over 5 cm or deep",
+      "ACR Appropriateness Criteria Soft-Tissue Masses 2022: ultrasound or radiograph first, MRI for indeterminate masses",
+    ],
+    master: {
+      heading: "Lipoma, epidermoid cyst and ganglion on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Lipoma - definition", "Benign encapsulated tumour of mature fat; the universal tumour"],
+        ["Lipoma - signs", "Soft, lobulated, slip sign, skin free, pseudofluctuant, not transilluminant"],
+        ["Epidermoid cyst - definition", "Keratin-filled squamous-lined cyst; 'sebaceous cyst' is a misnomer"],
+        ["Epidermoid cyst - signs", "Punctum, fixed to skin, mobile on deep tissue, indents on pressure"],
+        ["Ganglion - definition", "Mucin-filled pseudocyst with a stalk to joint capsule or tendon sheath"],
+        ["Ganglion - signs", "Tense, smooth, transilluminant, fixed deep, firmer on wrist flexion"],
+        ["Ganglion sites", "Dorsal wrist 60-70% (scapholunate), volar 18-20%, seed 10-12%, mucous cyst at DIP"],
+        ["Sarcoma red flags", "Over 5 cm, deep to fascia, growing, painful, recurrent"],
+        ["Investigations", "Clinical; ultrasound if unsure; MRI if deep or large; core biopsy at sarcoma centre"],
+        ["Lipoma treatment", "Reassure or excise with intact capsule under LA; large or deep to theatre"],
+        ["Cyst treatment", "Excise with punctum and intact wall; inflamed - drain now, excise in 4-6 weeks"],
+        ["Ganglion treatment", "Observe (half resolve); aspirate (50-60% recur); excise stalk (10-20% recur)"],
+        ["Complications", "Recurrence, haematoma, Cock's peculiar tumour, radial artery injury"],
+        ["Referral", "Red-flag lumps, volar or recurrent ganglion, infected lump with sepsis"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Approach to a subcutaneous lump in the OPD",
+        caption: "Decide office treatment or referral",
+        steps: [
+          { label: "History and examination of the lump", detail: "Size, depth, growth, pain, punctum, slip sign, transillumination", tone: "neutral" },
+          { label: "Any sarcoma red flag?", detail: "Over 5 cm, deep, growing, painful, recurrent", tone: "decision" },
+          { label: "Red flag present", detail: "Ultrasound within 2 weeks, MRI, refer to sarcoma service", tone: "warn" },
+          { label: "No red flag, typical lipoma or cyst", detail: "Reassure or office excision with histology", tone: "good" },
+          { label: "Diagnosis uncertain", detail: "Ultrasound before any excision", tone: "decision" },
+          { label: "Suspicious imaging", detail: "Core biopsy at sarcoma centre, never office excision", tone: "warn" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Ganglion treatment ladder",
+        steps: [
+          { label: "Reassurance and observation", detail: "About half resolve over a few years", tone: "good" },
+          { label: "Splint for symptomatic flare", detail: "Short-term only; does not cure", tone: "neutral" },
+          { label: "Aspiration with 18-19 G needle", detail: "Recurrence 50-60%; no steroid; not volar blind", tone: "neutral" },
+          { label: "Open or arthroscopic excision", detail: "Remove stalk with capsular cuff; recurrence 10-20%", tone: "decision" },
+          { label: "Revision surgery for recurrence", detail: "Hand surgeon; image for occult or atypical lesion", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Lipoma vs epidermoid cyst vs ganglion",
+        columns: ["Feature", "Lipoma", "Epidermoid cyst", "Ganglion"],
+        rows: [
+          ["Skin", "Free", "Fixed at punctum", "Free"],
+          ["Deep attachment", "Mobile", "Mobile", "Fixed"],
+          ["Consistency", "Soft, lobulated", "Firm, putty-like", "Tense, rubbery"],
+          ["Special sign", "Slip sign", "Punctum", "Transillumination"],
+          ["Treatment", "Excise with capsule", "Excise with wall", "Observe or aspirate"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Lipoma**: benign encapsulated tumour of mature fat, the commonest soft-tissue tumour.",
+            "**Epidermoid cyst**: keratin-filled squamous-lined cyst; 'sebaceous cyst' is a misnomer.",
+            "**Pilar cyst**: scalp cyst from the hair sheath, no punctum, often familial.",
+            "**Ganglion**: mucin-filled pseudocyst attached to joint capsule or tendon sheath.",
+            "Benign soft-tissue lumps outnumber sarcomas about **100 to 1**.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Lipoma sites: subcutaneous, subfascial, intermuscular, intramuscular and retroperitoneal.",
+            "**Atypical lipomatous tumour** is MDM2-amplified and locally aggressive.",
+            "Ganglia: **dorsal wrist 60-70%**, volar 18-20%, seed 10-12%, mucous cyst at DIP.",
+            "Multiple lipomas: familial lipomatosis, **Dercum** (painful), **Madelung** (alcohol).",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Lipoma: soft, lobulated, **slip sign**, skin free, not transilluminant.",
+            "Epidermoid cyst: **punctum**, fixed to skin, mobile on deep tissue.",
+            "Ganglion: tense, smooth, **transilluminant**, firmer on wrist flexion.",
+            "Seed ganglion: pea-sized tender lump at the palmar finger crease.",
+            "Volar ganglion: check **radial pulse and Allen test** first.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Liposarcoma**: deep, large, growing or painful.",
+            "Neurofibroma: moves side to side, not along the nerve.",
+            "Dermoid: childhood, at lines of fusion, outer eyebrow.",
+            "Ganglion mimics: giant cell tumour of sheath, aneurysm, carpal boss.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Typical small superficial lumps need **no test**.",
+            "**Ultrasound** first for uncertain lumps; within 2 weeks if enlarging.",
+            "**MRI** for deep or over 5 cm lumps.",
+            "**Core biopsy** at a sarcoma centre, never office excision biopsy.",
+            "Send **every specimen** for histopathology.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Lipoma: reassure, or excise under LA with **capsule intact**.",
+            "Epidermoid cyst: excise with an ellipse including the **punctum** and whole wall.",
+            "Inflamed cyst: **drain now**, excise wall after 4-6 weeks.",
+            "Antibiotics only for **surrounding cellulitis**.",
+            "Ganglion: **observe**; about half disappear.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Ganglion aspiration with 18-19 G needle; **recurs in 50-60%**.",
+            "No benefit from steroid; never use **book rupture**.",
+            "Excision of ganglion stalk in theatre; **recurs in 10-20%**.",
+            "Large or deep lipomas go to theatre; suspected sarcoma to an MDT.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Recurrence if lipoma capsule or cyst wall is left behind.",
+            "**Cock's peculiar tumour**: ulcerated cyst that mimics squamous carcinoma.",
+            "Red flags: **over 5 cm, deep, growing, painful, recurrent**.",
+            "Pulsatile volar wrist lump is an **aneurysm**, not a ganglion.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Child with outer-eyebrow lump: **external angular dermoid**.",
+            "Midline nasal or neck dermoid may go intracranial; image first.",
+            "Multiple cysts with osteomas: **Gardner syndrome**, arrange colonoscopy.",
+            "Pregnancy: defer elective excision; drain infected cysts under LA.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for office lump management",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Lignocaine 1% with adrenaline", "Max 7 mg/kg infiltration (3 mg/kg plain)", "Single procedure", "LA toxicity"],
+            ["Cephalexin", "500 mg oral QID", "5-7 days if cellulitis", "GI upset"],
+            ["Amoxicillin-clavulanate", "625 mg oral TDS", "5-7 days", "Diarrhoea, rash"],
+            ["Clindamycin", "300 mg oral QID", "5-7 days", "C. difficile colitis"],
+            ["Ibuprofen", "400 mg oral 8-hourly", "2-3 days", "Gastritis, avoid in CKD"],
+          ],
+        },
+        {
+          heading: "Ganglion by site",
+          columns: ["Type", "Frequency", "Key point"],
+          rows: [
+            ["Dorsal wrist", "60-70%", "From scapholunate ligament"],
+            ["Volar wrist", "18-20%", "Near radial artery"],
+            ["Seed ganglion", "10-12%", "Needle rupture often cures"],
+            ["Mucous cyst", "Older adults", "DIP osteoarthritis; do not aspirate"],
+          ],
+        },
+        {
+          heading: "Sarcoma red flags",
+          columns: ["Flag", "Action"],
+          rows: [
+            ["Over 5 cm", "Ultrasound, MRI, refer"],
+            ["Deep to fascia", "MRI before surgery"],
+            ["Growing", "Ultrasound within 2 weeks"],
+            ["Painful", "Image and refer"],
+            ["Recurrent after excision", "Sarcoma centre"],
+          ],
+        },
+      ],
+      remember: [
+        "**Slip sign** lipoma, **punctum** cyst, **light** ganglion.",
+        "Lipoma: skin free; cyst: **skin fixed**.",
+        "Sarcoma: **5 cm, deep, growing, painful, recurrent**.",
+        "**Never enucleate** a deep thigh lump without MRI.",
+        "Inflamed cyst: **drain first**, excise later.",
+        "Half of ganglia **vanish** on their own.",
+        "Volar ganglion: **feel the pulse** first.",
+      ],
+    },
+  },
 };
 
 export default revision;

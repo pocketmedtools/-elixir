@@ -484,4 +484,465 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "gynaecology-bartholin-cyst",
+  title: "Bartholin's Cyst and Abscess",
+  oneLiner:
+    "A **Bartholin's cyst** is a fluid-filled dilatation of the **obstructed Bartholin (greater vestibular) gland duct** at the **4 or 8 o'clock** position of the introitus, and a **Bartholin's abscess** is its **polymicrobial infection** (commonly *E. coli*, staphylococci and anaerobes, occasionally gonococcus); symptomatic lesions are treated by creating a **permanent drainage tract** - **Word catheter** or **marsupialisation** - rather than simple incision, with **biopsy of any new or solid mass after 40 years** to exclude Bartholin gland carcinoma.",
+  frequency: "less-common",
+  keywords: [
+    "Bartholin gland",
+    "greater vestibular gland",
+    "Bartholin duct cyst",
+    "Bartholin abscess",
+    "bartholinitis",
+    "marsupialisation",
+    "marsupialization",
+    "Word catheter",
+    "Foley catheter drainage",
+    "Jacobi ring",
+    "silver nitrate",
+    "alcohol sclerotherapy",
+    "gland excision",
+    "Bartholin gland carcinoma",
+    "vulval swelling",
+    "Gartner duct cyst",
+    "Skene duct cyst",
+    "gonococcal bartholinitis",
+    "MRSA",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Bartholin glands** are paired, pea-sized (about 0.5-1 cm) mucus-secreting **greater vestibular glands** lying in the posterior labia majora at the **4 and 8 o'clock** positions; they are the female homologue of the male **bulbourethral (Cowper) glands**. [Gray's 42e]",
+        "Each gland drains through a **duct about 2-2.5 cm long** that opens into the **vestibule between the hymen and the labia minora**; the glands are normally **not palpable**. [Gray's 42e]",
+        "A **Bartholin's duct cyst** is a collection of mucus behind an obstructed duct; a **Bartholin's abscess** is an infected cyst or primary infection of the gland. [Berek and Novak 16e]",
+        "About **2% of women** develop a Bartholin cyst or abscess during their lifetime, and Bartholin swellings are the **commonest cystic swelling of the vulva**. [Berek and Novak 16e]",
+        "**Abscesses are about three times commoner** than cysts in women who present to care, because a painless cyst is often ignored. [Shaw 18e]",
+        "Peak incidence is in the **reproductive years (20-30)** when the glands are active; the glands **involute after menopause**, so a new mass after 40 needs exclusion of malignancy. [Berek and Novak 16e]",
+        "Indian data are hospital-based only; Bartholin abscess is one of the commonest **minor gynaecological procedures** in district hospitals and medical college OPDs. [Shaw 18e]",
+      ],
+    },
+    {
+      heading: "Aetiology and risk factors",
+      points: [
+        "**Duct obstruction** - from inspissated mucus, trauma (childbirth, episiotomy, vulval surgery), oedema or congenital narrowing - is the first event in a cyst. [Berek and Novak 16e]",
+        "Abscess microbiology is **polymicrobial**: ***Escherichia coli*** is the commonest single isolate, followed by ***Staphylococcus aureus*** (including **MRSA** in some regions), streptococci and anaerobes such as *Bacteroides*. [ACOG/UpToDate 2024]",
+        "***Neisseria gonorrhoeae*** and ***Chlamydia trachomatis*** cause a **minority** (roughly 10% or fewer) of abscesses, but are more frequent in women at high STI risk - so test rather than assume. [CDC STI 2021]",
+        "**Risk factors**: previous Bartholin abscess, **diabetes mellitus**, immunosuppression (HIV, steroids), STI exposure, and local trauma; parity and sexual activity are inconsistent associations. [Berek and Novak 16e]",
+        "**Recurrence** is commoner after **simple incision and drainage** because the incision seals and the duct re-obstructs. [Illingworth BJOG 2020]",
+        "**Bartholin gland carcinoma** (adenocarcinoma, squamous or adenoid cystic) is rare, a few percent of vulval cancers, with a peak in the **sixth decade**. [Berek and Novak 16e]",
+      ],
+    },
+    {
+      heading: "Pathophysiology",
+      points: [
+        "The gland secretes clear **mucoid lubricant during sexual arousal**; when the duct outlet blocks, continued secretion distends the duct into a **unilocular cyst** lined by transitional or squamous duct epithelium. [Berek and Novak 16e]",
+        "**Infection** of the stagnant mucus, or ascending infection of the duct, produces neutrophil infiltration and **pus under tension** within a fibrous capsule - hence the intense throbbing pain. [Berek and Novak 16e]",
+        "The abscess points towards the **vestibular (inner) surface** of the labium minus, which is why the incision is placed **inside the hymenal ring on the vestibular side**, not on the hair-bearing labium majus. [TeLinde 12e]",
+        "**Why marsupialisation and the Word catheter work**: both let a new **epithelialised ostium** form (over about **4 weeks** with a catheter), so the gland keeps draining and lubrication is preserved. [TeLinde 12e]",
+        "**Why simple incision fails**: the small stab wound **closes within days**, the obstruction recurs, and the cyst re-forms. [Illingworth BJOG 2020]",
+        "The gland lies over the **vestibular bulb (erectile venous tissue)**, which explains the **heavy bleeding and haematoma** that complicate gland excision. [TeLinde 12e]",
+      ],
+    },
+    {
+      heading: "Classification that matters",
+      points: [
+        "**Bartholin duct cyst** - painless, non-tender, fluctuant; **asymptomatic** (leave alone) or **symptomatic** (dyspareunia, discomfort walking or sitting). [Berek and Novak 16e]",
+        "**Bartholin abscess** - acute, painful, tender, erythematous, with or without **surrounding cellulitis** or systemic features. [Berek and Novak 16e]",
+        "**First episode versus recurrent** - recurrence after a drainage-tract procedure is an indication for marsupialisation or, rarely, **gland excision**. [Illingworth BJOG 2020]",
+        "**By age**: under 40 (benign almost always) versus **40 or over / postmenopausal** (consider biopsy of the cyst wall or gland, especially a solid, irregular or recurrent lesion). [ACOG/UpToDate 2024]",
+        "**Bartholinitis** - acute inflammation of the gland without a collection - is treated with antibiotics and sitz baths alone. [Shaw 18e]",
+      ],
+    },
+    {
+      heading: "Clinical features - history",
+      points: [
+        "**Cyst**: a painless, slowly enlarging **unilateral swelling at the lower vulva**, noticed on washing or by the partner; larger cysts cause **dyspareunia** and discomfort on walking or sitting. [Berek and Novak 16e]",
+        "**Abscess**: rapid onset over **2-4 days** of severe, throbbing **vulval pain**, swelling, inability to sit or walk comfortably, and superficial dyspareunia. [Berek and Novak 16e]",
+        "**Fever and malaise** are uncommon and suggest cellulitis or spreading infection; spontaneous **rupture** gives sudden relief with purulent discharge. [Shaw 18e]",
+        "Ask about **previous episodes**, diabetes, HIV, pregnancy, vaginal discharge, new sexual partners and partner urethral discharge (gonococcal infection). [CDC STI 2021]",
+        "**Age over 40**, a **hard or fixed** swelling, persistent ulceration or bleeding raise the suspicion of **Bartholin gland carcinoma**. [Berek and Novak 16e]",
+      ],
+    },
+    {
+      heading: "Examination findings",
+      points: [
+        "A **unilateral, round, fluctuant swelling in the posterior third of the labium majus**, at the 4 or 8 o'clock position, which pushes the labium minus medially and **distorts the introitus** into an S shape. [Shaw 18e]",
+        "**Cyst**: non-tender, smooth, cystic, transilluminant if superficial, skin normal. [Berek and Novak 16e]",
+        "**Abscess**: hot, red, **exquisitely tender**, tense or fluctuant swelling with surrounding oedema; a **pointing area** on the vestibular side shows where to incise. [Berek and Novak 16e]",
+        "Check for **spreading cellulitis**, crepitus or skin necrosis (necrotising soft tissue infection), and **inguinal lymphadenopathy**. [Berek and Novak 16e]",
+        "**Speculum** to look for cervicitis and mucopurulent discharge (take endocervical NAAT); avoid if too painful until drained. [CDC STI 2021]",
+        "A **solid, indurated, fixed** mass, or one extending deep into the ischiorectal fossa, suggests carcinoma or another lesion - do not just drain it. [Berek and Novak 16e]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Gartner duct cyst** - remnant of the mesonephric (Wolffian) duct on the **anterolateral vaginal wall**, above the hymen, not at the introitus. [Berek and Novak 16e]",
+        "**Skene duct (paraurethral) cyst** - **beside the urethral meatus**, may cause urinary symptoms; consider **urethral diverticulum** if pus expresses from the urethra. [Berek and Novak 16e]",
+        "**Epidermal inclusion or sebaceous cyst** - superficial, **on the hair-bearing labium majus**, with a punctum, often after episiotomy. [Shaw 18e]",
+        "**Hidradenitis suppurativa** - recurrent, multiple tender nodules and sinus tracts in the groin and labia majora, **not at the gland site**. [EADV 2024]",
+        "**Vulval haematoma, lipoma, fibroma, endometriosis** (cyclical pain), **hydrocele of the canal of Nuck** or **inguinal hernia** (cough impulse, extends from the mons). [Shaw 18e]",
+        "**Bartholin gland carcinoma** - **solid**, hard, fixed, in a woman over 40, sometimes with ulceration and inguinal nodes. [Berek and Novak 16e]",
+      ],
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "Diagnosis is **clinical**; investigation is directed at the cause and at risk factors. [Berek and Novak 16e]",
+        "**Pus for Gram stain and culture with sensitivity** at drainage, especially for recurrent abscesses, systemic illness or suspected MRSA. [ACOG/UpToDate 2024]",
+        "**NAAT for gonorrhoea and chlamydia** (endocervical or vaginal swab, and pus) in women at STI risk; offer **HIV, syphilis and hepatitis B** testing. [CDC STI 2021]",
+        "**Random or fasting blood glucose / HbA1c** in recurrent or severe abscess - undiagnosed diabetes is a common association. [Berek and Novak 16e]",
+        "**CBC and CRP** with blood cultures only if febrile or cellulitic. [Shaw 18e]",
+        "**Ultrasound or MRI** if the swelling is deep, solid, atypical, or the diagnosis (hernia, canal of Nuck, diverticulum) is in doubt. [Berek and Novak 16e]",
+        "**Biopsy** of the cyst wall or gland in women **40 or over**, or with any solid component, irregularity or recurrence; some authorities now biopsy only **atypical lesions** in this age group. [ACOG/UpToDate 2024]",
+      ],
+    },
+    {
+      heading: "Management in OPD / primary care",
+      points: [
+        "**Asymptomatic cyst under 40**: no treatment needed; reassure and review if it enlarges or becomes painful. [Berek and Novak 16e]",
+        "**Symptomatic cyst or abscess**: create a drainage tract with a **Word catheter** - a stab incision of about **5 mm** on the vestibular side under **1% lignocaine** local infiltration, insert the catheter and inflate the balloon with **2-3 mL saline**, and leave it for **4-6 weeks**. [TeLinde 12e]",
+        "Where a Word catheter is unavailable, an **8-10 Fr Foley catheter** can be used the same way, with the balloon inflated to about **3 mL** and the tubing trimmed or tucked into the vagina. [ACOG/UpToDate 2024]",
+        "**Antibiotics are not routinely needed** after adequate drainage; give them for **cellulitis, systemic features, recurrence, pregnancy, immunosuppression or diabetes, MRSA risk, or a positive STI test**. [ACOG/UpToDate 2024]",
+        "**Empirical oral antibiotics**: **amoxicillin-clavulanate 625 mg three times daily for 7 days**, or **cefalexin 500 mg four times daily plus metronidazole 400 mg three times daily for 7 days**; for MRSA risk, **co-trimoxazole 960 mg twice daily** or **clindamycin 300 mg four times daily**. [IDSA SSTI 2014; ACOG/UpToDate 2024]",
+        "**Gonorrhoea or chlamydia proven**: treat as per STI guidelines (for example **ceftriaxone IM** plus **doxycycline 100 mg twice daily for 7 days**) and treat partners; in syndromic care use the **NACO kit** approach. [CDC STI 2021; WHO STI 2024; NACO 2014]",
+        "**Supportive**: **sitz baths** (warm water, 10-15 minutes two or three times daily) from 24-48 hours after drainage, analgesia (**ibuprofen 400 mg three times daily** or paracetamol 1 g up to four times daily), and abstinence from intercourse while the catheter is in. [Shaw 18e]",
+        "**Bartholinitis without a collection**: antibiotics plus sitz baths; review in 48 hours for fluctuation that needs drainage. [Shaw 18e]",
+        "**Needle aspiration** alone gives rapid relief but has a high recurrence; aspiration followed by **70% alcohol sclerotherapy** and **silver nitrate stick** insertion are alternatives with variable evidence. [Illingworth BJOG 2020]",
+      ],
+    },
+    {
+      heading: "Management in IPD / theatre: marsupialisation and excision",
+      points: [
+        "**Marsupialisation** is done under **local, regional or general anaesthesia** as a day-case: a **vertical incision of about 1.5-3 cm** over the cyst on the **vestibular side just outside the hymenal ring** (inside the labium minus). [TeLinde 12e]",
+        "**Steps**: incise the vestibular skin and then the cyst wall, drain and send pus for culture, break loculi, irrigate with saline, then **evert the cyst wall and suture it to the vestibular skin** with **interrupted absorbable (2-0 or 3-0 polyglactin) sutures**, leaving a wide open pouch. [TeLinde 12e]",
+        "The new ostium **shrinks over weeks** to a small permanent opening that preserves gland function; recurrence after marsupialisation is about **5-15%**. [Berek and Novak 16e]",
+        "The **WoMan RCT** (Word catheter versus marsupialisation, 2017) found **similar 1-year recurrence (about 12% versus 10%)**, with the Word catheter done faster under local anaesthetic in the OPD. [Kroese BJOG 2017]",
+        "A 2020 systematic review found **no intervention clearly superior** in recurrence; choice depends on setting, availability and patient preference - **simple incision and drainage is the least preferred**. [Illingworth BJOG 2020]",
+        "**Gland excision** is reserved for **multiple recurrences after marsupialisation**, persistent deep induration, or suspected malignancy in older women; it is done when there is **no acute infection**. [TeLinde 12e]",
+        "Excision risks **brisk bleeding from the vestibular bulb**, haematoma, infection, scarring, **dyspareunia** and loss of lubrication on that side. [TeLinde 12e]",
+        "**Admit** for **spreading cellulitis**, sepsis, **necrotising soft tissue infection** (crepitus, skin necrosis, pain out of proportion - urgent surgical debridement), uncontrolled diabetes, or the need for general anaesthesia. [Berek and Novak 16e]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Pregnancy**: drain a symptomatic abscess with a **Word or Foley catheter** or marsupialisation under local anaesthesia, give antibiotics (amoxicillin-clavulanate or cefalexin; avoid co-trimoxazole near term), and **avoid gland excision** because of vascularity; screen for gonorrhoea and chlamydia. [ACOG/UpToDate 2024]",
+        "**Prepubertal girls**: Bartholin swellings are very rare because the glands are inactive; consider other cysts and, with any vulval infection or injury, **sexual abuse** - see the Vulvovaginitis in Prepubertal Girls topic. [Berek and Novak 16e]",
+        "**Postmenopausal women**: a new Bartholin swelling needs **biopsy or excision** to exclude carcinoma. [Berek and Novak 16e]",
+        "**Diabetes or HIV**: higher risk of recurrence and **necrotising infection** - lower the threshold for antibiotics, culture and admission. [Berek and Novak 16e]",
+        "**Resource-limited setting**: a **Foley catheter** or a short **marsupialisation under local anaesthetic** is safe and cheap in a CHC or district hospital; avoid repeated simple stab drainage. [ACOG/UpToDate 2024]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Recurrence** - the commonest problem, highest after simple incision and drainage. [Illingworth BJOG 2020]",
+        "**Word catheter**: early dislodgement (the commonest failure), discomfort; most tracts epithelialise by 4 weeks. [Kroese BJOG 2017]",
+        "**Marsupialisation**: bleeding, haematoma, infection, scarring and dyspareunia, all uncommon. [TeLinde 12e]",
+        "**Untreated abscess**: spontaneous rupture with recurrence, **cellulitis**, and rarely **necrotising fasciitis** or septic shock, especially in diabetes. [Berek and Novak 16e]",
+        "**Missed carcinoma** in an older woman treated repeatedly by drainage - the reason for the age-based biopsy rule. [Berek and Novak 16e]",
+        "Prognosis is **excellent**; most women have a single episode, and gland function is preserved after drainage-tract procedures. [Berek and Novak 16e]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and monitoring",
+      points: [
+        "**Refer to gynaecology** for marsupialisation or excision when a Word catheter fails or is unavailable, for recurrent abscess, and for any **solid or atypical mass**. [Shaw 18e]",
+        "**Refer urgently** for suspected carcinoma (age 40 or over with solid or fixed mass) or necrotising infection. [Berek and Novak 16e]",
+        "**Follow-up** at **48-72 hours** after drainage for infection control, and at **4-6 weeks** to remove the catheter and check the new ostium. [TeLinde 12e]",
+        "Review **culture and NAAT results**; recall for treatment and **partner notification** if STI-positive, with test of cure where indicated. [CDC STI 2021]",
+        "**Check glucose** and treat diabetes in recurrent cases. [Berek and Novak 16e]",
+      ],
+    },
+    {
+      heading: "Prevention and counselling",
+      points: [
+        "There is no proven way to prevent a first episode; **safe-sex counselling and condoms** reduce STI-related abscesses. [CDC STI 2021]",
+        "Explain that a drainage tract procedure aims to **preserve the gland** and that **some recurrence (about 1 in 10)** is possible whatever is done. [Kroese BJOG 2017]",
+        "Advise **early presentation** with any recurrence so that a Word catheter can be placed before a large abscess forms. [Shaw 18e]",
+        "**Good glycaemic control** in diabetes and prompt treatment of vaginal and STI infections. [Berek and Novak 16e]",
+        "**Programme link**: STI/RTI services under **NACO** (Suraksha clinics) provide free testing, kits and partner management. [NACO 2014]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates",
+      points: [
+        "**No major society has issued a dedicated Bartholin guideline in 2023-2026**; practice rests on the **WoMan trial (2017)** and the **2020 BJOG systematic review**, both showing similar recurrence between Word catheter and marsupialisation. [Kroese BJOG 2017; Illingworth BJOG 2020]",
+        "The **age 40 biopsy rule** has been questioned because Bartholin carcinoma is rare; current reviews advise biopsy for **atypical, solid or recurrent lesions** over 40 and for postmenopausal women rather than every drainage. [ACOG/UpToDate 2024]",
+        "**WHO 2024 STI treatment recommendations** prefer **doxycycline over azithromycin** for chlamydia and use **ceftriaxone** for gonorrhoea; WHO advises **ceftriaxone 1 g IM** while **CDC 2021 advises 500 mg IM** - note the difference. [WHO STI 2024; CDC STI 2021]",
+        "Rising **community MRSA** means culture-guided therapy for recurrent or severe abscesses. [ACOG/UpToDate 2024]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Classic question: **Bartholin abscess - clinical features and management; describe marsupialisation** - draw the incision site and the everted cyst wall sutured to the vestibular skin. [Exam pattern]",
+        "Viva: **site of the gland** (4 and 8 o'clock, posterior third of labium majus), **duct opening** (between hymen and labium minus) and **male homologue** (Cowper gland). [Exam pattern]",
+        "Viva: **why not simple incision?** - it closes and recurs; **why incise on the vestibular side?** - natural drainage site, avoids a hair-bearing scar. [Exam pattern]",
+        "Viva: **commonest organism** - E. coli (polymicrobial), not gonococcus as older texts taught. [Exam pattern]",
+        "Common mistake: draining a **solid mass in a postmenopausal woman** without a biopsy. [Exam pattern]",
+        "Common mistake: confusing **Gartner duct cyst** (anterolateral vaginal wall) with a Bartholin cyst (introitus). [Exam pattern]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Treatment options for Bartholin cyst and abscess",
+      columns: ["Procedure", "Setting and anaesthesia", "Key steps", "Recurrence and drawbacks"],
+      rows: [
+        ["Word catheter", "OPD, 1% lignocaine", "5 mm vestibular stab, balloon 2-3 mL saline, 4-6 weeks", "About 12% at 1 year; dislodgement"],
+        ["Foley catheter (8-10 Fr)", "OPD, local", "As Word catheter, balloon about 3 mL", "Cheap substitute; bulkier, may fall out"],
+        ["Marsupialisation", "Day-case, local or GA", "1.5-3 cm vestibular incision, evert and suture wall with 2-0/3-0 absorbable", "About 5-15%; bleeding, scarring rare"],
+        ["Simple incision and drainage", "Emergency, local", "Stab and drain only", "Highest recurrence; avoid as definitive"],
+        ["Needle aspiration with or without alcohol", "OPD", "Aspirate, instil 70% alcohol", "Variable evidence; high recurrence without sclerosant"],
+        ["Gland excision", "Theatre, GA, no acute infection", "Excise gland off vestibular bulb", "Haemorrhage, haematoma, dyspareunia; for multiple recurrences or cancer"],
+      ],
+    },
+    {
+      heading: "Drugs for Bartholin abscess (when indicated)",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Amoxicillin-clavulanate", "625 mg oral three times daily", "7 days", "Diarrhoea, cholestasis; penicillin allergy"],
+        ["Cefalexin plus metronidazole", "500 mg four times daily plus 400 mg three times daily, oral", "7 days", "GI upset; avoid alcohol with metronidazole"],
+        ["Co-trimoxazole (MRSA)", "960 mg oral twice daily", "7 days", "Rash, hyperkalaemia; avoid in late pregnancy"],
+        ["Clindamycin (MRSA, penicillin allergy)", "300 mg oral four times daily", "7 days", "C. difficile colitis"],
+        ["Ceftriaxone (gonorrhoea)", "500 mg IM single dose (CDC 2021); WHO 2024 advises 1 g", "Single dose", "Cephalosporin allergy"],
+        ["Doxycycline (chlamydia)", "100 mg oral twice daily", "7 days", "Photosensitivity; avoid in pregnancy (use azithromycin 1 g)"],
+        ["Lignocaine 1% (local anaesthetic)", "Up to 3 mg/kg infiltration (max 200 mg plain)", "Single procedure", "Toxicity if intravascular"],
+      ],
+    },
+    {
+      heading: "Differential diagnosis of a lower vulval or vaginal cystic swelling",
+      columns: ["Lesion", "Site", "Features", "Discriminating clue"],
+      rows: [
+        ["Bartholin cyst or abscess", "Posterior labium majus, 4 or 8 o'clock", "Fluctuant; tender if abscess", "Opens on vestibular side; distorts introitus"],
+        ["Gartner duct cyst", "Anterolateral vaginal wall", "Painless, smooth", "Above the hymen, Wolffian remnant"],
+        ["Skene duct cyst / urethral diverticulum", "Beside urethral meatus", "Dysuria, dribbling", "Pus from urethra on pressure"],
+        ["Epidermal inclusion cyst", "Hair-bearing labium majus", "Small, firm, punctum", "Superficial, often after episiotomy"],
+        ["Hidradenitis suppurativa", "Groin and labia majora", "Multiple nodules, sinuses", "Bilateral, recurrent, scarring"],
+        ["Canal of Nuck hydrocele / hernia", "Upper labium majus to mons", "Soft swelling", "Cough impulse, extends to inguinal canal"],
+        ["Bartholin gland carcinoma", "Gland site", "Hard, fixed, solid", "Age over 40, ulcer, inguinal nodes"],
+      ],
+    },
+    {
+      heading: "Cyst versus abscess",
+      columns: ["Feature", "Bartholin cyst", "Bartholin abscess"],
+      rows: [
+        ["Onset", "Slow, weeks to months", "Rapid, 2-4 days"],
+        ["Pain", "Painless or mild discomfort", "Severe throbbing pain, cannot sit"],
+        ["Signs", "Non-tender, fluctuant, normal skin", "Hot, red, tender, oedematous"],
+        ["Fever", "Absent", "Occasional; suggests cellulitis"],
+        ["Treatment", "None if asymptomatic; drainage tract if symptomatic", "Word catheter or marsupialisation, antibiotics if indicated"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Solid, hard or fixed vulval mass at the gland site in a woman 40 or over",
+    "New Bartholin swelling after menopause",
+    "Spreading cellulitis, fever or sepsis",
+    "Crepitus, skin necrosis or pain out of proportion (necrotising soft tissue infection)",
+    "Abscess in a woman with uncontrolled diabetes or immunosuppression",
+    "Multiple recurrences despite a drainage-tract procedure",
+  ],
+  pearls: [
+    "Gland at **4 and 8 o'clock**; duct opens **between hymen and labium minus**; male homologue **Cowper gland**.",
+    "Commonest organism today: **E. coli** (polymicrobial), not gonococcus.",
+    "Treat by making a **new opening**, not a stab: **Word catheter (4-6 weeks)** or **marsupialisation**.",
+    "**WoMan trial**: Word catheter and marsupialisation recur equally (about 1 in 10).",
+    "Incise on the **vestibular side**, inside the labium minus.",
+    "Over **40** or postmenopausal with a solid mass: **biopsy**, do not just drain.",
+    "Excision bleeds from the **vestibular bulb** - keep it for multiple recurrences.",
+    "Gartner cyst = **anterolateral vagina**; Bartholin = **introitus**.",
+  ],
+  mcqs: [
+    {
+      id: "gynaecology-bartholin-cyst-q1",
+      stem: "The Bartholin gland duct opens into which site?",
+      options: [
+        "The vestibule between the hymen and the labium minus",
+        "The lateral vaginal fornix",
+        "Beside the external urethral meatus",
+        "The lateral surface of the labium majus",
+      ],
+      answer: 0,
+      explanation:
+        "The Bartholin duct, about 2-2.5 cm long, opens into the posterolateral vestibule in the groove between the hymen and the labium minus, which is why marsupialisation is done on the vestibular side. Paraurethral (Skene) glands open beside the urethral meatus, the vaginal fornix has no glands of this kind, and the hair-bearing labium majus is the site of sebaceous cysts.",
+      difficulty: "easy",
+    },
+    {
+      id: "gynaecology-bartholin-cyst-q2",
+      stem: "A 26-year-old woman has a 4 cm tender, fluctuant swelling at the 8 o'clock position of the introitus for 3 days. She is afebrile with no cellulitis. What is the preferred management?",
+      options: [
+        "Oral antibiotics alone and review in a week",
+        "Simple incision and drainage with a stab incision",
+        "Word catheter insertion under local anaesthesia",
+        "Excision of the gland under general anaesthesia",
+      ],
+      answer: 2,
+      explanation:
+        "A Bartholin abscess needs a drainage tract that stays open long enough to epithelialise; a Word catheter left for 4-6 weeks (or marsupialisation) achieves this with similar recurrence. Antibiotics alone do not drain pus, simple stab drainage closes and recurs most often, and excision during acute infection bleeds and is reserved for multiple recurrences.",
+      difficulty: "moderate",
+    },
+    {
+      id: "gynaecology-bartholin-cyst-q3",
+      stem: "The commonest single organism isolated from Bartholin abscesses in recent series is:",
+      options: ["Neisseria gonorrhoeae", "Chlamydia trachomatis", "Trichomonas vaginalis", "Escherichia coli"],
+      answer: 3,
+      explanation:
+        "Modern series show Bartholin abscesses are polymicrobial, with Escherichia coli the commonest single isolate, followed by staphylococci, streptococci and anaerobes. Gonococcus and chlamydia account for only a minority, though they should still be tested for; Trichomonas is a cause of vaginitis, not of gland abscess.",
+      difficulty: "moderate",
+    },
+    {
+      id: "gynaecology-bartholin-cyst-q4",
+      stem: "A 58-year-old postmenopausal woman has a firm, slightly irregular 3 cm swelling at the left Bartholin gland site. What is the most appropriate action?",
+      options: [
+        "Reassure as an asymptomatic Bartholin cyst",
+        "Biopsy or excision to exclude Bartholin gland carcinoma",
+        "Needle aspiration and observation",
+        "Course of amoxicillin-clavulanate",
+      ],
+      answer: 1,
+      explanation:
+        "Bartholin glands involute after menopause, so a new solid or irregular mass in an older woman must be biopsied or excised to exclude Bartholin gland carcinoma. Reassurance, aspiration or antibiotics would all delay a cancer diagnosis; the age-based rule exists precisely because older women were treated repeatedly by drainage with carcinoma missed.",
+      difficulty: "easy",
+    },
+    {
+      id: "gynaecology-bartholin-cyst-q5",
+      stem: "In marsupialisation of a Bartholin cyst, the essential step that prevents recurrence is:",
+      options: [
+        "Packing the cavity with gauze for 48 hours",
+        "Excising the entire cyst wall",
+        "Suturing the everted cyst wall edges to the vestibular skin",
+        "Placing the incision on the outer surface of the labium majus",
+      ],
+      answer: 2,
+      explanation:
+        "Marsupialisation works because the everted cyst wall is sutured to the vestibular skin with interrupted absorbable sutures, creating a permanent pouch that shrinks to a new duct opening and keeps the gland draining. Gauze packing alone lets the wound close, excising the wall is a different and bloodier operation, and an outer labial incision leaves a hair-bearing scar away from the natural drainage site.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "gynaecology-bartholin-cyst-t1",
+      paper: "III",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "less-common",
+      question: "Describe the anatomy of the Bartholin gland. Discuss the clinical features, differential diagnosis and management of Bartholin's abscess, and describe the steps of marsupialisation.",
+      openingLines: [
+        "Bartholin glands are paired greater vestibular glands at the 4 and 8 o'clock positions of the introitus, whose ducts open between the hymen and the labia minora.",
+        "Obstruction of the duct causes a Bartholin cyst; its polymicrobial infection causes a Bartholin abscess, treated by creating a permanent drainage tract.",
+      ],
+      answer: [
+        {
+          heading: "Anatomy",
+          points: [
+            "Pea-sized glands in posterior labia majora over the vestibular bulb; duct 2-2.5 cm; homologue of Cowper gland; secrete lubricating mucus.",
+          ],
+        },
+        {
+          heading: "Aetiology",
+          points: [
+            "Duct obstruction; polymicrobial infection (**E. coli**, S. aureus, anaerobes; gonococcus and chlamydia in a minority).",
+            "Risk: diabetes, immunosuppression, previous episode, STI.",
+          ],
+        },
+        {
+          heading: "Clinical features",
+          points: [
+            "Painful unilateral swelling over 2-4 days, unable to sit or walk, dyspareunia.",
+            "Hot, tender, fluctuant swelling in posterior labium majus distorting introitus; check cellulitis and nodes.",
+          ],
+        },
+        {
+          heading: "Differential diagnosis",
+          points: ["Gartner cyst, Skene cyst, sebaceous cyst, hidradenitis, canal of Nuck hernia, Bartholin carcinoma (over 40)."],
+        },
+        {
+          heading: "Management",
+          points: [
+            "Analgesia, sitz baths; pus culture and STI NAAT; glucose.",
+            "**Word catheter** 4-6 weeks or **marsupialisation**; avoid simple incision; antibiotics only if cellulitis, systemic, pregnancy, diabetes, STI.",
+            "Biopsy if 40 or over with solid or atypical mass; excision for multiple recurrences.",
+          ],
+        },
+        {
+          heading: "Marsupialisation steps",
+          points: [
+            "Local or GA, lithotomy; 1.5-3 cm vertical incision on vestibular side outside hymenal ring.",
+            "Open cyst, drain, break loculi, irrigate; evert wall and suture to vestibular skin with interrupted 2-0/3-0 absorbable sutures.",
+            "Sitz baths from 24-48 hours; review at 4-6 weeks; recurrence about 5-15%.",
+          ],
+        },
+      ],
+      mustDraw: ["Diagram of the vulva showing gland position, duct opening and marsupialisation incision with everted wall sutured to skin"],
+      markSplit: [
+        { part: "Anatomy and aetiology", marks: 2 },
+        { part: "Clinical features and differentials", marks: 3 },
+        { part: "Management", marks: 2 },
+        { part: "Marsupialisation with diagram", marks: 3 },
+      ],
+      keywords: ["Bartholin abscess", "marsupialisation", "Word catheter", "vestibule", "E. coli"],
+    },
+    {
+      id: "gynaecology-bartholin-cyst-t2",
+      paper: "III",
+      kind: "differentiate",
+      marks: 5,
+      minutes: 9,
+      frequency: "less-common",
+      question: "Differentiate between Bartholin's cyst and Gartner's duct cyst.",
+      openingLines: [
+        "A Bartholin cyst arises from obstruction of the greater vestibular gland duct at the introitus.",
+        "A Gartner duct cyst arises from a remnant of the mesonephric (Wolffian) duct in the anterolateral vaginal wall.",
+      ],
+      answer: [
+        {
+          heading: "Origin and site",
+          points: [
+            "Bartholin: gland duct obstruction; posterior labium majus at 4 or 8 o'clock, below the hymen.",
+            "Gartner: Wolffian duct remnant; anterolateral vaginal wall, above the hymen.",
+          ],
+        },
+        {
+          heading: "Features and complications",
+          points: [
+            "Bartholin: often infected (abscess), painful when infected, distorts introitus.",
+            "Gartner: usually asymptomatic, may cause dyspareunia or be confused with cystocele; may be associated with renal tract anomalies.",
+          ],
+        },
+        {
+          heading: "Management",
+          points: [
+            "Bartholin: Word catheter or marsupialisation; biopsy over 40.",
+            "Gartner: observe if small; excision or marsupialisation if symptomatic, after imaging to exclude ureteric connection.",
+          ],
+        },
+      ],
+      mustDraw: ["Two-column table comparing origin, site, features, complications and treatment"],
+      markSplit: [
+        { part: "Origin and site", marks: 2 },
+        { part: "Clinical features", marks: 1.5 },
+        { part: "Management", marks: 1.5 },
+      ],
+      keywords: ["Bartholin cyst", "Gartner duct cyst", "mesonephric duct"],
+    },
+  ],
+  references: [
+    "Berek and Novak's Gynecology, 16th edition, 2019 - Benign diseases of the vulva",
+    "TeLinde's Operative Gynecology, 12th edition, 2019",
+    "Shaw's Textbook of Gynaecology, 18th edition, 2023",
+    "Kroese JA et al. The WoMan trial: Word catheter versus marsupialisation for Bartholin's cyst or abscess, BJOG 2017",
+    "Illingworth B et al. Evaluation of treatments for Bartholin's cyst or abscess: a systematic review, BJOG 2020",
+    "CDC Sexually Transmitted Infections Treatment Guidelines, 2021",
+    "WHO Recommendations for the treatment of Neisseria gonorrhoeae, Chlamydia trachomatis and Treponema pallidum, 2024",
+    "NACO National Guidelines on Prevention, Management and Control of RTI including STI, 2014",
+  ],
+});
+
 export default topics;
