@@ -5,8 +5,9 @@ import b03 from "./b03";
 import b04 from "./b04";
 import b05 from "./b05";
 import b06 from "./b06";
+import b07 from "./b07";
 
 /** pediatrics master library: textbook-depth topics, written in batches. */
-const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06];
+const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07];
 
 export default topics;

@@ -1,164 +1,178 @@
 [
  {
-  "subject": "obstetrics",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b05.md",
-  "topics": [
-   {
-    "id": "obstetrics-recurrent-pregnancy-loss",
-    "title": "Recurrent Pregnancy Loss",
-    "pyq": 1
-   },
-   {
-    "id": "obstetrics-perinatal-mental-health",
-    "title": "Perinatal Mental Health",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "gynaecology",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b03.md",
-  "topics": [
-   {
-    "id": "gynaecology-postmenopausal-bleeding",
-    "title": "Postmenopausal Bleeding",
-    "pyq": 1
-   },
-   {
-    "id": "gynaecology-bartholin-cyst",
-    "title": "Bartholin's Cyst and Abscess",
-    "pyq": 1
-   },
-   {
-    "id": "gynaecology-dyspareunia-sexual-dysfunction",
-    "title": "Dyspareunia and Female Sexual Dysfunction",
-    "pyq": 1
-   },
-   {
-    "id": "gynaecology-gynaecological-cancers",
-    "title": "Common Gynaecological Cancers: Ovary and Endometrium",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "gynaecology",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b04.md",
-  "topics": [
-   {
-    "id": "gynaecology-paediatric-vulvovaginitis",
-    "title": "Vulvovaginitis in Prepubertal Girls",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "geriatrics-ethics",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b02.md",
-  "topics": [
-   {
-    "id": "geriatrics-ethics-elder-abuse",
-    "title": "Elder Abuse",
-    "pyq": 1
-   },
-   {
-    "id": "geriatrics-ethics-brainstem-death-organ-donation",
-    "title": "Brainstem Death and Organ Donation",
-    "pyq": 1
-   },
-   {
-    "id": "geriatrics-ethics-disability-rehabilitation",
-    "title": "Disability and Rehabilitation",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "fm-principles",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-fm-principles-b03.md",
-  "topics": [
-   {
-    "id": "fm-principles-red-flags-yellow-flags",
-    "title": "Red Flags, Yellow Flags and Safety-Netting",
-    "pyq": 1
-   },
-   {
-    "id": "fm-principles-primary-care-team-leadership",
-    "title": "The Family Physician as Leader of the Primary Care Team",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "surgery-office",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b03.md",
-  "topics": [
-   {
-    "id": "surgery-office-pilonidal-sinus",
-    "title": "Pilonidal Sinus",
-    "pyq": 1
-   },
-   {
-    "id": "surgery-office-lumps-bumps-ganglion",
-    "title": "Lumps and Bumps: Lipoma, Sebaceous Cyst and Ganglion",
-    "pyq": 1
-   },
-   {
-    "id": "surgery-office-necrotising-soft-tissue-infection",
-    "title": "Necrotising Soft-Tissue Infections: Fournier's and Gas Gangrene",
-    "pyq": 1
-   },
-   {
-    "id": "surgery-office-antiseptics-sterilisation",
-    "title": "Antiseptics, Sterilisation and Asepsis in Office Practice",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "surgery-office",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b04.md",
-  "topics": [
-   {
-    "id": "surgery-office-postoperative-pain",
-    "title": "Postoperative Pain Management",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "emergency",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b01.md",
-  "topics": [
-   {
-    "id": "emergency-chest-trauma",
-    "title": "Chest Trauma: Tension Pneumothorax, Flail Chest, Haemothorax",
-    "pyq": 1
-   },
-   {
-    "id": "emergency-spinal-injury",
-    "title": "Spinal Injury and Cervical Spine Immobilisation",
-    "pyq": 1
-   }
-  ]
- },
- {
   "subject": "preventive",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-preventive-b05.md",
+  "batch": "b06",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-preventive-b06.md",
   "topics": [
    {
-    "id": "preventive-road-traffic-accidents",
-    "title": "Accidents and Injury Prevention",
+    "id": "preventive-surveillance-idsp",
+    "title": "Public Health Surveillance and IDSP",
     "pyq": 1
+   },
+   {
+    "id": "preventive-np-ncd",
+    "title": "NP-NCD Programme and Lifestyle Disease Control",
+    "pyq": 1
+   },
+   {
+    "id": "preventive-carcinogens-cancer-epidemiology",
+    "title": "Cancer Epidemiology and Carcinogens",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "psychiatry",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b03.md",
+  "topics": [
+   {
+    "id": "psychiatry-suicide-self-harm",
+    "title": "Suicide and Deliberate Self-Harm",
+    "pyq": 1
+   },
+   {
+    "id": "psychiatry-psychiatric-classification-treatments",
+    "title": "Classification of Psychiatric Disorders and Treatment Modalities",
+    "pyq": 1
+   },
+   {
+    "id": "psychiatry-national-mental-health-programme",
+    "title": "National Mental Health Programme and Mental Healthcare Act",
+    "pyq": 1
+   },
+   {
+    "id": "psychiatry-panic-disorder",
+    "title": "Panic Disorder",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "renal-urology",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b03.md",
+  "topics": [
+   {
+    "id": "renal-urology-haematuria-approach",
+    "title": "Haematuria: Approach",
+    "pyq": 1
+   },
+   {
+    "id": "renal-urology-prostate-cancer-psa",
+    "title": "Prostate Cancer and PSA Screening",
+    "pyq": 1
+   },
+   {
+    "id": "renal-urology-pyelonephritis",
+    "title": "Acute Pyelonephritis and Complicated UTI",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "dermatology",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b01.md",
+  "topics": [
+   {
+    "id": "dermatology-nappy-rash",
+    "title": "Nappy Rash and Common Infant Skin Conditions",
+    "pyq": 1
+   },
+   {
+    "id": "dermatology-recalcitrant-dermatophytosis",
+    "title": "Dermatophytosis: Chronic and Recalcitrant Tinea",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "eye-ent",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b05.md",
+  "topics": [
+   {
+    "id": "eye-ent-ophthalmic-lasers",
+    "title": "Lasers and Procedures in Ophthalmology",
+    "pyq": 1
+   },
+   {
+    "id": "eye-ent-conjunctivitis",
+    "title": "Conjunctivitis: Infective and Allergic",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "surgery-office",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b05.md",
+  "topics": [
+   {
+    "id": "surgery-office-general-anaesthesia-basics",
+    "title": "General Anaesthesia Basics and Muscle Relaxants",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "neurology",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b03.md",
+  "topics": [
+   {
+    "id": "neurology-migraine",
+    "title": "Migraine: Diagnosis, Acute Treatment and Prophylaxis",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "musculoskeletal",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b05.md",
+  "topics": [
+   {
+    "id": "musculoskeletal-ankle-sprain",
+    "title": "Ankle Sprain and Ankle Injuries",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "gynaecology",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b05.md",
+  "topics": [
+   {
+    "id": "gynaecology-oral-contraceptive-pills",
+    "title": "Combined Oral Contraceptives and Progestin-Only Methods",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "obstetrics",
+  "batch": "b06",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b06.md",
+  "topics": [
+   {
+    "id": "obstetrics-induction-of-labour",
+    "title": "Induction of Labour and Post-Term Pregnancy",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "pediatrics",
+  "batch": "b07",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b07.md",
+  "topics": [
+   {
+    "id": "pediatrics-common-infections-under-five",
+    "title": "Fever and Common Infections in Under-Fives",
+    "pyq": 0
    }
   ]
  }
