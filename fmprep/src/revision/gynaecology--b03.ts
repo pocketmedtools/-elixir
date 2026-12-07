@@ -403,6 +403,428 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "gynaecology-dyspareunia-sexual-dysfunction": {
+    checked: "2026-10",
+    updated: [
+      "DSM-5-TR 2022: FSIAD, female orgasmic disorder and GPPPD retained",
+      "ICD-11 (in effect 2022): sexual dysfunctions moved to Conditions related to sexual health",
+      "ISSWSH 2021 guideline: transdermal testosterone dosing and monitoring for postmenopausal HSDD",
+      "AUA/SUFU/AUGS 2025 GSM guideline: low-dose vaginal oestrogen safe and effective",
+      "ESHRE 2022 endometriosis guideline for deep dyspareunia",
+    ],
+    master: {
+      heading: "Dyspareunia and female sexual dysfunction: what to write",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Persistent or recurrent pain with vaginal penetration; DSM-5-TR GPPPD"],
+        ["FSD categories", "FSIAD, orgasmic disorder, GPPPD, substance-induced; 6 months, distress"],
+        ["Prevalence", "Sexual problems about 40%; distressing problems about 12% (PRESIDE)"],
+        ["Superficial causes", "Vestibulodynia, vaginismus, GSM, candidiasis, lichen sclerosus, scar"],
+        ["Deep causes", "Endometriosis, chronic PID, adhesions, adenomyosis, bladder pain syndrome"],
+        ["Drugs", "SSRIs, antipsychotics, antiandrogens, beta-blockers"],
+        ["Mechanism", "Basson responsive desire; fear-avoidance and pelvic floor spasm"],
+        ["History", "Private, permission-based; FSFI; screen depression and IPV"],
+        ["Examination", "Woman-controlled; Q-tip test; single-digit pelvic floor; rectovaginal"],
+        ["Tests", "pH, wet mount, KOH, NAAT, urine culture, TVS, MRI for endometriosis"],
+        ["Framework", "PLISSIT: Permission, Limited Information, Specific Suggestions, Intensive Therapy"],
+        ["Specific treatment", "Estriol for GSM; lidocaine and physio for vestibulodynia; dilators for vaginismus"],
+        ["Desire disorder", "Sex therapy; transdermal testosterone for postmenopausal HSDD"],
+        ["Refer", "Endometriosis, mass, refractory pain, trauma, desire disorders"],
+      ],
+    },
+    flows: [
+      {
+        kind: "branch",
+        heading: "Dyspareunia: superficial versus deep",
+        root: "Pain with intercourse",
+        arms: [
+          {
+            label: "Superficial (entry)",
+            steps: ["Provoked vestibulodynia", "Vaginismus / GPPPD", "GSM / atrophy", "Candidiasis, lichen sclerosus", "Perineal scar"],
+          },
+          {
+            label: "Deep (thrusting)",
+            tone: "warn",
+            steps: ["Endometriosis", "Chronic PID, adhesions", "Adenomyosis, ovarian cyst", "Bladder pain syndrome, IBS"],
+          },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "PLISSIT ladder",
+        steps: [
+          { label: "Permission", detail: "Invite discussion, normalise" },
+          { label: "Limited Information", detail: "Anatomy, Basson model, myths" },
+          { label: "Specific Suggestions", detail: "Lubricants, sensate focus, dilators, lidocaine" },
+          { label: "Intensive Therapy", detail: "Sex therapy, physio, psychiatry, surgery", tone: "decision" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Assessment of dyspareunia",
+        steps: [
+          { label: "Private sexual history", detail: "Site, onset, distress, drugs, IPV screen" },
+          { label: "Woman-controlled examination", detail: "Inspect vulva, Q-tip test, pelvic floor" },
+          { label: "Speculum and bimanual if tolerated", detail: "pH, swabs, nodules, masses", tone: "decision" },
+          { label: "Targeted tests", detail: "KOH, NAAT, urine culture, TVS, MRI" },
+          { label: "Treat cause plus PLISSIT", detail: "Refer refractory or deep pathology", tone: "good" },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Dyspareunia** is recurrent pain with vaginal penetration.",
+            "DSM-5-TR merges dyspareunia and vaginismus into **GPPPD**.",
+            "Other FSD: **FSIAD** and female orgasmic disorder.",
+            "Diagnosis needs **6 months** of symptoms and personal **distress**.",
+            "About 12% of women have **distressing** sexual problems.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Superficial: **vestibulodynia**, vaginismus, atrophy, infection, scar.",
+            "Deep: **endometriosis**, chronic PID, adhesions, adenomyosis.",
+            "Drugs: **SSRIs**, antipsychotics, antiandrogens.",
+            "Psychosocial: relationship conflict, partner ED, past abuse.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Basson model**: desire is often responsive, not spontaneous.",
+            "Serotonin and prolactin inhibit; dopamine and melanocortins excite.",
+            "Low oestrogen thins the vagina and raises **pH above 4.5**.",
+            "Fear-avoidance causes **pelvic floor spasm** and more pain.",
+          ],
+        },
+        {
+          title: "Clinical features and examination",
+          points: [
+            "Take the history **privately** and ask permission.",
+            "Burning at entry suggests vestibulodynia; aching deep pain suggests pelvic pathology.",
+            "Ask about **IPV**, depression and drugs.",
+            "Let the woman **control** the examination.",
+            "**Q-tip test** at the vestibule diagnoses vestibulodynia.",
+            "Rectovaginal: uterosacral **nodules** suggest endometriosis.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Mostly a **clinical** diagnosis.",
+            "pH, wet mount, KOH and **NAAT** for infection.",
+            "TVS or MRI for deep pain; laparoscopy if needed.",
+            "Biopsy atypical vulval lesions.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Use **PLISSIT**: Permission, Limited Information, Specific Suggestions, Intensive Therapy.",
+            "Lubricants and moisturisers for dryness.",
+            "GSM: **vaginal estriol** 0.5 mg nightly then twice weekly.",
+            "Vestibulodynia: **lidocaine 5%**, pelvic floor physio, CBT.",
+            "Vaginismus: **sensate focus** and graded dilators.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "SSRI problems: switch to or add **bupropion**.",
+            "Postmenopausal HSDD: **transdermal testosterone**, stop at 6 months if no benefit.",
+            "Refractory vestibulodynia: **vestibulectomy**.",
+            "Refractory vaginismus: botulinum toxin with dilators.",
+            "Endometriosis: dienogest, LNG-IUS or excision.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Breast cancer** on aromatase inhibitors: non-hormonal options first.",
+            "Lactation causes temporary **dryness**.",
+            "Non-consummation in India: treat both partners and bust myths.",
+            "After pelvic radiotherapy: regular **dilators** prevent stenosis.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer endometriosis, masses and **refractory** pain to gynaecology.",
+            "Refer desire disorders and trauma to sex therapy or psychiatry.",
+            "Review every 6-12 weeks using the **FSFI**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ICD-11** moved sexual dysfunctions to the sexual health chapter.",
+            "**ISSWSH 2021** set testosterone dosing and monitoring rules.",
+            "AUA/SUFU/AUGS 2025 supports low-dose **vaginal oestrogen** for GSM.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in dyspareunia and FSD",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Estriol 0.1% cream", "0.5 mg vaginally at night", "2-3 weeks, then twice weekly", "Investigate any bleeding"],
+            ["Lidocaine 5% ointment", "To vestibule 15-30 min before sex", "As needed", "Partner numbness"],
+            ["Amitriptyline", "10 mg at night, titrate to 25-50 mg", "Months", "Sedation, dry mouth"],
+            ["Transdermal testosterone", "To premenopausal levels", "Review 3-6 weeks; stop at 6 months if no benefit", "Acne, hirsutism"],
+            ["Bupropion SR", "150 mg once or twice daily", "Ongoing", "Insomnia, seizure risk"],
+            ["Fluconazole", "150 mg oral once", "Single dose", "Drug interactions"],
+          ],
+        },
+        {
+          heading: "Superficial versus deep dyspareunia",
+          columns: ["Feature", "Superficial", "Deep"],
+          rows: [
+            ["Site of pain", "Introitus", "Deep pelvis"],
+            ["Timing", "At entry", "On deep thrusting"],
+            ["Common causes", "Vestibulodynia, vaginismus, GSM", "Endometriosis, PID, adhesions"],
+            ["Key sign", "Positive Q-tip test, spasm", "Uterosacral nodules, adnexal tenderness"],
+            ["First test", "pH, wet mount", "Transvaginal ultrasound"],
+          ],
+        },
+        {
+          heading: "DSM-5-TR female sexual dysfunctions",
+          columns: ["Disorder", "Core feature", "Requirement"],
+          rows: [
+            ["FSIAD", "Low interest and arousal", "3 of 6 symptoms, 6 months, distress"],
+            ["Female orgasmic disorder", "Delayed, absent or reduced orgasm", "6 months, distress"],
+            ["GPPPD", "Pain, fear or muscle tension with penetration", "6 months, distress"],
+            ["Substance-induced", "Onset with drug", "Linked to drug exposure"],
+          ],
+        },
+      ],
+      remember: [
+        "Dyspareunia plus vaginismus = **GPPPD**.",
+        "No **distress**, no disorder.",
+        "Superficial = **VVAGS**: Vestibulodynia, Vaginismus, Atrophy, Genital infection, Scar.",
+        "Deep pain: feel for **uterosacral nodules**.",
+        "**PLISSIT** is the family physician's framework.",
+        "Q-tip test diagnoses **vestibulodynia**.",
+        "Testosterone only for postmenopausal **HSDD**.",
+      ],
+    },
+  },
+  "gynaecology-gynaecological-cancers": {
+    checked: "2026-10",
+    updated: [
+      "FIGO 2023 endometrial staging with histology, LVSI and molecular class",
+      "ESGO/ESTRO/ESP 2025 endometrial guideline: molecular classification for all, sentinel nodes",
+      "RUBY, NRG-GY018 and DUO-E (2023-2024): immunotherapy plus chemotherapy first line for advanced endometrial cancer",
+      "ESMO-ESGO 2024 ovarian cancer consensus: universal BRCA testing, PARP maintenance by BRCA/HRD",
+      "UKCTOCS 2021: ovarian cancer screening does not reduce mortality",
+    ],
+    master: {
+      heading: "Ovarian and endometrial cancer: what to write",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Indian burden", "Breast 1.92 lakh, cervix 1.27 lakh, ovary about 47,000 (GLOBOCAN 2022)"],
+        ["Ovarian type", "90% epithelial; HGSC most common, from tubal fimbria (STIC)"],
+        ["Ovarian risks", "BRCA1/2, Lynch, age, nulliparity, endometriosis; COC protective"],
+        ["Ovarian symptoms", "Bloating, early satiety, pelvic pain, urinary frequency; over 12 times a month"],
+        ["Ovarian pathway", "Ascites or mass: urgent; else CA-125 35 or more then ultrasound"],
+        ["Risk scores", "RMI 200 or more; O-RADS 4-5; IOTA"],
+        ["Indian mimic", "Abdominal TB: ascites, mass, raised CA-125, high ADA"],
+        ["Ovarian treatment", "Cytoreduction plus carboplatin-paclitaxel; PARP maintenance"],
+        ["Endometrial risks", "Obesity, diabetes, PCOS, unopposed oestrogen, tamoxifen, Lynch"],
+        ["Endometrial symptom", "Postmenopausal bleeding in 90%"],
+        ["Endometrial pathway", "TVS 4 mm cut-off, biopsy, MRI; molecular class"],
+        ["Endometrial treatment", "Hysterectomy, BSO, sentinel nodes; adjuvant by risk group"],
+        ["Genetics", "BRCA test all epithelial ovarian; MMR test all endometrial"],
+        ["Prevention", "No screening; RRSO for BRCA; salpingectomy; weight control"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Suspected ovarian cancer in primary care",
+        steps: [
+          { label: "Persistent bloating, satiety, pain, frequency", detail: "Especially over 50, more than 12 times a month" },
+          { label: "Ascites or pelvic/abdominal mass?", detail: "Yes: urgent gynae-oncology referral", tone: "warn" },
+          { label: "Serum CA-125", detail: "Interpret with TB, endometriosis, menses", tone: "decision" },
+          { label: "CA-125 35 IU/mL or more", detail: "Ultrasound abdomen and pelvis" },
+          { label: "Suspicious ultrasound (RMI 200+, O-RADS 4-5)", detail: "Urgent referral; CT, BRCA testing", tone: "warn" },
+          { label: "Normal tests, persisting symptoms", detail: "Reassess; consider other causes", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Advanced ovarian cancer treatment sequence",
+        steps: [
+          { label: "Primary cytoreductive surgery", detail: "Aim for no residual disease" },
+          { label: "Or neoadjuvant chemo and interval debulking", detail: "3 + 3 cycles; HIPEC option at interval" },
+          { label: "Carboplatin AUC 5-6 + paclitaxel 175 mg/m2", detail: "Every 3 weeks, 6 cycles" },
+          { label: "Maintenance by BRCA/HRD status", detail: "Olaparib, olaparib + bevacizumab, niraparib", tone: "good" },
+          { label: "Recurrence", detail: "Guided by platinum-free interval", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Ovarian versus endometrial cancer",
+        columns: ["Feature", "Ovarian", "Endometrial"],
+        rows: [
+          ["Early symptom", "Vague: bloating, satiety", "Postmenopausal bleeding"],
+          ["Stage at diagnosis", "70-75% stage III-IV", "About 70% stage I"],
+          ["First test", "CA-125, ultrasound", "TVS, biopsy"],
+          ["Staging", "FIGO 2014", "FIGO 2023 with molecular"],
+          ["5-year survival", "About 45-50%", "About 80%"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Top cancers in Indian women: **breast, cervix, ovary**.",
+            "Ovarian cancer is the **most lethal** gynaecological cancer.",
+            "About **70-75%** of ovarian cancers present at stage III-IV.",
+            "Endometrial cancer bleeds early, so most are **stage I**.",
+            "**HGSC** is the commonest and deadliest ovarian type.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Ovary: **BRCA1/2**, Lynch, age, nulliparity, endometriosis.",
+            "Ovary protection: **COC**, parity, breastfeeding, salpingectomy.",
+            "Endometrium: **obesity**, diabetes, PCOS, unopposed oestrogen, tamoxifen.",
+            "Lynch syndrome gives a 40-60% lifetime endometrial risk.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Most HGSC starts as **STIC** in the tubal fimbria.",
+            "HGSC has TP53 mutation and often **HRD**, so PARP inhibitors work.",
+            "Spread is **transcoelomic**: omentum, diaphragm, bowel serosa.",
+            "Endometrial molecular classes: **POLE**, MMRd, NSMP, p53abn.",
+          ],
+        },
+        {
+          title: "Clinical features and examination",
+          points: [
+            "Ovary: **bloating, early satiety, pelvic pain, urinary frequency**.",
+            "Think of it when symptoms occur **over 12 times a month**.",
+            "**New IBS after 50** needs a CA-125.",
+            "Endometrium: **postmenopausal bleeding** in about 90%.",
+            "Look for ascites, **omental cake**, Virchow node, fixed adnexal mass.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**CA-125 35 IU/mL** or more: arrange ultrasound.",
+            "Refer if **RMI 200** or more or O-RADS 4-5.",
+            "Under 40: add **AFP, hCG, LDH** and inhibin.",
+            "CA-125 is raised in **TB**, endometriosis, PID and cirrhosis.",
+            "Endometrium: **TVS** then biopsy; MRI for staging.",
+            "BRCA test every epithelial ovarian cancer; **MMR** test every endometrial cancer.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Ovary: **cytoreductive surgery** plus carboplatin-paclitaxel, 6 cycles.",
+            "Maintenance **PARP inhibitors** by BRCA or HRD status.",
+            "Endometrium: hysterectomy, BSO and **sentinel nodes**.",
+            "Adjuvant radiotherapy or chemo by risk group.",
+            "Advanced endometrial: chemo plus **dostarlimab or pembrolizumab**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Febrile neutropenia**: cultures and IV antibiotics within 1 hour.",
+            "Bowel obstruction: drip and suck, **octreotide**, oncology review.",
+            "Tense ascites: therapeutic paracentesis.",
+            "Cancer VTE: LMWH or DOAC for at least **6 months**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Pregnancy: CA-125 unreliable; most masses benign.",
+            "Young endometrial cancer: think **Lynch** and fertility-sparing progestogen.",
+            "Treatment is covered under **PM-JAY**; refer to National Cancer Grid centres.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Urgent referral: **ascites or mass**, suspicious ultrasound, PMB with thick endometrium.",
+            "Ovary follow-up: 3-4 monthly for 2 years, then 6-monthly to 5 years.",
+            "Treating rising **CA-125 alone** gives no survival benefit.",
+            "Refer relatives of carriers for **genetic counselling**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**FIGO 2023** endometrial staging adds molecular class.",
+            "**UKCTOCS 2021**: screening does not reduce ovarian cancer deaths.",
+            "Immunotherapy plus chemo is now first line for advanced **endometrial** cancer.",
+            "Opportunistic **salpingectomy** prevents HGSC.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Systemic drugs in ovarian and endometrial cancer",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Carboplatin", "AUC 5-6 IV every 3 weeks", "6 cycles", "Thrombocytopenia, hypersensitivity"],
+            ["Paclitaxel", "175 mg/m2 IV every 3 weeks", "6 cycles", "Neuropathy, neutropenia, alopecia"],
+            ["Bevacizumab", "7.5-15 mg/kg IV every 3 weeks", "Up to 15 months", "Hypertension, proteinuria, perforation"],
+            ["Olaparib", "300 mg oral twice daily", "Up to 2 years", "Anaemia, nausea, MDS/AML"],
+            ["Niraparib", "200-300 mg oral daily", "Up to 3 years", "Thrombocytopenia, hypertension"],
+            ["Dostarlimab", "500 mg IV 3-weekly with chemo, then 1000 mg 6-weekly", "Up to 3 years", "Immune thyroiditis, colitis, hepatitis"],
+            ["Megestrol acetate", "160-320 mg oral daily", "Fertility-sparing or palliative", "Weight gain, VTE"],
+          ],
+        },
+        {
+          heading: "Tumour markers",
+          columns: ["Marker", "Tumour", "Note"],
+          rows: [
+            ["CA-125", "Epithelial ovarian", "35 IU/mL cut-off; many false positives"],
+            ["AFP", "Yolk sac tumour", "Young women"],
+            ["Beta-hCG", "Choriocarcinoma", "Exclude pregnancy"],
+            ["LDH", "Dysgerminoma", "Young women"],
+            ["Inhibin B", "Granulosa cell tumour", "PMB with mass"],
+            ["CEA, CA 19-9", "Mucinous or GI primary", "Krukenberg work-up"],
+          ],
+        },
+        {
+          heading: "FIGO ovarian staging (2014) in brief",
+          columns: ["Stage", "Extent", "Key subdivision"],
+          rows: [
+            ["I", "Confined to ovaries or tubes", "IC1 spill, IC2 rupture, IC3 washings"],
+            ["II", "Pelvic extension", "IIA uterus or tubes, IIB other pelvic"],
+            ["III", "Abdominal peritoneum or nodes", "IIIB up to 2 cm, IIIC over 2 cm"],
+            ["IV", "Distant", "IVA pleural effusion, IVB parenchymal"],
+          ],
+        },
+      ],
+      remember: [
+        "**BEAP**: Bloating, Early satiety, Abdominal pain, Passing urine often.",
+        "New IBS after **50** means CA-125.",
+        "**CA-125 35** in primary care; **RMI 200** to refer.",
+        "Abdominal **TB** mimics ovarian cancer in India.",
+        "HGSC starts in the **fimbria**.",
+        "Endometrial cancer bleeds early, so it is often curable.",
+        "**BRCA** for ovary, **MMR** for endometrium.",
+        "UKCTOCS: no screening for ovarian cancer.",
+      ],
+    },
+  },
 };
 
 export default revision;

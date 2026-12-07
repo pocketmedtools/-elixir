@@ -404,6 +404,420 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "surgery-office-necrotising-soft-tissue-infection": {
+    checked: "2026-10",
+    updated: [
+      "WSES/GAIS/WSIS/SIS-E/AAST global SSTI pathways 2022: clinical diagnosis, LRINEC not to rule out, early debridement with re-look",
+      "Surviving Sepsis Campaign 2021: antibiotics within 1 hour, early source control, noradrenaline first-line",
+      "ASHP/IDSA 2020 vancomycin consensus: AUC-guided dosing (400-600)",
+      "UKHSA 2023 iGAS contact guidance after the 2022-2023 rise in invasive group A streptococcus",
+    ],
+    master: {
+      heading: "Necrotising soft-tissue infections on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Rapidly spreading infection with necrosis of fat, fascia or muscle and systemic toxicity"],
+        ["Types", "I polymicrobial (70-80%), II group A strep, III clostridial/Vibrio, IV fungal"],
+        ["Fournier's", "Type I necrotising fasciitis of perineum and genitalia; diabetic men 50-70; mortality 20-40%"],
+        ["Gas gangrene", "Clostridial myonecrosis; C. perfringens alpha toxin; after crush or contaminated wounds"],
+        ["Risk factors", "Diabetes, alcohol, obesity, immunosuppression, IM injections, SGLT2 inhibitors"],
+        ["Pathophysiology", "Spread along fascia, thrombosis of perforators, late skin signs; superantigens cause shock"],
+        ["Earliest sign", "Pain out of proportion; tenderness beyond erythema; woody induration"],
+        ["Late signs", "Haemorrhagic bullae, anaesthesia, necrosis, crepitus, dishwater discharge"],
+        ["Investigations", "Lactate, cultures, LRINEC (6 or more), CT if stable, finger test; never delay surgery"],
+        ["Antibiotics", "Pip-taz or meropenem plus vancomycin or linezolid plus clindamycin, within 1 hour"],
+        ["Surgery", "Radical debridement within hours, re-look at 24-48 h; 3-4 operations usual"],
+        ["Fournier's extras", "Testes spared (thigh pockets), suprapubic catheter, colostomy or faecal system"],
+        ["Adjuncts", "NPWT, grafts; IVIG in strep TSS; hyperbaric oxygen never delays surgery"],
+        ["Prognosis", "Mortality 20-30%; worse with delay, age, shock, AKI"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Suspected necrotising soft-tissue infection",
+        caption: "Recognise, resuscitate, refer, debride",
+        steps: [
+          { label: "Painful red swelling", detail: "Pain out of proportion, rapid spread, bullae, crepitus?", tone: "decision" },
+          { label: "Mark the margin and check vitals", detail: "qSOFA or NEWS2, glucose, lactate", tone: "neutral" },
+          { label: "Resuscitate", detail: "Oxygen, 2 IV lines, 30 mL/kg crystalloid if shock or lactate 4 or more", tone: "warn" },
+          { label: "Cultures and antibiotics within 1 hour", detail: "Pip-taz or meropenem plus vancomycin plus clindamycin", tone: "warn" },
+          { label: "Same-hour surgical referral", detail: "CT only if stable and doubtful; finger test", tone: "decision" },
+          { label: "Radical debridement", detail: "To bleeding tissue; tissue culture", tone: "warn" },
+          { label: "Re-look at 24-48 h, then NPWT and grafts", detail: "Antibiotics until no debridement needed and afebrile 48-72 h", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "NSTI types and their treatment",
+        root: "Necrotising soft-tissue infection",
+        arms: [
+          { label: "Type I polymicrobial", tone: "neutral", steps: ["Diabetes, perineum, post-surgery", "Fournier's gangrene", "Pip-taz or meropenem plus clindamycin"] },
+          { label: "Type II group A strep", tone: "warn", steps: ["Healthy young, minor trauma, varicella", "Toxic shock", "Penicillin plus clindamycin; consider IVIG"] },
+          { label: "Type III clostridial / Vibrio", tone: "warn", steps: ["Crush wound, colon cancer, seawater", "Gas gangrene", "Penicillin plus clindamycin; doxycycline for Vibrio"] },
+          { label: "Type IV fungal", tone: "decision", steps: ["Immunocompromised, burns", "Mucor, Candida", "Amphotericin plus debridement"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Cellulitis vs necrotising fasciitis vs gas gangrene",
+        columns: ["Feature", "Cellulitis", "Necrotising fasciitis", "Gas gangrene"],
+        rows: [
+          ["Layer", "Skin and fat", "Fascia", "Muscle"],
+          ["Pain", "Proportionate", "Out of proportion", "Sudden, severe"],
+          ["Skin", "Red, demarcated", "Dusky, bullae, anaesthesia", "Bronze, haemorrhagic bullae"],
+          ["Crepitus", "Absent", "Sometimes", "Common"],
+          ["Treatment", "Antibiotics", "Debridement plus antibiotics", "Radical debridement or amputation"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**NSTI**: rapidly spreading necrosis of fat, fascia or muscle with systemic toxicity.",
+            "**Fournier's gangrene**: necrotising fasciitis of perineum and genitalia.",
+            "**Gas gangrene**: clostridial myonecrosis after deep contaminated wounds.",
+            "Mortality is about **20-30%**, higher with delayed surgery.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Type I** polymicrobial (70-80%); Fournier's is almost always type I.",
+            "**Type II** group A streptococcus, can hit healthy young people.",
+            "**Type III** Clostridium perfringens or Vibrio; type IV fungal.",
+            "Risks: **diabetes**, alcohol, obesity, immunosuppression, IM injections, SGLT2 inhibitors.",
+            "Fournier's sources: **anorectal** 30-50%, urogenital 20-40%, skin.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Spread along fascia with **thrombosis of perforating vessels**; skin signs come late.",
+            "Strep superantigens cause **toxic shock**.",
+            "**Alpha toxin (lecithinase)** of C. perfringens causes myonecrosis and haemolysis.",
+            "Testes spared in Fournier's: **separate testicular artery** supply.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Earliest: **pain out of proportion** and tenderness beyond the erythema.",
+            "Then woody induration, **bullae**, dusky skin, anaesthesia and necrosis.",
+            "**Crepitus** is late and absent in most; never wait for it.",
+            "Gas gangrene: bronze skin, thin brown sweet-smelling discharge, early shock.",
+            "Fournier's: perineal pain, black scrotal patches; always do a **DRE**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "NSTI is a **clinical and surgical** diagnosis; tests never delay surgery.",
+            "Lactate, cultures, CK and **LRINEC** (6 or more suspicious).",
+            "A **low LRINEC does not exclude** NSTI.",
+            "**CT** shows fascial fluid and gas if the patient is stable.",
+            "**Finger test**: no bleeding, dishwater fluid, easy fascial dissection.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Family physician: **recognise, resuscitate, give first antibiotic, transfer**.",
+            "Oxygen, two IV lines, **30 mL/kg crystalloid** if shock.",
+            "Antibiotics within **1 hour**: pip-taz or meropenem plus vancomycin plus clindamycin.",
+            "**Clindamycin** suppresses toxin; linezolid is an alternative.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Radical debridement** within hours, to bleeding healthy tissue.",
+            "**Re-look at 24-48 hours**; most need 3-4 operations.",
+            "Fournier's: suprapubic catheter, **colostomy** or faecal system if sphincter involved.",
+            "Noradrenaline to MAP 65, insulin infusion, high-protein nutrition.",
+            "IVIG for strep toxic shock; hyperbaric oxygen only if it causes no delay.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Post-caesarean or episiotomy GAS fasciitis in the **puerperium**.",
+            "Children: NSTI after **varicella**; avoid NSAIDs in chickenpox.",
+            "Cirrhosis plus seawater: **Vibrio**, add doxycycline.",
+            "Spontaneous C. septicum gangrene: look for **colon cancer**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Septic shock, AKI, ARDS, DIC and death.",
+            "Amputation, large defects, contractures and lymphoedema.",
+            "Fournier's: **urethral stricture**, erectile dysfunction, incontinence.",
+            "Death predicted by **delay**, age, shock, AKI and FGSI over 9.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**WSES SSTI pathways 2022**: LRINEC must not rule out NSTI.",
+            "**SSC 2021**: antibiotics within 1 hour and early source control.",
+            "Vancomycin now dosed by **AUC 400-600** (ASHP/IDSA 2020).",
+            "**iGAS rise since 2022**; contact prophylaxis guidance updated in 2023.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in NSTI",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Piperacillin-tazobactam", "4.5 g IV 6-hourly", "Until no debridement needed, afebrile 48-72 h", "AKI with vancomycin, hypokalaemia"],
+            ["Meropenem", "1 g IV 8-hourly", "Same", "Seizures, C. difficile"],
+            ["Vancomycin", "25-30 mg/kg load, then 15-20 mg/kg 8-12 hourly IV", "AUC-guided", "Nephrotoxicity, red man syndrome"],
+            ["Linezolid", "600 mg IV 12-hourly", "Alternative to vancomycin", "Thrombocytopenia, serotonin syndrome"],
+            ["Clindamycin", "600-900 mg IV 8-hourly", "With beta-lactam", "C. difficile colitis"],
+            ["Benzylpenicillin", "2-4 million units IV 4-6 hourly", "GAS and clostridia", "Anaphylaxis"],
+            ["Noradrenaline", "0.05-0.5 microgram/kg/min IV", "To MAP 65 mmHg", "Ischaemia, arrhythmia"],
+          ],
+        },
+        {
+          heading: "LRINEC score",
+          columns: ["Variable", "Cut-off", "Points"],
+          rows: [
+            ["CRP", "150 mg/L or more", "4"],
+            ["WBC", "15-25 / over 25", "1 / 2"],
+            ["Hb", "11-13.5 / under 11 g/dL", "1 / 2"],
+            ["Sodium", "Under 135", "2"],
+            ["Creatinine", "Over 1.6 mg/dL", "2"],
+            ["Glucose", "Over 180 mg/dL", "1"],
+          ],
+        },
+        {
+          heading: "NSTI classification",
+          columns: ["Type", "Organism", "Setting"],
+          rows: [
+            ["I", "Polymicrobial", "Diabetes, perineum, Fournier's"],
+            ["II", "Group A strep ± S. aureus", "Healthy young, varicella"],
+            ["III", "C. perfringens, Vibrio", "Crush wounds, seawater"],
+            ["IV", "Fungal", "Immunocompromised"],
+          ],
+        },
+      ],
+      remember: [
+        "**Pain out of proportion** = NSTI until proved otherwise.",
+        "**Cut early, cut wide, come back** in 24-48 hours.",
+        "**Clindamycin** turns off the toxin factory.",
+        "LRINEC: **CRP, WBC, Hb, Na, creatinine, glucose**; 6 or more.",
+        "Fournier's spares the **testes**.",
+        "Gas gangrene: **alpha toxin**, rods without pus cells.",
+        "**C. septicum** means check the colon.",
+      ],
+    },
+  },
+  "surgery-office-antiseptics-sterilisation": {
+    checked: "2026-10",
+    updated: [
+      "SHEA/IDSA/APIC SSI Compendium 2022 update (published 2023): alcohol-containing skin prep, vaginal prep before caesarean and hysterectomy",
+      "WHO SSI guideline 2nd edition 2018 (current): alcoholic chlorhexidine, clip don't shave, surgical hand rub equals scrub",
+      "NICE NG125 2020: alcoholic chlorhexidine first-line, aqueous agents for mucosa, dry before diathermy",
+      "NCDC National IPC Guidelines 2020: routine formalin fumigation of theatres discontinued",
+      "CDC Disinfection and Sterilization guideline 2008 (updated 2019) remains the reference for Spaulding and indicators",
+    ],
+    master: {
+      heading: "Antiseptics, sterilisation and asepsis on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Sterilisation", "Kills all microbes including spores; SAL 10^-6"],
+        ["Disinfection", "Kills most pathogens except spores; high, intermediate, low level"],
+        ["Antisepsis vs asepsis", "Antisepsis on living tissue; asepsis prevents microbes reaching sterile sites"],
+        ["Spaulding", "Critical - sterilise; semi-critical - HLD; non-critical - clean or LLD"],
+        ["Resistance ladder", "Prions > spores > mycobacteria > non-enveloped viruses > fungi > bacteria > enveloped viruses"],
+        ["Autoclave", "121 deg C, 15 psi, 15 min or 134 deg C, 30 psi, 3-4 min"],
+        ["Hot air oven", "160 deg C 2 h, 170 deg C 1 h, 180 deg C 30 min"],
+        ["Low-temperature methods", "Ethylene oxide (aerate 8-12 h), H2O2 plasma, glutaraldehyde 10 h"],
+        ["Indicators", "Physical, chemical (tape, Bowie-Dick daily), biological (G. stearothermophilus weekly)"],
+        ["Hand hygiene", "WHO 5 moments; rub 20-30 s, wash 40-60 s; surgical scrub 2-5 min or alcohol rub"],
+        ["Skin prep", "Shower, clip don't shave, alcoholic chlorhexidine, dry 3 min before diathermy"],
+        ["Antiseptics", "Alcohol 70%, chlorhexidine 2%/4%, povidone-iodine 10%/7.5%/5%, hypochlorite 0.5%/1%"],
+        ["Waste", "BMW Rules 2016: yellow, red, white sharps, blue glass"],
+        ["Key hazards", "SSI, surgical fire, chlorhexidine anaphylaxis, glutaraldehyde asthma, needle-stick"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Reprocessing a reusable office instrument",
+        caption: "Cleaning first, then the method that fits the Spaulding class",
+        steps: [
+          { label: "Point-of-use pre-cleaning", detail: "Wipe off blood; keep moist; open hinges", tone: "neutral" },
+          { label: "Decontaminate and clean", detail: "Detergent and brush under water; rinse and dry", tone: "neutral" },
+          { label: "Inspect and pack", detail: "Check for residue and damage; internal chemical indicator", tone: "neutral" },
+          { label: "Which Spaulding class?", detail: "Critical, semi-critical or non-critical", tone: "decision" },
+          { label: "Critical: sterilise", detail: "Autoclave 121 deg C 15 min or 134 deg C 3-4 min", tone: "good" },
+          { label: "Semi-critical: high-level disinfection", detail: "Glutaraldehyde 2% 20 min or boil 20 min", tone: "neutral" },
+          { label: "Store and record", detail: "Event-related shelf life; log load and indicators", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Levels of microbial killing",
+        steps: [
+          { label: "Cleaning", detail: "Removes soil and about 99% of bioburden", tone: "neutral" },
+          { label: "Low-level disinfection", detail: "Quaternary ammonium, hypochlorite 100-500 ppm: non-critical items", tone: "neutral" },
+          { label: "Intermediate-level disinfection", detail: "Alcohol 70-90%, hypochlorite 1000-5000 ppm: kills TB", tone: "neutral" },
+          { label: "High-level disinfection", detail: "Glutaraldehyde 20 min, OPA 12 min, boiling 20 min", tone: "decision" },
+          { label: "Sterilisation", detail: "Autoclave, hot air, EtO, plasma, radiation: kills spores", tone: "good" },
+          { label: "Prion reprocessing", detail: "Sodium hydroxide plus 134 deg C for 18 min", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Chlorhexidine vs povidone-iodine vs alcohol",
+        columns: ["Feature", "Chlorhexidine", "Povidone-iodine", "Alcohol"],
+        rows: [
+          ["Mechanism", "Membrane disruption", "Oxidation", "Protein denaturation"],
+          ["Residual action", "6 h or more", "Minimal", "None"],
+          ["Blood or pus", "Little effect", "Inactivated", "Reduced"],
+          ["Avoid in", "Eyes, ears, meninges, preterm", "Iodine allergy, neonatal thyroid", "Open wounds, near diathermy wet"],
+          ["Best use", "Skin prep with alcohol", "Mucosa, eye 5%", "Hand rub"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Sterilisation** kills all microbes including spores, to SAL 10^-6.",
+            "**Disinfection** kills most pathogens but not reliably spores.",
+            "**Antisepsis** is disinfection of living tissue; **asepsis** keeps microbes out.",
+            "**Cleaning** is the most important step; organic matter shields microbes.",
+            "SSI affects about **11%** of operated patients in low- and middle-income countries.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Critical** items enter sterile tissue: sterilise.",
+            "**Semi-critical** items touch mucosa: high-level disinfection at least.",
+            "**Non-critical** items touch intact skin: clean or low-level disinfection.",
+            "Resistance: **prions, spores, mycobacteria**, non-enveloped viruses, fungi, bacteria, enveloped viruses.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Moist heat** coagulates proteins; latent heat makes steam efficient.",
+            "**Dry heat** kills by oxidation and needs higher temperatures.",
+            "**70% alcohol** works better than absolute; water helps denature proteins.",
+            "**Chlorhexidine** binds skin keratin for residual action; iodine is inactivated by blood.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Autoclave** 121 deg C, 15 psi, 15 min, or 134 deg C for 3-4 min.",
+            "**Hot air oven** 160 deg C for 2 hours for glass, powders and oils.",
+            "**Ethylene oxide** or plasma for heat-sensitive items.",
+            "**Glutaraldehyde 2%**: 20 minutes for HLD, 10 hours to sterilise.",
+            "**Boiling** for 20 minutes is HLD, not sterilisation.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Physical indicators: record **time, temperature and pressure** each cycle.",
+            "Chemical indicators: tape outside, integrators inside; **Bowie-Dick** daily.",
+            "Biological: **G. stearothermophilus** for steam; B. atrophaeus for dry heat and EtO.",
+            "Run biological indicators **weekly** and with every implant load.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Hand hygiene: **WHO 5 moments**; rub 20-30 seconds, wash 40-60 seconds.",
+            "Surgical scrub **2-5 minutes**, or alcohol surgical hand rub.",
+            "Shower before surgery; **clip, never shave**.",
+            "Prep with **alcoholic chlorhexidine**; aqueous povidone-iodine on mucosa.",
+            "Let alcohol prep **dry 3 minutes** before draping and diathermy.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Preterm neonates**: chlorhexidine burns, iodine hypothyroidism; minimal amounts.",
+            "**Eyes and ears**: chlorhexidine is toxic; use 5% povidone-iodine for eyes.",
+            "**Blood spills**: 1% hypochlorite for 10-20 minutes.",
+            "**Prion risk**: sodium hydroxide plus 134 deg C for 18 minutes.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Surgical fire** from wet alcohol prep under drapes.",
+            "**Chlorhexidine anaphylaxis**; iodine contact dermatitis.",
+            "**Glutaraldehyde** causes asthma and dermatitis; ethylene oxide is carcinogenic.",
+            "Contaminated Savlon or cetrimide stock can spread **Pseudomonas**.",
+            "Needle-stick: wash, report, **PEP within 72 hours**, ideally 2.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**WHO SSI 2018**: alcoholic chlorhexidine, no razor, rub equals scrub.",
+            "**SHEA/IDSA/APIC 2023**: vaginal prep before caesarean and hysterectomy.",
+            "**NCDC IPC 2020**: stop routine formalin fumigation of theatres.",
+            "**BMW Rules 2016**: yellow, red, white sharps and blue glass segregation.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Antiseptics and disinfectants",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Chlorhexidine 2% in 70% alcohol", "Topical skin prep", "Dry at least 3 minutes", "Flammable; avoid eyes, ears, preterm skin"],
+            ["Chlorhexidine 4% aqueous", "Surgical scrub, pre-op bath", "Scrub 2-5 minutes", "Dermatitis"],
+            ["Povidone-iodine 10%", "Skin and mucosa; 5% for eye", "Leave 2 minutes to dry", "Thyroid effects, allergy"],
+            ["Alcohol hand rub 60-80%", "Hands", "20-30 seconds", "Not sporicidal"],
+            ["Sodium hypochlorite", "0.5% surfaces, 1% spills", "10 minutes contact", "Corrosive, fresh daily"],
+            ["Glutaraldehyde 2%", "Immersion of semi-critical items", "20 min HLD, 10 h sterile", "Asthma, dermatitis"],
+          ],
+        },
+        {
+          heading: "Spaulding classification",
+          columns: ["Category", "Example", "Method"],
+          rows: [
+            ["Critical", "Suture set, needles, catheters", "Sterilisation"],
+            ["Semi-critical", "Speculum, proctoscope, endoscope", "High-level disinfection"],
+            ["Non-critical", "BP cuff, stethoscope, couch", "Low-level disinfection"],
+          ],
+        },
+        {
+          heading: "Sterilisation methods",
+          columns: ["Method", "Parameters", "Indicator"],
+          rows: [
+            ["Autoclave", "121 deg C 15 min; 134 deg C 3-4 min", "G. stearothermophilus"],
+            ["Hot air oven", "160 deg C 2 h", "B. atrophaeus"],
+            ["Ethylene oxide", "37-63 deg C, aerate 8-12 h", "B. atrophaeus"],
+            ["H2O2 plasma", "45-55 deg C, under 1 h", "G. stearothermophilus"],
+            ["Gamma radiation", "Cobalt-60", "B. pumilus"],
+          ],
+        },
+      ],
+      remember: [
+        "**Clean before you sterilise.**",
+        "Autoclave **121-15-15**; hot air **160 for 2 hours**.",
+        "**Stearo for steam**, atrophaeus for dry heat and EtO, pumilus for radiation.",
+        "Spaulding: **critical sterilise, semi-critical HLD, non-critical clean**.",
+        "**70% alcohol** beats absolute alcohol.",
+        "**Clip, don't shave; let it dry** before diathermy.",
+        "**Boiling is not sterilisation.**",
+      ],
+    },
+  },
 };
 
 export default revision;
