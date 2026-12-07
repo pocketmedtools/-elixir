@@ -804,7 +804,7 @@ topics.push({
       heading: "Medicines given by team members under protocol",
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
-        ["ORS (ASHA, ANM)", "Low-osmolarity ORS orally, 50-100 mL/kg over 4 hours for some dehydration", "Until diarrhoea stops", "Refer if unable to drink or danger signs"],
+        ["ORS (ASHA, ANM)", "Low-osmolarity ORS orally, 75 mL/kg over 4 hours for some dehydration (WHO Plan B)", "Until diarrhoea stops", "Refer if unable to drink or danger signs"],
         ["Zinc (ASHA, ANM)", "20 mg orally daily; 10 mg under 6 months", "14 days", "Vomiting if given on empty stomach"],
         ["IFA in pregnancy (ANM, ASHA)", "1 tablet (60 mg elemental iron + 500 mcg folic acid) orally daily", "180 days from second trimester and 180 days postpartum", "Constipation, dark stools; double dose if anaemic"],
         ["Albendazole (ASHA, teacher)", "400 mg orally; 200 mg for 1-2 years", "Single dose every 6 months (National Deworming Day)", "Avoid in first trimester"],

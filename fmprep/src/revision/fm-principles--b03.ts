@@ -228,6 +228,214 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "fm-principles-primary-care-team-leadership": {
+    checked: "2026-10",
+    updated: [
+      "Health and Wellness Centres renamed Ayushman Arogya Mandirs (2023); CHO-led teams deliver 12 service packages.",
+      "IPHS 2022: revised staffing norms for AAM-SHC, PHC and CHC teams.",
+      "NP-NCD Operational Guidelines (2023): screening and follow-up roles for ASHA, MPW, CHO and MO.",
+      "AHRQ TeamSTEPPS 3.0 (2023): updated team communication curriculum.",
+      "ICMR Standard Treatment Workflows (2023 update): protocols supporting delegation.",
+      "WHO Operational Framework for PHC (2020) and nursing strategic directions 2021-2025: multidisciplinary teams.",
+    ],
+    master: {
+      heading: "Family physician as leader of the primary care team - what to write",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Team: complementary skills, common purpose, mutual accountability (Katzenbach and Smith 1993) for a defined population"],
+        ["Leadership vs management", "Leadership sets direction and inspires; management plans, organises and controls (Kotter)"],
+        ["Need", "NCD burden (INDIAB 2023: DM 11.4%, HTN 35.5%), doctor shortage, WHO task sharing 2008, Astana 2018"],
+        ["Indian team", "ASHA, MPW-F/M, CHO at AAM-SHC; MO, staff nurse, pharmacist, LT, LHV at AAM-PHC; JAS, VHSNC; patient and family"],
+        ["Team theory", "Multi-, inter-, transdisciplinary; Tuckman 5 stages; Belbin roles; Bodenheimer 10 blocks; psychological safety"],
+        ["Leadership styles", "Lewin 3; Goleman 6; situational (tell, sell, participate, delegate); transformational/transactional; distributed"],
+        ["Roles of leader", "Clinical lead, manager, coordinator, teacher/supervisor, communicator, quality lead, advocate"],
+        ["Delegation", "Authority passed, accountability kept; five rights: task, circumstance, person, directions, supervision"],
+        ["Communication", "SBAR, check-back, CUS, two-challenge rule, huddle, monthly meeting, I-PASS, shared EMR"],
+        ["Conflict", "Thomas-Kilmann: competing, collaborating, compromising, accommodating, avoiding; interests not positions"],
+        ["Motivation", "Herzberg hygiene vs motivators; supportive supervision; Pendleton feedback; prevent burnout"],
+        ["Quality", "Audit, PDSA, NQAS, Kayakalp, just culture, significant event analysis; IHCI example"],
+        ["Pitfalls", "Hierarchy, role ambiguity, vacancies, targets over quality, under-delegation"],
+        ["Latest", "AAM 2023; IPHS 2022; NP-NCD 2023; TeamSTEPPS 3.0 2023; ICMR STW 2023"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Tuckman's stages and the leader's task",
+        steps: [
+          { label: "Forming: polite, unclear roles", detail: "Leader directs: goals, roles, rules" },
+          { label: "Storming: conflict over roles and control", detail: "Leader mediates; collaborate on issues", tone: "warn" },
+          { label: "Norming: agreed rules, cohesion", detail: "Leader facilitates and coaches" },
+          { label: "Performing: interdependent, productive", detail: "Leader delegates and monitors", tone: "good" },
+          { label: "Adjourning: task ends or team changes", detail: "Recognise, hand over, learn lessons" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Safe delegation in primary care",
+        caption: "NCSBN-ANA five rights; accountability stays with the delegator.",
+        steps: [
+          { label: "Right task: within protocol, predictable", tone: "decision" },
+          { label: "Right circumstance: stable patient, suitable setting", tone: "decision" },
+          { label: "Right person: trained and competent", detail: "e.g. CHO certified in NCD module" },
+          { label: "Right directions: written protocol with limits", detail: "Refer if BP 180/110 or more or chest pain" },
+          { label: "Right supervision: review, feedback, audit", detail: "Monthly random record review", tone: "good" },
+          { label: "Withdraw or retrain if working beyond competence", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Leadership styles - when to use",
+        columns: ["Style", "Best used when", "Danger"],
+        rows: [
+          ["Directive / coercive", "Emergency, safety breach", "Fear and low initiative"],
+          ["Authoritative / visionary", "Launching a new programme", "Preachy with expert peers"],
+          ["Democratic", "Planning with an experienced team", "Slow decisions"],
+          ["Affiliative", "Rebuilding after conflict", "Poor performance ignored"],
+          ["Coaching", "Developing a new CHO or ASHA", "Time-consuming"],
+          ["Delegating", "Skilled, committed member", "Abandonment if readiness misjudged"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Team**: complementary skills, common purpose and **mutual accountability** (Katzenbach and Smith 1993).",
+            "**Leadership** sets direction and inspires; **management** plans, organises and controls.",
+            "Teams are needed for the **NCD burden**: diabetes 11.4% and hypertension 35.5% (ICMR-INDIAB 2023).",
+            "WHO **task sharing** (2008) and the Astana Declaration (2018) back team-based primary care.",
+            "NMC lists **leader and member of the health care team** as a graduate attribute.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Team types: **multidisciplinary** (parallel), **interdisciplinary** (shared goals), **transdisciplinary** (shared skills).",
+            "Tuckman: **forming, storming, norming, performing, adjourning**.",
+            "Lewin styles: **autocratic, democratic, laissez-faire**.",
+            "Goleman: coercive, authoritative, affiliative, democratic, pacesetting, **coaching**.",
+            "Situational leadership: **tell, sell, participate, delegate** as readiness rises.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "AAM-SHC: **CHO**, MPW-F (ANM), MPW-M and about 5 ASHAs for 5000 people.",
+            "AAM-PHC: **MO**, staff nurses, pharmacist, lab technician, LHV for about 30,000 people.",
+            "**ASHA**: one per 1000; home visits, CBAC, HBNC, escort; paid by incentives.",
+            "Community partners: **Jan Arogya Samiti**, VHSNC, anganwadi worker.",
+            "The **patient and family** are core team members.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Leader roles: **clinical lead**, manager, coordinator, teacher, communicator, quality lead, advocate.",
+            "Delegation passes **authority, not accountability**.",
+            "Five rights: **task, circumstance, person, directions, supervision**.",
+            "Delegate NCD screening and **protocol refills**; keep new complex diagnoses and emergencies.",
+            "Use **written protocols** (ICMR STW) with clear escalation rules.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**SBAR**: Situation, Background, Assessment, Recommendation for escalation calls.",
+            "**Check-back** (closed loop) for every drug order and emergency instruction.",
+            "**CUS** and the two-challenge rule let juniors speak up safely.",
+            "**Daily huddle** of 5-10 minutes; monthly meeting with minutes and owners.",
+            "Conflict: **collaborate** on important issues; compete only for safety (Thomas-Kilmann).",
+            "Motivate with **recognition and responsibility** (Herzberg); pay timely incentives first.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Resuscitation**: directive style, assigned roles, closed loop, debrief afterwards.",
+            "**Palliative care**: Kerala neighbourhood network of volunteers, nurses and doctors.",
+            "**IHCI**: protocol treatment and non-physician refills improved BP control.",
+            "**Teleconsultation**: CHO consults hub MO through eSanjeevani.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Rigid hierarchy** silences nurses and ASHAs who see problems first.",
+            "**Role ambiguity** among CHO, ANM and MPW causes gaps and duplication.",
+            "**Under-delegation** overloads the doctor and deskills the team.",
+            "**Burnout**: exhaustion, depersonalisation, low accomplishment - act early.",
+            "Safety concern, needle-stick, violence or harassment need **same-day action**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Write **escalation criteria**: ASHA to ANM, CHO to MO, MO to CHC.",
+            "Review **monthly indicators**: screening, BP and sugar control, ANC, immunisation, TB outcomes.",
+            "Run **audit, PDSA** and significant event analysis as a team.",
+            "Prepare for **NQAS and Kayakalp**; foster a just culture.",
+            "Get **360-degree feedback** for the leader too.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "HWCs renamed **Ayushman Arogya Mandirs** (2023), 12 service packages.",
+            "**IPHS 2022** revised team staffing norms.",
+            "**NP-NCD 2023** defines roles of ASHA, MPW, CHO and MO.",
+            "**TeamSTEPPS 3.0** (2023) updated communication tools.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Medicines given by team members under protocol",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["ORS (ASHA, ANM)", "75 mL/kg orally over 4 hours for some dehydration", "Until diarrhoea stops", "Refer if unable to drink"],
+            ["Zinc (ASHA, ANM)", "20 mg daily; 10 mg under 6 months, oral", "14 days", "Vomiting on empty stomach"],
+            ["IFA in pregnancy", "60 mg iron + 500 mcg folic acid daily, oral", "180 days antenatal, 180 days postpartum", "Constipation, dark stools"],
+            ["Albendazole", "400 mg oral; 200 mg at 1-2 years", "Single dose every 6 months", "Avoid in first trimester"],
+            ["Amlodipine refill (CHO)", "5 mg oral once daily as prescribed", "Monthly refill", "Ankle oedema; refer if uncontrolled"],
+            ["Metformin refill (CHO)", "500 mg oral once or twice daily as prescribed", "Monthly refill", "GI upset; stop if eGFR under 30"],
+          ],
+        },
+        {
+          heading: "Five rights of delegation",
+          columns: ["Right", "Question", "Example"],
+          rows: [
+            ["Task", "Within protocol and suitable?", "BP and glucose screening by MPW"],
+            ["Circumstance", "Patient stable, setting safe?", "Controlled hypertensive for refill"],
+            ["Person", "Trained and competent?", "CHO certified in NCD module"],
+            ["Directions", "Clear limits and escalation?", "Refer if BP 180/110 or more"],
+            ["Supervision", "Monitor and audit?", "Monthly record review"],
+          ],
+        },
+        {
+          heading: "Thomas-Kilmann conflict modes",
+          columns: ["Mode", "Assertive / cooperative", "Use when"],
+          rows: [
+            ["Competing", "High / low", "Emergency or safety"],
+            ["Collaborating", "High / high", "Important issue, time available"],
+            ["Compromising", "Moderate / moderate", "Temporary fix, equal power"],
+            ["Accommodating", "Low / high", "Preserve goodwill on minor issue"],
+            ["Avoiding", "Low / low", "Trivial issue or cooling off"],
+          ],
+        },
+      ],
+      remember: [
+        "Team = **skills, purpose, accountability**.",
+        "Tuckman: **Form, Storm, Norm, Perform, Adjourn**.",
+        "Delegation passes **authority, not accountability**.",
+        "Five rights: **Task, Circumstance, Person, Directions, Supervision**.",
+        "**SBAR** to escalate; **check-back** to confirm.",
+        "Situational leadership: **Tell, Sell, Participate, Delegate**.",
+        "Herzberg: **hygiene prevents dissatisfaction; motivators satisfy**.",
+      ],
+    },
+  },
 };
 
 export default revision;

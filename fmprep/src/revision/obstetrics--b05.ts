@@ -206,6 +206,214 @@ const revision: RevisionSet = {
       ],
     },
   },
+
+  "obstetrics-perinatal-mental-health": {
+    checked: "2026-10",
+    updated: [
+      "ACOG Clinical Practice Guidelines No. 4 and 5 (2023): screen antenatally and postpartum; bipolar screen before SSRI",
+      "FDA approval of zuranolone (2023): first oral drug for postpartum depression",
+      "USPSTF 2023: anxiety screening includes pregnant and postpartum women",
+      "WHO 2022 guide on integrating perinatal mental health into maternal and child health services",
+      "DSM-5-TR (2022) and ICD-11 (2022) peripartum specifiers",
+      "Tele-MANAS (2022) and National Suicide Prevention Strategy (2022) as Indian referral routes",
+      "MHRA 2024 valproate restrictions",
+    ],
+    master: {
+      heading: "Master revision table - perinatal mental health",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Psychiatric illness from **conception to 12 months after birth**; DSM-5-TR peripartum onset within 4 weeks; ICD-11 6E20/6E21 within 6 weeks"],
+        ["Burden", "Blues **50-80%**; PPD **10-20%** (India about **22%**, Bull WHO 2017); psychosis **1-2 per 1000**; suicide a leading late maternal death"],
+        ["Risk factors", "**Antenatal depression** (strongest), past depression, poor support, IPV, female infant when son desired, NICU baby; psychosis - **bipolar (20-25%)**, previous puerperal psychosis (50%)"],
+        ["Pathophysiology", "Fall of oestrogen, progesterone and **allopregnanolone** (GABA-A); HPA blunting; sleep loss; postpartum thyroiditis"],
+        ["Classification", "Blues (day 3-5, under 2 weeks) - depression (5 of 9 symptoms, 2 weeks) - psychosis (abrupt, within 2 weeks); anxiety, OCD, PTSD, tokophobia"],
+        ["Clinical features", "Low mood, anhedonia, guilt, poor bonding, somatic complaints; psychosis - mania, delusions about baby, confusion"],
+        ["Screening", "**Whooley questions**; **EPDS 10 possible, 13 probable, item 10 urgent**; PHQ-9, GAD-7; MDQ for bipolar"],
+        ["Investigations", "Hb, **TSH**, glucose, sodium, calcium; psychosis - sepsis screen, drug screen, MRI/MRV if neuro signs"],
+        ["Treatment - depression", "CBT, IPT, Thinking Healthy; **sertraline 25-50 mg up to 200 mg** for moderate-severe; continue 6-12 months"],
+        ["Treatment - psychosis", "**Admit (mother-baby unit)**; olanzapine or quetiapine, lithium, lorazepam; **ECT** for catatonia or high risk"],
+        ["Special groups", "**No valproate**; lithium levels 4-weekly then weekly from 36 weeks, **stop at labour**; prophylaxis right after birth in bipolar"],
+        ["Complications", "Suicide, infanticide, poor bonding, infant stunting; recurrence PPD 30%, psychosis 50%"],
+        ["Programme link", "DMHP, **Tele-MANAS 14416**, NSPS 2022, **MHCA 2017** - child under 3 not separated"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Screening and stepped care for perinatal depression",
+        steps: [
+          { label: "Screen at booking, late pregnancy and postnatal visits", detail: "Whooley questions or EPDS" },
+          { label: "EPDS 10 or more, or Whooley positive?", tone: "decision", detail: "Full assessment: PHQ-9, history, MSE" },
+          { label: "Risk check: item 10, harm to baby, psychosis", tone: "warn", detail: "Any present - same-day psychiatry" },
+          { label: "Exclude organic causes", detail: "Hb, TSH, glucose, electrolytes" },
+          { label: "Mild-moderate: psychological therapy", detail: "CBT, IPT, behavioural activation, Thinking Healthy" },
+          { label: "Moderate-severe: add sertraline", detail: "25-50 mg, titrate to 50-200 mg; screen for bipolar first" },
+          { label: "Review 1-2 weeks, then 2-4 weekly", tone: "good", detail: "Repeat EPDS/PHQ-9; continue 6-12 months after remission" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Blues, depression and psychosis",
+        columns: ["Feature", "Blues", "Depression", "Psychosis"],
+        rows: [
+          ["Incidence", "50-80%", "10-20%", "1-2 per 1000"],
+          ["Onset", "Day 3-5", "Up to 12 months", "Abrupt, within 2 weeks"],
+          ["Insight", "Kept", "Kept", "Lost"],
+          ["Key risk", "None", "Antenatal depression", "Bipolar disorder"],
+          ["Treatment", "Reassure", "Therapy plus sertraline", "Admit, antipsychotic, lithium, ECT"],
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Escalation of care by severity",
+        steps: [
+          { label: "Blues: reassurance and family support", detail: "Review at 2 weeks" },
+          { label: "Mild depression: guided self-help, CBT", detail: "ASHA or peer-delivered Thinking Healthy" },
+          { label: "Moderate-severe: therapy plus SSRI", detail: "Sertraline first in breastfeeding" },
+          { label: "Non-response or bipolar: psychiatrist", detail: "Mood stabiliser or antipsychotic" },
+          { label: "Psychosis or suicidal: admit", tone: "warn", detail: "Mother-baby unit, antipsychotic, lithium, ECT" },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Perinatal period** runs from conception to 12 months after birth.",
+            "**Postpartum blues** affects 50-80% of mothers.",
+            "**Postpartum depression** affects about 22% of Indian mothers.",
+            "**Postpartum psychosis** affects 1-2 per 1000 deliveries.",
+            "Suicide is a leading cause of **late maternal death**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Antenatal depression** is the strongest predictor of postpartum depression.",
+            "Past depression, poor support, **intimate partner violence** and unplanned pregnancy add risk.",
+            "In India, a **girl baby when a son was wanted** raises risk.",
+            "**Bipolar disorder** gives a 20-25% risk of postpartum psychosis.",
+            "Hormone fall, **allopregnanolone** withdrawal and sleep loss are the biology.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Blues: tearful and labile from **day 3-5**, settles by 2 weeks.",
+            "Depression: low mood, **anhedonia**, guilt, insomnia, poor bonding for 2 weeks or more.",
+            "Indian women often present with **somatic complaints** like fatigue and aches.",
+            "Psychosis: abrupt **mania, delusions about the baby**, confusion, lost insight.",
+            "Perinatal OCD: unwanted harm thoughts the mother **resists**; insight is kept.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Screen everyone with **Whooley questions** or EPDS.",
+            "**EPDS 10** possible, **13** probable depression.",
+            "Any positive answer on **item 10** needs same-day risk assessment.",
+            "Check **Hb and TSH**; postpartum thyroiditis mimics depression.",
+            "In psychosis, exclude **sepsis, eclampsia, CVT and PRES** first.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Blues need only **reassurance** and review at 2 weeks.",
+            "Mild-moderate depression: **CBT, IPT** or behavioural activation.",
+            "Moderate-severe: **sertraline 25-50 mg**, up to 200 mg daily.",
+            "Screen for **bipolar disorder** before any antidepressant.",
+            "Continue treatment **6-12 months** after remission.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Admit psychosis, **suicidal plans** or thoughts of harming the baby.",
+            "Prefer a **mother-baby unit** to keep bonding and breastfeeding.",
+            "Use **olanzapine or quetiapine**, with lithium for mania.",
+            "**ECT** is safe and fastest for catatonia or high suicide risk.",
+            "MHCA 2017: a child under 3 should not be **separated** from the mother.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Never valproate** in women who could become pregnant.",
+            "Lithium: levels every 4 weeks, weekly from 36 weeks, **stop at labour onset**.",
+            "Bipolar women: start **prophylaxis right after delivery**.",
+            "SSRIs late in pregnancy: small **PPHN** risk and neonatal adaptation symptoms.",
+            "Sertraline, olanzapine and quetiapine are **compatible with breastfeeding**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Untreated illness risks **suicide and infanticide**.",
+            "Infants face poor bonding, early weaning and **stunting**.",
+            "Recurrence: depression about **30%**, psychosis about **50%**.",
+            "Red flag: sudden confusion or delusions in the **first 2 weeks**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ACOG 2023**: screen antenatally and postpartum, bipolar screen before SSRIs.",
+            "**Zuranolone** (FDA 2023): oral 14-day neurosteroid course, not in India.",
+            "**USPSTF 2023** adds anxiety screening in pregnancy and postpartum.",
+            "**Tele-MANAS 14416** (2022) is India's mental health helpline.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in perinatal mental illness",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Sertraline", "25-50 mg orally OD, up to 200 mg", "6-12 months after remission", "Nausea, insomnia; preferred in breastfeeding"],
+            ["Escitalopram", "5-10 mg orally OD, max 20 mg", "6-12 months after remission", "QT prolongation at high dose"],
+            ["Zuranolone", "50 mg orally each evening", "14 days", "Sedation; not in India"],
+            ["Olanzapine", "5-10 mg at night, max 20 mg", "Months after remission", "Weight gain, GDM, sedation"],
+            ["Quetiapine", "Titrate to 300-600 mg/day", "Months after remission", "Sedation, postural hypotension"],
+            ["Lithium", "Level 0.6-0.8 mmol/L", "Long term; stop at labour onset", "Toxicity, hypothyroidism; infant monitoring"],
+            ["Lorazepam", "0.5-2 mg orally or IM", "Days only", "Sedation, floppy infant"],
+          ],
+        },
+        {
+          heading: "Postpartum disorders compared",
+          columns: ["Feature", "Blues", "Depression", "Psychosis"],
+          rows: [
+            ["Incidence", "50-80%", "10-20%", "1-2 per 1000"],
+            ["Onset", "Day 3-5", "Pregnancy to 12 months", "Within 2 weeks"],
+            ["Duration", "Under 2 weeks", "Months", "Weeks to months"],
+            ["Insight", "Kept", "Kept", "Lost"],
+            ["Treatment", "Reassure", "Therapy plus SSRI", "Admit, antipsychotic, lithium"],
+          ],
+        },
+        {
+          heading: "Screening tools",
+          columns: ["Tool", "Cut-off", "Use"],
+          rows: [
+            ["Whooley questions", "Yes to either", "First-contact screen"],
+            ["EPDS", "10 possible, 13 probable; item 10 urgent", "Antenatal and postnatal"],
+            ["PHQ-9", "10 or more", "Severity and follow-up"],
+            ["GAD-7", "10 or more", "Anxiety"],
+            ["MDQ", "7 or more with impairment", "Bipolar before SSRI"],
+          ],
+        },
+      ],
+      remember: [
+        "Blues **day 3-5, gone by 2 weeks**; longer means depression.",
+        "Psychosis is **bipolar until proved otherwise**.",
+        "**EPDS 10 / 13 / item 10.**",
+        "**Sertraline** in breastfeeding.",
+        "**Stop lithium at labour**, restart after birth with a 24-hour level.",
+        "**No valproate** in women of child-bearing potential.",
+        "Check **TSH** in every postpartum depression.",
+      ],
+    },
+  },
 };
 
 export default revision;
