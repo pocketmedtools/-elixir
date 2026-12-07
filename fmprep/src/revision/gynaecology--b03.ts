@@ -205,6 +205,204 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "gynaecology-bartholin-cyst": {
+    checked: "2026-10",
+    updated: [
+      "WoMan RCT (BJOG 2017) and BJOG 2020 systematic review: Word catheter and marsupialisation recur equally",
+      "Age-40 biopsy rule refined: biopsy atypical, solid or recurrent lesions over 40 and all new postmenopausal masses",
+      "WHO 2024 STI recommendations: doxycycline preferred for chlamydia; ceftriaxone 1 g (CDC 2021: 500 mg) for gonorrhoea",
+    ],
+    master: {
+      heading: "Bartholin cyst and abscess: what to write",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Anatomy", "Greater vestibular glands at 4 and 8 o'clock; duct opens between hymen and labium minus"],
+        ["Homologue", "Cowper (bulbourethral) gland"],
+        ["Cyst", "Duct obstruction, painless fluctuant swelling, leave alone if asymptomatic"],
+        ["Abscess", "Polymicrobial: E. coli commonest, S. aureus, anaerobes; gonococcus in a minority"],
+        ["Clinical", "Acute painful swelling, cannot sit, tender fluctuant mass distorting introitus"],
+        ["Differentials", "Gartner, Skene, sebaceous cyst, hidradenitis, canal of Nuck, carcinoma"],
+        ["Tests", "Pus culture, STI NAAT, glucose; biopsy if over 40 with solid or atypical mass"],
+        ["First line", "Word catheter 4-6 weeks (Foley substitute) under local"],
+        ["Marsupialisation", "Vestibular incision 1.5-3 cm, evert and suture wall to skin; recurrence 5-15%"],
+        ["Antibiotics", "Only for cellulitis, systemic, pregnancy, diabetes, MRSA risk, STI"],
+        ["Excision", "Multiple recurrences or cancer; bleeds from vestibular bulb"],
+        ["Avoid", "Simple stab incision as definitive treatment"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Approach to a Bartholin swelling",
+        steps: [
+          { label: "Swelling at 4 or 8 o'clock of introitus", detail: "Confirm site; exclude Gartner, Skene, hernia" },
+          { label: "Age 40 or over, solid or postmenopausal?", detail: "Biopsy or excision to exclude carcinoma", tone: "warn" },
+          { label: "Asymptomatic cyst", detail: "Reassure, no treatment", tone: "good" },
+          { label: "Symptomatic cyst or abscess", detail: "Word catheter or marsupialisation", tone: "decision" },
+          { label: "Cellulitis, sepsis or crepitus", detail: "Admit, IV antibiotics, debride if necrotising", tone: "warn" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment ladder",
+        steps: [
+          { label: "Sitz baths and analgesia", detail: "Bartholinitis without collection: add antibiotics" },
+          { label: "Word or Foley catheter", detail: "5 mm stab, balloon 2-3 mL, keep 4-6 weeks", tone: "good" },
+          { label: "Marsupialisation", detail: "Day-case; evert wall, interrupted absorbable sutures" },
+          { label: "Repeat marsupialisation", detail: "For recurrence after catheter" },
+          { label: "Gland excision", detail: "Multiple recurrences or suspected cancer; no acute infection", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Word catheter versus marsupialisation",
+        columns: ["Feature", "Word catheter", "Marsupialisation"],
+        rows: [
+          ["Setting", "OPD, local", "Day-case, local or GA"],
+          ["Time", "Minutes", "About 20-30 minutes"],
+          ["Recurrence (WoMan trial)", "About 12%", "About 10%"],
+          ["Main drawback", "Falls out early", "Theatre time, more pain"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Bartholin glands sit at **4 and 8 o'clock** in the posterior labia majora.",
+            "The duct opens **between the hymen and labium minus**.",
+            "Male homologue is the **Cowper gland**.",
+            "Cyst is duct obstruction; **abscess** is its infection.",
+            "About **2%** of women are affected in their lifetime.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Abscess is **polymicrobial**; E. coli is the commonest isolate.",
+            "Gonococcus and chlamydia cause only a **minority**, but always test.",
+            "Risks: previous episode, **diabetes**, immunosuppression, STI.",
+            "Glands involute after menopause, so new masses then are suspicious.",
+          ],
+        },
+        {
+          title: "Clinical features and examination",
+          points: [
+            "Cyst: **painless** fluctuant swelling, dyspareunia if large.",
+            "Abscess: rapid **severe pain**, cannot sit or walk.",
+            "Hot, tender swelling in posterior labium majus distorting the introitus.",
+            "Check for **cellulitis**, crepitus and inguinal nodes.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Gartner cyst**: anterolateral vaginal wall, above the hymen.",
+            "Skene cyst or urethral diverticulum: beside the urethra.",
+            "Sebaceous cyst: hair-bearing labium with a punctum.",
+            "**Carcinoma**: hard, fixed mass in women over 40.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Diagnosis is **clinical**.",
+            "Send pus for culture; take **NAAT** for gonorrhoea and chlamydia.",
+            "Check **glucose** in recurrent abscess.",
+            "**Biopsy** solid, atypical or postmenopausal lesions.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Asymptomatic cyst: **no treatment**.",
+            "**Word catheter**: 5 mm stab, balloon 2-3 mL saline, leave 4-6 weeks.",
+            "A **Foley catheter** works when a Word catheter is unavailable.",
+            "Antibiotics only for cellulitis, systemic signs, pregnancy, diabetes or STI.",
+            "Sitz baths and NSAIDs for pain.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Marsupialisation**: vestibular incision, evert and suture cyst wall to skin.",
+            "Recurrence is about **5-15%** after either method.",
+            "**Excision** only for multiple recurrences or cancer; it bleeds.",
+            "Avoid **simple stab drainage**: it closes and recurs.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: drain with catheter or marsupialise; avoid excision.",
+            "Prepubertal girls rarely get Bartholin cysts; think of other lesions and abuse.",
+            "Postmenopausal: **biopsy** any new swelling.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Recurrence** is the commonest complication.",
+            "Necrotising infection: crepitus, skin necrosis, severe pain; **admit and debride**.",
+            "Missed **carcinoma** in older women drained repeatedly.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**WoMan trial**: catheter and marsupialisation recur equally, about 1 in 10.",
+            "Biopsy over 40 now targets **atypical** or recurrent lesions.",
+            "**WHO 2024**: doxycycline preferred for chlamydia.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for Bartholin abscess",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Amoxicillin-clavulanate", "625 mg oral three times daily", "7 days", "Diarrhoea; penicillin allergy"],
+            ["Cefalexin plus metronidazole", "500 mg QID plus 400 mg TDS oral", "7 days", "GI upset; no alcohol"],
+            ["Co-trimoxazole", "960 mg oral twice daily (MRSA)", "7 days", "Rash; avoid late pregnancy"],
+            ["Clindamycin", "300 mg oral four times daily", "7 days", "C. difficile colitis"],
+            ["Ceftriaxone", "500 mg IM (CDC) or 1 g IM (WHO)", "Single dose", "Allergy"],
+            ["Doxycycline", "100 mg oral twice daily", "7 days", "Avoid in pregnancy"],
+          ],
+        },
+        {
+          heading: "Differential diagnosis of vulval cystic swelling",
+          columns: ["Lesion", "Site", "Clue"],
+          rows: [
+            ["Bartholin cyst", "4 or 8 o'clock, introitus", "Distorts introitus"],
+            ["Gartner cyst", "Anterolateral vagina", "Above hymen"],
+            ["Skene cyst", "Beside urethra", "Urinary symptoms"],
+            ["Sebaceous cyst", "Labium majus skin", "Punctum"],
+            ["Canal of Nuck", "Upper labium to mons", "Cough impulse"],
+            ["Carcinoma", "Gland site", "Hard, fixed, over 40"],
+          ],
+        },
+        {
+          heading: "Procedures compared",
+          columns: ["Procedure", "Setting", "Recurrence"],
+          rows: [
+            ["Word catheter", "OPD, local", "About 12%"],
+            ["Marsupialisation", "Day-case", "About 5-15%"],
+            ["Simple incision", "Emergency", "Highest"],
+            ["Excision", "Theatre, GA", "Lowest, but most morbidity"],
+          ],
+        },
+      ],
+      remember: [
+        "**4 and 8 o'clock**; Cowper is the male twin.",
+        "Make a **new mouth**, not a stab.",
+        "E. coli first, gonococcus second thought.",
+        "Word catheter stays **4-6 weeks**.",
+        "Over 40 and solid: **biopsy**.",
+        "Excision bleeds from the **vestibular bulb**.",
+      ],
+    },
+  },
 };
 
 export default revision;

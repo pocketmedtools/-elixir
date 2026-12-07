@@ -530,4 +530,518 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "fm-principles-primary-care-team-leadership",
+  title: "The Family Physician as Leader of the Primary Care Team",
+  frequency: "less-common",
+  oneLiner:
+    "The **primary care team** is a group of health workers with **complementary skills, a shared purpose and mutual accountability** for the care of a defined population; the **family physician** leads it clinically by **setting direction, delegating safely, coordinating communication, resolving conflict, supervising and teaching** - in India the team around the **Ayushman Arogya Mandir and PHC** (medical officer, CHO, staff nurse, ANM/MPW, ASHA, pharmacist, lab technician).",
+  keywords: [
+    "primary health care team",
+    "PHCT",
+    "team leadership",
+    "clinical leadership",
+    "delegation",
+    "task sharing",
+    "task shifting",
+    "Ayushman Arogya Mandir",
+    "community health officer",
+    "CHO",
+    "ASHA",
+    "ANM",
+    "MPW",
+    "Tuckman",
+    "Belbin",
+    "situational leadership",
+    "SBAR",
+    "TeamSTEPPS",
+    "Thomas-Kilmann",
+    "huddle",
+  ],
+  sections: [
+    {
+      heading: "Definition and why teams matter",
+      points: [
+        "A **team** is 'a small number of people with **complementary skills** who are committed to a **common purpose, performance goals and approach** for which they hold themselves **mutually accountable**' (Katzenbach and Smith 1993). [Katzenbach and Smith 1993]",
+        "The **primary health care team (PHCT)** is the group of professionals and community workers who share responsibility for the health of a **registered or defined population** - in contrast to a doctor working alone with patients who choose to attend. [Rakel 9e]",
+        "**Leadership** is influencing people towards a shared goal (direction, alignment, commitment); **management** is planning, organising and controlling resources - the family physician needs both. [Kotter 1990]",
+        "Teams are needed because the **chronic disease burden** cannot be met by doctors alone: **ICMR-INDIAB (2023)** found diabetes in about **11.4%** and hypertension in about **35.5%** of Indian adults, mostly managed long term in primary care. [ICMR-INDIAB 2023]",
+        "WHO's **'Task shifting: global recommendations and guidelines' (2008)** and the **Astana Declaration (2018)** make team-based, task-shared primary care the route to universal health coverage. [WHO 2008]",
+        "Team-based care improves BP control - the **US Community Preventive Services Task Force** found team-based hypertension care increases the proportion with controlled BP and is cost-effective. [CPSTF 2012]",
+        "India has a large **specialist shortfall at CHCs** (about 80% of sanctioned specialist posts unfilled in Rural Health Statistics) - so the MO at a PHC is often the only doctor for a team serving about 30,000 people in plains. [RHS 2021-22]",
+        "Leadership of the primary care team is one of the core roles of a family physician in the **NMC competency-based curriculum**, where 'leader and member of the health care team' is a graduate attribute. [NMC CBME 2019]",
+      ],
+    },
+    {
+      heading: "Composition of the primary care team in India",
+      points: [
+        "**Ayushman Arogya Mandir - Sub Health Centre (AAM-SHC)**: **Community Health Officer (CHO)** as mid-level health provider, **MPW-Female (ANM)**, **MPW-Male**, and about **5 ASHAs** (one per 1000 population), covering about 5000 people in plains. [IPHS 2022]",
+        "**AAM-PHC**: **medical officer** (MBBS, ideally a family physician), staff nurses, pharmacist, laboratory technician, LHV, health assistants, data entry operator and support staff, covering about 30,000 in plains (20,000 in hilly/tribal areas). [IPHS 2022]",
+        "**ASHA** (about 10 lakh nationwide) is the community link - mobilisation, home visits (HBNC, HBYC), CBAC form for NCD risk, DOTS provider, escort to facilities - and is paid by **task-based incentives** plus a fixed component. [NHM ASHA Guidelines]",
+        "**Anganwadi worker** (ICDS, Ministry of Women and Child Development) handles supplementary nutrition, growth monitoring and preschool education - outside the health hierarchy, so coordination is by convergence meetings. [ICDS]",
+        "**Extended team**: physiotherapist, counsellor (NCD, ICTC, adolescent), dietitian, AYUSH doctor, social worker, palliative care nurse and specialists by teleconsultation (**eSanjeevani hub-and-spoke**). [MoHFW 2023]",
+        "**Private family practice team**: doctor, nurse or medical assistant, receptionist, pharmacist, lab tie-up, and increasingly a care coordinator or health coach. [Rakel 9e]",
+        "**Community structures** form part of the wider team: **Jan Arogya Samiti** at AAMs, Village Health Sanitation and Nutrition Committee (VHSNC), Rogi Kalyan Samiti and self-help groups. [NHM Framework]",
+        "The **patient and family** are the most important team members - self-management and caregiving happen at home. [WHO IPCHS 2016]",
+      ],
+    },
+    {
+      heading: "Team theory - types, development and roles",
+      points: [
+        "**Multidisciplinary** teams work in parallel, each discipline with its own goals; **interdisciplinary** teams share goals and plan jointly; **transdisciplinary** teams cross role boundaries and share skills. [Rakel 9e]",
+        "**Tuckman's stages (1965, 1977)**: **forming** (polite, dependent on leader), **storming** (conflict over roles and control), **norming** (agreed rules and cohesion), **performing** (interdependent, productive), **adjourning** (task ends). [Tuckman 1977]",
+        "Leader's task by stage: **direct in forming, mediate in storming, facilitate in norming, delegate in performing, recognise and close in adjourning**. [Tuckman 1977]",
+        "**Belbin's nine team roles**: plant, resource investigator, coordinator, shaper, monitor-evaluator, teamworker, implementer, completer-finisher and specialist - balanced teams outperform teams of similar personalities. [Belbin 2010]",
+        "**Bodenheimer's 10 building blocks of high-performing primary care (2014)**: engaged leadership, data-driven improvement, empanelment, team-based care, patient-team partnership, population management, continuity, prompt access, comprehensiveness and care coordination, and a template of the future. [Bodenheimer, Ann Fam Med 2014]",
+        "**Characteristics of effective teams**: clear shared goals, clear roles, mutual trust, open communication, defined processes, measurable outcomes and a culture of learning. [IOM 2012]",
+        "**Psychological safety** (Edmondson 1999) - members can speak up about errors without fear - is the strongest predictor of team learning and safety. [Edmondson 1999]",
+      ],
+    },
+    {
+      heading: "Leadership styles and models",
+      points: [
+        "**Lewin (1939)**: **autocratic** (leader decides), **democratic** (participative) and **laissez-faire** (hands off) - democratic is usually best in stable primary care; autocratic suits emergencies. [Lewin 1939]",
+        "**Goleman's six styles (2000)**: **coercive** (do what I say), **authoritative/visionary** (come with me), **affiliative** (people come first), **democratic** (what do you think?), **pacesetting** (do as I do, now), **coaching** (try this) - authoritative has the most positive effect on climate. [Goleman, HBR 2000]",
+        "**Situational leadership (Hersey and Blanchard)** matches style to follower readiness: **telling/directing** (low skill, low confidence), **selling/coaching**, **participating/supporting**, **delegating** (high skill, high commitment). [Hersey and Blanchard]",
+        "**Transformational leadership (Burns, Bass)** inspires through vision, intellectual stimulation, individual consideration and role modelling; **transactional leadership** works through rewards and corrections - good teams need both. [Bass 1985]",
+        "**Servant leadership (Greenleaf)** puts the needs of team members first; **distributed or shared leadership** lets the person with the relevant expertise lead each task (e.g. the ANM leads the immunisation session). [Greenleaf 1977]",
+        "**Clinical leadership** frameworks: the **NHS Healthcare Leadership Model (2013)** has nine dimensions - leading with care, sharing the vision, engaging the team, influencing for results, evaluating information, inspiring shared purpose, connecting our service, developing capability, holding to account. [NHS Leadership Academy 2013]",
+        "**Emotional intelligence** (self-awareness, self-regulation, motivation, empathy, social skill) underpins effective leadership more than technical expertise. [Goleman 1998]",
+      ],
+    },
+    {
+      heading: "Roles of the family physician as team leader",
+      points: [
+        "**Clinical leader**: sets evidence-based protocols (standard treatment workflows), decides on diagnosis and escalation, and takes overall clinical responsibility for the population. [ICMR STW 2023]",
+        "**Manager**: plans services, rosters, drugs and supplies (DVDMS), budgets (untied funds), records and reporting (HMIS, NCD portal). [IPHS 2022]",
+        "**Coordinator**: links the team with secondary care, programmes (NTEP, NP-NCD, RMNCH+A), ICDS and NGOs - Starfield's **coordination** attribute in practice. [Starfield 1998]",
+        "**Teacher and supervisor**: trains CHOs, nurses and ASHAs, gives **supportive supervision** and feedback, and runs case-based learning. [NHM Supportive Supervision]",
+        "**Communicator**: holds team meetings and huddles, represents the team to the community (Jan Arogya Samiti) and to administrators. [Rakel 9e]",
+        "**Quality and safety lead**: runs audits, PDSA cycles and incident reviews, and prepares the facility for **NQAS and Kayakalp** assessment. [NQAS 2023]",
+        "**Advocate and role model**: advocates for patients and team members, models professionalism, punctuality, respect and ethical prescribing. [NMC CBME 2019]",
+      ],
+    },
+    {
+      heading: "Delegation and task sharing",
+      points: [
+        "**Delegation** transfers the **authority to perform a task** to a competent person while the delegator **retains accountability** for the decision to delegate and for overall care. [NCSBN-ANA 2019]",
+        "The **five rights of delegation**: **right task, right circumstance, right person, right directions and communication, right supervision and evaluation**. [NCSBN-ANA 2019]",
+        "**Task shifting** moves tasks to workers with less training; **task sharing** (preferred term now) keeps the task shared across cadres with protocols, training and referral backup. [WHO 2008]",
+        "Tasks suitable for delegation in India: **NCD screening (CBAC, BP, glucose, oral visual examination), NCD drug refills by CHO on MO prescription, immunisation, ANC, DOTS, IFA and deworming, health education**. [NP-NCD Operational Guidelines 2023]",
+        "Tasks **not delegated**: new diagnosis of complex illness, initiation of complex drugs, management of emergencies beyond protocol, certification and medico-legal work, and breaking bad news without support. [IPHS 2022]",
+        "Delegate with **written protocols and standing orders**, competency checks, a clear escalation route ('call me if SBP is 180 or more or the patient has chest pain'), and periodic audit. [ICMR STW 2023]",
+        "Common delegation errors: delegating without training, **under-delegating** (doctor does everything, team deskilled), dumping unwanted tasks, and failing to follow up. [Rakel 9e]",
+      ],
+    },
+    {
+      heading: "Communication within the team",
+      points: [
+        "**SBAR** - **Situation, Background, Assessment, Recommendation** - structures a phone call or referral from nurse or CHO to doctor; adopted from the US Navy and widely used in healthcare. [IHI SBAR]",
+        "**Closed-loop communication**: sender gives an instruction, receiver repeats it back (**check-back**), sender confirms - essential for drug doses and emergencies. [TeamSTEPPS 3.0 2023]",
+        "**TeamSTEPPS** (AHRQ and US DoD) teaches five areas: **team structure, communication, leadership, situation monitoring and mutual support**; version 3.0 was released in 2023. [TeamSTEPPS 3.0 2023]",
+        "Speaking-up tools: **CUS** ('I am Concerned, I am Uncomfortable, this is a Safety issue') and the **two-challenge rule** - voice a concern twice, then escalate. [TeamSTEPPS 3.0 2023]",
+        "**Daily huddle** (5-10 minutes before OPD): who is in, expected load, high-risk patients, stock-outs, and one improvement - the commonest high-yield team ritual in primary care. [Bodenheimer 2014]",
+        "**Handover tools** such as **I-PASS** (Illness severity, Patient summary, Action list, Situation awareness, Synthesis by receiver) reduce errors at shift change in IPD and emergency. [Starmer, NEJM 2014]",
+        "**Monthly team meeting** reviews programme indicators, audit results and problems; minutes, action points and owners are recorded. [IPHS 2022]",
+        "Shared **electronic records** (ABHA-linked, NCD portal, Ni-kshay) and WhatsApp groups with patient privacy safeguards support asynchronous team communication. [ABDM 2023]",
+      ],
+    },
+    {
+      heading: "Conflict management",
+      points: [
+        "Sources of conflict: **unclear roles**, workload inequity, hierarchy and status, scarce resources, personality clash, poor communication and conflicting programme targets. [Rakel 9e]",
+        "**Thomas-Kilmann modes** by assertiveness and cooperativeness: **competing** (high-low), **accommodating** (low-high), **avoiding** (low-low), **compromising** (middle), **collaborating** (high-high, win-win). [Thomas and Kilmann 1974]",
+        "Collaborating is best for important issues with time; **competing** suits emergencies and safety; **accommodating** preserves relationships on minor issues; **avoiding** only when the issue is trivial or emotions need to cool. [Thomas and Kilmann 1974]",
+        "Steps: acknowledge the conflict early, meet privately, let each side state facts and feelings, focus on **interests not positions**, generate options, agree and document an action, then review. [Fisher and Ury 1981]",
+        "Use **non-blaming language** ('I noticed the BP register has not been updated; what is getting in the way?') rather than accusation. [Pendleton 1984]",
+        "Escalate to the block or district programme officer only after local resolution fails, and handle **harassment or abuse** through the formal Internal Committee (POSH Act 2013). [POSH Act 2013]",
+      ],
+    },
+    {
+      heading: "Motivation, supervision and team well-being",
+      points: [
+        "**Herzberg's two-factor theory**: **hygiene factors** (pay, conditions, policies) prevent dissatisfaction; **motivators** (recognition, responsibility, achievement, growth) create satisfaction. [Herzberg 1959]",
+        "**Maslow's hierarchy** reminds the leader that safety, timely salary and respect come before self-actualisation - ASHAs with delayed incentives cannot be motivated by speeches. [Maslow 1943]",
+        "**Supportive supervision** replaces fault-finding inspection with joint problem solving, on-site teaching, checklists and feedback. [NHM Supportive Supervision]",
+        "**Feedback** using **Pendleton's rules** (learner first says what went well, then what could improve) or the **feedback sandwich** keeps learning safe. [Pendleton 1984]",
+        "Recognise performance publicly - best ASHA or best AAM awards - and link CHOs' **performance-linked incentives** to team indicators, not individual counts alone. [NHM 2023]",
+        "**Burnout** (Maslach: emotional exhaustion, depersonalisation, reduced accomplishment) is common in primary care; leaders reduce it by fair workload, control over work, and peer support. [Maslach 1981]",
+        "Ensure **occupational safety**: hepatitis B vaccination, PEP for needle-stick, protection from violence, and safe transport for night duties. [MoHFW 2023]",
+      ],
+    },
+    {
+      heading: "Quality improvement and patient safety through the team",
+      points: [
+        "The team runs the **audit cycle** (set standard, measure, change, re-audit) and **PDSA cycles** - see the Medical records, practice management and clinical audit topic. [IHI Model for Improvement]",
+        "**NQAS** (National Quality Assurance Standards) cover eight areas of concern - service provision, patient rights, inputs, support services, clinical services, infection control, quality management and outcomes - and now apply to AAMs. [NQAS 2023]",
+        "**Kayakalp** awards facilities for cleanliness, hygiene and infection control; **LaQshya** targets labour room quality; both are team, not individual, achievements. [MoHFW Kayakalp]",
+        "A **just culture** separates human error (console), at-risk behaviour (coach) and reckless behaviour (sanction), encouraging incident reporting. [Marx 2001]",
+        "**Significant event analysis** reviews what happened, why, what was learnt and what will change - a structured team learning meeting. [RCGP SEA]",
+        "Use **registers and dashboards** (hypertension control rate, TB treatment success, full immunisation) to track team performance against targets. [IHCI 2023]",
+      ],
+    },
+    {
+      heading: "Special settings",
+      points: [
+        "**Emergency and resuscitation**: the leader stands back, assigns roles (airway, compressions, drugs, recorder), uses closed-loop orders and calls for a debrief afterwards - a directive style is appropriate here. [AHA ACLS 2020]",
+        "**Disaster and outbreak response**: the MO leads the rapid response team at block level under IDSP, with clear incident command roles. [IDSP]",
+        "**Home-based palliative care**: the **Kerala Neighbourhood Network in Palliative Care** shows a doctor-nurse-volunteer team led by community volunteers and nurses with doctor backup. [Kerala Palliative Care Policy 2019]",
+        "**Urban primary care**: U-PHCs and **Ayushman Arogya Mandir urban** units link with urban ASHAs and Mahila Arogya Samitis; teams must handle migrants and slums. [NUHM]",
+        "**Group private practice**: shared protocols, shared records and agreed cover avoid fragmented care between partners. [Rakel 9e]",
+        "**India Hypertension Control Initiative (IHCI)** is a working example: protocol-based treatment, drug refills by non-physicians, patient-level tracking - leading to large improvements in BP control. [IHCI 2023]",
+        "**Teleconsultation teams**: the CHO at an AAM-SHC consults the hub MO or specialist through eSanjeevani, with the family physician as clinical backup. [eSanjeevani 2023]",
+      ],
+    },
+    {
+      heading: "Barriers and pitfalls",
+      points: [
+        "**Rigid hierarchy** and doctor-centred culture silence nurses and ASHAs, who often notice problems first. [IOM 2012]",
+        "**Role ambiguity** - overlapping duties of CHO, ANM and MPW without clear job charts - causes gaps and duplication. [IPHS 2022]",
+        "**Staff vacancies, transfers and contractual insecurity** break team continuity and institutional memory. [RHS 2021-22]",
+        "**Target-driven programmes** can push teams towards numbers rather than quality of care. [NHM 2023]",
+        "**Doctor overload**: an MO seeing over 100 patients a day has no time to lead unless tasks are delegated and huddles are protected. [Rakel 9e]",
+        "**Poor records and data silos** across vertical programme portals make it hard to see the whole patient. [ABDM 2023]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and monitoring of team performance",
+      points: [
+        "Agree **escalation criteria** in writing: when the ASHA calls the ANM, when the CHO calls the MO, when the MO refers to the CHC or district hospital. [IPHS 2022]",
+        "Review key indicators **monthly**: NCD screening coverage, hypertension and diabetes control rates, ANC registration in first trimester, full immunisation, TB notifications and treatment outcomes. [NHM 2023]",
+        "Hold **annual appraisal** of team members with a personal development plan and training needs analysis. [NHS Leadership Academy 2013]",
+        "Use **360-degree (multisource) feedback** for the leader too - including nurses, ASHAs and patients. [Lockyer 2003]",
+        "Conduct **patient satisfaction surveys** (Mera Aspataal feedback platform) and act on results with the team. [MoHFW Mera Aspataal]",
+        "Track **referral loop closure** - that referred patients reach the higher centre and return with a plan the team can follow. [IPHS 2022]",
+      ],
+    },
+    {
+      heading: "Latest updates (2023-2026)",
+      points: [
+        "**Health and Wellness Centres renamed Ayushman Arogya Mandirs (2023)**, with over 1.7 lakh functional, delivering **12 service packages** through CHO-led teams. [MoHFW 2024]",
+        "**IPHS 2022** revised staffing norms for AAM-SHC, PHC and CHC, including the CHO and team composition at each level. [IPHS 2022]",
+        "**NPCDCS renamed NP-NCD (2023)** with operational guidelines that define screening, treatment and follow-up roles for ASHA, MPW, CHO and MO. [NP-NCD Operational Guidelines 2023]",
+        "**TeamSTEPPS 3.0 (AHRQ, 2023)** updated the curriculum with streamlined tools and attention to diagnostic safety and patient engagement. [TeamSTEPPS 3.0 2023]",
+        "**WHO Operational Framework for Primary Health Care (2020)** and the **WHO Global Strategic Directions for Nursing and Midwifery 2021-2025** call for multidisciplinary teams and expanded nursing roles. [WHO 2020]",
+        "**ICMR Standard Treatment Workflows (2023 update)** give protocol-level guidance that supports delegation to non-physician team members. [ICMR STW 2023]",
+        "**ABDM** (ABHA IDs, Health Facility and Healthcare Professional registries) enables shared longitudinal records across the team. [ABDM 2023]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Classic question: 'Discuss the role of the family physician as leader of the primary care team' - define team and leadership, list members, leadership styles, delegation, communication, conflict, quality. [DNB FM PYQ]",
+        "Viva: 'Stages of team development?' - **Tuckman: forming, storming, norming, performing, adjourning**. [Tuckman 1977]",
+        "Viva: 'What is SBAR?' - **Situation, Background, Assessment, Recommendation**. [IHI SBAR]",
+        "Viva: 'Five rights of delegation?' - **right task, circumstance, person, directions, supervision**. [NCSBN-ANA 2019]",
+        "Common mistake: describing only the doctor's clinical role - examiners want **management, coordination, teaching and community** dimensions. [Rakel 9e]",
+        "Common mistake: saying the doctor transfers accountability when delegating - the delegator **retains accountability**. [NCSBN-ANA 2019]",
+        "Always give an **Indian team** (AAM CHO, ANM, MPW, ASHA, MO) and a programme example (IHCI, NTEP) to score context marks. [IPHS 2022]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Primary care team in India and the leader's task",
+      columns: ["Member", "Level", "Main roles", "Family physician's leadership task"],
+      rows: [
+        ["ASHA", "Village (1 per 1000)", "Home visits, CBAC, HBNC/HBYC, escort, DOTS", "Train, supervise, ensure timely incentives"],
+        ["MPW-F (ANM) and MPW-M", "AAM-SHC", "ANC, immunisation, NCD screening, vector control", "Protocols, monthly review, escalation rules"],
+        ["Community Health Officer", "AAM-SHC", "Mid-level provider: NCD follow-up, refills, teleconsultation", "Clinical backup, standing orders, case review"],
+        ["Staff nurse", "AAM-PHC", "Triage, procedures, IPD care, deliveries", "Delegation, SBAR, shared care plans"],
+        ["Pharmacist and lab technician", "AAM-PHC", "Drug stock (DVDMS), dispensing, tests", "Supply planning, quality control, rational use"],
+        ["Medical officer / family physician", "AAM-PHC", "Diagnosis, treatment, referral, administration", "Overall clinical accountability and team leadership"],
+        ["Jan Arogya Samiti / VHSNC", "Community", "Local planning, untied funds, social audit", "Engage community, report performance"],
+      ],
+    },
+    {
+      heading: "Leadership styles",
+      columns: ["Style", "Description", "When useful", "Risk if overused"],
+      rows: [
+        ["Coercive / directive", "Leader commands", "Emergency, resuscitation, safety breach", "Fear, resentment, low initiative"],
+        ["Authoritative / visionary", "Sets direction, lets team choose how", "New programme, change", "Fails with expert peers if seen as preaching"],
+        ["Affiliative", "People and harmony first", "After conflict or trauma", "Poor performance goes uncorrected"],
+        ["Democratic", "Builds consensus", "Planning with experienced team", "Slow; endless meetings"],
+        ["Pacesetting", "Leader sets high standards by example", "Highly competent, motivated team", "Burnout, team feels inadequate"],
+        ["Coaching", "Develops individuals", "New CHO or ASHA with potential", "Time-consuming"],
+        ["Situational - delegating", "Hands over task and decision", "Skilled, committed member", "Abandonment if readiness misjudged"],
+      ],
+    },
+    {
+      heading: "Five rights of delegation",
+      columns: ["Right", "Question to ask", "Primary care example"],
+      rows: [
+        ["Right task", "Is this task within protocol and suitable to delegate?", "BP and glucose screening by MPW"],
+        ["Right circumstance", "Is the patient stable and the setting appropriate?", "Stable controlled hypertensive for CHO refill"],
+        ["Right person", "Is the delegate trained and competent?", "CHO certified in NCD module"],
+        ["Right directions and communication", "Are instructions clear, with limits and escalation?", "Refer if BP 180/110 or more, chest pain, or new symptoms"],
+        ["Right supervision and evaluation", "Will I monitor, give feedback and audit?", "Monthly review of 10 random CHO records"],
+      ],
+    },
+    {
+      heading: "Team communication tools",
+      columns: ["Tool", "Components", "Use"],
+      rows: [
+        ["SBAR", "Situation, Background, Assessment, Recommendation", "Phone call or referral from nurse/CHO to doctor"],
+        ["Closed loop / check-back", "Order, repeat back, confirm", "Drug doses, emergencies"],
+        ["CUS and two-challenge rule", "Concerned, Uncomfortable, Safety issue; voice twice then escalate", "Speaking up across hierarchy"],
+        ["Huddle", "5-10 min: staffing, load, high-risk patients, stock, one improvement", "Start of every OPD day"],
+        ["Brief and debrief", "Plan before, review after", "Camps, procedures, resuscitation"],
+        ["I-PASS", "Illness severity, Patient summary, Action list, Situation awareness, Synthesis", "Shift handover in IPD and emergency"],
+      ],
+    },
+    {
+      heading: "Thomas-Kilmann conflict modes",
+      columns: ["Mode", "Assertiveness / cooperativeness", "Use when", "Avoid when"],
+      rows: [
+        ["Competing", "High / low", "Emergency or patient safety at stake", "Relationships matter and time allows"],
+        ["Collaborating", "High / high", "Important issue, time to find win-win", "Trivial issue or crisis"],
+        ["Compromising", "Moderate / moderate", "Equal power, temporary solution needed", "Principles or safety are involved"],
+        ["Accommodating", "Low / high", "Issue matters more to the other person; preserve goodwill", "It would compromise care"],
+        ["Avoiding", "Low / low", "Trivial issue or emotions need to cool", "Problem will grow if ignored"],
+      ],
+    },
+    {
+      heading: "Medicines given by team members under protocol",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["ORS (ASHA, ANM)", "Low-osmolarity ORS orally, 50-100 mL/kg over 4 hours for some dehydration", "Until diarrhoea stops", "Refer if unable to drink or danger signs"],
+        ["Zinc (ASHA, ANM)", "20 mg orally daily; 10 mg under 6 months", "14 days", "Vomiting if given on empty stomach"],
+        ["IFA in pregnancy (ANM, ASHA)", "1 tablet (60 mg elemental iron + 500 mcg folic acid) orally daily", "180 days from second trimester and 180 days postpartum", "Constipation, dark stools; double dose if anaemic"],
+        ["Albendazole (ASHA, teacher)", "400 mg orally; 200 mg for 1-2 years", "Single dose every 6 months (National Deworming Day)", "Avoid in first trimester"],
+        ["Amlodipine refill (CHO on MO prescription)", "5 mg orally once daily (as prescribed)", "Monthly refill; MO review per protocol", "Ankle oedema; refer if BP uncontrolled"],
+        ["Metformin refill (CHO on MO prescription)", "500 mg orally once or twice daily with meals (as prescribed)", "Monthly refill; MO review per protocol", "GI upset; stop if eGFR under 30"],
+      ],
+    },
+  ],
+  redFlags: [
+    "A team member raises a patient-safety concern (wrong drug, missed danger sign) - stop and act the same day.",
+    "Needle-stick or blood exposure in a team member - start PEP assessment within hours.",
+    "Violence or threat against staff - secure safety, inform police and administration.",
+    "Repeated stock-outs of essential drugs or vaccines - escalate to the district immediately.",
+    "A delegate working beyond competence or protocol (e.g. treating chest pain without referral) - withdraw delegation and retrain.",
+    "Signs of severe burnout, depression or suicidal ideation in a colleague - offer confidential help now.",
+    "Sexual harassment complaint - route to the Internal Committee under the POSH Act without delay.",
+  ],
+  pearls: [
+    "Team = **complementary skills, common purpose, mutual accountability** (Katzenbach and Smith).",
+    "Tuckman: **Forming, Storming, Norming, Performing, Adjourning**.",
+    "Delegation passes **authority, not accountability**.",
+    "Five rights: **Task, Circumstance, Person, Directions, Supervision**.",
+    "**SBAR** for every escalation call; **check-back** for every drug order.",
+    "Situational leadership: **Tell, Sell, Participate, Delegate** as readiness rises.",
+    "Conflict: **collaborate** on what matters, **compete** only for safety.",
+    "Herzberg: pay and conditions prevent dissatisfaction; **recognition and responsibility motivate**.",
+    "Indian team: **MO, CHO, staff nurse, ANM/MPW, ASHA, pharmacist, LT** around the Ayushman Arogya Mandir.",
+  ],
+  mcqs: [
+    {
+      id: "fm-principles-primary-care-team-leadership-q1",
+      stem: "A newly constituted PHC team has frequent arguments about who should maintain the NCD register and who should conduct outreach camps. According to Tuckman, the team is in which stage?",
+      options: [
+        "Forming",
+        "Norming",
+        "Storming",
+        "Performing",
+      ],
+      answer: 2,
+      explanation:
+        "Storming is the stage of conflict over roles, responsibilities and control after the initial polite forming stage. In norming the team has agreed rules and roles, and in performing it works interdependently with little friction. Forming is marked by politeness and dependence on the leader, not open disputes.",
+      difficulty: "easy",
+    },
+    {
+      id: "fm-principles-primary-care-team-leadership-q2",
+      stem: "A newly recruited ASHA is enthusiastic but has no skill yet in measuring blood pressure. Using situational leadership, the most appropriate style for this task is:",
+      options: [
+        "Telling or directing, with clear step-by-step instruction and close supervision",
+        "Delegating, leaving the task and decisions to her",
+        "Participating, sharing decisions while she leads the task",
+        "Laissez-faire, letting her learn from experience",
+      ],
+      answer: 0,
+      explanation:
+        "Hersey and Blanchard match style to readiness: a willing beginner with low competence needs directing (telling) with specific instructions and supervision. Delegating suits a skilled and committed member, participating suits a capable person lacking confidence, and laissez-faire leaves a novice unsupported and endangers patients.",
+      difficulty: "moderate",
+    },
+    {
+      id: "fm-principles-primary-care-team-leadership-q3",
+      stem: "In SBAR, the structured communication tool used when a nurse calls the doctor about a deteriorating patient, the letters stand for:",
+      options: [
+        "Symptoms, Blood pressure, Airway, Response",
+        "Situation, Background, Assessment, Recommendation",
+        "Summary, Baseline, Action, Review",
+        "Safety, Briefing, Alert, Referral",
+      ],
+      answer: 1,
+      explanation:
+        "SBAR is Situation, Background, Assessment, Recommendation - a structured format, adopted from the US Navy, that makes escalation calls concise and actionable. The other expansions are invented; they mix clinical signs or generic actions and do not describe the recognised tool promoted by IHI and TeamSTEPPS.",
+      difficulty: "easy",
+    },
+    {
+      id: "fm-principles-primary-care-team-leadership-q4",
+      stem: "In the Thomas-Kilmann model, the conflict-handling mode that is high in both assertiveness and cooperativeness, aiming for a solution that fully satisfies both parties, is:",
+      options: [
+        "Compromising",
+        "Accommodating",
+        "Competing",
+        "Collaborating",
+      ],
+      answer: 3,
+      explanation:
+        "Collaborating is high-assertive and high-cooperative, seeking a win-win solution through exploring interests. Compromising is moderate on both and each side gives something up; accommodating is low-assertive, high-cooperative; competing is high-assertive, low-cooperative and suits emergencies or safety issues.",
+      difficulty: "moderate",
+    },
+    {
+      id: "fm-principles-primary-care-team-leadership-q5",
+      stem: "A PHC medical officer delegates monthly antihypertensive refills for stable patients to the Community Health Officer under a written protocol. Regarding accountability, which statement is correct?",
+      options: [
+        "Accountability passes entirely to the CHO once the protocol is signed",
+        "The CHO has no responsibility because she is acting on the doctor's orders",
+        "The CHO is responsible for performing the task correctly, while the medical officer retains accountability for the decision to delegate and for overall care",
+        "Accountability rests with the district programme officer who approved the protocol",
+      ],
+      answer: 2,
+      explanation:
+        "Delegation transfers authority and responsibility for performing the task, but the delegator keeps accountability for choosing an appropriate task and competent person and for supervision and overall care (NCSBN-ANA five rights). Accountability does not pass wholly to the CHO, the CHO is still responsible for her own performance, and the programme officer does not take over clinical accountability.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "fm-principles-primary-care-team-leadership-t1",
+      paper: "IV",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "less-common",
+      question:
+        "Discuss the role of the family physician as the leader of the primary care team. Describe the composition of the team, leadership styles, delegation and communication within the team.",
+      openingLines: [
+        "A primary care team is a group of health workers with complementary skills, a common purpose and mutual accountability for the health of a defined population.",
+        "The family physician leads it by setting clinical direction, delegating safely, coordinating communication, resolving conflict, supervising, teaching and improving quality.",
+      ],
+      answer: [
+        {
+          heading: "Need for team-based primary care",
+          points: [
+            "Rising NCD burden (ICMR-INDIAB 2023), doctor shortage, comprehensive care across 12 AAM service packages.",
+            "WHO task sharing (2008) and Astana Declaration (2018) support teams for UHC.",
+          ],
+        },
+        {
+          heading: "Composition (draw table)",
+          points: [
+            "Community: ASHA, AWW, Jan Arogya Samiti, VHSNC.",
+            "AAM-SHC: CHO, MPW-F (ANM), MPW-M.",
+            "AAM-PHC: MO, staff nurses, pharmacist, LT, LHV; extended team and eSanjeevani specialists.",
+            "Patient and family as partners.",
+          ],
+        },
+        {
+          heading: "Roles of the leader",
+          points: [
+            "Clinical leader, manager, coordinator, teacher and supervisor, communicator, quality lead, advocate and role model.",
+            "Team development by Tuckman stages; balanced Belbin roles; psychological safety.",
+          ],
+        },
+        {
+          heading: "Leadership styles",
+          points: [
+            "Lewin: autocratic, democratic, laissez-faire.",
+            "Goleman's six styles; situational leadership (tell, sell, participate, delegate).",
+            "Transformational with transactional; distributed leadership; emotional intelligence.",
+          ],
+        },
+        {
+          heading: "Delegation",
+          points: [
+            "Authority transferred, accountability retained.",
+            "Five rights: task, circumstance, person, directions, supervision.",
+            "Examples: NCD screening by MPW, refills by CHO under protocol; what not to delegate.",
+          ],
+        },
+        {
+          heading: "Communication and conflict",
+          points: [
+            "SBAR, closed loop, CUS and two-challenge rule, daily huddle, monthly meeting, I-PASS handover.",
+            "Thomas-Kilmann modes; collaborate on important issues, compete only for safety.",
+          ],
+        },
+        {
+          heading: "Motivation, quality and conclusion",
+          points: [
+            "Herzberg, supportive supervision, Pendleton feedback, burnout prevention.",
+            "Audit, PDSA, NQAS, Kayakalp, just culture; IHCI as a team-based success.",
+            "A good leader makes the team, not the doctor, the unit of care.",
+          ],
+        },
+      ],
+      mustDraw: ["Table of team members with roles and leadership task", "Tuckman's stages as a flow", "Thomas-Kilmann grid of assertiveness against cooperativeness"],
+      markSplit: [
+        { part: "Definition and need for teams", marks: 1 },
+        { part: "Team composition", marks: 2 },
+        { part: "Roles of leader and leadership styles", marks: 3 },
+        { part: "Delegation", marks: 2 },
+        { part: "Communication and conflict", marks: 2 },
+      ],
+      keywords: ["primary care team", "leadership", "delegation", "SBAR", "Tuckman", "Ayushman Arogya Mandir", "CHO"],
+    },
+    {
+      id: "fm-principles-primary-care-team-leadership-t2",
+      paper: "IV",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "less-common",
+      question: "Write a short note on delegation in primary care.",
+      openingLines: [
+        "Delegation is the transfer of authority to perform a selected task to a competent team member, while the delegator retains accountability for the decision and for overall care.",
+        "Safe delegation and task sharing are essential to deliver comprehensive primary care with limited doctors.",
+      ],
+      answer: [
+        {
+          heading: "Delegation, task shifting and task sharing",
+          points: [
+            "Task shifting moves tasks to less-trained cadres; task sharing keeps the task shared with protocols and backup (WHO 2008).",
+          ],
+        },
+        {
+          heading: "Five rights of delegation",
+          points: ["Right task, right circumstance, right person, right directions and communication, right supervision and evaluation."],
+        },
+        {
+          heading: "What can and cannot be delegated",
+          points: [
+            "Can: NCD screening, refills under protocol, immunisation, ANC, DOTS, health education.",
+            "Cannot: new complex diagnoses, emergencies beyond protocol, medico-legal certification.",
+          ],
+        },
+        {
+          heading: "Making it safe",
+          points: [
+            "Written protocols (ICMR STW), training and competency checks, escalation criteria, audit and feedback.",
+            "Pitfalls: under-delegation, dumping, no supervision.",
+          ],
+        },
+      ],
+      mustDraw: ["Table of the five rights of delegation with a primary care example"],
+      markSplit: [
+        { part: "Definition and accountability", marks: 1 },
+        { part: "Five rights", marks: 2 },
+        { part: "Examples and safeguards", marks: 2 },
+      ],
+      keywords: ["delegation", "task sharing", "five rights", "accountability", "CHO"],
+    },
+  ],
+  references: [
+    "Rakel's Textbook of Family Medicine, 9th edition, 2016",
+    "Indian Public Health Standards (IPHS), MoHFW, 2022",
+    "MoHFW Operational Guidelines, National Programme for Prevention and Control of Non-Communicable Diseases (NP-NCD), 2023",
+    "WHO. Task shifting: global recommendations and guidelines, 2008; WHO Operational Framework for Primary Health Care, 2020",
+    "Bodenheimer T et al. The 10 building blocks of high-performing primary care. Annals of Family Medicine, 2014",
+    "AHRQ TeamSTEPPS 3.0 Curriculum, 2023",
+    "NCSBN and ANA. National Guidelines for Nursing Delegation, 2019",
+    "Goleman D. Leadership that gets results. Harvard Business Review, 2000",
+  ],
+});
+
 export default topics;
