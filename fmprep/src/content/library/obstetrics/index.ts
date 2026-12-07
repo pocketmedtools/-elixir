@@ -3,8 +3,9 @@ import b01 from "./b01";
 import b02 from "./b02";
 import b03 from "./b03";
 import b04 from "./b04";
+import b05 from "./b05";
 
 /** obstetrics master library: textbook-depth topics, written in batches. */
-const topics: Topic[] = [...b01, ...b02, ...b03, ...b04];
+const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05];
 
 export default topics;

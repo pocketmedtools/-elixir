@@ -271,6 +271,7 @@ const EXTRA_LOADERS: Record<string, () => Promise<{ default: Topic[] }>> = {
  * library/<subject>/ and appended after the subject's own and extra topics.
  */
 const LIBRARY_LOADERS: Record<string, () => Promise<{ default: Topic[] }>> = {
+  emergency: () => import("./library/emergency"),
   "geriatrics-ethics": () => import("./library/geriatrics-ethics"),
   "symptom-approach": () => import("./library/symptom-approach"),
   "fm-principles": () => import("./library/fm-principles"),

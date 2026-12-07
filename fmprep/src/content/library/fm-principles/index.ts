@@ -1,8 +1,9 @@
 import type { Topic } from "../../../lib/types";
 import b01 from "./b01";
 import b02 from "./b02";
+import b03 from "./b03";
 
 /** fm-principles master library: textbook-depth topics, written in batches. */
-const topics: Topic[] = [...b01, ...b02];
+const topics: Topic[] = [...b01, ...b02, ...b03];
 
 export default topics;

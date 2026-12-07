@@ -1,142 +1,163 @@
 [
  {
-  "subject": "musculoskeletal",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b04.md",
-  "topics": [
-   {
-    "id": "musculoskeletal-chronic-pain-management",
-    "title": "Chronic Pain: Approach and Management in Primary Care",
-    "pyq": 1
-   },
-   {
-    "id": "musculoskeletal-pathological-fracture",
-    "title": "Pathological Fractures",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "eye-ent",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b03.md",
-  "topics": [
-   {
-    "id": "eye-ent-oral-ulcers-leukoplakia",
-    "title": "Oral Ulcers, Leukoplakia and Halitosis",
-    "pyq": 1
-   },
-   {
-    "id": "eye-ent-nasal-polyps",
-    "title": "Nasal Polyps and Nasal Obstruction",
-    "pyq": 1
-   },
-   {
-    "id": "eye-ent-nasal-fracture",
-    "title": "Nasal Bone Fracture and Facial Trauma",
-    "pyq": 1
-   },
-   {
-    "id": "eye-ent-quinsy-tonsillectomy",
-    "title": "Peritonsillar Abscess and Tonsillectomy",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "eye-ent",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b04.md",
-  "topics": [
-   {
-    "id": "eye-ent-trachoma",
-    "title": "Trachoma",
-    "pyq": 1
-   },
-   {
-    "id": "eye-ent-proptosis-thyroid-eye",
-    "title": "Proptosis and Thyroid Eye Disease",
-    "pyq": 1
-   },
-   {
-    "id": "eye-ent-periorbital-swelling",
-    "title": "Periorbital Swelling and Orbital Cellulitis",
-    "pyq": 1
-   },
-   {
-    "id": "eye-ent-uveitis",
-    "title": "Uveitis",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "pediatrics",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b05.md",
-  "topics": [
-   {
-    "id": "pediatrics-foreign-body-aspiration",
-    "title": "Foreign Body Aspiration in Children",
-    "pyq": 1
-   },
-   {
-    "id": "pediatrics-childhood-obesity",
-    "title": "Childhood Obesity",
-    "pyq": 1
-   },
-   {
-    "id": "pediatrics-adhd-behaviour",
-    "title": "ADHD and Disruptive Behaviour in Children",
-    "pyq": 1
-   },
-   {
-    "id": "pediatrics-epilepsy-children",
-    "title": "Epilepsy in Children Including Absence Seizures",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "pediatrics",
-  "batch": "b06",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b06.md",
-  "topics": [
-   {
-    "id": "pediatrics-complementary-feeding",
-    "title": "Complementary Feeding and Weaning",
-    "pyq": 1
-   },
-   {
-    "id": "pediatrics-functional-constipation-child",
-    "title": "Functional Constipation in Children",
-    "pyq": 1
-   },
-   {
-    "id": "pediatrics-rickets-dentition",
-    "title": "Rickets and Delayed Dentition",
-    "pyq": 1
-   },
-   {
-    "id": "pediatrics-neonatal-sepsis-hypothermia",
-    "title": "Neonatal Sepsis and Hypothermia",
-    "pyq": 1
-   }
-  ]
- },
- {
   "subject": "obstetrics",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b04.md",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b05.md",
   "topics": [
    {
-    "id": "obstetrics-acute-abdomen-pregnancy",
-    "title": "Acute Abdominal Pain in Pregnancy",
+    "id": "obstetrics-recurrent-pregnancy-loss",
+    "title": "Recurrent Pregnancy Loss",
     "pyq": 1
    },
    {
-    "id": "obstetrics-prescribing-pregnancy-lactation",
-    "title": "Prescribing in Pregnancy and Lactation",
+    "id": "obstetrics-perinatal-mental-health",
+    "title": "Perinatal Mental Health",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "gynaecology",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b03.md",
+  "topics": [
+   {
+    "id": "gynaecology-postmenopausal-bleeding",
+    "title": "Postmenopausal Bleeding",
+    "pyq": 1
+   },
+   {
+    "id": "gynaecology-bartholin-cyst",
+    "title": "Bartholin's Cyst and Abscess",
+    "pyq": 1
+   },
+   {
+    "id": "gynaecology-dyspareunia-sexual-dysfunction",
+    "title": "Dyspareunia and Female Sexual Dysfunction",
+    "pyq": 1
+   },
+   {
+    "id": "gynaecology-gynaecological-cancers",
+    "title": "Common Gynaecological Cancers: Ovary and Endometrium",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "gynaecology",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b04.md",
+  "topics": [
+   {
+    "id": "gynaecology-paediatric-vulvovaginitis",
+    "title": "Vulvovaginitis in Prepubertal Girls",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b02.md",
+  "topics": [
+   {
+    "id": "geriatrics-ethics-elder-abuse",
+    "title": "Elder Abuse",
+    "pyq": 1
+   },
+   {
+    "id": "geriatrics-ethics-brainstem-death-organ-donation",
+    "title": "Brainstem Death and Organ Donation",
+    "pyq": 1
+   },
+   {
+    "id": "geriatrics-ethics-disability-rehabilitation",
+    "title": "Disability and Rehabilitation",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "fm-principles",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-fm-principles-b03.md",
+  "topics": [
+   {
+    "id": "fm-principles-red-flags-yellow-flags",
+    "title": "Red Flags, Yellow Flags and Safety-Netting",
+    "pyq": 1
+   },
+   {
+    "id": "fm-principles-primary-care-team-leadership",
+    "title": "The Family Physician as Leader of the Primary Care Team",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "surgery-office",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b03.md",
+  "topics": [
+   {
+    "id": "surgery-office-pilonidal-sinus",
+    "title": "Pilonidal Sinus",
+    "pyq": 1
+   },
+   {
+    "id": "surgery-office-lumps-bumps-ganglion",
+    "title": "Lumps and Bumps: Lipoma, Sebaceous Cyst and Ganglion",
+    "pyq": 1
+   },
+   {
+    "id": "surgery-office-necrotising-soft-tissue-infection",
+    "title": "Necrotising Soft-Tissue Infections: Fournier's and Gas Gangrene",
+    "pyq": 1
+   },
+   {
+    "id": "surgery-office-antiseptics-sterilisation",
+    "title": "Antiseptics, Sterilisation and Asepsis in Office Practice",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "surgery-office",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b04.md",
+  "topics": [
+   {
+    "id": "surgery-office-postoperative-pain",
+    "title": "Postoperative Pain Management",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "emergency",
+  "batch": "b01",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b01.md",
+  "topics": [
+   {
+    "id": "emergency-chest-trauma",
+    "title": "Chest Trauma: Tension Pneumothorax, Flail Chest, Haemothorax",
+    "pyq": 1
+   },
+   {
+    "id": "emergency-spinal-injury",
+    "title": "Spinal Injury and Cervical Spine Immobilisation",
+    "pyq": 1
+   }
+  ]
+ },
+ {
+  "subject": "preventive",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-preventive-b05.md",
+  "topics": [
+   {
+    "id": "preventive-road-traffic-accidents",
+    "title": "Accidents and Injury Prevention",
     "pyq": 1
    }
   ]
