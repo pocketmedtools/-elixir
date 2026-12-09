@@ -1,0 +1,23 @@
+{
+  "build": 412,
+  "minNative": 347,
+  "nativeHash": "c6f569d4df0031a3",
+  "webs": [
+    "https://codeload.github.com/pocketmedtools/-elixir/zip/702e1da4eab2bbab43d27622f6ad40f74e89d81a",
+    "https://github.com/pocketmedtools/-elixir/archive/702e1da4eab2bbab43d27622f6ad40f74e89d81a.zip",
+    "https://api.github.com/repos/pocketmedtools/-elixir/zipball/702e1da4eab2bbab43d27622f6ad40f74e89d81a",
+    "https://cdn.jsdelivr.net/gh/pocketmedtools/-elixir@81b1b3fcd3dea783a1f0dd1c35e15a9460e1dbda/fmprep-web-412.zip",
+    "https://raw.githubusercontent.com/pocketmedtools/-elixir/81b1b3fcd3dea783a1f0dd1c35e15a9460e1dbda/fmprep-web-412.zip"
+  ],
+  "sums": {
+    "https://codeload.github.com/pocketmedtools/-elixir/zip/702e1da4eab2bbab43d27622f6ad40f74e89d81a": "8e6f62a5c179fbfd4ef2e2d24315d459e5f1427045cfbe455acb6920bca01b70",
+    "https://github.com/pocketmedtools/-elixir/archive/702e1da4eab2bbab43d27622f6ad40f74e89d81a.zip": "8e6f62a5c179fbfd4ef2e2d24315d459e5f1427045cfbe455acb6920bca01b70",
+    "https://api.github.com/repos/pocketmedtools/-elixir/zipball/702e1da4eab2bbab43d27622f6ad40f74e89d81a": "c991ef90c274b367383fc2c7b9be02d784f0a7e03f70ef8b8d134c7b848f67d4",
+    "https://cdn.jsdelivr.net/gh/pocketmedtools/-elixir@81b1b3fcd3dea783a1f0dd1c35e15a9460e1dbda/fmprep-web-412.zip": "42ceaca1bdca411baf02c23089c9c02112d1b1b3473e9231235450fa05405a55",
+    "https://raw.githubusercontent.com/pocketmedtools/-elixir/81b1b3fcd3dea783a1f0dd1c35e15a9460e1dbda/fmprep-web-412.zip": "42ceaca1bdca411baf02c23089c9c02112d1b1b3473e9231235450fa05405a55"
+  },
+  "web": "https://raw.githubusercontent.com/pocketmedtools/-elixir/81b1b3fcd3dea783a1f0dd1c35e15a9460e1dbda/fmprep-web-412.zip",
+  "apk": "https://github.com/pocketmedtools/-elixir/releases/download/fmprep-apk-latest/FM-Prep.apk",
+  "sha": "cf90f03eb3e3eac5b3b894f55f3abfe06ec42ed6",
+  "date": "2026-12-09T18:09:22Z"
+}
