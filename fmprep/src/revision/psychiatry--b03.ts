@@ -212,6 +212,218 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "psychiatry-psychiatric-classification-treatments": {
+    checked: "2026-10",
+    updated: [
+      "WHO ICD-11 CDDR 2024: official diagnostic guidance for chapter 06 (ICD-11 in force since January 2022)",
+      "DSM-5-TR 2022: prolonged grief disorder, codes for suicidal behaviour and NSSI",
+      "FDA 2024: xanomeline-trospium, first antipsychotic without D2 blockade",
+      "FDA January 2025: esketamine nasal spray approved as monotherapy for treatment-resistant depression",
+      "MHRA 2024: valproate not to be started under 55 years unless two specialists agree",
+      "NICE NG222 2022 depression severity split at PHQ-9 16",
+    ],
+    master: {
+      heading: "Classification and treatment modalities - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Systems", "ICD-11 chapter 06 (WHO, effective 1 Jan 2022, CDDR 2024); DSM-5-TR (APA, 2022); ICD-10 F0-F9 still in Indian records"],
+        ["Why classify", "Communication, treatment, prognosis, research, statistics, legal"],
+        ["Burden", "NMHS 2015-16: lifetime 13.7%, current 10.6%, treatment gap 70-92%"],
+        ["ICD-11 new", "Complex PTSD, prolonged grief, gaming disorder, bodily distress disorder, hoarding; catatonia separate"],
+        ["ICD-11 removed", "Schizophrenia subtypes, neurasthenia; gender incongruence moved to chapter 17"],
+        ["Personality", "One diagnosis: mild, moderate, severe; 5 trait domains plus borderline pattern"],
+        ["DSM-5 change", "Multiaxial system abolished; WHODAS replaces GAF; schizophrenia 6 months vs ICD-11 1 month"],
+        ["Neurosis vs psychosis", "Insight and reality testing preserved vs lost"],
+        ["Pharmacotherapy", "Antidepressants, antipsychotics, mood stabilisers, anxiolytics, others"],
+        ["Psychotherapy", "Supportive, CBT, behaviour therapy, IPT, DBT, family, MI, psychodynamic"],
+        ["ECT", "Modified; catatonia and severe depression; 6-12 sessions; MHCA s95"],
+        ["Neuromodulation", "rTMS to left DLPFC, accelerated iTBS, tDCS, VNS, DBS"],
+        ["Monitoring", "Metabolic for SGAs; lithium levels; clozapine ANC"],
+      ],
+    },
+    flows: [
+      {
+        kind: "branch",
+        heading: "Treatment modalities in psychiatry",
+        root: "Biopsychosocial treatment",
+        arms: [
+          { label: "Biological", steps: ["Antidepressants", "Antipsychotics", "Mood stabilisers", "Anxiolytics and hypnotics", "ECT, rTMS, esketamine"] },
+          { label: "Psychological", steps: ["Supportive", "CBT", "Behaviour therapy (ERP, desensitisation)", "IPT, DBT", "Family therapy, MI"] },
+          { label: "Social", tone: "good", steps: ["Psychoeducation", "Rehabilitation and vocational training", "DMHP and Tele-MANAS", "Disability benefits"] },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Modified ECT - the procedure",
+        steps: [
+          { label: "Indication and informed consent", detail: "Minor: guardian consent plus Review Board permission (MHCA s95)", tone: "decision" },
+          { label: "Pre-ECT work-up", detail: "Examination, CBC, electrolytes, ECG, anaesthetic fitness; NPO 6 h" },
+          { label: "Premedication and induction", detail: "Glycopyrrolate; propofol, thiopentone or etomidate" },
+          { label: "Muscle relaxation and oxygen", detail: "Succinylcholine 0.5-1 mg/kg; bite block" },
+          { label: "Brief-pulse stimulus", detail: "Bitemporal or right unilateral; seizure 25 s or more on EEG" },
+          { label: "Recovery and course", detail: "Monitor confusion; 6-12 sessions, 2-3 per week", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "ICD-11 vs DSM-5-TR",
+        columns: ["Feature", "ICD-11", "DSM-5-TR"],
+        rows: [
+          ["Publisher", "WHO, free, global", "American Psychiatric Association"],
+          ["In force", "1 January 2022", "2013, text revision 2022"],
+          ["Style", "Clinical descriptions, flexible", "Operational criteria, research-friendly"],
+          ["Schizophrenia duration", "1 month", "6 months including 1 month active"],
+          ["Personality disorder", "Single, graded severity plus traits", "10 categories (alternative model in section III)"],
+          ["Complex PTSD", "Included", "Not included"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Two systems: **ICD-11** (WHO) and **DSM-5-TR** (APA).",
+            "ICD-11 came into force on **1 January 2022**; its guide is the **CDDR 2024**.",
+            "Classification is **descriptive**, because biomarkers are lacking.",
+            "India NMHS: **lifetime 13.7%**, current 10.6%, treatment gap 70-92%.",
+            "Indian records still use **ICD-10 F0-F9** blocks widely.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "ICD-11 chapter 06 has about **21 groupings**, neurodevelopmental to neurocognitive.",
+            "New: **complex PTSD**, prolonged grief, gaming disorder, bodily distress disorder.",
+            "**Schizophrenia subtypes removed**; symptom specifiers used instead.",
+            "**Personality disorder**: mild, moderate or severe, with five trait domains.",
+            "**Catatonia** is a separate grouping; sleep disorders have their own chapter.",
+            "DSM-5 **abolished the multiaxial system**.",
+            "Schizophrenia needs **1 month** in ICD-11 and **6 months** in DSM-5-TR.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Mesolimbic dopamine** excess gives positive symptoms.",
+            "Antipsychotic effect at **65-80% D2 occupancy**; EPS above 80%.",
+            "**5-HT2A block** in SGAs means fewer EPS but more weight gain.",
+            "Receptors predict side effects: **H1** weight, **M1** dryness, **alpha1** dizziness.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "First episode: **CBC, glucose, electrolytes, LFT, TSH**; B12, HIV, VDRL if suspected.",
+            "Antipsychotics: **weight, waist, BP, glucose, lipids** at baseline, 12 weeks, yearly.",
+            "Lithium: **eGFR, TSH, calcium** before; levels weekly until stable.",
+            "Clozapine: **weekly ANC for 18 weeks**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**SSRIs** first for depression, anxiety and OCD.",
+            "**SGAs** (risperidone, olanzapine, aripiprazole) first for psychosis.",
+            "**Lithium** for bipolar; avoid **valproate** in women of childbearing potential.",
+            "**Benzodiazepines** only for 2-4 weeks.",
+            "**CBT** for depression, anxiety, OCD; **ERP** for OCD.",
+            "**IPT** for depression; **DBT** for borderline personality and self-harm.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Clozapine** after two failed antipsychotics.",
+            "**Long-acting injectables** for poor adherence.",
+            "**Modified ECT** for catatonia, severe or psychotic depression, suicide risk.",
+            "ECT course: **6-12 sessions**, 2-3 per week; seizure 25 s on EEG.",
+            "**rTMS** or esketamine for treatment-resistant depression.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: sertraline preferred; avoid valproate; **ECT is safe**.",
+            "**Elderly**: half dose; antipsychotics raise stroke and death in dementia.",
+            "**Liver disease**: lorazepam or oxazepam; **CKD**: avoid lithium.",
+            "**Diabetes**: prefer aripiprazole over olanzapine.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**NMS**: fever, rigidity, confusion, high CK; stop drug, dantrolene or bromocriptine.",
+            "**Serotonin syndrome**: clonus, hyperthermia; cyproheptadine.",
+            "**Lithium toxicity** above 1.5 mmol/L: tremor, ataxia, confusion.",
+            "**Acute dystonia**: promethazine 25-50 mg IM.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**MHCA s95**: no unmodified ECT; minors need Board permission.",
+            "**Section 94** emergency treatment excludes ECT.",
+            "Advance directive (**s5**) and nominated representative (**s14**).",
+            "Refer psychosis, bipolar, resistance, children and ECT candidates.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ICD-11 CDDR 2024** released for clinical use.",
+            "**Xanomeline-trospium 2024**: antipsychotic without D2 block.",
+            "**Esketamine monotherapy** for resistant depression (FDA 2025).",
+            "**Valproate**: no new starts under 55 without two specialists (MHRA 2024).",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Core psychotropics",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Escitalopram", "10-20 mg oral OD", "6-9 months after remission", "Nausea, sexual dysfunction, hyponatraemia"],
+            ["Risperidone", "2-6 mg/day oral", "1-2 years after first episode", "Prolactin rise, EPS"],
+            ["Olanzapine", "10-20 mg oral at night", "1-2 years after first episode", "Weight gain, diabetes"],
+            ["Clozapine", "300-450 mg/day after titration", "Long term", "Agranulocytosis, myocarditis, seizures"],
+            ["Lithium", "Level 0.6-0.8 mmol/L", "Long term", "Tremor, hypothyroidism, renal, toxicity"],
+            ["Lorazepam", "1-2 mg oral or IM", "Maximum 2-4 weeks", "Dependence, sedation"],
+          ],
+        },
+        {
+          heading: "Neurosis vs psychosis",
+          columns: ["Feature", "Neurosis", "Psychosis"],
+          rows: [
+            ["Reality testing", "Intact", "Lost"],
+            ["Insight", "Present", "Absent"],
+            ["Delusions or hallucinations", "Absent", "Present"],
+            ["Examples", "Anxiety, OCD, phobia", "Schizophrenia, mania"],
+          ],
+        },
+        {
+          heading: "ECT at a glance",
+          columns: ["Aspect", "Key point"],
+          rows: [
+            ["Best indication", "Catatonia; severe or psychotic depression with suicide risk"],
+            ["Anaesthesia", "Propofol or thiopentone plus succinylcholine 0.5-1 mg/kg"],
+            ["Adequate seizure", "25 s or more on EEG"],
+            ["Relative contraindications", "Raised ICP, MI within 3 months, recent stroke, aneurysm"],
+            ["Side effects", "Confusion, amnesia, headache; mortality about 2 per 100,000"],
+          ],
+        },
+      ],
+      remember: [
+        "ICD-11 in force **1 January 2022**; CDDR **2024**.",
+        "ICD-11 new: **complex PTSD, prolonged grief, gaming disorder**.",
+        "Schizophrenia: **1 month ICD-11, 6 months DSM-5-TR**.",
+        "Receptor rule: **H1 weight, M1 dry, alpha1 dizzy, D2 stiff**.",
+        "**Catatonia** responds best to ECT.",
+        "**ECT is safe in pregnancy**; unmodified ECT is banned.",
+        "Level-monitored drugs: **lithium, valproate, carbamazepine**, and clozapine ANC.",
+      ],
+    },
+  },
 };
 
 export default revision;
