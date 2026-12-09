@@ -210,6 +210,213 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "renal-urology-prostate-cancer-psa": {
+    checked: "2026-10",
+    updated: [
+      "ERSPC 23-year follow-up (NEJM 2025): durable mortality reduction, NNI about 456, NND about 12",
+      "EAU Prostate Cancer Guidelines 2025: risk-adapted early detection, MRI before biopsy, transperineal biopsy, PSMA PET staging",
+      "AUA/SUO Early Detection Guideline 2023: baseline PSA at 45-50, 40-45 if high risk, screen every 2-4 years to 69",
+      "UK NSC draft 2025: targeted screening for BRCA carriers only",
+      "Lancet Commission on prostate cancer 2024: cases to double by 2040",
+    ],
+    master: {
+      heading: "Prostate cancer and PSA screening in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Androgen-dependent adenocarcinoma; about 70% in peripheral zone"],
+        ["Burden", "Second commonest male cancer worldwide; rising in India with late presentation"],
+        ["Risk factors", "Age, family history, BRCA2, African ancestry, obesity (aggressive disease)"],
+        ["PSA biology", "Kallikrein protease; organ-specific, not cancer-specific"],
+        ["Grading", "ISUP GG1 = 3+3 up to GG5 = 9-10; GG2+ clinically significant"],
+        ["Risk groups", "Low: PSA under 10, GG1, cT1-2a; high: PSA over 20, GG4-5, cT2c"],
+        ["Screening pros", "ERSPC 21% relative mortality reduction; fewer metastases"],
+        ["Screening cons", "False positives, biopsy sepsis, overdiagnosis 20-50%, incontinence and ED"],
+        ["Who to offer", "Informed men 50-69 (45 if family history or African, 40 if BRCA2); life expectancy over 10-15 years"],
+        ["Diagnostic pathway", "Repeat PSA, MRI (PI-RADS), targeted transperineal biopsy, PSMA PET for high risk"],
+        ["Treatment", "Active surveillance GG1; surgery or radiotherapy for intermediate-high; ADT plus ARPI for metastatic"],
+        ["Emergency", "Cord compression: dexamethasone 16 mg, MRI within 24 h, degarelix or flare cover"],
+        ["Follow-up", "PSA 3-6 monthly for 2-3 years after cure; bone and CV health on ADT"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "From PSA request to diagnosis",
+        steps: [
+          { label: "Man asks for PSA or has symptoms", detail: "Assess risk and life expectancy" },
+          { label: "Shared decision-making", detail: "Benefits and harms in numbers; decision aid", tone: "decision" },
+          { label: "PSA under standard conditions", detail: "No ejaculation 48 h, no UTI, no recent catheter" },
+          { label: "Raised? Repeat in a few weeks", detail: "Double the value if on 5-ARI", tone: "decision" },
+          { label: "Refer for prostate MRI", detail: "PI-RADS 1-2 may avoid biopsy" },
+          { label: "PI-RADS 3-5: targeted biopsy", detail: "Transperineal preferred", tone: "warn" },
+          { label: "Grade and stage", detail: "ISUP grade group; PSMA PET if high risk", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Management by risk",
+        steps: [
+          { label: "Limited life expectancy", detail: "Watchful waiting; ADT for symptoms" },
+          { label: "Low risk (GG1)", detail: "Active surveillance: PSA 3-6 monthly, MRI, re-biopsy", tone: "good" },
+          { label: "Intermediate risk", detail: "Prostatectomy or radiotherapy with short ADT", tone: "decision" },
+          { label: "High risk or locally advanced", detail: "Radiotherapy with long ADT, or surgery in selected men" },
+          { label: "Metastatic hormone-sensitive", detail: "ADT plus abiraterone, enzalutamide, apalutamide or darolutamide, with or without docetaxel", tone: "warn" },
+          { label: "Castration-resistant", detail: "Switch agents, docetaxel, PSMA-lutetium, bone protection, palliative care", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Active surveillance versus watchful waiting",
+        columns: ["Feature", "Active surveillance", "Watchful waiting"],
+        rows: [
+          ["Intent", "Curative later if needed", "Palliative"],
+          ["Patient", "Low-risk, fit, long life expectancy", "Elderly or comorbid"],
+          ["Monitoring", "PSA, MRI, repeat biopsy", "Symptoms only"],
+          ["Trigger", "Grade or volume progression", "Symptomatic progression"],
+          ["Treatment", "Surgery or radiotherapy", "ADT for symptoms"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Prostate cancer** is an androgen-dependent adenocarcinoma, mostly of the peripheral zone.",
+            "Second commonest male cancer worldwide; cases may **double by 2040**.",
+            "In India incidence is lower, but most men present with **advanced disease**.",
+            "Autopsy cancer is common, so screening finds many **indolent tumours**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Age** is the strongest risk factor; median diagnosis around 66-68 years.",
+            "A first-degree relative **doubles** the risk; BRCA2 causes aggressive early disease.",
+            "**African ancestry** means earlier onset and higher mortality.",
+            "Obesity and smoking are linked to **more aggressive** disease.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**ISUP GG1** is Gleason 3+3; GG5 is Gleason 9-10.",
+            "**GG2 and above** counts as clinically significant cancer.",
+            "**EAU low risk**: PSA under 10, GG1 and cT1-2a.",
+            "**PI-RADS 3-5** on MRI usually leads to targeted biopsy.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Early cancer is **asymptomatic**; LUTS usually come from coexisting BPH.",
+            "Advanced disease: **bone pain**, haematuria, retention, weight loss, cord compression.",
+            "DRE: **hard, nodular, irregular gland**; refer an abnormal DRE whatever the PSA.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**PSA** is organ-specific, not cancer-specific; BPH, prostatitis and catheters raise it.",
+            "Repeat a raised PSA after a few weeks under **standard conditions**.",
+            "**Double PSA** in men on finasteride or dutasteride.",
+            "**Free-to-total under 10%** and density over 0.15 suggest cancer.",
+            "**MRI before biopsy**; transperineal biopsy has less sepsis.",
+            "**PSMA PET-CT** stages high-risk disease better than CT and bone scan.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Screening benefit**: ERSPC 21% relative reduction; invite 456 to save one life.",
+            "**Screening harms**: false positives, biopsy sepsis, overdiagnosis, incontinence and erectile dysfunction.",
+            "Offer PSA only after **shared decision-making**, aged about 50-69 with good life expectancy.",
+            "Start at **45** with family history or African ancestry, and **40** in BRCA2 carriers.",
+            "**Active surveillance** for low risk; surgery or radiotherapy for intermediate and high risk.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**ADT**: leuprolide or goserelin 3-monthly, degarelix monthly, or oral relugolix.",
+            "Metastatic disease: ADT plus **abiraterone or enzalutamide**, with or without docetaxel.",
+            "Cover **LHRH flare** with bicalutamide, or use degarelix.",
+            "On ADT check **bone health**, BP, HbA1c and lipids; give calcium and vitamin D.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Cord compression**: dexamethasone 16 mg daily, whole-spine MRI within 24 hours, then radiotherapy.",
+            "**Bilateral ureteric obstruction**: nephrostomy or stent plus ADT.",
+            "**Post-biopsy fever** is sepsis until proved otherwise; admit for IV antibiotics.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer a **confirmed raised age-specific PSA** or abnormal DRE to urology.",
+            "After prostatectomy, PSA over **0.2 ng/mL** confirmed means recurrence.",
+            "After radiotherapy, **nadir plus 2 ng/mL** means recurrence.",
+            "PSA every **3-6 months for 2-3 years**, then 6-12 monthly.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ERSPC 23-year data (2025)** confirm a lasting but modest mortality benefit.",
+            "**EAU 2025**: risk-adapted testing, MRI first, transperineal biopsy, PSMA PET.",
+            "**AUA/SUO 2023**: baseline PSA at 45-50; screen every 2-4 years to 69.",
+            "**UK NSC draft 2025**: targeted screening for BRCA carriers only.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in prostate cancer",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Leuprolide", "22.5 mg IM or SC every 3 months", "Long term", "Flare, hot flushes, osteoporosis"],
+            ["Degarelix", "240 mg SC, then 80 mg every 28 days", "Long term", "Injection reactions; no flare"],
+            ["Bicalutamide", "50 mg orally daily", "2-4 weeks as flare cover", "Gynaecomastia, liver toxicity"],
+            ["Abiraterone", "1000 mg orally daily plus prednisolone 5 mg", "Until progression", "Hypertension, hypokalaemia, oedema"],
+            ["Enzalutamide", "160 mg orally daily", "Until progression", "Fatigue, falls, rare seizures"],
+            ["Denosumab", "120 mg SC every 4 weeks", "Long term", "Hypocalcaemia, jaw osteonecrosis"],
+          ],
+        },
+        {
+          heading: "PSA screening: pros and cons",
+          columns: ["Pros", "Cons"],
+          rows: [
+            ["Fewer prostate cancer deaths (21% relative)", "About two-thirds of raised PSA have no cancer"],
+            ["Fewer men with metastases", "Biopsy pain, bleeding and sepsis"],
+            ["Curable cancers found early", "Overdiagnosis of indolent cancer"],
+            ["Low baseline PSA allows long retest interval", "Incontinence and erectile dysfunction from treatment"],
+          ],
+        },
+        {
+          heading: "ISUP grade groups",
+          columns: ["Grade group", "Gleason", "Meaning"],
+          rows: [
+            ["GG1", "3+3 = 6", "Indolent; surveillance"],
+            ["GG2", "3+4 = 7", "Significant; favourable intermediate"],
+            ["GG3", "4+3 = 7", "Unfavourable intermediate"],
+            ["GG4", "8", "High risk"],
+            ["GG5", "9-10", "Highest risk"],
+          ],
+        },
+      ],
+      remember: [
+        "PSA is organ-specific, not cancer-specific.",
+        "ERSPC: invite 456, diagnose 12, save 1.",
+        "PLCO failed because controls also had PSA tests.",
+        "Double the PSA on 5-ARIs.",
+        "MRI before biopsy; transperineal beats transrectal.",
+        "Surveillance cures later; watchful waiting palliates.",
+        "Flare cover with bicalutamide; degarelix has no flare.",
+      ],
+    },
+  },
 };
 
 export default revision;

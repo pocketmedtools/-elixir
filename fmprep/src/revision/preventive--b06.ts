@@ -200,6 +200,210 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "preventive-np-ncd": {
+    checked: "2026-10",
+    updated: [
+      "NP-NCD Operational Guidelines 2023-2030: NPCDCS renamed, CKD, COPD, NAFLD, STEMI and stroke added",
+      "75/25 initiative (MoHFW, May 2023): 75 million on standard hypertension and diabetes care by 2025",
+      "ICMR-INDIAB 2023 prevalence figures: diabetes 11.4%, prediabetes 15.3%, hypertension 35.5%",
+      "ICMR-NIN Dietary Guidelines for Indians 2024",
+      "WHO best buys (Appendix 3) updated, WHA76 2023",
+      "National NCD screening campaign, 20 February - 31 March 2025",
+      "GST reform 22 September 2025: 40% slab for aerated and sugar-added beverages",
+    ],
+    master: {
+      heading: "Master revision table - NP-NCD and lifestyle disease control",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Chronic diseases not transmitted person to person; **lifestyle** stresses modifiable behaviours; CVD, diabetes, cancer, chronic respiratory disease, stroke."],
+        ["Burden", "Global **43 million deaths (2021)**, 18 million premature; India **63-65% of deaths**; INDIAB 2023: DM **11.4%**, HTN **35.5%**, obesity 28.6%; GATS-2 tobacco **28.6%**."],
+        ["Risk factors", "**Tobacco, unhealthy diet, inactivity, harmful alcohol + air pollution** (5x5); metabolic: BP, glucose, lipids, obesity; thin-fat Indian baby."],
+        ["Strategy framework", "**Rose**: population (shift curve, prevention paradox) vs high-risk; WHO **best buys**; Health in All Policies."],
+        ["Legal level", "**COTPA 2003** s4 public smoking, s5 ads, s6 minors/100 yards, s7 85% warnings; **PECA 2019**; FSSAI **trans-fat 2%**; taxes; drink-driving **30 mg/100 mL**; NCAP; Ujjwala."],
+        ["Community level", "IEC and health days; **Eat Right India**, **Fit India**, Yoga Day; AAM wellness sessions; school sugar boards; workplace and SHG action."],
+        ["Individual level", "Salt **under 5 g**, 400 g fruit/veg, sugar under 10% energy; **150-300 min** activity; BMI **23/25**, waist **90/80**; **5 As/5 Rs**, quitline 1800-112-356; AUDIT."],
+        ["NP-NCD structure", "NPCDCS **2010**, renamed **NP-NCD 2023**; ASHA CBAC - AAM-SHC screen - PHC confirm - CHC/DH NCD clinic - tertiary; NCD portal."],
+        ["Screening", "Everyone **30+**; CBAC **above 4** priority; BP **140/90**; RBS **140 mg/dL**; BP and glucose yearly, cancers every 5 years."],
+        ["OPD drugs", "IHCI: **amlodipine 5-10, telmisartan 40-80, chlorthalidone 12.5**; metformin to 1 g BD, glimepiride 1-4 mg; atorvastatin 10-20 mg; aspirin only secondary."],
+        ["Monitoring", "Coverage 30+, on treatment, **BP and glucose control rates**, loss to follow-up; annual albumin, creatinine, lipids, fundus, foot."],
+        ["Targets", "WHO **25 by 25** and 9 targets; **SDG 3.4 one-third by 2030**; India 10 targets, 21 indicators."],
+        ["Latest", "NP-NCD OG 2023-30; 75/25; ICMR-NIN 2024; best buys 2023; screening campaign 2025; 40% GST on sugary drinks 2025."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "NP-NCD screening to treatment pathway",
+        steps: [
+          { label: "ASHA enumerates and fills CBAC for all 30+", detail: "Score above 4 = priority; all offered BP and glucose" },
+          { label: "Screen at Ayushman Arogya Mandir", detail: "BP, RBS, oral exam, CBE, VIA by CHO/ANM" },
+          { label: "Screen positive?", detail: "BP 140/90 or more; RBS 140 mg/dL or more", tone: "decision" },
+          { label: "Confirm at PHC", detail: "FPG 126 or more or HbA1c 6.5% or more; repeat BP" },
+          { label: "Start protocol treatment", detail: "Amlodipine ladder; metformin; statin if indicated", tone: "good" },
+          { label: "Refills at AAM-SHC, review monthly until controlled", detail: "Lost between screen and treatment is the main leak", tone: "warn" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "IHCI hypertension treatment ladder",
+        caption: "Step up every 2-4 weeks if BP stays at 140/90 or above",
+        steps: [
+          { label: "Lifestyle advice for all", detail: "Salt under 5 g, activity, tobacco and alcohol cessation" },
+          { label: "Amlodipine 5 mg once daily", detail: "Start with telmisartan instead if diabetes or CKD" },
+          { label: "Amlodipine 10 mg once daily" },
+          { label: "Add telmisartan 40 mg, then 80 mg", detail: "Check potassium and creatinine", tone: "decision" },
+          { label: "Add chlorthalidone 12.5 mg", detail: "Watch sodium, potassium, uric acid" },
+          { label: "Refer if uncontrolled on three drugs", detail: "Resistant hypertension - look for secondary causes", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Levels of strategy for lifestyle disease control",
+        root: "Lifestyle disease control",
+        arms: [
+          { label: "Legal / policy", steps: ["COTPA 2003, PECA 2019", "FSSAI trans-fat 2%", "Tobacco and sugary drink tax", "Drink-driving limit, NCAP"] },
+          { label: "Community", steps: ["Eat Right India, Fit India", "AAM wellness sessions, Yoga Day", "School sugar boards", "CBAC by ASHA"] },
+          { label: "Individual", tone: "good", steps: ["Salt under 5 g, DASH", "150-300 min activity", "5 As and 5 Rs, NRT", "Screening and protocol drugs"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**NCDs** are chronic diseases not spread person to person; lifestyle stresses modifiable causes.",
+            "Global NCD deaths about **43 million (2021)**; 18 million before age 70.",
+            "India: NCDs cause about **two-thirds of deaths**.",
+            "**ICMR-INDIAB 2023**: diabetes 11.4%, prediabetes 15.3%, hypertension 35.5%.",
+            "**GATS-2**: 28.6% of adults use tobacco, mostly smokeless.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Four behavioural risks: **tobacco, unhealthy diet, inactivity, harmful alcohol**.",
+            "**Air pollution** is the fifth risk in the 5x5 agenda.",
+            "Metabolic risks: raised **BP**, glucose, lipids and obesity.",
+            "South Asians get **visceral fat and insulin resistance** at lower BMI.",
+            "Low birth weight then rapid weight gain raises adult risk: **thin-fat Indian baby**.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Write strategies at **legal, community and individual** levels.",
+            "**Population strategy** shifts the whole curve; high-risk strategy treats the tail.",
+            "**Prevention paradox**: large community gain, small individual gain.",
+            "WHO **best buys**: taxes, smoke-free laws, ad bans, salt cuts, trans-fat removal.",
+          ],
+        },
+        {
+          title: "Legal and community measures",
+          points: [
+            "**COTPA 2003**: s4 public smoking, s5 ads, s6 minors and 100 yards, s7 warnings.",
+            "**PECA 2019** bans e-cigarettes.",
+            "FSSAI limits trans-fat to **2% of fat** in all foods since 2022.",
+            "Drink-driving limit **30 mg per 100 mL** blood.",
+            "Community: **Eat Right India**, Fit India, Yoga Day, AAM wellness sessions.",
+            "Schools: tobacco-free campuses and **sugar boards**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Salt **under 5 g/day**, fruit and vegetables at least 400 g/day.",
+            "Activity **150-300 minutes** moderate per week plus strength twice weekly.",
+            "Asian Indian obesity: **BMI 25**; waist 90 cm men, 80 cm women.",
+            "Tobacco: **5 As** if ready, **5 Rs** if not; quitline 1800-112-356.",
+            "Hypertension: **amlodipine 5 mg**, then 10 mg.",
+            "Diabetes: **metformin 500 mg** with food, titrate to 1 g twice daily.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Add **telmisartan 40-80 mg**, then chlorthalidone 12.5 mg.",
+            "Add **glimepiride** 1-4 mg if HbA1c stays high.",
+            "**Atorvastatin** 10-20 mg for diabetics 40+ and high CV risk.",
+            "**Aspirin** only for established CAD or ischaemic stroke.",
+          ],
+        },
+        {
+          title: "NP-NCD programme",
+          points: [
+            "NPCDCS 2010, renamed **NP-NCD in 2023**; added CKD, COPD, NAFLD, STEMI, stroke.",
+            "Screen everyone **30+**; CBAC above 4 is priority.",
+            "Screen positive: **BP 140/90** or more, **RBS 140 mg/dL** or more.",
+            "AAM-SHC refills drugs; **NCD clinic** at CHC and district hospital.",
+            "**75/25 initiative**: 75 million on standard care by 2025.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "BP **180/120** with organ damage needs same-day referral.",
+            "RBS above 300 with vomiting or drowsiness: think **DKA or HHS**.",
+            "Sudden weakness or speech loss: **FAST**, thrombolysis within 4.5 hours.",
+            "Main programme leak is **loss between screening and treatment**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "WHO targets: **25 by 25**; SDG 3.4 cuts premature NCD deaths by one-third by 2030.",
+            "**ICMR-NIN Dietary Guidelines 2024** limit salt, sugar and ultra-processed food.",
+            "National NCD **screening campaign** ran February-March 2025.",
+            "**40% GST** on aerated and sugar-added drinks from September 2025.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "NP-NCD protocol drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Amlodipine", "5-10 mg orally once daily", "Long term", "Ankle oedema, flushing"],
+            ["Telmisartan", "40-80 mg orally once daily", "Long term", "High potassium; avoid in pregnancy"],
+            ["Chlorthalidone", "12.5-25 mg orally once daily", "Long term", "Low potassium and sodium, gout"],
+            ["Metformin", "500 mg-1 g orally twice daily", "Long term", "GI upset, B12 deficiency; stop if eGFR under 30"],
+            ["Atorvastatin", "10-20 mg orally at night", "Lifelong", "Myalgia, raised liver enzymes"],
+            ["Varenicline", "0.5 mg rising to 1 mg orally twice daily", "12 weeks", "Nausea, vivid dreams"],
+          ],
+        },
+        {
+          heading: "Strategies by level",
+          columns: ["Risk factor", "Legal", "Community", "Individual"],
+          rows: [
+            ["Tobacco", "COTPA, PECA, tax", "Tobacco-free schools", "5 As, NRT, quitline"],
+            ["Diet", "Trans-fat 2%, sugary drink tax", "Eat Right India", "Salt under 5 g"],
+            ["Inactivity", "Parks, cycle tracks", "Fit India, yoga", "150 min a week"],
+            ["Alcohol", "Excise, drink-driving limit", "De-addiction camps", "AUDIT, brief advice"],
+          ],
+        },
+        {
+          heading: "Screening cut-offs",
+          columns: ["Parameter", "Cut-off", "Next step"],
+          rows: [
+            ["Age", "30 and above", "Offer screening"],
+            ["CBAC", "Above 4", "Priority"],
+            ["BP", "140/90 or more", "Confirm and treat"],
+            ["Random glucose", "140 mg/dL or more", "FPG or HbA1c"],
+            ["Waist", "90 men, 80 women", "Lifestyle counselling"],
+          ],
+        },
+      ],
+      remember: [
+        "NPCDCS **2010** became NP-NCD **2023**.",
+        "**5x5**: five risks, five diseases.",
+        "COTPA **4-5-6-7**: smoking, ads, minors, warnings.",
+        "IHCI ladder: **amlodipine, telmisartan, chlorthalidone**.",
+        "Trans-fat **2%**; salt **under 5 g**.",
+        "WHO **25 by 25**; SDG **one-third by 2030**.",
+        "Rose: shift the curve; **prevention paradox**.",
+      ],
+    },
+  },
 };
 
 export default revision;
