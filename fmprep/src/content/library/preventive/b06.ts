@@ -505,4 +505,515 @@ topics.push({
     "Harrison's Principles of Internal Medicine, 22nd edition, 2025 - chapter on global health and outbreak response",
   ],
 });
+topics.push({
+  id: "preventive-np-ncd",
+  title: "NP-NCD Programme and Lifestyle Disease Control",
+  oneLiner:
+    "**Lifestyle (non-communicable) diseases** - cardiovascular disease, diabetes, cancers, chronic respiratory disease and stroke - share **four behavioural risk factors (tobacco, unhealthy diet, physical inactivity, harmful alcohol) plus air pollution**, and are controlled by a mix of **legal/fiscal (population), community and individual strategies**; in India these are delivered by the **National Programme for Prevention and Control of NCDs (NP-NCD, renamed from NPCDCS in 2023)** through **population-based screening of everyone aged 30 and over** at Ayushman Arogya Mandirs and standard treatment protocols.",
+  frequency: "less-common",
+  keywords: [
+    "NP-NCD",
+    "NPCDCS",
+    "non-communicable diseases",
+    "lifestyle diseases",
+    "population-based screening",
+    "CBAC",
+    "75/25 initiative",
+    "IHCI",
+    "India Hypertension Control Initiative",
+    "COTPA 2003",
+    "trans fat",
+    "Eat Right India",
+    "Fit India",
+    "WHO best buys",
+    "25 by 25",
+    "5x5 agenda",
+    "ICMR-INDIAB",
+    "Rose population strategy",
+    "NCD clinic",
+    "tobacco cessation",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Non-communicable diseases (NCDs)** are chronic diseases not passed from person to person, resulting from genetic, physiological, environmental and behavioural factors; 'lifestyle disease' stresses the **modifiable behavioural** causes. [WHO NCD fact sheet 2024]",
+        "NCDs killed about **43 million people in 2021 - about 75% of non-pandemic deaths worldwide**; **18 million died before age 70**, and **82% of these premature deaths occurred in low- and middle-income countries**. [WHO NCD fact sheet 2024]",
+        "The four big killers are **cardiovascular disease (about 19 million deaths), cancers (10 million), chronic respiratory disease (4 million) and diabetes (2 million, including diabetic kidney disease)**. [WHO NCD fact sheet 2024]",
+        "In India NCDs cause **about 63-65% of all deaths**, with ischaemic heart disease, COPD, stroke and diabetes leading the list. [ICMR-PHFI-IHME India State-level Disease Burden; WHO 2022]",
+        "**ICMR-INDIAB (2023, 1.1 lakh adults)**: diabetes **11.4% (about 101 million)**, prediabetes **15.3% (136 million)**, hypertension **35.5% (315 million)**, generalised obesity **28.6%** and abdominal obesity **39.5%**. [ICMR-INDIAB, Lancet Diabetes Endocrinol 2023]",
+        "**GATS-2 (2016-17)**: **28.6% of adults (about 26.7 crore) use tobacco** - smokeless 21.4%, smoking 10.7%; **GYTS-4 (2019)** found 8.5% of school students aged 13-15 used tobacco. [GATS-2 2017; GYTS-4 2019]",
+        "Indians eat roughly **8 g of salt a day** against the WHO limit of **under 5 g/day**, and about half of adults are insufficiently active in several urban surveys. [ICMR-NIE salt study 2023]",
+        "NCDs strike Indians **about a decade earlier** than in high-income countries, so many deaths fall in the productive 30-69 age group - the economic case for prevention. [Park 28e]",
+      ],
+    },
+    {
+      heading: "Risk factors - the shared causal web",
+      points: [
+        "**Behavioural (modifiable)**: tobacco use, unhealthy diet (high salt, sugar, trans-fat, low fruit and vegetables), physical inactivity and harmful use of alcohol - the four named by WHO. [WHO GAP 2013-2030]",
+        "**Air pollution** was added as the fifth risk factor in the **'5x5' agenda** (UN High-Level Meeting 2018), with mental health as the fifth disease group. [UN HLM 2018]",
+        "**Metabolic (intermediate)**: raised blood pressure, raised blood glucose, raised lipids and overweight/obesity - the leading metabolic driver of NCD deaths globally is **raised blood pressure**. [WHO NCD fact sheet 2024]",
+        "**Non-modifiable**: age, sex, family history, ethnicity - South Asians have more **visceral fat, insulin resistance and premature CAD** at lower BMI. [Harrison 22e]",
+        "**Social determinants**: urbanisation, sedentary jobs, cheap ultra-processed food, marketing of tobacco, alcohol and sugary drinks, poverty and low health literacy. [WHO 2023]",
+        "**Early-life factors**: low birth weight and later rapid weight gain raise adult diabetes and CVD risk (Barker hypothesis; Yajnik's **thin-fat Indian baby**). [Yajnik, Lancet 2004]",
+        "Risk factors **cluster and multiply** - a smoker with hypertension and diabetes has far more than additive risk, so risk is assessed as **total cardiovascular risk** (WHO/ISH charts). [WHO HEARTS 2020]",
+      ],
+    },
+    {
+      heading: "Mechanism - why lifestyle causes disease",
+      points: [
+        "**Epidemiological transition** (Omran 1971): as societies develop, the burden shifts from infections and undernutrition to degenerative and man-made diseases; India now carries a **double burden**. [Park 28e]",
+        "**Nutrition transition**: traditional diets are replaced by refined cereals, edible oil, sugar and processed food, raising energy density and salt intake. [Popkin, Lancet 2012]",
+        "**Visceral adiposity** releases free fatty acids and adipokines (low adiponectin, high TNF-alpha, IL-6), producing **insulin resistance**, hepatic steatosis and dyslipidaemia - the metabolic syndrome. [Harrison 22e]",
+        "**High salt** expands extracellular volume and raises vascular resistance in salt-sensitive people; **potassium-poor diets** worsen it. [Harrison 22e]",
+        "**Tobacco** causes endothelial dysfunction, oxidative stress, thrombosis and carcinogen exposure; risk of MI falls by about half within a year of quitting. [Harrison 22e]",
+        "**Physical inactivity** reduces muscle glucose uptake and HDL, raises weight and BP; regular activity improves insulin sensitivity independent of weight loss. [WHO PA guidelines 2020]",
+        "These shared mechanisms explain why **one set of lifestyle measures prevents several diseases at once** - the rationale for an integrated NCD programme rather than disease-by-disease silos. [WHO GAP 2013-2030]",
+      ],
+    },
+    {
+      heading: "Classification of strategies - the levels examiners ask",
+      points: [
+        "Strategies are written at three levels: **legal/policy (population)**, **community** and **individual** - and mapped to primordial, primary, secondary and tertiary prevention. [Park 28e]",
+        "**Population (mass) strategy** (Geoffrey Rose) shifts the **whole risk-factor distribution** - salt reformulation, tobacco tax; small individual benefit, big community benefit (**prevention paradox**); see the Levels of Prevention topic. [Rose 1985]",
+        "**High-risk strategy** finds and treats individuals at the top of the distribution - screening at 30, statins for high CV risk; motivates individuals but leaves causes of incidence untouched. [Rose 1985]",
+        "**Secondary prevention** strategy: early diagnosis and standard treatment to prevent complications (NP-NCD screening and protocol treatment). [NP-NCD OG 2023]",
+        "WHO **'best buys'** (Appendix 3 of the Global Action Plan, updated and endorsed at WHA76 in 2023) are the most cost-effective interventions: **tobacco and alcohol taxes, smoke-free laws, advertising bans, salt reduction, trans-fat elimination, and drug therapy with counselling for high-risk people**. [WHO Appendix 3, 2023]",
+        "**Health in All Policies** - transport, agriculture, food, urban planning and education are as important as health services for NCD control. [WHO 2023]",
+      ],
+    },
+    {
+      heading: "NP-NCD - history, aims and structure",
+      points: [
+        "**NPCDCS** (National Programme for Prevention and Control of Cancer, Diabetes, Cardiovascular Diseases and Stroke) was launched in **2010** in 100 districts and expanded to all districts under NHM. [MoHFW 2010]",
+        "It was **renamed NP-NCD in 2023** with new **Operational Guidelines 2023-2030**, widening scope to **CKD, COPD, NAFLD, STEMI and stroke care** and aligning to SDG 3.4. [NP-NCD OG 2023]",
+        "Aims: **health promotion**, **population-based screening**, early diagnosis and **standard treatment**, capacity building, and a continuum of care from village to tertiary centre. [NP-NCD OG 2023]",
+        "**Community level**: ASHA enumerates and fills the **Community Based Assessment Checklist (CBAC)**; **Ayushman Arogya Mandir (SHC and PHC)** screens, initiates and refills treatment. [NP-NCD OG 2023]",
+        "**CHC and district hospital**: **NCD clinics** for diagnosis, initiation and complications; **cardiac care units** and **district day-care cancer centres**; tertiary cancer care through State Cancer Institutes and TCCCs. [NP-NCD OG 2023]",
+        "**National NCD portal** (with ABHA linkage) records each screened person and follow-up; free drugs and diagnostics come through the Free Drugs and Diagnostics Service Initiatives. [MoHFW 2024]",
+        "The **India Hypertension Control Initiative (IHCI, 2017)** with ICMR and WHO pioneered simple **drug-and-dose-specific protocols**, now adopted in NP-NCD. [IHCI 2023]",
+      ],
+    },
+    {
+      heading: "Population-based screening and service package",
+      points: [
+        "**Everyone aged 30 years and above** is screened for **hypertension, diabetes and the three common cancers (oral, breast, cervix)**; the cancer screening details are in the Cancer Screening in India topic. [NP-NCD OG 2023]",
+        "**CBAC** scores age, tobacco, alcohol, waist circumference, physical activity and family history; a **score above 4** flags priority, but everyone 30+ is offered BP and glucose checks. [NP-NCD OG 2023]",
+        "**Hypertension screen**: BP 140/90 mmHg or more on screening is referred to the MO for confirmation. [NP-NCD OG 2023]",
+        "**Diabetes screen**: **random capillary glucose 140 mg/dL or more** is screen-positive and confirmed by fasting plasma glucose (126 mg/dL or more) or HbA1c (6.5% or more). [NP-NCD OG 2023]",
+        "Screening interval is **yearly for hypertension and diabetes** and **every 5 years for the cancers**. [NP-NCD OG 2023]",
+        "The **intensive national NCD screening campaign (20 February - 31 March 2025)** aimed to screen all adults 30+ for hypertension, diabetes and the three cancers. [MoHFW 2025]",
+        "The **75/25 initiative** (launched World Hypertension Day, 17 May 2023) aimed to place **75 million people with hypertension or diabetes on standard care by 2025**. [MoHFW 2023]",
+      ],
+    },
+    {
+      heading: "Legal and policy (population) level strategies",
+      points: [
+        "**COTPA 2003**: **Section 4** bans smoking in public places, **Section 5** bans direct and indirect advertising, **Section 6(a)** bans sale to persons under 18 and **6(b)** within 100 yards of educational institutions, **Section 7** mandates pictorial warnings (now **85% of the pack front and back**). [COTPA 2003; Rules 2014]",
+        "**Prohibition of Electronic Cigarettes Act 2019 (PECA)** bans manufacture, sale, import and advertising of e-cigarettes. [PECA 2019]",
+        "**FSSAI trans-fat regulation**: industrially produced trans-fat limited to **not more than 2% of total fat in oils and fats (from 1 January 2021) and in all foods (from 1 January 2022)**. [FSSAI 2021]",
+        "**Fiscal measures**: high GST and cess on tobacco and a **40% GST slab for aerated and sugar-added beverages from 22 September 2025**; WHO recommends tobacco tax of **at least 75% of retail price**. [GST Council 2025; WHO 2023]",
+        "**Food labelling and reformulation**: FSSAI labelling and display regulations (2020), salt and sugar reduction targets, restriction of junk food sale and advertising **within 50 m of schools** (FSSAI school food regulations 2020). [FSSAI 2020]",
+        "**Alcohol control**: state excise taxes, licensing and outlet hours, and the drink-driving limit of **30 mg per 100 mL blood** under the Motor Vehicles Act. [MV Act 1988 s185]",
+        "**Air-quality laws and the National Clean Air Programme (2019)**, clean cooking fuel (PM Ujjwala Yojana, 2016) address the fifth risk factor. [MoEFCC 2019]",
+        "**Built environment**: cycle tracks, footpaths, parks and safe public transport under Smart Cities and urban planning policies - legal-level primordial prevention. [WHO 2023]",
+      ],
+    },
+    {
+      heading: "Community level strategies",
+      points: [
+        "**Health promotion through IEC and mass media** - World Hypertension Day, World Diabetes Day, World No Tobacco Day, and the NP-NCD communication package. [NP-NCD OG 2023]",
+        "**Ayushman Arogya Mandirs** run **wellness sessions** - yoga, meditation, cycling clubs, healthy cooking demonstrations - as part of their service package. [AB-HWC OG 2018]",
+        "**Eat Right India (FSSAI, 2018)** - 'Safe food, healthy diets, sustainable food'; Eat Right Campus and Eat Right School certification. [FSSAI 2018]",
+        "**Fit India Movement (29 August 2019)** and **International Day of Yoga (21 June)** promote mass physical activity; **Khelo India** builds sports participation in youth. [MoYAS 2019]",
+        "**School health**: tobacco-free educational institutions guidelines, physical education periods, and **'sugar boards' in CBSE schools (2025)** showing daily sugar limits. [MoE/CBSE 2025]",
+        "**Workplace wellness** - canteen menus, screening camps, tobacco-free workplace policies; **community mobilisation** through Panchayats, SHGs and Village Health Sanitation and Nutrition Committees. [NP-NCD OG 2023]",
+        "**Anti-obesity call (2025)** to cut cooking oil consumption by **10%**, carried through community and media campaigns. [MoHFW 2025]",
+      ],
+    },
+    {
+      heading: "Individual level strategies - lifestyle counselling in the OPD",
+      points: [
+        "**Diet**: salt **under 5 g/day** (about one level teaspoon), fruit and vegetables **at least 400 g/day**, free sugars **under 10% of energy (ideally under 5%)**, limit saturated fat and avoid trans-fat; **DASH**-type pattern lowers SBP by about 8-14 mmHg. [WHO 2023; ICMR-NIN Dietary Guidelines 2024]",
+        "**Physical activity**: adults **150-300 minutes of moderate or 75-150 minutes of vigorous activity a week**, plus muscle strengthening on 2 or more days; 'every move counts'. [WHO PA guidelines 2020]",
+        "**Weight**: Asian Indian cut-offs - **overweight BMI 23-24.9, obesity 25 or more**; **waist 90 cm or more in men, 80 cm or more in women** marks abdominal obesity; 5-10% weight loss improves BP and glucose. [Consensus guidelines for Asian Indians 2009; ICMR-NIN 2024]",
+        "**Tobacco**: brief advice by the **5 As** (Ask, Advise, Assess, Assist, Arrange) for those ready and **5 Rs** (Relevance, Risks, Rewards, Roadblocks, Repetition) for those not ready; National Tobacco Quitline **1800-112-356** and **mCessation** (missed call 011-22901701). [NTCP 2023]",
+        "**Alcohol**: screen with **AUDIT**; give brief intervention; no level of alcohol is considered safe for health. [WHO 2023]",
+        "**Sleep, stress and screen time**: 7-9 hours sleep, yoga and stress management; avoid prolonged sitting. [WHO 2020]",
+        "**Self-monitoring and adherence**: home BP and glucose monitoring, pill organisers, ASHA follow-up, and family involvement. [IHCI 2023]",
+      ],
+    },
+    {
+      heading: "Management in OPD - NP-NCD standard treatment protocols",
+      points: [
+        "**Hypertension (IHCI protocol)**: start **amlodipine 5 mg once daily**, step to 10 mg, then add **telmisartan 40 mg**, then 80 mg, then add **chlorthalidone 12.5 mg** (or HCTZ 12.5-25 mg); review every 2-4 weeks until BP under 140/90. [IHCI 2023]",
+        "If the patient has **diabetes, CKD with proteinuria or CAD**, start with an ARB/ACE inhibitor (telmisartan) rather than amlodipine. [IHCI 2023]",
+        "**Type 2 diabetes**: **metformin 500 mg once or twice daily with food**, titrate to 1 g twice daily; add **glimepiride 1-4 mg** (sulfonylurea) when HbA1c remains above target; insulin at higher centres when needed. [NP-NCD STW 2023]",
+        "**Statin**: **atorvastatin 10-20 mg at night** for diabetics aged 40+ and for high total CV risk; high-intensity 40-80 mg after MI or stroke. [WHO HEARTS 2020; NP-NCD STW 2023]",
+        "**Aspirin 75 mg daily** only for **secondary prevention** (established CAD, ischaemic stroke) - not for primary prevention in most people. [WHO HEARTS 2020]",
+        "Targets: **BP under 140/90** for most (under 130/80 in diabetes/CKD where tolerated), **HbA1c around 7%**, LDL lower according to risk. [ICMR STW 2023]",
+        "Hypertension and diabetes care can be refilled at the **AAM-SHC** by the CHO for **30 days at a time** once stable. [NP-NCD OG 2023]",
+      ],
+    },
+    {
+      heading: "IPD, emergency and referral level care",
+      points: [
+        "**Admit**: hypertensive emergency (BP 180/120 or more with acute target-organ damage), DKA or HHS, acute coronary syndrome, stroke, acute heart failure, diabetic foot with sepsis. [ICMR STW 2023]",
+        "**STEMI care under NP-NCD**: hub-and-spoke model with **thrombolysis (tenecteplase) at spoke hospitals** and PCI at hubs (the Tamil Nadu and Punjab STEMI programmes are models). [NP-NCD OG 2023]",
+        "**Stroke**: FAST recognition; thrombolysis within **4.5 hours** at stroke-ready district hospitals with CT. [ICMR Stroke STW 2023]",
+        "District **cardiac care units** and **dialysis under the PM National Dialysis Programme (2016)** support tertiary NCD complications. [MoHFW 2016]",
+        "**Palliative care** for advanced cancer, heart failure and COPD is part of the NCD continuum. [NPPC 2023]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Pregnancy**: screen all for **GDM (DIPSI 75 g, 2-hour value 140 mg/dL or more)** and hypertension; ACE inhibitors and ARBs are contraindicated, use labetalol, nifedipine or methyldopa. [MoHFW GDM 2018]",
+        "**Children and adolescents**: prevention is primordial - school food, play, no tobacco; RBSK and the School Health and Wellness Programme screen for obesity. [RBSK 2013]",
+        "**Elderly**: frailty, polypharmacy and orthostatic hypotension - individualise targets and deprescribe; the National Programme for Health Care of the Elderly links with NP-NCD. [NPHCE 2023]",
+        "**Urban poor**: high tobacco and alcohol use, poor access - urban AAMs and NUHM extend NCD screening. [NUHM 2023]",
+        "**Resource-limited setting**: use **WHO/ISH risk charts without cholesterol**, fixed-dose protocols and free drugs from the essential medicines list. [WHO HEARTS 2020]",
+        "**Women**: breast and cervical screening, plus heavier impact of indoor air pollution from biomass fuel. [NP-NCD OG 2023]",
+      ],
+    },
+    {
+      heading: "Complications, outcomes and programme monitoring",
+      points: [
+        "Uncontrolled hypertension and diabetes lead to **MI, stroke, heart failure, CKD, retinopathy, neuropathy and amputation**; NCDs also cause catastrophic out-of-pocket spending. [Harrison 22e]",
+        "Programme indicators: **coverage of screening among people 30+**, number on treatment, **proportion with controlled BP (under 140/90) and glucose** at last visit, and loss to follow-up. [IHCI 2023]",
+        "IHCI districts reported BP control rising from about one-quarter toward half of registered patients with protocol-based care. [IHCI 2023]",
+        "Follow-up: **monthly** visits until controlled, then every 3 months; annual **urine albumin, creatinine, lipid profile, fundus and foot examination** for diabetics. [ICMR STW 2023]",
+        "The main programme leak is **loss between screening and treatment** - tracked through the NCD portal and ASHA home visits. [NP-NCD OG 2023]",
+      ],
+    },
+    {
+      heading: "Targets and global frameworks",
+      points: [
+        "**WHO Global Action Plan 2013-2020** (extended to **2030**) set **9 voluntary targets**, headlined by a **25% relative reduction in premature mortality from the four main NCDs by 2025 ('25 by 25')**. [WHO GAP 2013]",
+        "Other WHO targets: 30% relative reduction in salt intake and tobacco use, 10% reduction in harmful alcohol use and in insufficient activity, **25% fall in raised BP**, **halt the rise in diabetes and obesity**, 50% drug therapy for eligible people, 80% availability of essential NCD medicines and technologies. [WHO GAP 2013]",
+        "**SDG 3.4**: reduce premature NCD mortality by **one-third by 2030** and promote mental health. [UN SDG 2015]",
+        "India's **National Monitoring Framework (2013)** and **National Multisectoral Action Plan (2017-2022)** set **10 national targets and 21 indicators**, adding household air pollution. [MoHFW 2017]",
+        "The **4th UN High-Level Meeting on NCDs (September 2025)** adopted a political declaration with new targets for **2030** (tobacco users, hypertension control, mental health). [UN HLM4 2025]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates (2023-2026)",
+      points: [
+        "**NP-NCD Operational Guidelines 2023-2030** replaced NPCDCS and added CKD, COPD, NAFLD, STEMI and stroke. [MoHFW 2023]",
+        "**75/25 initiative (2023)** for 75 million people on standard hypertension and diabetes care by 2025. [MoHFW 2023]",
+        "**ICMR-NIN Dietary Guidelines for Indians 2024** - 17 guidelines including salt and sugar limits and reading food labels. [ICMR-NIN 2024]",
+        "**WHO best buys updated (WHA76, 2023)**, including more alcohol and diet measures. [WHO 2023]",
+        "**National NCD screening campaign (Feb-Mar 2025)** and the **Union Budget 2025-26** pledge of **day-care cancer centres in all district hospitals within 3 years**. [MoHFW 2025]",
+        "**GST reform (22 September 2025)**: a 40% slab for sugar-added and aerated drinks and tobacco products - a fiscal 'best buy'. [GST Council 2025]",
+        "**UN HLM4 political declaration (2025)** on NCDs and mental health sets 2030 targets. [UN 2025]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "The PYQ asked **strategies for lifestyle disorders at legal, individual and community levels** - answer with a three-column table and Indian examples under each. [DNB FM PYQ]",
+        "Name the **laws** precisely: **COTPA 2003 sections 4-7, PECA 2019, FSSAI trans-fat 2%, Motor Vehicles Act drink-driving limit**. [COTPA 2003]",
+        "Mention **Rose's population and high-risk strategies** and the **prevention paradox** for extra marks. [Rose 1985]",
+        "Common mistake: still calling it **NPCDCS** - the current name is **NP-NCD (2023)**. [MoHFW 2023]",
+        "Quote the **screening age (30+)**, the **CBAC cut-off (above 4)** and the **RBS screen-positive value (140 mg/dL)**. [NP-NCD OG 2023]",
+        "Draw the **continuum of care** from ASHA to tertiary centre and the **WHO 9 targets**. [WHO GAP 2013]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Strategies for lifestyle disease control at three levels",
+      columns: ["Risk factor", "Legal / policy level", "Community level", "Individual level"],
+      rows: [
+        ["Tobacco", "COTPA 2003, PECA 2019, 85% pictorial warning, high tax", "Tobacco-free schools and villages, World No Tobacco Day", "5 As / 5 Rs, quitline 1800-112-356, NRT, varenicline"],
+        ["Unhealthy diet", "FSSAI trans-fat 2%, labelling, junk food curbs near schools, sugary drink tax", "Eat Right India, sugar boards, cooking demonstrations", "Salt under 5 g, 400 g fruit and vegetables, DASH"],
+        ["Physical inactivity", "Urban planning, cycle tracks, parks, PE periods", "Fit India, Yoga Day, AAM wellness sessions, Khelo India", "150-300 min moderate activity per week"],
+        ["Alcohol", "Excise tax, licensing, drink-driving limit 30 mg/100 mL", "De-addiction camps, SHG action", "AUDIT screening, brief intervention"],
+        ["Air pollution", "NCAP 2019, Ujjwala clean fuel", "Clean cooking awareness", "Avoid biomass smoke, masks on high-AQI days"],
+        ["Raised BP, glucose, lipids", "Free drugs and diagnostics, essential medicines", "CBAC by ASHA, screening camps", "Protocol treatment, home monitoring"],
+      ],
+    },
+    {
+      heading: "NP-NCD service delivery by level",
+      columns: ["Level", "Who", "What is done"],
+      rows: [
+        ["Community", "ASHA", "Enumeration, CBAC, awareness, follow-up and adherence"],
+        ["AAM-SHC", "CHO, ANM, MPW", "Screen BP, RBS, oral, breast, VIA; refill drugs for 30 days"],
+        ["AAM-PHC", "Medical officer", "Confirm diagnosis, start protocol treatment, refer"],
+        ["CHC / district hospital", "NCD clinic team", "Complications, CCU, day-care cancer centre, dialysis"],
+        ["Tertiary", "Medical college, SCI, TCCC", "Advanced cardiac, stroke, oncology care"],
+      ],
+    },
+    {
+      heading: "Drugs used under NP-NCD protocols",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Amlodipine", "5 mg orally once daily", "Increase to 10 mg after 2-4 weeks if BP above 140/90", "Ankle oedema, flushing; avoid in severe aortic stenosis"],
+        ["Telmisartan", "40 mg orally once daily", "Increase to 80 mg", "Hyperkalaemia, raised creatinine; contraindicated in pregnancy"],
+        ["Chlorthalidone", "12.5 mg orally once daily", "Up to 25 mg", "Hypokalaemia, hyponatraemia, hyperuricaemia, gout"],
+        ["Metformin", "500 mg orally once or twice daily with food", "Titrate to 1 g twice daily", "GI upset, B12 deficiency; stop if eGFR under 30"],
+        ["Glimepiride", "1 mg orally before breakfast", "Up to 4 mg daily", "Hypoglycaemia, weight gain; caution in elderly and CKD"],
+        ["Atorvastatin", "10-20 mg orally at night", "40-80 mg after MI or stroke; lifelong", "Myalgia, raised transaminases; avoid in pregnancy"],
+        ["Nicotine gum", "2 mg (4 mg if first cigarette within 30 min of waking), chew and park", "8-12 weeks, then taper", "Jaw ache, hiccups, dyspepsia"],
+        ["Varenicline", "0.5 mg once daily days 1-3, twice daily days 4-7, then 1 mg twice daily", "12 weeks", "Nausea, vivid dreams; reduce dose if eGFR under 30"],
+      ],
+    },
+    {
+      heading: "Key cut-offs used in NP-NCD screening",
+      columns: ["Parameter", "Cut-off", "Action"],
+      rows: [
+        ["Age for screening", "30 years and above", "Offer BP, glucose and cancer screens"],
+        ["CBAC score", "Above 4", "Priority for screening"],
+        ["Blood pressure", "140/90 mmHg or more", "Confirm on repeat; start protocol"],
+        ["Random capillary glucose", "140 mg/dL or more", "Confirm with FPG 126 or more, or HbA1c 6.5% or more"],
+        ["BMI (Asian Indian)", "23 overweight; 25 obesity", "Diet and activity counselling"],
+        ["Waist circumference", "90 cm men; 80 cm women", "Abdominal obesity - assess metabolic risk"],
+      ],
+    },
+    {
+      heading: "WHO 2025 NCD targets (Global Action Plan) at a glance",
+      columns: ["Target area", "Relative change by 2025"],
+      rows: [
+        ["Premature mortality from 4 NCDs", "25% reduction"],
+        ["Harmful use of alcohol", "At least 10% reduction"],
+        ["Insufficient physical activity", "10% reduction"],
+        ["Salt/sodium intake", "30% reduction"],
+        ["Tobacco use (15+)", "30% reduction"],
+        ["Raised blood pressure", "25% reduction (or contain)"],
+        ["Diabetes and obesity", "Halt the rise"],
+        ["Drug therapy and counselling", "At least 50% of eligible people"],
+        ["Essential NCD medicines and technologies", "80% availability"],
+      ],
+    },
+  ],
+  redFlags: [
+    "BP 180/120 mmHg or more with headache, chest pain, breathlessness, visual loss or neurological deficit - hypertensive emergency, refer now",
+    "Random glucose above 300 mg/dL with vomiting, drowsiness or ketonuria - suspected DKA or HHS",
+    "Chest pain lasting over 20 minutes in a known hypertensive or diabetic - ECG and STEMI pathway",
+    "Sudden facial droop, arm weakness or speech difficulty - FAST, stroke-ready hospital within the 4.5-hour window",
+    "Diabetic foot ulcer with spreading cellulitis, gangrene or fever",
+    "Oral ulcer or white/red patch over 2 weeks, hard breast lump or post-coital bleeding on screening - urgent biopsy pathway",
+    "Rising creatinine or hyperkalaemia after starting telmisartan",
+  ],
+  pearls: [
+    "**NPCDCS 2010, renamed NP-NCD 2023**; screens everyone **30+**.",
+    "**4 behavioural risks + air pollution; 4 diseases + mental health** = the **5x5 agenda**.",
+    "**25 by 25** (WHO) and **one-third by 2030** (SDG 3.4).",
+    "COTPA: **4 public smoking, 5 ads, 6 minors and 100 yards, 7 warnings**.",
+    "Trans-fat: **not more than 2%** of fat in all foods since January 2022.",
+    "IHCI ladder: **amlodipine 5 - 10, add telmisartan 40 - 80, add chlorthalidone 12.5**.",
+    "Rose: **population strategy shifts the curve; prevention paradox**.",
+    "**75/25**: 75 million on standard care by 2025.",
+    "Asian Indian obesity: **BMI 25**, waist **90/80 cm**.",
+  ],
+  mcqs: [
+    {
+      id: "preventive-np-ncd-q1",
+      stem: "Under NP-NCD, population-based screening for hypertension, diabetes and common cancers is offered to which group?",
+      options: [
+        "All persons aged 18 years and above",
+        "Only persons with a CBAC score above 4",
+        "All persons aged 30 years and above",
+        "All persons aged 40 years and above with a family history",
+      ],
+      answer: 2,
+      explanation:
+        "NP-NCD offers population-based screening to everyone aged 30 years and above. The CBAC score above 4 only flags priority - everyone 30+ is still offered BP and glucose checks - so restricting screening to high scorers is wrong. An age of 18 or 40 with family history does not match the programme rule.",
+      difficulty: "easy",
+    },
+    {
+      id: "preventive-np-ncd-q2",
+      stem: "Which section of COTPA 2003 prohibits the sale of tobacco products to persons under 18 years of age?",
+      options: [
+        "Section 4",
+        "Section 6(a)",
+        "Section 5",
+        "Section 7",
+      ],
+      answer: 1,
+      explanation:
+        "Section 6(a) of COTPA bans sale to persons under 18, and 6(b) bans sale within 100 yards of educational institutions. Section 4 prohibits smoking in public places, Section 5 bans tobacco advertising, and Section 7 mandates the pictorial health warnings on packs.",
+      difficulty: "moderate",
+    },
+    {
+      id: "preventive-np-ncd-q3",
+      stem: "Reduction of salt content in packaged foods by regulation, leading to a small fall in mean blood pressure of the entire population, is an example of:",
+      options: [
+        "Population (mass) strategy",
+        "High-risk strategy",
+        "Secondary prevention",
+        "Tertiary prevention",
+      ],
+      answer: 0,
+      explanation:
+        "Rose's population strategy shifts the whole distribution of a risk factor, such as BP, by acting on everyone through policy like salt reformulation. The high-risk strategy screens and treats individuals at the top of the distribution; secondary prevention is early diagnosis and treatment; tertiary prevention limits disability from established disease.",
+      difficulty: "easy",
+    },
+    {
+      id: "preventive-np-ncd-q4",
+      stem: "According to the India Hypertension Control Initiative protocol, a newly diagnosed hypertensive adult without diabetes or CKD whose BP remains 150/94 mmHg on amlodipine 10 mg daily should next receive:",
+      options: [
+        "Chlorthalidone 12.5 mg added",
+        "Atenolol 50 mg added",
+        "Telmisartan 40 mg added",
+        "Amlodipine increased to 20 mg",
+      ],
+      answer: 2,
+      explanation:
+        "The IHCI ladder is amlodipine 5 mg then 10 mg, then add telmisartan 40 mg then 80 mg, and only then add chlorthalidone 12.5 mg. Amlodipine above 10 mg is not used, beta-blockers like atenolol are not first or second step without a specific indication, and the diuretic comes after the ARB in the protocol.",
+      difficulty: "moderate",
+    },
+    {
+      id: "preventive-np-ncd-q5",
+      stem: "The FSSAI regulation on industrial trans-fatty acids in India limits their content to:",
+      options: [
+        "Not more than 5% of total fat",
+        "Not more than 1% of total energy",
+        "Not more than 10% of total fat",
+        "Not more than 2% of total fat in all foods",
+      ],
+      answer: 3,
+      explanation:
+        "FSSAI limited industrial trans-fat to 2% of total fat in oils and fats from January 2021 and in all foods from January 2022, in line with WHO's REPLACE package. The 5% limit was the older interim limit; under 1% of total energy is WHO's intake recommendation for individuals, not the regulatory limit; 10% is unrelated.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "preventive-np-ncd-t1",
+      paper: "IV",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "less-common",
+      question:
+        "What are lifestyle diseases? Describe the strategies for prevention and control of lifestyle disorders at the legal, community and individual levels, and outline the NP-NCD programme.",
+      openingLines: [
+        "Lifestyle diseases are chronic non-communicable diseases - CVD, diabetes, cancers, chronic respiratory disease and stroke - caused largely by tobacco, unhealthy diet, physical inactivity, harmful alcohol and air pollution.",
+        "They cause about 63-65% of deaths in India (ICMR-INDIAB 2023: diabetes 11.4%, hypertension 35.5%) and are controlled by legal, community and individual strategies delivered under NP-NCD (2023).",
+      ],
+      answer: [
+        {
+          heading: "Definition and burden",
+          points: [
+            "WHO definition; 43 million global deaths (2021); India 63-65% of deaths.",
+            "ICMR-INDIAB 2023 and GATS-2 figures.",
+          ],
+        },
+        {
+          heading: "Risk factors and rationale",
+          points: [
+            "Four behavioural risks plus air pollution; metabolic risks; early-life programming.",
+            "Shared risks justify an integrated programme; Rose population vs high-risk strategy.",
+          ],
+        },
+        {
+          heading: "Legal / policy level",
+          points: [
+            "COTPA 2003 sections 4-7, PECA 2019, tobacco and sugary drink taxes.",
+            "FSSAI trans-fat 2%, labelling, school food rules; drink-driving limit; NCAP, Ujjwala; urban planning.",
+          ],
+        },
+        {
+          heading: "Community level",
+          points: [
+            "IEC and health days; Eat Right India; Fit India; Yoga Day; AAM wellness sessions.",
+            "School and workplace programmes; Panchayat, SHG and VHSNC mobilisation; CBAC by ASHA.",
+          ],
+        },
+        {
+          heading: "Individual level",
+          points: [
+            "Salt under 5 g, 400 g fruit and vegetables, DASH; 150-300 min activity; Asian BMI and waist targets.",
+            "5 As / 5 Rs, quitline, NRT, varenicline; AUDIT and brief intervention; screening and protocol treatment.",
+          ],
+        },
+        {
+          heading: "NP-NCD outline",
+          points: [
+            "NPCDCS 2010 renamed NP-NCD 2023; scope now includes CKD, COPD, NAFLD, STEMI, stroke.",
+            "Screen all 30+; continuum from ASHA to tertiary; NCD portal; 75/25 initiative; IHCI protocol.",
+          ],
+        },
+        {
+          heading: "Targets and conclusion",
+          points: [
+            "WHO 25 by 25 and 9 targets; SDG 3.4; India's 10 targets and 21 indicators.",
+            "Control needs Health in All Policies plus primary care.",
+          ],
+        },
+      ],
+      mustDraw: [
+        "Three-column table: legal, community and individual strategies against each risk factor",
+        "NP-NCD continuum of care from ASHA to tertiary centre",
+      ],
+      markSplit: [
+        { part: "Definition, burden and risk factors", marks: 2 },
+        { part: "Legal / policy measures", marks: 2 },
+        { part: "Community measures", marks: 2 },
+        { part: "Individual measures", marks: 2 },
+        { part: "NP-NCD outline and targets", marks: 2 },
+      ],
+      keywords: ["lifestyle disease", "NP-NCD", "COTPA", "FSSAI", "Rose", "CBAC", "75/25"],
+    },
+    {
+      id: "preventive-np-ncd-t2",
+      paper: "IV",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "less-common",
+      question: "Write a short note on population-based screening under the NP-NCD programme.",
+      openingLines: [
+        "Population-based screening under NP-NCD offers every person aged 30 and above screening for hypertension, diabetes and oral, breast and cervical cancer at the Ayushman Arogya Mandir.",
+        "ASHA enumerates households and fills the CBAC; screen-positives are confirmed by the medical officer and placed on standard treatment.",
+      ],
+      answer: [
+        {
+          heading: "Rationale",
+          points: [
+            "High hidden burden (iceberg) - half of hypertensives unaware; early treatment prevents complications.",
+          ],
+        },
+        {
+          heading: "Process",
+          points: [
+            "Enumeration and CBAC by ASHA (score above 4 = priority).",
+            "BP yearly, RBS yearly (140 mg/dL or more positive), OVE, CBE, VIA every 5 years.",
+            "Confirmation at PHC; treatment by protocol; refills at AAM-SHC; entry on NCD portal.",
+          ],
+        },
+        {
+          heading: "Monitoring",
+          points: [
+            "Coverage, screen-positive rate, proportion on treatment, BP and glucose control, loss to follow-up.",
+          ],
+        },
+        {
+          heading: "Recent push",
+          points: [
+            "75/25 initiative (2023) and national screening campaign (Feb-Mar 2025).",
+          ],
+        },
+      ],
+      mustDraw: ["Flow: ASHA CBAC - AAM screening - PHC confirmation - treatment and follow-up"],
+      markSplit: [
+        { part: "Rationale", marks: 1 },
+        { part: "Process with cut-offs", marks: 2.5 },
+        { part: "Monitoring and recent initiatives", marks: 1.5 },
+      ],
+      keywords: ["population-based screening", "CBAC", "NP-NCD", "Ayushman Arogya Mandir"],
+    },
+  ],
+  references: [
+    "Park's Textbook of Preventive and Social Medicine, 28th edition, 2025",
+    "MoHFW. National Programme for Prevention and Control of Non-Communicable Diseases (NP-NCD) Operational Guidelines 2023-2030",
+    "ICMR. India Hypertension Control Initiative - treatment protocols and progress report, 2023",
+    "Anjana RM et al. ICMR-INDIAB national cross-sectional study. Lancet Diabetes Endocrinol 2023;11:474-89",
+    "World Health Organization. Global Action Plan for the Prevention and Control of NCDs 2013-2030 and updated Appendix 3 (best buys), 2023",
+    "ICMR-NIN. Dietary Guidelines for Indians, 2024",
+    "Cigarettes and Other Tobacco Products Act 2003 and FSSAI (Trans Fatty Acids) Regulations 2021",
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+  ],
+});
 export default topics;
