@@ -612,7 +612,7 @@ topics.push({
         "**COTPA 2003**: **Section 4** bans smoking in public places, **Section 5** bans direct and indirect advertising, **Section 6(a)** bans sale to persons under 18 and **6(b)** within 100 yards of educational institutions, **Section 7** mandates pictorial warnings (now **85% of the pack front and back**). [COTPA 2003; Rules 2014]",
         "**Prohibition of Electronic Cigarettes Act 2019 (PECA)** bans manufacture, sale, import and advertising of e-cigarettes. [PECA 2019]",
         "**FSSAI trans-fat regulation**: industrially produced trans-fat limited to **not more than 2% of total fat in oils and fats (from 1 January 2021) and in all foods (from 1 January 2022)**. [FSSAI 2021]",
-        "**Fiscal measures**: high GST and cess on tobacco and a **40% GST slab for aerated and sugar-added beverages from 22 September 2025**; WHO recommends tobacco tax of **at least 75% of retail price**. [GST Council 2025; WHO 2023]",
+        "**Fiscal measures**: high GST and compensation cess on tobacco and a **40% GST slab for aerated and sugar-added beverages from 22 September 2025**; WHO recommends tobacco tax of **at least 75% of retail price**. [GST Council 2025; WHO 2023]",
         "**Food labelling and reformulation**: FSSAI labelling and display regulations (2020), salt and sugar reduction targets, restriction of junk food sale and advertising **within 50 m of schools** (FSSAI school food regulations 2020). [FSSAI 2020]",
         "**Alcohol control**: state excise taxes, licensing and outlet hours, and the drink-driving limit of **30 mg per 100 mL blood** under the Motor Vehicles Act. [MV Act 1988 s185]",
         "**Air-quality laws and the National Clean Air Programme (2019)**, clean cooking fuel (PM Ujjwala Yojana, 2016) address the fifth risk factor. [MoEFCC 2019]",
@@ -681,7 +681,7 @@ topics.push({
       points: [
         "Uncontrolled hypertension and diabetes lead to **MI, stroke, heart failure, CKD, retinopathy, neuropathy and amputation**; NCDs also cause catastrophic out-of-pocket spending. [Harrison 22e]",
         "Programme indicators: **coverage of screening among people 30+**, number on treatment, **proportion with controlled BP (under 140/90) and glucose** at last visit, and loss to follow-up. [IHCI 2023]",
-        "IHCI districts reported BP control rising from about one-quarter toward half of registered patients with protocol-based care. [IHCI 2023]",
+        "IHCI progress reports show **BP control improving substantially** in districts using protocol-based care, drug supply assurance and patient tracking. [IHCI 2023]",
         "Follow-up: **monthly** visits until controlled, then every 3 months; annual **urine albumin, creatinine, lipid profile, fundus and foot examination** for diabetics. [ICMR STW 2023]",
         "The main programme leak is **loss between screening and treatment** - tracked through the NCD portal and ASHA home visits. [NP-NCD OG 2023]",
       ],
@@ -693,7 +693,7 @@ topics.push({
         "Other WHO targets: 30% relative reduction in salt intake and tobacco use, 10% reduction in harmful alcohol use and in insufficient activity, **25% fall in raised BP**, **halt the rise in diabetes and obesity**, 50% drug therapy for eligible people, 80% availability of essential NCD medicines and technologies. [WHO GAP 2013]",
         "**SDG 3.4**: reduce premature NCD mortality by **one-third by 2030** and promote mental health. [UN SDG 2015]",
         "India's **National Monitoring Framework (2013)** and **National Multisectoral Action Plan (2017-2022)** set **10 national targets and 21 indicators**, adding household air pollution. [MoHFW 2017]",
-        "The **4th UN High-Level Meeting on NCDs (September 2025)** adopted a political declaration with new targets for **2030** (tobacco users, hypertension control, mental health). [UN HLM4 2025]",
+        "The **4th UN High-Level Meeting on NCDs and mental health (September 2025)** negotiated a political declaration proposing **2030 targets** - 150 million fewer tobacco users, 150 million more people with controlled hypertension and 150 million more with access to mental health care. [UN HLM4 2025]",
       ],
     },
     {
@@ -704,8 +704,8 @@ topics.push({
         "**ICMR-NIN Dietary Guidelines for Indians 2024** - 17 guidelines including salt and sugar limits and reading food labels. [ICMR-NIN 2024]",
         "**WHO best buys updated (WHA76, 2023)**, including more alcohol and diet measures. [WHO 2023]",
         "**National NCD screening campaign (Feb-Mar 2025)** and the **Union Budget 2025-26** pledge of **day-care cancer centres in all district hospitals within 3 years**. [MoHFW 2025]",
-        "**GST reform (22 September 2025)**: a 40% slab for sugar-added and aerated drinks and tobacco products - a fiscal 'best buy'. [GST Council 2025]",
-        "**UN HLM4 political declaration (2025)** on NCDs and mental health sets 2030 targets. [UN 2025]",
+        "**GST reform (22 September 2025)**: a **40% slab for aerated and sugar-added beverages** (sin goods) - a fiscal 'best buy'. [GST Council 2025]",
+        "**UN HLM4 (2025)** on NCDs and mental health proposed new 2030 targets for tobacco, hypertension control and mental health. [UN 2025]",
       ],
     },
     {
