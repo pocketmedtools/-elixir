@@ -618,6 +618,208 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "psychiatry-panic-disorder": {
+    checked: "2026-10",
+    updated: [
+      "DSM-5-TR 2022: panic attack specifier; agoraphobia separate diagnosis",
+      "ICD-11 CDDR 2024: panic disorder 6B01",
+      "WFSBP 2023: SSRIs and SNRIs first line; benzodiazepines short-term only",
+      "NICE CG113 (updated 2020): no benzodiazepines for panic disorder; TCA after 12 weeks of SSRI failure",
+      "USPSTF 2023: screen adults up to 64 for anxiety disorders",
+    ],
+    master: {
+      heading: "Panic disorder - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Recurrent unexpected panic attacks plus 1 month or more of worry or avoidance (DSM-5-TR)"],
+        ["Panic attack", "Abrupt surge peaking within minutes; 4 or more of 13 symptoms"],
+        ["Epidemiology", "Lifetime 4-5%; women 2:1; onset early 20s; about 20% of ED chest pain with normal coronaries"],
+        ["Mechanism", "Amygdala fear network; locus coeruleus; Klein CO2 false alarm; Clark catastrophic misinterpretation"],
+        ["Hyperventilation", "Respiratory alkalosis: dizziness, perioral tingling, carpopedal spasm"],
+        ["History", "Peak in 10 min, out of the blue, nocturnal, anticipatory anxiety, avoidance, caffeine, drugs"],
+        ["Mimics", "ACS, SVT, AF, hyperthyroidism, hypoglycaemia, phaeochromocytoma, PE, asthma, TLE, withdrawal"],
+        ["Tests", "ECG, glucose, TSH, CBC, electrolytes; troponin if risk; Holter; PDSS, GAD-7"],
+        ["Acute attack", "Exclude mimics; reassure; slow breathing; no paper bag; lorazepam 1 mg once if extreme"],
+        ["First line", "CBT with interoceptive exposure (7-14 h) and/or SSRI at half dose"],
+        ["Drugs", "Sertraline 25 then 50-200 mg; escitalopram 5 then 10-20 mg; TCA if no response at 12 weeks"],
+        ["Benzodiazepines", "NICE: avoid; WFSBP: short 2-4 week bridge; alprazolam avoided"],
+        ["Duration", "Continue 6-12 months after remission; slow taper"],
+        ["Complications", "Agoraphobia, depression, alcohol and benzodiazepine misuse, suicide"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Panic-like episode - diagnostic flow",
+        steps: [
+          { label: "Sudden palpitations, chest pain, fear of dying", detail: "Vitals, SpO2, capillary glucose, 12-lead ECG" },
+          { label: "First episode over 40, risk factors or abnormal ECG?", detail: "Yes = troponin, cardiac work-up", tone: "warn" },
+          { label: "TSH, CBC, electrolytes; drug and caffeine history", detail: "Holter if palpitations; metanephrines if paroxysmal hypertension", tone: "decision" },
+          { label: "Recurrent unexpected attacks plus 1 month of worry?", detail: "Yes = panic disorder; check agoraphobia", tone: "decision" },
+          { label: "Grade with PDSS; screen PHQ-9 and suicide", detail: "Treat comorbid depression and alcohol use", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Stepped care for panic disorder (NICE CG113)",
+        steps: [
+          { label: "Step 1: recognise and explain", detail: "Name it; not dangerous; reduce caffeine; no repeated cardiac tests" },
+          { label: "Step 2: CBT, SSRI or supported self-help", detail: "CBT 7-14 h; sertraline 25 then 50 mg; escitalopram 5 then 10 mg" },
+          { label: "Step 3: review and switch", detail: "No response at 12 weeks: other SSRI, imipramine or clomipramine", tone: "decision" },
+          { label: "Step 4-5: specialist care", detail: "Two failed treatments, severe agoraphobia, suicide risk, dependence", tone: "warn" },
+        ],
+      },
+      {
+        kind: "cycle",
+        heading: "Clark's vicious circle of panic",
+        steps: [
+          { label: "Trigger: internal or external cue", detail: "Exercise, caffeine, crowd, a thought" },
+          { label: "Perceived threat", detail: "Anxiety rises" },
+          { label: "Bodily sensations", detail: "Palpitations, breathlessness, dizziness" },
+          { label: "Catastrophic misinterpretation", detail: "'I am having a heart attack'", tone: "warn" },
+          { label: "More fear, more sensations", detail: "Broken by CBT and interoceptive exposure", tone: "good" },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Panic attack**: sudden surge of fear **peaking within minutes**, 4 or more of 13 symptoms.",
+            "**Panic disorder**: recurrent **unexpected** attacks plus **1 month** of worry or avoidance.",
+            "Lifetime prevalence **4-5%**; women twice as often; onset in the early 20s.",
+            "About **20%** of ED chest pain with normal coronaries is panic.",
+            "**Agoraphobia** is a separate diagnosis that often coexists.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Overactive **amygdala** with weak prefrontal control drives the alarm.",
+            "**Locus coeruleus** noradrenaline causes palpitations and tremor.",
+            "**Klein**: oversensitive CO2 detector triggers a false suffocation alarm.",
+            "**Hyperventilation** causes alkalosis, dizziness and tingling.",
+            "**Clark**: catastrophic misreading of body sensations fuels a vicious circle.",
+            "Panicogens: **CO2, lactate, yohimbine, caffeine, CCK-4**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Palpitations, chest pain, breathlessness, tingling, dizziness and **fear of dying**.",
+            "Peaks in **10 minutes**, settles in 20-30 minutes.",
+            "**Anticipatory anxiety**, avoidance and safety behaviours follow.",
+            "Ask about **caffeine, alcohol, stimulants** and benzodiazepine use.",
+            "Examination between attacks is **normal**.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**ACS**: older, risk factors, pain over 20 minutes, ECG change, troponin rise.",
+            "**SVT**: on-off palpitations at 150-250/min.",
+            "**Hyperthyroidism**, **hypoglycaemia** and **phaeochromocytoma**.",
+            "**PE, asthma**, temporal lobe epilepsy and withdrawal states.",
+            "**GAD** is continuous worry; phobias give cued attacks.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**ECG**, glucose, TSH, CBC and electrolytes at first presentation.",
+            "**Troponin** if chest pain with risk features.",
+            "**Holter** for recurrent palpitations.",
+            "**PDSS** (0-28) and GAD-7 to grade and follow.",
+            "Avoid **repeated cardiac tests** once disease is excluded.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Explain the diagnosis; say it is **not dangerous**.",
+            "**CBT** 7-14 hours with **interoceptive exposure**.",
+            "**SSRI at half dose**: sertraline 25 mg or escitalopram 5 mg for a week.",
+            "Full effect takes **8-12 weeks**; continue **6-12 months** after remission.",
+            "Cut **caffeine, alcohol, nicotine**; exercise regularly.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "No response at **12 weeks**: another SSRI, venlafaxine, or **imipramine or clomipramine**.",
+            "**NICE**: no benzodiazepines; **WFSBP**: short 2-4 week bridge only.",
+            "Avoid **alprazolam**: rebound, dependence, withdrawal.",
+            "Acute attack: slow breathing, grounding; **no paper bag**.",
+            "Lorazepam **1 mg once** only for an extreme attack.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: CBT first; sertraline if needed; avoid paroxetine early.",
+            "**Elderly**: new onset means look for an organic cause.",
+            "**Heart disease**: sertraline or escitalopram; treat panic too.",
+            "**Asthma or COPD**: avoid benzodiazepines.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Agoraphobia** can leave the patient housebound.",
+            "About **half** develop depression; suicide risk rises with comorbidity.",
+            "Refer after **two failed treatments** or with suicide risk.",
+            "First episode **over 40** with risk factors: cardiac work-up first.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for panic disorder",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Sertraline", "25 mg oral OD, then 50-200 mg", "6-12 months after remission", "Early jitteriness; safe in heart disease"],
+            ["Escitalopram", "5 mg oral OD, then 10-20 mg", "6-12 months after remission", "QT at high dose; 10 mg max over 65"],
+            ["Paroxetine", "10 mg oral OD, then 20-40 mg", "6-12 months; slow taper", "Discontinuation syndrome; avoid early pregnancy"],
+            ["Venlafaxine XR", "37.5 mg then 75-225 mg OD", "Second line", "Raised BP"],
+            ["Clomipramine or imipramine", "10-25 mg at night, up to 75-150 mg", "After 12 weeks SSRI failure", "Anticholinergic, lethal in overdose"],
+            ["Clonazepam", "0.25-0.5 mg oral twice daily", "2-4 weeks bridge only", "Dependence; NICE advises against"],
+          ],
+        },
+        {
+          heading: "Panic attack vs acute coronary syndrome",
+          columns: ["Feature", "Panic attack", "ACS"],
+          rows: [
+            ["Patient", "Young, few risk factors", "Older, diabetes, smoker"],
+            ["Pain", "Sharp, localised, with tingling", "Pressure, radiating"],
+            ["Duration", "Peaks in 10 min, ends in 30", "Over 20 min"],
+            ["ECG", "Sinus tachycardia", "ST-T changes"],
+            ["Troponin", "Normal", "Rises"],
+          ],
+        },
+        {
+          heading: "Panic disorder vs other anxiety disorders",
+          columns: ["Disorder", "Key feature"],
+          rows: [
+            ["Panic disorder", "Unexpected discrete attacks, fear of next attack"],
+            ["GAD", "Continuous worry for 6 months"],
+            ["Specific phobia", "Attacks only with the feared cue"],
+            ["Social anxiety", "Fear of scrutiny"],
+            ["PTSD", "Trauma reminders, nightmares"],
+          ],
+        },
+      ],
+      remember: [
+        "Panic: **4 of 13 symptoms**, peak within **minutes**, plus **1 month** of worry.",
+        "**Rule out the heart** first after 40 or with risk factors.",
+        "**SSRI at half dose + CBT** is first line.",
+        "NICE says **no benzodiazepines**; WFSBP allows a short bridge.",
+        "**Interoceptive exposure** is the panic-specific CBT technique.",
+        "**No paper-bag** rebreathing.",
+        "Panicogens: **CO2, lactate, yohimbine, caffeine, CCK-4, flumazenil**.",
+      ],
+    },
+  },
 };
 
 export default revision;

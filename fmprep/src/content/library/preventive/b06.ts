@@ -1016,4 +1016,477 @@ topics.push({
     "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
   ],
 });
+
+topics.push({
+  id: "preventive-carcinogens-cancer-epidemiology",
+  title: "Cancer Epidemiology and Carcinogens",
+  oneLiner:
+    "**Cancer** is a group of diseases of **uncontrolled, clonal proliferation and spread of cells** driven by stepwise genetic damage (**initiation, promotion, progression**) from **chemical, physical and biological carcinogens**; carcinogens are graded by the **IARC** into **Group 1 (carcinogenic to humans), 2A, 2B and 3**, and in India the burden is tracked by the **ICMR National Cancer Registry Programme (NCRP)**, which estimated about **14.6 lakh new cases and 9.3 lakh deaths in 2022**, roughly **one case in nine Indians** in a lifetime.",
+  frequency: "uncommon",
+  keywords: [
+    "carcinogen",
+    "carcinogenesis",
+    "IARC",
+    "GLOBOCAN",
+    "National Cancer Registry Programme",
+    "NCRP",
+    "PBCR",
+    "HBCR",
+    "initiation promotion progression",
+    "procarcinogen",
+    "aflatoxin",
+    "benzene",
+    "vinyl chloride",
+    "beta-naphthylamine",
+    "asbestos",
+    "polycyclic aromatic hydrocarbons",
+    "nitrosamine",
+    "oncogenic virus",
+    "HPV",
+    "Hepatitis B",
+    "oncogene",
+    "tumour suppressor gene",
+    "p53",
+    "hallmarks of cancer",
+    "tobacco",
+  ],
+  sections: [
+    {
+      heading: "Definition and global epidemiology",
+      points: [
+        "**Cancer (neoplasm)** is an abnormal mass of tissue whose growth is **uncoordinated, autonomous and persists after the stimulus stops**, caused by heritable genetic and epigenetic change in a clone of cells. [Harrison 22e]",
+        "**GLOBOCAN 2022 (IARC)** estimated about **20 million new cancer cases and 9.7 million cancer deaths** worldwide, with roughly **1 in 5 people** developing cancer in a lifetime. [GLOBOCAN 2022]",
+        "The commonest cancers globally are **lung, breast, colorectal, prostate and stomach**; lung cancer is the leading cause of cancer death. [GLOBOCAN 2022]",
+        "About **one-fifth of all cancers worldwide are caused by chronic infection**, the proportion being much higher (up to a quarter) in low- and middle-income countries. [IARC 2023]",
+        "Cancer is the **second leading cause of death globally** and its absolute burden is rising with ageing populations and the epidemiological transition. [WHO 2024]",
+        "An estimated **30-50% of cancers are preventable** by avoiding tobacco, controlling infection, vaccination, diet and reduced exposure to known carcinogens. [WHO 2024]",
+      ],
+    },
+    {
+      heading: "Cancer burden in India",
+      points: [
+        "The **ICMR National Cancer Registry Programme (NCRP, since 1982)**, coordinated by **ICMR-NCDIR, Bengaluru**, estimated about **14.6 lakh (1.46 million) new cases in 2022**, projected to reach ~15.7 lakh by 2025. [ICMR-NCRP 2020/2022]",
+        "The estimated **cumulative lifetime risk of developing cancer in India is about 1 in 9**; cancer caused roughly **9.3 lakh deaths in 2022**. [ICMR-NCRP 2022]",
+        "**Tobacco-related cancers account for about 27%** of the total cancer burden in India - the single largest preventable share. [ICMR-NCRP 2020]",
+        "In **men**, the leading sites are **lung, mouth, oesophagus, stomach and prostate**; in the north-east and central India head-and-neck cancers dominate because of tobacco and areca-nut chewing. [ICMR-NCRP 2020]",
+        "In **women**, the leading sites are **breast and cervix**; breast cancer is now the commonest cancer in Indian women overall and in most urban registries. [ICMR-NCRP 2020]",
+        "**Childhood cancers** (leukaemia, lymphoma, CNS tumours) form about 3-5% of the total; **Aizawl (Mizoram)** districts report among the highest age-adjusted rates in the country. [ICMR-NCRP 2020]",
+        "Registry types: **Population-Based Cancer Registries (PBCR)** give incidence for a defined population, while **Hospital-Based Cancer Registries (HBCR)** describe patterns, stage and care in treated patients. [Park 28e]",
+      ],
+    },
+    {
+      heading: "Carcinogenesis - the multistep process",
+      points: [
+        "Carcinogenesis is a **multistep accumulation of genetic damage**; the classic experimental model is **initiation, promotion and progression**. [Robbins 10e]",
+        "**Initiation** is a rapid, irreversible change - the carcinogen (initiator) causes a **non-lethal, heritable mutation in DNA** of a single cell; a single exposure can suffice. [Robbins 10e]",
+        "**Promotion** is the reversible, prolonged action of **promoters** (e.g. phorbol esters, hormones, chronic inflammation) that stimulate the initiated clone to **proliferate**; promoters alone are not carcinogenic. [Robbins 10e]",
+        "**Progression** is the acquisition of further mutations giving **autonomy, invasiveness, angiogenesis and metastatic potential** - the malignant phenotype. [Robbins 10e]",
+        "Carcinogens are **direct-acting** (alkylating agents, needing no metabolism) or **indirect-acting procarcinogens** that must be metabolically activated, usually by **cytochrome P-450 (e.g. CYP1A1)** to an ultimate carcinogen. [Harrison 22e]",
+        "Most chemical carcinogens are **mutagens** (Ames test correlation) that form **covalent DNA adducts**; the balance between metabolic activation and detoxification (e.g. glutathione-S-transferase) determines individual susceptibility. [Robbins 10e]",
+        "There is usually a **long latent period (years to decades)** between carcinogen exposure and clinical cancer. [Park 28e]",
+      ],
+    },
+    {
+      heading: "Classes of carcinogens and chemical carcinogens",
+      points: [
+        "Carcinogens fall into three broad classes: **chemical, physical (radiation) and biological (oncogenic viruses, parasites, hormones)**. [Park 28e]",
+        "**Polycyclic aromatic hydrocarbons (PAHs)** such as **benzo[a]pyrene** (tobacco smoke, soot, grilled meat) cause **lung and skin cancer** - the first occupational cancer (Pott's scrotal cancer in chimney sweeps, 1775). [Harrison 22e]",
+        "**Aromatic amines** - **beta-naphthylamine, benzidine** (dye and rubber industry) - cause **urinary bladder cancer**. [IARC]",
+        "**Nitrosamines and nitrosamides** (from nitrites in preserved food, gastric nitrosation) are implicated in **stomach and oesophageal cancer**. [Park 28e]",
+        "**Alkylating agents** (including some chemotherapy drugs, cyclophosphamide) are direct carcinogens causing **secondary leukaemias**. [Harrison 22e]",
+        "**Aflatoxin B1** (Aspergillus flavus on groundnuts and maize) causes **hepatocellular carcinoma**, characteristically a **p53 codon 249 (G:C to T:A) mutation**, synergising with hepatitis B. [Robbins 10e]",
+        "**Vinyl chloride** causes **hepatic angiosarcoma**; **benzene** causes **acute myeloid leukaemia and aplastic anaemia**. [IARC]",
+        "**Arsenic** (contaminated groundwater, as in parts of West Bengal) causes **skin, lung and bladder cancer**; **asbestos** causes **bronchogenic carcinoma and mesothelioma**. [IARC]",
+      ],
+    },
+    {
+      heading: "IARC classification of carcinogens",
+      points: [
+        "The **International Agency for Research on Cancer (IARC, Lyon)** reviews evidence and assigns agents to groups by the **strength of evidence for carcinogenicity in humans** - not by potency or risk. [IARC Monographs]",
+        "**Group 1 - carcinogenic to humans**: sufficient human evidence (e.g. tobacco, areca nut, alcohol, asbestos, benzene, aflatoxin, HPV 16/18, HBV, HCV, H. pylori, ionising and solar UV radiation, processed meat). [IARC Monographs 2024]",
+        "**Group 2A - probably carcinogenic**: limited human but sufficient animal evidence (e.g. red meat, acrylamide, night-shift work, DDT, glyphosate, very hot beverages). [IARC Monographs]",
+        "**Group 2B - possibly carcinogenic**: limited human and less-than-sufficient animal evidence (e.g. radiofrequency fields from mobile phones, pickled vegetables, lead, chloroform). [IARC Monographs]",
+        "**Group 3 - not classifiable** as to carcinogenicity in humans (inadequate evidence); the former **'Group 4 - probably not carcinogenic' was discontinued in 2019**. [IARC Preamble 2019]",
+        "A crucial exam point: **IARC grades the certainty of hazard, not the magnitude of risk** - so tobacco and processed meat are both Group 1 though their risks differ hugely. [IARC Monographs]",
+      ],
+    },
+    {
+      heading: "Tobacco as the leading carcinogen",
+      points: [
+        "Tobacco smoke contains over **70 established carcinogens** including PAHs, nitrosamines (NNK, NNN), aromatic amines and polonium-210. [IARC]",
+        "Smoking causes cancer of the **lung, oral cavity, larynx, pharynx, oesophagus, bladder, kidney, pancreas, stomach and cervix** and myeloid leukaemia. [US Surgeon General 2020]",
+        "**Smokeless tobacco** (khaini, gutka, zarda) and **areca (betel) nut** - both IARC Group 1 - drive India's very high burden of **oral and oropharyngeal cancer**. [IARC]",
+        "In India about **27% of the cancer burden and nearly half of cancers in men** are tobacco-attributable. [ICMR-NCRP 2020]",
+        "Tobacco control is delivered through **COTPA 2003** and the **National Tobacco Control Programme (NTCP)** - see the NP-NCD topic. [MoHFW]",
+        "Risk falls progressively after cessation; the family physician's **brief advice (5 As / 5 Rs)** is the highest-yield primary prevention. [WHO 2023]",
+      ],
+    },
+    {
+      heading: "Physical and radiation carcinogens",
+      points: [
+        "**Ionising radiation** (X-rays, gamma, radon) causes **leukaemia (shortest latency), thyroid, breast and lung cancer**; evidence comes from atomic-bomb survivors and radiotherapy. [Harrison 22e]",
+        "**Ultraviolet (UV-B) radiation** causes **basal cell carcinoma, squamous cell carcinoma and melanoma** via pyrimidine-dimer DNA damage. [Robbins 10e]",
+        "**Radon** gas (decay of radium in soil and rock) is the second leading cause of lung cancer after smoking in some settings. [IARC]",
+        "Children and young, dividing tissues are **more radiosensitive**, hence caution with CT imaging in the young. [ICRP]",
+        "There is usually **no threshold dose** for radiation-induced cancer; risk is assumed to be linear with dose (the linear no-threshold model). [ICRP 2007]",
+        "**Chronic physical irritation and inflammation** (e.g. gallstones and gallbladder cancer, chronic osteomyelitis sinus and SCC) can promote malignancy. [Robbins 10e]",
+      ],
+    },
+    {
+      heading: "Occupational carcinogens",
+      points: [
+        "Occupational exposures account for a small but **highly preventable fraction** of cancers; see the Occupational Health topic for the wider picture. [ILO/WHO]",
+        "**Asbestos** (mining, construction, shipbuilding): **lung cancer and malignant mesothelioma** of pleura/peritoneum, with decades of latency. [IARC]",
+        "**Benzene** (petrochemical, rubber, paint): **acute myeloid leukaemia**. [IARC]",
+        "**Beta-naphthylamine/benzidine** (dye, rubber): **bladder cancer**. [IARC]",
+        "**Vinyl chloride** (PVC manufacture): **hepatic angiosarcoma**. [IARC]",
+        "**Nickel and chromium (VI)** (plating, welding): **nasal sinus and lung cancer**; **arsenic** (smelting): skin and lung. [IARC]",
+        "**Wood/leather dust**: nasal adenocarcinoma; **ionising radiation** in miners and radiologists: lung and leukaemia. [IARC]",
+        "Protection is by **substitution, enclosure, ventilation, personal protective equipment and periodic medical surveillance** of exposed workers. [Factories Act]",
+      ],
+    },
+    {
+      heading: "Biological carcinogens - oncogenic infections",
+      points: [
+        "**Human papillomavirus (HPV) 16 and 18** cause virtually all **cervical cancer** and many anogenital and oropharyngeal cancers; prevented by **HPV vaccination**. [IARC]",
+        "**Hepatitis B and C viruses** cause **hepatocellular carcinoma** via chronic hepatitis and cirrhosis; HBV vaccination (in the UIP since birth) is primary prevention. [IARC]",
+        "**Helicobacter pylori** causes **gastric adenocarcinoma and gastric MALT lymphoma** - the only bacterial Group 1 carcinogen. [IARC]",
+        "**Epstein-Barr virus (EBV)**: Burkitt lymphoma, nasopharyngeal carcinoma, Hodgkin lymphoma. [Robbins 10e]",
+        "**Human herpesvirus-8 (HHV-8/KSHV)**: Kaposi sarcoma; **HTLV-1**: adult T-cell leukaemia/lymphoma. [IARC]",
+        "**Schistosoma haematobium**: squamous cell bladder cancer; **liver flukes (Opisthorchis, Clonorchis)**: cholangiocarcinoma. [IARC]",
+        "Infection-driven cancers are disproportionately important in India and other LMICs, making **vaccination, safe injections and sanitation** key cancer-prevention tools. [IARC 2023]",
+      ],
+    },
+    {
+      heading: "Diet, lifestyle and hormonal factors",
+      points: [
+        "**Alcohol** (IARC Group 1) causes cancer of the **oral cavity, pharynx, larynx, oesophagus, liver, colorectum and breast**, synergising with tobacco. [IARC]",
+        "**Processed meat is Group 1 and red meat Group 2A** for colorectal cancer. [IARC 2015]",
+        "**Obesity and physical inactivity** raise risk of endometrial, breast (postmenopausal), colorectal, kidney, oesophageal and pancreatic cancer. [WCRF 2018]",
+        "**Aflatoxin-contaminated and salt-preserved/pickled foods and very hot beverages** add dietary risk. [IARC]",
+        "**Unopposed oestrogen** raises endometrial cancer risk; early menarche, late menopause, nulliparity and late first childbirth raise breast cancer risk. [Harrison 22e]",
+        "A diet rich in **fruit, vegetables and fibre** and maintaining normal weight is protective - the basis of dietary cancer-prevention advice. [WCRF 2018]",
+      ],
+    },
+    {
+      heading: "Molecular basis - oncogenes, suppressors and hallmarks",
+      points: [
+        "Cancer arises from mutations in four gene classes: **proto-oncogenes, tumour-suppressor genes, apoptosis-regulating genes and DNA-repair genes**. [Robbins 10e]",
+        "**Proto-oncogenes** (e.g. RAS, MYC, HER2) become **oncogenes** by point mutation, amplification or translocation; a single mutant allele (dominant, gain of function) suffices. [Robbins 10e]",
+        "**Tumour-suppressor genes** (e.g. **TP53 'guardian of the genome', RB, APC**) need loss of both alleles - **Knudson's two-hit hypothesis** (from retinoblastoma). [Harrison 22e]",
+        "**TP53 is the most commonly mutated gene in human cancer**; its loss removes cell-cycle arrest and apoptosis after DNA damage. [Robbins 10e]",
+        "Defective **DNA mismatch repair** causes microsatellite instability and underlies **Lynch syndrome (HNPCC)**. [Harrison 22e]",
+        "The **hallmarks of cancer (Hanahan & Weinberg)** include sustained proliferation, evading growth suppressors, resisting apoptosis, limitless replication, angiogenesis, invasion/metastasis, altered metabolism and immune evasion. [Cell 2011/2022]",
+      ],
+    },
+    {
+      heading: "Prevention and early detection",
+      points: [
+        "**Primary prevention**: tobacco and alcohol control, HPV and HBV vaccination, occupational and radiation safety, aflatoxin control, healthy diet and weight. [WHO 2024]",
+        "**Secondary prevention (screening)**: under **NP-NCD** everyone **aged 30+** is screened for **oral, breast and cervical cancer** - see the Cancer Screening in India topic. [NP-NCD 2023]",
+        "Cervical screening uses **VIA / HPV testing**, breast by **clinical breast examination**, oral by **visual oral examination**. [NP-NCD 2023]",
+        "**Tertiary prevention**: timely treatment, palliative care and rehabilitation to reduce disability and improve survival. [Park 28e]",
+        "**WHO cervical cancer elimination (90-70-90 by 2030)**: 90% HPV-vaccinated by 15, 70% screened twice, 90% of disease treated. [WHO 2020]",
+        "Warning signs (ACS 'CAUTION'): **C**hange in bowel/bladder habit, **A** sore that does not heal, **U**nusual bleeding, **T**hickening/lump, **I**ndigestion/dysphagia, **O**bvious change in a wart/mole, **N**agging cough or hoarseness. [ACS]",
+      ],
+    },
+    {
+      heading: "Latest updates (2023-2026)",
+      points: [
+        "**GLOBOCAN 2022** released February 2024: ~20 million new cases, ~9.7 million deaths globally. [IARC 2024]",
+        "**ICMR-NCRP Report 2020** (released 2021) projected India's 2022 burden at ~14.6 lakh cases and continued the registry expansion under ICMR-NCDIR. [ICMR-NCRP 2020]",
+        "The **IARC Monographs Preamble (2019)** formally dropped the old **Group 4**, leaving Groups 1, 2A, 2B and 3. [IARC 2019]",
+        "**Single-dose HPV vaccination** was endorsed by WHO SAGE (2022) and India's indigenous quadrivalent **CERVAVAC** was launched (2022-23) for the HPV elimination push. [WHO SAGE 2022]",
+        "The **National Programme NP-NCD (renamed 2023)** continues population-based screening of the common cancers from age 30. [MoHFW 2023]",
+        "WHO reaffirmed its target that reducing exposure to known carcinogens and infections could prevent **30-50% of cancers**. [WHO 2024]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Classic short note: **'Chemical carcinogens'** - organise as classes, give one tumour for each (bladder, liver, lung, leukaemia). [DNB FM PYQ]",
+        "Favourite one-liners: **aflatoxin-liver, vinyl chloride-angiosarcoma, benzene-AML, beta-naphthylamine-bladder, asbestos-mesothelioma**. [exam pearl]",
+        "Know **IARC Group 1 vs 2A vs 2B** with two examples each and the caveat that it grades hazard, not risk. [exam pearl]",
+        "Be able to quote the **Indian burden from NCRP** (1 in 9 lifetime risk, 27% tobacco-related) and name the leading sites in men and women. [ICMR-NCRP]",
+        "Common mistake: confusing **initiator (irreversible mutation) with promoter (reversible proliferation)** - state both clearly. [exam pearl]",
+        "Link carcinogens to prevention: every carcinogen you name should be followed by its **preventive measure** for full marks. [exam pearl]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "IARC classification of carcinogens",
+      columns: ["Group", "Meaning", "Evidence", "Examples"],
+      rows: [
+        ["Group 1", "Carcinogenic to humans", "Sufficient human evidence", "Tobacco, areca nut, alcohol, asbestos, benzene, aflatoxin, HPV, HBV, HCV, H. pylori, UV, processed meat"],
+        ["Group 2A", "Probably carcinogenic", "Limited human, sufficient animal", "Red meat, acrylamide, night-shift work, DDT, glyphosate, very hot beverages"],
+        ["Group 2B", "Possibly carcinogenic", "Limited human, inadequate animal", "Radiofrequency (mobile phones), pickled vegetables, lead, chloroform"],
+        ["Group 3", "Not classifiable", "Inadequate evidence", "Caffeine, many pesticides (former Group 4 abolished in 2019)"],
+      ],
+    },
+    {
+      heading: "Chemical carcinogens and their target tumours",
+      columns: ["Carcinogen", "Main source", "Tumour"],
+      rows: [
+        ["Benzo[a]pyrene / PAHs", "Tobacco smoke, soot, grilled food", "Lung, skin"],
+        ["Beta-naphthylamine, benzidine", "Dye, rubber industry", "Urinary bladder"],
+        ["Aflatoxin B1", "Mouldy groundnuts, maize (Aspergillus)", "Hepatocellular carcinoma (p53 codon 249)"],
+        ["Vinyl chloride", "PVC manufacture", "Hepatic angiosarcoma"],
+        ["Benzene", "Petrochemical, paint, rubber", "Acute myeloid leukaemia"],
+        ["Arsenic", "Contaminated groundwater, smelting", "Skin, lung, bladder"],
+        ["Asbestos", "Mining, construction, shipbuilding", "Lung cancer, mesothelioma"],
+        ["Nitrosamines", "Preserved/smoked foods", "Stomach, oesophagus"],
+      ],
+    },
+    {
+      heading: "Oncogenic infections (biological carcinogens)",
+      columns: ["Agent", "Cancer", "Prevention"],
+      rows: [
+        ["HPV 16/18", "Cervix, anogenital, oropharynx", "HPV vaccine, screening"],
+        ["Hepatitis B / C", "Hepatocellular carcinoma", "HBV vaccine, antivirals, safe injections"],
+        ["Helicobacter pylori", "Gastric adenocarcinoma, MALT lymphoma", "Eradication therapy"],
+        ["Epstein-Barr virus", "Burkitt, nasopharyngeal, Hodgkin", "No vaccine yet"],
+        ["HHV-8 / HTLV-1", "Kaposi sarcoma / adult T-cell leukaemia", "HIV control, blood screening"],
+        ["Schistosoma / liver flukes", "Bladder SCC / cholangiocarcinoma", "Sanitation, treatment"],
+      ],
+    },
+    {
+      heading: "Initiation vs promotion vs progression",
+      columns: ["Feature", "Initiation", "Promotion", "Progression"],
+      rows: [
+        ["Change", "DNA mutation", "Clonal expansion", "Further mutations, malignancy"],
+        ["Reversible?", "No (irreversible)", "Yes (reversible)", "No"],
+        ["Agent", "Initiator / carcinogen", "Promoter (hormone, inflammation)", "Progressor factors"],
+        ["Single exposure enough?", "Yes", "No - needs repeated/prolonged", "No"],
+        ["Example", "Benzo[a]pyrene adduct", "Phorbol ester, oestrogen", "Angiogenesis, invasion"],
+      ],
+    },
+    {
+      heading: "Leading cancer sites in India (NCRP)",
+      columns: ["Group", "Leading sites", "Note"],
+      rows: [
+        ["Men", "Lung, mouth, oesophagus, stomach, prostate", "Head-neck cancers high in north-east/central India"],
+        ["Women", "Breast, cervix", "Breast now commonest in women overall"],
+        ["Both sexes combined", "Breast, lung, mouth, cervix", "~27% tobacco-related"],
+        ["Children", "Leukaemia, lymphoma, CNS tumours", "~3-5% of total; high rates in Aizawl"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Oral ulcer, white (leukoplakia) or red (erythroplakia) patch persisting over 2 weeks, especially in a tobacco/areca user - urgent biopsy",
+    "Progressive dysphagia with weight loss - suspected oesophageal or gastric cancer",
+    "Painless haematuria in a worker exposed to aromatic amines - bladder cancer until proven otherwise",
+    "Hard, fixed breast lump, nipple retraction or bloody discharge - triple assessment",
+    "Post-coital or postmenopausal vaginal bleeding - cervical cancer pathway",
+    "Unexplained weight loss, night sweats and lymphadenopathy - lymphoma work-up",
+    "Change in a mole: asymmetry, border, colour, diameter >6 mm, evolution (ABCDE) - melanoma referral",
+    "Persistent cough or haemoptysis over 3 weeks in a smoker - chest imaging for lung cancer",
+  ],
+  pearls: [
+    "**IARC grades hazard (certainty), not risk (magnitude)** - tobacco and processed meat are both Group 1.",
+    "**Pott's scrotal cancer (1775)** in chimney sweeps was the first described occupational/chemical cancer.",
+    "**Aflatoxin + Hepatitis B** synergise for hepatocellular carcinoma via **p53 codon 249**.",
+    "Quick list: **vinyl chloride-angiosarcoma, benzene-AML, beta-naphthylamine-bladder, asbestos-mesothelioma, arsenic-skin**.",
+    "**Initiator = irreversible mutation; promoter = reversible proliferation**; both needed, in that order.",
+    "**TP53** is the commonest mutated gene; **Knudson two-hit** explains tumour-suppressor (RB) loss.",
+    "**India: lifetime cancer risk ~1 in 9; ~27% tobacco-related**; breast is the top cancer in women.",
+    "**H. pylori** is the only bacterial Group 1 carcinogen (gastric cancer and MALT lymphoma).",
+    "Group 4 ('probably not carcinogenic') was **abolished in 2019** - only Groups 1, 2A, 2B, 3 remain.",
+  ],
+  mcqs: [
+    {
+      id: "preventive-carcinogens-cancer-epidemiology-q1",
+      stem: "A worker in the aniline dye and rubber industry presents with painless haematuria. Occupational exposure to which carcinogen is most likely responsible?",
+      options: [
+        "Vinyl chloride",
+        "Beta-naphthylamine",
+        "Aflatoxin B1",
+        "Benzene",
+      ],
+      answer: 1,
+      explanation:
+        "Beta-naphthylamine and benzidine, used in the dye and rubber industry, are classic causes of urinary bladder cancer, which presents with painless haematuria. Vinyl chloride causes hepatic angiosarcoma, aflatoxin B1 causes hepatocellular carcinoma, and benzene causes acute myeloid leukaemia - none of which cause bladder cancer.",
+      difficulty: "moderate",
+    },
+    {
+      id: "preventive-carcinogens-cancer-epidemiology-q2",
+      stem: "According to the IARC classification, 'Group 1' means that an agent is:",
+      options: [
+        "Probably carcinogenic to humans",
+        "Possibly carcinogenic to humans",
+        "Carcinogenic to humans",
+        "Not classifiable as to carcinogenicity",
+      ],
+      answer: 2,
+      explanation:
+        "Group 1 denotes sufficient evidence of carcinogenicity in humans - the agent is carcinogenic to humans (e.g. tobacco, HPV, asbestos). 'Probably' is Group 2A, 'possibly' is Group 2B, and 'not classifiable' is Group 3. Note IARC grades certainty of hazard, not magnitude of risk.",
+      difficulty: "easy",
+    },
+    {
+      id: "preventive-carcinogens-cancer-epidemiology-q3",
+      stem: "In the initiation-promotion model of carcinogenesis, a key property of a promoter is that it:",
+      options: [
+        "Produces an irreversible mutation in DNA",
+        "Acts reversibly and is not carcinogenic on its own",
+        "Requires only a single exposure to act",
+        "Directly causes metastasis",
+      ],
+      answer: 1,
+      explanation:
+        "A promoter acts reversibly, stimulating proliferation of already-initiated cells, and is not carcinogenic by itself. The irreversible DNA mutation and single-exposure sufficiency are properties of the initiator; metastatic capacity is acquired later during progression.",
+      difficulty: "moderate",
+    },
+    {
+      id: "preventive-carcinogens-cancer-epidemiology-q4",
+      stem: "Aflatoxin B1, a product of Aspergillus flavus growing on stored groundnuts, is most strongly associated with which cancer?",
+      options: [
+        "Hepatocellular carcinoma",
+        "Urinary bladder cancer",
+        "Acute myeloid leukaemia",
+        "Mesothelioma",
+      ],
+      answer: 0,
+      explanation:
+        "Aflatoxin B1 causes hepatocellular carcinoma, characteristically with a p53 codon 249 mutation and synergism with hepatitis B. Bladder cancer is from aromatic amines, AML from benzene, and mesothelioma from asbestos.",
+      difficulty: "easy",
+    },
+    {
+      id: "preventive-carcinogens-cancer-epidemiology-q5",
+      stem: "As estimated by the ICMR National Cancer Registry Programme, approximately what proportion of the cancer burden in India is tobacco-related?",
+      options: [
+        "About 10%",
+        "About 50%",
+        "About 27%",
+        "About 70%",
+      ],
+      answer: 2,
+      explanation:
+        "The NCRP estimates that about 27% of India's total cancer burden is tobacco-related, the single largest preventable fraction. Ten percent understates it; roughly half (not 50% of all cancers) applies specifically to cancers in men; 70% is an overestimate for the overall burden.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "preventive-carcinogens-cancer-epidemiology-t1",
+      paper: "IV",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "uncommon",
+      question:
+        "Classify carcinogens with suitable examples. Describe the chemical carcinogens and the tumours they produce, and outline the cancer burden and preventive strategy in India.",
+      openingLines: [
+        "A carcinogen is any agent - chemical, physical or biological - capable of causing cancer by producing heritable genetic change in cells, graded by the IARC into Groups 1, 2A, 2B and 3 by strength of human evidence.",
+        "Carcinogenesis is a multistep process of initiation, promotion and progression; in India the NCRP estimates about 14.6 lakh new cases a year with a lifetime risk of about 1 in 9.",
+      ],
+      answer: [
+        {
+          heading: "Definition and multistep carcinogenesis",
+          points: [
+            "Carcinogen, initiator vs promoter, direct vs indirect (procarcinogen, P-450 activation).",
+            "Initiation (irreversible mutation), promotion (reversible proliferation), progression (malignant phenotype).",
+          ],
+        },
+        {
+          heading: "Classification of carcinogens",
+          points: [
+            "Chemical, physical (radiation), biological (viruses, parasites, hormones).",
+            "IARC Group 1, 2A, 2B, 3 with examples; grades hazard not risk; Group 4 abolished 2019.",
+          ],
+        },
+        {
+          heading: "Chemical carcinogens and tumours",
+          points: [
+            "PAH-lung/skin, aromatic amines-bladder, aflatoxin-liver, vinyl chloride-angiosarcoma.",
+            "Benzene-AML, arsenic-skin/lung, asbestos-mesothelioma, nitrosamines-stomach, alkylating agents-leukaemia.",
+          ],
+        },
+        {
+          heading: "Physical and biological carcinogens",
+          points: [
+            "Ionising and UV radiation; radon.",
+            "HPV-cervix, HBV/HCV-liver, H. pylori-stomach, EBV, Schistosoma-bladder.",
+          ],
+        },
+        {
+          heading: "Cancer burden in India",
+          points: [
+            "NCRP/NCDIR; ~14.6 lakh cases, 1 in 9 lifetime risk, ~27% tobacco-related.",
+            "Leading sites - men: lung/mouth; women: breast/cervix; PBCR vs HBCR.",
+          ],
+        },
+        {
+          heading: "Prevention",
+          points: [
+            "Primary: tobacco/alcohol control, HPV and HBV vaccine, occupational safety, diet.",
+            "Secondary: NP-NCD screening (oral, breast, cervix) from age 30; tertiary care and palliation.",
+          ],
+        },
+      ],
+      mustDraw: [
+        "Table of chemical carcinogens against the tumour each produces",
+        "IARC classification box (Group 1, 2A, 2B, 3) with two examples each",
+      ],
+      markSplit: [
+        { part: "Definition and multistep process", marks: 2 },
+        { part: "Classification and IARC groups", marks: 2 },
+        { part: "Chemical carcinogens and tumours", marks: 3 },
+        { part: "Indian burden and prevention", marks: 3 },
+      ],
+      keywords: ["carcinogen", "IARC", "initiation promotion progression", "aflatoxin", "NCRP", "prevention"],
+    },
+    {
+      id: "preventive-carcinogens-cancer-epidemiology-t2",
+      paper: "IV",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "uncommon",
+      question: "Write a short note on chemical carcinogens.",
+      openingLines: [
+        "Chemical carcinogens are chemicals that cause cancer by producing DNA damage; they may act directly or as procarcinogens needing metabolic activation by cytochrome P-450.",
+        "They act as initiators or promoters and each tends to produce a characteristic tumour, as reviewed by the IARC.",
+      ],
+      answer: [
+        {
+          heading: "Mechanism",
+          points: [
+            "Direct-acting (alkylating agents) vs indirect procarcinogens needing P-450 activation.",
+            "Form DNA adducts (mutagens, Ames test); initiators vs promoters.",
+          ],
+        },
+        {
+          heading: "Examples and tumours",
+          points: [
+            "PAH/benzo[a]pyrene-lung/skin; aromatic amines-bladder; aflatoxin-liver; vinyl chloride-angiosarcoma.",
+            "Benzene-AML; arsenic-skin/lung; asbestos-mesothelioma; nitrosamines-stomach.",
+          ],
+        },
+        {
+          heading: "Prevention",
+          points: [
+            "Substitution, enclosure, ventilation, PPE and medical surveillance of exposed workers.",
+          ],
+        },
+      ],
+      mustDraw: ["Two-column table: carcinogen and its target tumour"],
+      markSplit: [
+        { part: "Mechanism and classification", marks: 2 },
+        { part: "Examples with tumours", marks: 2 },
+        { part: "Prevention", marks: 1 },
+      ],
+      keywords: ["chemical carcinogen", "procarcinogen", "aflatoxin", "benzene", "asbestos"],
+    },
+  ],
+  references: [
+    "Park's Textbook of Preventive and Social Medicine, 28th edition, 2025",
+    "Robbins and Cotran Pathologic Basis of Disease, 10th edition, 2021 (neoplasia and chemical carcinogenesis)",
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+    "IARC Monographs on the Identification of Carcinogenic Hazards to Humans, updated Preamble 2019 and classifications 2024",
+    "Sung H et al. / GLOBOCAN 2022, IARC - Global Cancer Statistics, CA Cancer J Clin 2024",
+    "ICMR National Cancer Registry Programme Report 2020 (ICMR-NCDIR, Bengaluru, released 2021)",
+    "Hanahan D, Weinberg RA. Hallmarks of Cancer: New Dimensions. Cancer Discovery 2022",
+    "WHO. Cancer fact sheet and cancer prevention, 2024",
+  ],
+});
 export default topics;

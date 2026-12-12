@@ -404,6 +404,208 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "preventive-carcinogens-cancer-epidemiology": {
+    checked: "2026-10",
+    updated: [
+      "GLOBOCAN 2022 (IARC, released Feb 2024): ~20 million new cases, ~9.7 million deaths globally",
+      "ICMR-NCRP Report 2020: India ~14.6 lakh cases for 2022, lifetime risk about 1 in 9, ~27% tobacco-related",
+      "IARC Monographs Preamble 2019: Group 4 ('probably not carcinogenic') discontinued; only Groups 1, 2A, 2B, 3 remain",
+      "WHO SAGE 2022 endorsed single-dose HPV vaccine; India's CERVAVAC launched 2022-23",
+      "Hallmarks of Cancer updated (Hanahan, Cancer Discovery 2022)",
+    ],
+    master: {
+      heading: "Master revision table - cancer epidemiology and carcinogens",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Uncontrolled, autonomous clonal cell growth persisting after the stimulus stops; caused by heritable genetic/epigenetic damage."],
+        ["Global burden", "**GLOBOCAN 2022**: ~20 million new cases, ~9.7 million deaths; 1 in 5 lifetime risk; commonest lung, breast, colorectal."],
+        ["India burden", "**NCRP/NCDIR**: ~14.6 lakh cases (2022), lifetime risk **1 in 9**, ~27% tobacco-related; breast top in women."],
+        ["Carcinogenesis", "Multistep: **initiation** (irreversible mutation), **promotion** (reversible proliferation), **progression** (malignancy)."],
+        ["Chemical classes", "Direct (alkylating) vs indirect **procarcinogens** (P-450, e.g. CYP1A1); PAH, aromatic amines, aflatoxin, nitrosamines."],
+        ["Key chem carcinogens", "Aflatoxin-liver (p53 249), beta-naphthylamine-bladder, vinyl chloride-angiosarcoma, benzene-AML, asbestos-mesothelioma."],
+        ["IARC groups", "**1** carcinogenic, **2A** probable, **2B** possible, **3** not classifiable; grades **hazard not risk**; Group 4 abolished 2019."],
+        ["Physical", "Ionising radiation (leukaemia, thyroid), UV (skin cancers), radon (lung); no-threshold model."],
+        ["Biological", "**HPV**-cervix, **HBV/HCV**-liver, **H. pylori**-stomach, EBV, HHV-8, HTLV-1, Schistosoma-bladder."],
+        ["Molecular", "Oncogenes (RAS, MYC - gain of function), tumour suppressors (**TP53, RB** - two-hit); hallmarks of cancer."],
+        ["Registries", "**PBCR** (incidence in a population) vs **HBCR** (hospital patterns); NCRP since 1982, ICMR-NCDIR Bengaluru."],
+        ["Prevention", "Primary: tobacco/alcohol, HPV+HBV vaccine, occupational safety; Secondary: NP-NCD screening 30+ (oral, breast, cervix)."],
+        ["Latest", "GLOBOCAN 2022; NCRP 2020; Group 4 dropped 2019; single-dose HPV, CERVAVAC; hallmarks 2022."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Multistep carcinogenesis",
+        steps: [
+          { label: "Normal cell exposed to carcinogen (initiator)", detail: "Direct-acting, or procarcinogen activated by P-450" },
+          { label: "Initiation - irreversible DNA mutation", detail: "DNA adduct; single exposure can suffice", tone: "warn" },
+          { label: "Promotion - reversible clonal expansion", detail: "Promoters (hormones, inflammation); prolonged, not carcinogenic alone", tone: "decision" },
+          { label: "Progression - further mutations", detail: "Autonomy, angiogenesis, invasion" },
+          { label: "Malignant tumour with metastatic potential", detail: "Long latent period of years to decades", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "IARC classification with examples",
+        root: "IARC carcinogen groups (strength of human evidence)",
+        arms: [
+          { label: "Group 1 - carcinogenic", tone: "warn", steps: ["Tobacco, areca nut, alcohol", "Asbestos, benzene, aflatoxin", "HPV, HBV, HCV, H. pylori", "UV, processed meat"] },
+          { label: "Group 2A - probable", steps: ["Red meat, acrylamide", "Night-shift work", "DDT, glyphosate", "Very hot beverages"] },
+          { label: "Group 2B - possible", steps: ["Radiofrequency (mobiles)", "Pickled vegetables", "Lead, chloroform"] },
+          { label: "Group 3 - not classifiable", tone: "good", steps: ["Caffeine", "Inadequate evidence", "Group 4 abolished 2019"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Initiator vs promoter",
+        columns: ["Feature", "Initiator", "Promoter"],
+        rows: [
+          ["DNA change", "Irreversible mutation", "No mutation"],
+          ["Reversible", "No", "Yes"],
+          ["Single dose", "Can suffice", "Needs repeated exposure"],
+          ["Carcinogenic alone", "Yes", "No"],
+          ["Example", "Benzo[a]pyrene", "Phorbol ester, oestrogen"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Cancer** is autonomous, uncontrolled clonal cell growth that persists after the stimulus is removed.",
+            "A **carcinogen** is any agent causing cancer by heritable genetic change.",
+            "**GLOBOCAN 2022**: about 20 million new cases and 9.7 million deaths worldwide.",
+            "**India (NCRP)**: about 14.6 lakh new cases a year; lifetime risk roughly **1 in 9**.",
+            "Up to **30-50% of cancers are preventable**.",
+          ],
+        },
+        {
+          title: "Cancer burden in India",
+          points: [
+            "Tracked by the **National Cancer Registry Programme** under ICMR-NCDIR, Bengaluru.",
+            "About **27%** of the burden is **tobacco-related** - the largest preventable share.",
+            "Leading sites in **men**: lung, mouth, oesophagus, stomach.",
+            "Leading sites in **women**: breast and cervix; breast is commonest overall.",
+            "**PBCR** gives population incidence; **HBCR** describes hospital patterns and stage.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Carcinogenesis is **multistep**: initiation, promotion, progression.",
+            "**Initiation** is an irreversible DNA mutation from a single exposure.",
+            "**Promotion** is reversible clonal proliferation needing prolonged exposure.",
+            "**Progression** adds mutations giving invasion and metastasis.",
+            "**Procarcinogens** need metabolic activation by cytochrome P-450.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Carcinogens are **chemical, physical or biological**.",
+            "**IARC Group 1** carcinogenic, **2A** probable, **2B** possible, **3** not classifiable.",
+            "IARC grades **certainty of hazard, not magnitude of risk**.",
+            "The old **Group 4 was abolished in 2019**.",
+            "Chemicals act as **initiators or promoters**.",
+          ],
+        },
+        {
+          title: "Key chemical carcinogens",
+          points: [
+            "**Aflatoxin** (mouldy groundnut) causes liver cancer, p53 codon 249.",
+            "**Beta-naphthylamine/benzidine** (dyes) cause bladder cancer.",
+            "**Vinyl chloride** causes hepatic angiosarcoma.",
+            "**Benzene** causes acute myeloid leukaemia.",
+            "**Asbestos** causes mesothelioma and lung cancer; **arsenic** causes skin/lung/bladder.",
+          ],
+        },
+        {
+          title: "Physical and biological carcinogens",
+          points: [
+            "**Ionising radiation**: leukaemia (shortest latency), thyroid, breast.",
+            "**UV radiation**: basal/squamous cell carcinoma and melanoma.",
+            "**HPV 16/18**: cervical cancer; prevented by vaccination.",
+            "**HBV/HCV**: hepatocellular carcinoma; **H. pylori**: gastric cancer.",
+            "**Schistosoma haematobium**: squamous bladder cancer.",
+          ],
+        },
+        {
+          title: "Molecular basis",
+          points: [
+            "**Proto-oncogenes** become oncogenes by mutation, amplification or translocation.",
+            "**Tumour-suppressor genes** (TP53, RB) need loss of both alleles.",
+            "**Knudson two-hit** hypothesis came from retinoblastoma.",
+            "**TP53** is the commonest mutated gene in human cancer.",
+            "**Hallmarks of cancer** include angiogenesis, invasion and immune evasion.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer any **oral patch or ulcer over 2 weeks** in a tobacco user for biopsy.",
+            "**Painless haematuria** in a dye worker means bladder cancer until excluded.",
+            "A **hard fixed breast lump** needs triple assessment.",
+            "**Postmenopausal or post-coital bleeding** needs a cervical cancer work-up.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**GLOBOCAN 2022** released February 2024.",
+            "**ICMR-NCRP 2020** projected the 2022 Indian burden.",
+            "**Group 4 dropped** in the 2019 IARC Preamble.",
+            "**Single-dose HPV vaccine** endorsed (WHO SAGE 2022); CERVAVAC launched in India.",
+            "**Hallmarks of cancer** updated in 2022.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "IARC classification",
+          columns: ["Group", "Meaning", "Examples"],
+          rows: [
+            ["1", "Carcinogenic to humans", "Tobacco, aflatoxin, asbestos, HPV, HBV, alcohol"],
+            ["2A", "Probably carcinogenic", "Red meat, night-shift work, glyphosate"],
+            ["2B", "Possibly carcinogenic", "Radiofrequency fields, pickled vegetables, lead"],
+            ["3", "Not classifiable", "Caffeine (Group 4 abolished 2019)"],
+          ],
+        },
+        {
+          heading: "Chemical carcinogen and tumour",
+          columns: ["Carcinogen", "Tumour"],
+          rows: [
+            ["Benzo[a]pyrene / PAH", "Lung, skin"],
+            ["Beta-naphthylamine", "Bladder"],
+            ["Aflatoxin B1", "Hepatocellular carcinoma"],
+            ["Vinyl chloride", "Hepatic angiosarcoma"],
+            ["Benzene", "Acute myeloid leukaemia"],
+            ["Asbestos", "Mesothelioma, lung"],
+          ],
+        },
+        {
+          heading: "Oncogenic infections",
+          columns: ["Agent", "Cancer"],
+          rows: [
+            ["HPV 16/18", "Cervix, anogenital, oropharynx"],
+            ["Hepatitis B / C", "Hepatocellular carcinoma"],
+            ["H. pylori", "Gastric cancer, MALT lymphoma"],
+            ["EBV", "Burkitt, nasopharyngeal"],
+            ["Schistosoma haematobium", "Bladder (squamous)"],
+          ],
+        },
+      ],
+      remember: [
+        "**IARC grades hazard, not risk** - tobacco and processed meat both Group 1.",
+        "**Aflatoxin-liver, vinyl chloride-angiosarcoma, benzene-AML, naphthylamine-bladder, asbestos-mesothelioma**.",
+        "**Initiator = irreversible; promoter = reversible** - both needed.",
+        "**Pott's scrotal cancer (1775)** - first occupational/chemical cancer.",
+        "**TP53** commonest mutation; **Knudson two-hit** for suppressors.",
+        "India: **1 in 9 lifetime risk, 27% tobacco-related**.",
+        "**Group 4 abolished 2019** - only 1, 2A, 2B, 3 left.",
+      ],
+    },
+  },
 };
 
 export default revision;
