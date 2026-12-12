@@ -417,6 +417,216 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "renal-urology-pyelonephritis": {
+    checked: "2026-10",
+    updated: [
+      "IDSA Complicated UTI Guideline 2025: cUTI defined as extension beyond the bladder; 7-day course with prompt response; early oral switch",
+      "EAU Urological Infections 2025: parenteral first dose where fluoroquinolone resistance is high; urgent decompression of obstructed infected kidney",
+      "ICMR AMRSN 2023: high ESBL and fluoroquinolone resistance in urinary E. coli in India",
+      "Surviving Sepsis Campaign 2021: antibiotics within 1 hour of septic shock",
+    ],
+    master: {
+      heading: "Acute pyelonephritis and complicated UTI in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Infection of renal pelvis and parenchyma; fever, flank pain, CVA tenderness, 10^4 CFU/mL or more"],
+        ["Complicated UTI", "IDSA 2025: beyond the bladder; EAU: host factors (obstruction, male, pregnancy, diabetes, catheter)"],
+        ["Organisms", "E. coli 75-90%; Klebsiella, Proteus, Enterococcus, Pseudomonas"],
+        ["Indian resistance", "ESBL in over half of E. coli; poor fluoroquinolone susceptibility"],
+        ["Clinical", "Fever, rigors, flank pain, vomiting; delirium in elderly; DKA in diabetics"],
+        ["Investigations", "Urine culture, WBC casts, CBC, CRP, creatinine, glucose, blood cultures, ultrasound"],
+        ["CT", "Severe, diabetic, non-responding at 72 hours; gas in EPN"],
+        ["Outpatient", "Ceftriaxone 1 g or amikacin 15 mg/kg first dose, then culture-guided oral for 7 days"],
+        ["Admit", "Sepsis, vomiting, pregnancy, obstruction, AKI, uncontrolled diabetes, failed oral"],
+        ["Inpatient drugs", "Ceftriaxone; piperacillin-tazobactam; ertapenem or meropenem for ESBL or shock"],
+        ["Obstruction", "Infected obstructed kidney: urgent PCN or DJ stent"],
+        ["EPN", "Huang-Tseng 1-4; PCD plus antibiotics; nephrectomy if 2 or more risk factors"],
+        ["Follow-up", "Review at 48-72 h; no test of cure except pregnancy; image men and recurrences"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Suspected acute pyelonephritis",
+        steps: [
+          { label: "Fever, flank pain, CVA tenderness", detail: "With or without cystitis symptoms" },
+          { label: "Urine culture before antibiotics", detail: "Plus CBC, CRP, creatinine, glucose" },
+          { label: "Sepsis, vomiting, pregnancy, obstruction?", detail: "qSOFA 2 or more, AKI, uncontrolled diabetes", tone: "decision" },
+          { label: "No: outpatient", detail: "Ceftriaxone 1 g first dose, oral by culture, 7 days", tone: "good" },
+          { label: "Yes: admit, IV antibiotics, ultrasound", detail: "Ceftriaxone or carbapenem if ESBL or shock", tone: "warn" },
+          { label: "Hydronephrosis: drain urgently", detail: "Nephrostomy or DJ stent", tone: "warn" },
+          { label: "Fever beyond 72 h: CT", detail: "Abscess, EPN, obstruction, resistance" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Emphysematous pyelonephritis by Huang-Tseng class",
+        steps: [
+          { label: "Class 1: gas in collecting system", detail: "Antibiotics plus relief of obstruction" },
+          { label: "Class 2: gas in parenchyma", detail: "Antibiotics plus percutaneous drainage" },
+          { label: "Class 3A/3B: perinephric or pararenal spread", detail: "PCD if under 2 risk factors", tone: "decision" },
+          { label: "Class 3 with 2 or more risk factors", detail: "Low platelets, AKI, altered sensorium, shock: nephrectomy", tone: "warn" },
+          { label: "Class 4: bilateral or solitary kidney", detail: "Antibiotics plus PCD; avoid nephrectomy", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Cystitis versus pyelonephritis",
+        columns: ["Feature", "Cystitis", "Pyelonephritis"],
+        rows: [
+          ["Fever", "Absent", "Present, often with rigors"],
+          ["Pain", "Suprapubic", "Flank, CVA tenderness"],
+          ["Urine", "Pyuria", "Pyuria plus WBC casts"],
+          ["Culture threshold", "10^3 CFU/mL in symptomatic women", "10^4 CFU/mL"],
+          ["Drugs", "Nitrofurantoin, fosfomycin", "Ceftriaxone, culture-guided oral"],
+          ["Duration", "3-5 days", "7 days if prompt response"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Pyelonephritis** is infection of the renal pelvis and parenchyma.",
+            "Significant growth is **10^4 CFU/mL or more** of a uropathogen.",
+            "**IDSA 2025** defines complicated UTI as infection extending beyond the bladder.",
+            "**EAU** defines complicated UTI by host factors such as obstruction, pregnancy and diabetes.",
+            "In India **ESBL E. coli** is common and ciprofloxacin is unreliable without culture.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**E. coli** causes 75-90%; Klebsiella, Proteus, Enterococcus and Pseudomonas in complicated cases.",
+            "**Proteus** makes alkaline urine and staghorn stones.",
+            "**S. aureus** in urine suggests bacteraemia from elsewhere.",
+            "Risk factors: **diabetes**, obstruction, pregnancy, catheter, reflux, immunosuppression.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Fever, rigors, flank pain and vomiting**, often after dysuria.",
+            "**CVA tenderness** is the key sign; a loin mass suggests pyonephrosis or abscess.",
+            "Elderly and diabetics may show only **delirium, falls or DKA**.",
+            "Screen for sepsis with **qSOFA**: RR 22 or more, SBP 100 or less, altered mentation.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Urine culture before antibiotics**; WBC casts localise to the kidney.",
+            "CBC, CRP, creatinine, **glucose and ketones**, blood cultures if admitted.",
+            "**Ultrasound** for sepsis, stones, diabetes, men, or no response in 72 hours.",
+            "**CT** for severe or non-responding cases; it shows gas, abscess and obstruction.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Outpatient if **stable and tolerating oral** medicines.",
+            "First dose **ceftriaxone 1 g** or **amikacin 15 mg/kg**, then culture-guided oral.",
+            "**Ciprofloxacin 500 mg BD 7 days** or levofloxacin 750 mg 5 days only if susceptible.",
+            "**7 days total** if prompt response; 10-14 days if slow.",
+            "Never use **nitrofurantoin or fosfomycin** for pyelonephritis.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Admit for **sepsis, vomiting, pregnancy, obstruction, AKI or uncontrolled diabetes**.",
+            "**Ceftriaxone 1-2 g IV daily**; ertapenem or meropenem for ESBL risk or shock.",
+            "Septic shock: antibiotics **within 1 hour**, 30 mL/kg crystalloid, noradrenaline.",
+            "**Infected obstructed kidney**: urgent nephrostomy or DJ stent; treat stone later.",
+            "Switch to oral once **afebrile 24-48 hours** and eating.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**EPN**: gas-forming infection in diabetics; diagnose by CT.",
+            "Huang-Tseng risk factors: **low platelets, AKI, altered sensorium, shock**.",
+            "EPN with 2 or more risk factors or failed drainage needs **nephrectomy**.",
+            "Abscess over **5 cm** needs percutaneous drainage.",
+            "Fever beyond **72 hours** means CT for abscess, EPN or obstruction.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: admit, IV ceftriaxone, no fluoroquinolones, suppression with nitrofurantoin till delivery.",
+            "**Men**: febrile UTI is complicated; image for obstruction; longer course for prostatitis.",
+            "**Elderly**: do not treat asymptomatic bacteriuria.",
+            "**CKD**: avoid nitrofurantoin; dose-adjust aminoglycosides and carbapenems.",
+            "**Diabetes**: pause SGLT2 inhibitors and metformin when septic.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review at **48-72 hours** and check culture results.",
+            "**No test of cure** if well, except in pregnancy.",
+            "Investigate **men and recurrent** pyelonephritis with imaging.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**IDSA 2025**: new cUTI definition, 7-day courses, early oral switch.",
+            "**EAU 2025**: parenteral first dose where fluoroquinolone resistance is high.",
+            "**Cefepime-enmetazobactam** approved for cUTI in 2024; oral sulopenem is for cystitis only.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Antibiotics for pyelonephritis",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Ceftriaxone", "1-2 g IV/IM once daily", "First dose or until oral switch", "No ESBL or Enterococcus cover"],
+            ["Amikacin", "15 mg/kg IV/IM once daily", "Short course", "Nephro- and ototoxicity"],
+            ["Ciprofloxacin", "500 mg orally twice daily", "7 days", "Only if susceptible; tendons, QT"],
+            ["Levofloxacin", "750 mg orally once daily", "5 days", "As ciprofloxacin"],
+            ["Cefixime", "200 mg orally twice daily", "7-14 days", "Less effective; give after parenteral dose"],
+            ["Ertapenem", "1 g IV once daily", "Until oral switch", "ESBL; no Pseudomonas cover"],
+            ["Meropenem", "1 g IV every 8 hours", "Until de-escalation", "Septic shock; reserve to limit CRE"],
+          ],
+        },
+        {
+          heading: "Huang-Tseng classification of EPN",
+          columns: ["Class", "CT finding", "Management"],
+          rows: [
+            ["1", "Gas in collecting system", "Antibiotics plus drain obstruction"],
+            ["2", "Gas in parenchyma", "Antibiotics plus PCD"],
+            ["3A", "Perinephric spread", "PCD; nephrectomy if 2 or more risk factors"],
+            ["3B", "Pararenal spread", "As 3A"],
+            ["4", "Bilateral or solitary kidney", "PCD; avoid nephrectomy"],
+          ],
+        },
+        {
+          heading: "Outpatient versus admit",
+          columns: ["Feature", "Outpatient", "Admit"],
+          rows: [
+            ["Haemodynamics", "Stable", "Sepsis or shock"],
+            ["Oral intake", "Tolerating", "Vomiting"],
+            ["Host", "Non-pregnant, healthy", "Pregnant, uncontrolled diabetes"],
+            ["Kidney", "No obstruction, normal function", "Obstruction or AKI"],
+            ["Response", "Improving", "Fever beyond 72 hours"],
+          ],
+        },
+      ],
+      remember: [
+        "Infected obstructed kidney: drain now, treat stone later.",
+        "Pyelonephritis threshold: 10^4 CFU/mL.",
+        "WBC casts point to the kidney.",
+        "Nitrofurantoin and fosfomycin never for pyelonephritis.",
+        "EPN risk factors: low platelets, AKI, altered sensorium, shock.",
+        "IDSA 2025: 7 days if prompt response.",
+        "S. aureus bacteriuria: look for bacteraemia.",
+      ],
+    },
+  },
 };
 
 export default revision;

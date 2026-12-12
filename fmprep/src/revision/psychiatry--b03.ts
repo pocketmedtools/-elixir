@@ -424,6 +424,200 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "psychiatry-national-mental-health-programme": {
+    checked: "2026-10",
+    updated: [
+      "Tele-MANAS launched October 2022 (14416); mobile app and video consultation 2024",
+      "National Suicide Prevention Strategy 2022",
+      "Health and Wellness Centres renamed Ayushman Arogya Mandir 2024; NPCDCS renamed NP-NCD 2023",
+      "Bharatiya Nyaya Sanhita 2023 dropped IPC 309, consistent with MHCA s115",
+      "WHO mhGAP guideline update 2023; WHO World Mental Health Today 2025",
+    ],
+    master: {
+      heading: "NMHP and MHCA 2017 - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Burden", "NMHS 2015-16: current 10.6%, lifetime 13.7%, treatment gap 70-92%"],
+        ["NMHP 1982 objectives", "Minimum care for all; mental health in general care; community participation"],
+        ["DMHP", "Bellary 1985 pilot; launched 1996; now under NHM in nearly all districts"],
+        ["DMHP team", "Psychiatrist, clinical psychologist, psychiatric social worker, psychiatric nurse"],
+        ["DMHP components", "OPD, 10-bed ward, outreach, training, IEC, school and college counselling, workplace stress, suicide prevention"],
+        ["Primary care", "mhGAP conditions; Ayushman Arogya Mandir MNS package; CHO and ASHA screening"],
+        ["Tele-MANAS", "10 Oct 2022; 14416; 24 x 7; Tier 1 counsellors, Tier 2 specialists; NIMHANS nodal"],
+        ["MHCA basics", "Replaced MHA 1987; UNCRPD-aligned; s2(s) definition; s4 capacity"],
+        ["MHCA rights", "s18 access (free for BPL and homeless); s20 dignity; s21(4) insurance; s23 confidentiality"],
+        ["Decision support", "s5 advance directive; s14 nominated representative"],
+        ["Admission", "Independent; minor; supported up to 30 days (s89); beyond 30 days with Board (s90)"],
+        ["Safeguards", "s94 emergency 72 h, no ECT; s95 bans unmodified ECT, sterilisation, chaining; s97 restraint"],
+        ["Other", "s100 police within 24 h; s115 suicide; s108 penalties; Review Boards s73"],
+      ],
+    },
+    flows: [
+      {
+        kind: "ladder",
+        heading: "Levels of mental health care under NMHP",
+        steps: [
+          { label: "Community: ASHA, family, Tele-MANAS 14416", detail: "Awareness, identification, adherence support" },
+          { label: "Ayushman Arogya Mandir: CHO", detail: "Screen PHQ-9, GAD-7, AUDIT; psychoeducation; follow-up" },
+          { label: "PHC or CHC medical officer", detail: "Diagnose common disorders, start SSRI, continue maintenance drugs" },
+          { label: "District hospital DMHP team", detail: "Psychiatrist, psychologist, social worker, nurse; 10-bed ward", tone: "decision" },
+          { label: "Medical college or institute", detail: "NIMHANS, CIP Ranchi, LGBRIMH Tezpur; ECT, complex cases", tone: "good" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Admitting a person with mental illness under MHCA 2017",
+        steps: [
+          { label: "Assess capacity (s4)", detail: "Understand, appreciate consequences, communicate", tone: "decision" },
+          { label: "Has capacity: independent admission (s86)", detail: "Can seek discharge at any time", tone: "good" },
+          { label: "Lacks capacity with risk: supported admission (s89)", detail: "Psychiatrist plus second professional; up to 30 days" },
+          { label: "Beyond 30 days (s90)", detail: "Two psychiatrists; Review Board approval within 21 days", tone: "warn" },
+          { label: "Discharge planning (s98)", detail: "Community follow-up with nominated representative" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Mental Health Act 1987 vs Mental Healthcare Act 2017",
+        columns: ["Feature", "MHA 1987", "MHCA 2017"],
+        rows: [
+          ["Philosophy", "Custodial, institution-focused", "Rights-based, UNCRPD-aligned"],
+          ["Right to care", "Not stated", "Legal right to access care (s18)"],
+          ["Advance directive", "None", "Recognised (s5)"],
+          ["Involuntary admission", "Magistrate reception orders", "Supported admission with Review Board"],
+          ["Attempted suicide", "Punishable under IPC 309", "Presumed severe stress, not punished (s115)"],
+          ["ECT", "Not regulated", "Only modified; minors need Board permission"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**NMHS 2015-16**: current prevalence 10.6%, lifetime 13.7%.",
+            "**Treatment gap** is 70-92% across disorders.",
+            "About **0.75 psychiatrists per lakh**, far below need.",
+            "Integration into primary care and **task-sharing** close the gap.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**NMHP 1982**: minimum care for all, mental health in general care, community participation.",
+            "**Bellary model 1985** became the template for DMHP.",
+            "**DMHP 1996**: district team of psychiatrist, psychologist, social worker, nurse.",
+            "2003 restructuring; **Scheme A** Centres of Excellence and **Scheme B** PG departments (2008).",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "DMHP gives **OPD, 10-bed ward**, outreach clinics and free drugs.",
+            "**Targeted interventions**: school life skills, college counselling, workplace stress, suicide prevention.",
+            "**mhGAP** lets non-specialists treat depression, psychosis, epilepsy, dementia, substance use, self-harm.",
+            "**Ayushman Arogya Mandir** includes a mental, neurological and substance use package.",
+            "CHOs screen; the **medical officer** starts SSRIs and continues maintenance drugs.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Independent admission** for a person with capacity.",
+            "**Supported admission** up to 30 days (s89); beyond 30 days needs the **Review Board** (s90).",
+            "**Section 94**: 72-hour emergency treatment by any doctor; **no ECT**.",
+            "**Section 95**: no unmodified ECT, no sterilisation, no chaining.",
+            "**Section 97**: restraint only as last resort; **no seclusion**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Minors**: admitted by nominated representative; Board informed in 72 hours.",
+            "**Homeless**: free care (s18); police bring them in within **24 hours** (s100).",
+            "**RPwD Act 2016**: mental illness is a disability; certify with **IDEAS**, benchmark 40%.",
+            "**Students**: UMMEED 2023 and Supreme Court 2025 guidelines.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Chaining, abandonment or abuse must be **reported** to the Authority or Board.",
+            "Active suicidal intent needs **same-day** specialist care.",
+            "**Penalty (s108)**: up to 6 months or Rs 10,000 fine; repeat up to 2 years.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer **psychosis, bipolar, high suicide risk, children**, perinatal severe illness.",
+            "Follow stable psychosis and epilepsy **monthly** in primary care.",
+            "**Tele-MANAS 14416**: 24 x 7, two tiers, 20+ languages.",
+            "Plan discharge with the **nominated representative** (s98).",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**MHCA 2017** replaced the Mental Health Act 1987.",
+            "**s115** plus **BNS 2023**: attempted suicide is no longer a crime.",
+            "**Tele-MANAS (2022)** and its app (2024).",
+            "**NSPS 2022**: 10% fall in suicide deaths by 2030.",
+            "**Ayushman Arogya Mandir (2024)** and **NP-NCD (2023)** renamings.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Essential psychotropics in primary care",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Fluoxetine", "20 mg oral OD, up to 40-60 mg", "9-12 months after remission", "Activation; review adolescents weekly"],
+            ["Haloperidol", "1.5-3 mg/day oral; 5 mg IM for agitation", "12 months or more after first episode", "EPS, dystonia, NMS"],
+            ["Risperidone", "1-6 mg/day oral", "12 months or more after first episode", "Prolactin rise, weight gain"],
+            ["Lithium", "Level 0.6-1.0 mmol/L", "Long term with level monitoring", "Toxicity, hypothyroid, renal"],
+            ["Sodium valproate", "500 mg-2 g/day oral", "Long term", "Teratogenic; avoid in women of childbearing age"],
+            ["Diazepam", "5-10 mg oral up to 4 times daily", "Alcohol withdrawal, taper 5-7 days", "Sedation, respiratory depression"],
+          ],
+        },
+        {
+          heading: "MHCA 2017 key sections",
+          columns: ["Section", "Provision"],
+          rows: [
+            ["4", "Capacity: understand, appreciate, communicate"],
+            ["5 / 14", "Advance directive / nominated representative"],
+            ["18", "Right to access care; free for BPL and homeless"],
+            ["21(4)", "Insurance parity"],
+            ["89 / 90", "Supported admission up to / beyond 30 days"],
+            ["94", "Emergency treatment 72 hours, no ECT"],
+            ["95", "Bans unmodified ECT, sterilisation, chaining"],
+            ["100", "Police take person to hospital within 24 hours"],
+            ["115", "Attempted suicide not punished"],
+          ],
+        },
+        {
+          heading: "Programme timeline",
+          columns: ["Year", "Milestone"],
+          rows: [
+            ["1982", "NMHP"],
+            ["1985", "Bellary pilot"],
+            ["1996", "DMHP"],
+            ["2014", "National Mental Health Policy"],
+            ["2017", "Mental Healthcare Act"],
+            ["2022", "Tele-MANAS and NSPS"],
+          ],
+        },
+      ],
+      remember: [
+        "Years: **1982 NMHP, 1985 Bellary, 1996 DMHP, 2014 Policy, 2017 MHCA, 2022 Tele-MANAS**.",
+        "DMHP team: **4 Ps** - psychiatrist, psychologist, psychiatric social worker, psychiatric nurse.",
+        "Capacity: **understand, appreciate, communicate**.",
+        "**s94 = 72 hours, no ECT**; **s95 = banned procedures**.",
+        "**s115**: attempted suicide presumed due to severe stress.",
+        "Tele-MANAS **14416**, NIMHANS nodal.",
+        "NMHS: **10.6% current, 13.7% lifetime**.",
+      ],
+    },
+  },
 };
 
 export default revision;
