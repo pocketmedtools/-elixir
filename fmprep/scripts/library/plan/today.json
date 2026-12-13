@@ -1,177 +1,184 @@
 [
  {
-  "subject": "preventive",
+  "subject": "surgery-office",
   "batch": "b06",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-preventive-b06.md",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b06.md",
   "topics": [
    {
-    "id": "preventive-surveillance-idsp",
-    "title": "Public Health Surveillance and IDSP",
-    "pyq": 1
-   },
-   {
-    "id": "preventive-np-ncd",
-    "title": "NP-NCD Programme and Lifestyle Disease Control",
-    "pyq": 1
-   },
-   {
-    "id": "preventive-carcinogens-cancer-epidemiology",
-    "title": "Cancer Epidemiology and Carcinogens",
-    "pyq": 1
+    "id": "surgery-office-ingrown-toenail",
+    "title": "Ingrown Toenail",
+    "pyq": 0
    }
   ]
  },
  {
-  "subject": "psychiatry",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b03.md",
+  "subject": "endocrine",
+  "batch": "b13",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-endocrine-b13.md",
   "topics": [
    {
-    "id": "psychiatry-suicide-self-harm",
-    "title": "Suicide and Deliberate Self-Harm",
-    "pyq": 1
+    "id": "endocrine-diabetes-education",
+    "title": "Diabetes Self-Management Education",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "neurology",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b04.md",
+  "topics": [
+   {
+    "id": "neurology-tension-type-headache",
+    "title": "Tension-Type and Medication-Overuse Headache",
+    "pyq": 0
    },
    {
-    "id": "psychiatry-psychiatric-classification-treatments",
-    "title": "Classification of Psychiatric Disorders and Treatment Modalities",
-    "pyq": 1
+    "id": "neurology-status-epilepticus",
+    "title": "Status Epilepticus",
+    "pyq": 0
    },
    {
-    "id": "psychiatry-national-mental-health-programme",
-    "title": "National Mental Health Programme and Mental Healthcare Act",
-    "pyq": 1
-   },
-   {
-    "id": "psychiatry-panic-disorder",
-    "title": "Panic Disorder",
+    "id": "neurology-antiepileptic-drugs",
+    "title": "Antiepileptic Drugs in Practice",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "renal-urology",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b03.md",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b04.md",
   "topics": [
    {
-    "id": "renal-urology-haematuria-approach",
-    "title": "Haematuria: Approach",
-    "pyq": 1
-   },
-   {
-    "id": "renal-urology-prostate-cancer-psa",
-    "title": "Prostate Cancer and PSA Screening",
-    "pyq": 1
-   },
-   {
-    "id": "renal-urology-pyelonephritis",
-    "title": "Acute Pyelonephritis and Complicated UTI",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "dermatology",
-  "batch": "b01",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b01.md",
-  "topics": [
-   {
-    "id": "dermatology-nappy-rash",
-    "title": "Nappy Rash and Common Infant Skin Conditions",
-    "pyq": 1
-   },
-   {
-    "id": "dermatology-recalcitrant-dermatophytosis",
-    "title": "Dermatophytosis: Chronic and Recalcitrant Tinea",
+    "id": "renal-urology-recurrent-uti-women",
+    "title": "Recurrent Urinary Tract Infection in Women",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "eye-ent",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b05.md",
+  "batch": "b06",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b06.md",
   "topics": [
    {
-    "id": "eye-ent-ophthalmic-lasers",
-    "title": "Lasers and Procedures in Ophthalmology",
-    "pyq": 1
+    "id": "eye-ent-dry-eye",
+    "title": "Dry Eye Disease and Computer Vision Syndrome",
+    "pyq": 0
    },
    {
-    "id": "eye-ent-conjunctivitis",
-    "title": "Conjunctivitis: Infective and Allergic",
+    "id": "eye-ent-childhood-vision-squint",
+    "title": "Squint, Amblyopia and Childhood Vision Screening",
+    "pyq": 0
+   },
+   {
+    "id": "eye-ent-ocular-chemical-injury",
+    "title": "Ocular Chemical Injury and Eye Emergencies",
     "pyq": 0
    }
   ]
  },
  {
-  "subject": "surgery-office",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b05.md",
+  "subject": "dermatology",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b02.md",
   "topics": [
    {
-    "id": "surgery-office-general-anaesthesia-basics",
-    "title": "General Anaesthesia Basics and Muscle Relaxants",
-    "pyq": 1
-   }
-  ]
- },
- {
-  "subject": "neurology",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b03.md",
-  "topics": [
-   {
-    "id": "neurology-migraine",
-    "title": "Migraine: Diagnosis, Acute Treatment and Prophylaxis",
+    "id": "dermatology-seborrhoeic-dermatitis",
+    "title": "Seborrhoeic Dermatitis and Dandruff",
     "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "musculoskeletal",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b05.md",
-  "topics": [
+   },
    {
-    "id": "musculoskeletal-ankle-sprain",
-    "title": "Ankle Sprain and Ankle Injuries",
+    "id": "dermatology-contact-dermatitis",
+    "title": "Contact Dermatitis",
     "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "gynaecology",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b05.md",
-  "topics": [
+   },
    {
-    "id": "gynaecology-oral-contraceptive-pills",
-    "title": "Combined Oral Contraceptives and Progestin-Only Methods",
+    "id": "dermatology-vitiligo",
+    "title": "Vitiligo",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "obstetrics",
-  "batch": "b06",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b06.md",
+  "batch": "b07",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b07.md",
   "topics": [
    {
-    "id": "obstetrics-induction-of-labour",
-    "title": "Induction of Labour and Post-Term Pregnancy",
+    "id": "obstetrics-eclampsia-management",
+    "title": "Eclampsia: Emergency Management",
+    "pyq": 0
+   },
+   {
+    "id": "obstetrics-antepartum-haemorrhage",
+    "title": "Antepartum Haemorrhage: Placenta Praevia and Abruption",
+    "pyq": 0
+   },
+   {
+    "id": "obstetrics-nausea-common-complaints-pregnancy",
+    "title": "Common Minor Complaints of Pregnancy",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "pediatrics",
-  "batch": "b07",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b07.md",
+  "batch": "b08",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b08.md",
   "topics": [
    {
-    "id": "pediatrics-common-infections-under-five",
-    "title": "Fever and Common Infections in Under-Fives",
+    "id": "pediatrics-neonatal-resuscitation",
+    "title": "Neonatal Resuscitation",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "fm-principles",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-fm-principles-b04.md",
+  "topics": [
+   {
+    "id": "fm-principles-chronic-care-model",
+    "title": "Chronic Disease Management and the Chronic Care Model",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "symptom-approach",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-symptom-approach-b03.md",
+  "topics": [
+   {
+    "id": "symptom-approach-chronic-abdominal-pain",
+    "title": "Chronic Abdominal Pain",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "psychiatry",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b04.md",
+  "topics": [
+   {
+    "id": "psychiatry-antidepressants-practice",
+    "title": "Antidepressants in Primary Care",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "musculoskeletal",
+  "batch": "b06",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b06.md",
+  "topics": [
+   {
+    "id": "musculoskeletal-dmards-monitoring",
+    "title": "DMARDs and Immunosuppressant Monitoring",
     "pyq": 0
    }
   ]
