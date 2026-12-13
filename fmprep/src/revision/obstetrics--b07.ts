@@ -211,6 +211,243 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "obstetrics-antepartum-haemorrhage": {
+    checked: "2026-10",
+    updated: [
+      "RCOG GTG 27a 2018: 'placenta praevia' (over os) and 'low-lying' (within 20 mm) replace grades I-IV; TVS at 32 and 36 weeks",
+      "ACOG CO 831 2021: praevia delivery 36+0 to 37+6 weeks; vasa praevia 34+0 to 35+6 weeks",
+      "FIGO 2019 PAS grading and ACOG OCC 7 (reaffirmed 2021): deliver PAS in a specialist centre at 34-36 weeks",
+      "WHO 2022 antenatal corticosteroids: 24-34 weeks with reliable dating and newborn care",
+      "WOMAN-2 2024: prophylactic tranexamic acid not effective in anaemic women; keep TXA for treatment",
+    ],
+    master: {
+      heading: "Antepartum haemorrhage - the whole topic",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Bleeding from or into genital tract after 24 weeks (28 in India) until birth; 3-5% of pregnancies"],
+        ["Causes", "Praevia one-third, abruption one-third, unclassified/local/vasa praevia one-third"],
+        ["Praevia risk", "Previous caesarean, multiparity, age over 35, IVF, smoking; PAS 11% after one, 40% after two caesareans"],
+        ["Abruption risk", "Pre-eclampsia, previous abruption, trauma, smoking, decompression, PPROM"],
+        ["Praevia picture", "Painless, causeless, recurrent; soft uterus; malpresentation; fetal heart present"],
+        ["Abruption picture", "Pain, woody-hard tender uterus, fetal distress, shock out of proportion; DIC"],
+        ["Classification", "RCOG praevia vs low-lying (20 mm); traditional types I-IV; Page grades 0-3 for abruption"],
+        ["First response", "Left lateral, two 16G lines, bloods, fluids, no PV, refer to CEmONC by 108"],
+        ["Tests", "Hb, cross-match, platelets, fibrinogen, bedside clotting test, TVS, CTG, Kleihauer if Rh-negative"],
+        ["Supportive", "Steroids 24-34+6 weeks, MgSO4 under 32 weeks, anti-D, blood products (FFP, cryo if fibrinogen under 2)"],
+        ["Praevia care", "Macafee-Johnson expectant if stable and preterm; caesarean at 36-37 weeks; PAS at 35-36 weeks in specialist centre"],
+        ["Abruption care", "Live with distress: caesarean; dead fetus: correct DIC and deliver vaginally; mild preterm: conservative"],
+        ["Complications", "Shock, PPH, DIC, AKI, Sheehan syndrome, hysterectomy; prematurity, stillbirth"],
+        ["Latest", "RCOG 2018 terms, ACOG 2021 timing, FIGO 2019 PAS, WHO 2022 steroids, WOMAN-2 2024"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Bleeding in late pregnancy - first response",
+        caption: "At PHC, CHC or labour room",
+        steps: [
+          { label: "Bleeding after 24-28 weeks", detail: "Treat as emergency; call for help", tone: "warn" },
+          { label: "No digital PV, no packing", detail: "Praevia not yet excluded", tone: "warn" },
+          { label: "Left lateral, two 16G lines, bloods", detail: "Hb, group, cross-match 4 units, clotting test; RL or NS" },
+          { label: "Shocked or heavy bleeding?", detail: "Shock index 0.9 or more: fluids 1-2 L, oxygen, catheter", tone: "decision" },
+          { label: "Refer to CEmONC by 108", detail: "Escort, donors, referral note; JSSK free" },
+          { label: "At FRU: TVS, CTG, decide", detail: "Praevia, abruption or other cause", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Management by cause",
+        root: "APH after resuscitation",
+        arms: [
+          {
+            label: "Placenta praevia",
+            tone: "neutral",
+            steps: [
+              "Stable, preterm: expectant care (Macafee-Johnson)",
+              "Steroids, anti-D, correct anaemia",
+              "Caesarean 36-37 weeks",
+              "Heavy bleed: caesarean now",
+            ],
+          },
+          {
+            label: "Abruption",
+            tone: "warn",
+            steps: [
+              "Live fetus, distress: caesarean",
+              "Live, no distress, term: ARM and oxytocin",
+              "Dead fetus: correct DIC, vaginal delivery",
+              "Mild, preterm, stable: conservative",
+            ],
+          },
+          {
+            label: "Vasa praevia",
+            tone: "warn",
+            steps: ["Bleeding at membrane rupture", "Category-1 caesarean", "Neonatal resuscitation and transfusion"],
+          },
+          {
+            label: "Local cause",
+            tone: "good",
+            steps: ["Speculum after praevia excluded", "Treat polyp or ectropion", "Pap or VIA after delivery"],
+          },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Placenta praevia versus abruption",
+        columns: ["Feature", "Praevia", "Abruption"],
+        rows: [
+          ["Pain", "None", "Present"],
+          ["Bleeding", "Bright red, recurrent", "Dark, may be concealed"],
+          ["Shock", "Matches visible loss", "Out of proportion"],
+          ["Uterus", "Soft, non-tender", "Tense, tender, woody"],
+          ["Lie", "Malpresentation common", "Usually normal"],
+          ["Fetal heart", "Usually normal", "Distress or absent"],
+          ["Ultrasound", "Diagnostic", "Often normal"],
+          ["DIC", "Rare", "Common in severe"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**APH**: bleeding from or into the genital tract after 24 weeks (28 in India) until birth.",
+            "Affects **3-5%** of pregnancies; praevia and abruption each cause about one-third.",
+            "Haemorrhage is the **largest cause** of maternal death in India.",
+            "India's caesarean rate of **21.5%** (NFHS-5) is raising praevia and accreta.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Praevia**: previous caesarean, multiparity, age over 35, IVF, smoking.",
+            "**Accreta** risk with praevia: 3%, 11%, 40%, 61% after 0, 1, 2, 3 caesareans.",
+            "**Abruption**: pre-eclampsia, previous abruption, trauma, smoking, sudden decompression.",
+            "**Vasa praevia**: velamentous cord, succenturiate lobe, IVF.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Praevia bleeds as the **lower segment** stretches and shears the placenta.",
+            "Abruption: **retroplacental clot** from ruptured spiral arteries; may be concealed.",
+            "Clot releases **tissue factor**, causing DIC with low fibrinogen.",
+            "**Couvelaire uterus**: blood in the myometrium; still contracts, no hysterectomy needed.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "RCOG: **praevia** over the os; **low-lying** edge within 20 mm.",
+            "Traditional: type I low-lying, II marginal, III partial, IV **central**.",
+            "**Page grades** of abruption: 0 retrospective, 1 mild, 2 fetal distress, 3 shock and fetal death.",
+            "Abruption types: **revealed, concealed**, mixed.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Praevia: **painless, causeless, recurrent** bleeding, soft uterus, malpresentation.",
+            "Abruption: pain, **woody-hard** tender uterus, fetal distress, shock beyond visible loss.",
+            "Vasa praevia: bleeding at **membrane rupture** with sudden fetal bradycardia.",
+            "**No PV** until ultrasound excludes praevia.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Cross-match**, Hb, platelets, PT/aPTT, fibrinogen, creatinine.",
+            "**Bedside clotting test**: no clot by 7 minutes means coagulopathy.",
+            "**TVS** diagnoses praevia; a normal scan does not exclude abruption.",
+            "**Kleihauer** test in Rh-negative women to dose anti-D.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Two **16G** lines, fluids, catheter with urine target 30 mL/h.",
+            "**FFP** 15 mL/kg; cryoprecipitate if fibrinogen under 2 g/L; platelets under 75,000.",
+            "**Betamethasone** 12 mg IM twice, 24 hours apart, at 24-34+6 weeks.",
+            "**Anti-D** for Rh-negative women; MgSO4 neuroprotection under 32 weeks.",
+            "Heavy bleeding or fetal distress: **caesarean now**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Praevia stable and preterm: **Macafee-Johnson** expectant care with blood and theatre ready.",
+            "Praevia: planned **caesarean at 36-37 weeks**; PAS at 35-36 weeks in a specialist centre.",
+            "Abruption with **dead fetus**: correct DIC, ARM and oxytocin for vaginal delivery.",
+            "Abruption with **live distressed fetus**: emergency caesarean.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**PPH**, DIC, AKI, Sheehan syndrome, hysterectomy, maternal death.",
+            "Fetal: **prematurity**, hypoxia, stillbirth, fetal anaemia in vasa praevia.",
+            "Recurrence: abruption **5-15%**, praevia 2-3%.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer **same day** to CEmONC by 108; JSSK covers blood and transport.",
+            "Low-lying at 20 weeks: rescan by **TVS at 32 weeks**.",
+            "**PMSMA** flags previous caesarean and praevia for birth planning.",
+            "After big bleeds, check for **Sheehan syndrome**: no lactation, amenorrhoea.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs and blood products in APH",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Ringer's lactate", "1-2 L IV rapidly if shocked", "Until blood available", "Dilutional coagulopathy"],
+            ["FFP", "15 mL/kg IV", "With red cells in massive bleed", "TRALI, allergy"],
+            ["Cryoprecipitate", "10 units IV", "If fibrinogen under 2 g/L", "Allergy"],
+            ["Betamethasone", "12 mg IM, 2 doses 24 h apart", "Once, 24-34+6 weeks", "Hyperglycaemia"],
+            ["MgSO4 neuroprotection", "4 g IV, then 1 g/h", "Under 32 weeks, till birth or 24 h", "Toxicity in oliguria"],
+            ["Anti-D", "500 IU or 300 microgram IM", "Within 72 h", "Rh-negative unsensitised only"],
+            ["Tranexamic acid", "1 g IV over 10 min", "Repeat once after 30 min", "Thrombosis"],
+          ],
+        },
+        {
+          heading: "Praevia versus abruption",
+          columns: ["Feature", "Praevia", "Abruption"],
+          rows: [
+            ["Pain", "Absent", "Present"],
+            ["Uterus", "Soft", "Hard, tender"],
+            ["Shock", "Proportional", "Disproportionate"],
+            ["Fetus", "Usually well", "Distressed or dead"],
+            ["Ultrasound", "Diagnostic", "Often normal"],
+          ],
+        },
+        {
+          heading: "Page grading of abruption",
+          columns: ["Grade", "Mother", "Fetus"],
+          rows: [
+            ["0", "No symptoms; clot seen after delivery", "Well"],
+            ["1", "Bleeding, mild tenderness", "Well"],
+            ["2", "Tender uterus, no shock", "Distress"],
+            ["3", "Shock; 3b with DIC", "Dead"],
+          ],
+        },
+      ],
+      remember: [
+        "**No PV** in APH until praevia is excluded.",
+        "Praevia: **painless, causeless, recurrent**.",
+        "Abruption: **pain, hard uterus, distressed baby**.",
+        "Shock beyond visible bleeding means **concealed** abruption.",
+        "Normal scan does **not exclude** abruption.",
+        "**Couvelaire** uterus is not an indication for hysterectomy.",
+        "Previous caesarean plus praevia: think **accreta**.",
+        "Dead fetus in abruption: **vaginal delivery** after correcting DIC.",
+      ],
+    },
+  },
 };
 
 export default revision;
