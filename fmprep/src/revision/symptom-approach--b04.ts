@@ -216,6 +216,222 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "symptom-approach-leg-swelling": {
+    checked: "2026-10",
+    updated: [
+      "Wells-guided DVT pathway with age-adjusted D-dimer, DOAC first line, no routine cancer screen (NICE NG158, updated 2023)",
+      "Selective, not routine, thrombophilia testing (ASH 2023)",
+      "DOAC or LMWH for cancer-associated VTE; prophylaxis for Khorana 2 or more (ASCO 2023)",
+      "Early ambulation, no routine stockings, selective catheter-directed therapy (ESVS 2021)",
+      "Lymphoedema staging and complete decongestive therapy (ISL 2023 consensus)",
+      "Triple-drug IDA mass drug administration and LF elimination target 2027 (NCVBDC 2024)",
+    ],
+    master: {
+      heading: "Unilateral leg swelling - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Opening line", "Unilateral = local cause; bilateral = systemic cause; exclude DVT first"],
+        ["Epidemiology", "VTE 1-2 per 1,000 a year; India 40% of global filariasis; 30% of 'cellulitis' is a mimic"],
+        ["Causes", "Venous (DVT, CVI, May-Thurner), infective (cellulitis, NF, snake bite), lymphatic (filarial), MSK (Baker's cyst, tear, haematoma)"],
+        ["Mechanism", "Starling: high venous pressure, leaky capillaries, failed lymphatics"],
+        ["History", "Onset, fever, surgery, immobility, cancer, pregnancy, oestrogen, endemic area, knee disease"],
+        ["Examination", "Calf difference over 3 cm, pitting, Stemmer sign, portal of entry, crescent bruise, pulses, PE signs"],
+        ["Wells score", "2 or more likely: ultrasound within 4 hours; 1 or less: D-dimer"],
+        ["D-dimer", "Age-adjusted cut-off = age x 10 over 50 years"],
+        ["DVT drugs", "Rivaroxaban 15 mg BD x 21 days then 20 mg OD; apixaban 10 mg BD x 7 days then 5 mg BD; LMWH in pregnancy"],
+        ["DVT duration", "Provoked 3 months; unprovoked 3 months then consider extended; cancer 6 months or longer"],
+        ["Cellulitis", "Cephalexin or cloxacillin 500 mg 6-hourly x 5-7 days; treat tinea pedis"],
+        ["Lymphoedema", "Hygiene, elevation, compression, CDT; IDA MDA in community"],
+        ["Admit", "PE, phlegmasia, NF, compartment syndrome, sepsis, high bleeding risk"],
+        ["Updates", "NICE NG158 2023, ASH 2023 thrombophilia, ASCO 2023, ESVS 2021, ISL 2023, NCVBDC 2024"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Suspected DVT - diagnostic pathway",
+        steps: [
+          { label: "Signs of PE or phlegmasia?", detail: "Breathlessness, syncope, blue massively swollen leg: emergency", tone: "warn" },
+          { label: "Calculate two-level Wells score", tone: "decision" },
+          { label: "Wells 2 or more: ultrasound within 4 hours", detail: "If delayed, give interim DOAC or LMWH" },
+          { label: "Wells 1 or less: D-dimer", detail: "Age-adjusted cut-off over 50 years; negative excludes DVT" },
+          { label: "Scan negative but D-dimer positive", detail: "Repeat ultrasound in 6-8 days", tone: "decision" },
+          { label: "DVT confirmed: treat", detail: "Baseline CBC, INR, creatinine, LFT; DOAC first line", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "DVT treatment - choosing drug and duration",
+        steps: [
+          { label: "Standard adult, normal kidneys", detail: "Rivaroxaban 15 mg BD x 21 days then 20 mg OD, or apixaban 10 mg BD x 7 days then 5 mg BD" },
+          { label: "Pregnancy", detail: "Therapeutic LMWH to 6 weeks postpartum, minimum 3 months" },
+          { label: "Severe CKD or triple-positive APS", detail: "Heparin then warfarin to INR 2-3", tone: "warn" },
+          { label: "Provoked by transient factor", detail: "Stop at 3 months" },
+          { label: "Unprovoked, low bleeding risk", detail: "Consider indefinite; apixaban 2.5 mg BD after 6 months", tone: "decision" },
+          { label: "Active cancer", detail: "DOAC or LMWH for 6 months or longer while cancer active", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "DVT versus cellulitis versus lymphoedema",
+        columns: ["Feature", "DVT", "Cellulitis", "Lymphoedema"],
+        rows: [
+          ["Onset", "Hours to days", "Hours to days", "Months to years"],
+          ["Skin", "Mild redness, collaterals", "Hot, red, tender", "Thick, warty skin"],
+          ["Fever", "Low-grade or none", "Common", "Only in ADLA attacks"],
+          ["Foot and toes", "Spared", "Variable", "Involved, Stemmer positive"],
+          ["Test", "Compression ultrasound", "Clinical", "FTS antigen, lymphoscintigraphy"],
+          ["Treatment", "Anticoagulation", "Antibiotics 5-7 days", "Hygiene, compression, CDT"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Unilateral** swelling means a local cause; **bilateral** suggests heart, kidney, liver or drugs.",
+            "Calf difference over **3 cm**, measured 10 cm below the tibial tuberosity, is significant.",
+            "VTE affects about **1-2 per 1,000** adults a year.",
+            "India carries about **40%** of global lymphatic filariasis.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Venous**: DVT, venous insufficiency, superficial thrombophlebitis, May-Thurner.",
+            "**Infective**: cellulitis, abscess, necrotising fasciitis, snake bite.",
+            "**Lymphatic**: filarial, post-surgical, malignant, Milroy disease.",
+            "**Musculoskeletal**: ruptured Baker's cyst, muscle tear, haematoma, compartment syndrome.",
+            "**Virchow triad**: stasis, endothelial injury, hypercoagulability.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "DVT raises **venous pressure**, giving pitting oedema and collaterals.",
+            "**Proximal DVT** carries most of the embolic risk.",
+            "Lymph is **protein-rich**, so lymphoedema becomes fibrotic and non-pitting.",
+            "Filarial **ADLA attacks** from bacteria drive progression to elephantiasis.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Sudden** onset: muscle tear or ruptured cyst; **days**: DVT or cellulitis.",
+            "Cellulitis: hot, red, tender, fever, **tinea pedis** portal of entry.",
+            "Baker's cyst rupture: knee arthritis, **crescent bruise** below the malleolus.",
+            "**Stemmer sign** positive in lymphoedema; feet spared in lipoedema.",
+            "**Homans sign** is unreliable; do not use it.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Wells 2 or more**: compression ultrasound within 4 hours.",
+            "**Wells 1 or less**: D-dimer first; negative excludes DVT.",
+            "**Age-adjusted D-dimer**: age x 10 microgram/L over 50 years.",
+            "Negative scan with positive D-dimer: **repeat scan** in 6-8 days.",
+            "Filariasis: **FTS antigen test** any time; night smear 10 pm-2 am.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Rivaroxaban** 15 mg BD for 21 days, then 20 mg daily.",
+            "**Apixaban** 10 mg BD for 7 days, then 5 mg BD.",
+            "Provoked DVT: **3 months**; unprovoked: consider extended therapy.",
+            "Cellulitis: **cephalexin or cloxacillin** 500 mg 6-hourly for 5-7 days.",
+            "Lymphoedema: **wash, dry, elevate, exercise, compress**; diuretics do not help.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Admit for **PE**, phlegmasia, necrotising fasciitis, compartment syndrome or sepsis.",
+            "Phlegmasia: **IV heparin** and urgent thrombolysis or thrombectomy.",
+            "**IVC filter** only if anticoagulation is absolutely contraindicated.",
+            "Necrotising fasciitis: **surgery** plus broad antibiotics with clindamycin.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Pregnancy: **LMWH** until 6 weeks postpartum; no DOAC or warfarin.",
+            "Cancer: **DOAC or LMWH** for 6 months or longer.",
+            "Severe CKD or **triple-positive APS**: warfarin, not DOAC.",
+            "Diabetes: think **Charcot foot** and foot infection.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Pulmonary embolism**: breathlessness, chest pain, syncope.",
+            "**Post-thrombotic syndrome** follows 20-50% of proximal DVTs.",
+            "Recurrence after unprovoked DVT about **30% at 5 years**.",
+            "Recurrent cellulitis damages lymphatics and causes **lymphoedema**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review anticoagulation at **3 months**; decide stop or extend.",
+            "DOAC: **creatinine and CBC** at least yearly.",
+            "Cellulitis: **mark the edge** and review at 48-72 hours.",
+            "Filariasis: **MMDP** care at PHC; IDA mass drug administration yearly.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for unilateral leg swelling",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Rivaroxaban", "15 mg BD, then 20 mg OD orally with food", "21 days, then 3 months or longer", "Bleeding; not in pregnancy or CrCl under 15"],
+            ["Apixaban", "10 mg BD, then 5 mg BD orally", "7 days, then 3 months or longer", "Bleeding; not in pregnancy"],
+            ["Enoxaparin", "1 mg/kg SC BD", "5 days with warfarin; or whole pregnancy", "Bleeding, HIT"],
+            ["Warfarin", "Start 5 mg, adjust to INR 2-3", "3 months or longer", "Interactions, teratogenic"],
+            ["Cephalexin", "500 mg orally 6-hourly", "5-7 days", "Allergy"],
+            ["Clindamycin", "300-450 mg orally 8-hourly", "5-7 days", "C. difficile colitis"],
+            ["IDA (filariasis MDA)", "Ivermectin 200 microgram/kg + DEC 6 mg/kg + albendazole 400 mg", "Once a year", "Fever, aches; not in pregnancy"],
+          ],
+        },
+        {
+          heading: "Wells DVT score",
+          columns: ["Item", "Points"],
+          rows: [
+            ["Active cancer; paralysis or plaster; bedridden over 3 days or surgery within 12 weeks", "1 each"],
+            ["Tenderness along deep veins; entire leg swollen; calf over 3 cm bigger", "1 each"],
+            ["Pitting oedema in symptomatic leg; collateral veins; previous DVT", "1 each"],
+            ["Alternative diagnosis as likely", "-2"],
+            ["Total 2 or more", "DVT likely"],
+          ],
+        },
+        {
+          heading: "Differential diagnosis",
+          columns: ["Condition", "Clue", "Test"],
+          rows: [
+            ["DVT", "Risk factors, diffuse pitting swelling", "Compression ultrasound"],
+            ["Cellulitis", "Hot, red, fever, tinea pedis", "Clinical"],
+            ["Ruptured Baker's cyst", "Knee arthritis, crescent bruise", "Ultrasound"],
+            ["Filarial lymphoedema", "Endemic area, foot involved, ADLA", "FTS antigen test"],
+            ["Venous insufficiency", "Varicose veins, pigmentation, foot spared", "Venous duplex"],
+            ["Necrotising fasciitis", "Pain out of proportion, bullae, toxic", "Surgical exploration"],
+          ],
+        },
+      ],
+      remember: [
+        "**Unilateral = local; bilateral = systemic.**",
+        "**Wells likely: scan. Wells unlikely: D-dimer.**",
+        "**Homans sign** is obsolete.",
+        "**Bilateral cellulitis** is almost always stasis dermatitis.",
+        "**Crescent sign** = ruptured Baker's cyst.",
+        "**Stemmer positive** = lymphoedema.",
+        "IDA = **Ivermectin, DEC, Albendazole**; LF elimination target 2027.",
+        "Pregnancy DVT is usually **left-sided**; treat with LMWH.",
+      ],
+    },
+  },
 };
 
 export default revision;

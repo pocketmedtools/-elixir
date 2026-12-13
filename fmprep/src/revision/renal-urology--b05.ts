@@ -1,6 +1,232 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
+  "renal-urology-hypokalaemia-other-electrolytes": {
+    checked: "2026-10",
+    updated: [
+      "Endocrine Society 2025 primary aldosteronism guideline: screen all hypertensives with the aldosterone-renin ratio.",
+      "Endocrine Society 2023 hypercalcaemia of malignancy: denosumab or IV bisphosphonate, calcitonin for 48 h only, steroids for calcitriol-mediated disease.",
+      "Fifth International Workshop on PHPT 2022: surgical hypercalciuria threshold now over 250 mg/day (women) and 300 mg/day (men).",
+      "International hypoparathyroidism guidelines 2022; palopegteriparatide approved in Europe 2023 and USA 2024.",
+      "AVP deficiency and AVP resistance replace central and nephrogenic DI (international consensus 2022); copeptin testing added.",
+      "Endocrine Society 2024 vitamin D guideline: no routine testing in healthy adults under 75; no mega-dose boluses.",
+      "Hyperglycaemic crises consensus 2024: delay insulin if K under 3.5 mmol/L (previously 3.3 in ADA 2009).",
+      "ESC 2022 and AHA 2025: IV magnesium for torsades, not routine in cardiac arrest.",
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Hypokalaemia** is K under 3.5 mmol/L; severe is under 2.5 or any level with ECG change.",
+            "**Hypernatraemia** is Na over 145 mmol/L; it always means too little water, usually no access to water.",
+            "**Hypercalcaemia** is corrected Ca over 10.5 mg/dL; PHPT and cancer cause over 90%.",
+            "**Hypocalcaemia** is corrected Ca under 8.5 mg/dL; commonest causes are post-thyroidectomy, vitamin D deficiency, CKD and low Mg.",
+            "**Hypomagnesaemia** is Mg under 1.7 mg/dL; it makes low K and low Ca refuse to correct.",
+            "Indian PHPT is mostly **symptomatic** (stones, bone disease); vitamin D toxicity from mega-dose injections is rising.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Low K: **shift** (insulin, salbutamol, TPP), **GI loss** (diarrhoea), **renal loss** (diuretics, low Mg, RTA, Gitelman).",
+            "Low K with **hypertension**: primary aldosteronism, renovascular disease, Cushing, liquorice, Liddle.",
+            "High Na: water loss (fever, diarrhoea, osmotic diuresis, **AVP deficiency or resistance**) or Na gain (bicarbonate, bad ORS).",
+            "High Ca: **PTH-mediated** (PHPT, FHH, lithium) or not (PTHrP, myeloma, vitamin D, TB, sarcoid, thiazide).",
+            "Low Mg: **PPIs**, diuretics, alcohol, diarrhoea, cisplatin, amphotericin, calcineurin inhibitors, refeeding.",
+            "High Mg: almost always **MgSO4 in eclampsia** or Mg antacids or laxatives in CKD.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "98% of K is **intracellular**; low K hyperpolarises muscle, causing weakness, ileus and delayed cardiac repolarisation.",
+            "Low Mg opens **ROMK** channels, so K keeps leaking into urine until Mg is replaced.",
+            "Hypernatraemia **shrinks the brain**; it adapts within 48 hours, so chronic cases need slow correction.",
+            "Hypercalcaemia blocks AVP action, causing **polyuria and dehydration**, which worsens AKI and calcium.",
+            "Severe low Mg blocks **PTH secretion and action**, causing resistant hypocalcaemia.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Low K: cramps, constipation, polyuria; under 2.5, **flaccid paralysis**, ileus and respiratory weakness.",
+            "**Periodic paralysis**: young man, night or morning weakness after carbohydrate or alcohol; check thyroid.",
+            "High Na: thirst if alert; elderly show **confusion, hyperreflexia, seizures, coma**.",
+            "High Ca: **stones, bones, groans, moans, thrones**; fatigue is the commonest complaint.",
+            "Low Ca: tingling, carpopedal spasm, stridor; **Trousseau** more specific than **Chvostek**.",
+            "MgSO4 toxicity: **lost knee jerk** first, then respiratory depression and heart block.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Always check **Na, K, creatinine, glucose, corrected Ca, Mg, phosphate, bicarbonate and ECG**.",
+            "Low K: **urine K/creatinine over 13 mmol/g** means renal loss; then BP, acid-base, urine chloride.",
+            "High Na: **urine osmolality** over 600 means extrarenal loss; under 300 means AVP deficiency or resistance.",
+            "High Ca: **intact PTH** is the pivot; suppressed PTH needs PTHrP, vitamin D, electrophoresis, imaging.",
+            "Check **Ca/Cr clearance ratio**; under 0.01 means FHH, which needs no surgery.",
+            "Low Ca: low PTH with high phosphate is hypoparathyroidism; high PTH with low phosphate is vitamin D deficiency.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Mild low K: **oral KCl 40-80 mmol/day** divided; citrate only if acidotic.",
+            "Diuretic low K: add **amiloride or spironolactone**, use ACEi or ARB, and correct Mg.",
+            "High Na in alert patient: **oral water**, deficit = TBW x (Na/140 - 1), over 48 hours.",
+            "Mild high Ca: fluids, **stop thiazide, lithium, calcium and vitamin D**, refer for cause.",
+            "Vitamin D deficiency: **cholecalciferol 60,000 IU weekly** for 8 weeks plus calcium.",
+            "Low Mg: **magnesium oxide 400 mg** 1-2 tablets twice daily; stop the PPI if possible.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "IV KCl: **in saline, never bolus**, peripheral up to 10 mmol/h, 40 mmol/L, on ECG monitor.",
+            "**TPP**: propranolol and small KCl doses; large doses cause rebound hyperkalaemia.",
+            "DKA: **delay insulin if K under 3.5**, replace K first.",
+            "Chronic high Na: lower by **no more than 10-12 mmol/L per day**; children always slowly.",
+            "Severe high Ca: **saline first**, calcitonin 4 IU/kg 12-hourly, then zoledronic acid 4 mg or denosumab.",
+            "Tetany: **calcium gluconate 10% 10-20 mL IV** over 10 minutes, then infusion; replace Mg first.",
+            "Torsades: **MgSO4 2 g IV**; MgSO4 toxicity antidote is calcium gluconate 10 mL.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Eclampsia**: Pritchard 4 g IV plus 10 g IM, then 5 g IM 4-hourly with reflex, RR and urine checks.",
+            "**Elderly**: impaired thirst causes hypernatraemia; prefer liquid KCl over slow-release tablets.",
+            "**CKD**: smaller K doses, avoid Mg antacids, measure ionised Ca.",
+            "**Refeeding**: thiamine first, slow feeds, daily phosphate, K and Mg for 3 days.",
+            "**No lab**: the ECG is the bedside potassium meter; U waves mean treat low K.",
+          ],
+        },
+        {
+          title: "Referral, follow-up and latest updates",
+          points: [
+            "Refer **unexplained low K with hypertension**, periodic paralysis, PHPT, hypoparathyroidism and suppressed-PTH hypercalcaemia.",
+            "PHPT surgery if Ca over 1 mg/dL above normal, osteoporosis, **eGFR under 60**, stones, high urine Ca or age under 50.",
+            "**Endocrine Society 2025**: screen every hypertensive for primary aldosteronism.",
+            "**Endocrine Society 2023**: denosumab or bisphosphonate for cancer hypercalcaemia; calcitonin only 48 hours.",
+            "**AVP deficiency and resistance** are the new names for central and nephrogenic diabetes insipidus.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs at a glance",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["KCl oral", "40-80 mmol/day in 2-4 doses", "Recheck K in 3-7 days", "GI upset; SR tablet ulcers; caution with ACEi, MRA, CKD"],
+            ["KCl IV", "Up to 10 mmol/h peripheral (40 mmol/L) in saline; 20 mmol/h central", "Until K over 3.0 and oral possible", "Never bolus; ECG monitor; phlebitis"],
+            ["Spironolactone / amiloride", "25-100 mg OD / 5-10 mg OD", "Long term", "Hyperkalaemia; gynaecomastia"],
+            ["Desmopressin", "1-2 mcg IV/SC; oral 0.1-0.2 mg 2-3 times daily", "Long term in AVP deficiency", "Hyponatraemia"],
+            ["0.9% saline", "200-300 mL/h IV for hypercalcaemia", "To urine output 100-150 mL/h", "Overload in HF or CKD"],
+            ["Zoledronic acid / denosumab", "4 mg IV over 15 min / 120 mg SC", "Effect in 2-4 days", "AKI, osteonecrosis of jaw; hypocalcaemia with denosumab"],
+            ["Calcitonin", "4 IU/kg SC/IM 12-hourly", "48 hours only", "Tachyphylaxis, nausea"],
+            ["Calcium gluconate 10%", "10-20 mL IV over 10 min, then 0.5-1.5 mg/kg/h elemental", "Until oral calcium works", "Extravasation necrosis; not with bicarbonate"],
+            ["Calcium + calcitriol", "1-2 g elemental Ca/day; calcitriol 0.25-1 mcg/day", "Lifelong in hypoparathyroidism", "Hypercalciuria, stones"],
+            ["MgSO4 IV", "2 g for torsades; 1-2 g then 4-6 g/24 h for deficit", "2-5 days", "Areflexia, hypotension; halve in CKD"],
+          ],
+        },
+        {
+          heading: "Hypokalaemia: finding the cause",
+          columns: ["Pattern", "Urine K", "BP and acid-base", "Likely cause"],
+          rows: [
+            ["Shift", "Low", "Normal BP", "Insulin, salbutamol, TPP, periodic paralysis"],
+            ["Gut loss", "Under 13 mmol/g", "Acidosis", "Diarrhoea, laxatives"],
+            ["Vomiting", "Variable; urine Cl under 20", "Alkalosis, normal BP", "Vomiting, NG suction"],
+            ["Diuretic-like", "Over 13 mmol/g; urine Cl over 20", "Alkalosis, normal BP", "Diuretics, Bartter (high urine Ca), Gitelman (low urine Ca)"],
+            ["RTA", "Over 13 mmol/g", "Normal-gap acidosis", "Distal RTA (Sjogren), proximal RTA"],
+            ["Mineralocorticoid", "Over 13 mmol/g", "Alkalosis, hypertension", "Primary aldosteronism, Cushing, liquorice, Liddle"],
+          ],
+        },
+        {
+          heading: "Severity grading",
+          columns: ["Disorder", "Mild", "Moderate", "Severe"],
+          rows: [
+            ["Hypokalaemia (mmol/L)", "3.0-3.4", "2.5-2.9", "Under 2.5 or ECG change"],
+            ["Hypernatraemia (mmol/L)", "146-150", "151-159", "160 or more or neuro signs"],
+            ["Hypercalcaemia (mg/dL)", "Under 12", "12-14", "Over 14 or symptoms"],
+            ["Hypocalcaemia (mg/dL)", "7.5-8.4 no symptoms", "Tingling, cramps", "Under 7.5, tetany, seizure, long QT"],
+            ["Hypomagnesaemia (mg/dL)", "1.2-1.6", "1.2-1.6 with refractory K or Ca", "Under 1.2 or arrhythmia"],
+          ],
+        },
+      ],
+      remember: [
+        "**Refractory low K: check Mg.**",
+        "**KCl: saline not dextrose, no bolus, 10 mmol/h peripheral.**",
+        "**U wave = low K; short QT = high Ca; long ST = low Ca; torsades = low Mg.**",
+        "**Gitelman = thiazide** (low urine Ca, low Mg); **Bartter = furosemide** (high urine Ca).",
+        "**Stones, bones, groans, moans, thrones** - hypercalcaemia.",
+        "Hypercalcaemia: **saline, calcitonin, bisphosphonate or denosumab, steroids for granuloma**.",
+        "**Free water deficit = 0.6 x weight x (Na/140 - 1)**; chronic correction 10-12 mmol/L per day.",
+        "MgSO4: **knee jerk, RR, urine output**; antidote calcium gluconate.",
+      ],
+    },
+    master: {
+      heading: "Hypokalaemia, hypernatraemia, calcium and magnesium - what to write",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definitions", "K under 3.5; Na over 145; corrected Ca 8.5-10.5 mg/dL; Mg 1.7-2.4 mg/dL; correct Ca for albumin or use ionised Ca"],
+        ["Epidemiology", "Low K in up to 20% of inpatients; high Na in 1-3%; PHPT and cancer cause 90% of high Ca; Indian PHPT symptomatic"],
+        ["Causes of low K", "Intake, shift (insulin, salbutamol, TPP), GI loss, renal loss (diuretics, low Mg, RTA, Gitelman, aldosteronism)"],
+        ["Causes of high Na", "Water loss (fever, diarrhoea, osmotic diuresis, AVP deficiency or resistance) or Na gain; impaired thirst or access"],
+        ["Causes of Ca and Mg disorders", "High Ca: PHPT, PTHrP, myeloma, vitamin D, granuloma; low Ca: hypoparathyroid, vitamin D deficiency, CKD, low Mg; low Mg: PPI, diuretics, alcohol"],
+        ["Pathophysiology", "Low K hyperpolarises and delays repolarisation; low Mg opens ROMK; high Na shrinks brain; high Ca causes nephrogenic DI"],
+        ["Clinical features", "Paralysis and ileus (K); confusion and seizures (Na); stones-bones-groans-moans (high Ca); tetany, Chvostek, Trousseau (low Ca)"],
+        ["ECG changes", "Low K: ST depression, flat T, U waves; high Ca: short QT; low Ca: long ST; low Mg: torsades; high Mg: heart block"],
+        ["Investigations", "Urine K/creatinine (over 13 = renal); renin-aldosterone; urine osmolality and copeptin; intact PTH; Ca/Cr clearance ratio; FEMg"],
+        ["OPD treatment", "Oral KCl 40-80 mmol/day; amiloride or spironolactone; oral water; cholecalciferol 60,000 IU weekly; Mg oxide; calcium with calcitriol"],
+        ["Emergency treatment", "IV KCl 10 mmol/h in saline; Na fall 10-12 per day; saline, calcitonin, zoledronic acid or denosumab; Ca gluconate 10%; MgSO4 2 g"],
+        ["Special groups", "Eclampsia MgSO4 monitoring; elderly thirst; CKD smaller K doses; refeeding with thiamine; children correct Na slowly"],
+        ["Referral and follow-up", "Low K with hypertension; PHPT surgical criteria (2022); hypoparathyroidism urine Ca yearly; K at 1-2 weeks after diuretic change"],
+        ["Latest updates", "ES 2025 screen all hypertensives for PA; ES 2023 hypercalcaemia of malignancy; AVP-D and AVP-R naming; DKA hold insulin if K under 3.5"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Hypokalaemia - finding the cause",
+        caption: "Urine potassium first, then blood pressure, then acid-base.",
+        steps: [
+          { label: "Confirm K under 3.5; ECG; check Mg", detail: "Exclude pseudohypokalaemia (very high WBC, delayed sample)" },
+          { label: "Shift? Insulin, salbutamol, TPP", detail: "Sudden paralysis, low urine K: check TSH", tone: "decision" },
+          { label: "Urine K/creatinine ratio", detail: "Under 13 mmol/g = GI loss; over 13 mmol/g = renal loss", tone: "decision" },
+          { label: "Renal loss with hypertension", detail: "Aldosterone-renin ratio: primary aldosteronism, Cushing, liquorice, Liddle", tone: "warn" },
+          { label: "Renal loss, normal BP, acidosis", detail: "RTA (urine pH over 5.5 in distal), DKA, amphotericin" },
+          { label: "Renal loss, normal BP, alkalosis", detail: "Urine Cl under 20 = vomiting; over 20 = diuretic, Bartter, Gitelman", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Severe hypercalcaemia - escalation",
+        caption: "Endocrine Society 2023: fluids first, then fast and lasting agents.",
+        steps: [
+          { label: "Stop calcium, vitamin D, thiazide, lithium", detail: "Send PTH, PTHrP, vitamin D, electrophoresis" },
+          { label: "0.9% saline 200-300 mL/h", detail: "Titrate to urine output 100-150 mL/h; loop diuretic only for overload", tone: "warn" },
+          { label: "Calcitonin 4 IU/kg SC/IM 12-hourly", detail: "Works in hours; stop after 48 h (tachyphylaxis)" },
+          { label: "Zoledronic acid 4 mg IV or denosumab 120 mg SC", detail: "Denosumab favoured, and used in renal impairment or refractory disease" },
+          { label: "Steroids if calcitriol-mediated", detail: "Lymphoma, TB, sarcoidosis: prednisolone 40-60 mg/day", tone: "decision" },
+          { label: "Haemodialysis", detail: "Ca over 18 mg/dL with neuro signs, or renal failure", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "ECG changes - one look",
+        caption: "Name the electrolyte from the ST segment, T and U waves and QT.",
+        columns: ["Disorder", "Key ECG sign", "Arrhythmia", "Emergency treatment"],
+        rows: [
+          ["Hypokalaemia", "ST depression, flat T, U wave", "Ectopics, VT, torsades", "IV KCl 10 mmol/h, replace Mg"],
+          ["Hypercalcaemia", "Short QT, short ST", "Bradycardia, AV block", "Saline, calcitonin, zoledronic acid"],
+          ["Hypocalcaemia", "Long QTc from long ST", "Rarely torsades", "Calcium gluconate 10% 10-20 mL"],
+          ["Hypomagnesaemia", "Long QT", "Torsades, AF", "MgSO4 2 g IV"],
+          ["Hypermagnesaemia", "Long PR, wide QRS", "Heart block, asystole", "Calcium gluconate 10 mL IV"],
+        ],
+      },
+    ],
+  },
 };
 
 export default revision;
