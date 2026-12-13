@@ -220,6 +220,211 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "psychiatry-brief-intervention-motivational": {
+    checked: "2026-10",
+    updated: [
+      "Motivational Interviewing 4th edition (Miller and Rollnick 2023): spirit is partnership, acceptance, compassion, empowerment; processes renamed tasks.",
+      "WHO statement (2023): no safe level of alcohol consumption.",
+      "WHO clinical treatment guideline for tobacco cessation (2024): routine 30-second to 3-minute brief advice; cytisine added.",
+      "US Surgeon General advisory on alcohol and cancer (2025).",
+      "WHO mhGAP guideline update (2023): brief psychosocial interventions in non-specialist care.",
+    ],
+    master: {
+      heading: "Master revision table - brief interventions and motivational interviewing",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition - BI", "Short (**5-30 min, 1-4 sessions**) structured intervention after screening, for **risky but not dependent** use; part of **SBIRT**."],
+        ["Definition - MI", "**Collaborative, person-centred style** that evokes the patient's own motivation and resolves **ambivalence** (Miller and Rollnick 4e 2023)."],
+        ["Burden", "India: alcohol users **14.6%** (16 crore), **5.7 crore need help** (MSJE 2019); AUD **4.6%** (NMHS); tobacco **28.6%** (GATS-2); WHO 2024 - **2.6 million alcohol deaths**."],
+        ["Theory", "Righting reflex provokes **sustain talk**; confrontation raises drinking (Miller 1993); people believe what they hear themselves say; **change talk predicts change**."],
+        ["Stages of change", "**Precontemplation, contemplation, preparation (1 month), action (under 6 months), maintenance (over 6 months)**, relapse as recycling."],
+        ["FRAMES", "**Feedback, Responsibility, Advice, Menu, Empathy, Self-efficacy**."],
+        ["MI spirit and tasks", "**Partnership, Acceptance, Compassion, Empowerment**; tasks - **engaging, focusing, evoking, planning**."],
+        ["MI skills", "**OARS**; Elicit-Provide-Elicit; rulers ('why 5 not 2?'); decisional balance; R:Q at least **1:1, ideally 2:1**."],
+        ["Change talk", "**DARN** (Desire, Ability, Reasons, Need) and **CAT** (Commitment, Activation, Taking steps)."],
+        ["Screening", "**AUDIT 0-7 / 8-15 / 16-19 / 20-40**; AUDIT-C 4 men, 3 women; **ASSIST alcohol 11-26 BI, 27+ refer**; CRAFFT 2+; FTND 6+."],
+        ["OPD steps", "Permission, screen and **feedback**, pros and cons, **advice and menu**, written goal, **follow-up 2-4 weeks**."],
+        ["Evidence", "Cochrane 2018 - **about 20 g/week less**; USPSTF 2018 grade B; **CAP by lay counsellors, Goa (PREMIUM 2017)**."],
+        ["Referral and programmes", "Refer AUDIT **20+**, ASSIST 27+, injecting, withdrawal fits; **Nasha Mukt Bharat, NAPDDR, 14446, Tele-MANAS 14416, quitline 1800-11-2356**."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "SBIRT in the OPD - from screen to plan",
+        steps: [
+          { label: "Ask permission; screen with AUDIT-C or ASSIST", detail: "AUDIT-C 4 or more (men), 3 or more (women): full AUDIT" },
+          { label: "Score the full AUDIT", detail: "0-7 education; 8-15 advice; 16-19 advice + counselling; 20-40 refer", tone: "decision" },
+          { label: "Dependence or withdrawal history?", detail: "Morning drinking, tremor, past fits or DTs: refer, plan detoxification", tone: "warn" },
+          { label: "Give FRAMES brief intervention", detail: "Feedback of score, BP, GGT; advice; menu; empathy; self-efficacy" },
+          { label: "Agree a written goal", detail: "Low-risk limits or abstinence; 2 drink-free days a week" },
+          { label: "Follow up in 2-4 weeks", detail: "Repeat feedback; escalate to specialist if no change", tone: "good" },
+        ],
+      },
+      {
+        kind: "cycle",
+        heading: "Stages of change with the matching task",
+        caption: "Prochaska and DiClemente 1983; relapse returns the patient to an earlier stage",
+        steps: [
+          { label: "Precontemplation", detail: "Raise doubt; personalised feedback" },
+          { label: "Contemplation", detail: "Explore ambivalence; decisional balance", tone: "decision" },
+          { label: "Preparation", detail: "Quit date within 1 month; plan and medicines" },
+          { label: "Action", detail: "Under 6 months; support and manage triggers" },
+          { label: "Maintenance", detail: "Over 6 months; relapse prevention", tone: "good" },
+          { label: "Relapse", detail: "Normalise; learn; re-enter the cycle", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Motivational versus confrontational style",
+        columns: ["Feature", "Motivational interviewing", "Confrontational or advice-only"],
+        rows: [
+          ["Who argues for change", "The patient", "The clinician"],
+          ["Ambivalence", "Normal; explored", "Seen as denial"],
+          ["Labels", "Avoided", "'Alcoholic', 'addict'"],
+          ["Resistance", "Rolled with; reflected", "Challenged head-on"],
+          ["Main skill", "Reflective listening (OARS)", "Questioning and telling"],
+          ["Outcome", "Less drinking, better engagement", "More sustain talk; more drinking (Miller 1993)"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "A **brief intervention** is 5-30 minutes over 1-4 sessions, after screening.",
+            "It suits **hazardous and harmful** use, not dependence.",
+            "**Motivational interviewing** is a collaborative style that draws out the patient's own reasons to change.",
+            "**SBIRT** means Screening, Brief Intervention and Referral to Treatment.",
+            "In India about **5.7 crore** people need help for alcohol use (MSJE 2019).",
+            "Tobacco is used by **28.6%** of Indian adults (GATS-2).",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Ambivalence** is normal; the aim is to resolve it towards change.",
+            "The **righting reflex** makes the patient defend the habit.",
+            "People believe what they **hear themselves say**, so evoke change talk.",
+            "**Confrontation** increased drinking in Miller's 1993 trial.",
+            "Strong **commitment language** at the end of a session predicts change.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Precontemplation**: no plan to change in 6 months; give feedback.",
+            "**Contemplation**: ambivalent, change within 6 months; explore pros and cons.",
+            "**Preparation**: acting within 1 month; set a date and plan.",
+            "**Action** is under 6 months of change; **maintenance** is over 6 months.",
+            "**Relapse** is part of the cycle, not failure.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**FRAMES**: Feedback, Responsibility, Advice, Menu, Empathy, Self-efficacy.",
+            "**OARS**: Open questions, Affirmations, Reflections, Summaries.",
+            "Give information by **Elicit-Provide-Elicit**.",
+            "Use the **readiness ruler** and ask why the score is not lower.",
+            "Agree a **written goal** and review in 2-4 weeks.",
+            "MI spirit (2023): **partnership, acceptance, compassion, empowerment**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**DARN** is preparatory change talk: Desire, Ability, Reasons, Need.",
+            "**CAT** is mobilising change talk: Commitment, Activation, Taking steps.",
+            "Reflect **sustain talk** without arguing.",
+            "Avoid the **labelling, expert and blaming traps**.",
+            "Add **medicines** such as NRT, varenicline or naltrexone when indicated.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**AUDIT** bands: 0-7, 8-15, 16-19 and 20-40.",
+            "**AUDIT-C** is positive at 4 in men and 3 in women.",
+            "**ASSIST** alcohol 11-26 needs brief intervention; 27 or more needs referral.",
+            "**GGT, MCV and BP** give personal feedback and track progress.",
+            "**CRAFFT** 2 or more is positive in adolescents.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Adolescents**: see alone, promise confidentiality within safety limits, avoid lecturing.",
+            "**Pregnancy**: advise complete abstinence; NRT is safer than smoking.",
+            "**Chronic disease**: MI improves adherence and lifestyle change.",
+            "**Lay counsellors** can deliver MI-based care, as in Goa's CAP trial.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer if **AUDIT 20 or more**, injecting, past withdrawal fits or suicidal risk.",
+            "Never advise abrupt stopping without assessing **withdrawal risk**.",
+            "Link to **Nasha Mukt Bharat**, helpline **14446** and Tele-MANAS **14416**.",
+            "Smokers can call the **quitline 1800-11-2356**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**MI 4th edition (2023)** renamed processes as tasks and added empowerment.",
+            "**WHO 2023**: no level of alcohol is safe.",
+            "**WHO tobacco guideline 2024**: routine brief advice and cytisine.",
+            "**US Surgeon General 2025**: alcohol is a leading preventable cause of cancer.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs used alongside brief intervention",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Nicotine patch", "21 mg or 14 mg/24 h transdermal", "8-12 weeks", "Skin irritation, vivid dreams"],
+            ["Nicotine gum", "2-4 mg, 8-12 pieces/day", "12 weeks", "Jaw ache, hiccups"],
+            ["Varenicline", "0.5 mg titrated to 1 mg twice daily oral", "12 weeks", "Nausea, dreams; reduce in CKD"],
+            ["Naltrexone", "50 mg daily oral", "3-6 months or more", "Not with opioids or liver failure"],
+            ["Acamprosate", "666 mg three times daily oral", "6-12 months", "Diarrhoea; avoid if CrCl under 30"],
+          ],
+        },
+        {
+          heading: "AUDIT zones",
+          columns: ["Score", "Zone", "Action"],
+          rows: [
+            ["0-7", "I - low risk", "Alcohol education"],
+            ["8-15", "II - hazardous", "Simple advice"],
+            ["16-19", "III - harmful", "Advice, brief counselling, monitoring"],
+            ["20-40", "IV - possible dependence", "Refer for evaluation and treatment"],
+          ],
+        },
+        {
+          heading: "Stages of change",
+          columns: ["Stage", "Time frame", "Task"],
+          rows: [
+            ["Precontemplation", "No change planned in 6 months", "Feedback, raise doubt"],
+            ["Contemplation", "Within 6 months, ambivalent", "Decisional balance, evoke change talk"],
+            ["Preparation", "Within 1 month", "Quit date, plan, medicines"],
+            ["Action", "Under 6 months", "Support, manage triggers"],
+            ["Maintenance", "Over 6 months", "Relapse prevention"],
+          ],
+        },
+      ],
+      remember: [
+        "**FRAMES**: Feedback, Responsibility, Advice, Menu, Empathy, Self-efficacy.",
+        "**OARS**: Open questions, Affirmations, Reflections, Summaries.",
+        "**DARN-CAT** is the language of change.",
+        "**RULE**: Resist the righting reflex, Understand, Listen, Empower.",
+        "Aim for **two reflections per question**.",
+        "AUDIT **8, 16, 20** are the three cut-offs to remember.",
+        "Relapse is **recycling**, not failure.",
+      ],
+    },
+  },
 };
 
 export default revision;

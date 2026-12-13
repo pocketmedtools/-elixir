@@ -220,6 +220,225 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "neurology-acute-weakness-paraplegia": {
+    checked: "2026-10",
+    updated: [
+      "NICE NG234 2023: whole-spine MRI within 24 hours and dexamethasone 16 mg for suspected MSCC; SINS for stability",
+      "MOGAD international panel criteria 2023: MOG-IgG by cell-based assay separates MOGAD from NMOSD",
+      "McDonald 2024 revision: optic nerve as a fifth site; central vein sign and kappa free light chains",
+      "AO Spine-Praxis 2024: early decompression within 24 hours; MAP 75-80 to 90-95 mmHg for 3-7 days",
+      "MoHFW NAP-SE 2024: national action plan for snakebite envenoming",
+      "India TB Report 2024: about 2.8 million TB cases; spinal TB ATT extended to 9-12 months under NTEP",
+    ],
+    master: {
+      heading: "Acute weakness and paraplegia in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Loss of power over minutes to 4 weeks; paraplegia both legs, quadriplegia all four limbs"],
+        ["Step 1", "True weakness? Then pattern: hemi, para, quadri, proximal, ocular-bulbar"],
+        ["Step 2: level", "UMN vs LMN; sensory level and early bladder mean cord; spinal shock looks LMN"],
+        ["Step 3: tempo", "Minutes vascular; hours-days inflammatory, infective, metabolic; weeks compressive"],
+        ["Compressive causes", "Trauma, metastasis (MSCC), Pott's spine, epidural abscess or haematoma, disc, tumour"],
+        ["Non-compressive", "Transverse myelitis (MS, NMOSD, MOGAD), cord infarction, B12, HIV, syphilis"],
+        ["Mimics", "GBS, hypokalaemia, myasthenic crisis, krait bite, organophosphate, cerebral paraplegia"],
+        ["First tests", "Glucose, K, Ca, Mg, CK, ECG, ABG, FVC; urgent whole-spine MRI with gadolinium"],
+        ["MSCC", "Dexamethasone 16 mg, MRI within 24 h, surgery plus RT or RT 8 Gy single fraction"],
+        ["Pott's spine", "CT-guided biopsy with CBNAAT; ATT 9-12 months; Tuli middle path, surgery if no recovery in 3-4 weeks"],
+        ["Transverse myelitis", "IV methylprednisolone 1 g x 5 days; plasma exchange if no response; AQP4/MOG tests"],
+        ["Hypokalaemic paralysis", "KCl oral 20-30 mmol every 30-60 min or IV 10 mmol/h in saline; propranolol for TPP"],
+        ["General care", "Respiratory watch (20-30-40 rule), catheter, 2-hourly turns, LMWH, autonomic dysreflexia"],
+        ["Latest", "NICE NG234 2023, MOGAD 2023, McDonald 2024, AO Spine 2024, NAP-SE 2024"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Acute paraplegia: bedside to diagnosis",
+        steps: [
+          { label: "Airway, breathing, bulbar check", detail: "Single-breath count, neck flexion; FVC under 20 mL/kg means ICU", tone: "warn" },
+          { label: "Glucose, potassium, ECG", detail: "K under 3.0 with U waves points to hypokalaemic paralysis" },
+          { label: "UMN or LMN? Sensory level? Bladder?", detail: "Level plus bladder means cord, even if flaccid (spinal shock)", tone: "decision" },
+          { label: "Urgent whole-spine MRI with gadolinium", detail: "Within 24 hours; CT myelogram if MRI unavailable" },
+          { label: "Compressive lesion", detail: "MSCC, Pott's spine, abscess: decompress or treat cause", tone: "warn" },
+          { label: "No compression", detail: "CSF, AQP4/MOG IgG, B12, HIV, VDRL; NCS for GBS", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Compressive versus non-compressive myelopathy",
+        root: "Cord lesion on MRI",
+        arms: [
+          { label: "Compressive", tone: "warn", steps: ["Metastasis: dexamethasone, surgery or radiotherapy", "Pott's spine: ATT, surgery if no recovery in 3-4 weeks", "Epidural abscess: drain plus IV antibiotics"] },
+          { label: "Inflammatory", tone: "decision", steps: ["Transverse myelitis: methylprednisolone 1 g x 5 days", "Plasma exchange if no response", "LETM: test AQP4 and MOG"] },
+          { label: "Vascular or metabolic", steps: ["Cord infarction: antiplatelet, BP support", "B12 deficiency: IM hydroxocobalamin", "HIV, syphilis: specific therapy"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Cord compression vs GBS vs hypokalaemic paralysis",
+        columns: ["Feature", "Cord compression", "GBS", "Hypokalaemic paralysis"],
+        rows: [
+          ["Onset", "Days to weeks, back pain first", "Days, ascending", "Hours, often on waking"],
+          ["Sensory", "Sensory level", "Glove-stocking, no level", "Normal"],
+          ["Bladder", "Early retention", "Usually spared", "Spared"],
+          ["Reflexes", "Brisk later; absent in spinal shock", "Absent", "Reduced"],
+          ["Key test", "Whole-spine MRI", "NCS, CSF protein", "Serum K, ECG"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Acute weakness** develops over minutes to 4 weeks.",
+            "**Paraplegia** affects both legs; quadriplegia affects all four limbs.",
+            "**AFP surveillance** covers every child under 15 with floppy weakness.",
+            "**MSCC** affects 3-5% of cancer patients and is the first sign in 20%.",
+            "**Pott's spine** is a leading non-traumatic cause of paraplegia in India.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Compressive**: trauma, metastasis, TB spine, epidural abscess, haematoma, disc.",
+            "**Non-compressive**: transverse myelitis, NMOSD, MOGAD, cord infarction, B12 deficiency.",
+            "**Nerve, junction, muscle**: GBS, myasthenic crisis, krait bite, hypokalaemia.",
+            "Indian endemic causes: **lathyrism and fluorosis**, both slowly progressive.",
+            "**Thyrotoxic periodic paralysis** affects young Asian men.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**UMN lesions** give spasticity, brisk reflexes and an upgoing plantar.",
+            "**LMN lesions** give flaccidity, areflexia, wasting and fasciculations.",
+            "**Spinal shock**: acute cord lesion is flaccid and areflexic for days to weeks.",
+            "Sensory level sits **1-2 segments below** the true lesion.",
+            "Low potassium **hyperpolarises** muscle and makes it inexcitable.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Tempo**: minutes vascular, hours-days inflammatory or metabolic, weeks compressive.",
+            "**Back pain before weakness** suggests metastasis or TB.",
+            "Fever with severe back pain suggests **epidural abscess**.",
+            "Hiccups or visual loss with myelitis suggests **NMOSD**.",
+            "Waking weak after a carbohydrate meal suggests **periodic paralysis**.",
+            "Ptosis first after a night bite suggests **krait envenoming**.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Check **single-breath count** and neck flexion power first.",
+            "Map a **sensory level**: T4 nipple, T10 umbilicus, L1 groin.",
+            "Feel for a **full bladder** and test anal tone.",
+            "Inspect the spine for **gibbus and cold abscess**.",
+            "**Anterior spinal artery** syndrome spares vibration and position sense.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Bedside: **glucose, potassium, ECG**, CK, ABG.",
+            "**Whole-spine MRI with gadolinium** within 24 hours.",
+            "TB spine: **CT-guided biopsy** with CBNAAT and culture.",
+            "Myelitis: CSF, **AQP4 and MOG antibodies**, B12, HIV, VDRL.",
+            "Hypokalaemia: **TSH**, urine K to creatinine ratio, ABG.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Suspected MSCC: **dexamethasone 16 mg** at once, then MRI.",
+            "Hypokalaemia: **oral KCl** if swallowing; IV 10 mmol/h in saline.",
+            "In periodic paralysis give **modest potassium** and recheck often.",
+            "TPP: **propranolol 3 mg/kg** oral, then treat the thyroid.",
+            "Myelitis: **methylprednisolone 1 g IV** daily for 5 days.",
+            "Catheterise retention and **turn every 2 hours**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Intubate by the **20-30-40 rule**: FVC, inspiratory and expiratory pressures.",
+            "MSCC: **surgery plus radiotherapy**, or radiotherapy alone, within 24 hours.",
+            "Pott's spine: **ATT 9-12 months**; surgery if no recovery after 3-4 weeks.",
+            "Epidural abscess: **drainage plus vancomycin and ceftriaxone** for 6-8 weeks.",
+            "Myelitis not improving: **plasma exchange**, 5-7 sessions.",
+            "Lesion above T6: watch for **autonomic dysreflexia**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Children: notify **every AFP case** and send two stool samples.",
+            "Elderly fall: think **central cord syndrome** in a spondylotic neck.",
+            "Diabetics on dexamethasone need **glucose monitoring**.",
+            "CKD: replace potassium **slowly** with frequent checks.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer **same day** for any sensory level, sphincter change or breathing difficulty.",
+            "Spinal TB: **monthly review** of weight, neurology and drug toxicity.",
+            "After myelitis: brain MRI and antibody tests to judge **MS or NMOSD** risk.",
+            "Cord injury: yearly **renal ultrasound**, skin and bone checks.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Acute weakness drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Dexamethasone", "16 mg oral or IV, then 16 mg daily", "Until definitive treatment", "Hyperglycaemia, GI bleed; hold if lymphoma suspected"],
+            ["Methylprednisolone", "1 g IV daily", "5 days", "Hyperglycaemia, infection, mood change"],
+            ["Potassium chloride", "Oral 20-30 mmol every 30-60 min; IV 10 mmol/h in saline", "Until K above 3.0-3.5", "Rebound hyperkalaemia, phlebitis"],
+            ["Propranolol", "3 mg/kg oral in TPP attack", "Until euthyroid", "Bronchospasm, bradycardia"],
+            ["Acetazolamide", "125-1000 mg/day oral", "Long term", "Paraesthesia, kidney stones"],
+            ["ATT (HRZE then HRE)", "Weight-band FDC oral daily", "9-12 months for spinal TB", "Hepatitis, optic neuritis, gout"],
+            ["Baclofen", "5 mg TDS up to 20 mg QID oral", "Long term", "Drowsiness; do not stop abruptly"],
+            ["Enoxaparin", "40 mg SC once daily", "Until mobile", "Bleeding; adjust in CKD"],
+          ],
+        },
+        {
+          heading: "UMN versus LMN",
+          columns: ["Feature", "UMN", "LMN"],
+          rows: [
+            ["Tone", "Spastic", "Flaccid"],
+            ["Reflexes", "Brisk, clonus", "Absent"],
+            ["Plantar", "Extensor", "Flexor or mute"],
+            ["Wasting", "Little", "Marked"],
+            ["Fasciculations", "None", "Present"],
+          ],
+        },
+        {
+          heading: "Spinal cord syndromes",
+          columns: ["Syndrome", "Lost", "Spared", "Cause"],
+          rows: [
+            ["Brown-Sequard", "Same-side power and position; opposite-side pain", "Other modalities on each side", "Stab, eccentric tumour"],
+            ["Anterior cord", "Power, pain, temperature", "Vibration, position", "Aortic surgery"],
+            ["Central cord", "Arms more than legs; cape pain loss", "Legs relatively", "Hyperextension, syrinx"],
+            ["Posterior cord", "Vibration, position", "Power, pain", "B12 deficiency, tabes"],
+          ],
+        },
+      ],
+      remember: [
+        "**Sensory level plus bladder means cord** until MRI says otherwise.",
+        "**Spinal shock** is flaccid, not GBS.",
+        "**Back pain plus cancer** means MSCC until proved otherwise.",
+        "**Anterior spinal artery spares the dorsal columns**.",
+        "**Tuli middle path**: ATT first, surgery if no recovery in 3-4 weeks.",
+        "**LETM 3 or more segments**: think NMOSD.",
+        "**Potassium in saline, never dextrose**.",
+        "**20-30-40 rule** for intubation in neuromuscular weakness.",
+      ],
+    },
+  },
 };
 
 export default revision;

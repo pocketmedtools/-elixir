@@ -222,6 +222,225 @@ const revision: RevisionSet = {
     },
   },
 
+  "geriatrics-ethics-confidentiality-ethics": {
+    checked: "2026-10",
+    updated: [
+      "NMC Professional Conduct Regulations 2023 placed in abeyance; IMC Regulations 2002 (7.14, 2.2, 1.3) still govern",
+      "BNS and BNSS 2023 in force from 1 July 2024: BNS Section 72 replaces IPC 228A for survivor identity",
+      "DPDP Act 2023 with DPDP Rules 2025: clinics and hospitals are data fiduciaries with consent, security and breach-notice duties",
+      "UCPMP 2024 (Department of Pharmaceuticals): tighter limits on industry gifts, travel and hospitality to doctors",
+      "WMA Declaration of Helsinki 2024 revision: reaffirms confidentiality and data protection for research participants",
+    ],
+    master: {
+      heading: "Master revision table - Confidentiality, disclosure and ethics in practice",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Duty not to disclose information learned in care **without consent**; protects the **right to privacy (Article 21, Puttaswamy 2017)**; **prima facie, not absolute**; continues after death."],
+        ["Ethical basis", "**Four principles** (autonomy, beneficence, non-maleficence, justice); consequentialist (trust and public health), deontological (promise), virtue (discretion - IMC 2.2)."],
+        ["IMC 7.14 exceptions", "**Court order of presiding judge; serious and identified risk to a specific person or community; notifiable disease** (CRN). Records kept 3 years, copies in 72 h (IMC 1.3)."],
+        ["Grounds for disclosure", "Express consent; implied consent within care team (need-to-know); statutory duty; court order; **public interest (duty to warn)**; anonymised data for audit and research."],
+        ["Duty to warn criteria", "**Serious harm, identifiable person, likely, disclosure helps, consent sought and refused, minimum necessary to right person, documented**; tell the patient first where safe."],
+        ["Landmark cases", "**Tarasoff 1976** (protective privilege ends where public peril begins); **Mr X v Hospital Z 1998** (HIV disclosure to fiancee justified; 2002 removed 'suspended right to marry'); **Puttaswamy 2017**."],
+        ["HIV Act 2017", "Consent for testing; **no compelled disclosure** except consent or court (Section 8); **Section 9 partner disclosure** by physician or counsellor: significant risk, counselled, will not disclose, informed of intention, **in person**."],
+        ["Other statutes", "**MHCA 2017 s.23** confidentiality with exceptions; **POCSO s.19, 21** mandatory reporting; **MTP s.5A** identity (up to 1 year); **BNS s.72** survivor identity; **PCPNDT** fetal sex; **DPDP Act 2023**."],
+        ["Everyday dilemmas", "Family collusion in cancer, adolescent sexual health (POCSO under 18), employer and insurer requests (written consent), police (legal order), unfit drivers, genetic results, social media."],
+        ["Structured approach", "Facts, **Jonsen four boxes**, capacity, seek consent, legal basis, consult and **document**, inform the patient, minimum necessary."],
+        ["OPD good practice", "Private consultation, interview elderly and adolescents alone, secure records, sealed reports, ABDM consent manager, no WhatsApp images, train staff."],
+        ["Wider ethics", "**SPIKES** for bad news; **Parmanand Katara 1989** emergency care; generic prescribing (IMC 1.5); no gifts (IMC 6.8, UCPMP 2024); no fee-splitting; non-abandonment; non-discrimination."],
+        ["Consequences of breach", "Removal from register; civil damages (Consumer Protection Act 2019); criminal penalties (MTP, BNS, PCPNDT, HIV Act); **DPDP penalties up to Rs 250 crore**; patient stigma and violence."],
+        ["Exam traps", "Police cannot demand records without a legal order; relatives have no automatic right to know; **duty to warn is not mandatory reporting**; disclose the minimum."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Should I disclose without consent? - decision flow",
+        caption: "Work through each step and document it.",
+        steps: [
+          { label: "Is disclosure required by law or court order?", detail: "POCSO, TB notification, MLC, births and deaths, judge's order: disclose to that authority only", tone: "decision" },
+          { label: "Is there serious, foreseeable harm to an identifiable person?", detail: "Death, serious injury, serious infection; vague worry is not enough", tone: "decision" },
+          { label: "Seek consent and explore refusal", detail: "Counsel; address fears of violence, divorce, job loss" },
+          { label: "Consult and identify legal basis", detail: "Senior, ethics committee, medico-legal adviser; IMC 7.14, HIV Act s.9, MHCA s.23" },
+          { label: "Inform the patient of intention", detail: "Unless that increases the risk", tone: "warn" },
+          { label: "Disclose minimum necessary to the right person", detail: "In person, with counselling; document what, to whom, why", tone: "good" },
+          { label: "Continue care and follow up", detail: "Safety planning, counselling; no abandonment" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "HIV partner disclosure ladder (HIV and AIDS Act 2017, Section 9)",
+        caption: "Each rung is tried before the next.",
+        steps: [
+          { label: "Post-test counselling and support", detail: "Explain risk to partner; condoms; ART linkage" },
+          { label: "Patient discloses self", detail: "Encouraged at every visit", tone: "good" },
+          { label: "Assisted disclosure", detail: "ICTC counsellor with patient present, or provider notification with consent" },
+          { label: "Section 9 conditions met", detail: "Significant risk, counselled, will not disclose", tone: "decision" },
+          { label: "Inform patient, then disclose in person", detail: "Physician or counsellor only; counsel and offer test to partner", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Grounds for sharing confidential information",
+        root: "Confidential patient information",
+        arms: [
+          { label: "With consent", tone: "good", steps: ["Express: insurer, employer, relatives", "Implied: care team on need-to-know"] },
+          { label: "Required by law", tone: "neutral", steps: ["Notifiable disease (TB)", "POCSO report", "MLC / police intimation", "Court order of a judge"] },
+          { label: "Public interest", tone: "warn", steps: ["Duty to warn identifiable person", "HIV Act Section 9 partner", "Unsafe driver, violent threat"] },
+          { label: "Never disclose", tone: "decision", steps: ["Fetal sex (PCPNDT)", "MTP woman's identity", "Sexual offence survivor identity (BNS 72)"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Confidentiality** is the doctor's duty not to disclose patient information without consent.",
+            "**Privacy** is a fundamental right under Article 21 (Puttaswamy 2017).",
+            "The duty is **prima facie, not absolute**, and continues after death.",
+            "India has about **25 lakh people living with HIV**; fear of disclosure delays testing.",
+            "Most breaches are mundane: corridor talk, open files, **WhatsApp images**.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Express consent**: insurer, employer, letters to relatives.",
+            "**Implied consent**: the care team, on a need-to-know basis.",
+            "**Required by law**: notification, POCSO, MLC, court order.",
+            "**Public interest**: duty to warn an identifiable person at serious risk.",
+            "**Anonymised data** for audit and research with ethics approval.",
+          ],
+        },
+        {
+          title: "Legal framework",
+          points: [
+            "**IMC 7.14**: court order, serious identified risk, notifiable disease.",
+            "**IMC 1.3**: keep records 3 years; give copies within **72 hours**.",
+            "**NMC 2023 regulations** are in abeyance, so IMC 2002 still applies.",
+            "**MHCA 2017 Section 23** protects mental health information with listed exceptions.",
+            "**POCSO 19 and 21**: report child sexual abuse; failure is an offence.",
+            "**MTP Section 5A**: revealing the woman's identity carries up to 1 year imprisonment.",
+            "**DPDP Act 2023**: clinics are data fiduciaries; penalties up to Rs 250 crore.",
+          ],
+        },
+        {
+          title: "Duty to warn",
+          points: [
+            "**Tarasoff 1976**: the protective privilege ends where the public peril begins.",
+            "**Mr X v Hospital Z 1998**: telling an HIV-positive donor's fiancee was justified.",
+            "Criteria: **serious harm, identifiable person, likely, preventable**.",
+            "Seek consent first; disclose the **minimum necessary** to the right person.",
+            "**Document** the reasoning and tell the patient where safe.",
+          ],
+        },
+        {
+          title: "HIV disclosure",
+          points: [
+            "HIV testing needs **informed consent and counselling**.",
+            "No compelled disclosure except with consent or a **court order** (Section 8).",
+            "**Section 9**: only a physician or counsellor may tell the partner.",
+            "Conditions: significant risk, counselled, will not disclose, **informed of intention**.",
+            "Disclose **in person with counselling**; never to employers, landlords or schools.",
+            "Never write HIV status on bed tickets, doors or file covers.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Family collusion**: relatives ask you to hide cancer; ask the patient how much they want to know.",
+            "**Adolescent** sexual activity under 18 triggers a POCSO report in India.",
+            "**Police requests** need an MLC process or a legal order.",
+            "**Unfit drivers**: advise and document; informing the licensing authority is defensible.",
+            "**Genetic results**: encourage family disclosure; breach is rarely justified.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Consult in private**; ask before relatives stay in the room.",
+            "Interview **elderly and adolescent** patients alone for part of the visit.",
+            "Keep records secure; share by **ABDM consent manager**; no patient images online.",
+            "Give reports in person or a **sealed cover**, never via a receptionist.",
+            "Use **Jonsen's four boxes** for any dilemma: indications, preferences, quality of life, context.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Cognitive impairment**: share with family as needed, respecting earlier wishes.",
+            "**Suicide risk**: disclosure to family is justified when risk is imminent.",
+            "**Mental illness**: MHCA allows disclosure to the nominated representative.",
+            "**Public figures**: health bulletins need the patient's or representative's consent.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Breach can mean **removal from the register**, civil damages and criminal penalty.",
+            "Disclosure can expose women to **violence**, job loss and stigma.",
+            "**Failing to warn** when risk is serious also creates liability.",
+            "Specific threat to an identifiable person needs **same-day action**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**BNS 2023** from 1 July 2024: Section 72 protects survivor identity (old IPC 228A).",
+            "**DPDP Rules 2025** phase in consent, security and breach-notification duties.",
+            "**UCPMP 2024** tightens industry gifts and hospitality to doctors.",
+            "**Helsinki 2024** reaffirms confidentiality of research participants.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Duty to warn versus related concepts",
+          columns: ["Concept", "Trigger", "Discretion", "Example"],
+          rows: [
+            ["Duty to warn", "Serious harm to identifiable person", "Professional judgement", "Threat to kill a neighbour"],
+            ["Mandatory reporting", "Event defined by statute", "None", "POCSO, TB notification"],
+            ["Court order", "Judge's order", "Only what is ordered", "Records in a negligence suit"],
+            ["Therapeutic privilege", "Telling would seriously harm the patient", "Narrow", "Temporary withholding in suicidal patient"],
+            ["Collusion", "Family wants secrecy", "Not a legal ground", "Hiding cancer diagnosis"],
+          ],
+        },
+        {
+          heading: "Indian laws on confidentiality",
+          columns: ["Law", "Section", "Rule"],
+          rows: [
+            ["IMC Regulations 2002", "7.14", "Three exceptions: court, identified risk, notifiable disease"],
+            ["HIV and AIDS Act 2017", "8, 9", "Consent or court; partner disclosure under four conditions"],
+            ["MHCA 2017", "23", "Mental health information confidential, listed exceptions"],
+            ["POCSO 2012", "19, 21", "Mandatory reporting of child sexual abuse"],
+            ["MTP Amendment 2021", "5A", "Woman's identity protected; up to 1 year"],
+            ["BNS 2023", "72", "Survivor identity protected"],
+            ["DPDP Act 2023", "Whole Act", "Data fiduciary duties; up to Rs 250 crore"],
+          ],
+        },
+        {
+          heading: "Four principles applied",
+          columns: ["Principle", "Meaning", "Confidentiality link"],
+          rows: [
+            ["Autonomy", "Self-determination", "Patient controls who knows"],
+            ["Beneficence", "Act for good", "Trust gives a full history"],
+            ["Non-maleficence", "Do no harm", "Avoid stigma; protect third parties"],
+            ["Justice", "Fairness", "Protect the public; no discrimination"],
+          ],
+        },
+      ],
+      remember: [
+        "**CRN**: Court, Risk to specific person, Notifiable disease (IMC 7.14).",
+        "**Prima facie, not absolute.**",
+        "**Tarasoff 1976**: privilege ends where public peril begins.",
+        "**Mr X v Hospital Z 1998**: fiancee's right to life outweighs donor's privacy.",
+        "**Section 9**: physician or counsellor, counselled, refused, informed, in person.",
+        "**Minimum necessary, right person, documented.**",
+        "**POCSO overrides** confidentiality for anyone under 18.",
+      ],
+    },
+  },
+
 };
 
 export default revision;
