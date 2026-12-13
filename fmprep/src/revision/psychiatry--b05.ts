@@ -1,6 +1,225 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
+  "psychiatry-antipsychotics-practice": {
+    checked: "2026-10",
+    updated: [
+      "Maudsley Prescribing Guidelines 15th edition (2024): dosing, hyperbolic tapering, metformin for weight gain.",
+      "US FDA approval of xanomeline-trospium (2024): first non-D2 antipsychotic.",
+      "US FDA removal of the clozapine REMS (2025); ANC monitoring per label continues.",
+      "US FDA approval of brexpiprazole for Alzheimer agitation (2023).",
+      "WHO mhGAP guideline update (2023): antipsychotics in non-specialist care with physical-health monitoring.",
+    ],
+    master: {
+      heading: "Master revision table - antipsychotics: use and monitoring",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Drugs that relieve psychosis by **D2 blockade in the mesolimbic pathway**; atypicals add **5-HT2A blockade** or **D2 partial agonism**."],
+        ["Uses", "Schizophrenia, **mania and bipolar maintenance**, psychotic depression, augmentation in resistant depression, agitation, delirium (short-term), Tourette, nausea and hiccups."],
+        ["Mechanism", "Four pathways: mesolimbic (benefit), mesocortical (negative symptoms), **nigrostriatal (EPS)**, **tuberoinfundibular (prolactin)**; therapeutic **D2 occupancy 65-80%**."],
+        ["Classification", "Typical - phenothiazines, butyrophenones, thioxanthenes, diphenylbutylpiperidines; high vs low potency; atypical - risperidone, olanzapine, quetiapine, clozapine, amisulpride; partial agonists - aripiprazole, cariprazine."],
+        ["Typical vs atypical", "Typicals - **more EPS, TD and prolactin**; atypicals - **more metabolic**; efficacy equal except **clozapine** (CATIE, CUtLASS)."],
+        ["Dosing", "One drug, lowest dose; first episode half dose; **trial 4-6 weeks**; TRS = 2 failed drugs of 6 weeks at 600 mg CPZ equivalents - **clozapine**."],
+        ["EPS", "**Dystonia hours** (procyclidine IM), **akathisia days** (propranolol), **parkinsonism weeks** (reduce, trihexyphenidyl), **TD months** (stop anticholinergic, VMAT2 inhibitor)."],
+        ["NMS", "**FEVER**, CK over 1,000; stop drug, ICU, cooling, fluids, lorazepam, **bromocriptine or dantrolene**; rechallenge after 2 weeks."],
+        ["Metabolic monitoring", "Baseline weight, waist, BP, HbA1c, lipids, prolactin, ECG if risk; **weight weekly for 6 weeks**, all at **12 weeks, 1 year, then annually**."],
+        ["Clozapine", "ANC **weekly 18 weeks, fortnightly to 1 year, monthly**; stop if **under 1.5**; troponin and CRP weekly for 4 weeks; constipation, seizures."],
+        ["Depots", "Fluphenazine decanoate 12.5-50 mg 2-4 weekly; haloperidol decanoate 50-300 mg 4 weekly; **paliperidone 150/100 mg then 75 mg monthly**; olanzapine pamoate 3-hour watch."],
+        ["Special groups", "Dementia - **mortality 1.6-1.7 times**; Lewy body - avoid typicals; pregnancy - continue, screen GDM; breastfeeding - avoid clozapine; CKD - reduce amisulpride, paliperidone."],
+        ["Follow-up", "Every 2 weeks at start, then 1-3 monthly; **annual physical review**; stop smoking (reduce clozapine dose); refer for TRS, NMS, TD, pregnancy."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Starting and reviewing an antipsychotic",
+        steps: [
+          { label: "Confirm indication and psychiatric plan", detail: "First episode is referred; GP continues in shared care" },
+          { label: "Baseline physical checks", detail: "Weight, waist, BP, HbA1c, lipids, prolactin, ECG if cardiac risk", tone: "decision" },
+          { label: "Choose by side-effect profile", detail: "Weight concern: aripiprazole; sleep and agitation: olanzapine; avoid prolactin: not risperidone" },
+          { label: "Start low, one drug, review in 2 weeks", detail: "Ask about EPS, sedation, adherence; weigh weekly for 6 weeks" },
+          { label: "No response after 4-6 weeks at adequate dose?", detail: "Check adherence; switch class; after 2 failures refer for clozapine", tone: "decision" },
+          { label: "Fever, rigidity, confusion", detail: "Suspect NMS: stop drug, admit", tone: "warn" },
+          { label: "Remission: continue and monitor", detail: "1-2 years after first episode; 12-week, 1-year, annual metabolic checks", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Managing antipsychotic weight gain",
+        steps: [
+          { label: "Prevent: choose low-risk drug, counsel diet and activity", detail: "Weigh weekly in first 6 weeks" },
+          { label: "Gain of 7% or more: lifestyle programme", detail: "Diet, 150 min/week exercise, stop sugary drinks" },
+          { label: "Reduce dose or switch", detail: "To aripiprazole, lurasidone or ziprasidone if mental state allows", tone: "decision" },
+          { label: "Add metformin", detail: "500 mg twice daily, rising to 1 g twice daily; check eGFR" },
+          { label: "Specialist options", detail: "GLP-1 receptor agonist; treat diabetes and lipids by standard targets", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Extrapyramidal syndromes side by side",
+        columns: ["Syndrome", "Onset", "Clue", "Treat with"],
+        rows: [
+          ["Acute dystonia", "Hours to 5 days", "Oculogyric crisis, torticollis", "Procyclidine or promethazine IM"],
+          ["Akathisia", "Days to weeks", "Restless legs, pacing", "Propranolol; lower dose"],
+          ["Parkinsonism", "Weeks", "Symmetrical rigidity, tremor", "Lower dose; trihexyphenidyl"],
+          ["Tardive dyskinesia", "Months to years", "Orofacial chewing movements", "Stop anticholinergic; VMAT2 inhibitor; clozapine"],
+          ["NMS", "Usually first 2 weeks", "Fever, lead-pipe rigidity, high CK", "Stop drug; ICU; bromocriptine or dantrolene"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Antipsychotics** relieve psychosis mainly by blocking **dopamine D2 receptors** in the mesolimbic pathway.",
+            "Uses include schizophrenia, **mania**, psychotic depression, agitation and short-term delirium.",
+            "In India, psychotic disorders have **1.41% lifetime prevalence** (NMHS 2015-16).",
+            "People with severe mental illness die **15-20 years early**, mostly from heart disease and diabetes.",
+            "The GP continues treatment in **shared care** and does the physical-health monitoring.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Mesolimbic** blockade relieves delusions and hallucinations.",
+            "**Mesocortical** blockade can worsen negative and cognitive symptoms.",
+            "**Nigrostriatal** blockade causes extrapyramidal symptoms; **tuberoinfundibular** blockade raises prolactin.",
+            "Benefit needs **65-80% D2 occupancy**; above about 78% EPS appear.",
+            "**H1 and 5-HT2C** blockade cause weight gain; **alpha1** blockade causes postural hypotension.",
+            "**Clozapine** works at low D2 occupancy, so it rarely causes EPS.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Typical** drugs: haloperidol, chlorpromazine, fluphenazine, trifluoperazine, flupenthixol.",
+            "**High-potency** typicals cause EPS; **low-potency** typicals cause sedation and hypotension.",
+            "**Atypical** drugs: risperidone, olanzapine, quetiapine, clozapine, amisulpride, lurasidone.",
+            "**Partial agonists**: aripiprazole, brexpiprazole, cariprazine; least prolactin and weight effect.",
+            "Efficacy is similar across drugs except **clozapine**, which is best for resistant illness.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Choose by **side-effect profile** with the patient; use one drug at the lowest effective dose.",
+            "First-episode patients need about **half the usual dose**.",
+            "Judge response after **4-6 weeks** at a therapeutic dose with confirmed adherence.",
+            "Continue **1-2 years** after a first episode; longer after repeated relapses.",
+            "Stop slowly over months; sudden stopping causes **rebound psychosis**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Treatment resistance** means two failed antipsychotics of 6 weeks each; refer for **clozapine**.",
+            "Clozapine needs **ANC monitoring** weekly for 18 weeks, then fortnightly, then monthly.",
+            "Use a **depot** when adherence is poor or the patient prefers injections.",
+            "**Paliperidone palmitate** loads 150 mg then 100 mg in the deltoid, then 75 mg monthly.",
+            "First-generation depots need a **test dose**; olanzapine pamoate needs **3 hours of observation**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Acute dystonia** in hours to days; treat with IM procyclidine or promethazine.",
+            "**Akathisia** is inner restlessness; treat with **propranolol** and a lower dose.",
+            "**Tardive dyskinesia** appears after months; stop anticholinergics and consider a VMAT2 inhibitor.",
+            "**NMS** brings fever, rigidity, confusion and high CK; stop the drug and admit.",
+            "On clozapine, **sore throat or fever** needs an urgent neutrophil count.",
+            "Stop QT-prolonging drugs if **QTc exceeds 500 ms**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Baseline **weight, waist, BP, HbA1c, lipids**, prolactin, and ECG if cardiac risk.",
+            "Weigh **weekly for 6 weeks**, then at 12 weeks, 1 year and yearly.",
+            "Check glucose, lipids and BP at **12 weeks, 1 year**, then annually.",
+            "A weight gain of **7% or more** needs action.",
+            "Screen for tardive dyskinesia with the **AIMS** every 6-12 months.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "In **dementia**, antipsychotics raise death and stroke risk; use briefly and review within 6 weeks.",
+            "In **Lewy body dementia or Parkinson disease**, avoid typicals; use low-dose quetiapine or clozapine.",
+            "In **pregnancy**, continue the effective drug and screen for gestational diabetes.",
+            "Avoid **clozapine** while breastfeeding.",
+            "In **CKD**, reduce amisulpride, sulpiride and paliperidone.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review every **2 weeks** at the start, then every 1-3 months.",
+            "Do a full **physical-health review** every year.",
+            "After stopping smoking, **reduce clozapine or olanzapine** because levels rise.",
+            "Refer for resistance, NMS, tardive dyskinesia, pregnancy planning or suicide risk.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**Maudsley 15th edition (2024)** updated doses, tapering and metformin advice.",
+            "**Xanomeline-trospium** (FDA 2024) is the first antipsychotic without D2 blockade.",
+            "The US dropped the **clozapine REMS** in 2025, but counts continue per label.",
+            "**WHO mhGAP 2023** keeps antipsychotics in primary care with physical monitoring.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Antipsychotic drug table",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Haloperidol", "2-10 mg/day oral; 5 mg IM", "Trial 4-6 weeks", "EPS, dystonia, prolactin, QTc"],
+            ["Chlorpromazine", "75-300 mg/day oral", "Slow titration", "Sedation, hypotension, anticholinergic, jaundice"],
+            ["Risperidone", "2-6 mg/day oral", "Raise 1 mg every 1-2 days", "Prolactin, EPS above 6 mg"],
+            ["Olanzapine", "10-20 mg at night oral", "Raise 5 mg weekly", "Weight gain, diabetes, sedation"],
+            ["Quetiapine", "300-750 mg/day oral", "Titrate over 4-5 days", "Sedation, hypotension, weight"],
+            ["Aripiprazole", "10-30 mg once daily oral", "Trial 4-6 weeks", "Akathisia, nausea, insomnia"],
+            ["Clozapine", "300-450 mg/day oral (max 900)", "Titrate over 2-3 weeks", "Agranulocytosis, myocarditis, seizures, ileus"],
+          ],
+        },
+        {
+          heading: "Typical versus atypical",
+          columns: ["Feature", "Typical", "Atypical"],
+          rows: [
+            ["Receptor", "D2 blockade", "5-HT2A over D2, or partial agonist"],
+            ["EPS and TD", "High", "Lower"],
+            ["Prolactin", "High", "High with risperidone, amisulpride; low with aripiprazole"],
+            ["Metabolic", "Low to moderate", "High with clozapine, olanzapine"],
+            ["Cost", "Cheap, on NLEM", "Variable"],
+          ],
+        },
+        {
+          heading: "Monitoring schedule",
+          columns: ["Check", "Baseline", "Then"],
+          rows: [
+            ["Weight and BMI", "Yes", "Weekly 6 weeks, 12 weeks, 1 year, yearly"],
+            ["Waist", "Yes", "12 weeks, 1 year, yearly"],
+            ["BP and pulse", "Yes", "12 weeks, 1 year, yearly"],
+            ["HbA1c and lipids", "Yes", "12 weeks, 1 year, yearly"],
+            ["Prolactin", "Yes", "If symptoms"],
+            ["ECG", "If cardiac risk", "After dose rise of QT-risk drug"],
+            ["Clozapine ANC", "Yes", "Weekly 18 weeks, fortnightly to 1 year, monthly"],
+          ],
+        },
+      ],
+      remember: [
+        "**4-4-4-4**: dystonia hours, akathisia days, parkinsonism weeks, TD months.",
+        "**FEVER** for NMS: Fever, Encephalopathy, Vital instability, Elevated CK, Rigidity.",
+        "Akathisia gets **propranolol**, never more antipsychotic.",
+        "Anticholinergics **worsen** tardive dyskinesia.",
+        "**Clozapine** for resistance, suicide risk and aggression.",
+        "Stopping smoking **raises** clozapine levels.",
+        "Never give a typical to a **Lewy body** patient.",
+      ],
+    },
+  },
 };
 
 export default revision;
