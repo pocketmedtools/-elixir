@@ -1,184 +1,177 @@
 [
  {
-  "subject": "surgery-office",
-  "batch": "b06",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b06.md",
-  "topics": [
-   {
-    "id": "surgery-office-ingrown-toenail",
-    "title": "Ingrown Toenail",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "endocrine",
-  "batch": "b13",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-endocrine-b13.md",
-  "topics": [
-   {
-    "id": "endocrine-diabetes-education",
-    "title": "Diabetes Self-Management Education",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "neurology",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b04.md",
-  "topics": [
-   {
-    "id": "neurology-tension-type-headache",
-    "title": "Tension-Type and Medication-Overuse Headache",
-    "pyq": 0
-   },
-   {
-    "id": "neurology-status-epilepticus",
-    "title": "Status Epilepticus",
-    "pyq": 0
-   },
-   {
-    "id": "neurology-antiepileptic-drugs",
-    "title": "Antiepileptic Drugs in Practice",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "renal-urology",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b04.md",
-  "topics": [
-   {
-    "id": "renal-urology-recurrent-uti-women",
-    "title": "Recurrent Urinary Tract Infection in Women",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "eye-ent",
-  "batch": "b06",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b06.md",
-  "topics": [
-   {
-    "id": "eye-ent-dry-eye",
-    "title": "Dry Eye Disease and Computer Vision Syndrome",
-    "pyq": 0
-   },
-   {
-    "id": "eye-ent-childhood-vision-squint",
-    "title": "Squint, Amblyopia and Childhood Vision Screening",
-    "pyq": 0
-   },
-   {
-    "id": "eye-ent-ocular-chemical-injury",
-    "title": "Ocular Chemical Injury and Eye Emergencies",
-    "pyq": 0
-   }
-  ]
- },
- {
   "subject": "dermatology",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b02.md",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b03.md",
   "topics": [
    {
-    "id": "dermatology-seborrhoeic-dermatitis",
-    "title": "Seborrhoeic Dermatitis and Dandruff",
+    "id": "dermatology-pigmentation-melasma",
+    "title": "Melasma and Hyperpigmentation",
     "pyq": 0
    },
    {
-    "id": "dermatology-contact-dermatitis",
-    "title": "Contact Dermatitis",
+    "id": "dermatology-hair-loss",
+    "title": "Hair Loss: Alopecia Areata, Telogen Effluvium and Androgenetic Alopecia",
     "pyq": 0
    },
    {
-    "id": "dermatology-vitiligo",
-    "title": "Vitiligo",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "obstetrics",
-  "batch": "b07",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b07.md",
-  "topics": [
-   {
-    "id": "obstetrics-eclampsia-management",
-    "title": "Eclampsia: Emergency Management",
+    "id": "dermatology-impetigo-pyoderma",
+    "title": "Impetigo, Folliculitis and Furunculosis",
     "pyq": 0
    },
    {
-    "id": "obstetrics-antepartum-haemorrhage",
-    "title": "Antepartum Haemorrhage: Placenta Praevia and Abruption",
-    "pyq": 0
-   },
-   {
-    "id": "obstetrics-nausea-common-complaints-pregnancy",
-    "title": "Common Minor Complaints of Pregnancy",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "pediatrics",
-  "batch": "b08",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b08.md",
-  "topics": [
-   {
-    "id": "pediatrics-neonatal-resuscitation",
-    "title": "Neonatal Resuscitation",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "fm-principles",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-fm-principles-b04.md",
-  "topics": [
-   {
-    "id": "fm-principles-chronic-care-model",
-    "title": "Chronic Disease Management and the Chronic Care Model",
+    "id": "dermatology-topical-steroids",
+    "title": "Topical Corticosteroids: Rational Use and Abuse",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "symptom-approach",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-symptom-approach-b03.md",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-symptom-approach-b04.md",
   "topics": [
    {
-    "id": "symptom-approach-chronic-abdominal-pain",
-    "title": "Chronic Abdominal Pain",
+    "id": "symptom-approach-joint-pain-approach",
+    "title": "Approach to Joint Pain",
+    "pyq": 0
+   },
+   {
+    "id": "symptom-approach-leg-swelling",
+    "title": "Unilateral Leg Swelling",
+    "pyq": 0
+   },
+   {
+    "id": "symptom-approach-numbness-tingling",
+    "title": "Numbness and Tingling",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "neurology",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b05.md",
+  "topics": [
+   {
+    "id": "neurology-stroke-secondary-prevention",
+    "title": "Secondary Prevention After Stroke and TIA",
+    "pyq": 0
+   },
+   {
+    "id": "neurology-acute-weakness-paraplegia",
+    "title": "Approach to Acute Weakness and Paraplegia",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "psychiatry",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b04.md",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b05.md",
   "topics": [
    {
-    "id": "psychiatry-antidepressants-practice",
-    "title": "Antidepressants in Primary Care",
+    "id": "psychiatry-antipsychotics-practice",
+    "title": "Antipsychotics: Use and Monitoring",
+    "pyq": 0
+   },
+   {
+    "id": "psychiatry-brief-intervention-motivational",
+    "title": "Brief Interventions and Motivational Interviewing",
+    "pyq": 0
+   },
+   {
+    "id": "psychiatry-psychiatric-emergencies",
+    "title": "Psychiatric Emergencies: Agitation and Violence",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b03.md",
+  "topics": [
+   {
+    "id": "geriatrics-ethics-cancer-pain-opioids",
+    "title": "Opioids in Palliative Care",
+    "pyq": 0
+   },
+   {
+    "id": "geriatrics-ethics-confidentiality-ethics",
+    "title": "Confidentiality, Disclosure and Ethics in Practice",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "renal-urology",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b05.md",
+  "topics": [
+   {
+    "id": "renal-urology-hypokalaemia-other-electrolytes",
+    "title": "Hypokalaemia, Hypernatraemia and Calcium/Magnesium Disorders",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "surgery-office",
+  "batch": "b07",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b07.md",
+  "topics": [
+   {
+    "id": "surgery-office-tetanus-prophylaxis-wounds",
+    "title": "Tetanus Prophylaxis in Wounds",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "gynaecology",
+  "batch": "b06",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b06.md",
+  "topics": [
+   {
+    "id": "gynaecology-gynae-examination",
+    "title": "Gynaecological History and Examination",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "musculoskeletal",
-  "batch": "b06",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b06.md",
+  "batch": "b07",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b07.md",
   "topics": [
    {
-    "id": "musculoskeletal-dmards-monitoring",
-    "title": "DMARDs and Immunosuppressant Monitoring",
+    "id": "musculoskeletal-msk-examination",
+    "title": "Musculoskeletal Examination: GALS and Regional",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "eye-ent",
+  "batch": "b07",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b07.md",
+  "topics": [
+   {
+    "id": "eye-ent-hoarseness",
+    "title": "Hoarseness of Voice",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "obstetrics",
+  "batch": "b08",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b08.md",
+  "topics": [
+   {
+    "id": "obstetrics-obstetric-emergencies-referral",
+    "title": "Obstetric Emergencies at Primary Level",
     "pyq": 0
    }
   ]
