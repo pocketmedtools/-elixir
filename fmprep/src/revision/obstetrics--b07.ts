@@ -448,6 +448,217 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "obstetrics-nausea-common-complaints-pregnancy": {
+    checked: "2026-10",
+    updated: [
+      "RCOG GTG 69 2024: PUQE-guided stepwise care, day-care IV fluids, ondansetron after counselling, thiamine for admitted women",
+      "Windsor consensus 2021: new definition of hyperemesis gravidarum",
+      "RCOG GTG 43 2022: cholestasis diagnosed at bile acids 19 micromol/L or more; UDCA not routine",
+      "US FDA 2020: avoid NSAIDs from 20 weeks; ranitidine withdrawn and dropped from NLEM 2022",
+      "Paracetamol 2025: ACOG, SMFM, EMA and MHRA reaffirm it as analgesic of choice despite US FDA label initiative",
+    ],
+    master: {
+      heading: "Minor complaints of pregnancy - the whole topic",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Common symptoms from normal hormonal and mechanical changes; harmless but can mask serious disease"],
+        ["Burden", "NVP 70-80%, heartburn up to 80%, constipation 25-40%, backache 50-70%, cramps 30-50%; anaemia 52.2% (NFHS-5)"],
+        ["Mechanism", "Progesterone relaxes smooth muscle; relaxin loosens ligaments; uterus compresses IVC and stomach; hCG and GDF15 cause NVP"],
+        ["By trimester", "First: nausea, frequency; second: round ligament pain, gums; third: heartburn, backache, cramps, oedema, piles"],
+        ["NVP grading", "PUQE-24: mild 6 or less, moderate 7-11, severe 12-15"],
+        ["NVP treatment", "Diet, ginger, B6; doxylamine-pyridoxine 2 at bedtime (max 4); promethazine; metoclopramide 5 days or ondansetron"],
+        ["Heartburn", "Small meals, head-up, alginate 10-20 mL; famotidine or omeprazole; antacid 2 h apart from iron"],
+        ["Constipation", "Fibre 25-30 g, fluids 2-3 L; ispaghula, lactulose, PEG; avoid castor oil, liquid paraffin"],
+        ["Backache", "Posture, exercise, physiotherapy, belt; paracetamol; no NSAIDs from 20 weeks"],
+        ["Cramps, veins, oedema", "Stretching; magnesium low-certainty; elevation, compression stockings; no quinine or diuretics"],
+        ["Red flags", "Dehydration, vomiting after 10 weeks, epigastric pain with high BP, rhythmic back pain, unilateral leg swelling, palmar itch"],
+        ["Programme", "RCH/PMSMA antenatal contacts, MCP card, IFA 180 days, calcium; Ayushman Arogya Mandir CHO"],
+        ["Latest", "RCOG 2024 NVP/HG, Windsor 2021, RCOG 2022 ICP, FDA 2020 NSAIDs, NLEM 2022, paracetamol 2025"],
+      ],
+    },
+    flows: [
+      {
+        kind: "ladder",
+        heading: "Stepwise treatment of nausea and vomiting",
+        caption: "Step up by PUQE score and response",
+        steps: [
+          { label: "Advice: small dry meals, avoid triggers", detail: "Ginger 250 mg four times daily, P6 acupressure, iron at bedtime", tone: "good" },
+          { label: "Pyridoxine or doxylamine-pyridoxine", detail: "B6 10-25 mg 3-4 times daily; combination 2 at bedtime, max 4/day" },
+          { label: "Antihistamine or phenothiazine", detail: "Promethazine 12.5-25 mg 4-6 hourly; prochlorperazine 5-10 mg" },
+          { label: "Metoclopramide or ondansetron", detail: "Metoclopramide 10 mg 8-hourly up to 5 days; ondansetron 4-8 mg", tone: "decision" },
+          { label: "Day-care or admission: hyperemesis pathway", detail: "IV fluids, potassium, thiamine 100 mg, IV antiemetics", tone: "warn" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Is this minor complaint really minor?",
+        caption: "Ask at every antenatal visit",
+        steps: [
+          { label: "Check BP, urine protein, pulse, weight, Hb", detail: "Every contact, recorded on MCP card" },
+          { label: "Symptom matches gestation and is mild?", detail: "Vomiting 6-16 weeks; heartburn, cramps in third trimester", tone: "decision" },
+          { label: "Any red flag?", detail: "High BP, fever, contractions, unilateral leg swelling, palmar itch", tone: "warn" },
+          { label: "Yes: same-day referral", detail: "Pre-eclampsia, preterm labour, DVT, cholestasis, HG", tone: "warn" },
+          { label: "No: reassure, advise, safe drug", detail: "Review in 1-2 weeks", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Four common complaints compared",
+        columns: ["Feature", "Nausea and vomiting", "Heartburn", "Constipation", "Backache"],
+        rows: [
+          ["Peak time", "8-12 weeks", "Third trimester", "First and third trimesters", "Third trimester"],
+          ["Main cause", "hCG, GDF15", "Progesterone lowers LES tone", "Progesterone, iron", "Relaxin laxity, lordosis"],
+          ["First step", "Small dry meals, ginger", "Small meals, head-up", "Fibre and fluids", "Posture, exercise"],
+          ["Safe drug", "Doxylamine-pyridoxine", "Alginate, famotidine", "Ispaghula, lactulose", "Paracetamol"],
+          ["Avoid", "Long metoclopramide", "Sodium bicarbonate", "Castor oil, liquid paraffin", "NSAIDs from 20 weeks"],
+          ["Red flag", "Ketonuria, weight loss", "Epigastric pain with high BP", "Vomiting with distension", "Rhythmic pain, fever"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Minor complaints** come from normal hormonal and mechanical changes of pregnancy.",
+            "**NVP** affects 70-80%; starts 4-6 weeks, peaks 8-12, settles by 16-20 weeks.",
+            "Heartburn up to **80%** by the third trimester; backache 50-70%.",
+            "**52.2%** of pregnant Indian women are anaemic (NFHS-5), adding fatigue and breathlessness.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Progesterone** relaxes smooth muscle: heartburn, constipation, varicosities.",
+            "**Relaxin** loosens pelvic ligaments: back and pelvic girdle pain.",
+            "The uterus compresses the **IVC**: oedema, piles, supine hypotension.",
+            "**hCG and GDF15** drive nausea; progesterone drives physiological hyperventilation.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "First trimester: **nausea**, frequency, breast tenderness, fatigue.",
+            "Third trimester: **heartburn**, backache, cramps, oedema, piles, breathlessness.",
+            "**PUQE-24**: mild 6 or less, moderate 7-11, severe 12-15.",
+            "Hyperemesis is a **disease**: severe NVP with dehydration and limited daily life.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "Vomiting starting **after 10 weeks**: look for UTI, hepatitis, thyroid, molar pregnancy.",
+            "Epigastric pain with high BP: **HELLP** until proved otherwise.",
+            "Back pain with tightening: **preterm labour**; with fever: pyelonephritis.",
+            "Unilateral calf swelling: **DVT**; palmar itch: cholestasis.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "NVP: small dry meals, **ginger**, acupressure, iron at bedtime.",
+            "**Doxylamine-pyridoxine** 2 tablets at bedtime, up to 4 per day.",
+            "Heartburn: head-up, no late meals, **alginate** 10-20 mL after meals.",
+            "Constipation: **fibre** 25-30 g, fluids 2-3 L, ispaghula 3.5 g.",
+            "Backache: posture, exercise, physiotherapy, **paracetamol**.",
+            "Cramps: **calf stretching**; oedema and varicosities: elevation, stockings.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "NVP: **promethazine**, then metoclopramide (5 days) or ondansetron.",
+            "Ondansetron: tiny **cleft** risk, about 3 per 10,000; use after counselling.",
+            "Heartburn: **famotidine** 20 mg twice daily or omeprazole 20 mg daily.",
+            "Constipation: **lactulose** 15 mL or PEG 17 g; senna short-term.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Twins or **molar** pregnancy: worse NVP; scan every severe case.",
+            "Diabetes: vomiting risks **hypoglycaemia** and DKA.",
+            "Anaemic women: correct iron; **IV iron** after 13 weeks if oral fails.",
+            "Ask about **self-medication** with NSAIDs, laxatives and herbs.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Dehydration, ketonuria, weight loss: **hyperemesis**; give thiamine.",
+            "High BP with headache or epigastric pain: **pre-eclampsia**.",
+            "Sudden breathlessness or chest pain: **pulmonary embolism**.",
+            "Back pain with weakness or bladder change: **cauda equina**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review NVP in **1-2 weeks**; repeat PUQE and weight.",
+            "Continue **IFA** 180 days and calcium; change timing rather than stopping.",
+            "Teach **danger signs** with every reassurance.",
+            "Most complaints **resolve after delivery**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**RCOG 2024**: day-care IV fluids, ondansetron acceptable, thiamine for admitted women.",
+            "**FDA 2020**: no NSAIDs from 20 weeks; ranitidine withdrawn, removed from NLEM 2022.",
+            "**Paracetamol 2025**: still first choice per ACOG, EMA and MHRA; lowest dose, shortest time.",
+            "**RCOG 2022**: cholestasis needs bile acids 19 micromol/L or more; UDCA not routine.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for minor complaints",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Doxylamine-pyridoxine", "10/10 mg: 2 tablets at bedtime, up to 4/day", "Until about 16 weeks", "Drowsiness"],
+            ["Promethazine", "12.5-25 mg orally 4-6 hourly", "Short course", "Sedation"],
+            ["Metoclopramide", "10 mg 8-hourly", "Up to 5 days", "Extrapyramidal effects"],
+            ["Ondansetron", "4-8 mg every 8-12 hours", "Second line", "Constipation, QT; small cleft risk"],
+            ["Alginate-antacid", "10-20 mL after meals and bedtime", "As needed", "Keep 2 h from iron"],
+            ["Famotidine", "20 mg twice daily", "While symptomatic", "Headache"],
+            ["Ispaghula / lactulose", "3.5 g once-twice daily / 15 mL once-twice daily", "Ongoing", "Bloating, flatulence"],
+            ["Paracetamol", "500 mg-1 g 6-8 hourly, max 3-4 g/day", "Shortest time", "Liver toxicity in overdose"],
+          ],
+        },
+        {
+          heading: "Complaint, cause and red flag",
+          columns: ["Complaint", "Cause", "Red flag"],
+          rows: [
+            ["Nausea", "hCG, GDF15", "Ketonuria, weight loss"],
+            ["Heartburn", "Low LES tone", "Epigastric pain with high BP"],
+            ["Constipation", "Progesterone, iron", "Distension with vomiting"],
+            ["Backache", "Ligament laxity", "Contractions, fever, weakness"],
+            ["Cramps", "Unknown", "Unilateral swelling"],
+            ["Itching", "Skin stretch", "Palms and soles at night"],
+          ],
+        },
+        {
+          heading: "PUQE-24 score",
+          columns: ["Score", "Severity", "Action"],
+          rows: [
+            ["6 or less", "Mild", "Diet, ginger, B6"],
+            ["7-11", "Moderate", "Doxylamine-pyridoxine or antihistamine"],
+            ["12-15", "Severe", "Electrolytes, IV fluids, thiamine"],
+          ],
+        },
+      ],
+      remember: [
+        "**Progesterone** explains heartburn, constipation, varicosities and breathlessness.",
+        "NVP after **10 weeks** needs another cause excluded.",
+        "First antiemetic: **doxylamine-pyridoxine**.",
+        "Antacid and iron: **2 hours apart**.",
+        "**No NSAIDs** from 20 weeks; paracetamol instead.",
+        "No **castor oil** or liquid paraffin as laxatives.",
+        "Palmar and plantar itch: **bile acids**.",
+        "Faint when lying flat: **left lateral** tilt.",
+      ],
+    },
+  },
 };
 
 export default revision;

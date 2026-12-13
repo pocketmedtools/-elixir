@@ -426,6 +426,216 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "neurology-antiepileptic-drugs": {
+    checked: "2026-10",
+    updated: [
+      "SANAD II (Lancet 2021): lamotrigine first for focal, valproate best for generalised epilepsy",
+      "NICE NG217 2022: lamotrigine or levetiracetam first line for focal seizures and for women of childbearing potential",
+      "MHRA January 2024: valproate not started under 55 without two specialists' agreement",
+      "EMA/MHRA 2024: paternal valproate exposure precautions",
+      "MHRA June 2024: topiramate Pregnancy Prevention Programme",
+      "FDA 2021: lamotrigine arrhythmia warning in structural heart disease",
+      "ILAE 2025 updated seizure classification noted",
+    ],
+    master: {
+      heading: "Antiseizure medications on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Antiseizure medications suppress seizures, not epileptogenesis; about 70% become seizure-free"],
+        ["Burden", "India prevalence about 5.6 per 1000; large rural treatment gap"],
+        ["When to start", "Two unprovoked seizures, or one with 60% or more recurrence risk, or a syndrome (ILAE 2014)"],
+        ["Mechanisms", "Na channel (phenytoin, carbamazepine, lamotrigine), T-Ca (ethosuximide), GABA (benzodiazepines, barbiturates), SV2A (levetiracetam), multiple (valproate, topiramate)"],
+        ["Focal", "Lamotrigine or levetiracetam; carbamazepine or phenobarbitone where resources limited"],
+        ["Generalised", "Valproate (men); lamotrigine or levetiracetam (women of childbearing potential)"],
+        ["Absence / JME", "Ethosuximide / valproate or levetiracetam; avoid sodium-channel blockers"],
+        ["Dosing", "Monotherapy, start low go slow; lamotrigine 25 mg for 2 weeks, 50 mg for 2 weeks"],
+        ["Adverse effects", "SJS (carbamazepine, HLA-B*15:02, lamotrigine), valproate liver and teratogen, phenytoin gums, carbamazepine low sodium, levetiracetam mood"],
+        ["Interactions", "Inducers defeat pill, warfarin, DOACs; valproate doubles lamotrigine; carbapenems cut valproate; isoniazid raises phenytoin"],
+        ["Women", "EURAP: valproate 10.3%, lamotrigine 2.9%, levetiracetam 2.8%; PPP; folic acid; IUD or DMPA"],
+        ["Monitoring", "No routine levels; phenytoin 10-20 mg/L; levels in pregnancy, toxicity, non-adherence"],
+        ["Withdrawal", "After 2 seizure-free years, one drug at a time over 3 months or more; relapse about 40%"],
+        ["Latest", "SANAD II 2021, NICE 2022, MHRA 2024 valproate and topiramate, FDA 2021 lamotrigine, ILAE 2025"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Choosing a first antiseizure medication",
+        steps: [
+          { label: "Confirm it is epilepsy", detail: "Exclude syncope, PNES, provoked seizures", tone: "decision" },
+          { label: "Define seizure type", detail: "Focal, generalised, absence, myoclonic or unclassified", tone: "decision" },
+          { label: "Check patient factors", detail: "Childbearing potential, age, comorbidity, co-medication, cost", tone: "neutral" },
+          { label: "Pick monotherapy", detail: "Focal: lamotrigine or levetiracetam; generalised: valproate or, in women, lamotrigine or levetiracetam", tone: "good" },
+          { label: "Titrate slowly to lowest effective dose", detail: "Review at 4-6 weeks", tone: "neutral" },
+          { label: "Fails? Switch to second monotherapy", detail: "Two failures means drug-resistant: refer", tone: "warn" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Managing a woman with epilepsy who could become pregnant",
+        steps: [
+          { label: "Avoid valproate and topiramate", detail: "Use lamotrigine or levetiracetam", tone: "warn" },
+          { label: "Contraception", detail: "IUD, LNG-IUS or DMPA with enzyme inducers", tone: "neutral" },
+          { label: "Plan pregnancy", detail: "Lowest effective monotherapy; baseline drug level", tone: "neutral" },
+          { label: "Folic acid before conception", detail: "NICE 5 mg daily; follow local advice", tone: "good" },
+          { label: "Pregnancy monitoring", detail: "Levels each trimester; anomaly scan at 18-20 weeks", tone: "neutral" },
+          { label: "Delivery and after", detail: "Vitamin K to baby; reduce dose over 2-3 weeks; breastfeed", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "The four drugs examiners ask most about",
+        columns: ["Feature", "Valproate", "Lamotrigine", "Levetiracetam", "Carbamazepine"],
+        rows: [
+          ["Spectrum", "Broad", "Broad", "Broad", "Focal only"],
+          ["Enzyme effect", "Inhibitor", "Neutral", "Neutral", "Strong inducer"],
+          ["Key side effect", "Weight, liver, teratogen", "Rash, SJS", "Mood, aggression", "Low sodium, SJS"],
+          ["Malformation rate", "10.3%", "2.9%", "2.8%", "5.5%"],
+          ["Pregnancy choice", "Avoid", "Preferred", "Preferred", "Second line"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Antiseizure medications** suppress seizures but do not cure epilepsy.",
+            "About **70%** become seizure-free with the right drug.",
+            "About **46%** respond to the first drug, few to the third.",
+            "**Drug-resistant epilepsy**: two appropriate drugs have failed.",
+            "Start after **two unprovoked seizures**, or one with high recurrence risk.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Sodium-channel blockers**: phenytoin, carbamazepine, lamotrigine, lacosamide.",
+            "**T-type calcium blocker**: ethosuximide, for absence.",
+            "**GABA boosters**: benzodiazepines and phenobarbitone.",
+            "**SV2A**: levetiracetam; **multiple actions**: valproate and topiramate.",
+            "Sodium-channel blockers can **worsen absence and myoclonus**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Focal**: lamotrigine or levetiracetam.",
+            "**Generalised**: valproate in men; lamotrigine or levetiracetam in women.",
+            "**Absence**: ethosuximide.",
+            "**JME**: valproate in men, levetiracetam in women.",
+            "Low-resource clinics: **phenobarbitone or carbamazepine** for focal and tonic-clonic seizures.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Use **one drug**, start low and go slow.",
+            "If it fails, **switch** to a second single drug.",
+            "Before adding drugs, check **diagnosis, adherence and dose**.",
+            "Refer after **two failed drugs** for surgery work-up.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Rash** in the first 8 weeks may be SJS; stop the drug.",
+            "Test **HLA-B*15:02** before carbamazepine in Asians.",
+            "**Valproate**: liver failure, pancreatitis, high ammonia, weight gain.",
+            "**Carbamazepine**: low sodium; **levetiracetam**: mood change.",
+            "**Phenytoin**: gum overgrowth, hirsutism, ataxia.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Baseline **CBC, LFT, creatinine, sodium**, pregnancy test.",
+            "Drug levels only for **toxicity, non-adherence, pregnancy** or phenytoin changes.",
+            "**Phenytoin 10-20 mg/L**; zero-order kinetics.",
+            "Check **sodium** on carbamazepine and **vitamin D** with inducers.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Valproate**: 10% malformations; avoid in women who could become pregnant.",
+            "**Lamotrigine and levetiracetam** carry the lowest risk.",
+            "Enzyme inducers defeat the **pill**; use IUD or DMPA.",
+            "Raise lamotrigine dose in **pregnancy**; check levels each trimester.",
+            "Elderly: **lamotrigine or levetiracetam**; CKD: reduce levetiracetam.",
+            "TB or HIV: prefer **levetiracetam** to avoid interactions.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review every **3-6 months**, then yearly.",
+            "Ask about seizures, side effects, mood, **contraception** and driving.",
+            "Withdraw after **2 seizure-free years**, one drug at a time.",
+            "Taper over **3 months** or more; relapse about 40%.",
+            "**JME** usually needs lifelong treatment.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**SANAD II 2021**: lamotrigine for focal, valproate for generalised.",
+            "**NICE 2022**: lamotrigine or levetiracetam first for focal epilepsy.",
+            "**MHRA 2024**: valproate not started under 55 without two specialists.",
+            "**Topiramate** now has a pregnancy prevention programme.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Common antiseizure drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Valproate", "Oral 20-30 mg/kg/day (adult 1-2 g)", "Long term; rise weekly", "Weight gain, liver, teratogen"],
+            ["Lamotrigine", "Oral 25 mg 2 weeks, 50 mg 2 weeks, then 100-200 mg/day", "Long term", "Rash, SJS; halve with valproate"],
+            ["Levetiracetam", "Oral or IV 500-1500 mg twice daily", "Long term", "Mood change; reduce in CKD"],
+            ["Carbamazepine", "Oral 400-1200 mg/day in 2 doses", "Long term", "Low sodium, SJS, inducer"],
+            ["Phenytoin", "Oral 300 mg/day (3-5 mg/kg)", "Long term; level 10-20 mg/L", "Gums, hirsutism, ataxia"],
+            ["Phenobarbitone", "Oral 60-180 mg at night", "Long term; taper over 6 months", "Sedation, child behaviour"],
+            ["Ethosuximide", "Oral 20-30 mg/kg/day", "Until absence remits", "Nausea, hiccups"],
+          ],
+        },
+        {
+          heading: "Drug by seizure type",
+          columns: ["Seizure type", "First choice", "Avoid"],
+          rows: [
+            ["Focal", "Lamotrigine, levetiracetam", "-"],
+            ["Generalised tonic-clonic", "Valproate (men); lamotrigine or levetiracetam (women)", "Valproate in women who could conceive"],
+            ["Absence", "Ethosuximide", "Carbamazepine, phenytoin"],
+            ["Myoclonic / JME", "Valproate or levetiracetam", "Carbamazepine, oxcarbazepine, phenytoin"],
+            ["Infantile spasms", "Steroids; vigabatrin in tuberous sclerosis", "-"],
+          ],
+        },
+        {
+          heading: "EURAP malformation rates",
+          columns: ["Drug", "Major malformations", "Use in pregnancy"],
+          rows: [
+            ["Valproate", "10.3%", "Avoid"],
+            ["Phenobarbitone", "6.5%", "Avoid if possible"],
+            ["Phenytoin", "6.4%", "Avoid if possible"],
+            ["Carbamazepine", "5.5%", "Second line"],
+            ["Topiramate", "3.9%", "Avoid (PPP)"],
+            ["Lamotrigine", "2.9%", "Preferred"],
+            ["Levetiracetam", "2.8%", "Preferred"],
+          ],
+        },
+      ],
+      remember: [
+        "**Absence = ethosuximide**; JME = valproate or levetiracetam.",
+        "**Sodium blockers** make absence and myoclonus worse.",
+        "Valproate: **10% malformations, 30-40% developmental harm**.",
+        "Lamotrigine: **25 then 50**, 2 weeks each; halve with valproate.",
+        "**Inducer plus pill = pregnancy**.",
+        "Phenytoin: **zero-order**; small dose, big jump.",
+        "Withdraw after **2 years**, over **3 months**.",
+      ],
+    },
+  },
 };
 
 export default revision;
