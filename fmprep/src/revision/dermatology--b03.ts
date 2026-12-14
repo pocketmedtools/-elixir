@@ -424,6 +424,209 @@ const revision: RevisionSet = {
       ],
     },
   },
+
+  "dermatology-impetigo-pyoderma": {
+    checked: "2026-10",
+    updated: [
+      "Hydrogen peroxide 1% cream first line for localised impetigo; 5-day courses; no topical plus oral (NICE NG153 2020)",
+      "Cefalexin and cloxacillin as Access-group first choices for skin infection (WHO AWaRe Antibiotic Book 2022)",
+      "High MRSA rates in Indian surveillance support pus culture and MRSA cover in severe or recurrent cases (ICMR AMRSN 2023)",
+      "Adding cotrimoxazole or clindamycin after I&D improves abscess cure (trials 2016-2017, Harrison 22e)",
+    ],
+    master: {
+      heading: "Impetigo, folliculitis and furunculosis - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Pyoderma = pus-forming bacterial skin infection by S. aureus and GAS; primary or secondary"],
+        ["Epidemiology", "162 million children with impetigo worldwide; Indian peak in monsoon; 30% nasal S. aureus carriage"],
+        ["Non-bullous impetigo", "Vesicles to honey-coloured crusts around nose and mouth; S. aureus with or without GAS"],
+        ["Bullous impetigo", "S. aureus exfoliative toxin cleaves desmoglein 1; flaccid bullae, collarette"],
+        ["Ecthyma", "GAS; punched-out ulcer with adherent crust; scars"],
+        ["Folliculitis", "Pustule pierced by hair; hot tub (Pseudomonas), Malassezia, Gram-negative, eosinophilic types"],
+        ["Furuncle and carbuncle", "Deep follicular abscess; carbuncle has multiple sinuses, nape, diabetics"],
+        ["Investigations", "Clinical; culture for extensive, recurrent, failed; glucose, HIV, nasal swab, PVL for recurrent"],
+        ["Topical", "H2O2 1% or fusidic acid/mupirocin three times daily, retapamulin/ozenoxacin twice daily, 5 days"],
+        ["Oral", "Cloxacillin 500 mg four times daily or cephalexin 500 mg 3-4 times daily, 5-7 days; MRSA: cotrimoxazole, doxycycline, clindamycin"],
+        ["Boil", "Warm compresses; I&D if fluctuant; antibiotic if SIRS, face, diabetes, cellulitis"],
+        ["Admit", "Carbuncle with SIRS, facial furuncle with eye signs, SSSS, neonate, necrotising infection"],
+        ["Recurrent boils", "Nasal mupirocin plus chlorhexidine wash 5 days for whole household; clindamycin 150 mg daily 3 months if persistent"],
+        ["Complications", "PSGN (3-6 weeks, anti-DNase B), cellulitis, sepsis, cavernous sinus thrombosis, SSSS"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Impetigo - choosing treatment",
+        steps: [
+          { label: "Confirm impetigo; look for scabies or eczema", detail: "Honey-coloured crusts; bullae with collarette" },
+          { label: "Localised and child well?", tone: "decision", detail: "Few lesions, no fever, not bullous" },
+          { label: "Yes: topical for 5 days", tone: "good", detail: "H2O2 1% or fusidic acid/mupirocin three times daily" },
+          { label: "No: oral antibiotic 5-7 days", detail: "Cloxacillin 500 mg four times daily or cephalexin; clarithromycin if allergic" },
+          { label: "Not better at 5-7 days: swab and culture", tone: "warn", detail: "Cover MRSA per sensitivity" },
+          { label: "Treat cause, exclude from school", detail: "Until crusted or 48 h on antibiotics" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Boil and abscess management ladder",
+        steps: [
+          { label: "Small furuncle: warm compresses", detail: "3-4 times daily; never squeeze", tone: "good" },
+          { label: "Fluctuant: incision and drainage", detail: "Culture pus" },
+          { label: "I&D plus oral antibiotic", detail: "SIRS, cellulitis, face, diabetes; cloxacillin or MRSA cover", tone: "decision" },
+          { label: "Admit and IV antibiotics", detail: "Carbuncle with sepsis, facial complications; cloxacillin 2 g 6-hourly or vancomycin", tone: "warn" },
+          { label: "Recurrent: decolonise household", detail: "Nasal mupirocin + chlorhexidine wash 5 days; check HbA1c" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Bullous impetigo vs SSSS vs TEN",
+        columns: ["Feature", "Bullous impetigo", "SSSS", "TEN"],
+        rows: [
+          ["Age", "Infants, children", "Under 5 years", "Adults mostly"],
+          ["Cause", "Local S. aureus toxin", "Circulating S. aureus toxin", "Drugs"],
+          ["Split level", "Granular layer", "Granular layer", "Full-thickness necrosis"],
+          ["Mucosa", "Spared", "Spared", "Involved"],
+          ["Nikolsky", "Negative", "Positive", "Positive"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Pyoderma** is a pus-forming bacterial skin infection by S. aureus or GAS.",
+            "**Impetigo** affects children aged 2-5 most; it is highly contagious.",
+            "**Furuncle** is a deep follicular abscess; **carbuncle** is several joined furuncles.",
+            "About **30% of people** carry S. aureus in the nose.",
+          ],
+        },
+        {
+          title: "Causes and pathophysiology",
+          points: [
+            "Non-bullous impetigo: **S. aureus with or without GAS**.",
+            "Bullous impetigo: **exfoliative toxin cleaves desmoglein 1**.",
+            "Mucosa lacks desmoglein 1, so **SSSS spares mucosa**.",
+            "**PVL toxin** causes necrotic, recurrent boils.",
+            "Risk: heat, scabies, eczema, **diabetes**, obesity, HIV.",
+          ],
+        },
+        {
+          title: "Clinical features and examination",
+          points: [
+            "**Honey-coloured crusts** around nose and mouth.",
+            "Bullous: **flaccid bullae** leaving a collarette of scale.",
+            "**Ecthyma**: punched-out ulcer with adherent crust; scars.",
+            "Folliculitis: **pustule pierced by a hair**.",
+            "Facial boil in the **danger triangle** can cause cavernous sinus thrombosis.",
+          ],
+        },
+        {
+          title: "Differential diagnosis and investigations",
+          points: [
+            "**Herpes simplex**: grouped vesicles, Tzanck positive.",
+            "**Hidradenitis**: sinus tracts in axilla and groin, sterile culture.",
+            "Culture pus when **extensive, recurrent or failing**.",
+            "Recurrent boils: **HbA1c, CBC, HIV, nasal swab**, PVL test.",
+            "After skin infection, **anti-DNase B** beats ASO.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Remove crusts, keep covered, **school exclusion** until crusted or 48 hours on antibiotics.",
+            "Localised: **H2O2 1%** or fusidic acid three times daily for **5 days**.",
+            "Widespread or bullous: **oral cloxacillin or cephalexin** for 5-7 days.",
+            "**Never combine** topical and oral antibiotics.",
+            "No **steroid-antibiotic combination creams**.",
+          ],
+        },
+        {
+          title: "Treatment - boils and next steps",
+          points: [
+            "Fluctuant boil: **incision and drainage** with culture.",
+            "Add antibiotic for **SIRS, cellulitis, face, diabetes**.",
+            "MRSA: **cotrimoxazole, doxycycline or clindamycin**.",
+            "Admit carbuncle with sepsis for **IV cloxacillin or vancomycin**.",
+          ],
+        },
+        {
+          title: "Recurrent boils",
+          points: [
+            "Rule out **diabetes** and hidradenitis first.",
+            "**Mupirocin nasal** 2-3 times daily plus **chlorhexidine wash** daily for 5 days.",
+            "Decolonise the **whole household** at the same time.",
+            "Persistent: **clindamycin 150 mg daily** for 3 months.",
+          ],
+        },
+        {
+          title: "Complications, special groups and follow-up",
+          points: [
+            "**PSGN** 3-6 weeks after streptococcal impetigo.",
+            "**SSSS**: admit, IV cloxacillin with clindamycin.",
+            "Pregnancy: **cloxacillin, cephalexin, erythromycin** are safe; avoid doxycycline.",
+            "Review at **5-7 days**; culture if not better.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**NICE NG153 2020**: hydrogen peroxide 1% first for localised impetigo.",
+            "**WHO AWaRe 2022**: cefalexin and cloxacillin are Access-group first choices.",
+            "**ICMR AMRSN 2023**: high MRSA rates; culture pus.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Antibiotics for pyoderma",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Hydrogen peroxide 1%", "Topical 2-3 times daily", "5 days", "Irritation"],
+            ["Fusidic acid 2%", "Topical three times daily", "5 days", "Resistance with overuse"],
+            ["Mupirocin 2%", "Topical or nasal 2-3 times daily", "5 days", "Reserve for MRSA, decolonisation"],
+            ["Cloxacillin", "500 mg orally four times daily", "5-7 days", "Penicillin allergy"],
+            ["Cephalexin", "500 mg orally 3-4 times daily", "5-7 days", "GI upset"],
+            ["Cotrimoxazole DS", "1-2 tablets twice daily", "5-10 days", "Rash, SJS, hyperkalaemia"],
+            ["Clindamycin", "300-450 mg three times daily", "5-10 days", "C. difficile diarrhoea"],
+            ["Vancomycin", "15-20 mg/kg IV 8-12 hourly", "As needed", "Nephrotoxicity; monitor levels"],
+          ],
+        },
+        {
+          heading: "Pyoderma classification",
+          columns: ["Type", "Organism", "Key sign"],
+          rows: [
+            ["Non-bullous impetigo", "S. aureus, GAS", "Honey-coloured crust"],
+            ["Bullous impetigo", "S. aureus toxin", "Flaccid bulla, collarette"],
+            ["Ecthyma", "GAS", "Punched-out ulcer"],
+            ["Folliculitis", "S. aureus", "Pustule with hair"],
+            ["Furuncle", "S. aureus", "Painful nodule, necrotic core"],
+            ["Carbuncle", "S. aureus", "Multiple sinuses, fever"],
+          ],
+        },
+        {
+          heading: "Topical vs systemic",
+          columns: ["Situation", "Choice"],
+          rows: [
+            ["Few lesions, well child", "Topical 5 days"],
+            ["Widespread, bullous, unwell", "Oral 5-7 days"],
+            ["Fluctuant boil", "Incision and drainage"],
+            ["Boil with SIRS or diabetes", "I&D plus oral antibiotic"],
+            ["Carbuncle with sepsis", "Admit, IV antibiotics"],
+          ],
+        },
+      ],
+      remember: [
+        "**Honey crust** = impetigo; **collarette** = bullous impetigo.",
+        "**Desmoglein 1** is cut, so mucosa is spared.",
+        "**Topical for few, oral for many, never both**.",
+        "Impetigo causes **PSGN, not rheumatic fever** classically.",
+        "Fluctuant boil needs a **knife, not just a pill**.",
+        "Recurrent boils: **sugar, swab, decolonise the family**.",
+        "Do not squeeze the **danger triangle**.",
+      ],
+    },
+  },
 };
 
 export default revision;

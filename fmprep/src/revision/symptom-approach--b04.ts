@@ -432,6 +432,223 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "symptom-approach-numbness-tingling": {
+    checked: "2026-10",
+    updated: [
+      "B12 under 180 ng/L diagnostic; IM hydroxocobalamin for neurological disease, oral for diet-related (NICE NG239 2024)",
+      "Painful diabetic neuropathy: gabapentinoids, SNRIs, TCAs equally effective; no opioids (AAN 2022)",
+      "Annual DPN screening, periodic B12 in metformin users (ADA Standards of Care 2025)",
+      "GBS: IVIg or plasma exchange, no steroids, EGRIS prognosis (EAN/PNS 2023)",
+      "CTS: ultrasound or NCS to confirm, splint and injection, release for durable relief (AAOS 2024)",
+      "Switch or combine first-line drugs if monotherapy fails (OPTION-DM, Lancet 2022)",
+    ],
+    master: {
+      heading: "Numbness and tingling - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Numbness = negative symptom; tingling (paraesthesia) = positive; pattern localises the lesion"],
+        ["Epidemiology", "Neuropathy 2-7% of adults; diabetes 11.4% in India (ICMR-INDIAB 2023); DPN in 30-50% of diabetics; CTS 3-5%"],
+        ["Localise", "Glove-stocking = polyneuropathy; nerve = mononeuropathy; dermatome = root; sensory level = cord; hemibody = brain"],
+        ["Causes", "DANG THERAPIST: diabetes, alcohol, nutritional (B12), GBS, toxins, hereditary, endocrine, rheumatic, amyloid, porphyria, infection (leprosy), systemic, tumour"],
+        ["Fibres", "Large: vibration, position, reflexes; small: pain, temperature, autonomic (NCS normal)"],
+        ["Key signs", "Monofilament, tuning fork, Romberg, reflexes, plantars, Phalen, Tinel, Durkan, Spurling, SLR, thickened nerves"],
+        ["B12 sign", "Absent ankle jerks with extensor plantars = subacute combined degeneration"],
+        ["First tests", "Glucose/HbA1c (OGTT), B12, SPEP with immunofixation; CBC, TSH, creatinine, LFT"],
+        ["Advanced", "NCS/EMG (axonal versus demyelinating), skin biopsy, MRI spine, CSF"],
+        ["B12 treatment", "Hydroxocobalamin 1 mg IM alternate days until no further improvement, then every 2 months"],
+        ["Neuropathic pain", "Amitriptyline, duloxetine, pregabalin or gabapentin; no opioids"],
+        ["CTS", "Night splint 6 weeks, steroid injection, release if wasting or constant numbness"],
+        ["Emergencies", "GBS (IVIg), cauda equina, cord compression, stroke, vasculitis"],
+        ["Updates", "NICE NG239 2024, AAN 2022, ADA 2025, EAN/PNS 2023, AAOS 2024"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Numbness and tingling - localise then test",
+        steps: [
+          { label: "Emergency first?", detail: "Ascending weakness, sensory level, saddle anaesthesia, sudden hemisensory loss", tone: "warn" },
+          { label: "Map the pattern", detail: "Glove-stocking, nerve, multiple nerves, dermatome, cord, brain", tone: "decision" },
+          { label: "Polyneuropathy: high-yield screen", detail: "HbA1c or OGTT, B12 with MMA, SPEP with immunofixation" },
+          { label: "Add basic bloods", detail: "CBC, TSH, creatinine, LFT, ESR; HIV, VDRL if at risk" },
+          { label: "Atypical, motor or asymmetric?", detail: "NCS/EMG; vasculitis screen; nerve biopsy", tone: "decision" },
+          { label: "Treat cause and pain", detail: "Glycaemic control, B12, stop toxins; neuropathic pain drug", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Painful diabetic neuropathy - drug ladder",
+        steps: [
+          { label: "Treat the cause", detail: "Glycaemic control, check B12 on metformin, stop alcohol" },
+          { label: "First-line single drug", detail: "Amitriptyline 10-75 mg, duloxetine 30-60 mg, pregabalin 75-300 mg BD or gabapentin" },
+          { label: "Review in 2-4 weeks", detail: "Titrate to effective or maximum tolerated dose", tone: "decision" },
+          { label: "Switch or combine", detail: "Add a drug of another class (OPTION-DM)" },
+          { label: "Localised pain", detail: "Topical capsaicin or 5% lidocaine" },
+          { label: "Avoid opioids; refer to pain clinic", detail: "Tramadol only as short rescue", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Pattern of sensory loss and site of lesion",
+        root: "Where is the numbness?",
+        arms: [
+          { label: "Glove-and-stocking", steps: ["Polyneuropathy", "Diabetes, B12, alcohol, drugs, CKD"] },
+          { label: "One nerve", steps: ["Mononeuropathy", "CTS, ulnar, peroneal, meralgia paraesthetica"] },
+          { label: "Several nerves", tone: "warn", steps: ["Mononeuritis multiplex", "Vasculitis, leprosy, diabetes"] },
+          { label: "Dermatome", steps: ["Radiculopathy", "C6, C7, L5, S1 commonest"] },
+          { label: "Sensory level or hemibody", tone: "warn", steps: ["Cord or brain", "Compression, myelitis, stroke"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Numbness** is a negative symptom; **tingling** is a positive symptom.",
+            "The **distribution** of symptoms tells you where the lesion is.",
+            "**Diabetes** is the commonest cause of neuropathy; India has 101 million diabetics.",
+            "**CTS** is the commonest entrapment neuropathy, 3-5% of adults.",
+            "India has over half of global new **leprosy** cases.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**DANG THERAPIST** lists the polyneuropathy causes.",
+            "Drugs: **isoniazid**, metronidazole, vincristine, phenytoin, metformin via B12.",
+            "Toxins: **arsenic** in Gangetic groundwater, lead, nitrous oxide misuse.",
+            "CTS risks: **pregnancy**, hypothyroid, diabetes, RA, repetitive wrist work.",
+            "Peroneal palsy from **squatting and leg-crossing** in thin patients.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Longest axons** fail first, so feet are affected before hands.",
+            "Diabetes damages **small fibres** first: burning pain before numbness.",
+            "B12 loss damages **dorsal columns**, corticospinal tracts and nerves.",
+            "Entrapment causes **focal demyelination**, then axonal loss and wasting.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "CTS: **night tingling** of thumb, index, middle fingers; relieved by shaking.",
+            "Radiculopathy: **dermatomal** pain worse with cough; neck or back pain.",
+            "GBS: tingling then **ascending weakness** after diarrhoea or respiratory infection.",
+            "B12: unsteady in the dark, **Romberg positive**, memory change.",
+            "Leprosy: **anaesthetic patches**, thickened nerves, painless ulcers.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "**Monofilament** and 128 Hz tuning fork for diabetic feet.",
+            "**Absent ankle jerks with extensor plantars**: think B12.",
+            "CTS: **Phalen, Tinel, Durkan**; thenar skin sensation spared.",
+            "Root: **Spurling** in the neck; straight leg raise 30-70 degrees.",
+            "Palpate **ulnar and common peroneal** nerves for leprosy thickening.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Highest yield: **glucose (OGTT), B12, protein electrophoresis**.",
+            "**B12 under 180 ng/L** is deficient; 180-350 needs MMA (NICE 2024).",
+            "**NCS**: axonal means low amplitude; demyelinating means slow velocity.",
+            "Normal NCS does not exclude **small-fibre** neuropathy.",
+            "MRI spine only for **red flags** or after 6 weeks if intervention planned.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Neurological B12 loss: **hydroxocobalamin 1 mg IM** alternate days, then every 2 months.",
+            "Neuropathic pain: **amitriptyline, duloxetine, pregabalin or gabapentin**.",
+            "CTS: **night splint** 6 weeks, then steroid injection.",
+            "Sciatica: stay active, **NSAIDs**; no gabapentinoids or opioids (NICE).",
+            "Never give **folic acid alone** before B12 replacement.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "GBS: **IVIg 0.4 g/kg/day** for 5 days or plasma exchange; no steroids.",
+            "GBS ICU rule **20-30-40**: FVC, inspiratory and expiratory pressures.",
+            "**Cauda equina**: emergency MRI and decompression.",
+            "Sudden **hemisensory loss**: stroke pathway, thrombolysis window 4.5 hours.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: CTS common; splint and reassure, resolves after delivery.",
+            "**Elderly**: avoid high-dose TCAs; prefer duloxetine or low-dose gabapentinoid.",
+            "**CKD**: reduce pregabalin and gabapentin doses.",
+            "**Isoniazid**: give pyridoxine to at-risk patients.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Same day: **GBS, cord compression, cauda equina, stroke**, vasculitis.",
+            "CTS surgery for **wasting, constant numbness** or failed conservative care.",
+            "Diabetes: **annual foot examination** with monofilament plus one other test.",
+            "Review pain drugs every **2-4 weeks** during titration.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for numbness, tingling and neuropathic pain",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Amitriptyline", "10 mg orally at night, up to 25-75 mg", "Titrate every 1-2 weeks; long term", "Sedation, dry mouth, arrhythmia; avoid in IHD and elderly"],
+            ["Duloxetine", "30 mg orally daily, up to 60 mg", "Long term if effective", "Nausea, hyponatraemia; avoid eGFR under 30"],
+            ["Pregabalin", "75 mg BD, up to 300 mg BD", "Long term if effective", "Dizziness, oedema, misuse; reduce in CKD"],
+            ["Gabapentin", "300 mg at night, up to 3,600 mg/day in 3 doses", "Long term if effective", "Sedation; reduce in CKD"],
+            ["Hydroxocobalamin", "1 mg IM alternate days, then every 2 months", "Lifelong if cause persists", "Injection pain, rare allergy"],
+            ["IVIg (GBS)", "0.4 g/kg IV daily", "5 days", "Headache, thrombosis, renal injury"],
+            ["Pyridoxine", "10-25 mg daily with isoniazid", "Duration of isoniazid", "Neuropathy at doses over 200 mg/day"],
+          ],
+        },
+        {
+          heading: "Pattern and site of lesion",
+          columns: ["Pattern", "Site", "Example"],
+          rows: [
+            ["Glove-and-stocking", "Peripheral nerves (length-dependent)", "Diabetes, B12, alcohol"],
+            ["Single nerve area", "One nerve", "Carpal tunnel syndrome"],
+            ["Several separate nerves", "Mononeuritis multiplex", "Vasculitis, leprosy"],
+            ["Dermatome", "Nerve root", "L5 or C6 radiculopathy"],
+            ["Sensory level", "Spinal cord", "Cord compression"],
+            ["Face, arm and leg one side", "Contralateral brain", "Stroke"],
+          ],
+        },
+        {
+          heading: "Common root lesions",
+          columns: ["Root", "Numbness", "Weakness", "Reflex lost"],
+          rows: [
+            ["C6", "Thumb, index", "Elbow flexion, wrist extension", "Biceps, brachioradialis"],
+            ["C7", "Middle finger", "Triceps", "Triceps"],
+            ["C8", "Little finger, medial forearm", "Finger flexors, hand muscles", "Finger jerk"],
+            ["L5", "Dorsum of foot, big toe", "Big-toe extension, inversion", "None reliable"],
+            ["S1", "Lateral foot, sole", "Plantar flexion", "Ankle jerk"],
+          ],
+        },
+      ],
+      remember: [
+        "**Localise first**: nerve, root, cord or brain.",
+        "**DANG THERAPIST** for polyneuropathy causes.",
+        "**Glucose, B12, electrophoresis** - the AAN high-yield three.",
+        "**Absent ankle jerks + extensor plantars** = B12 until proved otherwise.",
+        "**Thenar skin spared** in CTS.",
+        "**20-30-40 rule** for ICU in GBS.",
+        "**No steroids** in GBS; no opioids for chronic neuropathic pain.",
+        "**Folic acid alone** can worsen B12 neuropathy.",
+      ],
+    },
+  },
 };
 
 export default revision;
