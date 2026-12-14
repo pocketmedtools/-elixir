@@ -1463,4 +1463,497 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "emergency-pediatric-emergency",
+  title: "Paediatric Emergencies and Resuscitation",
+  frequency: "core",
+  oneLiner:
+    "**Paediatric emergencies** are recognised by rapid **triage (WHO ETAT: emergency signs ABCD, priority signs, non-urgent)** and the **paediatric assessment triangle**, and treated with weight-based **PALS** care - airway and oxygen first because most child arrests are **hypoxic**, **15:2 CPR** with **5 rescue breaths**, **adrenaline 10 microgram/kg**, **defibrillation 2-4 J/kg**, **isotonic crystalloid boluses of 10-20 mL/kg reassessed after each** (smaller and slower in severe malnutrition), **10% dextrose 2-5 mL/kg** for hypoglycaemia, and benzodiazepine for convulsions.",
+  keywords: [
+    "PALS",
+    "paediatric advanced life support",
+    "APLS",
+    "ETAT",
+    "emergency triage assessment and treatment",
+    "paediatric assessment triangle",
+    "fluid bolus",
+    "FEAST trial",
+    "septic shock in children",
+    "Phoenix sepsis criteria",
+    "paediatric CPR",
+    "15:2",
+    "Broselow tape",
+    "weight estimation",
+    "intraosseous",
+    "status epilepticus in children",
+    "hypoglycaemia",
+    "severe acute malnutrition",
+    "croup",
+    "IMNCI",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Paediatric emergencies** are acute illnesses or injuries in children that threaten life or organ function within minutes to hours - respiratory failure, shock, coma, convulsions, severe dehydration, poisoning and trauma. [Nelson 22e]",
+        "Globally about **4.8 million children under five died in 2023**, nearly half in the neonatal period; pneumonia, diarrhoea, malaria, preterm birth complications and birth asphyxia lead the causes. [UN IGME 2024]",
+        "In India the **under-five mortality rate is about 31, infant mortality 27 and neonatal mortality 19 per 1000 live births**. [SRS 2021]",
+        "In India **pneumonia and diarrhoea** remain the leading post-neonatal infectious killers, and **drowning, road injury, burns and poisoning** lead injury deaths in older children. [MoHFW; IAP]",
+        "Many deaths happen **within 24 hours of arrival at hospital**, often while children wait in a queue - the reason WHO designed **Emergency Triage Assessment and Treatment (ETAT)** for first-level hospitals. [WHO ETAT 2016]",
+        "**Paediatric cardiac arrest** is usually **secondary to respiratory failure or shock**, not a primary arrhythmia; only about **5-15%** present with a shockable rhythm, and survival after out-of-hospital arrest is poor - so recognising the **sick child before arrest** saves the most lives. [AHA PALS 2025; Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Causes and risk factors",
+      points: [
+        "**Respiratory**: pneumonia, bronchiolitis, acute asthma, croup, foreign-body aspiration, epiglottitis (rare after Hib vaccine), diphtheria. [Nelson 22e]",
+        "**Circulatory**: dehydration from diarrhoea, septic shock, dengue shock syndrome, haemorrhage, anaphylaxis, cardiogenic shock (myocarditis, congenital heart disease, SVT). [Nelson 22e]",
+        "**Neurological**: febrile and afebrile seizures, meningitis, encephalitis (Japanese encephalitis, acute encephalitis syndrome), cerebral malaria, head injury. [Nelson 22e]",
+        "**Metabolic and toxic**: hypoglycaemia, DKA, inborn errors, **kerosene, iron, paracetamol, organophosphate and button-battery ingestion**, scorpion sting, snake bite. [Nelson 22e]",
+        "**High-risk children**: infants under 2 months, **severe acute malnutrition (SAM)**, severe anaemia, congenital heart disease, chronic illness and incomplete immunisation. [WHO ETAT 2016]",
+        "**Social risks**: delayed care-seeking, distance from facilities, poor caregiver recognition of danger signs - addressed by **IMNCI danger-sign counselling**. [MoHFW IMNCI]",
+      ],
+    },
+    {
+      heading: "Physiology - why children are different",
+      points: [
+        "Children have a **large occiput, large tongue, high anterior larynx and floppy epiglottis**; infants are **obligate nasal breathers** in the first months - nasal blockage causes real distress. [APLS 7e]",
+        "A **small FRC and high oxygen consumption** (about 6-8 mL/kg/min, double the adult) mean children desaturate very fast during apnoea. [APLS 7e]",
+        "Cardiac output depends mainly on **heart rate** because stroke volume is relatively fixed, so **bradycardia in a sick child is a pre-arrest sign** (usually hypoxia). [AHA PALS 2025]",
+        "Children compensate for shock with **tachycardia and vasoconstriction** and keep a normal BP until **25-30% or more of blood volume** is lost - **hypotension is a late, pre-terminal sign**. [APLS 7e]",
+        "High surface area to weight ratio causes **rapid heat loss and dehydration**, and limited glycogen stores cause **hypoglycaemia** in any prolonged illness. [Nelson 22e]",
+        "**Fluid bolus harm**: in the **FEAST trial (2011)** of African children with severe febrile illness and impaired perfusion but no hypotension, fluid boluses **increased 48-hour mortality** (about 10.6% versus 7.3%), reshaping WHO advice. [FEAST NEJM 2011]",
+      ],
+    },
+    {
+      heading: "Triage and classification - ETAT and the assessment triangle",
+      points: [
+        "**ETAT** sorts children on arrival into **Emergency (E)** - treat immediately, **Priority (P)** - assess quickly, and **Queue (Q)** - non-urgent. [WHO ETAT 2016]",
+        "**Emergency signs (ABCD)**: obstructed or absent breathing, **severe respiratory distress**, **central cyanosis**, **signs of shock** (cold hands with capillary refill over 3 seconds and weak fast pulse), **coma (AVPU P or U)**, **convulsions**, and **severe dehydration** in a child with diarrhoea (lethargy, sunken eyes, very slow skin pinch). [WHO ETAT 2016]",
+        "**Priority signs (3TPR-MOB)**: **T**iny baby under 2 months, **T**emperature very high, **T**rauma or urgent surgical condition, **P**allor (severe), **P**oisoning, **P**ain (severe), **R**espiratory distress, **R**estless/irritable/lethargic, **R**eferral (urgent), **M**alnutrition (visible severe wasting), **O**edema of both feet, **B**urns (major). [WHO ETAT 2016]",
+        "**Paediatric assessment triangle (PAT)** - a 30-second doorway look: **Appearance** (TICLS: tone, interactiveness, consolability, look/gaze, speech/cry), **Work of breathing**, **Circulation to the skin** - one abnormal side means sick; the pattern suggests the problem. [AAP PEPP]",
+        "PAT patterns: abnormal breathing only - **respiratory distress**; breathing plus appearance - **respiratory failure**; circulation plus appearance - **shock**; appearance only - **primary brain or metabolic problem**; all three - **cardiopulmonary failure**. [AAP PEPP]",
+        "**Phoenix sepsis criteria (2024)**: in a child with suspected infection, **Phoenix Sepsis Score of 2 or more** (respiratory, cardiovascular, coagulation, neurological points) defines **sepsis**; sepsis with **at least 1 cardiovascular point** is **septic shock** - SIRS-based 2005 criteria are retired. [JAMA 2024]",
+        "**IMNCI** classifies young infants and children by colour: **pink (urgent referral), yellow (treat in clinic), green (home care)** - the community counterpart of ETAT. [MoHFW IMNCI]",
+      ],
+    },
+    {
+      heading: "History and presentation",
+      points: [
+        "**IMNCI general danger signs** (2 months-5 years): **not able to drink or breastfeed, vomits everything, convulsions, lethargic or unconscious**, and convulsing now - any one means urgent referral. [MoHFW IMNCI]",
+        "**Young infant (under 2 months) danger signs**: not feeding well, convulsions, fast breathing (60/min or more), severe chest indrawing, temperature 37.5 C or more or under 35.5 C, movement only on stimulation - possible serious bacterial infection. [WHO/MoHFW IMNCI]",
+        "Ask about **fever duration, cough and breathing difficulty, diarrhoea and vomiting with urine output, seizures, rash, ingestion or bite, trauma, and known chronic disease**. [Nelson 22e]",
+        "**SAMPLE history** (Signs and symptoms, Allergies, Medications, Past history, Last meal, Events) once the child is stabilised. [AHA PALS 2025]",
+        "**Atypical presentations**: sepsis in infants may show only **poor feeding, lethargy or hypothermia**; dengue shock appears **as fever settles** (critical phase); a choking event may be unwitnessed. [Nelson 22e; WHO Dengue 2024]",
+        "Ask about **immunisation, nutrition (MUAC) and growth**, which change the risk and the fluid plan. [WHO ETAT 2016]",
+      ],
+    },
+    {
+      heading: "Examination - the ABCDE of a sick child",
+      points: [
+        "**Airway**: stridor, drooling, voice, position (tripod or sniffing in epiglottitis), foreign body. [APLS 7e]",
+        "**Breathing**: respiratory rate against age norms (fast breathing: **60 or more under 2 months, 50 or more at 2-12 months, 40 or more at 1-5 years**), **chest indrawing**, grunting, nasal flaring, head bobbing, SpO2 (under 90% needs oxygen). [WHO IMNCI; WHO Oxygen 2016]",
+        "**Circulation**: heart rate, **capillary refill time (over 3 seconds abnormal)**, temperature gradient, pulse volume, BP; **hypotension** = SBP under **70 + (2 x age in years)** mmHg for 1-10 years (under 60 in neonates, under 70 in infants, under 90 over 10 years). [AHA PALS 2025]",
+        "**Disability**: **AVPU** (P or U roughly equals GCS 8 or below), pupils, posture, **capillary glucose** in every sick child. [APLS 7e]",
+        "**Exposure**: rash (petechial or purpuric - meningococcaemia, dengue), injuries suggesting **abuse**, temperature, MUAC and pedal oedema. [APLS 7e]",
+        "**Normal vital signs (APLS)**: infant HR 110-160 and RR 30-40; 1-2 years HR 100-150, RR 25-35; 2-5 years HR 95-140, RR 25-30; 5-12 years HR 80-120, RR 20-25; over 12 years HR 60-100, RR 15-20. [APLS 7e]",
+        "**Weight estimation** when not measured: **(age + 4) x 2 kg** for 1-10 years (classic APLS), or the updated APLS formulae **(0.5 x months) + 4** for infants, **(2 x years) + 8** for 1-5 years and **(3 x years) + 7** for 6-12 years; or a **length-based (Broselow) tape**. [APLS 7e]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis - same picture, different cause",
+      points: [
+        "**Fast breathing**: pneumonia (crackles, fever), bronchiolitis (wheeze in infant under 2 years), asthma (recurrent wheeze), **DKA (Kussmaul breathing, dehydration, glucose high)**, salicylate poisoning, severe anaemia, heart failure (hepatomegaly). [Nelson 22e]",
+        "**Stridor**: croup (barking cough, 6 months-3 years, gradual), epiglottitis (toxic, drooling, no cough), **foreign body (sudden onset, choking history)**, anaphylaxis (urticaria, exposure), diphtheria (grey membrane, unimmunised). [Nelson 22e]",
+        "**Shock**: hypovolaemic (diarrhoea, dry), septic (fever, warm or cold), **dengue (rising haematocrit, falling platelets as fever subsides)**, cardiogenic (hepatomegaly, gallop, crackles - worsens with fluid), anaphylactic. [WHO Dengue 2024; Nelson 22e]",
+        "**Convulsion with fever**: simple febrile seizure (6 months-5 years, generalised, under 15 minutes) versus **meningitis, cerebral malaria, encephalitis** - lumbar puncture when indicated. [NICE 2024; IAP]",
+        "**Altered sensorium**: hypoglycaemia, post-ictal state, meningitis, encephalitis, poisoning, DKA, head injury, intussusception (in infants). [APLS 7e]",
+      ],
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "**Bedside first**: **capillary glucose** (hypoglycaemia under **54 mg/dL / 3 mmol/L** in sick children; WHO uses under 45 mg/dL / 2.5 mmol/L in the well-nourished), SpO2, haemoglobin, and malaria rapid test in endemic areas. [WHO ETAT 2016; ISPAD 2022]",
+        "**Blood gas and lactate** (lactate over 2 mmol/L supports hypoperfusion), electrolytes, urea, creatinine, CBC with platelets and **haematocrit trend in dengue**. [SSC Children 2020; WHO Dengue 2024]",
+        "**Blood culture before antibiotics** if it does not delay them; **lumbar puncture** when stable and without signs of raised ICP. [SSC Children 2020; NICE 2024]",
+        "**Chest X-ray** for pneumonia complications, foreign body (inspiratory-expiratory or decubitus films), and cardiomegaly. [Nelson 22e]",
+        "**Point-of-care ultrasound** (where available) for fluid responsiveness, pleural and pericardial effusion and dengue plasma leakage. [Tintinalli 9e]",
+        "**Urine ketones and glucose** in a breathless, dehydrated child (DKA); **toxicology** history and specific levels (paracetamol, iron) when ingestion is suspected. [ISPAD 2022]",
+      ],
+    },
+    {
+      heading: "Immediate management in the clinic - ETAT treatments",
+      points: [
+        "**Airway and breathing**: position (head neutral in infants, sniffing in older children), suction, **oxygen to keep SpO2 94% or more** while in emergency (90% or more once stable), bag-mask ventilation at **20-30 breaths/min** if apnoeic or inadequate. [WHO ETAT 2016; AHA PALS 2025]",
+        "**Choking**: infant - **5 back blows then 5 chest thrusts**; child - **5 back blows then 5 abdominal thrusts**, repeated; start CPR if unresponsive. [ERC 2025; AHA 2025]",
+        "**Shock without SAM**: **isotonic crystalloid (Ringer lactate or normal saline) 10-20 mL/kg over 30-60 minutes** (WHO 2016 update), **reassess after every bolus** for liver size, crepitations and perfusion; stop if overload. [WHO ETAT 2016]",
+        "**Shock with SAM**: **10-15 mL/kg over 1 hour** (Ringer lactate with 5% dextrose or half-strength Darrow with 5% dextrose); if no improvement, maintenance fluid and **blood transfusion 10 mL/kg** over 3 hours. [WHO ETAT 2016; WHO SAM 2023]",
+        "**Severe dehydration (Plan C)**: **Ringer lactate 100 mL/kg** - infants under 12 months **30 mL/kg in 1 hour then 70 mL/kg in 5 hours**; older children **30 mL/kg in 30 minutes then 70 mL/kg in 2.5 hours**; ORS 5 mL/kg/h as soon as able to drink. [WHO; MoHFW Stop Diarrhoea]",
+        "**Hypoglycaemia**: **10% dextrose 5 mL/kg IV** (WHO ETAT; 2 mL/kg in neonates; APLS uses 2 mL/kg) or, if no IV, **sugar or glucose 1 teaspoon moistened under the tongue** or by nasogastric tube; recheck in 30 minutes. [WHO ETAT 2016; APLS 7e]",
+        "**Convulsions**: **diazepam 0.5 mg/kg rectally** or **midazolam 0.3 mg/kg buccal/intranasal (max 10 mg)** or 0.2 mg/kg IM, or **lorazepam 0.1 mg/kg IV (max 4 mg)**; repeat once after 5-10 minutes. [WHO ETAT 2016; AES 2016]",
+        "**Severe anaemia** (Hb under 4 g/dL, or under 6 g/dL with distress or shock): transfuse **whole blood 20 mL/kg or packed cells 10 mL/kg over 3-4 hours**. [WHO ETAT 2016]",
+      ],
+    },
+    {
+      heading: "PALS - resuscitation of the arrested or peri-arrest child",
+      points: [
+        "**Unresponsive, not breathing normally**: open airway, give **5 rescue breaths** (ERC) and check for signs of life; start compressions if none or **HR under 60/min with poor perfusion**. [ERC 2025; AHA PALS 2025]",
+        "**Compressions**: depth at least **one-third of the AP chest diameter** (about **4 cm infant, 5 cm child**), **100-120/min**; infant - **two-thumb encircling technique** (or heel of one hand) - the **two-finger technique has been dropped** in 2025. [AHA 2025; ERC 2025]",
+        "**Ratio**: **15:2** for two healthcare rescuers (30:2 for a lone rescuer); with an advanced airway, continuous compressions and **1 breath every 2-3 seconds (20-30/min)**. [AHA PALS 2025]",
+        "**Shockable (VF/pVT)**: shock **2 J/kg first, then 4 J/kg** (AHA; up to 10 J/kg) or **4 J/kg** every shock (ERC); adrenaline and **amiodarone 5 mg/kg** (or lidocaine 1 mg/kg) after the third shock. [AHA PALS 2025; ERC 2025]",
+        "**Non-shockable (asystole/PEA - the common child rhythm)**: **adrenaline 10 microgram/kg IV/IO (max 1 mg) as soon as possible**, then every 3-5 minutes. [AHA PALS 2025]",
+        "**IO access** (proximal tibia 1-2 cm below the tibial tuberosity, medial flat surface) if IV is not obtained in about **60-90 seconds**; all drugs and fluids can go IO. [APLS 7e]",
+        "**Reversible causes - 4 Hs and 4 Ts** with paediatric emphasis on **hypoxia, hypovolaemia, hypoglycaemia** and hypothermia. [ERC 2025]",
+        "**Tube size**: **(age/4) + 3.5 cuffed** or **(age/4) + 4 uncuffed** (internal diameter, mm); oral depth **(age/2) + 12 cm**; cuffed tubes are now preferred for most children. [AHA PALS 2025; APLS 7e]",
+        "**Post-ROSC**: target SpO2 94-99%, normocapnia, **avoid hypotension (keep SBP above the 5th centile)**, treat fever (avoid temperature over 37.5 C), check glucose; transfer to PICU. [AHA PALS 2025; ERC 2025]",
+      ],
+    },
+    {
+      heading: "Inpatient and emergency care - septic shock and specific emergencies",
+      points: [
+        "**Septic shock (SSC Children 2020)**: with ICU available, give **10-20 mL/kg boluses up to 40-60 mL/kg in the first hour**, reassessing each time; **without ICU and no hypotension, do not bolus** - give maintenance; **without ICU with hypotension, up to 40 mL/kg** in the first hour. [SSC Children 2020]",
+        "Use **balanced crystalloid** (Ringer lactate) rather than saline where available, and **avoid starches and gelatins**. [SSC Children 2020]",
+        "Give **antibiotics within 1 hour** in septic shock (within 3 hours in suspected sepsis without shock) - for example **ceftriaxone 100 mg/kg/day** (max 4 g) in community-acquired sepsis or meningitis. [SSC Children 2020; IAP]",
+        "**Vasoactive drug**: **adrenaline (0.05-0.3 microgram/kg/min) or noradrenaline (0.05-0.3 microgram/kg/min)** rather than dopamine; may start peripherally or IO. [SSC Children 2020]",
+        "**Dengue shock**: crystalloid **5-10 mL/kg/h** with frequent haematocrit monitoring and stepwise tapering, colloid for refractory cases, blood for bleeding (see the Dengue topic). [WHO Dengue 2024]",
+        "**Status epilepticus** after two benzodiazepine doses: **levetiracetam 40-60 mg/kg IV (max 4500 mg)**, **fosphenytoin 20 mg PE/kg** or **valproate 40 mg/kg (max 3000 mg)** - all similarly effective (ESETT, ConSEPT, EcLiPSE). [ESETT NEJM 2019; Lancet 2019]",
+        "**Croup**: **dexamethasone 0.15-0.6 mg/kg oral once**; **nebulised adrenaline 1:1000, 0.5 mL/kg (max 5 mL)** for severe stridor with observation for 2-4 hours. [Nelson 22e]",
+        "**Acute asthma**: **salbutamol 2.5 mg (under 5 years) or 5 mg** nebulised, or 4-10 puffs by spacer every 20 minutes; **prednisolone 1-2 mg/kg (max 40 mg)**; **magnesium sulphate 40-50 mg/kg IV over 20 minutes** if severe. [GINA 2025]",
+        "**Anaphylaxis**: **IM adrenaline 1:1000** - **150 microgram under 6 years, 300 microgram 6-12 years, 500 microgram over 12 years** (or 0.01 mg/kg); repeat after 5 minutes (see the Anaphylaxis topic). [RCUK 2021]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Neonates**: resuscitate by **NRP/NSSK** (air first for term babies, ventilation is the key step, 3:1 compressions only if HR under 60 after 30 seconds of effective ventilation) - different from PALS. [NRP 2025; NSSK]",
+        "**Severe acute malnutrition**: hypoglycaemia, hypothermia and fluid overload are common - **slow fluids, warm the child, feed early (F-75)** and give broad-spectrum antibiotics. [WHO SAM 2023]",
+        "**Congenital heart disease**: cyanotic spell (tetralogy) - **knee-chest position, oxygen, morphine 0.1 mg/kg**, propranolol; duct-dependent lesions in neonates need prostaglandin E1. [Nelson 22e]",
+        "**Trauma**: use the paediatric primary survey; **10 mL/kg blood** for haemorrhagic shock after a crystalloid bolus; suspect **non-accidental injury** when the story does not fit (see the Trauma Primary Survey topic). [ATLS 11e]",
+        "**Poisoning in toddlers**: kerosene (do not induce vomiting - aspiration pneumonitis), iron, paracetamol (see the Paracetamol Overdose topic), button batteries in the oesophagus need **removal within 2 hours**. [Nelson 22e]",
+        "**Resource-limited settings**: ETAT works with oxygen concentrators, bag-mask, IV fluids, dextrose, diazepam and antibiotics - the drugs of the **Basic Emergency Care** kit. [WHO ETAT 2016]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Fluid overload** - crackles, hepatomegaly, rising RR, hypoxaemia - is the main complication of aggressive boluses, especially with malnutrition, severe anaemia or myocarditis. [FEAST 2011; WHO ETAT 2016]",
+        "**Hypoxic-ischaemic brain injury** after arrest; survival to discharge after paediatric in-hospital arrest is around **40%**, out-of-hospital much lower. [AHA PALS 2025]",
+        "**Hypoglycaemia and hypothermia** worsen outcome in sick infants and malnourished children - check and correct both. [WHO ETAT 2016]",
+        "**Status epilepticus** over 30 minutes risks neuronal injury, aspiration and death; delay in second-line drugs is common. [AES 2016]",
+        "Implementing ETAT has been associated with large falls in **in-hospital paediatric mortality** in low-income hospitals. [WHO ETAT 2016]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and national programmes",
+      points: [
+        "**Stabilise before transfer**: secure airway, oxygen, IV/IO access, dextrose, first antibiotic dose, keep warm; send with a **referral note** and call ahead (**108/102** ambulance). [WHO ETAT 2016; MoHFW]",
+        "**Refer to a PICU** any child needing ventilation, vasoactive drugs, more than 40-60 mL/kg fluid, or with refractory seizures. [SSC Children 2020]",
+        "**Follow-up**: growth and nutrition, neurodevelopment after encephalopathy or arrest, asthma action plan, seizure first-aid teaching. [Nelson 22e]",
+        "**National programme links**: **IMNCI and F-IMNCI**, **SNCU and NBSU**, **SAANS** for childhood pneumonia (2019), **Stop Diarrhoea Campaign** (ORS-zinc), **MusQan** (child-friendly quality services, 2021), and **Universal Immunisation Programme**. [MoHFW]",
+        "**Prevention counselling**: exclusive breastfeeding, immunisation, safe storage of kerosene and medicines, drowning prevention (barriers, supervision), road safety and helmets. [WHO; MoHFW]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates (2023-2026)",
+      points: [
+        "**AHA and ERC 2025 paediatric life support**: infant compressions with **two-thumb encircling or heel of one hand** - **two-finger technique removed**; continued emphasis on cuffed tubes and 20-30 breaths/min with an advanced airway. [AHA 2025; ERC 2025]",
+        "**AHA 2025 choking**: **back blows alternated with abdominal thrusts** for children over 1 year (back blows and chest thrusts for infants). [AHA 2025]",
+        "**Phoenix Sepsis Criteria (2024)** replaced the 2005 SIRS-based paediatric definitions. [JAMA 2024]",
+        "**WHO 2023 guideline on wasting and nutritional oedema** updates SAM care, including fluid caution. [WHO 2023]",
+        "**WHO 2024 arboviral (dengue) clinical management guideline** guides fluid therapy in dengue shock. [WHO 2024]",
+        "**SSC Children 2020** (current): fluid volume depends on ICU availability; adrenaline or noradrenaline first-line; antibiotics within 1 hour in shock. [SSC Children 2020]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Viva: **'Emergency signs in ETAT?'** - ABCD: airway/breathing, circulation (shock), coma, convulsions, dehydration (severe). [WHO ETAT 2016]",
+        "Viva: **'Priority signs?'** - **3TPR-MOB**. [WHO ETAT 2016]",
+        "Viva: **'Why 5 rescue breaths in children?'** - arrest is usually hypoxic, so oxygenation comes first. [ERC 2025]",
+        "Viva: **'What did FEAST show?'** - boluses increased mortality in febrile children without hypotension in a setting without ICU. [FEAST 2011]",
+        "Common mistake: **20 mL/kg rapid bolus in a child with SAM or severe anaemia** - causes heart failure; use 10-15 mL/kg over 1 hour or blood. [WHO ETAT 2016]",
+        "Common mistake: forgetting the **glucose check** in a convulsing or unconscious child. [APLS 7e]",
+        "Know the formulas: **weight (age+4) x 2**, **tube (age/4)+4**, **SBP 70 + 2 x age**, **adrenaline 0.1 mL/kg of 1:10,000**. [APLS 7e]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Paediatric emergency drugs",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Adrenaline (arrest)", "10 microgram/kg IV/IO (0.1 mL/kg of 1:10,000), max 1 mg", "Every 3-5 min", "Tachyarrhythmia after ROSC"],
+        ["Adrenaline (anaphylaxis)", "0.01 mg/kg IM of 1:1000 (150/300/500 microgram by age)", "Repeat after 5 min", "Never IV bolus of 1:1000"],
+        ["Amiodarone", "5 mg/kg IV/IO, max 300 mg", "After 3rd and 5th shock; up to 3 doses", "Hypotension, bradycardia"],
+        ["Atropine", "0.02 mg/kg IV (max 0.5 mg single dose)", "Repeat once", "Treat hypoxia first; tachycardia"],
+        ["Adenosine", "0.1 mg/kg rapid IV (max 6 mg), then 0.2 mg/kg (max 12 mg)", "Seconds", "Transient asystole; asthma"],
+        ["Dextrose 10%", "2-5 mL/kg IV (neonate 2 mL/kg)", "Recheck glucose in 15-30 min", "Hyperglycaemia; extravasation"],
+        ["Midazolam", "0.3 mg/kg buccal or 0.2 mg/kg IM (max 10 mg)", "Repeat once after 5-10 min", "Respiratory depression"],
+        ["Diazepam", "0.5 mg/kg rectal; 0.2-0.3 mg/kg IV (max 10 mg)", "Repeat once", "Respiratory depression"],
+        ["Levetiracetam", "40-60 mg/kg IV over 5-15 min (max 4500 mg)", "Single loading dose", "Behaviour change; few interactions"],
+        ["Ceftriaxone", "100 mg/kg/day IV (max 4 g) for meningitis", "Within 1 hour in shock", "Avoid with calcium IV in neonates"],
+        ["Isotonic crystalloid", "10-20 mL/kg (SAM 10-15 mL/kg over 1 h)", "Reassess after each bolus", "Overload: crackles, hepatomegaly"],
+      ],
+    },
+    {
+      heading: "ETAT triage categories",
+      columns: ["Category", "Signs", "Action"],
+      rows: [
+        ["Emergency (E)", "Obstructed/absent breathing, severe respiratory distress, central cyanosis, shock, coma, convulsions, severe dehydration", "Treat immediately; call senior"],
+        ["Priority (P)", "Tiny baby, Temperature very high, Trauma, Pallor, Poisoning, Pain, Respiratory distress, Restless/lethargic, Referral, Malnutrition, Oedema of both feet, Burns", "Assess and treat ahead of queue"],
+        ["Queue (Q)", "No emergency or priority sign", "Routine assessment in turn"],
+      ],
+    },
+    {
+      heading: "Normal vital signs and formulas by age",
+      columns: ["Age", "Heart rate (/min)", "Respiratory rate (/min)", "Systolic BP (mmHg)"],
+      rows: [
+        ["Under 1 year", "110-160", "30-40", "70-90"],
+        ["1-2 years", "100-150", "25-35", "80-95"],
+        ["2-5 years", "95-140", "25-30", "80-100"],
+        ["5-12 years", "80-120", "20-25", "90-110"],
+        ["Over 12 years", "60-100", "15-20", "100-120"],
+        ["Hypotension cut-off", "-", "-", "Under 70 + (2 x age) for 1-10 years"],
+      ],
+    },
+    {
+      heading: "Fluid bolus by situation",
+      columns: ["Situation", "Fluid and volume", "Rate", "Caution"],
+      rows: [
+        ["Shock, no SAM (WHO 2016)", "RL or NS 10-20 mL/kg", "Over 30-60 min; reassess", "Stop if crackles or liver enlarges"],
+        ["Septic shock with ICU (SSC 2020)", "Balanced crystalloid 10-20 mL/kg boluses", "Up to 40-60 mL/kg in 1 h", "Reassess each bolus"],
+        ["No ICU, no hypotension (SSC 2020)", "Maintenance only", "No bolus", "FEAST: boluses raised mortality"],
+        ["Shock with SAM", "RL with 5% dextrose 10-15 mL/kg", "Over 1 hour", "Blood 10 mL/kg if no response"],
+        ["Severe dehydration (Plan C)", "RL 100 mL/kg", "Infant 30 in 1 h + 70 in 5 h; child 30 in 30 min + 70 in 2.5 h", "Start ORS when able to drink"],
+        ["Haemorrhagic shock (trauma)", "Crystalloid 10 mL/kg then blood 10 mL/kg", "Rapid", "Early blood; stop bleeding"],
+      ],
+    },
+    {
+      heading: "Stridor in a child: differential",
+      columns: ["Condition", "Age and onset", "Discriminating features", "First treatment"],
+      rows: [
+        ["Croup", "6 months-3 years, over 1-2 days", "Barking cough, hoarse, low fever", "Dexamethasone 0.15-0.6 mg/kg; nebulised adrenaline if severe"],
+        ["Epiglottitis", "2-6 years, hours", "Toxic, drooling, tripod, no cough", "Do not examine throat; senior airway; ceftriaxone"],
+        ["Foreign body", "Toddler, sudden", "Choking episode, unilateral signs", "Back blows and thrusts; bronchoscopy"],
+        ["Anaphylaxis", "Any age, minutes", "Urticaria, wheeze, exposure", "IM adrenaline"],
+        ["Diphtheria", "Unimmunised, days", "Grey adherent membrane, bull neck", "Antitoxin, penicillin, airway"],
+      ],
+    },
+  ],
+  redFlags: [
+    "**Any ETAT emergency sign** - obstructed breathing, severe respiratory distress, central cyanosis, shock, coma, convulsions, severe dehydration.",
+    "**Bradycardia (HR under 60) with poor perfusion** - start CPR.",
+    "**Hypotension** (SBP under 70 + 2 x age) - late, pre-terminal shock.",
+    "**Young infant with danger signs** - not feeding, convulsions, temperature instability, fast breathing, chest indrawing.",
+    "**Petechial or purpuric rash with fever** - meningococcaemia or severe dengue.",
+    "**Silent chest, cyanosis or exhaustion in asthma**.",
+    "**Seizure lasting over 5 minutes or not responding to two benzodiazepine doses**.",
+    "**Crackles or enlarging liver during fluid boluses** - stop fluids; overload.",
+  ],
+  pearls: [
+    "**Children arrest from hypoxia** - airway and oxygen first; 5 rescue breaths.",
+    "**15:2, one-third chest depth, 100-120/min**; infants two-thumb encircling (two-finger dropped 2025).",
+    "**Adrenaline 0.1 mL/kg of 1:10,000** = 10 microgram/kg.",
+    "**Shock 2 then 4 J/kg** (AHA) or 4 J/kg (ERC).",
+    "**ETAT: ABCD emergency signs, 3TPR-MOB priority signs.**",
+    "**FEAST**: no boluses for febrile children without hypotension where there is no ICU.",
+    "**Don't Ever Forget Glucose (DEFG)** in any sick child.",
+    "**Hypotension = late sign**: SBP under 70 + 2 x age.",
+    "**SAM shock: 10-15 mL/kg over 1 hour**, then blood if no response.",
+  ],
+  mcqs: [
+    {
+      id: "emergency-pediatric-emergency-q1",
+      stem: "A 3-year-old child arrives with cold hands, capillary refill of 4 seconds and a weak fast pulse. Under WHO ETAT, how is this child triaged?",
+      options: [
+        "Priority - assess ahead of the queue",
+        "Queue - non-urgent",
+        "Emergency - treat immediately for shock",
+        "Refer without treatment",
+      ],
+      answer: 2,
+      explanation:
+        "Cold hands with capillary refill over 3 seconds and a weak fast pulse are the ETAT emergency signs of shock, so the child is triaged Emergency and treated at once with oxygen, IV access, glucose check and a fluid bolus. Priority and queue categories are for children without emergency signs, and referral without stabilisation risks death in transit.",
+      difficulty: "easy",
+    },
+    {
+      id: "emergency-pediatric-emergency-q2",
+      stem: "An 18-month-old child with severe acute malnutrition is in shock. What is the correct initial fluid?",
+      options: [
+        "Ringer lactate with 5% dextrose 10-15 mL/kg over 1 hour",
+        "Normal saline 20 mL/kg as a rapid bolus, repeated up to 60 mL/kg",
+        "No fluids at all; oral F-75 only",
+        "5% dextrose 20 mL/kg over 15 minutes",
+      ],
+      answer: 0,
+      explanation:
+        "Children with SAM have weak myocardium and are prone to fluid overload, so WHO advises 10-15 mL/kg of Ringer lactate with 5% dextrose (or half-strength Darrow with dextrose) over 1 hour, with blood if there is no improvement. Rapid saline boluses up to 60 mL/kg risk heart failure, withholding fluid in shock is unsafe, and plain 5% dextrose is hypotonic and does not expand intravascular volume.",
+      difficulty: "moderate",
+    },
+    {
+      id: "emergency-pediatric-emergency-q3",
+      stem: "In two-rescuer healthcare-provider CPR for a 5-year-old child without an advanced airway, what is the compression-to-ventilation ratio?",
+      options: [
+        "30:2",
+        "3:1",
+        "5:1",
+        "15:2",
+      ],
+      answer: 3,
+      explanation:
+        "PALS and ERC use 15:2 for two healthcare rescuers in children because asphyxial arrest makes ventilation more important. 30:2 is the lone-rescuer and adult ratio, 3:1 is the newborn resuscitation ratio, and 5:1 is an outdated ratio no longer used in any current algorithm.",
+      difficulty: "easy",
+    },
+    {
+      id: "emergency-pediatric-emergency-q4",
+      stem: "A 20 kg child is in pulseless electrical activity. What is the correct dose of adrenaline?",
+      options: [
+        "2 mL of 1:1000 adrenaline IV",
+        "2 mL of 1:10,000 adrenaline IV (200 microgram)",
+        "0.2 mL of 1:1000 adrenaline IM",
+        "1 mg IV of 1:10,000 adrenaline",
+      ],
+      answer: 1,
+      explanation:
+        "The arrest dose is 10 microgram/kg, which is 0.1 mL/kg of 1:10,000 - for 20 kg that is 2 mL or 200 microgram IV/IO. Two millilitres of 1:1000 would be 2 mg, ten times too much; 0.2 mL IM of 1:1000 is the anaphylaxis dose and route; and 1 mg is the adult ceiling dose, five times the correct dose for this child.",
+      difficulty: "moderate",
+    },
+    {
+      id: "emergency-pediatric-emergency-q5",
+      stem: "What was the main finding of the FEAST trial in African children with severe febrile illness and impaired perfusion but without hypotension?",
+      options: [
+        "Albumin boluses were superior to saline boluses",
+        "Fluid boluses increased mortality compared with maintenance fluids alone",
+        "Fluid boluses reduced mortality from malaria",
+        "Blood transfusion was harmful in severe anaemia",
+      ],
+      answer: 1,
+      explanation:
+        "In FEAST, boluses of albumin or saline increased 48-hour mortality compared with no bolus, which is why WHO and the Surviving Sepsis Campaign now advise against boluses in children without hypotension where there is no intensive care. Albumin was not better than saline, no mortality benefit was seen in malaria, and the trial did not test transfusion.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "emergency-pediatric-emergency-t1",
+      paper: "II",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "core",
+      question:
+        "Describe the WHO Emergency Triage Assessment and Treatment (ETAT) approach. Outline the management of a child in shock and the principles of paediatric advanced life support.",
+      openingLines: [
+        "ETAT is a WHO system that sorts sick children on arrival into emergency, priority and queue categories and starts life-saving treatment within minutes.",
+        "Because paediatric arrest is usually hypoxic or due to shock, recognising and treating the sick child early, with weight-based PALS care, saves the most lives.",
+      ],
+      answer: [
+        {
+          heading: "ETAT triage",
+          points: [
+            "Emergency signs ABCD: airway/breathing, circulation (shock), coma, convulsions, dehydration (severe).",
+            "Priority signs 3TPR-MOB; others queue.",
+            "Paediatric assessment triangle: appearance, work of breathing, circulation to skin.",
+          ],
+        },
+        {
+          heading: "Initial assessment",
+          points: [
+            "ABCDE with age-specific vitals; CRT over 3 s; SBP under 70 + 2 x age; AVPU; glucose.",
+            "Weight by (age + 4) x 2 or length tape.",
+          ],
+        },
+        {
+          heading: "Shock management",
+          points: [
+            "Oxygen, IV/IO, glucose; crystalloid 10-20 mL/kg over 30-60 min, reassess (WHO 2016).",
+            "SAM: 10-15 mL/kg over 1 h with dextrose, then blood; severe anaemia blood.",
+            "Septic shock: SSC 2020 volumes by ICU availability; antibiotics within 1 h; adrenaline or noradrenaline.",
+            "FEAST lessons: no bolus without hypotension where no ICU.",
+          ],
+        },
+        {
+          heading: "PALS",
+          points: [
+            "5 rescue breaths; CPR 15:2, one-third depth, 100-120/min; start if HR under 60 with poor perfusion.",
+            "Non-shockable: adrenaline 10 microgram/kg at once; shockable: 2 then 4 J/kg, amiodarone 5 mg/kg.",
+            "IO access; ETT (age/4)+3.5 cuffed; 4 Hs and 4 Ts; post-ROSC care.",
+          ],
+        },
+        {
+          heading: "Referral and programmes",
+          points: [
+            "Stabilise and transfer to PICU; IMNCI, F-IMNCI, SAANS, Stop Diarrhoea, MusQan.",
+          ],
+        },
+      ],
+      mustDraw: ["ETAT triage flow chart (Emergency, Priority, Queue)", "Paediatric cardiac arrest algorithm"],
+      markSplit: [
+        { part: "ETAT triage and signs", marks: 3 },
+        { part: "Shock management with fluids", marks: 3 },
+        { part: "PALS algorithm and doses", marks: 3 },
+        { part: "Referral and programmes", marks: 1 },
+      ],
+      keywords: ["ETAT", "3TPR-MOB", "PALS", "fluid bolus", "FEAST", "15:2", "adrenaline 10 microgram/kg"],
+    },
+    {
+      id: "emergency-pediatric-emergency-t2",
+      paper: "II",
+      kind: "chart-flow",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Draw a flow chart for the management of a convulsing child in the emergency department.",
+      openingLines: [
+        "A convulsing child is an ETAT emergency; treatment runs in parallel - airway, oxygen, glucose and a benzodiazepine within 5 minutes.",
+        "Seizures lasting over 5 minutes are status epilepticus and need a second-line drug if two benzodiazepine doses fail.",
+      ],
+      answer: [
+        {
+          heading: "0-5 minutes",
+          points: [
+            "Airway, recovery position, oxygen, check glucose (give 10% dextrose 2-5 mL/kg if low).",
+          ],
+        },
+        {
+          heading: "5-10 minutes",
+          points: [
+            "Midazolam 0.3 mg/kg buccal or 0.2 mg/kg IM, or diazepam 0.5 mg/kg rectal, or lorazepam 0.1 mg/kg IV.",
+            "Repeat benzodiazepine once after 5-10 minutes.",
+          ],
+        },
+        {
+          heading: "10-30 minutes",
+          points: [
+            "Levetiracetam 40-60 mg/kg, fosphenytoin 20 mg PE/kg or valproate 40 mg/kg IV.",
+          ],
+        },
+        {
+          heading: "Refractory",
+          points: [
+            "Anaesthetic agent with intubation in PICU; look for meningitis, hypoglycaemia, hyponatraemia, poisoning.",
+          ],
+        },
+      ],
+      mustDraw: ["Timed status epilepticus flow chart"],
+      markSplit: [
+        { part: "Initial stabilisation and glucose", marks: 1 },
+        { part: "Benzodiazepine step", marks: 2 },
+        { part: "Second-line and refractory steps", marks: 2 },
+      ],
+      keywords: ["status epilepticus", "midazolam", "levetiracetam", "glucose", "ETAT"],
+    },
+  ],
+  references: [
+    "Nelson Textbook of Pediatrics, 22nd edition, 2024",
+    "World Health Organization. Paediatric emergency triage, assessment and treatment (ETAT): updated guideline, 2016",
+    "American Heart Association 2025 Guidelines: Pediatric Basic and Advanced Life Support",
+    "European Resuscitation Council Guidelines 2025: Paediatric Life Support",
+    "Surviving Sepsis Campaign International Guidelines for Septic Shock and Sepsis-Associated Organ Dysfunction in Children, 2020",
+    "Schlapbach LJ et al. International consensus criteria for pediatric sepsis and septic shock (Phoenix criteria), JAMA 2024",
+    "Advanced Paediatric Life Support (APLS), 7th edition, 2023",
+    "Ministry of Health and Family Welfare, India: IMNCI and Facility-based IMNCI modules; Sample Registration System Statistical Report 2021",
+  ],
+});
+
 export default topics;

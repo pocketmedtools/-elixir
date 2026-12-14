@@ -588,6 +588,209 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "emergency-pediatric-emergency": {
+    checked: "2026-10",
+    updated: [
+      "AHA/ERC 2025 paediatric life support: two-finger infant compressions removed; two-thumb encircling or heel of one hand.",
+      "AHA 2025 choking: back blows alternated with abdominal thrusts in children over 1 year.",
+      "Phoenix Sepsis Criteria 2024 replace the 2005 SIRS-based paediatric sepsis definitions.",
+      "WHO 2023 wasting guideline and WHO 2024 arboviral guideline reflected for SAM and dengue fluids.",
+      "SSC Children 2020 fluid strategy by ICU availability retained as current.",
+    ],
+    master: {
+      heading: "Paediatric emergencies and resuscitation in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Acute threats to life in children; arrest is usually **hypoxic or shock-related**, only 5-15% shockable."],
+        ["Burden", "Global under-5 deaths **4.8 million (2023)**; India **U5MR 31, IMR 27, NMR 19** (SRS 2021); pneumonia, diarrhoea, injuries."],
+        ["Why children differ", "Large occiput and tongue; small FRC, high O2 use; **cardiac output rate-dependent**; hypotension is **late**."],
+        ["ETAT triage", "**Emergency** ABCD: airway/breathing, shock, coma, convulsions, severe dehydration; **Priority 3TPR-MOB**; Queue."],
+        ["Assessment", "**PAT** (appearance, breathing, circulation to skin); ABCDE; CRT over 3 s; **SBP under 70 + 2 x age**; AVPU; glucose."],
+        ["Weight and tubes", "**(age + 4) x 2 kg**; ETT **(age/4)+3.5 cuffed**, depth (age/2)+12 cm; Broselow tape."],
+        ["Shock fluids", "WHO 2016 **10-20 mL/kg over 30-60 min**, reassess; **SAM 10-15 mL/kg over 1 h** with dextrose; SSC 2020 up to 40-60 mL/kg with ICU."],
+        ["Other ETAT treatment", "Hypoglycaemia **10% dextrose 2-5 mL/kg**; convulsions midazolam 0.3 mg/kg buccal; Plan C RL 100 mL/kg; severe anaemia blood."],
+        ["PALS", "5 rescue breaths; **15:2**; one-third depth; CPR if HR under 60 with poor perfusion; **adrenaline 10 microgram/kg**; **2 then 4 J/kg**; amiodarone 5 mg/kg."],
+        ["Septic shock", "**Phoenix 2024** definitions; antibiotics **within 1 h**; balanced crystalloid; **adrenaline or noradrenaline** first-line."],
+        ["Specific emergencies", "Croup dexamethasone 0.15-0.6 mg/kg; asthma salbutamol and prednisolone 1-2 mg/kg; anaphylaxis IM 150/300/500 microgram."],
+        ["Complications", "Fluid overload, hypoxic brain injury, hypoglycaemia, hypothermia; **FEAST** boluses raised mortality."],
+        ["Programmes", "IMNCI, F-IMNCI, SNCU, **SAANS**, Stop Diarrhoea, **MusQan**, UIP; 108/102 transfer."],
+        ["Latest updates", "AHA/ERC 2025 (two-finger dropped), Phoenix 2024, WHO SAM 2023, WHO dengue 2024."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "ETAT triage at the door",
+        caption: "Sort every sick child within minutes. [WHO ETAT 2016]",
+        steps: [
+          { label: "Any emergency sign? (ABCD)", detail: "Airway/breathing, shock, coma, convulsions, severe dehydration", tone: "decision" },
+          { label: "Yes: Emergency", detail: "Treat at once - oxygen, glucose, fluids, benzodiazepine; call senior", tone: "warn" },
+          { label: "No: any priority sign?", detail: "3TPR-MOB", tone: "decision" },
+          { label: "Yes: Priority", detail: "Assess and treat ahead of the queue" },
+          { label: "No: Queue", detail: "Routine assessment", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Fluid choice in a child with shock",
+        caption: "The bolus depends on the child and the setting. [WHO ETAT 2016, SSC Children 2020]",
+        root: "Child with signs of shock",
+        arms: [
+          { label: "No SAM, no severe anaemia", tone: "neutral", steps: ["RL/NS 10-20 mL/kg over 30-60 min", "Reassess after each bolus"] },
+          { label: "Severe acute malnutrition", tone: "warn", steps: ["RL + 5% dextrose 10-15 mL/kg over 1 h", "No response: blood 10 mL/kg"] },
+          { label: "Septic shock with ICU", tone: "decision", steps: ["10-20 mL/kg boluses", "Up to 40-60 mL/kg in first hour", "Adrenaline or noradrenaline"] },
+          { label: "No ICU, no hypotension", tone: "warn", steps: ["No bolus (FEAST)", "Maintenance fluids", "Antibiotics within 1 h"] },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Paediatric cardiac arrest (PALS)",
+        caption: "Condensed algorithm. [AHA PALS 2025, ERC 2025]",
+        steps: [
+          { label: "Unresponsive, not breathing normally", detail: "Open airway, 5 rescue breaths, call for help", tone: "warn" },
+          { label: "No signs of life or HR under 60", detail: "CPR 15:2, one-third depth, 100-120/min" },
+          { label: "Rhythm check", tone: "decision" },
+          { label: "Non-shockable (common)", detail: "Adrenaline 10 microgram/kg IV/IO at once, then every 3-5 min" },
+          { label: "Shockable", detail: "2 then 4 J/kg; adrenaline + amiodarone 5 mg/kg after 3rd shock" },
+          { label: "ROSC: post-arrest care", detail: "SpO2 94-99%, avoid hypotension and fever, check glucose, PICU", tone: "good" },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Child arrest is usually **hypoxic or from shock**, not a primary arrhythmia.",
+            "Only **5-15%** of child arrests are shockable.",
+            "India: **U5MR 31, IMR 27, NMR 19** per 1000 live births (SRS 2021).",
+            "Many deaths happen within **24 hours** of arrival; ETAT targets this.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Children desaturate fast: small FRC, **double** adult oxygen use.",
+            "Cardiac output depends on **heart rate**; bradycardia means pre-arrest.",
+            "BP stays normal until **25-30%** volume loss; **hypotension is late**.",
+            "**FEAST**: boluses raised mortality in febrile children without hypotension.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "ETAT **Emergency** signs: airway/breathing, shock, coma, convulsions, severe dehydration.",
+            "ETAT **Priority** signs: **3TPR-MOB**.",
+            "**PAT**: appearance, work of breathing, circulation to skin.",
+            "**Phoenix 2024**: sepsis is score 2 or more; shock needs a cardiovascular point.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Shock: cold hands, **CRT over 3 seconds**, weak fast pulse.",
+            "Hypotension: SBP under **70 + 2 x age** for 1-10 years.",
+            "Fast breathing: **60** under 2 months, **50** at 2-12 months, **40** at 1-5 years.",
+            "Check **glucose** in every sick child.",
+            "Weight: **(age + 4) x 2** kg or a length tape.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Oxygen to **SpO2 94%** or more during emergency treatment.",
+            "Shock: crystalloid **10-20 mL/kg** over 30-60 minutes, reassess each bolus.",
+            "SAM shock: **10-15 mL/kg over 1 hour**, then blood if no response.",
+            "Hypoglycaemia: **10% dextrose 2-5 mL/kg** IV.",
+            "Convulsions: **midazolam 0.3 mg/kg** buccal or diazepam 0.5 mg/kg rectal.",
+            "Plan C: **RL 100 mL/kg** in 3 or 6 hours by age.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "CPR **15:2**, one-third chest depth, 100-120 per minute.",
+            "Infants: **two-thumb encircling** or heel of one hand.",
+            "**Adrenaline 10 microgram/kg** (0.1 mL/kg of 1:10,000), max 1 mg.",
+            "Shock **2 then 4 J/kg**; amiodarone **5 mg/kg** after the third shock.",
+            "Septic shock: antibiotics **within 1 hour**; adrenaline or noradrenaline.",
+            "Status epilepticus: **levetiracetam 40-60 mg/kg** after two benzodiazepines.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Neonates** follow NRP/NSSK: ventilation first, 3:1 compressions.",
+            "**SAM**: slow fluids, warm, feed F-75, antibiotics.",
+            "**Tet spell**: knee-chest, oxygen, morphine 0.1 mg/kg.",
+            "**Kerosene** ingestion: never induce vomiting.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Stop fluids if **crackles or liver enlarges**.",
+            "HR **under 60** with poor perfusion: start CPR.",
+            "Purpuric rash with fever: **meningococcaemia** or severe dengue.",
+            "Seizure over **5 minutes** is status epilepticus.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**AHA/ERC 2025**: two-finger infant compression dropped.",
+            "**AHA 2025**: back blows plus abdominal thrusts for choking children.",
+            "**Phoenix 2024** sepsis criteria replace SIRS-based ones.",
+            "**WHO 2023** wasting guideline and **WHO 2024** dengue guideline.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Paediatric emergency drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Adrenaline (arrest)", "10 microgram/kg IV/IO, max 1 mg", "Every 3-5 min", "1:10,000 strength only"],
+            ["Adrenaline (anaphylaxis)", "0.01 mg/kg IM of 1:1000, max 0.5 mg", "Repeat at 5 min", "Never IV 1:1000"],
+            ["Amiodarone", "5 mg/kg IV, max 300 mg", "After 3rd and 5th shock", "Hypotension"],
+            ["Dextrose 10%", "2-5 mL/kg IV", "Recheck in 15-30 min", "Extravasation"],
+            ["Midazolam", "0.3 mg/kg buccal, max 10 mg", "Repeat once", "Respiratory depression"],
+            ["Levetiracetam", "40-60 mg/kg IV, max 4500 mg", "Single load", "Behaviour change"],
+            ["Ceftriaxone", "100 mg/kg/day IV, max 4 g", "Within 1 h in shock", "Not with IV calcium in neonates"],
+          ],
+        },
+        {
+          heading: "ETAT categories",
+          columns: ["Category", "Signs", "Action"],
+          rows: [
+            ["Emergency", "ABCD: breathing, shock, coma, convulsions, severe dehydration", "Treat now"],
+            ["Priority", "3TPR-MOB", "Ahead of queue"],
+            ["Queue", "None of the above", "Routine"],
+          ],
+        },
+        {
+          heading: "Normal vital signs",
+          columns: ["Age", "Heart rate", "Respiratory rate", "Systolic BP"],
+          rows: [
+            ["Under 1 year", "110-160", "30-40", "70-90"],
+            ["1-2 years", "100-150", "25-35", "80-95"],
+            ["2-5 years", "95-140", "25-30", "80-100"],
+            ["5-12 years", "80-120", "20-25", "90-110"],
+            ["Over 12 years", "60-100", "15-20", "100-120"],
+          ],
+        },
+      ],
+      remember: [
+        "**ABCD** emergency signs; **3TPR-MOB** priority signs.",
+        "**Don't Ever Forget Glucose (DEFG).**",
+        "**15:2**, one-third depth, 5 rescue breaths first.",
+        "Adrenaline **0.1 mL/kg of 1:10,000**.",
+        "Weight **(age + 4) x 2**; tube **(age/4) + 4**.",
+        "**FEAST**: no bolus without hypotension where no ICU.",
+        "SAM shock: **10-15 mL/kg over 1 hour**.",
+      ],
+    },
+  },
 };
 
 export default revision;

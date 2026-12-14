@@ -612,6 +612,217 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "neurology-radiculopathy": {
+    checked: "2026-10",
+    updated: [
+      "WHO guideline on chronic primary low back pain 2023: education, exercise, manipulation, NSAIDs; against routine opioids, antidepressants and anticonvulsants.",
+      "OPAL trial (Lancet 2023): opioids no better than placebo for acute back and neck pain.",
+      "GIRFT National Suspected Cauda Equina Syndrome Pathway 2023: emergency MRI, bladder scan, written safety-netting.",
+      "NERVES trial 2021: transforaminal epidural injection non-inferior to microdiscectomy for sciatica under 1 year.",
+      "GBD 2021 (Lancet Rheumatology 2023): 619 million with low back pain, 843 million projected by 2050.",
+      "NICE NG59 (updated 2020) still current: no gabapentinoids, oral steroids or benzodiazepines for sciatica.",
+    ],
+    master: {
+      heading: "Master revision table - cervical and lumbar radiculopathy",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Dysfunction of a **spinal nerve root**: dermatomal pain and sensory loss, myotomal weakness, reflex loss"],
+        ["Burden", "Cervical **83/100,000/year**, peak 50-54; commonest **C7, C6**; lumbar **L5, S1** (over 90% of discs at L4-5, L5-S1)"],
+        ["Causes", "**Disc herniation** (under 50), **foraminal spondylosis** (over 50), stenosis; zoster, diabetes; **TB, abscess, metastasis**"],
+        ["Anatomy", "**Cervical roots exit above** (C5-6 disc hits C6); **lumbar traversing root** hit (L4-5 disc hits L5; far-lateral hits L4)"],
+        ["Mechanism", "Compression plus **chemical radiculitis** (TNF-alpha, PLA2); disc **resorbs in two-thirds**"],
+        ["Roots", "**C5** deltoid/biceps; **C6** thumb, supinator; **C7** middle finger, triceps; **L4** knee jerk; **L5** EHL, inversion; **S1** ankle jerk"],
+        ["Tests", "**Spurling, crossed SLR** specific; **SLR, ULTT** sensitive; femoral stretch L2-4"],
+        ["Imaging", "**No MRI before 6 weeks** without red flags; MRI if persistent and surgical candidate; bulges common when asymptomatic"],
+        ["NCS/EMG", "After 3 weeks; **SNAPs normal** (lesion proximal to DRG)"],
+        ["Conservative", "Education, **stay active**, short NSAID, physiotherapy; **no pregabalin, oral steroids, opioids**"],
+        ["Injection", "**Epidural steroid** for acute severe sciatica; NERVES 2021 non-inferior to surgery"],
+        ["Surgery", "**Cauda equina** (emergency), **progressive deficit**, myelopathy, pain over **6-12 weeks**; microdiscectomy, ACDF"],
+        ["Red flags", "Saddle anaesthesia, retention, foot drop, myelopathy, fever, cancer, **TB**, trauma"],
+        ["Latest updates", "**WHO LBP 2023**, **OPAL 2023**, **GIRFT CES 2023**, NERVES 2021, GBD 2021"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Approach to radicular pain",
+        steps: [
+          { label: "Dermatomal arm or leg pain", detail: "Below elbow or knee, worse with cough or neck movement", tone: "neutral" },
+          { label: "Screen red flags", detail: "Cauda equina, myelopathy, deficit, fever, cancer, TB", tone: "warn" },
+          { label: "Localise the root", detail: "Dermatome, myotome, reflex; Spurling or SLR", tone: "decision" },
+          { label: "No red flags: conservative care 6-12 weeks", detail: "Stay active, NSAID, physiotherapy, safety-net", tone: "good" },
+          { label: "Persistent or worsening", detail: "MRI; consider epidural steroid injection", tone: "decision" },
+          { label: "Spinal surgery referral", detail: "Microdiscectomy, ACDF, foraminotomy", tone: "neutral" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Management ladder for sciatica and brachialgia",
+        steps: [
+          { label: "Education and staying active", detail: "Most recover in 6-12 weeks", tone: "good" },
+          { label: "Short NSAID course and physiotherapy", detail: "Ibuprofen 400 mg tds or naproxen 500 mg bd", tone: "good" },
+          { label: "Neuropathic agent if persistent", detail: "Amitriptyline or duloxetine; not pregabalin", tone: "neutral" },
+          { label: "Epidural steroid injection", detail: "Acute severe sciatica, short-term relief", tone: "decision" },
+          { label: "Surgery", detail: "Pain over 6-12 weeks or progressive deficit", tone: "warn" },
+          { label: "Emergency decompression", detail: "Cauda equina or rapidly progressive myelopathy", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "L5 radiculopathy versus common peroneal palsy",
+        columns: ["Feature", "L5 radiculopathy", "Common peroneal palsy"],
+        rows: [
+          ["Pain", "Back and leg pain", "Usually painless"],
+          ["Inversion", "Weak", "Normal"],
+          ["Hip abduction", "Weak", "Normal"],
+          ["Sensory loss", "Lateral leg, dorsum of foot", "Lateral leg, dorsum of foot"],
+          ["Tinel at fibular head", "Absent", "Often present"],
+          ["Test", "MRI lumbar spine", "NCS across fibular head"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Radiculopathy**: nerve root dysfunction with dermatomal pain, sensory loss, weakness and reflex change.",
+            "Commonest roots: **C7 and C6** in the neck, **L5 and S1** in the back.",
+            "Over 90% of lumbar discs herniate at **L4-L5 and L5-S1**.",
+            "Most recover in **6-12 weeks** without surgery.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Disc herniation** under 50; **foraminal spondylosis** over 50.",
+            "Non-compressive: **zoster**, diabetic radiculoplexus neuropathy.",
+            "Serious: **spinal TB**, epidural abscess, metastasis, fracture.",
+            "Risks: heavy lifting with twisting, driving, smoking, obesity.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Cervical roots exit above** their vertebra; C5-C6 disc hits C6.",
+            "Posterolateral L4-L5 disc hits **traversing L5**; far-lateral hits exiting L4.",
+            "**Chemical radiculitis** from TNF-alpha explains pain with small discs.",
+            "Herniated discs **regress** in about two-thirds.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Sciatica**: leg pain below the knee, worse than back pain.",
+            "**Brachialgia**: arm pain below the elbow; hand on head eases it.",
+            "**Spurling** and **crossed SLR** are specific; **SLR** is sensitive.",
+            "Always ask about **bladder, bowel and saddle** sensation.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Carpal tunnel**: nocturnal, forearm spared, reflexes normal.",
+            "**Peroneal palsy**: foot drop with normal inversion.",
+            "**Hip or shoulder** disease: painful joint movement, no deficit.",
+            "**Neurogenic claudication**: relieved by sitting or bending forward.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**No MRI in first 6 weeks** without red flags.",
+            "**MRI** if persistent and a surgical or injection candidate, or red flags.",
+            "Disc bulges are common in **asymptomatic** people; match the clinical level.",
+            "**NCS/EMG** after 3 weeks; SNAPs normal in radiculopathy.",
+            "**ESR, CRP, X-ray** if infection, TB or cancer suspected.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Stay active**; avoid bed rest beyond 1-2 days.",
+            "**Short NSAID course** with PPI if GI risk.",
+            "**Exercise physiotherapy**; short-term soft collar only for severe neck pain.",
+            "**Avoid** pregabalin, oral steroids, benzodiazepines and opioids.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Epidural steroid injection** for acute severe sciatica.",
+            "**Microdiscectomy** gives faster relief; outcomes similar at 1-2 years.",
+            "**ACDF or foraminotomy** for persistent cervical radiculopathy.",
+            "**Spinal TB**: ATT 9-12 months, surgery for compression.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Cauda equina**: saddle anaesthesia, retention; emergency MRI.",
+            "**Progressive weakness** such as new foot drop: urgent surgery.",
+            "**Myelopathy**: Hoffmann, clonus, gait change; urgent referral.",
+            "Fever, weight loss, TB contact: infection or malignancy.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review at **2-4 weeks**; re-grade power objectively.",
+            "Refer if pain persists after **6-12 weeks** of good conservative care.",
+            "Give **written cauda equina safety-net** to all sciatica patients.",
+            "**WHO 2023** and **OPAL 2023** argue against opioids.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs and interventions",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Ibuprofen", "400 mg oral three times daily", "1-2 weeks", "GI bleed, renal injury, BP; avoid late pregnancy"],
+            ["Naproxen", "500 mg oral twice daily", "1-2 weeks", "As ibuprofen; add PPI if GI risk"],
+            ["Paracetamol", "500 mg-1 g oral 6-hourly", "Short-term", "Max 4 g a day; liver"],
+            ["Amitriptyline", "10-25 mg oral at night", "If persistent neuropathic leg pain", "Anticholinergic, QT, falls"],
+            ["Epidural steroid", "Triamcinolone 40-80 mg with local anaesthetic, image-guided", "Single, may repeat", "Dural puncture, infection, rare cord infarction"],
+            ["Pregabalin", "Not recommended for sciatica", "-", "No benefit (PRECISE 2017); dizziness"],
+          ],
+        },
+        {
+          heading: "Root localisation",
+          columns: ["Root", "Sensory", "Motor", "Reflex"],
+          rows: [
+            ["C5", "Lateral arm", "Deltoid, elbow flexion", "Biceps"],
+            ["C6", "Thumb, index", "Wrist extension", "Supinator"],
+            ["C7", "Middle finger", "Triceps", "Triceps"],
+            ["C8", "Little finger", "Finger flexion", "None"],
+            ["L4", "Medial leg", "Knee extension, dorsiflexion", "Knee"],
+            ["L5", "Dorsum of foot, great toe", "EHL, inversion, hip abduction", "None"],
+            ["S1", "Lateral foot, sole", "Plantarflexion, eversion", "Ankle"],
+          ],
+        },
+        {
+          heading: "Surgical referral",
+          columns: ["Indication", "Urgency"],
+          rows: [
+            ["Cauda equina syndrome", "Emergency"],
+            ["Progressive or severe motor deficit", "Urgent"],
+            ["Cervical myelopathy", "Urgent"],
+            ["Disabling pain over 6-12 weeks", "Elective"],
+          ],
+        },
+      ],
+      remember: [
+        "**Neck roots exit above, lumbar roots below.**",
+        "**C7 and L5/S1** are the commonest roots.",
+        "**Spurling and crossed SLR rule in; SLR and ULTT rule out.**",
+        "**S1 ankle, L4 knee, C7 triceps, C6 supinator, C5 biceps.**",
+        "**Weak inversion = L5, not peroneal.**",
+        "**SNAPs normal** in radiculopathy.",
+        "**No MRI before 6 weeks** unless red flags.",
+      ],
+    },
+  },
 };
 
 export default revision;
