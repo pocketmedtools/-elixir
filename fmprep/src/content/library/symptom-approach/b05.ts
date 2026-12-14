@@ -485,4 +485,493 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "symptom-approach-red-flags-cancer",
+  title: "Recognising Cancer Early in Primary Care",
+  frequency: "core",
+  oneLiner:
+    "Early cancer recognition in primary care means acting on **symptoms and signs with a positive predictive value of about 3% or more** (NICE NG12 threshold) through **urgent suspected-cancer referral or direct-access tests within 2 weeks**, combined with **safety-netting** for low-risk but not no-risk symptoms; in India, where **about two-thirds of cancers present at stage III-IV**, the family physician's alertness to **oral, breast, cervical, lung and GI warning signs** decides survival.",
+  keywords: [
+    "two-week wait",
+    "2WW",
+    "urgent suspected cancer referral",
+    "faster diagnosis standard",
+    "NICE NG12",
+    "positive predictive value",
+    "safety netting",
+    "CAUTION mnemonic",
+    "FIT",
+    "faecal immunochemical test",
+    "CA-125",
+    "PSA",
+    "weighted 7-point checklist",
+    "leukoplakia",
+    "erythroplakia",
+    "VIA",
+    "NP-NCD",
+    "QCancer",
+    "oncological emergencies",
+    "diagnostic interval",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Early diagnosis** is the recognition of symptomatic cancer at the earliest possible stage; it differs from **screening**, which tests asymptomatic people - most cancers (about 85-90%) are diagnosed after a patient presents with symptoms. [WHO Guide to Cancer Early Diagnosis 2017]",
+        "**GLOBOCAN 2022** estimated about **20 million new cancer cases and 9.7 million deaths** worldwide; lung, breast and colorectal cancer are the commonest. [GLOBOCAN 2022]",
+        "India had an estimated **14.6 lakh new cases in 2022**, projected to rise about 12.8% by 2025, with roughly **1 in 9 Indians** expected to develop cancer in their lifetime. [ICMR-NCRP 2022]",
+        "Leading sites in Indian **men** are **lip and oral cavity, lung, oesophagus and stomach**; in **women** they are **breast, cervix uteri and ovary** - breast and cervix together form about 40% of female cancers. [ICMR-NCRP 2022]",
+        "About **two-thirds of Indian cancers present at locally advanced or metastatic stage**, and **tobacco-related cancers** form about one third of the national burden. [ICMR-NCRP 2022]",
+        "Regional hotspots matter: **north-east India** has the highest incidence (oesophagus, stomach, nasopharynx), the **Gangetic belt** has high **gallbladder cancer**, and Punjab and the central belt have high oral and breast cancer rates. [ICMR-NCRP 2022]",
+        "Stage at diagnosis drives survival: 5-year survival for **stage I colorectal or breast cancer exceeds 90%**, falling to about **10-30% for stage IV**. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Risk factors that raise the pretest probability",
+      points: [
+        "**Age** is the strongest single risk factor - incidence rises steeply after 50, which is why NICE thresholds often start at 40, 50 or 60 years. [NICE NG12 2025]",
+        "**Tobacco in any form** (smoking, gutka, khaini, mishri, betel quid with areca nut) causes cancers of the oral cavity, pharynx, larynx, oesophagus, lung, bladder, pancreas and cervix. [GATS-2 2017]",
+        "**Alcohol** (mouth, oesophagus, liver, breast, colorectum), **obesity** (endometrium, breast, colorectum, kidney, oesophageal adenocarcinoma) and **physical inactivity** are major modifiable risks. [WHO 2024]",
+        "**Infections** cause about 1 in 6 cancers in low and middle income countries: **HPV** (cervix, oropharynx), **hepatitis B and C** (liver), **H. pylori** (stomach), **EBV** (nasopharynx, lymphoma) and **HIV** (Kaposi, lymphoma, cervix). [WHO 2024]",
+        "**Family history** of two or more first-degree relatives with breast, ovarian or colorectal cancer, or a known **BRCA1/2 or Lynch** variant, warrants genetic counselling and earlier evaluation. [NCCN 2025]",
+        "**Premalignant conditions**: oral leukoplakia, erythroplakia and submucous fibrosis; Barrett oesophagus; cirrhosis; ulcerative colitis; adenomatous polyps; CIN; gallstones (Gangetic belt). [Harrison 22e]",
+        "**Occupational and environmental** exposures: asbestos (mesothelioma), silica, arsenic in groundwater (skin, bladder, lung in West Bengal and Bihar), aniline dyes (bladder) and indoor biomass smoke (lung). [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Mechanism - why cancer causes these symptoms",
+      points: [
+        "**Local mass effect** produces lumps, obstruction (dysphagia, change in bowel habit, jaundice, haematuria with clots) and compression of nerves (hoarseness from recurrent laryngeal nerve, Horner syndrome). [Harrison 22e]",
+        "**Mucosal ulceration** of a friable tumour causes bleeding - haemoptysis, haematemesis, rectal bleeding, postmenopausal and post-coital bleeding, haematuria - and chronic loss produces **iron deficiency anaemia**. [Harrison 22e]",
+        "**Cytokine-mediated cachexia** (TNF-alpha, IL-6, proteolysis-inducing factor) causes weight loss, anorexia, fatigue and fever independent of food intake. [Harrison 22e]",
+        "**IL-6 driven thrombopoiesis** explains why unexplained **thrombocytosis (platelets over 400 x 10^9/L)** has a cancer PPV comparable to many alarm symptoms, especially lung and colorectal cancer. [NICE NG12 2025]",
+        "**Paraneoplastic syndromes** arise from tumour hormones or antibodies: PTHrP hypercalcaemia (squamous carcinoma), SIADH and ectopic ACTH (small cell lung), Lambert-Eaton syndrome, dermatomyositis and **Trousseau migratory thrombophlebitis** (pancreas). [Harrison 22e]",
+        "**Venous thromboembolism** reflects tumour tissue factor and procoagulants; about 1 in 10 unprovoked VTE is followed by a cancer diagnosis within a year, mostly found by history, examination and basic tests. [NICE NG158 2023]",
+      ],
+    },
+    {
+      heading: "Classification - risk thresholds and referral categories",
+      points: [
+        "**NICE NG12** recommends investigation or referral when the **PPV of a symptom or combination for cancer is 3% or more** (lower in children), accepting that many referrals will be negative. [NICE NG12 2025]",
+        "**Suspected cancer pathway referral** (formerly the two-week wait): the patient is seen or tested by a specialist within **2 weeks**; **very urgent** means within 48 hours (e.g. child with petechiae or hepatosplenomegaly). [NICE NG12 2025]",
+        "**Direct-access tests** from primary care: chest X-ray within 2 weeks, upper GI endoscopy, pelvic and abdominal ultrasound, CT abdomen, MRI brain, FIT and CA-125. [NICE NG12 2025]",
+        "In England the **Faster Diagnosis Standard (FDS)** - cancer confirmed or ruled out **within 28 days** of urgent referral - replaced the 2-week-wait target from **October 2023**, together with 31-day and 62-day treatment standards. [NHS England 2023]",
+        "**Symptom PPV groups** (Lyratzopoulos): cancers with highly specific symptoms (breast lump, melanoma) are referred after 1 consultation; those with vague symptoms (**myeloma, pancreas, stomach, lung**) need **3 or more pre-referral consultations** in about one third of patients. [Lyratzopoulos, Lancet Oncol 2012]",
+        "**Diagnostic intervals** (Aarhus statement): patient interval (symptom to presentation), primary care interval (presentation to referral) and secondary care interval (referral to diagnosis) - delay can occur at each. [Weller, Br J Cancer 2012]",
+      ],
+    },
+    {
+      heading: "Clinical features - warning symptoms in the history",
+      points: [
+        "The **CAUTION** mnemonic for the public: **C**hange in bowel or bladder habit, **A** sore that does not heal, **U**nusual bleeding or discharge, **T**hickening or lump, **I**ndigestion or difficulty swallowing, **O**bvious change in a wart or mole, **N**agging cough or hoarseness. [American Cancer Society]",
+        "**Lung**: chest X-ray within 2 weeks if **40 or over with 2 or more unexplained symptoms** (cough, fatigue, breathlessness, chest pain, weight loss, appetite loss) or **1 symptom if ever smoked**; refer directly if **40 or over with unexplained haemoptysis**. [NICE NG12 2025]",
+        "**Upper GI**: urgent direct-access endoscopy for **dysphagia at any age**, or age **55 or over with weight loss plus** upper abdominal pain, reflux or dyspepsia. [NICE NG12 2025]",
+        "**Colorectal**: offer **FIT** to adults with symptoms such as change in bowel habit, abdominal pain, weight loss, iron-deficiency anaemia or rectal bleeding; refer on the suspected cancer pathway if **FIT is 10 micrograms Hb/g faeces or more**, or with a rectal or anal mass or anal ulceration. [NICE DG56 2023]",
+        "**Breast**: refer if **30 or over with an unexplained breast lump**, or **50 or over with discharge, retraction or other concerning change of one nipple only**; skin changes suggesting cancer or an axillary lump in a woman 30 or over also qualify. [NICE NG12 2025]",
+        "**Gynaecological**: **postmenopausal bleeding at 55 or over** (pelvic ultrasound and referral), a cervix that looks malignant on speculum, and in women with **persistent bloating, early satiety, pelvic pain or urinary urgency** (especially 50 or over) measure **CA-125**; if 35 IU/mL or more, arrange pelvic and abdominal ultrasound. [NICE NG12 2025]",
+        "**Urological**: refer if **45 or over with unexplained visible haematuria** without UTI (or persisting after treatment), **60 or over with non-visible haematuria plus dysuria or raised WBC**, a raised age-specific PSA or hard nodular prostate, or a **painless testicular swelling**. [NICE NG12 2025]",
+        "**Head and neck**: **unexplained ulcer of the oral cavity over 3 weeks**, a persistent **red or red-and-white patch**, a **neck lump at 45 or over**, or **persistent unexplained hoarseness at 45 or over**. [NICE NG12 2025]",
+        "**Haematological and other**: **60 or over with persistent bone pain (especially back) or unexplained fracture** suggests myeloma; **jaundice at 40 or over** suggests pancreatic or biliary cancer; **progressive subacute loss of CNS function** needs MRI within 2 weeks. [NICE NG12 2025]",
+      ],
+    },
+    {
+      heading: "Examination findings that matter",
+      points: [
+        "Always record **weight** (and compare with the last one), **pallor, jaundice, clubbing and lymph nodes** (cervical, supraclavicular, axillary, inguinal) - a **left supraclavicular node (Virchow, Troisier sign)** suggests abdominal malignancy. [Harrison 22e]",
+        "**Oral cavity inspection** with a torch and tongue depressor is mandatory in every tobacco user: look for **leukoplakia, erythroplakia (highest malignant potential), non-healing ulcer, induration and restricted mouth opening (submucous fibrosis)**. [NP-NCD Operational Guidelines 2023]",
+        "**Clinical breast examination**: a hard, irregular, fixed, painless lump, **peau d'orange**, skin tethering or nipple retraction strongly suggests carcinoma. [Bailey and Love 28e]",
+        "**Per speculum and per vaginal examination** in any woman with post-coital, intermenstrual or postmenopausal bleeding; **VIA** (visual inspection with acetic acid) can be done in the same sitting at a primary care facility. [NP-NCD Operational Guidelines 2023]",
+        "**Per rectal examination** in rectal bleeding or change in bowel habit - about two-thirds of rectal cancers are within reach of the finger; DRE also assesses the prostate. [Bailey and Love 28e]",
+        "**Skin lesions**: apply the **weighted 7-point checklist** - major features (change in size, irregular shape, irregular colour) score 2 each, minor (diameter 7 mm or more, inflammation, oozing, change in sensation) score 1; **3 or more** means refer. [NICE NG12 2025]",
+        "Other telling signs: **Sister Mary Joseph nodule** (umbilical metastasis), **hepatomegaly with a hard nodular edge**, **Courvoisier sign** (palpable painless gallbladder with jaundice), **acanthosis nigricans of sudden onset** and **Leser-Trelat sign**. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis - benign mimics and how to separate them",
+      points: [
+        "**TB** is the commonest mimic in India of lung cancer, lymphoma, abdominal malignancy and cervical lymphadenopathy - but treating 'presumed TB' without microbiological confirmation delays cancer diagnosis; send **NAAT and biopsy**. [NTEP 2024]",
+        "**Fibroadenoma** (young woman, mobile, smooth) and **fibrocystic change** (cyclical, bilateral) vs carcinoma; any persistent lump at 30 or over needs **triple assessment** (examination, imaging, biopsy). [Bailey and Love 28e]",
+        "**Haemorrhoids and fissure** vs rectal cancer: bleeding attributed to piles in a patient over 40 with change in bowel habit or anaemia still needs **FIT or colonoscopy**. [NICE DG56 2023]",
+        "**Aphthous ulcer** (painful, heals in 2 weeks) vs **oral cancer** (painless, indurated, persists beyond 3 weeks); **traumatic ulcer** heals within 2 weeks of removing the sharp tooth. [NP-NCD Operational Guidelines 2023]",
+        "**Cervical ectropion and cervicitis** vs carcinoma cervix: contact bleeding with a friable growth needs biopsy, not repeated antibiotics. [FOGSI 2023]",
+        "**Benign prostatic hyperplasia** vs prostate cancer: smooth, rubbery enlargement vs hard nodular gland; PSA interpreted against **age-specific ranges**. [EAU 2025]",
+      ],
+    },
+    {
+      heading: "Investigations - first line and advanced",
+      points: [
+        "First line in any OPD with vague warning symptoms: **CBC (anaemia, thrombocytosis), ESR/CRP, LFT, calcium, creatinine, HbA1c and urine**; these 'non-specific' tests raise or lower the probability of cancer substantially. [NICE NG12 2025]",
+        "**Iron deficiency anaemia** without an obvious cause in men and postmenopausal women mandates **upper and lower GI evaluation** (endoscopy and colonoscopy) and coeliac serology. [BSG 2021]",
+        "**FIT** (faecal immunochemical test) uses antibodies to human haemoglobin; a cut-off of **10 micrograms Hb/g faeces** gives a negative predictive value above 99% for colorectal cancer in symptomatic patients. [NICE DG56 2023]",
+        "**Chest X-ray** misses about 1 in 5 lung cancers; if suspicion persists despite a normal film, proceed to **CT chest**. [Harrison 22e]",
+        "**Tumour markers are not diagnostic screens**; use **CA-125** for suspected ovarian cancer, **PSA** for suspected prostate cancer, **AFP** with ultrasound for HCC surveillance in cirrhosis, and **serum protein electrophoresis with serum free light chains** for suspected myeloma. [NICE NG12 2025]",
+        "**Tissue is the issue**: FNAC or core biopsy of a lump, punch biopsy of an oral lesion or cervix, endoscopic biopsy - and immunohistochemistry at the referral centre. [Harrison 22e]",
+        "Staging investigations (contrast CT, MRI, PET-CT, bone scan) belong in secondary care; the family physician should not delay referral to complete them. [NICE NG12 2025]",
+      ],
+    },
+    {
+      heading: "Management in OPD / primary care",
+      points: [
+        "**Act on a single alarm feature**: if a NICE NG12 criterion is met, refer or test the same day - do not wait for a second visit or a trial of treatment. [NICE NG12 2025]",
+        "**Safety-netting**: for 'low-risk but not no-risk' symptoms, tell the patient **what to watch for, when to return (usually 2-4 weeks) and how**, document it, and track test results. [NICE NG12 2025]",
+        "**Re-evaluate on re-attendance**: a third visit with the same unexplained symptom should trigger investigation or a second opinion rather than another prescription. [Lyratzopoulos, Lancet Oncol 2012]",
+        "**Communicate honestly**: explain that the referral is to rule cancer in or out, give written details, and check the patient can travel and afford the visit (PM-JAY cover). [NICE NG12 2025]",
+        "**Symptom control while waiting**: paracetamol 1 g 6-hourly (max 4 g/day), oral morphine 2.5-5 mg 4-hourly for severe cancer pain, laxatives with opioids, and **avoid empirical steroids** in suspected lymphoma because they can mask the histology. [WHO Cancer Pain 2018]",
+        "**Avoid empirical anti-TB treatment** for a mass or node without confirmation; send biopsy and NAAT first. [NTEP 2024]",
+        "**Tobacco cessation** at every contact: brief advice (5 As), nicotine replacement (2 mg or 4 mg gum), and the **National Tobacco Quitline 1800-112-356**. [NTCP 2023]",
+      ],
+    },
+    {
+      heading: "Management in IPD / emergency - oncological emergencies",
+      points: [
+        "**Metastatic spinal cord compression**: back pain with radicular pain, limb weakness or sphincter disturbance - give **dexamethasone 16 mg orally or IV daily** with PPI cover and arrange **whole-spine MRI within 24 hours**. [NICE NG234 2023]",
+        "**Superior vena cava obstruction**: facial swelling, distended neck and chest veins and breathlessness - sit up, oxygen, urgent CT and tissue diagnosis; stenting or radiotherapy at the cancer centre. [Harrison 22e]",
+        "**Hypercalcaemia of malignancy**: polyuria, thirst, constipation, confusion - **IV 0.9% saline 3-4 L in 24 hours** (as cardiac status allows), then **zoledronic acid 4 mg IV over at least 15 minutes** or denosumab 120 mg SC in renal failure. [Endocrine Society 2023]",
+        "**Neutropenic sepsis** (fever 38 degrees C or more with ANC under 0.5 x 10^9/L) in a patient on chemotherapy - **broad-spectrum IV antibiotic such as piperacillin-tazobactam 4.5 g IV within 1 hour**. [NICE CG151 2012]",
+        "**Tumour lysis syndrome** after starting treatment for bulky lymphoma or leukaemia: hyperkalaemia, hyperphosphataemia, hyperuricaemia - IV fluids, allopurinol or rasburicase, cardiac monitoring. [Harrison 22e]",
+        "**Massive haemoptysis or GI bleeding** from a tumour - airway, IV access, tranexamic acid 1 g IV, blood and urgent endoscopy or interventional radiology. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Children**: cancer is rare but warning signs include **unexplained pallor, bruising, petechiae, hepatosplenomegaly** (leukaemia - very urgent FBC within 48 hours), a **white pupillary reflex** (retinoblastoma) and an abdominal mass (Wilms, neuroblastoma). [NICE NG12 2025]",
+        "**Adolescents and young adults**: bone pain at night or swelling near the knee (osteosarcoma), painless testicular swelling and lymphadenopathy over 3-6 weeks. [NICE NG12 2025]",
+        "**Pregnancy**: breast lumps are commonly dismissed as physiological - any persistent lump in pregnancy or lactation needs **ultrasound and biopsy**; cervical lesions need colposcopy, not deferral. [Harrison 22e]",
+        "**Elderly**: symptoms such as weight loss, anaemia and fatigue are often blamed on age - multiple non-specific symptoms in those over 60 carry the highest absolute cancer risk. [NICE NG12 2025]",
+        "**Diabetes**: **new-onset diabetes after 60 with weight loss** can be the first sign of **pancreatic cancer** - NICE advises urgent CT. [NICE NG12 2025]",
+        "**Resource-limited settings**: use clinical examination (oral visual exam, CBE, VIA), basic labs and ultrasound; refer through **NP-NCD** and use **PM-JAY** for cashless diagnosis and treatment. [NP-NCD Operational Guidelines 2023]",
+      ],
+    },
+    {
+      heading: "Complications of late diagnosis and prognosis",
+      points: [
+        "Late diagnosis means **lower survival, more intensive treatment, higher cost and catastrophic health expenditure** - cancer care pushes many Indian families below the poverty line. [WHO 2024]",
+        "**Emergency presentation** (diagnosis made after an emergency admission) carries markedly worse 1-year survival than diagnosis through urgent referral. [NHS England 2023]",
+        "Five-year relative survival in India is substantially lower than in high-income countries for breast, cervix and head and neck cancer, mainly because of **stage at presentation**. [ICMR-NCRP 2022]",
+        "**Missed opportunities**: repeated consultations, falsely reassuring normal tests, attribution to an existing condition (piles, TB, BPH) and failure to follow up results. [Lyratzopoulos, Lancet Oncol 2012]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and monitoring",
+      points: [
+        "Write a **clear referral letter**: the alarm symptom, duration, examination findings, test results, comorbidities and why you suspect cancer. [NICE NG12 2025]",
+        "**Track the referral**: confirm the patient attended and received a result; a 'failsafe' log of urgent referrals prevents patients being lost. [NICE NG12 2025]",
+        "If tests are negative but symptoms persist, **re-refer or consider another cancer site** - a negative test does not end the diagnostic process. [NICE NG12 2025]",
+        "After diagnosis, the family physician coordinates **comorbidity care, palliative symptom control, psychosocial support and survivorship follow-up**. [WHO 2024]",
+        "In India, refer to a **district hospital day-care cancer centre, tertiary cancer centre or state cancer institute** under the national tertiary care cancer scheme. [MoHFW 2025]",
+      ],
+    },
+    {
+      heading: "Prevention, screening and national programme link",
+      points: [
+        "**NP-NCD** (National Programme for Prevention and Control of Non-Communicable Diseases, renamed from NPCDCS in 2023) runs **population-based screening for everyone 30 years or older** at Ayushman Arogya Mandirs. [NP-NCD Operational Guidelines 2023]",
+        "PBS covers **oral cancer (oral visual examination) every 5 years**, **breast cancer (clinical breast examination) every 5 years** for women 30-65, and **cervical cancer (VIA) every 5 years** for women 30-65. [NP-NCD Operational Guidelines 2023]",
+        "**HPV vaccination** prevents most cervical cancers; India's indigenous quadrivalent vaccine **Cervavac** is licensed, and HPV vaccination of girls aged 9-14 is being introduced in the national programme. [MoHFW 2024]",
+        "**Hepatitis B vaccination** in the UIP (birth dose within 24 hours) prevents HBV-related hepatocellular carcinoma. [UIP 2024]",
+        "**Tobacco control**: COTPA 2003, pictorial warnings covering 85% of packs, and the ban on gutka - tobacco cessation is the single most effective cancer prevention measure. [NTCP 2023]",
+        "Promote **healthy weight, physical activity, limiting alcohol and a diet rich in fibre** - a third of cancers are preventable by lifestyle. [WHO 2024]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates (2023-2026)",
+      points: [
+        "**NICE DG56 (2023)** made **FIT at 10 micrograms Hb/g** the gateway test for symptomatic colorectal referral, and NICE NG12 was updated to match. [NICE DG56 2023]",
+        "**NHS England (October 2023)** replaced the 2-week-wait target with the **28-day Faster Diagnosis Standard**, a 31-day and a 62-day standard. [NHS England 2023]",
+        "**NICE NG234 (2023)** on spinal metastases and MSCC: whole-spine MRI within 24 hours of suspected MSCC and dexamethasone 16 mg daily. [NICE NG234 2023]",
+        "**Endocrine Society (2023)** hypercalcaemia of malignancy guideline suggests **denosumab or IV bisphosphonate**, with calcitonin added for severe hypercalcaemia. [Endocrine Society 2023]",
+        "**NP-NCD (2023)** renamed the programme and extended population screening; a **national NCD screening campaign in 2025** screened adults 30 and over for oral, breast and cervical cancer. [MoHFW 2025]",
+        "The **Union Budget 2025-26** announced **day-care cancer centres in all district hospitals** over three years, with 200 in 2025-26. [MoHFW 2025]",
+        "**Multi-cancer early detection blood tests** remain investigational and are **not recommended** for routine use outside trials. [NCCN 2025]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Classic question: 'Early warning signs of cancer and the role of the family physician' - write CAUTION, NICE site-specific criteria, NP-NCD screening, safety-netting and referral. [NICE NG12 2025]",
+        "Know the **PPV threshold of 3%** and why it was chosen (balance between missed cancers and over-referral). [NICE NG12 2025]",
+        "Know the **FIT cut-off of 10 micrograms Hb/g** and the **CA-125 cut-off of 35 IU/mL**. [NICE DG56 2023]",
+        "Common mistake: treating iron deficiency anaemia in a 60-year-old man with iron alone without GI evaluation. [BSG 2021]",
+        "Common mistake: confusing **screening** (asymptomatic) with **early diagnosis** (symptomatic) - both are needed. [WHO Guide to Cancer Early Diagnosis 2017]",
+        "Viva: which oral lesion has the highest malignant potential? Answer - **erythroplakia**. [Harrison 22e]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "NICE NG12 site-specific triggers for urgent action",
+      columns: ["Cancer", "Trigger", "Action"],
+      rows: [
+        ["Lung", "40 or over with unexplained haemoptysis; or 2 or more symptoms (1 if ever smoked)", "Suspected cancer referral; chest X-ray within 2 weeks"],
+        ["Oesophagus / stomach", "Dysphagia any age; 55 or over with weight loss plus dyspepsia, reflux or upper abdominal pain", "Urgent direct-access endoscopy"],
+        ["Colorectal", "Change in bowel habit, abdominal pain, weight loss, IDA, rectal bleeding", "FIT; refer if 10 micrograms Hb/g or more, or rectal/anal mass"],
+        ["Breast", "30 or over with unexplained lump; 50 or over with one-sided nipple change", "Suspected cancer referral (triple assessment)"],
+        ["Ovary", "Persistent bloating, early satiety, pelvic pain, urgency (especially 50 or over)", "CA-125; if 35 IU/mL or more, ultrasound"],
+        ["Endometrium", "Postmenopausal bleeding at 55 or over", "Suspected cancer referral, transvaginal ultrasound"],
+        ["Bladder / kidney", "45 or over with unexplained visible haematuria", "Suspected cancer referral"],
+        ["Head and neck", "Oral ulcer over 3 weeks; red or red-white patch; 45 or over with neck lump or hoarseness", "Suspected cancer referral"],
+        ["Pancreas", "40 or over with jaundice; 60 or over with weight loss plus GI symptoms or new diabetes", "Referral; urgent CT abdomen"],
+        ["Myeloma", "60 or over with persistent bone pain or unexplained fracture", "CBC, calcium, ESR, SPEP with serum free light chains"],
+      ],
+    },
+    {
+      heading: "Drugs a family physician starts while referring",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Dexamethasone (suspected MSCC)", "16 mg orally or IV once daily", "Until definitive treatment, then taper", "Hyperglycaemia, insomnia, GI bleed (give PPI); avoid before biopsy in suspected lymphoma"],
+        ["Zoledronic acid (hypercalcaemia)", "4 mg IV over at least 15 minutes after rehydration", "Single dose; repeat after 7 days if needed", "Acute phase reaction, hypocalcaemia, renal toxicity, osteonecrosis of jaw; adjust for creatinine clearance"],
+        ["Denosumab (hypercalcaemia, renal failure)", "120 mg SC", "Repeat weekly for the first month if needed (specialist)", "Hypocalcaemia (check vitamin D), osteonecrosis of jaw"],
+        ["Piperacillin-tazobactam (neutropenic sepsis)", "4.5 g IV every 6-8 hours", "Within 1 hour of arrival; review at 48 hours", "Penicillin allergy, hypokalaemia, C. difficile"],
+        ["Oral morphine (cancer pain)", "2.5-5 mg orally every 4 hours, plus same dose as needed", "Titrate by 30-50% daily", "Constipation (always add laxative), nausea, drowsiness; reduce in renal failure"],
+        ["Tranexamic acid (tumour bleeding)", "1 g IV over 10 minutes, then 1 g orally 8-hourly", "While bleeding", "Thrombosis risk; avoid in active VTE"],
+      ],
+    },
+    {
+      heading: "Benign mimic vs cancer",
+      columns: ["Presentation", "Benign mimic", "Features favouring cancer"],
+      rows: [
+        ["Breast lump", "Fibroadenoma", "Age 30 or over, hard, irregular, fixed, skin tethering, nipple retraction"],
+        ["Oral ulcer", "Aphthous or traumatic ulcer", "Painless, indurated, beyond 3 weeks, tobacco user, red patch"],
+        ["Rectal bleeding", "Haemorrhoids, fissure", "Age over 40, change in bowel habit, anaemia, FIT positive"],
+        ["Chronic cough", "TB, COPD", "Smoker over 40, haemoptysis, clubbing, NAAT negative"],
+        ["Neck node", "Reactive or TB node", "Hard, fixed, over 45, tobacco, persisting beyond 3-6 weeks"],
+        ["Haematuria", "UTI, stones", "Painless visible haematuria over 45, persists after UTI treatment"],
+      ],
+    },
+    {
+      heading: "NP-NCD population-based cancer screening",
+      columns: ["Cancer", "Who", "Method", "Interval"],
+      rows: [
+        ["Oral", "All adults 30 years and over", "Oral visual examination by trained health worker", "Every 5 years"],
+        ["Breast", "Women 30-65 years", "Clinical breast examination", "Every 5 years"],
+        ["Cervix", "Women 30-65 years", "VIA by trained nurse or doctor", "Every 5 years"],
+      ],
+    },
+    {
+      heading: "Useful cut-offs in suspected cancer",
+      columns: ["Test", "Cut-off", "Meaning"],
+      rows: [
+        ["FIT", "10 micrograms Hb/g faeces or more", "Refer on colorectal suspected cancer pathway"],
+        ["CA-125", "35 IU/mL or more", "Arrange pelvic and abdominal ultrasound"],
+        ["Platelet count", "Over 400 x 10^9/L unexplained", "Consider lung, colorectal, gastric, endometrial cancer"],
+        ["Weighted 7-point checklist", "3 or more", "Refer pigmented skin lesion"],
+        ["NICE PPV threshold", "3% or more", "Investigate or refer"],
+      ],
+    },
+  ],
+  redFlags: [
+    "**Dysphagia** at any age, or haematemesis",
+    "**Unexplained haemoptysis** in a smoker or anyone 40 or over",
+    "**Postmenopausal bleeding** or a cervix that looks malignant",
+    "**Breast lump** at 30 or over, or one-sided nipple retraction or bloody discharge",
+    "**Oral ulcer or red/white patch** persisting over 3 weeks in a tobacco user",
+    "**Iron deficiency anaemia** in a man or postmenopausal woman, or rectal bleeding with change in bowel habit",
+    "**Back pain with leg weakness or sphincter change** in a patient with known or suspected cancer (MSCC)",
+    "**Painless jaundice** at 40 or over, or unexplained weight loss with a mass",
+  ],
+  pearls: [
+    "NICE acts at a **PPV of 3%** - most referrals will be negative and that is accepted.",
+    "**CAUTION**: Change in habit, A sore, Unusual bleeding, Thickening, Indigestion, Obvious mole change, Nagging cough.",
+    "**FIT 10 micrograms Hb/g** and **CA-125 35 IU/mL** are the two primary-care gateway numbers.",
+    "**Erythroplakia** has a higher malignant potential than leukoplakia.",
+    "**Three visits, same symptom** - investigate or refer, do not prescribe again.",
+    "**Safety-net**: what to watch for, when to come back, how - and document it.",
+    "Never start **empirical ATT or steroids** for a mass without tissue.",
+    "New diabetes **after 60 with weight loss** - think pancreas.",
+  ],
+  mcqs: [
+    {
+      id: "symptom-approach-red-flags-cancer-q1",
+      stem: "A 62-year-old man with change in bowel habit for 6 weeks has a faecal immunochemical test (FIT) result of 24 micrograms Hb/g faeces. What is the next step according to NICE DG56 (2023)?",
+      options: [
+        "Repeat FIT in 3 months",
+        "Refer on the suspected colorectal cancer pathway",
+        "Start a fibre supplement and review in 6 weeks",
+        "Order CEA and refer only if raised",
+      ],
+      answer: 1,
+      explanation:
+        "NICE DG56 uses a FIT threshold of 10 micrograms Hb/g faeces; a result of 24 exceeds it, so the patient should be referred on the suspected cancer pathway for colonoscopy. Repeating the test or a trial of fibre delays diagnosis, and CEA is a monitoring marker with poor sensitivity for early colorectal cancer, not a diagnostic gate.",
+      difficulty: "moderate",
+    },
+    {
+      id: "symptom-approach-red-flags-cancer-q2",
+      stem: "Under the NP-NCD population-based screening programme in India, cervical cancer screening of women aged 30-65 at primary level uses which method and interval?",
+      options: [
+        "Pap smear every 3 years",
+        "HPV DNA test every 10 years",
+        "Colposcopy every 2 years",
+        "Visual inspection with acetic acid every 5 years",
+      ],
+      answer: 3,
+      explanation:
+        "NP-NCD operational guidelines use visual inspection with acetic acid (VIA) every 5 years for women 30-65 at Ayushman Arogya Mandirs because it is cheap and gives an immediate result. Pap smear needs cytology infrastructure, HPV DNA testing is being scaled up in some states but is not the routine primary-level method, and colposcopy is a referral-level test.",
+      difficulty: "easy",
+    },
+    {
+      id: "symptom-approach-red-flags-cancer-q3",
+      stem: "Which oral mucosal lesion carries the highest risk of malignant transformation?",
+      options: [
+        "Homogeneous leukoplakia",
+        "Lichen planus",
+        "Erythroplakia",
+        "Aphthous ulcer",
+      ],
+      answer: 2,
+      explanation:
+        "Erythroplakia, a red velvety patch, frequently shows dysplasia or carcinoma in situ on biopsy and has the highest malignant potential of oral lesions. Homogeneous leukoplakia carries a lower risk than non-homogeneous or speckled lesions, oral lichen planus has only a small risk, and aphthous ulcers are benign and heal within 2 weeks.",
+      difficulty: "easy",
+    },
+    {
+      id: "symptom-approach-red-flags-cancer-q4",
+      stem: "A 58-year-old woman with known breast cancer presents with thoracic back pain worse on lying flat and new bilateral leg heaviness. What should the family physician do first?",
+      options: [
+        "Give dexamethasone 16 mg and arrange whole-spine MRI within 24 hours",
+        "Prescribe NSAIDs and review in 1 week",
+        "Order a plain X-ray of the thoracic spine and refer routinely",
+        "Start physiotherapy for mechanical back pain",
+      ],
+      answer: 0,
+      explanation:
+        "Back pain with neurological symptoms in a patient with cancer suggests metastatic spinal cord compression, an emergency: NICE NG234 advises dexamethasone 16 mg daily and whole-spine MRI within 24 hours. Plain X-ray misses many metastases and routine referral wastes time, and NSAIDs or physiotherapy risk permanent paraplegia.",
+      difficulty: "moderate",
+    },
+    {
+      id: "symptom-approach-red-flags-cancer-q5",
+      stem: "In England, which standard replaced the two-week-wait target for urgent suspected cancer referrals from October 2023?",
+      options: [
+        "A 7-day first outpatient appointment target",
+        "An 18-week referral-to-treatment standard",
+        "A 14-day standard for staging investigations",
+        "The 28-day Faster Diagnosis Standard",
+      ],
+      answer: 3,
+      explanation:
+        "From October 2023, NHS England consolidated cancer waiting-time targets into the 28-day Faster Diagnosis Standard (cancer diagnosed or ruled out within 28 days of urgent referral) plus 31-day and 62-day treatment standards. The 18-week standard applies to routine elective care, and there is no 7-day or 14-day staging standard.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "symptom-approach-red-flags-cancer-t1",
+      paper: "IV",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "core",
+      question:
+        "Describe the role of the family physician in the early recognition of cancer. Enumerate the warning symptoms that warrant urgent referral and outline the national cancer screening programme in India.",
+      openingLines: [
+        "Early diagnosis is the recognition of symptomatic cancer at the earliest possible stage; it differs from screening, which tests asymptomatic people, and most cancers are diagnosed after symptomatic presentation to primary care.",
+        "In India about two-thirds of cancers present at an advanced stage, so the family physician's alertness to warning symptoms, prompt referral and safety-netting determine survival.",
+      ],
+      answer: [
+        {
+          heading: "Burden",
+          points: [
+            "India about 14.6 lakh new cases in 2022 (ICMR-NCRP); men oral, lung; women breast, cervix.",
+            "Two-thirds present late; tobacco causes a third.",
+          ],
+        },
+        {
+          heading: "Principles",
+          points: [
+            "Act at a PPV of 3% (NICE NG12); suspected cancer referral within 2 weeks.",
+            "Three diagnostic intervals: patient, primary care, secondary care.",
+            "Safety-netting for low-risk but not no-risk symptoms.",
+          ],
+        },
+        {
+          heading: "Warning symptoms (CAUTION and site-specific)",
+          points: [
+            "Lung: haemoptysis 40 or over; upper GI: dysphagia; colorectal: FIT 10 or more.",
+            "Breast lump 30 or over; postmenopausal bleeding; visible haematuria 45 or over.",
+            "Oral ulcer over 3 weeks, red or white patch; neck lump or hoarseness 45 or over.",
+            "Myeloma: bone pain 60 or over; pancreas: jaundice 40 or over, new diabetes with weight loss over 60.",
+          ],
+        },
+        {
+          heading: "Clinical evaluation in OPD",
+          points: [
+            "Weight, nodes, oral cavity, CBE, PS/PV with VIA, PR, skin checklist.",
+            "CBC, ESR, LFT, calcium, FIT, CA-125, PSA as indicated; tissue diagnosis.",
+          ],
+        },
+        {
+          heading: "National programme",
+          points: [
+            "NP-NCD PBS for 30 and over: oral visual exam, CBE, VIA every 5 years.",
+            "HPV and hepatitis B vaccination, tobacco control (COTPA, quitline), PM-JAY, day-care cancer centres.",
+          ],
+        },
+        {
+          heading: "Oncological emergencies",
+          points: ["MSCC, SVCO, hypercalcaemia, neutropenic sepsis, tumour lysis: recognise and refer the same day."],
+        },
+      ],
+      mustDraw: ["Flow chart: alarm symptom to suspected cancer referral and safety-net", "Table: NP-NCD screening (cancer, who, method, interval)"],
+      markSplit: [
+        { part: "Burden and principles", marks: 2 },
+        { part: "Warning symptoms by site", marks: 4 },
+        { part: "OPD evaluation and referral", marks: 2 },
+        { part: "National programme", marks: 2 },
+      ],
+      keywords: ["NICE NG12", "PPV 3%", "CAUTION", "FIT", "NP-NCD", "VIA", "safety-netting"],
+    },
+    {
+      id: "symptom-approach-red-flags-cancer-t2",
+      paper: "IV",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Write a short note on safety-netting in suspected cancer.",
+      openingLines: [
+        "Safety-netting is the planned management of diagnostic uncertainty so that a patient whose symptom is low-risk but not no-risk is reviewed and investigated if the symptom persists or changes.",
+        "It is recommended by NICE NG12 for every patient in whom cancer is considered but referral criteria are not met.",
+      ],
+      answer: [
+        {
+          heading: "Components",
+          points: [
+            "Explain the uncertainty honestly.",
+            "Tell the patient what to watch for, when to return (usually 2-4 weeks) and how.",
+            "Document advice and track pending test results.",
+          ],
+        },
+        {
+          heading: "System safeguards",
+          points: [
+            "Failsafe log for urgent referrals; confirm attendance and results.",
+            "Re-evaluate on re-attendance; investigate at the third visit.",
+          ],
+        },
+        {
+          heading: "Pitfalls",
+          points: [
+            "Negative test treated as final; attribution to existing disease (piles, TB, BPH).",
+          ],
+        },
+      ],
+      mustDraw: ["Safety-net loop: consult, advise, review date, re-evaluate"],
+      markSplit: [
+        { part: "Definition", marks: 1 },
+        { part: "Components", marks: 2 },
+        { part: "Safeguards and pitfalls", marks: 2 },
+      ],
+      keywords: ["safety-netting", "diagnostic uncertainty", "NICE NG12", "failsafe"],
+    },
+  ],
+  references: [
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+    "NICE NG12. Suspected cancer: recognition and referral, 2015 (updated through 2025)",
+    "NICE DG56. Quantitative faecal immunochemical testing to guide colorectal cancer pathway referral in primary care, 2023",
+    "NICE NG234. Spinal metastases and metastatic spinal cord compression, 2023",
+    "ICMR-National Centre for Disease Informatics and Research. National Cancer Registry Programme report, 2022",
+    "MoHFW. Operational Guidelines, National Programme for Prevention and Control of Non-Communicable Diseases (NP-NCD), 2023",
+    "Endocrine Society. Treatment of hypercalcemia of malignancy in adults, clinical practice guideline, 2023",
+    "WHO. Guide to Cancer Early Diagnosis, 2017",
+  ],
+});
+
 export default topics;
