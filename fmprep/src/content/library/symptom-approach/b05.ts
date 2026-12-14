@@ -974,4 +974,487 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "symptom-approach-polyuria-polydipsia",
+  title: "Polyuria and Polydipsia",
+  frequency: "common",
+  oneLiner:
+    "**Polyuria** is a urine output of **more than 3 L/day in adults** (over 2 L/m2/day in children), to be separated from frequency; it is either a **solute (osmotic) diuresis** - chiefly **uncontrolled diabetes mellitus** - or a **water diuresis** (urine osmolality under 300 mOsm/kg) from **arginine vasopressin deficiency (central DI)**, **vasopressin resistance (nephrogenic DI, e.g. lithium, hypercalcaemia, hypokalaemia)** or **primary polydipsia**, sorted by glucose, sodium, calcium, potassium, urine osmolality and, when needed, a water deprivation or **copeptin** test.",
+  keywords: [
+    "polyuria",
+    "polydipsia",
+    "nocturia",
+    "diabetes insipidus",
+    "AVP deficiency",
+    "AVP resistance",
+    "central DI",
+    "nephrogenic DI",
+    "primary polydipsia",
+    "psychogenic polydipsia",
+    "water deprivation test",
+    "copeptin",
+    "desmopressin",
+    "osmotic diuresis",
+    "hypercalcaemia",
+    "lithium",
+    "hydrochlorothiazide",
+    "urine osmolality",
+    "gestational diabetes insipidus",
+    "Wolfram syndrome",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Polyuria** is a 24-hour urine volume of **more than 3 L in adults** (or over 40-50 mL/kg/day) and **more than 2 L/m2/day in children**; **polydipsia** is a fluid intake above the same volume driven by thirst. [Harrison 22e]",
+        "Polyuria must be distinguished from **frequency** (passing small volumes often - UTI, overactive bladder, BPH) and **nocturia**; a **24-hour urine collection or frequency-volume chart** settles the question. [Harrison 22e]",
+        "**Nocturnal polyuria** is a night-time urine volume above **33% of the 24-hour output in older adults** (over 20% in young adults), seen in heart failure, oedema, sleep apnoea and evening fluids. [ICS 2019]",
+        "By far the commonest cause in Indian OPDs is **diabetes mellitus**: **ICMR-INDIAB (2023)** found diabetes in **11.4%** (about **101 million**) and prediabetes in **15.3%** (about 136 million) of Indian adults. [ICMR-INDIAB 2023]",
+        "**Diabetes insipidus** is rare - **AVP deficiency** affects about **1 in 25,000** people - and **primary polydipsia** is common in psychiatric inpatients, especially those with schizophrenia. [Williams Endocrinology 15e]",
+        "In 2022 an international consortium of endocrine societies renamed central DI **arginine vasopressin deficiency (AVP-D)** and nephrogenic DI **arginine vasopressin resistance (AVP-R)** to avoid confusion with diabetes mellitus. [Endocrine societies joint statement 2022]",
+      ],
+    },
+    {
+      heading: "Aetiology and risk factors",
+      points: [
+        "**Solute diuresis**: **hyperglycaemia** (glucose above the renal threshold of about **180 mg/dL**), **SGLT2 inhibitors**, mannitol, high-protein tube feeds (urea), high-salt intake or saline infusion, and **post-obstructive or recovery-phase ATN diuresis**. [Harrison 22e]",
+        "**AVP deficiency (central DI)**: idiopathic or autoimmune (about a third), **pituitary or hypothalamic surgery and head injury**, tumours (**craniopharyngioma, germinoma**, metastases from breast and lung), **Langerhans cell histiocytosis**, sarcoidosis, **TB meningitis**, IgG4 or lymphocytic hypophysitis, Sheehan syndrome and familial AVP gene mutations. [Williams Endocrinology 15e]",
+        "**AVP resistance (nephrogenic DI)**: **lithium** (commonest acquired cause), **hypercalcaemia**, chronic **hypokalaemia**, CKD and tubulointerstitial disease, obstructive uropathy, sickle cell disease, amyloidosis, Sjogren syndrome, demeclocycline and amphotericin B. [Harrison 22e]",
+        "**Congenital NDI** is **X-linked (AVPR2 mutation) in about 90%** and autosomal (AQP2 mutation) in about 10%, presenting in infancy with dehydration, fever and failure to thrive. [Nelson 22e]",
+        "**Primary polydipsia**: **psychogenic** (schizophrenia, anxiety, antipsychotic dry mouth), **dipsogenic** (hypothalamic lesion lowering the thirst threshold) and **habitual or iatrogenic** ('drink plenty of water' advice, health fads). [Williams Endocrinology 15e]",
+        "**Hypercalcaemia** in India: **primary hyperparathyroidism** and **malignancy** account for about 90%, and **vitamin D toxicity** from repeated mega-dose cholecalciferol injections (6 lakh IU) is a peculiarly Indian cause. [API Textbook of Medicine 12e]",
+        "**Pregnancy**: **gestational DI** from placental vasopressinase in the third trimester, associated with pre-eclampsia, HELLP and acute fatty liver; physiological polyuria and gestational diabetes are commoner. [Williams Endocrinology 15e]",
+      ],
+    },
+    {
+      heading: "Pathophysiology - why the urine is dilute or excessive",
+      points: [
+        "Plasma osmolality is held at **275-295 mOsm/kg**: a rise of only 1-2% stimulates **osmoreceptors** in the anterior hypothalamus, causing AVP release from the **posterior pituitary** (threshold about 280-285 mOsm/kg) and thirst (threshold slightly higher). [Harrison 22e]",
+        "**AVP binds V2 receptors** on the collecting duct principal cell, raising cAMP and inserting **aquaporin-2 water channels** into the apical membrane; water moves into the hypertonic medulla and urine can be concentrated up to about **1200 mOsm/kg**. [Harrison 22e]",
+        "In **AVP-D**, absent hormone means urine stays dilute (often under 200 mOsm/kg); in **AVP-R**, the hormone is present (copeptin high) but V2 receptor, aquaporin-2 or the medullary gradient fails. [Williams Endocrinology 15e]",
+        "**Lithium** enters principal cells through the **ENaC sodium channel** and inhibits GSK-3 beta, down-regulating aquaporin-2 - which is why **amiloride**, an ENaC blocker, reduces lithium-induced NDI. [Harrison 22e]",
+        "**Hypercalcaemia** activates the **calcium-sensing receptor** in the thick ascending limb and collecting duct, reducing NaCl reabsorption (dissipating the medullary gradient) and aquaporin-2 expression; **hypokalaemia** also down-regulates aquaporin-2. [Harrison 22e]",
+        "In **primary polydipsia**, chronic water loading suppresses AVP and **washes out the medullary concentration gradient**, so even after dehydration the urine cannot be fully concentrated - the cause of ambiguous water deprivation results. [Williams Endocrinology 15e]",
+        "**Glycosuria** keeps glucose in the tubule as an osmotically active solute, dragging water and sodium with it (**osmotic diuresis**); the resulting volume loss and rising osmolality drive thirst. [ADA 2026]",
+        "**Thiazides paradoxically reduce urine volume in NDI** by causing mild volume depletion, which increases proximal sodium and water reabsorption so less water reaches the AVP-insensitive collecting duct. [Harrison 22e]",
+        "After pituitary surgery a **triphasic response** may occur: polyuria (days 1-5, axon shock), then **SIADH** (days 6-11, release of stored AVP from degenerating neurons), then permanent AVP-D. [Williams Endocrinology 15e]",
+      ],
+    },
+    {
+      heading: "Classification - solute vs water diuresis",
+      points: [
+        "Step one is the **urine osmolality**: **under 300 mOsm/kg (often under 150)** means a **water diuresis**; **over 300 mOsm/kg** with high volume means a **solute diuresis**. [Harrison 22e]",
+        "**Daily solute excretion** (urine osmolality x 24-hour volume) normally runs 600-900 mOsm/day; **over about 1000 mOsm/day** confirms a solute diuresis - then measure urine glucose, sodium and urea. [Harrison 22e]",
+        "Water diuresis has three causes: **AVP-D (central)**, **AVP-R (nephrogenic)** and **primary polydipsia** - and the plasma sodium gives the first clue. [Williams Endocrinology 15e]",
+        "**Plasma sodium over 145 mmol/L (high-normal or high osmolality)** points to DI (the patient cannot keep up with losses); **sodium under 137 mmol/L** with low osmolality points to **primary polydipsia**. [Williams Endocrinology 15e]",
+        "DI is graded **complete or partial** by the urine response to dehydration and desmopressin; partial forms are hardest to separate from primary polydipsia. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Clinical features - history",
+      points: [
+        "Ask the **volume and timing**: number of voids, amount each time, nocturia, how much is drunk, and whether the patient wakes to drink - nocturnal thirst suggests a true deficit rather than habit. [Harrison 22e]",
+        "**Abrupt onset** to a precise day suggests **AVP-D** (head injury, surgery); **gradual onset** suggests diabetes, lithium or hypercalcaemia; fluctuating intake with **preference for ice-cold water** is typical of DI, whereas PP patients drink any fluid. [Williams Endocrinology 15e]",
+        "**Diabetes clues**: weight loss despite appetite, blurred vision, **recurrent boils, balanoposthitis or vulvovaginal candidiasis**, slow-healing wounds and family history. [ADA 2026]",
+        "**Hypercalcaemia clues**: 'bones, stones, groans, thrones and psychic moans' - bone pain, renal colic, constipation, abdominal pain, polyuria, fatigue, low mood and confusion. [Harrison 22e]",
+        "**Drug history**: lithium (duration and levels), diuretics, SGLT2 inhibitors, vitamin D injections and calcium supplements, demeclocycline, amphotericin and antipsychotics or anticholinergics causing dry mouth. [BNF 2025]",
+        "**Neurological and pituitary clues**: headache, visual field loss, galactorrhoea or amenorrhoea, previous TB meningitis, head injury, neurosurgery, and in children **growth failure or delayed puberty**. [Williams Endocrinology 15e]",
+        "In children, **new-onset bedwetting** in a previously dry child, weight loss and polydipsia point to **type 1 diabetes** - check capillary glucose the same day. [ISPAD 2022]",
+        "Ask about **psychiatric illness**, behaviour with water, and whether fluid was advised for stones or 'kidney cleansing'. [Kaplan and Sadock 12e]",
+      ],
+    },
+    {
+      heading: "Examination findings",
+      points: [
+        "Assess **hydration**: postural BP and pulse, mucosa, skin turgor and weight; **dehydration with dilute urine** is the hallmark of DI when access to water is lost. [Harrison 22e]",
+        "**Kussmaul breathing and ketotic breath** indicate DKA; **altered sensorium with severe dehydration** in an older diabetic suggests HHS. [ADA 2026]",
+        "**Visual fields** by confrontation: **bitemporal hemianopia** suggests a suprasellar mass such as craniopharyngioma or pituitary tumour; check fundi for papilloedema or optic atrophy (Wolfram syndrome). [Williams Endocrinology 15e]",
+        "Look for systemic disease causing AVP-D: **seborrhoeic-like rash, otitis and lytic skull lesions** (LCH), lymph nodes, erythema nodosum and uveitis (sarcoidosis), and signs of TB. [Harrison 22e]",
+        "Hypercalcaemia may show **band keratopathy**, a neck mass (rarely palpable parathyroid), breast or lung mass, lymphadenopathy or bone tenderness. [Harrison 22e]",
+        "Palpate for a **distended bladder** and examine the prostate - chronic retention with overflow and **post-obstructive diuresis** cause high urine output. [Bailey and Love 28e]",
+        "Diabetes signs: **acanthosis nigricans**, central obesity, candidiasis, foot ulcers and reduced vibration sense. [ADA 2026]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Uncontrolled diabetes mellitus**: high glucose, glycosuria, urine osmolality over 300 - the first diagnosis to exclude with a single capillary glucose. [ADA 2026]",
+        "**AVP deficiency**: abrupt onset, nocturia, plasma sodium high-normal, urine osmolality under 300 that **rises over 50% after desmopressin**. [Williams Endocrinology 15e]",
+        "**AVP resistance**: lithium, hypercalcaemia, hypokalaemia or CKD; urine stays dilute after desmopressin and **baseline copeptin is high (21.4 pmol/L or more)**. [Fenske, NEJM 2018]",
+        "**Primary polydipsia**: psychiatric history, low-normal sodium, episodic intake, **concentrates urine above 600-800 mOsm/kg** with dehydration and low stimulated copeptin. [Williams Endocrinology 15e]",
+        "**CKD**: isosthenuria (urine fixed near 300 mOsm/kg), nocturia and raised creatinine; polyuria rarely exceeds 3-4 L. [KDIGO 2024]",
+        "**Frequency without polyuria**: UTI, overactive bladder, BPH, interstitial cystitis, anxiety - normal 24-hour volume. [EAU 2025]",
+      ],
+    },
+    {
+      heading: "Investigations - first line, then specialised",
+      points: [
+        "First line at any district hospital: **capillary and venous glucose, HbA1c, serum sodium, potassium, calcium (with albumin), creatinine, urine routine (glucose, ketones, specific gravity)** and a 24-hour urine volume. [Harrison 22e]",
+        "**Urine specific gravity under 1.005** (osmolality under about 200 mOsm/kg) on a random sample suggests a water diuresis; specific gravity is unreliable with glycosuria or contrast. [Harrison 22e]",
+        "Paired **plasma and urine osmolality**: plasma osmolality over 295 with urine osmolality under 300 is diagnostic of DI without further testing. [Williams Endocrinology 15e]",
+        "**Diabetes diagnosis**: fasting glucose **126 mg/dL or more**, 2-hour OGTT **200 mg/dL or more**, **HbA1c 6.5% or more**, or random glucose **200 mg/dL or more with classic symptoms**. [ADA 2026]",
+        "**Hypercalcaemia work-up**: corrected calcium over 10.5 mg/dL, then **PTH** - raised or inappropriately normal means primary hyperparathyroidism; suppressed PTH means look for **malignancy (PTHrP), vitamin D toxicity (25-OH D often over 150 ng/mL) or granulomatous disease (raised 1,25-OH2 D)**. [Endocrine Society 2023]",
+        "**Water deprivation test** (supervised, morning start): weigh hourly and measure urine volume and osmolality and plasma sodium; **stop when weight falls 3%, plasma sodium exceeds 145-150 mmol/L or urine osmolality plateaus**, then give **desmopressin 2 micrograms SC or IM** and measure urine osmolality over the next 2 hours. [Williams Endocrinology 15e]",
+        "**Hypertonic saline-stimulated copeptin** (target sodium 150 mmol/L or more): copeptin **over 4.9 pmol/L** indicates primary polydipsia, with about **97% accuracy versus 77% for the water deprivation test**. [Fenske, NEJM 2018]",
+        "**Arginine-stimulated copeptin** (safer, no hypernatraemia): copeptin **over 3.8 pmol/L at 60 minutes** favours primary polydipsia (about 93% accuracy); **baseline copeptin 21.4 pmol/L or more** without prior thirsting diagnoses AVP-R. [Winzeler, Lancet 2019]",
+        "**MRI pituitary with contrast** in confirmed AVP-D: loss of the **posterior pituitary bright spot** on T1 and **stalk thickening over 3 mm** (germinoma, LCH, hypophysitis, sarcoid, TB); repeat MRI if initially normal in children. [Williams Endocrinology 15e]",
+      ],
+    },
+    {
+      heading: "Management in OPD / primary care",
+      points: [
+        "**Treat the cause**: control diabetes (see the Type 2 diabetes topics), correct potassium, treat hypercalcaemia, relieve obstruction and review lithium with the psychiatrist. [Harrison 22e]",
+        "**AVP-D**: **desmopressin** (V2-selective analogue) - oral **100-200 micrograms 2-3 times daily** (range 100-1200 micrograms/day), sublingual melt 60-120 micrograms 2-3 times daily, or **intranasal 10-20 micrograms once or twice daily**; start with a **bedtime dose** to stop nocturia. [Williams Endocrinology 15e]",
+        "Teach patients on desmopressin to **drink only to thirst** and to allow a short **'breakthrough' polyuria** (delay a dose) about once a week to prevent water intoxication; check **sodium at 1 week**, then every few months. [Williams Endocrinology 15e]",
+        "**AVP-R (nephrogenic)**: low-sodium (under 2 g sodium/day) and moderate-protein diet to cut solute load, plus **hydrochlorothiazide 25 mg once or twice daily**; add **amiloride 5-10 mg daily** for lithium-induced NDI, or **indomethacin 25-50 mg two to three times daily** short-term in refractory cases. [Harrison 22e]",
+        "**Lithium-induced NDI**: if lithium can be stopped or switched safely, the defect may partly recover over months, but after long exposure it is often **irreversible**; never stop lithium without psychiatric input. [NICE CG185 2023]",
+        "**Primary polydipsia**: **gradual fluid restriction** (e.g. to 1.5-2 L/day), behavioural therapy, treating the psychosis (clozapine may reduce compulsive drinking) and avoiding anticholinergic drugs; **desmopressin is contraindicated** because it causes severe hyponatraemia. [Williams Endocrinology 15e]",
+        "**Mild PTH-dependent hypercalcaemia** (under 12 mg/dL): oral fluids 2-3 L/day, stop thiazides, calcium and vitamin D supplements, and refer to endocrinology or surgery for parathyroidectomy assessment. [Fifth International Workshop on PHPT 2022]",
+      ],
+    },
+    {
+      heading: "Management in IPD / emergency",
+      points: [
+        "Admit: **DKA or HHS, plasma sodium over 150 or under 125 mmol/L, calcium over 14 mg/dL or symptomatic hypercalcaemia**, altered sensorium, AVP-D with impaired thirst (adipsic DI), post-pituitary surgery and any infant with polyuria and dehydration. [Harrison 22e]",
+        "**DKA (2024 consensus)**: glucose **200 mg/dL or more** (or known diabetes), **ketones 3.0 mmol/L or more**, pH under 7.3 or bicarbonate under 18 mmol/L - IV 0.9% saline 1-1.5 L in the first hour, **fixed-rate insulin 0.1 unit/kg/h** once potassium is 3.5 mmol/L or more, and potassium replacement. [ADA/EASD/JBDS 2024]",
+        "**HHS**: glucose **600 mg/dL or more**, effective osmolality **over 300 mOsm/kg**, minimal ketosis - slower rehydration and sodium correction (fall under 10 mmol/L in 24 hours) and lower insulin doses. [ADA/EASD/JBDS 2024]",
+        "**Hypernatraemia in DI**: replace the free-water deficit (0.6 x weight x [Na/140 - 1] in men) with oral water or **5% dextrose**, lowering sodium by **no more than 10-12 mmol/L per 24 hours** in chronic cases; give **desmopressin 1-2 micrograms SC/IV** in AVP-D. [Harrison 22e]",
+        "**Severe hypercalcaemia (over 14 mg/dL)**: **IV 0.9% saline 200-300 mL/h** targeting urine output 100-150 mL/h, then **zoledronic acid 4 mg IV over 15 minutes** or denosumab 120 mg SC (renal failure), plus **calcitonin 4 IU/kg SC or IM 12-hourly** for 48 hours for rapid effect; **prednisolone 40-60 mg/day** for vitamin D toxicity, granulomas or lymphoma. [Endocrine Society 2023]",
+        "**After pituitary surgery**: hourly urine output, daily or twice-daily sodium and paired osmolalities; give desmopressin only when polyuria is confirmed with rising sodium, and **watch for the SIADH phase** around days 6-11. [Williams Endocrinology 15e]",
+        "Monitor **input-output charts, daily weight and sodium 6-12 hourly** during any active correction. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Pregnancy**: gestational DI responds to **desmopressin** (resistant to placental vasopressinase) and resolves within weeks of delivery; test for pre-eclampsia, HELLP and acute fatty liver. [Williams Endocrinology 15e]",
+        "**Children**: type 1 diabetes and DKA are the commonest causes of new polyuria - **ISPAD 2022** defines DKA as glucose over 200 mg/dL, pH under 7.3 or bicarbonate under 18 mmol/L, and ketones 3 mmol/L or more; infants with congenital NDI need high-water, low-solute feeds and thiazide. [ISPAD 2022]",
+        "**Elderly**: impaired thirst makes even partial DI or hyperglycaemia dangerous; consider **diuretics, hypercalcaemia (myeloma, malignancy), heart failure and nocturnal polyuria**. [Harrison 22e]",
+        "**CKD**: desmopressin is less effective, thiazides lose effect below eGFR 30, and hyponatraemia risk rises; adjust doses with nephrology input. [KDIGO 2024]",
+        "**Psychiatric patients**: on lithium, check **sodium, calcium, TSH and creatinine every 6 months** and ask about polyuria; psychogenic polydipsia can cause **water intoxication with seizures**. [NICE CG185 2023]",
+        "**Resource-limited setting**: if osmometry is unavailable, a **supervised overnight fluid restriction with morning urine specific gravity** (over 1.020 excludes significant DI) and serum sodium can triage, with referral for formal testing. [API Textbook of Medicine 12e]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "Untreated DI with restricted water access (unconscious, elderly, infants) causes **hypernatraemic dehydration**, seizures and death; adipsic DI is especially dangerous. [Harrison 22e]",
+        "Over-treatment with desmopressin or desmopressin given in primary polydipsia causes **hyponatraemia**, headache, vomiting and seizures. [Williams Endocrinology 15e]",
+        "Long-standing high-volume polyuria may cause **hydronephrosis, megacystis and bladder dysfunction**, particularly in congenital NDI. [Nelson 22e]",
+        "Hypercalcaemia causes **nephrocalcinosis, stones, CKD, pancreatitis and arrhythmias**; diabetes causes DKA, HHS and long-term micro- and macrovascular disease. [Harrison 22e]",
+        "Prognosis of AVP-D depends on the cause: idiopathic AVP-D has a normal life expectancy on desmopressin, but **adrenal insufficiency coexisting with AVP-D** (pituitary disease) raises mortality unless steroids are given - and steroids can unmask DI. [Williams Endocrinology 15e]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and monitoring",
+      points: [
+        "Refer to **endocrinology** when diabetes, hypokalaemia and hypercalcaemia are excluded but polyuria with dilute urine persists, for water deprivation or copeptin testing and MRI. [Williams Endocrinology 15e]",
+        "Refer urgently with **visual field loss, headache with polyuria, a child with suspected DI** (exclude germinoma or LCH) or post-traumatic polyuria. [Williams Endocrinology 15e]",
+        "On desmopressin: **sodium at 1 week, then every 3-6 months**, plus weight and symptoms; in AVP-D also assess **anterior pituitary function** (cortisol, TSH, free T4, gonadotrophins, IGF-1). [Williams Endocrinology 15e]",
+        "On lithium: **lithium level, renal function, calcium and TSH every 6 months**, more often in the elderly or with CKD. [NICE CG185 2023]",
+        "Diabetes: HbA1c every 3 months until controlled, then 6-monthly, under **NP-NCD** follow-up at Ayushman Arogya Mandir. [ADA 2026]",
+        "Give AVP-D patients a **medical alert card** stating desmopressin use and the risk of dehydration if unable to drink. [Williams Endocrinology 15e]",
+      ],
+    },
+    {
+      heading: "Prevention, counselling and national programme link",
+      points: [
+        "**NP-NCD** screens all adults **30 years and over** for diabetes with capillary blood glucose at Ayushman Arogya Mandirs - polyuria in any adult should prompt same-visit glucose testing. [NP-NCD Operational Guidelines 2023]",
+        "Counsel against **indiscriminate vitamin D injections** and unsupervised high-dose supplements, a preventable cause of hypercalcaemic polyuria in India. [API Textbook of Medicine 12e]",
+        "Advise against forced excessive water intake ('drink 5-6 litres to flush the kidneys') unless medically indicated, as in stone formers. [Harrison 22e]",
+        "Patients on SGLT2 inhibitors: explain the expected mild increase in urine volume, genital hygiene and **sick-day rules** (stop during acute illness to avoid euglycaemic DKA). [ADA 2026]",
+        "Free **desmopressin and antidiabetic drugs** are available through state free-drug schemes and **Jan Aushadhi** outlets; metformin, insulin and glimepiride are on the NLEM. [NLEM 2022]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates (2022-2026)",
+      points: [
+        "**Nomenclature (2022)**: central DI is now **arginine vasopressin deficiency (AVP-D)** and nephrogenic DI is **arginine vasopressin resistance (AVP-R)**, endorsed by major endocrine societies. [Endocrine societies joint statement 2022]",
+        "**Copeptin-based testing** (hypertonic saline or arginine stimulation) is now preferred over the classic water deprivation test where available, because of higher diagnostic accuracy. [Williams Endocrinology 15e]",
+        "**Hyperglycaemic crises consensus (2024)**: DKA glucose threshold lowered to **200 mg/dL**, bicarbonate cut-off **18 mmol/L**, ketones 3.0 mmol/L or more; HHS osmolality over 300 mOsm/kg. [ADA/EASD/JBDS 2024]",
+        "**Endocrine Society hypercalcaemia of malignancy guideline (2023)** suggests **denosumab** (or IV bisphosphonate) and calcitonin for severe cases, and glucocorticoids for calcitriol-mediated causes. [Endocrine Society 2023]",
+        "**Fifth International Workshop on primary hyperparathyroidism (2022)**: surgery if calcium over 1 mg/dL above upper limit, eGFR under 60, stones or nephrocalcinosis, hypercalciuria (over 250 mg/day women, over 300 mg/day men), osteoporosis or vertebral fracture, or age under 50. [Fifth International Workshop on PHPT 2022]",
+        "**ADA Standards of Care 2026** keep the glucose and HbA1c diagnostic thresholds unchanged and emphasise screening adults 35 and over (earlier with risk factors). [ADA 2026]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Classic question: 'Approach to a patient with polyuria' - define, separate from frequency, solute vs water diuresis, causes, water deprivation test interpretation, treatment. [Harrison 22e]",
+        "Know the **water deprivation test table**: urine osmolality over 800 after deprivation is normal or primary polydipsia; under 300 rising over 50% with desmopressin is AVP-D; under 300 with little rise is AVP-R. [Williams Endocrinology 15e]",
+        "Viva: why do thiazides help nephrogenic DI? Answer - **volume contraction increases proximal reabsorption**, so less water reaches the collecting duct. [Harrison 22e]",
+        "Viva: why amiloride in lithium NDI? Answer - it **blocks ENaC**, the entry route of lithium into principal cells. [Harrison 22e]",
+        "Common mistake: giving desmopressin to a patient with **low serum sodium** - that is primary polydipsia until proved otherwise. [Williams Endocrinology 15e]",
+        "Common mistake: forgetting that **glucocorticoid replacement can unmask** AVP-D in hypopituitarism, because cortisol is needed for free water excretion. [Williams Endocrinology 15e]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Drugs used in polyuric states",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Desmopressin (AVP-D)", "Oral 100-200 micrograms 2-3 times daily; intranasal 10-20 micrograms 1-2 times daily; SC/IV 1-2 micrograms", "Lifelong; start at bedtime, titrate to nocturia and sodium", "Hyponatraemia, headache; contraindicated in primary polydipsia, SIADH; caution in heart failure and elderly"],
+        ["Hydrochlorothiazide (AVP-R)", "25 mg orally once or twice daily", "Long-term with low-sodium diet", "Hypokalaemia, hyponatraemia, hyperuricaemia, hypercalcaemia; less effective below eGFR 30"],
+        ["Amiloride (lithium NDI)", "5-10 mg orally once daily", "Long-term, often with thiazide", "Hyperkalaemia, especially in CKD or with ACE inhibitors"],
+        ["Indomethacin (refractory NDI)", "25-50 mg orally 2-3 times daily", "Short-term, specialist", "GI bleeding, AKI, raised lithium levels"],
+        ["0.9% saline (hypercalcaemia, DKA)", "IV 200-300 mL/h in hypercalcaemia; 1-1.5 L in first hour in DKA", "Guided by output, sodium and cardiac status", "Fluid overload, hyperchloraemic acidosis"],
+        ["Zoledronic acid (hypercalcaemia)", "4 mg IV over at least 15 minutes", "Single dose, repeat after 7 days if needed", "Acute phase reaction, hypocalcaemia, renal toxicity, osteonecrosis of jaw"],
+        ["Calcitonin (severe hypercalcaemia)", "4 IU/kg SC or IM every 12 hours", "48 hours only (tachyphylaxis)", "Nausea, flushing"],
+        ["Regular insulin infusion (DKA)", "0.1 unit/kg/h IV fixed rate", "Until ketones under 0.6 mmol/L and pH over 7.3", "Hypoglycaemia, hypokalaemia - start only when potassium 3.5 mmol/L or more"],
+      ],
+    },
+    {
+      heading: "Classification of polyuria",
+      columns: ["Type", "Urine osmolality", "Main causes", "Key test"],
+      rows: [
+        ["Solute (osmotic) diuresis", "Over 300 mOsm/kg; solute over about 1000 mOsm/day", "Hyperglycaemia, SGLT2 inhibitors, mannitol, urea, saline, post-obstructive", "Glucose, urine glucose and sodium"],
+        ["Water diuresis: AVP-D (central DI)", "Under 300, often under 150", "Idiopathic, surgery, trauma, tumour, LCH, sarcoid, TB", "Rise over 50% after desmopressin; low copeptin; MRI"],
+        ["Water diuresis: AVP-R (nephrogenic DI)", "Under 300", "Lithium, hypercalcaemia, hypokalaemia, CKD, congenital AVPR2", "No rise after desmopressin; baseline copeptin 21.4 pmol/L or more"],
+        ["Water diuresis: primary polydipsia", "Under 300 at baseline, concentrates with dehydration", "Psychogenic, dipsogenic, habitual", "Low-normal sodium; stimulated copeptin high"],
+      ],
+    },
+    {
+      heading: "Interpretation of the water deprivation test",
+      columns: ["Diagnosis", "Urine osmolality after deprivation", "Urine osmolality after desmopressin", "Plasma osmolality / sodium"],
+      rows: [
+        ["Normal", "Over 800 mOsm/kg", "Little further rise (under 10%)", "Normal"],
+        ["Primary polydipsia", "Usually over 600-800 (may be lower from washout)", "Little further rise", "Low-normal"],
+        ["Complete AVP-D", "Under 300", "Rises over 50%", "High (over 295 / sodium over 145)"],
+        ["Partial AVP-D", "300-800", "Rises 10-50%", "High-normal"],
+        ["AVP-R (nephrogenic)", "Under 300", "Rises under 10-50%", "High"],
+      ],
+    },
+    {
+      heading: "Differential diagnosis at the bedside",
+      columns: ["Condition", "Clinical clue", "First test"],
+      rows: [
+        ["Diabetes mellitus", "Weight loss, boils, candidiasis, family history", "Capillary glucose, HbA1c"],
+        ["Hypercalcaemia", "Constipation, stones, bone pain, vitamin D injections", "Corrected calcium, PTH"],
+        ["Hypokalaemia", "Weakness, diuretics, diarrhoea", "Serum potassium"],
+        ["Lithium NDI", "Bipolar disorder on lithium", "Lithium level, sodium, urine osmolality"],
+        ["AVP-D", "Abrupt onset, head injury or surgery, craves cold water", "Paired osmolalities, copeptin, MRI"],
+        ["Primary polydipsia", "Psychiatric illness, low sodium", "Sodium, supervised testing"],
+        ["CKD", "Nocturia, raised creatinine, anaemia", "Creatinine, eGFR"],
+      ],
+    },
+    {
+      heading: "Diagnostic cut-offs",
+      columns: ["Parameter", "Cut-off", "Meaning"],
+      rows: [
+        ["24-hour urine volume", "Over 3 L (adult); over 2 L/m2 (child)", "Polyuria"],
+        ["Urine osmolality", "Under 300 vs over 300 mOsm/kg", "Water vs solute diuresis"],
+        ["Fasting glucose / HbA1c", "126 mg/dL or more / 6.5% or more", "Diabetes"],
+        ["Corrected calcium", "Over 10.5 mg/dL; over 14 severe", "Hypercalcaemia"],
+        ["Hypertonic saline copeptin", "Over 4.9 pmol/L", "Primary polydipsia (vs AVP-D)"],
+        ["Arginine-stimulated copeptin at 60 min", "Over 3.8 pmol/L", "Primary polydipsia (vs AVP-D)"],
+        ["Baseline copeptin", "21.4 pmol/L or more", "AVP resistance"],
+      ],
+    },
+  ],
+  redFlags: [
+    "**Kussmaul breathing, vomiting or drowsiness** in a patient with polyuria (DKA)",
+    "Plasma sodium **over 150 or under 125 mmol/L**",
+    "Corrected calcium **over 14 mg/dL** or confusion with hypercalcaemia",
+    "Polyuria with **headache and visual field loss** (suprasellar tumour)",
+    "**Infant or elderly** patient with polyuria and dehydration or impaired thirst",
+    "Polyuria after **head injury or pituitary surgery**",
+    "Patient on **lithium** with confusion, tremor or vomiting (toxicity)",
+  ],
+  pearls: [
+    "**Check the glucose first** - diabetes is the commonest cause by far.",
+    "Urine osmolality **under 300 = water diuresis**, over 300 = solute diuresis.",
+    "**High-normal sodium suggests DI; low-normal sodium suggests primary polydipsia.**",
+    "Never give **desmopressin to a hyponatraemic polyuric patient**.",
+    "**Thiazide for nephrogenic DI** - a paradox examiners love.",
+    "**Amiloride** blocks ENaC, lithium's door into the principal cell.",
+    "Copeptin **over 4.9 pmol/L** after hypertonic saline means primary polydipsia.",
+    "**Steroids unmask DI** in hypopituitarism.",
+  ],
+  mcqs: [
+    {
+      id: "symptom-approach-polyuria-polydipsia-q1",
+      stem: "A 30-year-old woman passes 6 L of urine a day. Plasma sodium is 134 mmol/L, glucose is normal and urine osmolality is 110 mOsm/kg. After 7 hours of fluid deprivation, urine osmolality rises to 720 mOsm/kg with no further rise after desmopressin. What is the most likely diagnosis?",
+      options: [
+        "Primary polydipsia",
+        "Complete arginine vasopressin deficiency",
+        "Nephrogenic diabetes insipidus",
+        "Osmotic diuresis from glycosuria",
+      ],
+      answer: 0,
+      explanation:
+        "Low-normal sodium and concentration of urine to 720 mOsm/kg on deprivation, without response to desmopressin, fit primary polydipsia; washout of the medullary gradient explains why it does not reach 800. Complete AVP deficiency keeps urine under 300 and rises over 50% with desmopressin, nephrogenic DI keeps urine dilute throughout, and glycosuria gives urine osmolality above 300.",
+      difficulty: "moderate",
+    },
+    {
+      id: "symptom-approach-polyuria-polydipsia-q2",
+      stem: "A man on lithium for 12 years develops polyuria from nephrogenic diabetes insipidus. Lithium must be continued. Which drug specifically reduces lithium entry into collecting duct cells?",
+      options: [
+        "Desmopressin",
+        "Furosemide",
+        "Amiloride",
+        "Spironolactone",
+      ],
+      answer: 2,
+      explanation:
+        "Lithium enters principal cells through the epithelial sodium channel (ENaC), and amiloride blocks ENaC, reducing intracellular lithium and improving aquaporin-2 expression. Desmopressin does not help because the defect is resistance to vasopressin, furosemide worsens concentrating ability, and spironolactone acts on the mineralocorticoid receptor rather than ENaC directly.",
+      difficulty: "moderate",
+    },
+    {
+      id: "symptom-approach-polyuria-polydipsia-q3",
+      stem: "Which test is now preferred over the classic water deprivation test to distinguish arginine vasopressin deficiency from primary polydipsia, because of higher diagnostic accuracy?",
+      options: [
+        "Random urine specific gravity",
+        "Serum vasopressin measured by radioimmunoassay",
+        "24-hour urinary sodium",
+        "Hypertonic saline-stimulated copeptin",
+      ],
+      answer: 3,
+      explanation:
+        "Copeptin, the stable C-terminal fragment of the vasopressin precursor, measured after hypertonic saline infusion (cut-off 4.9 pmol/L) separated AVP deficiency from primary polydipsia with about 97% accuracy versus 77% for water deprivation. Direct vasopressin assays are unstable and unreliable, and specific gravity and urinary sodium do not discriminate these conditions.",
+      difficulty: "hard",
+    },
+    {
+      id: "symptom-approach-polyuria-polydipsia-q4",
+      stem: "A 55-year-old man has polyuria, constipation and corrected calcium of 13.8 mg/dL with suppressed PTH. He received six injections of cholecalciferol 6 lakh IU over 4 months. Besides IV saline, which drug addresses the mechanism of his hypercalcaemia most specifically?",
+      options: [
+        "Furosemide 40 mg IV",
+        "Prednisolone 40 mg daily",
+        "Cinacalcet 30 mg twice daily",
+        "Hydrochlorothiazide 25 mg daily",
+      ],
+      answer: 1,
+      explanation:
+        "Vitamin D toxicity raises calcium by increased gut absorption and bone resorption driven by vitamin D metabolites; glucocorticoids such as prednisolone reduce calcitriol activity and intestinal calcium absorption, along with saline and a bisphosphonate. Cinacalcet treats PTH-driven disease, routine furosemide is no longer advised before rehydration, and thiazides raise serum calcium.",
+      difficulty: "hard",
+    },
+    {
+      id: "symptom-approach-polyuria-polydipsia-q5",
+      stem: "What is the definition of polyuria in an adult?",
+      options: [
+        "Passing urine more than 8 times a day",
+        "Nocturia of 2 or more episodes per night",
+        "Urine volume more than 3 L in 24 hours",
+        "Urine osmolality less than 300 mOsm/kg",
+      ],
+      answer: 2,
+      explanation:
+        "Polyuria is defined by volume: more than 3 L of urine in 24 hours in adults (over 2 L/m2/day in children). Voiding more than 8 times a day is frequency, which may occur with normal volume in UTI or overactive bladder, nocturia is a separate symptom, and a urine osmolality below 300 classifies the type of polyuria rather than defining it.",
+      difficulty: "easy",
+    },
+  ],
+  theory: [
+    {
+      id: "symptom-approach-polyuria-polydipsia-t1",
+      paper: "IV",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "common",
+      question:
+        "Discuss the approach to a patient presenting with polyuria and polydipsia. Describe the water deprivation test and its interpretation.",
+      openingLines: [
+        "Polyuria is a urine output of more than 3 L/day in adults (over 2 L/m2/day in children) and must be distinguished from urinary frequency.",
+        "It results either from a solute diuresis, most often uncontrolled diabetes mellitus, or a water diuresis due to vasopressin deficiency, vasopressin resistance or primary polydipsia.",
+      ],
+      answer: [
+        {
+          heading: "Physiology",
+          points: [
+            "Osmoreceptors, AVP release, V2 receptor, aquaporin-2; plasma osmolality 275-295 mOsm/kg.",
+          ],
+        },
+        {
+          heading: "Classification and causes",
+          points: [
+            "Solute: hyperglycaemia, SGLT2i, mannitol, urea, post-obstructive.",
+            "Water: AVP-D (idiopathic, surgery, trauma, tumour, LCH, TB), AVP-R (lithium, hypercalcaemia, hypokalaemia, CKD), primary polydipsia.",
+          ],
+        },
+        {
+          heading: "History and examination",
+          points: [
+            "Volume vs frequency, onset, nocturia, drugs (lithium, vitamin D), psychiatric history, head injury.",
+            "Hydration, Kussmaul breathing, visual fields, signs of LCH, sarcoid, TB, bladder.",
+          ],
+        },
+        {
+          heading: "Investigations",
+          points: [
+            "Glucose, HbA1c, sodium, potassium, calcium, creatinine, urine routine, 24-hour volume.",
+            "Paired plasma and urine osmolality; water deprivation or copeptin test; MRI pituitary.",
+          ],
+        },
+        {
+          heading: "Water deprivation test",
+          points: [
+            "Supervised; weigh hourly; stop at 3% weight loss, sodium over 145-150 or plateau.",
+            "Desmopressin 2 micrograms SC/IM; interpret urine osmolality (over 800 normal or PP; under 300 with over 50% rise AVP-D; no rise AVP-R).",
+          ],
+        },
+        {
+          heading: "Management",
+          points: [
+            "Diabetes control; desmopressin for AVP-D; thiazide, low-salt diet, amiloride for AVP-R; fluid restriction for PP.",
+            "Hypercalcaemia: saline, zoledronic acid, calcitonin, steroids for vitamin D toxicity.",
+          ],
+        },
+      ],
+      mustDraw: ["Flow chart: polyuria to urine osmolality to solute vs water diuresis branches", "Table: water deprivation test interpretation"],
+      markSplit: [
+        { part: "Definition and physiology", marks: 1 },
+        { part: "Causes and classification", marks: 2 },
+        { part: "Clinical evaluation and investigations", marks: 2 },
+        { part: "Water deprivation test and interpretation", marks: 3 },
+        { part: "Management", marks: 2 },
+      ],
+      keywords: ["polyuria", "AVP deficiency", "AVP resistance", "primary polydipsia", "water deprivation test", "copeptin", "desmopressin"],
+    },
+    {
+      id: "symptom-approach-polyuria-polydipsia-t2",
+      paper: "IV",
+      kind: "differentiate",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Differentiate central diabetes insipidus, nephrogenic diabetes insipidus and primary polydipsia.",
+      openingLines: [
+        "All three cause a water diuresis with dilute urine (osmolality under 300 mOsm/kg).",
+        "They differ in vasopressin secretion, renal response to vasopressin and plasma sodium, and are now named AVP deficiency, AVP resistance and primary polydipsia.",
+      ],
+      answer: [
+        {
+          heading: "AVP deficiency (central DI)",
+          points: ["Low AVP and copeptin; sodium high-normal; urine osmolality rises over 50% with desmopressin; treat with desmopressin."],
+        },
+        {
+          heading: "AVP resistance (nephrogenic DI)",
+          points: ["High AVP and copeptin (baseline 21.4 pmol/L or more); no response to desmopressin; lithium, hypercalcaemia; thiazide and amiloride."],
+        },
+        {
+          heading: "Primary polydipsia",
+          points: ["AVP suppressed by water excess; sodium low-normal; concentrates urine with dehydration; fluid restriction; desmopressin contraindicated."],
+        },
+      ],
+      mustDraw: ["Comparison table of the three conditions"],
+      markSplit: [
+        { part: "Definitions", marks: 1 },
+        { part: "Comparison table", marks: 3 },
+        { part: "Treatment", marks: 1 },
+      ],
+      keywords: ["central DI", "nephrogenic DI", "primary polydipsia", "copeptin", "desmopressin"],
+    },
+  ],
+  references: [
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+    "Williams Textbook of Endocrinology, 15th edition, 2024",
+    "Arima H, et al. Changing the name of diabetes insipidus: a position statement of the Working Group for Renaming Diabetes Insipidus, 2022",
+    "Fenske W, et al. A copeptin-based approach in the diagnosis of diabetes insipidus. N Engl J Med, 2018",
+    "American Diabetes Association. Standards of Care in Diabetes, 2026",
+    "Umpierrez GE, et al. Hyperglycemic crises in adults with diabetes: a consensus report (ADA/EASD/JBDS/AACE/DTS), 2024",
+    "Endocrine Society. Treatment of hypercalcemia of malignancy in adults, clinical practice guideline, 2023",
+    "Anjana RM, et al. ICMR-INDIAB national study of diabetes and metabolic NCDs in India. Lancet Diabetes Endocrinol, 2023",
+  ],
+});
+
 export default topics;

@@ -222,6 +222,218 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "eye-ent-ent-examination": {
+    checked: "2026-10",
+    updated: [
+      "WHO World Report on Hearing 2021: new hearing-loss grades (normal under 20 dB, complete 95 dB or more)",
+      "AAO-HNS Age-Related Hearing Loss guideline 2024: screen adults 50 and over",
+      "JCIH 2019: 1-3-6 newborn hearing timeline, 1-2-3 where achievable",
+      "AAO-HNS Sudden Hearing Loss 2019: tuning fork tests at first visit",
+      "Lancet Commission on Dementia 2024: hearing loss a leading modifiable risk",
+      "WHO Primary Ear and Hearing Care Training Manual 2023",
+    ],
+    master: {
+      heading: "Master revision table - ENT examination in primary care",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Systematic, well-lit examination of ear, hearing, balance, nose, oral cavity, pharynx, larynx and neck with **otoscope, 512 Hz fork, Thudichum speculum, mirrors**."],
+        ["Burden", "**1.5 billion** with hearing loss, 430 million disabling (WHO 2021); **60% of childhood loss preventable**; India high CSOM prevalence; NPPCD."],
+        ["Set-up", "Head mirror focal length **25 cm**; patient opposite at eye level; child on parent's lap; disposable specula."],
+        ["Otoscopy", "Pinna **up and back (adult), down and back (infant)**; pen grip, braced hand; canal then membrane: malleus, **cone of light anteroinferior**, pars tensa, **pars flaccida (attic)**; pneumatic otoscopy for mobility; fistula test."],
+        ["Perforation description", "Central (rim all round, safe), marginal (to annulus), **attic (unsafe, cholesteatoma)**; size, quadrant, discharge."],
+        ["Hearing - voice", "Whisper at **60 cm** with tragal masking; failing suggests loss of **30 dB or more** (sensitivity 90-100%)."],
+        ["Tuning forks", "**Rinne** negative = conductive (gap 30 dB at 512 Hz); **Weber** to bad ear (conductive) or good ear (SNHL); **ABC** reduced in SNHL; **false-negative Rinne** - mask with Barany box."],
+        ["Nose", "Vestibule by tip push; patency (Glatzel), **Cottle test**; anterior rhinoscopy head upright then extended; septum, Little's area, turbinates, polyps; **polyp vs turbinate** (decongestant, probe); posterior rhinoscopy/endoscopy for fossa of Rosenmuller."],
+        ["Throat and larynx", "Depress anterior 2/3 of tongue; **Brodsky grade 0-4**; uvula deviates to normal side in vagal palsy; indirect laryngoscopy, flexible scope if **hoarse over 4 weeks**."],
+        ["Neck and vestibular", "Nodes levels I-VI from behind; **adult neck mass 2 weeks or more** = cancer work-up; **Dix-Hallpike** for BPPV; **HINTS/INFARCT** for stroke."],
+        ["Office tests", "PTA (WHO 2021 grades), air-bone gap 10 dB or more = conductive; **Jerger tympanogram A, As, Ad, B, C**; OAE/AABR newborn; MRI IAM for asymmetric SNHL."],
+        ["Special groups", "Infants: pull down and back, **1-3-6** screening; elderly: hearing loss and dementia; diabetics: malignant otitis externa; epiglottitis - do not examine throat."],
+        ["Referral", "Same day: **sudden SNHL**, facial palsy, mastoiditis, septal haematoma, stridor. Urgent: attic perforation, **adult unilateral effusion**, unilateral nasal mass, neck mass."],
+        ["Latest updates", "WHO 2021 grades; AAO-HNS ARHL 2024 screen 50+; JCIH 2019; Lancet dementia 2024; WHO primary ear care manual 2023."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Bedside hearing assessment in five steps",
+        caption: "Otoscopy first: wax or a perforation changes the meaning of every fork test.",
+        steps: [
+          { label: "Otoscopy both ears", detail: "Wax, effusion, perforation, attic disease", tone: "neutral" },
+          { label: "Whispered voice at 60 cm, other ear masked", detail: "Fails half of words: loss of about 30 dB or more", tone: "decision" },
+          { label: "Rinne with 512 Hz fork", detail: "Negative: conductive (gap at least 30 dB) or false negative", tone: "decision" },
+          { label: "Weber on vertex or forehead", detail: "To bad ear = conductive; to good ear = sensorineural", tone: "decision" },
+          { label: "ABC and masking", detail: "ABC reduced = SNHL; Barany box unmasks false-negative Rinne" },
+          { label: "Sudden SNHL? refer same day", detail: "Otherwise audiometry and tympanometry", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Tuning fork tests: normal vs conductive vs sensorineural",
+        columns: ["Test", "Normal", "Conductive", "Sensorineural"],
+        rows: [
+          ["Rinne", "Positive", "Negative", "Positive (false negative if dead ear)"],
+          ["Weber", "Central", "To affected ear", "To better ear"],
+          ["ABC", "Normal", "Normal", "Reduced"],
+          ["Schwabach", "Normal", "Prolonged", "Shortened"],
+          ["Bing", "Positive", "Negative", "Positive"],
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Tympanogram types (Jerger)",
+        root: "Tympanogram after otoscopy",
+        arms: [
+          { label: "Type A", tone: "good", steps: ["Normal peak near 0 daPa", "Normal middle ear (SNHL if hearing poor)"] },
+          { label: "Type As / Ad", tone: "decision", steps: ["As shallow: otosclerosis", "Ad deep: ossicular discontinuity"] },
+          { label: "Type B", tone: "warn", steps: ["Normal volume: effusion", "Large volume: perforation or grommet", "Small volume: wax"] },
+          { label: "Type C", tone: "neutral", steps: ["Peak below -100 daPa", "Eustachian tube dysfunction"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "ENT examination checks **ear, hearing, nose, throat, larynx and neck** with good light.",
+            "About **1.5 billion** people have hearing loss; 430 million have disabling loss.",
+            "WHO says **60% of childhood hearing loss** is preventable.",
+            "Basic kit: **otoscope, 512 Hz fork**, Thudichum speculum, tongue depressor, mirrors.",
+            "Head mirror focal length is **25 cm**; sit the patient at arm's length.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Pull the pinna **up and back in adults**, down and back in infants.",
+            "Find the **cone of light** pointing anteroinferiorly and the malleus handle.",
+            "Always inspect the **pars flaccida** for attic disease.",
+            "**Pneumatic otoscopy**: reduced mobility is the best sign of middle ear fluid.",
+            "Nose: **Thudichum speculum** in left hand; head upright for floor, extended for middle turbinate.",
+            "Throat: depress the **front two-thirds** of the tongue; uvula deviates to the normal side in vagal palsy.",
+            "Examine neck nodes **from behind**, level I to VI.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Whispered voice** at 60 cm detects loss over 30 dB.",
+            "**Rinne negative** means conductive loss with a gap of at least 30 dB at 512 Hz.",
+            "**Weber** goes to the bad ear in conductive and the good ear in sensorineural loss.",
+            "**ABC reduced** means sensorineural loss.",
+            "**False-negative Rinne** occurs in a dead ear; mask with a Barany box.",
+            "Audiometry: **air-bone gap of 10 dB** or more means a conductive component.",
+            "Asymmetric sensorineural loss needs **MRI** of the internal acoustic meatus.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Perforations are **central, marginal or attic**; attic means unsafe ear.",
+            "**Jerger tympanogram**: A normal, As otosclerosis, Ad discontinuity, B fluid or hole, C tube dysfunction.",
+            "**Type B** with normal volume means effusion; large volume means perforation.",
+            "**WHO 2021 grades**: normal under 20 dB, mild 20-34, up to complete at 95 dB.",
+            "**Brodsky tonsil grades 3-4** support sleep apnoea in children.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Polyp**: pale, insensitive, does not bleed and does not shrink with decongestant.",
+            "**Turbinate**: pink, sensitive, bleeds and shrinks with xylometazoline.",
+            "**Dix-Hallpike**: delayed, fatiguing upbeat torsional nystagmus means posterior canal BPPV.",
+            "**INFARCT** on HINTS (impulse normal, alternating nystagmus, skew) means stroke.",
+            "A **red drum alone** in a crying child is not otitis media.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Sudden sensorineural loss**: Rinne positive, Weber to the good ear; refer same day.",
+            "**Septal haematoma** after trauma needs same-day drainage.",
+            "**Adult unilateral effusion** means examine the nasopharynx for cancer.",
+            "**Adult neck mass** for 2 weeks or more needs a cancer work-up.",
+            "**Hoarseness over 4 weeks** needs laryngoscopy.",
+            "Never examine the throat of a child with suspected **epiglottitis**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Infants: newborn hearing screen on the **1-3-6** timeline (JCIH 2019).",
+            "Elderly: hearing loss raises **dementia** risk; test opportunistically.",
+            "Diabetic elderly with severe otalgia: think **malignant otitis externa**.",
+            "Low-resource clinics: torch, fork and whisper test find most referable disease.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Same day: **sudden SNHL**, facial palsy, mastoiditis, septal haematoma, stridor.",
+            "Urgent: **attic perforation**, unilateral nasal mass, persistent neck mass.",
+            "Effusion in children: review every **3 months** with a hearing test.",
+            "Link to **NPPCD** and RBSK for screening, hearing aids and rehabilitation.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**WHO 2021**: normal hearing is under 20 dB; complete loss is 95 dB or more.",
+            "**AAO-HNS 2024**: screen adults aged 50 and over for hearing loss.",
+            "**Lancet 2024**: hearing loss is a leading modifiable dementia risk.",
+            "**WHO 2023** primary ear and hearing care manual sets core primary-level skills.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs used during ENT examination",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Xylometazoline 0.1%", "2 sprays or cotton pledget per nostril (decongestant test)", "Single use in clinic", "Rebound congestion with prolonged use; caution in hypertension"],
+            ["Lidocaine 4% topical", "Spray or pledget to nose or pharynx before endoscopy", "Single use; max 3 mg/kg", "Numb throat - nil by mouth for 1 hour; toxicity if overdosed"],
+            ["Olive oil ear drops", "2-3 drops in the ear twice daily", "3-5 days before examination", "Mild irritation; avoid with perforation"],
+            ["Sodium bicarbonate 5% ear drops", "2-3 drops three times daily", "3-5 days", "Dryness, irritation"],
+            ["Lidocaine 10% oropharyngeal spray", "1-2 sprays to pharynx for gag-free laryngoscopy", "Single use", "Aspiration risk; avoid eating for 1 hour"],
+          ],
+        },
+        {
+          heading: "Tympanic membrane findings",
+          columns: ["Finding", "Meaning", "Action"],
+          rows: [
+            ["Pearly grey, cone of light", "Normal", "None"],
+            ["Red, bulging, immobile", "Acute otitis media", "Treat per otitis topic"],
+            ["Dull, retracted, fluid level", "Effusion", "Wait 3 months, hearing test"],
+            ["Central perforation, mucoid pus", "Safe CSOM", "Aural toilet, drops"],
+            ["Attic perforation, keratin", "Unsafe CSOM", "Refer for surgery"],
+            ["White chalky plaques", "Tympanosclerosis", "Usually none"],
+          ],
+        },
+        {
+          heading: "WHO 2021 hearing loss grades",
+          columns: ["Grade", "Better ear threshold (dB)"],
+          rows: [
+            ["Normal", "Under 20"],
+            ["Mild", "20 to under 35"],
+            ["Moderate", "35 to under 50"],
+            ["Moderately severe", "50 to under 65"],
+            ["Severe", "65 to under 80"],
+            ["Profound", "80 to under 95"],
+            ["Complete", "95 or more"],
+          ],
+        },
+      ],
+      remember: [
+        "**Up and back for adults, down and back for babies.**",
+        "**Weber: bad ear conductive, good ear sensorineural.**",
+        "**512 Hz** fork: lower buzzes, higher fades.",
+        "**Look at the attic** every time.",
+        "**Polyp: pale, painless, probe-able, persists** after decongestant.",
+        "**Unilateral glue ear in an adult** means examine the nasopharynx.",
+        "**INFARCT** on HINTS means stroke until proved otherwise.",
+      ],
+    },
+  },
 };
 
 export default revision;

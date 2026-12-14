@@ -208,6 +208,410 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "neurology-neurological-examination": {
+    checked: "2026-10",
+    updated: [
+      "GBD 2021 (Lancet Neurology 2024): neurological conditions are the leading cause of ill-health worldwide, about 3.4 billion people.",
+      "IWGDF 2023: Ipswich touch test acceptable when a 10 g monofilament is unavailable.",
+      "ADA Standards of Care 2025: annual foot exam with monofilament plus one other modality.",
+      "NICE NG234 (2023): examination findings that trigger MRI within 24 hours for suspected cord compression.",
+      "GIRFT national suspected cauda equina pathway 2023: perianal sensation and bladder scan at first contact.",
+    ],
+    master: {
+      heading: "Master revision table - neurological examination in primary care",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Purpose", "**Where is the lesion** (anatomical) before **what is the lesion** (aetiological)"],
+        ["Burden", "**GBD 2021**: about **3.4 billion** (43%) live with a neurological condition; India: neuro DALY share **doubled 1990-2019**"],
+        ["Screening exam", "Mental status, cranial nerves with **fundi**, **pronator drift**, tone, MRC power, reflexes + **plantar**, pinprick and vibration, finger-nose, **gait and Romberg**"],
+        ["MRC power", "**0** nil, **1** flicker, **2** gravity eliminated, **3** against gravity, **4** some resistance, **5** normal"],
+        ["Reflex grades", "**0** absent, **1** reduced, **2** normal, **3** brisk, **4** clonus; clonus over **3 beats** abnormal"],
+        ["Reflex roots", "**Biceps C5-6, supinator C5-6, triceps C7, knee L3-4, ankle S1**"],
+        ["UMN", "Pyramidal weakness, **spasticity**, brisk reflexes, **Babinski**, no wasting; **acute = flaccid**"],
+        ["LMN", "**Wasting, fasciculations**, hypotonia, areflexia, flexor plantar"],
+        ["Levels", "Cortex (aphasia, neglect), brainstem (**crossed signs**), cord (**sensory level**, bladder), root, nerve, NMJ (fatigable), muscle (proximal, CK)"],
+        ["Key signs", "**Romberg** = proprioception; **DANISH** cerebellar; **Hoffmann** cervical cord; **Hoover** functional"],
+        ["GCS", "E4 V5 M6; report **components**; **8 or less** protect airway; **GCS-P** subtracts pupil score"],
+        ["Documentation", "System order, left/right, reflex stick figure, sensory chart, **localisation statement**"],
+        ["Red flags", "Papilloedema, sensory level, saddle anaesthesia, ascending areflexic weakness, fatigable bulbar weakness"],
+        ["Latest updates", "**GBD 2021 (2024)**, **IWGDF 2023** Ipswich touch test, **ADA 2025** foot exam, **NICE NG234 2023**"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Localising weakness at the bedside",
+        steps: [
+          { label: "Confirm true weakness", detail: "Exclude pain-limited, functional (Hoover), fatigue", tone: "neutral" },
+          { label: "UMN or LMN signs?", detail: "Tone, reflexes, plantar, wasting, fasciculations", tone: "decision" },
+          { label: "UMN: cortex, brainstem or cord?", detail: "Cortical signs, crossed signs, sensory level", tone: "decision" },
+          { label: "LMN: horn cell, root, plexus, nerve?", detail: "Dermatome, myotome, nerve territory", tone: "decision" },
+          { label: "No sensory loss, normal reflexes?", detail: "NMJ (fatigable) or muscle (proximal, CK)", tone: "neutral" },
+          { label: "Image or study the level", detail: "CT/MRI brain, MRI spine, NCS/EMG, CK, AChR antibodies", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Where is the lesion?",
+        root: "Weakness with localising signs",
+        arms: [
+          { label: "Brain", tone: "warn", steps: ["Face-arm-leg one side", "Aphasia, neglect, field defect", "Crossed signs = brainstem"] },
+          { label: "Spinal cord", tone: "warn", steps: ["Both legs or all four limbs", "Sensory level", "Bladder involved"] },
+          { label: "Root or nerve", tone: "neutral", steps: ["Dermatomal or nerve-territory loss", "Reflex lost", "Wasting"] },
+          { label: "NMJ or muscle", tone: "decision", steps: ["No sensory loss", "Fatigable or proximal", "AChR antibodies or CK"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "UMN versus LMN",
+        columns: ["Feature", "UMN", "LMN"],
+        rows: [
+          ["Tone", "Spastic", "Flaccid"],
+          ["Reflexes", "Brisk, clonus", "Reduced or absent"],
+          ["Plantar", "Extensor", "Flexor"],
+          ["Wasting", "Minimal", "Marked"],
+          ["Fasciculations", "Absent", "Present"],
+          ["Face", "Forehead spared", "Whole half face"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Examination answers **where** the lesion is; history suggests **what** it is.",
+            "**Screen** in 5-10 minutes; expand when the history points to a level.",
+            "Neurological conditions are the **leading cause of ill-health** worldwide (GBD 2021).",
+            "Compare **left with right** and **proximal with distal** at every step.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "**Mental status**: orientation, attention, speech, MoCA (normal 26 or more).",
+            "**Cranial nerves**: pupils, fundi, fields, eye movements, face, palate, tongue.",
+            "**Pronator drift**: most sensitive sign of a mild UMN lesion.",
+            "**Reflexes** with plantar; **sensation** with pinprick and 128 Hz fork.",
+            "**Gait, tandem and Romberg** finish every screen.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**MRC power** 0-5; grade 3 means movement against gravity only.",
+            "**Reflexes** 0-4; more than 3 beats of clonus is abnormal.",
+            "**GCS** 3-15 as E, V, M; 8 or less means protect the airway.",
+            "**Modified Ashworth** 0-4 grades spasticity.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**UMN**: corticospinal tract above the anterior horn; spasticity, brisk reflexes, Babinski.",
+            "**LMN**: anterior horn, root or nerve; wasting, fasciculations, areflexia.",
+            "**Acute UMN** lesions are flaccid in the shock phase.",
+            "**Upper face** has bilateral cortical supply, so UMN facial palsy spares the forehead.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Cortex**: aphasia, neglect, hemianopia with face-arm weakness.",
+            "**Brainstem**: crossed signs, diplopia, dysarthria, vertigo.",
+            "**Cord**: sensory level, bilateral signs, bladder; Brown-Sequard pattern.",
+            "**NMJ**: fatigable ptosis and bulbar weakness; **muscle**: proximal symmetrical weakness.",
+            "**Romberg positive**: proprioceptive loss, not cerebellar disease.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Foot drop**: peroneal palsy spares inversion; L5 root weakens inversion and hip abduction.",
+            "**Extensor plantar with absent ankle jerks**: B12 deficiency, MND, Friedreich, conus lesion.",
+            "**Hoover sign** supports functional weakness as a positive diagnosis.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Brain**: CT for acute bleed or stroke; MRI for posterior fossa and demyelination.",
+            "**Cord**: urgent MRI whole spine.",
+            "**Root or nerve**: NCS and EMG after 3 weeks.",
+            "**NMJ**: AChR antibodies; **muscle**: CK.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Papilloedema** or falling GCS: raised intracranial pressure.",
+            "**Sensory level** with weak legs: cord compression, MRI within 24 hours.",
+            "**Saddle anaesthesia**: cauda equina, emergency referral.",
+            "**Ascending areflexic weakness**: GBS, check vital capacity.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Document in **system order** with left and right columns.",
+            "End with a **localisation statement**, then the differential.",
+            "Repeat and compare **serial examinations** against the baseline.",
+            "Annual **monofilament** foot check for diabetics under NP-NCD.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs relevant to the neurological examination",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Tropicamide 1% eye drops", "1 drop each eye", "Once, before fundoscopy", "Angle-closure risk; record dilation before pupil checks"],
+            ["Ice pack (bedside test)", "Over closed eyelid", "2 minutes", "Ptosis improves in myasthenia"],
+            ["Edrophonium (historical)", "IV test dose", "Single test", "Bradycardia; largely replaced by antibodies"],
+          ],
+        },
+        {
+          heading: "Reflex root values",
+          columns: ["Reflex", "Root", "Lost in"],
+          rows: [
+            ["Biceps", "C5-6", "C5/C6 radiculopathy"],
+            ["Supinator", "C5-6", "C6 radiculopathy"],
+            ["Triceps", "C7", "C7 radiculopathy"],
+            ["Knee", "L3-4", "L4 root, femoral nerve"],
+            ["Ankle", "S1", "S1 root, polyneuropathy"],
+          ],
+        },
+        {
+          heading: "Localisation by level",
+          columns: ["Level", "Key sign", "Test"],
+          rows: [
+            ["Cortex", "Aphasia, neglect", "CT/MRI brain"],
+            ["Brainstem", "Crossed signs", "MRI brain"],
+            ["Cord", "Sensory level, bladder", "MRI spine"],
+            ["Root", "Dermatome, reflex loss", "MRI spine, EMG"],
+            ["Nerve", "Territory loss", "NCS"],
+            ["NMJ", "Fatigability", "AChR antibodies"],
+            ["Muscle", "Proximal weakness", "CK, EMG"],
+          ],
+        },
+      ],
+      remember: [
+        "**History says what; examination says where.**",
+        "Reflexes: **1-2 shoe (S1-2 ankle), 3-4 door (L3-4 knee), 5-6 sticks (C5-6 biceps), 7-8 straight (C7-8 triceps).**",
+        "Cerebellar signs: **DANISH**, ipsilateral.",
+        "**Crossed signs = brainstem; sensory level = cord.**",
+        "Romberg tests **proprioception**.",
+        "**Acute UMN = flaccid** at first.",
+        "Report GCS as **E, V, M**.",
+      ],
+    },
+  },
+  "neurology-headache-red-flags-imaging": {
+    checked: "2026-10",
+    updated: [
+      "AHA/ASA aneurysmal SAH guideline 2023: CT within 6 h; LP or CTA if later; nimodipine; no routine tranexamic acid.",
+      "AHA scientific statement on cerebral venous thrombosis 2024: MRI/MRV preferred; dabigatran reasonable after heparin.",
+      "ACR/EULAR 2022 GCA classification criteria: age 50 or more plus 6 or more points.",
+      "EULAR 2023 imaging recommendations: temporal and axillary ultrasound first line for GCA.",
+      "Upadacitinib approved for GCA in 2025 (SELECT-GCA).",
+      "ESH 2023: hypertensive emergency defined by acute organ damage.",
+    ],
+    master: {
+      heading: "Master revision table - secondary headache red flags and imaging",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Headache **caused by another disorder** in close temporal relation (ICHD-3)"],
+        ["Burden", "India: headache 1-year prevalence **63.9%**, migraine **25.2%** (Karnataka); serious cause in **1-5%** of ED headaches"],
+        ["Red flags", "**SNNOOP10**: Systemic, Neoplasm, Neuro deficit, Onset sudden, Older over 50, Pattern, Positional, Precipitated, Papilloedema, Progressive, Pregnancy, Painful eye, Post-traumatic, immune Pathology, Painkiller overuse"],
+        ["Thunderclap", "Peak in **under 1 minute**; SAH, RCVS, CVT, dissection, apoplexy; secondary until proved otherwise"],
+        ["SAH work-up", "**CT within 6 h ~100% sensitive**; later: **LP at 12 h or more** (xanthochromia) or CTA"],
+        ["Ottawa SAH rule", "Age **40+**, neck pain, LOC, **exertion**, instant peak, limited neck flexion"],
+        ["MRI for", "**CVT (MRV)**, dissection (fat-sat T1), **SIH** (pachymeningeal enhancement), posterior fossa, pituitary, IIH"],
+        ["GCA", "Over 50, **jaw claudication**, scalp tenderness, visual loss; **ESR + CRP**; **ultrasound halo sign**; biopsy 1 cm"],
+        ["GCA treatment", "**Prednisolone 40-60 mg today**; IV methylprednisolone 500-1000 mg x 3 days if vision; tocilizumab, upadacitinib"],
+        ["IIH", "Obese young woman, papilloedema; MRI/MRV then **opening pressure over 25 cm H2O**; acetazolamide, weight loss"],
+        ["CVT", "Puerperium, OCP; **anticoagulate even if haemorrhagic**; LMWH then warfarin or dabigatran"],
+        ["SAH treatment", "**Nimodipine 60 mg 4-hourly x 21 days**, SBP under 160, early coiling or clipping"],
+        ["Pregnancy", "Pre-eclampsia, CVT, PRES, RCVS; **MRI without gadolinium**"],
+        ["Latest updates", "**AHA/ASA SAH 2023**, **AHA CVT 2024**, **ACR/EULAR GCA 2022**, **EULAR imaging 2023**, upadacitinib 2025"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Thunderclap headache work-up",
+        steps: [
+          { label: "Severe headache peaking within 1 minute", detail: "Treat as SAH until proved otherwise", tone: "warn" },
+          { label: "Non-contrast CT head", detail: "Within 6 h of onset: about 100% sensitive", tone: "decision" },
+          { label: "CT shows blood", detail: "CTA, nimodipine, neurosurgery", tone: "warn" },
+          { label: "CT negative, over 6 h", detail: "LP 12 h or more after onset for xanthochromia, or CTA", tone: "decision" },
+          { label: "All negative but suspicion persists", detail: "MRI with MRV, CTA/MRA for RCVS, dissection, CVT", tone: "neutral" },
+          { label: "All normal", detail: "Primary thunderclap headache (exclusion)", tone: "good" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Suspected giant cell arteritis",
+        steps: [
+          { label: "Age 50 or more with new headache", detail: "Jaw claudication, scalp tenderness, PMR, visual symptoms", tone: "neutral" },
+          { label: "ESR and CRP today", detail: "Both normal makes GCA unlikely", tone: "decision" },
+          { label: "Visual symptoms?", detail: "IV methylprednisolone 500-1000 mg x 3 days", tone: "warn" },
+          { label: "No visual symptoms", detail: "Prednisolone 40-60 mg orally today", tone: "good" },
+          { label: "Fast-track referral", detail: "Temporal and axillary ultrasound or biopsy within 2 weeks", tone: "neutral" },
+          { label: "Taper and protect", detail: "15-20 mg by 3 months; bone protection; tocilizumab if relapse", tone: "neutral" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Which scan?",
+        root: "Headache with a red flag",
+        arms: [
+          { label: "CT first", tone: "warn", steps: ["Thunderclap", "Trauma or anticoagulated", "Reduced GCS", "Suspected haemorrhage"] },
+          { label: "MRI first", tone: "decision", steps: ["CVT (with MRV)", "Dissection", "Orthostatic headache (SIH)", "Pituitary or posterior fossa"] },
+          { label: "Blood tests first", tone: "neutral", steps: ["Over 50: ESR, CRP for GCA", "Fever: cultures, LP after CT if indicated"] },
+          { label: "No imaging", tone: "good", steps: ["Typical migraine or tension-type", "Normal examination", "No red flags"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Secondary headache**: caused by another disorder in close time relation (ICHD-3).",
+            "Serious causes are **1-5%** of ED headaches and fewer in OPD.",
+            "**Thunderclap**: peak within one minute; SAH until proved otherwise.",
+            "**GCA** almost only after age 50.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Vascular**: SAH, RCVS, CVT, dissection, apoplexy, PRES, hypertensive emergency.",
+            "**Infective**: bacterial, TB or cryptococcal meningitis, abscess, neurocysticercosis.",
+            "**Pressure**: tumour, subdural, IIH (high); CSF leak (low).",
+            "**Toxic**: carbon monoxide from closed-room heaters, medication overuse.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**SNNOOP10**: Systemic, Neoplasm, Neurological deficit, Onset sudden, Older age.",
+            "Ten **Ps**: pattern, positional, precipitated, papilloedema, progressive, pregnancy, painful eye, post-traumatic, immune pathology, painkiller overuse.",
+            "**High-risk** flags: thunderclap, papilloedema, deficit, reduced GCS, fever with meningism.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**SAH**: worst-ever instant headache, vomiting, neck stiffness, collapse.",
+            "**RCVS**: recurrent thunderclaps over 1-2 weeks, postpartum or vasoactive drugs.",
+            "**CVT**: progressive headache, seizures, papilloedema, puerperium.",
+            "**GCA**: jaw claudication, scalp tenderness, visual loss, shoulder stiffness.",
+            "**SIH**: headache on standing, relief lying flat.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**CT within 6 hours** is about 100% sensitive for SAH.",
+            "Later or negative CT: **LP at 12 hours** for xanthochromia, or CTA.",
+            "**MRI with MRV** for CVT; gadolinium MRI for SIH.",
+            "**ESR and CRP** plus temporal ultrasound halo sign for GCA.",
+            "**Opening pressure** over 25 cm water in adult IIH.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**GCA**: prednisolone 40-60 mg today; do not wait for biopsy.",
+            "**GCA with vision loss**: IV methylprednisolone 500-1000 mg for 3 days.",
+            "**CO poisoning**: 100% oxygen and remove the source.",
+            "Low-risk headache: diary, review in 2-4 weeks, written safety-net.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**SAH**: nimodipine 60 mg four-hourly for 21 days; SBP under 160; secure aneurysm.",
+            "**CVT**: LMWH even with haemorrhage, then warfarin or dabigatran.",
+            "**Apoplexy**: IV hydrocortisone 100 mg; neurosurgery if vision worsens.",
+            "**Meningitis**: ceftriaxone and dexamethasone without waiting for CT.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: pre-eclampsia, CVT, PRES, RCVS; MRI without gadolinium.",
+            "**Elderly**: GCA and chronic subdural haematoma.",
+            "**HIV**: cryptococcal antigen, MRI and LP early.",
+            "**Anticoagulated**: CT for any new severe headache or head injury.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**Same day**: thunderclap, papilloedema, deficit, meningism, GCA with visual symptoms.",
+            "**GCA taper**: 15-20 mg by 3 months, 5 mg by one year.",
+            "**IIH**: weight loss 5-10%, acetazolamide, regular visual fields.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**AHA/ASA 2023** SAH; **AHA 2024** CVT statement allows dabigatran.",
+            "**ACR/EULAR 2022** GCA criteria; **EULAR 2023** ultrasound first.",
+            "**Upadacitinib** approved for GCA in 2025.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in secondary headache",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Prednisolone (GCA)", "40-60 mg oral daily", "Taper over 12-18 months", "Diabetes, osteoporosis, infection; bone protection"],
+            ["Methylprednisolone (GCA, vision)", "500-1000 mg IV daily", "3 days", "Hyperglycaemia, psychosis"],
+            ["Tocilizumab (GCA)", "162 mg SC weekly", "About 12 months", "Infection; masks CRP"],
+            ["Nimodipine (SAH)", "60 mg oral 4-hourly", "21 days", "Hypotension"],
+            ["Enoxaparin (CVT)", "1 mg/kg SC twice daily", "Then oral anticoagulant 3-12 months", "Bleeding; renal dosing"],
+            ["Acetazolamide (IIH)", "250-500 mg oral twice daily, titrate", "Months", "Paraesthesia, stones, acidosis"],
+          ],
+        },
+        {
+          heading: "Thunderclap causes",
+          columns: ["Cause", "Clue", "Test"],
+          rows: [
+            ["SAH", "Single explosive headache, meningism", "CT, LP or CTA"],
+            ["RCVS", "Recurrent thunderclaps, postpartum", "CTA/MRA beading"],
+            ["CVT", "Seizures, papilloedema", "MRI with MRV"],
+            ["Dissection", "Neck pain, Horner", "CTA/MRA neck"],
+            ["Pituitary apoplexy", "Visual loss, ophthalmoplegia", "MRI pituitary"],
+          ],
+        },
+        {
+          heading: "CT versus MRI",
+          columns: ["Use CT first", "Use MRI first"],
+          rows: [
+            ["Thunderclap headache", "Suspected CVT (with MRV)"],
+            ["Head trauma", "Dissection"],
+            ["Anticoagulated", "Orthostatic headache (SIH)"],
+            ["Reduced GCS", "Pituitary and posterior fossa"],
+            ["Before LP if deficit or papilloedema", "Pregnancy (no gadolinium)"],
+          ],
+        },
+      ],
+      remember: [
+        "**SNNOOP10** for red flags.",
+        "**CT by 6 hours, LP after 12 hours.**",
+        "**Ottawa**: 40+, neck pain, LOC, exertion, instant peak, stiff neck.",
+        "**GCA: steroids today, biopsy within two weeks.**",
+        "**Standing worse = low pressure; lying worse = high pressure.**",
+        "**CVT gets heparin even when it bleeds.**",
+        "Pupil-involving third nerve palsy with headache = **PCOM aneurysm**.",
+      ],
+    },
+  },
 };
 
 export default revision;
