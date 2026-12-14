@@ -1,177 +1,170 @@
 [
  {
-  "subject": "dermatology",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b03.md",
+  "subject": "emergency",
+  "batch": "b02",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b02.md",
   "topics": [
    {
-    "id": "dermatology-pigmentation-melasma",
-    "title": "Melasma and Hyperpigmentation",
+    "id": "emergency-emergency-airway",
+    "title": "Emergency Airway Management",
     "pyq": 0
    },
    {
-    "id": "dermatology-hair-loss",
-    "title": "Hair Loss: Alopecia Areata, Telogen Effluvium and Androgenetic Alopecia",
+    "id": "emergency-emergency-drugs",
+    "title": "Emergency Drugs and Infusions",
     "pyq": 0
    },
    {
-    "id": "dermatology-impetigo-pyoderma",
-    "title": "Impetigo, Folliculitis and Furunculosis",
+    "id": "emergency-medicolegal-emergency",
+    "title": "Medicolegal Cases in the Emergency Department",
     "pyq": 0
    },
    {
-    "id": "dermatology-topical-steroids",
-    "title": "Topical Corticosteroids: Rational Use and Abuse",
+    "id": "emergency-pediatric-emergency",
+    "title": "Paediatric Emergencies and Resuscitation",
     "pyq": 0
    }
   ]
  },
  {
-  "subject": "symptom-approach",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-symptom-approach-b04.md",
+  "subject": "emergency",
+  "batch": "b03",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b03.md",
   "topics": [
    {
-    "id": "symptom-approach-joint-pain-approach",
-    "title": "Approach to Joint Pain",
-    "pyq": 0
-   },
-   {
-    "id": "symptom-approach-leg-swelling",
-    "title": "Unilateral Leg Swelling",
-    "pyq": 0
-   },
-   {
-    "id": "symptom-approach-numbness-tingling",
-    "title": "Numbness and Tingling",
+    "id": "emergency-paracetamol-overdose",
+    "title": "Paracetamol Overdose",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "neurology",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b05.md",
+  "batch": "b06",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b06.md",
   "topics": [
    {
-    "id": "neurology-stroke-secondary-prevention",
-    "title": "Secondary Prevention After Stroke and TIA",
+    "id": "neurology-neuropathic-pain",
+    "title": "Neuropathic Pain Management",
     "pyq": 0
    },
    {
-    "id": "neurology-acute-weakness-paraplegia",
-    "title": "Approach to Acute Weakness and Paraplegia",
+    "id": "neurology-neurological-examination",
+    "title": "Neurological Examination in Primary Care",
+    "pyq": 0
+   },
+   {
+    "id": "neurology-headache-red-flags-imaging",
+    "title": "Secondary Headache: Red Flags and When to Image",
+    "pyq": 0
+   },
+   {
+    "id": "neurology-radiculopathy",
+    "title": "Cervical and Lumbar Radiculopathy",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "symptom-approach",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-symptom-approach-b05.md",
+  "topics": [
+   {
+    "id": "symptom-approach-medically-unexplained-symptoms",
+    "title": "Medically Unexplained Symptoms",
+    "pyq": 0
+   },
+   {
+    "id": "symptom-approach-red-flags-cancer",
+    "title": "Recognising Cancer Early in Primary Care",
+    "pyq": 0
+   },
+   {
+    "id": "symptom-approach-polyuria-polydipsia",
+    "title": "Polyuria and Polydipsia",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "psychiatry",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b05.md",
-  "topics": [
-   {
-    "id": "psychiatry-antipsychotics-practice",
-    "title": "Antipsychotics: Use and Monitoring",
-    "pyq": 0
-   },
-   {
-    "id": "psychiatry-brief-intervention-motivational",
-    "title": "Brief Interventions and Motivational Interviewing",
-    "pyq": 0
-   },
-   {
-    "id": "psychiatry-psychiatric-emergencies",
-    "title": "Psychiatric Emergencies: Agitation and Violence",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "geriatrics-ethics",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b03.md",
-  "topics": [
-   {
-    "id": "geriatrics-ethics-cancer-pain-opioids",
-    "title": "Opioids in Palliative Care",
-    "pyq": 0
-   },
-   {
-    "id": "geriatrics-ethics-confidentiality-ethics",
-    "title": "Confidentiality, Disclosure and Ethics in Practice",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "renal-urology",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b05.md",
-  "topics": [
-   {
-    "id": "renal-urology-hypokalaemia-other-electrolytes",
-    "title": "Hypokalaemia, Hypernatraemia and Calcium/Magnesium Disorders",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "surgery-office",
-  "batch": "b07",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b07.md",
-  "topics": [
-   {
-    "id": "surgery-office-tetanus-prophylaxis-wounds",
-    "title": "Tetanus Prophylaxis in Wounds",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "gynaecology",
   "batch": "b06",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b06.md",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b06.md",
   "topics": [
    {
-    "id": "gynaecology-gynae-examination",
-    "title": "Gynaecological History and Examination",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "musculoskeletal",
-  "batch": "b07",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b07.md",
-  "topics": [
-   {
-    "id": "musculoskeletal-msk-examination",
-    "title": "Musculoskeletal Examination: GALS and Regional",
+    "id": "psychiatry-psychiatric-examination",
+    "title": "Mental State Examination and Psychiatric History",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "eye-ent",
-  "batch": "b07",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b07.md",
+  "batch": "b08",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b08.md",
   "topics": [
    {
-    "id": "eye-ent-hoarseness",
-    "title": "Hoarseness of Voice",
+    "id": "eye-ent-dental-problems",
+    "title": "Common Dental Problems in Primary Care",
+    "pyq": 0
+   },
+   {
+    "id": "eye-ent-ent-examination",
+    "title": "ENT Examination in Primary Care",
+    "pyq": 0
+   },
+   {
+    "id": "eye-ent-eye-examination",
+    "title": "Eye Examination in Primary Care",
     "pyq": 0
    }
   ]
  },
  {
-  "subject": "obstetrics",
-  "batch": "b08",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b08.md",
+  "subject": "renal-urology",
+  "batch": "b06",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b06.md",
   "topics": [
    {
-    "id": "obstetrics-obstetric-emergencies-referral",
-    "title": "Obstetric Emergencies at Primary Level",
+    "id": "renal-urology-urinalysis-interpretation",
+    "title": "Urinalysis and Renal Function Tests Interpretation",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "surgery-office",
+  "batch": "b08",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b08.md",
+  "topics": [
+   {
+    "id": "surgery-office-diabetic-perioperative",
+    "title": "Perioperative Management of Diabetes and Anticoagulation",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "pediatrics",
+  "batch": "b09",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b09.md",
+  "topics": [
+   {
+    "id": "pediatrics-paediatric-drug-dosing",
+    "title": "Paediatric Prescribing and Drug Dosing",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b04.md",
+  "topics": [
+   {
+    "id": "geriatrics-ethics-constipation-elderly",
+    "title": "Constipation and Faecal Incontinence in the Elderly",
     "pyq": 0
    }
   ]
