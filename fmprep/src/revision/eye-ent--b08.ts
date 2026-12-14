@@ -434,6 +434,216 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "eye-ent-eye-examination": {
+    checked: "2026-10",
+    updated: [
+      "WHO ICD-11 (2022): impairment graded on presenting acuity; blindness worse than 3/60",
+      "WHA 2021 2030 targets for refractive error and cataract coverage; WHO SPECS 2030 initiative 2024",
+      "WHO Package of Eye Care Interventions 2022",
+      "ADA Standards of Care 2025: AI-based retinal screening accepted; exam at T2D diagnosis",
+      "AAO PPP Pediatric Eye Evaluations 2022: photoscreening from 12 months",
+      "USPSTF 2022: insufficient evidence for screening asymptomatic adults 65 and over",
+    ],
+    master: {
+      heading: "Master revision table - Eye examination in primary care",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Structured test of **function (acuity, fields, colour, pupils, motility)** and **structure (lids, anterior segment, red reflex, fundus)** with chart, pinhole, torch, fluorescein, ophthalmoscope."],
+        ["Burden", "**2.2 billion** with vision impairment, 1 billion preventable (WHO 2019); India NBVIS 2015-19 blindness **1.99% in 50+**, cataract **66%**; refractive error leads VI."],
+        ["Visual acuity", "Snellen at **6 m**, each eye, right first, occluder, glasses on; **pinhole**; below 6/60: 5/60-1/60, **CF, HM, PL with projection, NPL**; near N6 at 33-40 cm; LogMAR 1.0 = 6/60."],
+        ["Children", "Fix and follow, **CSM**, preferential looking; Lea/HOTV at 3-5 years; two-line difference = amblyopia; **red reflex** at every baby check."],
+        ["Classification", "WHO: mild worse than 6/12, moderate 6/18, severe 6/60, **blindness worse than 3/60** or field under 10 degrees; India adopted 3/60 in 2017."],
+        ["Fields and colour", "Confrontation with fingers and **red pin**; bitemporal = chiasm, homonymous = retrochiasmal; **Amsler grid** for macula; **Ishihara**, red desaturation in optic neuropathy."],
+        ["Pupils", "Direct, consensual, near; **swinging flashlight = RAPD** (optic nerve, never cataract); anisocoria worse in dark = **Horner**, worse in light = **third nerve/Adie/drugs**; light-near dissociation."],
+        ["Motility and anterior segment", "**Hirschberg 1 mm = 7 degrees**; cover tests; H pattern; torch and loupe; **shadow test** for shallow chamber; fluorescein, Seidel; IOP normal **10-21 mmHg**."],
+        ["Fundoscopy", "**Tropicamide 1%**, 20-30 min; right eye-right eye-right hand; +10 D red reflex; disc (CDR under 0.5, **ISNT**), vessels **AV 2:3**, macula last; venous pulsation 80-90%."],
+        ["Key findings", "Microaneurysms/exudates = DR; cherry-red spot = **CRAO**; blood and thunder = **CRVO**; pale disc = atrophy; Roth spots; choroidal tubercles; leukocoria = retinoblastoma."],
+        ["Special groups", "Diabetes: dilated exam at T2D diagnosis, T1D within 5 years, then 1-2 yearly; ROP under 2000 g or 34 weeks; **hydroxychloroquine** and **ethambutol** checks; pre-eclampsia."],
+        ["Pitfalls", "Acuity not recorded first; finger occlusion; dilating shallow chamber or neuro patient; cyclopentolate in infants; **never dispense topical anaesthetic**; pseudopapilloedema."],
+        ["Referral", "Immediate: sudden loss, RAPD, papilloedema, pupil-involving third nerve, leukocoria. Urgent: PDR, macular oedema, shallow angle. Routine: pinhole-correctable blur, cataract, CDR 0.7+."],
+        ["Latest updates", "ICD-11 presenting acuity; WHA 2030 eREC/eCSC targets, SPECS 2030 (2024); WHO PECI 2022; ADA 2025 AI screening; AAO paediatric 2022."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Eye examination sequence in the OPD",
+        caption: "Function before structure; acuity always first.",
+        steps: [
+          { label: "Visual acuity each eye, with pinhole", detail: "Snellen 6 m; below 6/60 use CF, HM, PL with projection", tone: "decision" },
+          { label: "Confrontation fields and colour", detail: "Red pin for central and hemianopic defects; Ishihara" },
+          { label: "Pupils: direct, consensual, swinging torch", detail: "RAPD = optic nerve; check anisocoria in light and dark", tone: "decision" },
+          { label: "Motility, alignment, anterior segment", detail: "Hirschberg, cover test, shadow test, fluorescein" },
+          { label: "Dilate if chamber deep and no neuro concern", detail: "Tropicamide 1%, wait 20-30 minutes", tone: "warn" },
+          { label: "Red reflex and fundoscopy", detail: "Disc, vessels, macula last; record CDR", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Anisocoria - which pupil is abnormal?",
+        root: "Unequal pupils: compare in bright light and dim light",
+        arms: [
+          { label: "Same in light and dark", tone: "good", steps: ["Up to 1 mm", "Physiological anisocoria (20%)"] },
+          { label: "Greater in dark", tone: "decision", steps: ["Small pupil abnormal", "Horner syndrome", "Look for ptosis; Pancoast, carotid dissection"] },
+          { label: "Greater in light", tone: "warn", steps: ["Large pupil abnormal", "Third nerve palsy (aneurysm if pupil involved)", "Adie pupil or mydriatic drops"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Papilloedema vs papillitis",
+        columns: ["Feature", "Papilloedema", "Papillitis (optic neuritis)"],
+        rows: [
+          ["Laterality", "Bilateral", "Usually unilateral"],
+          ["Visual acuity", "Normal early", "Reduced, often markedly"],
+          ["Pain", "Headache, no eye pain", "Pain on eye movement"],
+          ["RAPD", "Absent", "Present"],
+          ["Colour vision", "Normal early", "Red desaturation"],
+          ["Field defect", "Enlarged blind spot", "Central scotoma"],
+          ["Action", "Urgent CT/MRI, then LP", "MRI orbits and brain; IV methylprednisolone"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Eye examination tests **function** (acuity, fields, pupils, motility) and **structure** (anterior segment, fundus).",
+            "**Visual acuity** is the vital sign of the eye; record it first.",
+            "WHO: **2.2 billion** people have vision impairment; 1 billion preventable.",
+            "India NBVIS 2015-19: blindness **1.99%** in 50 and over; cataract causes two-thirds.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Mild impairment: worse than **6/12**; moderate: worse than 6/18.",
+            "Severe impairment: worse than **6/60**; blindness: worse than **3/60**.",
+            "Field under **10 degrees** also counts as blindness.",
+            "India adopted the **3/60 definition** in 2017.",
+            "LogMAR **0.0 = 6/6**, 0.3 = 6/12, 1.0 = 6/60.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Snellen at **6 m**, each eye, right first, with an occluder and glasses on.",
+            "**Pinhole** improvement means refractive error.",
+            "Below 6/60: walk forward, then **CF, HM, PL** with projection, NPL.",
+            "Near vision with **N chart at 33-40 cm**.",
+            "Confrontation fields with fingers and a **red pin**; Amsler grid for the macula.",
+            "**Hirschberg**: 1 mm decentration equals about 7 degrees of squint.",
+            "**Shadow test**: nasal iris shadow means shallow chamber; do not dilate.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Light reflex: optic nerve, **pretectal nucleus**, Edinger-Westphal, third nerve.",
+            "Optic nerve damage weakens input, so both pupils dilate on the swing: **RAPD**.",
+            "Three-neuron sympathetic chain damage gives **Horner syndrome**.",
+            "Direct ophthalmoscope uses the eye's own lens: **erect image, 15x**, small field.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**RAPD** means optic nerve or big retinal lesion, never cataract.",
+            "Anisocoria worse in **dark**: small pupil abnormal, think Horner.",
+            "Anisocoria worse in **light**: large pupil abnormal, think third nerve or Adie.",
+            "**Pupil-involving third nerve palsy** is an aneurysm until proved otherwise.",
+            "**Papilloedema** is bilateral with good vision; papillitis is unilateral with RAPD.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Dilate with **tropicamide 1%** and wait 20-30 minutes.",
+            "Disc: normal **cup-disc ratio under 0.5**; 0.7 or asymmetry 0.2 suggests glaucoma.",
+            "**ISNT rule**: rim thickest Inferior, then Superior, Nasal, Temporal.",
+            "Vessels: **AV ratio 2:3**; look for nipping, haemorrhages, exudates.",
+            "Examine the **macula last** because light makes the pupil constrict.",
+            "**Cherry-red spot** means CRAO; blood and thunder means CRVO.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Red reflex** at every baby check; white reflex means retinoblastoma or cataract.",
+            "Diabetes: dilated exam at **type 2 diagnosis**, then every 1-2 years.",
+            "**ROP screening** for birthweight under 2000 g or under 34 weeks.",
+            "**Ethambutol**: monthly acuity and colour; hydroxychloroquine: yearly after 5 years.",
+            "Do not dilate patients under **neurological observation**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Immediate: **sudden loss**, RAPD, papilloedema, leukocoria, pupil-involving third nerve.",
+            "Urgent: **proliferative DR**, macular oedema, shallow angle.",
+            "Routine: pinhole-correctable blur, cataract, **suspected glaucoma**.",
+            "Link to **NPCBVI** vision centres and Ayushman Arogya Mandir eye care.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ICD-11** grades impairment by presenting acuity.",
+            "**WHA 2030 targets**: refractive error coverage up 40%, cataract coverage up 30%.",
+            "WHO **SPECS 2030** (2024) expands spectacle access.",
+            "**ADA 2025** accepts AI-graded retinal photographs for DR screening.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in eye examination",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Tropicamide 1%", "1 drop per eye, repeat once if needed", "Lasts 4-6 hours", "Blur; avoid in shallow chamber"],
+            ["Phenylephrine 2.5%", "1 drop per eye", "Lasts 3-4 hours", "Hypertension; avoid 10% in heart disease"],
+            ["Cyclopentolate 1%", "1 drop twice, 5 minutes apart", "Up to 24 hours", "CNS toxicity in infants"],
+            ["Atropine 1% ointment", "Twice daily for refraction in young children", "3 days; effect 1-2 weeks", "Flushing, fever, tachycardia"],
+            ["Proparacaine 0.5%", "1-2 drops before tonometry", "15-20 minutes", "Never dispense for home use"],
+            ["Fluorescein 2%", "Strip to lower fornix", "Single use", "Stains soft lenses"],
+          ],
+        },
+        {
+          heading: "Pupil abnormalities",
+          columns: ["Finding", "Feature", "Cause"],
+          rows: [
+            ["RAPD", "Dilates when light swings to it", "Optic neuritis, ischaemic neuropathy, large RD"],
+            ["Horner", "Small pupil, ptosis, worse in dark", "Pancoast, carotid dissection"],
+            ["Third nerve palsy", "Large pupil, ptosis, down and out", "PComm aneurysm, diabetes"],
+            ["Adie pupil", "Large, slow, light-near dissociation", "Ciliary ganglion lesion"],
+            ["Argyll Robertson", "Small, irregular, accommodates", "Neurosyphilis, diabetes"],
+            ["Fixed mid-dilated oval", "Painful red eye, hard globe", "Acute angle closure"],
+          ],
+        },
+        {
+          heading: "Direct vs indirect ophthalmoscope",
+          columns: ["Feature", "Direct", "Indirect"],
+          rows: [
+            ["Image", "Erect, virtual", "Inverted, real"],
+            ["Magnification", "About 15x", "About 2-5x"],
+            ["Field", "About 2 disc diameters", "Wide, to periphery"],
+            ["Stereopsis", "No", "Yes"],
+            ["Best for", "Disc and macula", "Retinal detachment, ROP"],
+          ],
+        },
+      ],
+      remember: [
+        "**Acuity first, always.**",
+        "**Pinhole better = refractive error.**",
+        "**RAPD is never cataract.**",
+        "**Dark = small pupil sick; light = large pupil sick.**",
+        "**ISNT** rule for the neuroretinal rim.",
+        "**Direct: erect, 15x; indirect: inverted, wide, stereo.**",
+        "**Never send topical anaesthetic home.**",
+        "**White reflex in a child = retinoblastoma** until proved otherwise.",
+      ],
+    },
+  },
 };
 
 export default revision;
