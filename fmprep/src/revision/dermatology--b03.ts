@@ -627,6 +627,209 @@ const revision: RevisionSet = {
       ],
     },
   },
+
+  "dermatology-topical-steroids": {
+    checked: "2026-10",
+    updated: [
+      "TCS, TCI, crisaborole and ruxolitinib recommended; proactive twice-weekly TCS for maintenance (AAD atopic dermatitis topical guideline 2023)",
+      "Topical steroid withdrawal reactions recognised; potency on packaging (MHRA 2021)",
+      "Non-steroid topicals: roflumilast and tapinarof for AD (US FDA 2024), delgocitinib for chronic hand eczema (EMA 2024, US FDA 2025)",
+      "Further 156 irrational FDCs banned in India (MoHFW 2024)",
+    ],
+    master: {
+      heading: "Topical corticosteroids - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Synthetic glucocorticoids for skin; anti-inflammatory, immunosuppressive, antiproliferative, vasoconstrictive"],
+        ["Mechanism", "GR binding; transrepression of NF-kB and AP-1; lipocortin inhibits phospholipase A2"],
+        ["Potency measure", "McKenzie-Stoughton vasoconstrictor assay; not the percentage"],
+        ["Classes", "US I-VII; UK very potent, potent, moderate, mild"],
+        ["Examples", "Clobetasol 0.05% (I), mometasone 0.1% ointment (II), betamethasone valerate 0.1% (III-V), hydrocortisone 1% (VII)"],
+        ["Vehicle", "Ointment for dry thick, cream for moist and flexures, lotion or foam for scalp"],
+        ["Site", "Scrotum about 42x forearm, face about 6x, sole 0.14x; mild steroid on face, flexures, infants"],
+        ["FTU", "0.5 g covers two adult palms (2% BSA); adult whole body about 40 FTU"],
+        ["Limits", "Very potent max 2 weeks continuous, under 50 g/week; taper; proactive twice weekly"],
+        ["Local adverse effects", "Atrophy, striae, telangiectasia, steroid rosacea, acne, hypertrichosis, tinea incognito, glaucoma"],
+        ["Systemic adverse effects", "HPA suppression, Cushing, growth retardation; over 300 g potent in pregnancy linked to low birth weight"],
+        ["Indian abuse", "OTC clobetasol FDCs with antifungal and antibiotic; TSDF; recalcitrant tinea"],
+        ["Managing abuse", "Stop or taper, warn rebound, tacrolimus, doxycycline, antifungal, morning cortisol"],
+        ["Regulation", "Schedule H; FDC bans 2016, 2018, 2024; ITATSA advocacy"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Prescribing a topical steroid rationally",
+        steps: [
+          { label: "Make a diagnosis first", tone: "decision", detail: "KOH for any scaly rash; exclude scabies, impetigo, acne" },
+          { label: "Choose potency by disease, site and age", detail: "Mild on face, flexures, infants; potent on palms, soles" },
+          { label: "Choose vehicle", detail: "Ointment dry, cream moist, lotion or foam on scalp" },
+          { label: "Prescribe by FTU with stop date", detail: "0.5 g covers two palms; very potent max 2 weeks" },
+          { label: "Review at 2-4 weeks and taper", tone: "good", detail: "Step down potency or frequency; proactive twice weekly" },
+          { label: "Not better? Rethink diagnosis", tone: "warn", detail: "Infection, steroid allergy, non-adherence" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Potency ladder",
+        steps: [
+          { label: "Mild - class VI-VII", detail: "Hydrocortisone 1%, desonide; face, eyelids, infants", tone: "good" },
+          { label: "Moderate - class IV-V", detail: "Mometasone cream, betamethasone valerate cream" },
+          { label: "Potent - class II-III", detail: "Mometasone ointment, betamethasone dipropionate" },
+          { label: "Very potent - class I", detail: "Clobetasol 0.05%; max 2 weeks, under 50 g a week", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Consequences of topical steroid abuse",
+        root: "Steroid misuse",
+        arms: [
+          { label: "Face", tone: "warn", steps: ["TSDF", "Steroid rosacea", "Telangiectasia", "Dependence and rebound"] },
+          { label: "Infections", tone: "warn", steps: ["Tinea incognito", "Scabies incognito", "Spread of impetigo and herpes"] },
+          { label: "Skin structure", steps: ["Atrophy", "Permanent striae", "Purpura"] },
+          { label: "Systemic", tone: "warn", steps: ["HPA suppression", "Cushing", "Growth failure", "Adrenal crisis"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Topical corticosteroids** are the most prescribed drugs in dermatology.",
+            "**Potency** is measured by the vasoconstrictor assay, not percentage.",
+            "India has an **epidemic of OTC steroid misuse**.",
+            "Misuse drives the **recalcitrant tinea** epidemic.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Steroid binds the **glucocorticoid receptor** and blocks NF-kB and AP-1.",
+            "**Lipocortin** inhibits phospholipase A2, cutting prostaglandins.",
+            "**Antiproliferative** action on fibroblasts causes atrophy and striae.",
+            "**Immunosuppression** lets tinea and scabies spread.",
+            "Scrotum absorbs **about 42 times** more than the forearm.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Class I**: clobetasol 0.05%, halobetasol 0.05%.",
+            "**Potent**: mometasone ointment, betamethasone dipropionate.",
+            "**Moderate**: mometasone cream, betamethasone valerate cream.",
+            "**Mild**: hydrocortisone 1%, desonide.",
+            "An **ointment** is usually one class stronger than the cream.",
+          ],
+        },
+        {
+          title: "Treatment - rational use",
+          points: [
+            "**Diagnose first**; do KOH for any scaly rash.",
+            "Use **mild steroids** on face, flexures, genitals and infants.",
+            "**FTU** is 0.5 g and covers two adult palms.",
+            "Very potent: **max 2 weeks**, under 50 g a week.",
+            "**Once daily** is usually enough; taper, do not stop abruptly.",
+            "Write **potency, grams, site, frequency and stop date**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Local: **atrophy, striae, telangiectasia**, steroid rosacea, acne.",
+            "**Tinea incognito**: lost scaly edge, extensive, pustular.",
+            "**TSDF**: red, telangiectatic, atrophic face with rebound and dependence.",
+            "Systemic: **HPA suppression**, Cushing, growth failure in children.",
+            "**Topical steroid withdrawal**: burning red skin after stopping long use.",
+          ],
+        },
+        {
+          title: "Treatment - managing misuse",
+          points: [
+            "**Stop or taper** the steroid; warn of 1-3 weeks rebound.",
+            "Use **tacrolimus** as steroid-sparing cover.",
+            "**Doxycycline 100 mg daily** for steroid rosacea, 6-8 weeks.",
+            "Tinea incognito: stop steroid and give **oral antifungal**.",
+            "Check **morning cortisol** after heavy extensive use.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Infants**: nappy acts as occlusion; mild steroids only.",
+            "**Pregnancy**: mild-moderate preferred; over 300 g potent linked to low birth weight.",
+            "**Elderly**: thin skin; lowest potency, shortest time.",
+            "Periocular use risks **glaucoma and cataract**.",
+          ],
+        },
+        {
+          title: "Referral, follow-up and prevention",
+          points: [
+            "Review potent steroid users at **2-4 weeks**.",
+            "Refer **TSDF, TSW and recalcitrant tinea** to dermatology.",
+            "Topical steroids are **Schedule H**; no OTC sale.",
+            "Never prescribe **steroid-antifungal-antibiotic combinations**.",
+            "Also counter **steroid phobia** that causes under-treatment.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**AAD 2023**: proactive twice-weekly TCS; TCI, crisaborole, ruxolitinib endorsed.",
+            "**MHRA 2021**: recognised topical steroid withdrawal reactions.",
+            "New non-steroids: **roflumilast, tapinarof, delgocitinib**.",
+            "**MoHFW 2024** banned 156 more FDCs.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Topical steroids and alternatives",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Clobetasol 0.05%", "Topical once or twice daily by FTU", "Max 2 weeks, under 50 g/week", "Atrophy, striae, HPA suppression"],
+            ["Mometasone 0.1%", "Topical once daily", "2-4 weeks; then twice weekly", "Lower systemic risk; atrophy"],
+            ["Betamethasone valerate 0.1%", "Topical once or twice daily", "2-4 weeks", "Atrophy with long use"],
+            ["Hydrocortisone 1%", "Topical twice daily", "1-2 weeks on face", "Least atrophogenic"],
+            ["Tacrolimus 0.03-0.1%", "Topical twice daily", "Until clear, then twice weekly", "Burning; avoid in infection"],
+            ["Doxycycline", "100 mg oral once daily", "6-8 weeks", "Photosensitivity; not in pregnancy"],
+          ],
+        },
+        {
+          heading: "Potency classes",
+          columns: ["US class", "UK group", "Example"],
+          rows: [
+            ["I", "Very potent", "Clobetasol propionate 0.05%"],
+            ["II-III", "Potent", "Mometasone ointment, betamethasone dipropionate"],
+            ["IV-V", "Moderate", "Mometasone cream, betamethasone valerate cream"],
+            ["VI-VII", "Mild", "Desonide, hydrocortisone 1%"],
+          ],
+        },
+        {
+          heading: "Fingertip units in adults",
+          columns: ["Area", "FTU", "Grams"],
+          rows: [
+            ["Face and neck", "2.5", "1.25"],
+            ["One arm", "3", "1.5"],
+            ["One hand", "1", "0.5"],
+            ["One leg", "6", "3"],
+            ["One foot", "2", "1"],
+            ["Front of trunk", "7", "3.5"],
+            ["Back and buttocks", "7", "3.5"],
+          ],
+        },
+      ],
+      remember: [
+        "**FTU = 0.5 g = two palms = 2% BSA**.",
+        "**Clobetasol is class I, hydrocortisone class VII**.",
+        "Potency by **vasoconstrictor assay**, not by percentage.",
+        "**Scrotum 42, face 6, sole 0.14** - absorption relative to forearm.",
+        "Very potent: **2 weeks, 50 g a week** ceiling.",
+        "Indian abuse triad: **TSDF, tinea incognito, striae**.",
+        "Prescription must say **what, where, how much, how long**.",
+      ],
+    },
+  },
 };
 
 export default revision;
