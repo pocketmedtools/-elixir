@@ -1446,7 +1446,7 @@ topics.push({
     },
     {
       id: "symptom-approach-numbness-tingling-q5",
-      stem: "A 60-year-old woman with type 2 diabetes has burning pain in both feet that disturbs her sleep. She has stable angina and prostatism is not an issue; eGFR is 65 mL/min. According to AAN 2022 and NICE, which approach is most appropriate?",
+      stem: "A 60-year-old woman with type 2 diabetes has burning pain in both feet that disturbs her sleep. She has stable angina; eGFR is 65 mL/min. According to AAN 2022 and NICE, which approach is most appropriate?",
       options: [
         "Tramadol 50 mg three times daily long term",
         "Duloxetine 30 mg daily, increasing to 60 mg, or pregabalin as an alternative",

@@ -425,6 +425,213 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "psychiatry-psychiatric-emergencies": {
+    checked: "2026-10",
+    updated: [
+      "ACEP Clinical Policy on severe agitation (2023): benzodiazepine plus antipsychotic combinations; ketamine as an option.",
+      "ACEP (2023): 'excited delirium' term withdrawn; use hyperactive delirium with severe agitation.",
+      "Maudsley Prescribing Guidelines 15th edition (2024): updated rapid tranquillisation algorithm.",
+      "Bharatiya Nyaya Sanhita 2023 (in force July 2024): insanity defence now Section 22.",
+      "Supreme Court National Task Force on healthcare-worker safety (2024).",
+      "WHO mhGAP guideline update (2023): de-escalation first in non-specialist care.",
+    ],
+    master: {
+      heading: "Master revision table - agitation and violence",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "**Agitation** = excess motor or verbal activity with inner tension; **aggression** intends harm; **violence** uses physical force; a syndrome, not a diagnosis."],
+        ["Burden", "About **17%** of acute psychiatric inpatients are violent; mental illness causes only **3-5%** of community violence; **75% of Indian doctors** report workplace violence."],
+        ["Causes", "**Medical first** (hypoglycaemia, hypoxia, sepsis, head injury, encephalitis), **substances** (intoxication, withdrawal), psychosis, mania, dementia, personality, situational."],
+        ["Pathophysiology", "Amygdala over prefrontal control; low 5-HT (impulsive), high DA (psychosis, stimulants); restraint deaths from **positional asphyxia, acidosis, hyperkalaemia**."],
+        ["Grading", "**BARS 1-7 (4 = target)**, RASS +4 to -5, PANSS-EC 14 or more, **Broset 0 / 1-2 / over 2**."],
+        ["Examination", "Safety set-up; **glucose, SpO2, temperature**, pupils, skin, focal signs, neck stiffness, tremor, rigidity, clonus; orientation and attention; capacity."],
+        ["Investigations", "Glucose and SpO2 now; electrolytes, RFT, LFT, CK, TSH, alcohol, drug screen; **ECG before haloperidol (QTc 500)**; CT and LP if indicated."],
+        ["De-escalation", "**Project BETA 10 domains**; one speaker, two arm-lengths, offer choices, set limits, oral drug offered as choice."],
+        ["Rapid tranquillisation", "Oral **lorazepam 1-2 mg / promethazine 25-50 mg / own antipsychotic**; IM **lorazepam 1-2 mg** or **haloperidol 5 mg + promethazine 25-50 mg**; repeat 30-60 min."],
+        ["Monitoring", "Pulse, BP, RR, SpO2, temperature, consciousness **hourly**; **15-minutely** if high risk; **flumazenil if RR under 10**; procyclidine for dystonia."],
+        ["Restraint", "Last resort, trained team, **supine**, no pressure on chest or back, **10 minutes** routinely; **no seclusion (s97), no chaining (s95)**."],
+        ["Legal", "**MHCA s94 emergency treatment 72 h (no ECT)**, s89 supported admission 30 days, s100 police 24 h, s115 suicide; **BNS 2023 s22**; duty to warn."],
+        ["Special groups", "Elderly - lorazepam or haloperidol 0.5-1 mg, avoid in Lewy body; pregnancy - no prone; children - lorazepam; intoxication - match drug to cause."],
+        ["After the event", "Debrief patient and staff; **formal review within 72 hours**; update crisis plan; treat the cause."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Agitated patient - assess before you sedate",
+        steps: [
+          { label: "Make the scene safe", detail: "Open room, exit behind you, colleague and security, remove weapons" },
+          { label: "Glucose, SpO2, temperature, pulse, BP", detail: "Hypoglycaemia or hypoxia: treat, do not sedate", tone: "warn" },
+          { label: "Medical cause, intoxication or withdrawal?", detail: "Fluctuating, disoriented, fever, focal signs, tremor, dilated pupils", tone: "decision" },
+          { label: "Grade agitation and risk", detail: "BARS, Broset; collateral history; capacity" },
+          { label: "Verbal de-escalation", detail: "Project BETA 10 domains; offer choices and oral drug" },
+          { label: "Calm and engaging (BARS 4)", detail: "Full assessment, treat cause, plan admission or discharge", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Rapid tranquillisation ladder (least restrictive first)",
+        steps: [
+          { label: "De-escalation", detail: "Continue throughout every step" },
+          { label: "Oral drug", detail: "Lorazepam 1-2 mg, promethazine 25-50 mg, or own antipsychotic; review 45-60 min" },
+          { label: "IM drug", detail: "Lorazepam 1-2 mg or haloperidol 5 mg + promethazine 25-50 mg; repeat after 30-60 min", tone: "decision" },
+          { label: "Senior review", detail: "Other IM option, olanzapine 10 mg or aripiprazole 9.75 mg; reconsider diagnosis" },
+          { label: "Critical care", detail: "Midazolam or ketamine 4-5 mg/kg IM with airway support", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Match the drug to the cause",
+        root: "Agitation needing medication",
+        arms: [
+          { label: "Alcohol or benzodiazepine withdrawal", tone: "good", steps: ["Benzodiazepine", "Thiamine before glucose"] },
+          { label: "Alcohol intoxication", tone: "warn", steps: ["Haloperidol + promethazine", "Avoid benzodiazepines", "Watch airway"] },
+          { label: "Stimulant intoxication", steps: ["Benzodiazepine", "Cool, check CK and ECG"] },
+          { label: "Delirium", tone: "decision", steps: ["Treat cause", "Low-dose haloperidol", "Avoid in Lewy body"] },
+          { label: "Known psychosis or mania", steps: ["Own antipsychotic", "Or lorazepam if naive or no ECG"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Agitation** is excess motor or verbal activity with inner tension.",
+            "It is a **syndrome** with medical, substance and psychiatric causes.",
+            "About **17%** of acute psychiatric inpatients become violent.",
+            "Most people with mental illness are **never violent** and are often victims.",
+            "**Past violence** is the best predictor of future violence.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Exclude **hypoglycaemia, hypoxia, sepsis and head injury** first.",
+            "**Alcohol withdrawal** and stimulant or datura poisoning are common causes.",
+            "**Command hallucinations** and persecutory delusions raise targeted violence risk.",
+            "**Akathisia** from antipsychotics can look like agitation.",
+            "Long waits, crowding and disrespect are **situational triggers**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Warning signs: **pacing**, raised voice, clenched fists, staring and threats.",
+            "Fluctuation, disorientation and inattention suggest **delirium**.",
+            "Check **pupils, skin, tremor, rigidity and clonus** for toxic causes.",
+            "Grade with **BARS**: 4 is calm and awake, 7 is violent.",
+            "**Broset** score over 2 means high risk in the next 24 hours.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Check **capillary glucose and SpO2** before any sedation.",
+            "Do an **ECG** before haloperidol; avoid it if QTc exceeds 500 ms.",
+            "Check **CK and potassium** after restraint or severe struggling.",
+            "Order **CT head** for injury, focal signs or new onset after 40-50.",
+            "Do a **lumbar puncture** for fever with confusion.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**De-escalation** first: one speaker, calm voice, two arm-lengths away.",
+            "Offer **choices**, food, water and a quiet room.",
+            "Set **clear limits** without threats.",
+            "Offer **oral lorazepam 1-2 mg** or promethazine 25-50 mg.",
+            "The goal is **calm, not unconscious**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "IM option one: **lorazepam 1-2 mg**, best if naive or no ECG.",
+            "IM option two: **haloperidol 5 mg plus promethazine 25-50 mg**.",
+            "Never give **IM olanzapine within 1 hour** of an IM benzodiazepine.",
+            "Monitor vitals **hourly**, or every 15 minutes if high risk.",
+            "Give **flumazenil** if respiratory rate falls below 10.",
+            "Restrain **supine**, never with pressure on the chest or back.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Elderly**: lorazepam or haloperidol 0.5-1 mg; avoid antipsychotics in Lewy body dementia.",
+            "**Pregnancy**: short-acting drugs and never prone restraint.",
+            "**Children**: de-escalate; use lorazepam if a drug is needed.",
+            "**Alcohol intoxication**: haloperidol; **withdrawal**: benzodiazepine.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**MHCA s94** allows emergency treatment without consent for 72 hours, never ECT.",
+            "**s97** bans seclusion; restraint needs psychiatrist authorisation.",
+            "**s89** supported admission lasts up to 30 days.",
+            "Debrief patient and staff; hold a **formal review within 72 hours**.",
+            "A threat to a **named person** may justify breaching confidentiality.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ACEP 2023** supports benzodiazepine plus antipsychotic combinations and ketamine.",
+            "**ACEP 2023** dropped the term excited delirium.",
+            "**BNS 2023** Section 22 replaced IPC 84 from July 2024.",
+            "The **Supreme Court task force (2024)** set hospital safety measures.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Rapid tranquillisation drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Lorazepam", "1-2 mg oral or IM", "Repeat after 30-60 min", "Respiratory depression; flumazenil"],
+            ["Promethazine", "25-50 mg oral or IM", "Repeat once after 1-2 h", "Sedation, anticholinergic"],
+            ["Haloperidol + promethazine", "5 mg + 25-50 mg IM", "Repeat after 30-60 min; haloperidol max 20 mg/24 h", "Dystonia, QTc, NMS"],
+            ["Olanzapine", "10 mg IM", "Repeat after 2 h", "Not within 1 h of IM benzodiazepine"],
+            ["Midazolam", "5-10 mg IM", "Short-acting", "Respiratory depression"],
+            ["Ketamine", "4-5 mg/kg IM", "Single dose, ED only", "Laryngospasm, emergence reactions"],
+          ],
+        },
+        {
+          heading: "Differential diagnosis",
+          columns: ["Cause", "Clue", "Drug if needed"],
+          rows: [
+            ["Delirium", "Fluctuating, inattentive", "Low-dose haloperidol; treat cause"],
+            ["Alcohol withdrawal", "Tremor, sweating, 6-96 h after drink", "Benzodiazepine + thiamine"],
+            ["Alcohol intoxication", "Smell, ataxia, slurred speech", "Haloperidol"],
+            ["Stimulants", "Dilated pupils, hyperthermia", "Benzodiazepine"],
+            ["Psychosis or mania", "Clear sensorium, delusions", "Own antipsychotic or lorazepam"],
+          ],
+        },
+        {
+          heading: "MHCA 2017 sections",
+          columns: ["Section", "Provision"],
+          rows: [
+            ["s89", "Supported admission up to 30 days"],
+            ["s94", "Emergency treatment up to 72 hours, no ECT"],
+            ["s95", "No chaining, no unmodified ECT"],
+            ["s97", "Restraint authorised by psychiatrist; no seclusion"],
+            ["s100", "Police bring person to hospital within 24 hours"],
+            ["s115", "Attempted suicide presumed severe stress"],
+          ],
+        },
+      ],
+      remember: [
+        "**Glucose and SpO2 before sedation**.",
+        "**Talk, tablet, injection, restraint** - in that order.",
+        "Never **haloperidol alone** in the naive patient; add promethazine.",
+        "**Calm, not asleep**: BARS 4.",
+        "**No prone restraint**, no pressure on chest or back.",
+        "**s94 = 72 hours**, s97 = no seclusion, s95 = no chaining.",
+        "**Alcohol intoxication: haloperidol; withdrawal: benzodiazepine**.",
+      ],
+    },
+  },
 };
 
 export default revision;
