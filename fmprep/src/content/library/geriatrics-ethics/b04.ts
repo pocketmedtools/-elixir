@@ -196,22 +196,15 @@ topics.push({
       ],
     },
     {
-      heading: "Referral, follow-up and monitoring",
+      heading: "Referral, follow-up, prevention and programme link",
       points: [
         "**Refer urgently** (same week, or 2-week cancer pathway) for alarm features: rectal bleeding, iron-deficiency anaemia, weight loss, an abdominal or rectal mass, or new change in bowel habit after 50. [AGA-ACG 2023]",
         "**Refer to gastroenterology/anorectal physiology** for refractory constipation after 2 laxative classes, suspected dyssynergia, or FI not improved after 3 months of first-line care. [ACG Anorectal 2021]",
         "**Refer to colorectal surgery** for rectal prolapse, large symptomatic rectocele, a sphincter defect suitable for repair, or for **sacral neuromodulation** in refractory FI. [ASCRS FI 2023]",
         "**Review at 2-4 weeks** after starting or changing laxatives: bowel diary, Bristol type, side effects, and then **step down** to the lowest effective dose. [Hazzard 8e]",
         "**Monitor** potassium and creatinine in long-term stimulant or high-dose osmotic use in the frail, magnesium if on magnesium salts with low eGFR, and weight and hydration. [Hazzard 8e]",
-        "**Re-review every new drug** for bowel effects, and include the bowel chart in every home or nursing visit for dependent patients. [STOPP/START v3 2023]",
-      ],
-    },
-    {
-      heading: "Prevention, counselling and programme link",
-      points: [
         "**Counsel**: a regular unhurried morning toilet time, footstool posture, fibre-rich traditional diet (dal, whole wheat, millets, vegetables, fruit), adequate water and daily walking. [BDA 2025]",
         "**Explain that daily motion is not essential**: anything from 3 a day to 3 a week can be normal; chasing a daily motion drives laxative misuse in Indian elders. [ISG-IMFDA Consensus 2018]",
-        "**Prescribe a laxative with every regular opioid** and review the need for every anticholinergic drug, iron and calcium supplement at each visit. [STOPP/START v3 2023]",
         "**Ask about FI routinely** in every older person, diabetic, post-stroke patient and woman with multiple deliveries - patients rarely volunteer it. [ASCRS FI 2023]",
         "**NPHCE** provides geriatric OPDs and wards at district hospitals and home-based care through **Ayushman Arogya Mandir** teams; bowel care, commodes and continence products can be organised through them and the PHC. [NPHCE MoHFW]",
         "**Carer training**: recognising impaction, giving suppositories, skin care, toileting schedules and when to seek help - and screening the carer for burden. [Hazzard 8e]",
