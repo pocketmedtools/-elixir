@@ -29,6 +29,7 @@ export const TOOL_SECTIONS: {
     heading: "Medicine",
     tools: [
       { id: "crCl", title: "Creatinine Clearance" },
+      { id: "egfr", title: "eGFR (Adult, CKD stage)" },
       { id: "insulin", title: "Insulin" },
       { id: "regimen", title: "Polypharm" },
       { id: "bmi", title: "BMI" },

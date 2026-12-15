@@ -14,7 +14,7 @@ import { APK_URL, isWebsite } from "../lib/platform";
 import ToolIcon, { TOOL_TEXT } from "./ToolIcon";
 
 export type MenuTarget =
-  | "home" | "pedDose" | "growth" | "bp" | "nbWeight" | "hol" | "bili" | "bmi" | "crCl" | "ascvd" | "regimen" | "insulin" | "ob" | "ancScan" | "bishop" | "calc" | "calendar" | "notes" | "timer" | "saved" | "report";
+  | "home" | "pedDose" | "growth" | "bp" | "nbWeight" | "hol" | "bili" | "bmi" | "crCl" | "egfr" | "ascvd" | "regimen" | "insulin" | "ob" | "ancScan" | "bishop" | "calc" | "calendar" | "notes" | "timer" | "saved" | "report";
 
 const LINK_GROUPS: {
   heading: string | null;
@@ -37,6 +37,7 @@ const LINK_GROUPS: {
     heading: "Medicine",
     links: [
       { id: "crCl", label: "Creatinine Clearance" },
+      { id: "egfr", label: "eGFR (Adult)" },
       { id: "insulin", label: "Insulin" },
       { id: "regimen", label: "Polypharm" },
       { id: "bmi", label: "BMI" },

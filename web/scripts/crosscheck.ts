@@ -39,6 +39,7 @@ import {
 import { IG_BIOMETRY_TABLES } from "./data/igBiometryTables";
 import { BISHOP_ITEMS, bishopTotal, bishopPlan } from "../src/lib/bishopMath";
 import { evaluate } from "../src/lib/calcMath";
+import { egfrCreatinine, egfrCreatinineCystatin, aStage, kdigoRisk, kidneyPlan, gStage, UMOL_PER_MGDL, MGG_PER_MGMMOL } from "../src/lib/egfrMath";
 import { pceRisk, pceSum, pceOptimalRisk, preventRisk, riskBand, statinPlan, statinAdvice, MMOL_TO_MGDL, type PceInput, type PreventInput } from "../src/lib/ascvdMath";
 import { PREVENT_10YR, PREVENT_30YR } from "../src/lib/preventCoefficients";
 import { isoFromParts } from "../src/components/DateDMY";
@@ -930,6 +931,73 @@ tool("ASCVD — PCE 2013 + PREVENT 2023 (published examples, independent oracle,
     const want = pl.statin === "none" ? "no" : pl.statin === "consider-moderate" ? "consider" : "start";
     check(a.decision === want && (a.decision === "no") === (a.dose === null) && a.answer.length > 0, () => `advice ${JSON.stringify(o)}`);
   }
+});
+
+// ---------- eGFR (adult): CKD-EPI 2021 creatinine and creatinine–cystatin C, KDIGO ----------
+tool("eGFR adult — CKD-EPI 2021 Cr and Cr–CysC (independent oracle), KDIGO G/A/risk, referral", (check) => {
+  // Oracle written in the piecewise form used by an independent implementation
+  // (PyPI 'medcalc' 0.4.0, Inker NEJM 2021) — not the min/max form of the app.
+  const oracleCr = (male: boolean, age: number, scr: number) => {
+    const k = male ? 0.9 : 0.7;
+    const a = scr <= k ? (male ? -0.302 : -0.241) : -1.2;
+    return 142 * (scr / k) ** a * 0.9938 ** age * (male ? 1 : 1.012);
+  };
+  const oracleCrCys = (male: boolean, age: number, scr: number, cys: number) => {
+    const k = male ? 0.9 : 0.7;
+    const a = scr <= k ? (male ? -0.144 : -0.219) : -0.544;
+    const b = cys <= 0.8 ? -0.323 : -0.778;
+    return 135 * (scr / k) ** a * (cys / 0.8) ** b * 0.9961 ** age * (male ? 1 : 0.963);
+  };
+  for (let n = 0; n < 4000; n++) {
+    const male = rnd() < 0.5, sex = male ? "Male" as const : "Female" as const;
+    const age = Math.round(uni(18, 100));
+    const scr = Math.round(uni(0.2, 15) * 100) / 100;
+    const cys = Math.round(uni(0.4, 7) * 100) / 100;
+    const c = egfrCreatinine(sex, age, scr), cc = egfrCreatinineCystatin(sex, age, scr, cys);
+    check(c.ok && Math.abs(c.egfr - oracleCr(male, age, scr)) <= 0.051, () => `eGFR Cr ${sex} ${age} ${scr}: ${c.ok && c.egfr} vs ${oracleCr(male, age, scr).toFixed(2)}`);
+    check(cc.ok && Math.abs(cc.egfr - oracleCrCys(male, age, scr, cys)) <= 0.051, () => `eGFR CrCys ${sex} ${age} ${scr}/${cys}: ${cc.ok && cc.egfr} vs ${oracleCrCys(male, age, scr, cys).toFixed(2)}`);
+    // µmol/L entry gives the same eGFR as mg/dL.
+    const u = egfrCreatinine(sex, age, (scr * UMOL_PER_MGDL) / UMOL_PER_MGDL);
+    check(u.ok && c.ok && u.egfr === c.egfr, () => "µmol/L round trip");
+    // Higher creatinine or cystatin never raises eGFR; older age never raises it.
+    const c2 = egfrCreatinine(sex, age, scr + 0.1), cc2 = egfrCreatinineCystatin(sex, age, scr, cys + 0.1), c3 = egfrCreatinine(sex, Math.min(age + 1, 120), scr);
+    check(c2.ok && c.ok && c2.egfr <= c.egfr && cc2.ok && cc.ok && cc2.egfr <= cc.egfr && c3.ok && c3.egfr <= c.egfr, () => `eGFR monotonic ${sex} ${age} ${scr} ${cys}`);
+    // Plan never shows NaN / undefined and refers exactly when eGFR <30 or ACR ≥300.
+    if (c.ok) {
+      const acr = rnd() < 0.3 ? null : Math.round(uni(0, 3000));
+      const pl = kidneyPlan(c.egfr, acr);
+      check(!/NaN|undefined|Infinity/.test(JSON.stringify(pl)), () => `plan text ${c.egfr} ${acr}`);
+      check(pl.refer === (c.egfr < 30 || (acr != null && acr >= 300)), () => `referral rule eGFR ${c.egfr} ACR ${acr}`);
+    }
+  }
+  // Worked values computed by hand from the published equation.
+  const m50 = egfrCreatinine("Male", 50, 1.0), f60 = egfrCreatinine("Female", 60, 0.7);
+  check(m50.ok && m50.egfr === 91.7, () => `50 M Cr 1.0 → ${m50.ok && m50.egfr} (want 91.7)`);
+  check(f60.ok && Math.abs(f60.egfr - 142 * 0.9938 ** 60 * 1.012) < 0.051, () => `60 F Cr 0.7 → ${f60.ok && f60.egfr}`);
+  // Impossible input is refused, never calculated.
+  for (const [a, cr] of [[17, 1], [121, 1], [50, 0.05], [50, 26], [50, NaN], [NaN, 1], [50, -1]] as const)
+    check(!egfrCreatinine("Male", a, cr).ok, () => `refuse age ${a} Cr ${cr}`);
+  for (const cy of [0.1, 11, NaN, -1]) check(!egfrCreatinineCystatin("Female", 50, 1, cy).ok, () => `refuse cystatin ${cy}`);
+  // Albuminuria categories and unit conversion.
+  for (const [v, st] of [[0, "A1"], [29.9, "A1"], [30, "A2"], [300, "A2"], [300.1, "A3"], [5000, "A3"]] as const)
+    check(aStage(v).stage === st, () => `ACR ${v} → ${aStage(v).stage}`);
+  check(aStage(3 * MGG_PER_MGMMOL).stage === "A1" && aStage(3.4 * MGG_PER_MGMMOL).stage === "A2" && aStage(34 * MGG_PER_MGMMOL).stage === "A3", () => "ACR mg/mmol conversion");
+  // KDIGO heat map, written out independently.
+  const HEAT: Record<string, string> = {
+    G1A1: "low", G1A2: "moderate", G1A3: "high", G2A1: "low", G2A2: "moderate", G2A3: "high",
+    G3aA1: "moderate", G3aA2: "high", G3aA3: "veryHigh", G3bA1: "high", G3bA2: "veryHigh", G3bA3: "veryHigh",
+    G4A1: "veryHigh", G4A2: "veryHigh", G4A3: "veryHigh", G5A1: "veryHigh", G5A2: "veryHigh", G5A3: "veryHigh",
+  };
+  for (const [k, v] of Object.entries(HEAT)) {
+    const g = k.slice(0, k.indexOf("A")) as Parameters<typeof kdigoRisk>[0], a = k.slice(k.indexOf("A")) as Parameters<typeof kdigoRisk>[1];
+    check(kdigoRisk(g, a) === v, () => `heat map ${k}`);
+  }
+  for (const [e, st] of [[90, "G1"], [89.9, "G2"], [60, "G2"], [59.9, "G3a"], [45, "G3a"], [44.9, "G3b"], [30, "G3b"], [29.9, "G4"], [15, "G4"], [14.9, "G5"]] as const)
+    check(gStage(e).stage === st, () => `G stage ${e}`);
+  check(/Normal/.test(kidneyPlan(95, 10).headline) && !kidneyPlan(95, 10).refer, () => "G1A1 normal");
+  check(kidneyPlan(95, 50).headline.includes("G1A2"), () => "G1A2 is CKD");
+  check(kidneyPlan(40, 400).refer && /3–4 times/.test(kidneyPlan(40, 400).monitor), () => "G3bA3 refer, 3–4×/yr");
+  check(kidneyPlan(29.9, null).refer && !kidneyPlan(30, null).refer, () => "refer below 30");
 });
 
 // ---------- report ----------
