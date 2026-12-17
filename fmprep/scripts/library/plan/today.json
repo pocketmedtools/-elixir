@@ -1,170 +1,191 @@
 [
  {
-  "subject": "emergency",
-  "batch": "b02",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b02.md",
-  "topics": [
-   {
-    "id": "emergency-emergency-airway",
-    "title": "Emergency Airway Management",
-    "pyq": 0
-   },
-   {
-    "id": "emergency-emergency-drugs",
-    "title": "Emergency Drugs and Infusions",
-    "pyq": 0
-   },
-   {
-    "id": "emergency-medicolegal-emergency",
-    "title": "Medicolegal Cases in the Emergency Department",
-    "pyq": 0
-   },
-   {
-    "id": "emergency-pediatric-emergency",
-    "title": "Paediatric Emergencies and Resuscitation",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "emergency",
-  "batch": "b03",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b03.md",
-  "topics": [
-   {
-    "id": "emergency-paracetamol-overdose",
-    "title": "Paracetamol Overdose",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "neurology",
-  "batch": "b06",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b06.md",
-  "topics": [
-   {
-    "id": "neurology-neuropathic-pain",
-    "title": "Neuropathic Pain Management",
-    "pyq": 0
-   },
-   {
-    "id": "neurology-neurological-examination",
-    "title": "Neurological Examination in Primary Care",
-    "pyq": 0
-   },
-   {
-    "id": "neurology-headache-red-flags-imaging",
-    "title": "Secondary Headache: Red Flags and When to Image",
-    "pyq": 0
-   },
-   {
-    "id": "neurology-radiculopathy",
-    "title": "Cervical and Lumbar Radiculopathy",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "symptom-approach",
+  "subject": "fm-principles",
   "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-symptom-approach-b05.md",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-fm-principles-b05.md",
   "topics": [
    {
-    "id": "symptom-approach-medically-unexplained-symptoms",
-    "title": "Medically Unexplained Symptoms",
+    "id": "fm-principles-home-visits",
+    "title": "Home Visits in Family Practice",
     "pyq": 0
-   },
+   }
+  ]
+ },
+ {
+  "subject": "preventive",
+  "batch": "b07",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-preventive-b07.md",
+  "topics": [
    {
-    "id": "symptom-approach-red-flags-cancer",
-    "title": "Recognising Cancer Early in Primary Care",
+    "id": "preventive-ncd-risk-screening",
+    "title": "Population-Based NCD Screening",
     "pyq": 0
-   },
+   }
+  ]
+ },
+ {
+  "subject": "cardiovascular",
+  "batch": "b13",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-cardiovascular-b13.md",
+  "topics": [
    {
-    "id": "symptom-approach-polyuria-polydipsia",
-    "title": "Polyuria and Polydipsia",
+    "id": "cardiovascular-hypertension-special-groups",
+    "title": "Hypertension in Special Groups",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "gastro-hepatology",
+  "batch": "b13",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gastro-hepatology-b13.md",
+  "topics": [
+   {
+    "id": "gastro-hepatology-h-pylori",
+    "title": "Helicobacter pylori Infection",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "psychiatry",
-  "batch": "b06",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b06.md",
+  "batch": "b07",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b07.md",
   "topics": [
    {
-    "id": "psychiatry-psychiatric-examination",
-    "title": "Mental State Examination and Psychiatric History",
+    "id": "psychiatry-ocd",
+    "title": "Obsessive-Compulsive Disorder",
+    "pyq": 0
+   },
+   {
+    "id": "psychiatry-ptsd-adjustment",
+    "title": "Adjustment Disorder, Acute Stress and PTSD",
+    "pyq": 0
+   },
+   {
+    "id": "psychiatry-grief-bereavement",
+    "title": "Grief and Bereavement Care",
     "pyq": 0
    }
   ]
  },
  {
-  "subject": "eye-ent",
+  "subject": "musculoskeletal",
   "batch": "b08",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b08.md",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b08.md",
   "topics": [
    {
-    "id": "eye-ent-dental-problems",
-    "title": "Common Dental Problems in Primary Care",
+    "id": "musculoskeletal-shoulder-dislocation",
+    "title": "Shoulder Dislocation",
     "pyq": 0
    },
    {
-    "id": "eye-ent-ent-examination",
-    "title": "ENT Examination in Primary Care",
+    "id": "musculoskeletal-osteoarthritis-hip-hand",
+    "title": "Osteoarthritis of Hip and Hand",
     "pyq": 0
    },
    {
-    "id": "eye-ent-eye-examination",
-    "title": "Eye Examination in Primary Care",
+    "id": "musculoskeletal-joint-injection",
+    "title": "Joint and Soft-Tissue Injection Techniques",
     "pyq": 0
    }
   ]
  },
  {
-  "subject": "renal-urology",
-  "batch": "b06",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b06.md",
+  "subject": "gynaecology",
+  "batch": "b07",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b07.md",
   "topics": [
    {
-    "id": "renal-urology-urinalysis-interpretation",
-    "title": "Urinalysis and Renal Function Tests Interpretation",
+    "id": "gynaecology-sterilisation",
+    "title": "Female and Male Sterilisation",
+    "pyq": 0
+   },
+   {
+    "id": "gynaecology-premenstrual-syndrome",
+    "title": "Premenstrual Syndrome and PMDD",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "emergency",
+  "batch": "b04",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b04.md",
+  "topics": [
+   {
+    "id": "emergency-paraquat-aluminium-phosphide",
+    "title": "Aluminium Phosphide and Paraquat Poisoning",
+    "pyq": 0
+   },
+   {
+    "id": "emergency-corrosive-hydrocarbon-ingestion",
+    "title": "Corrosive and Hydrocarbon Ingestion",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "surgery-office",
-  "batch": "b08",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b08.md",
-  "topics": [
-   {
-    "id": "surgery-office-diabetic-perioperative",
-    "title": "Perioperative Management of Diabetes and Anticoagulation",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "pediatrics",
   "batch": "b09",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b09.md",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b09.md",
   "topics": [
    {
-    "id": "pediatrics-paediatric-drug-dosing",
-    "title": "Paediatric Prescribing and Drug Dosing",
+    "id": "surgery-office-excision-skin-lesions",
+    "title": "Excision of Skin Lesions",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "geriatrics-ethics",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b04.md",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b05.md",
   "topics": [
    {
-    "id": "geriatrics-ethics-constipation-elderly",
-    "title": "Constipation and Faecal Incontinence in the Elderly",
+    "id": "geriatrics-ethics-sleep-elderly",
+    "title": "Sleep Problems in Older Adults",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "renal-urology",
+  "batch": "b07",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b07.md",
+  "topics": [
+   {
+    "id": "renal-urology-catheter-associated-uti",
+    "title": "Catheter-Associated UTI and Long-Term Catheter Care",
+    "pyq": 0
+   },
+   {
+    "id": "renal-urology-ckd-anaemia-mbd",
+    "title": "Anaemia and Mineral Bone Disease in CKD",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "eye-ent",
+  "batch": "b09",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b09.md",
+  "topics": [
+   {
+    "id": "eye-ent-pterygium-pinguecula",
+    "title": "Pterygium, Pinguecula and Ocular Surface Disorders",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "pediatrics",
+  "batch": "b10",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b10.md",
+  "topics": [
+   {
+    "id": "pediatrics-infant-formula-feeding",
+    "title": "Infant Formula and Feeding Difficulties",
     "pyq": 0
    }
   ]
