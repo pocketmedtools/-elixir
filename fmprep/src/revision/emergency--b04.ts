@@ -204,6 +204,207 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "emergency-corrosive-hydrocarbon-ingestion": {
+    checked: "2026-10",
+    updated: [
+      "CT-first grading in severe adult caustic ingestion (Chirica, Lancet 2017 and later reviews): absent wall enhancement predicts surgery",
+      "AACT/EAPCCT position statements: no ipecac, no routine lavage, charcoal useless in corrosives and hydrocarbons",
+      "ESPGHAN/ESGE 2017: symptom-based endoscopy in children after accidental ingestion",
+      "National Suicide Prevention Strategy (MoHFW 2022) and kerosene-free PDS with PM Ujjwala Yojana LPG (2016-2023)",
+    ],
+    master: {
+      heading: "Corrosive and hydrocarbon ingestion: what to write",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Corrosive: acid or alkali (pH under 2 or over 12) causing GI necrosis; hydrocarbon: petroleum products whose main danger is aspiration"],
+        ["Indian burden", "Adult intentional acid ingestion; commonest cause of benign oesophageal and pyloric stricture in young adults; kerosene in toddlers"],
+        ["Acid vs alkali", "Acid: coagulation necrosis, eschar, stomach; alkali: liquefaction necrosis, deep, oesophagus"],
+        ["Healing phases", "Necrosis days 1-4, weakest wall days 3-14, stricture from week 3"],
+        ["Clinical", "Drooling, dysphagia, stridor, haematemesis; normal lips do not exclude oesophageal burn"],
+        ["Investigations", "ABG, erect X-ray for free air, endoscopy 12-48 h (Zargar), CECT in severe adults"],
+        ["Zargar", "0 normal, 1 oedema, 2a superficial, 2b deep/circumferential, 3a focal necrosis, 3b extensive necrosis"],
+        ["First aid", "Four no's: no emesis, lavage, charcoal, neutralisation; airway, nil by mouth, PPI, opioid"],
+        ["Grade-based care", "0-1 diet; 2a soft diet; 2b-3 nasojejunal feeding, ICU; perforation or CT III surgery"],
+        ["Hydrocarbon", "Aspiration pneumonitis; observe 6 h, chest X-ray; oxygen, no steroids, no antibiotics"],
+        ["Sniffing death", "Catecholamine-sensitised myocardium; beta-blocker for VT, avoid adrenaline"],
+        ["Late complications", "Stricture 3-8 weeks, pyloric stenosis, carcinoma (surveil from 15-20 years)"],
+        ["Prevention", "No drink-bottle storage, acid-sale rules (Supreme Court 2013), LPG, NSPS 2022"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Corrosive ingestion: first 48 hours",
+        steps: [
+          { label: "Airway check: stridor, hoarseness, drooling", detail: "Early intubation under direct vision", tone: "warn" },
+          { label: "Four no's", detail: "No emesis, lavage, charcoal or neutralisation", tone: "warn" },
+          { label: "Nil by mouth, IV fluids, IV PPI, opioid", detail: "Pantoprazole 40 mg IV 12-hourly; morphine 0.1 mg/kg" },
+          { label: "Erect X-ray: free air?", detail: "Yes: surgery", tone: "decision" },
+          { label: "Severe adult: CECT", detail: "No wall enhancement: resection", tone: "decision" },
+          { label: "Endoscopy 12-48 h, Zargar grade", detail: "Avoid days 5-15" },
+          { label: "Grade-based diet and follow-up", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Management by Zargar grade",
+        root: "Endoscopy at 12-48 hours",
+        arms: [
+          { label: "Grade 0-1", tone: "good", steps: ["Oral diet in 24-48 h", "Discharge", "No stricture expected"] },
+          { label: "Grade 2a", tone: "neutral", steps: ["Soft diet", "PPI", "Short stay"] },
+          { label: "Grade 2b-3a", tone: "decision", steps: ["Nil by mouth, nasojejunal feeding", "ICU or HDU", "Contrast swallow at 3 weeks", "Dilatation from 3-6 weeks"] },
+          { label: "Grade 3b / CT grade III", tone: "warn", steps: ["Watch for perforation", "Emergency oesophagectomy or gastrectomy", "High mortality"] },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Hydrocarbon (kerosene) ingestion",
+        steps: [
+          { label: "No emesis, no lavage, no charcoal", tone: "warn" },
+          { label: "Remove soiled clothes, wash skin" },
+          { label: "Symptoms: cough, tachypnoea, low SpO2?", tone: "decision" },
+          { label: "Asymptomatic: observe 6 h", detail: "SpO2 and chest X-ray at 6 h; normal = discharge", tone: "good" },
+          { label: "Symptomatic: admit", detail: "Oxygen, salbutamol, CPAP or ventilation; no steroids or antibiotics" },
+          { label: "VT after solvent sniffing", detail: "Beta-blocker; avoid adrenaline", tone: "warn" },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Corrosives** are acids or alkalis with pH under 2 or over 12.",
+            "In India, adults usually drink **acids** (toilet cleaner, battery acid) intentionally.",
+            "Corrosive stricture is the commonest **benign stricture** in young Indian adults.",
+            "**Kerosene** is a classic accidental poison in toddlers, stored in drink bottles.",
+            "Hydrocarbon danger is **aspiration**, not gut absorption.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Acid**: coagulation necrosis with eschar; stomach antrum worst hit.",
+            "**Alkali**: liquefaction necrosis; deep oesophageal injury continues for hours.",
+            "Wall is **weakest at days 3-14**; strictures form from week 3.",
+            "Kerosene's low viscosity lets it spread into lungs and **dissolve surfactant**.",
+            "Halogenated solvents **sensitise the heart** to catecholamines, causing VF.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Drooling, dysphagia, odynophagia, chest or epigastric pain after corrosives.",
+            "**Stridor or hoarseness** means laryngeal injury; plan the airway now.",
+            "**Normal lips** do not exclude a burnt oesophagus.",
+            "Kerosene: cough or choking at ingestion signals aspiration; symptoms within 6 hours.",
+            "Perforation: surgical emphysema, peritonitis, fever and shock.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Blood gas, lactate, renal function, coagulation; calcium in hydrofluoric acid.",
+            "**Erect X-ray** for free air at arrival.",
+            "**Endoscopy at 12-48 hours**; avoid days 5-15.",
+            "**CECT** in severe adults; absent wall enhancement means transmural necrosis.",
+            "Kerosene: **chest X-ray at 6 hours** with pulse oximetry.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Four no's**: no emesis, no lavage, no charcoal, no neutralisation.",
+            "Early intubation by an expert if stridor; never a blind NG tube.",
+            "Nil by mouth, IV fluids, **IV pantoprazole** and opioid analgesia.",
+            "Irrigate eyes and skin with water for at least 15-30 minutes.",
+            "Asymptomatic kerosene child: observe 6 hours, discharge if X-ray normal.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Grade 0-1: diet in 24-48 hours; grade 2a: soft diet.",
+            "Grade 2b-3: **nasojejunal feeding** or jejunostomy, ICU care.",
+            "Perforation or **CT grade III**: emergency resection.",
+            "**Steroids not recommended** for adult stricture prevention.",
+            "Hydrocarbon pneumonitis: oxygen, salbutamol, CPAP; no steroids, no prophylactic antibiotics.",
+            "Hydrofluoric acid: **calcium gluconate** IV and gel.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Stricture** at 3-8 weeks; acids also cause gastric outlet obstruction.",
+            "Oesophageal **carcinoma** risk rises 1000-3000-fold after 15-40 years.",
+            "Red flags: stridor, haematemesis, free air, acidosis, hypoxia.",
+            "Kerosene: pneumatocoele, pneumothorax, ARDS.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer intentional ingestions to a centre with endoscopy, CT and surgery.",
+            "Contrast swallow at 3 weeks; **dilatation** from 3-6 weeks.",
+            "Surveillance endoscopy from 15-20 years, every 1-3 years.",
+            "Psychiatric review, MLC and **Tele MANAS 14416** after intentional ingestion.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**CT-first** grading for severe adult ingestion guides surgery decisions.",
+            "Children: symptom-based endoscopy (ESPGHAN/ESGE 2017).",
+            "Acid sale rules (Supreme Court 2013) and **LPG under Ujjwala** reduce exposures.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in corrosive and hydrocarbon ingestion",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Pantoprazole", "40 mg IV 12-hourly", "While nil by mouth", "Headache, diarrhoea"],
+            ["Morphine", "0.1 mg/kg IV titrated", "As needed", "Respiratory depression"],
+            ["Calcium gluconate 10%", "10-20 mL IV slowly (HF acid)", "Repeat by calcium, ECG", "Extravasation, bradycardia"],
+            ["Salbutamol", "2.5-5 mg nebulised", "4-6 hourly", "Tachycardia, low potassium"],
+            ["Esmolol", "500 microgram/kg IV, then 50-300 microgram/kg/min", "Titrate to rhythm", "Hypotension, bradycardia"],
+            ["Dexamethasone", "0.15-0.6 mg/kg IV for airway oedema", "Short course", "Not for adult stricture prevention"],
+          ],
+        },
+        {
+          heading: "Zargar grading",
+          columns: ["Grade", "Finding", "Outcome"],
+          rows: [
+            ["0-1", "Normal or oedema, hyperaemia", "Heals, diet early"],
+            ["2a", "Superficial ulcers, erosions", "Heals"],
+            ["2b", "Deep or circumferential ulcers", "Stricture 70-100%"],
+            ["3a", "Scattered small necrosis", "Stricture 70-100%"],
+            ["3b", "Extensive necrosis", "Perforation, surgery, death"],
+          ],
+        },
+        {
+          heading: "Acid versus alkali versus kerosene",
+          columns: ["Feature", "Acid", "Alkali", "Kerosene"],
+          rows: [
+            ["Necrosis / injury", "Coagulation", "Liquefaction", "Chemical pneumonitis"],
+            ["Organ", "Stomach", "Oesophagus", "Lung"],
+            ["Late problem", "Pyloric stenosis", "Stricture, cancer", "Pneumatocoele"],
+            ["Key test", "Endoscopy, CT", "Endoscopy, CT", "Chest X-ray at 6 h"],
+          ],
+        },
+      ],
+      remember: [
+        "**Four no's**: emesis, lavage, charcoal, neutralisation.",
+        "**Acid-Coagulation-Stomach; Alkali-Liquefaction-Oesophagus.**",
+        "Endoscopy **12-48 h**; never days 5-15.",
+        "**Zargar 2b** or worse means stricture.",
+        "**CHAMP** hydrocarbons are systemic: Camphor, Halogenated, Aromatic, Metals, Pesticides.",
+        "Kerosene: **6 hours, X-ray, SpO2** - then home if normal.",
+        "Sniffer with VT: **beta-blocker, not adrenaline**.",
+      ],
+    },
+  },
 };
 
 export default revision;

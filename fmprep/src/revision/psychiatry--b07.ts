@@ -216,6 +216,210 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "psychiatry-ptsd-adjustment": {
+    checked: "2026-10",
+    updated: [
+      "VA/DoD PTSD and Acute Stress Disorder guideline (2023): CPT, PE and EMDR first line; sertraline, paroxetine, fluoxetine, venlafaxine; against benzodiazepines, cannabis and antipsychotic monotherapy.",
+      "WHO mhGAP guideline update (2023): trauma-focused CBT and EMDR for PTSD, psychological first aid after trauma, no benzodiazepines for acute stress.",
+      "ICD-11 CDDR (2024): complex PTSD added; acute stress reaction classed as a normal response; adjustment disorder onset within 1 month.",
+      "WFSBP version 3 (2023): SSRIs and venlafaxine first-line drugs; prazosin for nightmares with mixed evidence.",
+      "US FDA (August 2024) declined MDMA-assisted therapy for PTSD; not a standard treatment.",
+      "BNSS 2023 (in force July 2024) replaced CrPC; free treatment of sexual violence survivors continues under Section 397.",
+    ],
+    master: {
+      heading: "Master revision table - adjustment disorder, acute stress and PTSD",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Stress-related disorders need a stressor: **adjustment** (ordinary stressor), **acute stress** (days to 1 month), **PTSD** (over 1 month after extreme threat). [ICD-11, DSM-5-TR]"],
+        ["Epidemiology", "PTSD lifetime **3.9%** (WMH); women **2x**; conditional risk about 4-5%, about **1 in 5 after rape**; India stress-related disorders **3.5%** (NMHS)."],
+        ["Risk factors", "Prior trauma, female sex, interpersonal violence, peritraumatic dissociation; **poor social support** is the strongest."],
+        ["Pathophysiology", "Failed fear extinction; **amygdala up, vmPFC down, hippocampus small**; noradrenaline excess; low cortisol with sensitive receptors; FKBP5."],
+        ["Criteria", "DSM: A + intrusion 1, avoidance 1, negative mood 2, arousal 2, **over 1 month**; ICD-11: re-experiencing in present, avoidance, current threat."],
+        ["Time rules", "ASD **3 days to 1 month**; PTSD **over 1 month**; delayed **6 months or more**; adjustment onset within **1 month (ICD) / 3 months (DSM)**, resolves within 6 months."],
+        ["Complex PTSD", "PTSD plus **affect dysregulation, negative self-concept, relationship difficulty** after prolonged inescapable trauma (ICD-11 only)."],
+        ["Screening", "**PC-PTSD-5** 3 or more positive; **PCL-5** 31-33 or more; ITQ for complex PTSD; PHQ-9, AUDIT and suicide."],
+        ["Early care", "**PFA: Look, Listen, Link**; active monitoring for 1 month; **no debriefing, no benzodiazepines**."],
+        ["First line", "**Trauma-focused therapy**: CPT about 12 sessions, PE 8-15, TF-CBT, EMDR."],
+        ["Drugs", "**Sertraline 50-200 mg, paroxetine 20-50 mg**, fluoxetine 20-60 mg, venlafaxine XR 75-300 mg; 8-12 week trial, continue 6-12 months; **prazosin** for nightmares."],
+        ["Adjustment disorder", "Supportive counselling, **problem-solving therapy**, practical help; drugs only for targeted symptoms."],
+        ["Special groups", "Children: TF-CBT with caregiver, **no SSRIs for PTSD**; pregnancy: sertraline; survivors of violence: safety, One Stop Centre, POCSO reporting."],
+        ["Disaster role", "IASC pyramid; NDMA 2009 psychosocial guidelines; train ASHAs in PFA; refer via DMHP; **Tele-MANAS 14416**."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "After a traumatic event - from first contact to diagnosis",
+        steps: [
+          { label: "Trauma survivor seen in first days", detail: "Treat injuries; ensure safety; psychological first aid", tone: "good" },
+          { label: "Red flags? Suicide, psychosis, head injury, unsafe home", detail: "Yes: urgent referral or admission", tone: "warn" },
+          { label: "Active monitoring", detail: "No debriefing, no benzodiazepines; review at 2-4 weeks" },
+          { label: "Symptoms persist beyond 1 month?", detail: "Screen with PC-PTSD-5, measure with PCL-5", tone: "decision" },
+          { label: "Intrusion, avoidance, current threat present", detail: "PTSD; with self-organisation problems: complex PTSD" },
+          { label: "Ordinary stressor, no intrusion, failure to adapt", detail: "Adjustment disorder; problem-solving and support" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment ladder for PTSD",
+        steps: [
+          { label: "Psychoeducation, sleep, routine, social support", detail: "Avoid alcohol; normalise reactions", tone: "good" },
+          { label: "Trauma-focused psychotherapy", detail: "CPT about 12 sessions, PE 8-15, TF-CBT or EMDR" },
+          { label: "SSRI or venlafaxine", detail: "Sertraline 50-200 mg, paroxetine 20-50 mg; trial 8-12 weeks" },
+          { label: "Switch drug or combine with therapy", detail: "Fluoxetine, venlafaxine XR 75-300 mg, mirtazapine; prazosin for nightmares", tone: "decision" },
+          { label: "Specialist care", detail: "Complex PTSD, psychosis, suicidality, substance dependence", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Adjustment disorder vs acute stress disorder vs PTSD",
+        columns: ["Feature", "Adjustment disorder", "Acute stress disorder", "PTSD"],
+        rows: [
+          ["Stressor", "Ordinary life event", "Extreme trauma", "Extreme trauma"],
+          ["Onset", "Within 1-3 months", "Within days", "Usually within 3 months; may be delayed"],
+          ["Duration", "Resolves within 6 months", "3 days to 1 month", "Over 1 month"],
+          ["Core symptoms", "Low mood, worry, failure to adapt", "Intrusion, dissociation, arousal", "Intrusion, avoidance, negative mood, hyperarousal"],
+          ["Treatment", "Counselling, problem solving", "PFA, brief trauma-focused CBT", "Trauma-focused therapy, SSRI"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Stress-related disorders **need an identifiable stressor** for diagnosis.",
+            "**Adjustment disorder** follows ordinary stressors like job loss or divorce.",
+            "**PTSD** follows an extreme threat: death, serious injury or sexual violence.",
+            "PTSD lifetime prevalence is about **3.9%**; women are affected twice as often.",
+            "Most trauma survivors **recover**; risk is highest after rape.",
+          ],
+        },
+        {
+          title: "Causes and pathophysiology",
+          points: [
+            "**Poor social support** after trauma is the strongest predictor of PTSD.",
+            "PTSD is a failure of **fear extinction** after conditioning.",
+            "The **amygdala is overactive** and the ventromedial prefrontal cortex underactive.",
+            "A small **hippocampus** fails to file the memory as past, causing flashbacks.",
+            "**Noradrenaline excess** drives arousal and nightmares, the target of prazosin.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "DSM-5-TR needs **1 intrusion, 1 avoidance, 2 mood, 2 arousal** symptoms.",
+            "Acute stress disorder lasts **3 days to 1 month**; PTSD lasts **over 1 month**.",
+            "**Delayed expression** means full criteria met 6 months or more after trauma.",
+            "ICD-11 **complex PTSD** adds affect dysregulation, negative self-concept and relationship problems.",
+            "Adjustment disorder starts **within 1 month (ICD-11) or 3 months (DSM)**.",
+          ],
+        },
+        {
+          title: "Clinical features and examination",
+          points: [
+            "**Flashbacks** and nightmares replay the trauma as if happening now.",
+            "Patients **avoid** reminders, places and conversations.",
+            "Look for **hypervigilance**, exaggerated startle and emotional numbing.",
+            "In primary care it presents as **insomnia, pain or alcohol misuse**.",
+            "Children show **trauma play**, regression and separation anxiety.",
+          ],
+        },
+        {
+          title: "Differential diagnosis and screening",
+          points: [
+            "**Normal stress response** settles in days to weeks with support.",
+            "**Depression**: pervasive low mood without flashbacks; often coexists.",
+            "**Head injury** can mimic PTSD; check amnesia and neurological signs.",
+            "Screen with **PC-PTSD-5**; a score of 3 or more needs full assessment.",
+            "**PCL-5** of 31-33 or more suggests probable PTSD.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Early: **psychological first aid** (Look, Listen, Link) and active monitoring.",
+            "Never use **single-session debriefing**; it may worsen outcome.",
+            "Never give **benzodiazepines** after trauma; they block fear extinction.",
+            "PTSD first line is **trauma-focused therapy**: CPT, PE, TF-CBT or EMDR.",
+            "Adjustment disorder: **supportive counselling and problem solving**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Drugs: **sertraline 50-200 mg** or **paroxetine 20-50 mg** daily.",
+            "Alternatives are **fluoxetine** and **venlafaxine XR 75-300 mg**.",
+            "Give an 8-12 week trial; continue **6-12 months** after response.",
+            "**Prazosin** at bedtime, titrated, helps trauma nightmares.",
+            "Antipsychotics are specialist add-ons only, not routine.",
+          ],
+        },
+        {
+          title: "Special groups and disasters",
+          points: [
+            "Children: **TF-CBT with the caregiver**; SSRIs are not recommended.",
+            "Pregnancy: trauma-focused therapy; prefer **sertraline** if a drug is needed.",
+            "Sexual violence: free treatment, **HIV PEP**, emergency contraception, POCSO reporting for children.",
+            "Disasters follow the **IASC pyramid** and NDMA 2009 psychosocial guidelines.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer for **suicidality**, psychosis, complex PTSD or substance dependence.",
+            "Review survivors at **2-4 weeks** for persisting symptoms.",
+            "Repeat **PCL-5** every 4-6 weeks; a 10-point fall is meaningful.",
+            "Link to **Tele-MANAS 14416** and the District Mental Health Programme.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in PTSD",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Sertraline", "25-50 mg oral OD, up to 200 mg", "8-12 weeks trial; 6-12 months after response", "GI upset, sexual dysfunction"],
+            ["Paroxetine", "20 mg oral OD, up to 50 mg", "8-12 weeks trial; taper slowly", "Weight gain, discontinuation syndrome; avoid in pregnancy"],
+            ["Fluoxetine", "20 mg oral OD, up to 60 mg", "8-12 weeks trial", "Activation, insomnia"],
+            ["Venlafaxine XR", "37.5-75 mg oral OD, up to 300 mg", "8-12 weeks trial", "Raised BP, nausea, discontinuation"],
+            ["Prazosin", "1 mg oral at bedtime, titrate to 3-10 mg", "Review at 4-8 weeks", "First-dose postural hypotension"],
+            ["Benzodiazepines", "Not recommended", "Avoid", "Block recovery, dependence"],
+          ],
+        },
+        {
+          heading: "Time criteria of stress-related disorders",
+          columns: ["Disorder", "Stressor", "Timing"],
+          rows: [
+            ["Acute stress reaction (ICD-11)", "Exceptional threat", "Hours to days; normal response"],
+            ["Acute stress disorder (DSM)", "Trauma", "3 days to 1 month"],
+            ["PTSD", "Extreme trauma", "Over 1 month; delayed if 6 months or more"],
+            ["Adjustment disorder", "Ordinary stressor", "Onset within 1-3 months; ends within 6 months"],
+            ["Prolonged grief disorder", "Bereavement", "6 months (ICD-11) or 12 months (DSM)"],
+          ],
+        },
+        {
+          heading: "Trauma-focused therapies",
+          columns: ["Therapy", "Technique", "Sessions"],
+          rows: [
+            ["Prolonged exposure", "Imaginal and real-life exposure", "8-15"],
+            ["Cognitive processing therapy", "Challenges stuck beliefs", "About 12"],
+            ["TF-CBT", "Skills, trauma narrative, caregiver work", "8-16"],
+            ["EMDR", "Recall with bilateral eye movements", "6-12"],
+          ],
+        },
+      ],
+      remember: [
+        "**3-1-6 rule**: ASD from 3 days, PTSD after 1 month, delayed after 6 months.",
+        "ICD-11 PTSD: re-experiencing **in the present**, avoidance, **current threat**.",
+        "**Complex PTSD** = PTSD + problems with affect, self-concept and relationships.",
+        "**PFA: Look, Listen, Link**; never debriefing.",
+        "**No benzodiazepines** after trauma.",
+        "FDA-approved for PTSD: **sertraline and paroxetine**.",
+        "Adjustment disorder is a **residual** diagnosis.",
+      ],
+    },
+  },
 };
 
 export default revision;

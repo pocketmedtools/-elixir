@@ -498,4 +498,506 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "emergency-corrosive-hydrocarbon-ingestion",
+  title: "Corrosive and Hydrocarbon Ingestion",
+  frequency: "common",
+  oneLiner:
+    "**Corrosive (caustic) ingestion** of acids (**coagulation necrosis**, stomach worst hit) or alkalis (**liquefaction necrosis**, deep oesophageal injury) is managed by **airway first, nil by mouth, IV PPI and analgesia, endoscopy within 12-48 hours graded by Zargar (CT in adults to detect transmural necrosis)** and long-term stricture care, while **hydrocarbon (kerosene) ingestion** is dangerous because of **aspiration chemical pneumonitis**; in both, **emesis, gastric lavage, activated charcoal and neutralisation are contraindicated**.",
+  keywords: [
+    "caustic ingestion",
+    "corrosive poisoning",
+    "acid ingestion",
+    "alkali ingestion",
+    "toilet cleaner",
+    "battery acid",
+    "Zargar classification",
+    "oesophageal stricture",
+    "gastric outlet obstruction",
+    "hydrofluoric acid",
+    "kerosene poisoning",
+    "hydrocarbon aspiration",
+    "chemical pneumonitis",
+    "pneumatocoele",
+    "CHAMP mnemonic",
+    "sudden sniffing death",
+    "inhalant abuse",
+    "solvent abuse",
+    "carbon tetrachloride",
+    "no emesis no lavage",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Corrosives (caustics)** are acids or alkalis that cause tissue necrosis on contact; injury is likely with **pH under 2 or over 12**, and depends on concentration, volume, viscosity and contact time. [Chirica, Lancet 2017]",
+        "**Hydrocarbons** are organic compounds of carbon and hydrogen derived from petroleum, coal tar or plants (kerosene, petrol, diesel, turpentine, benzene, toluene, lighter fluid); their main danger after ingestion is **aspiration into the lungs**. [Goldfrank 11e]",
+        "In the West most caustic ingestions are **accidental, by children under 5, with household alkalis**; in India and other LMICs, adult **intentional ingestion of acids** (toilet cleaner, battery acid) predominates and injuries are more severe. [Chirica, Lancet 2017]",
+        "Caustic injury remains the **commonest cause of benign oesophageal and gastric outlet stricture in young Indian adults**, as shown in large series from PGIMER Chandigarh and other tertiary centres. [Indian GI series]",
+        "**Kerosene** has long been among the commonest causes of **accidental poisoning in Indian children aged 1-3 years**, typically drunk from a soft-drink or water bottle in which it was stored. [AIIMS NPIC]",
+        "Kerosene poisoning has declined as households moved to LPG under **PM Ujjwala Yojana (from 2016)** and states phased kerosene out of the public distribution system. [MoPNG 2023]",
+        "**Inhalant (solvent) abuse** - sniffing glue, correction fluid, petrol or paint thinner - is a growing problem among street children and adolescents in Indian cities. [AIIMS NDDTC 2019]",
+      ],
+    },
+    {
+      heading: "Aetiology: the agents",
+      points: [
+        "**Acids**: toilet cleaners and 'tezab' (**hydrochloric acid**), battery acid (**sulphuric acid**), nitric acid used by goldsmiths, rust removers and **hydrofluoric acid** (glass etching, rust removal). [Goldfrank 11e]",
+        "**Alkalis**: caustic soda (**sodium hydroxide**) in drain and oven cleaners, potassium hydroxide, lime (calcium oxide), detergent pods, **button batteries** (which also cause current-related burns) and household bleach. [Goldfrank 11e]",
+        "**Household bleach** (3-6% sodium hypochlorite) is an irritant rather than a true corrosive; small accidental ingestions rarely cause significant injury. [Goldfrank 11e]",
+        "**Aliphatic hydrocarbons**: kerosene, petrol, diesel, lamp oil, mineral spirits - mainly an **aspiration** risk with little systemic toxicity. [Goldfrank 11e]",
+        "**Aromatic** (benzene, toluene, xylene), **halogenated** (carbon tetrachloride, trichloroethylene, methylene chloride) and **terpene** (turpentine, pine oil) hydrocarbons are also absorbed and cause **systemic toxicity**. [Goldfrank 11e]",
+        "**Risk factors**: decanting into food or drink containers, unlocked storage, young children, depression and interpersonal crisis in adults, and **easy over-the-counter availability of acids**. [WHO 2023]",
+      ],
+    },
+    {
+      heading: "Pathophysiology: why emesis, lavage and neutralisation are forbidden",
+      points: [
+        "**Acids cause coagulation necrosis**: protein denaturation forms a firm **eschar** that limits deeper penetration; acids pass quickly through the oesophagus and pool in the **stomach (antrum, lesser curve)**, so gastric injury and **pyloric stenosis** dominate. [Harrison 22e]",
+        "**Alkalis cause liquefaction necrosis**: saponification of fats and protein dissolution let the alkali **penetrate deeply and keep burning** for minutes to hours, so the **oesophagus** is worst affected and transmural injury is common. [Harrison 22e]",
+        "**Healing phases**: necrosis and inflammation in **days 1-4**; sloughing, granulation and the **weakest wall in days 3-14** (avoid endoscopy and dilatation then); **collagen deposition and stricture from week 3**, maturing over months. [Sleisenger 11e]",
+        "**Emesis re-exposes** the oesophagus and airway to the corrosive and risks perforation; **neutralisation** with milk, bicarbonate or vinegar generates **heat (exothermic reaction)** and gas, worsening injury. [Goldfrank 11e]",
+        "Acids absorbed systemically cause **metabolic acidosis, haemolysis, AKI and DIC**; **hydrofluoric acid** binds calcium and magnesium, causing **hypocalcaemia, hyperkalaemia and ventricular fibrillation**. [Goldfrank 11e]",
+        "Hydrocarbon aspiration risk depends on **low viscosity (under 60 SUS), low surface tension and high volatility**: kerosene, petrol and turpentine spread readily over the airway; thick oils (mineral oil, grease) are low risk. [Goldfrank 11e]",
+        "Aspirated hydrocarbon **dissolves surfactant**, causing alveolar collapse, V/Q mismatch, **haemorrhagic alveolitis and chemical pneumonitis**; even **under 1 mL** aspirated can injure a child's lung. [Goldfrank 11e]",
+        "Halogenated and aromatic hydrocarbons **sensitise the myocardium to catecholamines**, so a surge of adrenaline (fright, exertion, or a drug) triggers VF - the **'sudden sniffing death'**. [Goldfrank 11e]",
+      ],
+    },
+    {
+      heading: "Classification and grading",
+      points: [
+        "**Zargar endoscopic grading**: **0** normal; **1** oedema and hyperaemia; **2a** superficial ulcers, erosions, exudates; **2b** deep discrete or **circumferential ulcers**; **3a** multiple small scattered areas of **necrosis**; **3b** **extensive necrosis**. [Zargar 1991]",
+        "**Prognosis by Zargar grade**: grades **0-2a** heal without stricture; **2b and 3a carry a stricture risk of about 70-100%**; **3b** has the highest risk of perforation, emergency surgery and death. [Zargar 1991]",
+        "**CT grading (Chirica)**: grade I normal; grade II **oedema with wall enhancement**; grade III **absent post-contrast wall enhancement** - transmural necrosis that predicts the need for **emergency resection** better than endoscopy. [Chirica 2015]",
+        "**Hydrocarbon classification by risk**: high aspiration risk (low viscosity - kerosene, petrol, turpentine) versus **systemic toxicity (CHAMP)** - **C**amphor, **H**alogenated, **A**romatic, **M**etals, **P**esticides. [Goldfrank 11e]",
+        "Hydrocarbon exposure is also classified by route: **ingestion with aspiration**, **inhalational abuse** (sniffing, huffing, bagging) and **dermal or ocular** contact. [Goldfrank 11e]",
+      ],
+    },
+    {
+      heading: "Clinical features: history",
+      points: [
+        "Ask the **product name, label, acid or alkali, concentration, volume, intent, time** and whether vomiting occurred; **bring the container**. [AIIMS NPIC]",
+        "**Corrosive symptoms**: oral and retrosternal burning pain, **drooling, dysphagia, odynophagia**, vomiting, haematemesis, epigastric pain; **hoarseness or stridor** means laryngeal involvement. [Chirica, Lancet 2017]",
+        "**Absence of symptoms does not exclude injury in an intentional adult ingestion**, but an asymptomatic child after a small accidental ingestion usually has no significant oesophageal burn. [ESPGHAN/ESGE 2017]",
+        "**Hydrocarbon history**: coughing, choking or gagging at the time of ingestion signals **aspiration**; symptoms of pneumonitis usually appear **within 6 hours**. [Goldfrank 11e]",
+        "**Late presentations**: progressive dysphagia at **3-8 weeks** (oesophageal stricture) or post-prandial vomiting and weight loss (**gastric outlet obstruction**) after acid ingestion. [Sleisenger 11e]",
+        "**Inhalant abuse**: euphoria, slurred speech, ataxia, paint or solvent marks around the mouth ('huffer's rash'), and collapse during exertion or fright. [Goldfrank 11e]",
+      ],
+    },
+    {
+      heading: "Examination findings",
+      points: [
+        "**Airway first**: stridor, hoarseness, drooling and oropharyngeal oedema demand an immediate airway plan. [Goldfrank 11e]",
+        "**Oral burns** (white or grey sloughs, ulcers) suggest exposure, but **about a third of patients with oesophageal burns have no oral lesion**, and oral burns do not predict oesophageal severity. [Rosen 10e]",
+        "**Signs of perforation**: subcutaneous emphysema in the neck, chest pain, **peritonitis, rigid abdomen**, fever, tachycardia and shock. [Chirica, Lancet 2017]",
+        "**Systemic signs** after strong acids: Kussmaul breathing (metabolic acidosis), dark urine (haemolysis), bleeding (DIC); tetany or arrhythmia suggests **hydrofluoric acid**. [Goldfrank 11e]",
+        "**Hydrocarbon aspiration**: tachypnoea, grunting, nasal flaring, intercostal retraction, cyanosis, crackles or wheeze, **fever**, and the **smell of kerosene** on breath. [Goldfrank 11e]",
+        "**CNS depression, convulsions** or arrhythmia after hydrocarbon exposure suggests hypoxia or a CHAMP agent with systemic absorption. [Goldfrank 11e]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Paraquat ingestion**: oral ulcers similar to a mild caustic burn, but AKI and late pulmonary fibrosis follow and the **urine dithionite test is blue** (see the Aluminium Phosphide and Paraquat Poisoning topic). [Goldfrank 11e]",
+        "**Button battery ingestion**: may present with drooling and chest pain; an X-ray shows a **double-ring (halo) sign** and it needs **endoscopic removal within 2 hours** if lodged in the oesophagus. [NCPC 2018]",
+        "**Foreign body or food bolus impaction**: sudden dysphagia and drooling without chemical exposure; X-ray or endoscopy confirms. [Sleisenger 11e]",
+        "**Organophosphate poisoning** dissolved in a kerosene-like solvent: cholinergic signs (miosis, secretions, fasciculation) point to the pesticide, not the solvent. [Harrison 22e]",
+        "**Infective pneumonia** versus hydrocarbon pneumonitis: both cause fever and infiltrates, but pneumonitis follows ingestion within hours and **does not need antibiotics** unless superinfection develops. [Goldfrank 11e]",
+        "**Late dysphagia**: corrosive stricture versus **achalasia, peptic stricture and carcinoma** - the history and a long irregular stricture on barium study separate them. [Sleisenger 11e]",
+      ],
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "**Baseline bloods**: CBC, urea, creatinine, electrolytes, **arterial blood gas and lactate**, LFT, coagulation and group-and-crossmatch; **calcium and magnesium** in hydrofluoric acid. [Goldfrank 11e]",
+        "**Erect chest X-ray and abdominal X-ray** for **free air** (perforation), mediastinal widening and aspiration; X-ray also shows a button battery. [Rosen 10e]",
+        "**Upper GI endoscopy within 12-48 hours** (ideally within 24 h) in symptomatic or intentional ingestion; avoid endoscopy between **day 5 and 15** when the wall is weakest. [Chirica, Lancet 2017]",
+        "**Contrast-enhanced CT chest and abdomen** in adults with severe ingestion identifies **transmural necrosis (no wall enhancement)** and guides surgery; it is safer than endoscopy when perforation is suspected. [Chirica 2015]",
+        "**Barium or water-soluble contrast swallow at about 3 weeks** (or when dysphagia appears) maps stricture length and number before dilatation. [Sleisenger 11e]",
+        "**Hydrocarbon**: pulse oximetry, and a **chest X-ray at 6 hours** after ingestion (earlier if symptomatic), because radiological changes lag behind aspiration; look for basal infiltrates, **pneumatocoeles**, pneumothorax and effusion. [Goldfrank 11e]",
+        "**ECG** in hydrofluoric acid (QTc prolongation, hypocalcaemia) and in halogenated hydrocarbon exposure (ventricular ectopy). [Goldfrank 11e]",
+      ],
+    },
+    {
+      heading: "Management in primary care and at first contact",
+      points: [
+        "**The four 'no's**: **no induced emesis, no gastric lavage, no activated charcoal, no neutralisation** - for both corrosives and hydrocarbons. [AACT/EAPCCT 2013]",
+        "**Airway**: sit the patient up, give oxygen, suction gently; if stridor or hoarseness, arrange **early intubation by the most experienced operator** under direct vision; avoid blind nasal intubation. [Goldfrank 11e]",
+        "**Nil by mouth** after corrosive ingestion; **do not pass a blind nasogastric tube**; secure IV access and start IV fluids. [Chirica, Lancet 2017]",
+        "**Decontaminate skin and eyes**: remove soaked clothes, irrigate skin with copious water, and irrigate eyes for **at least 15-30 minutes** until conjunctival pH is about 7. [Goldfrank 11e]",
+        "**Analgesia and antacid**: IV opioid (morphine **0.1 mg/kg**) and **IV pantoprazole 40 mg 12-hourly** (or equivalent PPI) while nil by mouth. [Chirica, Lancet 2017]",
+        "**Kerosene in a child**: keep calm and upright, give oxygen if SpO2 is low, and send to hospital for **6-hour observation with SpO2 and chest X-ray**; never make the child vomit. [Goldfrank 11e]",
+        "**Refer every intentional corrosive ingestion** and every symptomatic hydrocarbon exposure by **108 ambulance**, with the container and a note of times and first aid. [AIIMS NPIC]",
+      ],
+    },
+    {
+      heading: "Inpatient and emergency management",
+      points: [
+        "**Admit** all symptomatic or intentional corrosive ingestions; endoscopy (or CT in adults) decides the next step: **grade 0-1** - oral diet in 24-48 h and discharge; **grade 2a** - soft diet, short stay. [Zargar 1991]",
+        "**Grade 2b-3**: ICU or HDU care, nil by mouth, PPI, analgesia, **nutrition via a nasojejunal tube placed under endoscopic vision or a feeding jejunostomy**, and watch for perforation. [Chirica, Lancet 2017]",
+        "**Emergency surgery** (oesophagectomy, gastrectomy) for perforation, peritonitis, mediastinitis or **CT grade III transmural necrosis**; delay increases mortality. [Chirica 2015]",
+        "**Corticosteroids are not recommended** to prevent strictures in adults; one paediatric RCT of high-dose dexamethasone in grade 2b injury showed fewer strictures, so some paediatric units still use them. [Usta 2014]",
+        "**Antibiotics** only for perforation, mediastinitis, aspiration pneumonia or when steroids are given; **systemic acidosis** is treated with fluids, bicarbonate and dialysis if refractory. [Goldfrank 11e]",
+        "**Hydrofluoric acid**: **10% calcium gluconate 10-20 mL IV slowly** (repeat by calcium level and ECG), magnesium replacement, and topical calcium gluconate gel for skin burns. [Goldfrank 11e]",
+        "**Hydrocarbon pneumonitis**: oxygen, nebulised **salbutamol 2.5-5 mg** for bronchospasm, HFNC or CPAP, and ventilation with PEEP in ARDS; **no steroids and no prophylactic antibiotics**. [Goldfrank 11e]",
+        "**Arrhythmia from halogenated or aromatic hydrocarbon**: avoid adrenaline and other catecholamines where possible; use a **beta-blocker (esmolol or propranolol)** for ventricular tachyarrhythmia. [Goldfrank 11e]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Children**: an asymptomatic child after a small accidental ingestion, with **no drooling, vomiting, stridor or refusal to feed**, can be observed and fed; any symptom warrants endoscopy. [ESPGHAN/ESGE 2017]",
+        "**Children and kerosene**: if asymptomatic with normal SpO2 and a **normal chest X-ray at 6 hours**, discharge with advice to return for cough, fever or fast breathing. [Goldfrank 11e]",
+        "**Pregnancy**: maternal airway and resuscitation come first; CT with contrast is acceptable when it changes management, and fetal monitoring is needed after viability. [Goldfrank 11e]",
+        "**Elderly and psychiatric patients** may ingest large volumes with severe injury; treat intent seriously and assess suicide risk once stable. [NSPS 2022]",
+        "**Resource-limited setting**: airway, nil by mouth, IV fluids, PPI, opioid, X-ray for free air, then transfer to a centre with endoscopy, CT and surgery; do not attempt lavage 'to save time'. [AIIMS NPIC]",
+        "**Hydrocarbons containing CHAMP agents** in large volume: gastric aspiration through a tube is considered only **after intubation**, in a tertiary centre, by a toxicologist's advice. [Goldfrank 11e]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Early**: airway oedema, aspiration, **perforation** (mediastinitis, peritonitis), **upper GI bleeding**, metabolic acidosis, AKI, DIC; most early deaths follow **transmural necrosis**. [Chirica, Lancet 2017]",
+        "**Oesophageal stricture** develops usually **3-8 weeks** after ingestion, sometimes within months; long or multiple strictures need repeated dilatation. [Sleisenger 11e]",
+        "**Gastric outlet obstruction** from antral scarring is typical of acid ingestion, appearing in about **4-8 weeks**. [Sleisenger 11e]",
+        "**Oesophageal squamous cell carcinoma** risk is raised about **1000-3000-fold**, with a latent period of **15-40 years**. [ASGE 2006]",
+        "**Hydrocarbon complications**: pneumatocoele, pneumothorax, ARDS, secondary pneumonia; most children recover fully within **a week**, with rare long-term lung changes. [Goldfrank 11e]",
+        "**Systemic hydrocarbon complications**: hepatic necrosis (carbon tetrachloride), **distal RTA and hypokalaemia** (toluene), peripheral neuropathy (n-hexane), CO poisoning (methylene chloride), leukaemia (chronic benzene). [Goldfrank 11e]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and monitoring",
+      points: [
+        "Refer to a centre with **endoscopy, CT, ICU and GI surgery** for every intentional or symptomatic corrosive ingestion. [AIIMS NPIC]",
+        "**Follow up at 3 weeks and then monthly** for dysphagia, weight and nutrition after grade 2b or worse injury; request a contrast swallow when dysphagia appears. [Sleisenger 11e]",
+        "**Dilatation** (Savary-Gilliard bougie or balloon) usually begins **3-6 weeks** after ingestion; refractory strictures need stents, or **oesophageal replacement (colon or gastric conduit)** after at least 6 months. [Sleisenger 11e]",
+        "**Surveillance endoscopy** for carcinoma is advised starting **15-20 years after ingestion**, every **1-3 years**, with a low threshold for endoscopy if dysphagia changes. [ASGE 2006]",
+        "After any intentional ingestion: **psychiatric evaluation**, safety plan, family counselling, **MLC** documentation and follow-up via **Tele MANAS 14416**. [NSPS 2022]",
+      ],
+    },
+    {
+      heading: "Prevention, counselling and programme links",
+      points: [
+        "**Never store kerosene, acids or cleaners in drink bottles**; keep them locked, high and in original child-resistant containers. [WHO 2023]",
+        "The **Supreme Court (Laxmi v Union of India, 2013)** directed regulation of acid sale: retail only to adults with photo ID, a sales register and state **Poisons (Possession and Sale) Rules**. [Supreme Court 2013]",
+        "**PM Ujjwala Yojana** LPG connections and kerosene-free PDS reduce household kerosene and with it childhood kerosene poisoning and burns. [MoPNG 2023]",
+        "**National Suicide Prevention Strategy (2022)** links self-poisoning care to mental health follow-up and means restriction. [NSPS 2022]",
+        "**Anticipatory guidance at immunisation visits** (ages 9-24 months) on poison storage is a family-physician task; ASHAs and CHOs at **Ayushman Arogya Mandirs** reinforce it at home visits. [IAP 2023]",
+        "School and community programmes on **inhalant abuse**, under the **Nasha Mukt Bharat Abhiyaan**, target adolescents at risk. [MoSJE 2020]",
+      ],
+    },
+    {
+      heading: "Latest guideline updates and practice changes",
+      points: [
+        "**CT-first assessment** in adults with severe caustic ingestion is now favoured in expert reviews (2017-2024), because absent wall enhancement predicts the need for surgery better than endoscopic grade. [Chirica, Lancet 2017]",
+        "**Steroids**: current reviews continue to advise against routine steroids for stricture prevention in adults; paediatric use in grade 2b remains unit-specific. [Usta 2014]",
+        "**AACT/EAPCCT position statements** remain: no ipecac, no routine lavage, and activated charcoal is ineffective and harmful in corrosives and hydrocarbons. [AACT/EAPCCT 2013]",
+        "**Paediatric guidance (ESPGHAN/ESGE)**: symptom-based selection for endoscopy - asymptomatic children after accidental ingestion need not undergo routine endoscopy. [ESPGHAN/ESGE 2017]",
+        "**India**: expansion of LPG access and kerosene-free PDS (2016-2023) is steadily reducing kerosene exposures; acid-sale rules remain the main corrosive-control measure. [MoPNG 2023]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Viva: **'Why no gastric lavage in corrosive poisoning?'** - risk of perforation, re-exposure and aspiration; the injury is done within seconds. [Goldfrank 11e]",
+        "Viva: **'Acid versus alkali?'** - acid: coagulation necrosis, eschar, stomach, pyloric stenosis; alkali: liquefaction necrosis, deep, oesophagus, strictures. [Harrison 22e]",
+        "Viva: **'Why no emesis in kerosene?'** - toxicity is from **aspiration**, and vomiting gives a second chance to aspirate. [Goldfrank 11e]",
+        "Viva: **'When is endoscopy done?'** - within **12-48 hours**; avoid days 5-15. [Chirica, Lancet 2017]",
+        "Common mistake: giving **milk or bicarbonate to 'neutralise'** an acid, or passing a blind nasogastric tube. [Goldfrank 11e]",
+        "Common mistake: **adrenaline for VT** after solvent sniffing; use a beta-blocker. [Goldfrank 11e]",
+        "Older Indian texts describe cautious lavage in acid ingestion; current toxicology rejects it - write the modern answer. [AACT/EAPCCT 2013]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Drugs in corrosive and hydrocarbon ingestion",
+      columns: ["Drug", "Dose and route", "Duration / titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Pantoprazole", "40 mg IV 12-hourly (or 80 mg bolus then 8 mg/h if bleeding)", "While nil by mouth, then oral", "Headache, diarrhoea; long-term hypomagnesaemia"],
+        ["Morphine", "0.1 mg/kg IV, titrated", "As needed for pain", "Respiratory depression, hypotension; avoid if airway uncertain without plan"],
+        ["Ondansetron", "4-8 mg IV (0.15 mg/kg in children)", "8-hourly as needed", "QTc prolongation; constipation"],
+        ["Calcium gluconate 10% (hydrofluoric acid)", "10-20 mL IV slowly in adults; gel 2.5% on skin", "Repeat by calcium and ECG", "Extravasation necrosis; bradycardia if fast"],
+        ["Dexamethasone (airway oedema / paediatric 2b protocols)", "0.15-0.6 mg/kg IV", "Short course", "Infection, masking of perforation; not for stricture prevention in adults"],
+        ["Salbutamol nebulised (hydrocarbon)", "2.5-5 mg via nebuliser", "4-6 hourly or as needed", "Tachycardia, hypokalaemia"],
+        ["Esmolol (halogenated hydrocarbon VT)", "500 microgram/kg IV over 1 min, then 50-300 microgram/kg/min", "Titrate to rhythm", "Hypotension, bradycardia; avoid in heart failure"],
+        ["Piperacillin-tazobactam (perforation)", "4.5 g IV 6-8 hourly", "Per source control, usually 5-7 days", "Allergy, C. difficile; adjust in AKI"],
+      ],
+    },
+    {
+      heading: "Zargar endoscopic grading of caustic injury",
+      columns: ["Grade", "Endoscopic finding", "Stricture risk", "Management"],
+      rows: [
+        ["0", "Normal mucosa", "Nil", "Oral diet, discharge"],
+        ["1", "Oedema, hyperaemia", "Nil", "Oral diet in 24-48 h"],
+        ["2a", "Superficial ulcers, erosions, exudates", "Low", "Soft diet, PPI, short stay"],
+        ["2b", "Deep discrete or circumferential ulcers", "About 70-100%", "Nil by mouth, nasojejunal feeding, stricture follow-up"],
+        ["3a", "Multiple small scattered necrosis", "About 70-100%", "ICU, enteral feeding, watch for perforation"],
+        ["3b", "Extensive necrosis", "Very high; perforation", "CT, consider emergency surgery"],
+      ],
+    },
+    {
+      heading: "Acid versus alkali versus hydrocarbon",
+      columns: ["Feature", "Acid", "Alkali", "Hydrocarbon (kerosene)"],
+      rows: [
+        ["Common Indian agent", "Toilet cleaner HCl, battery acid H2SO4", "Caustic soda, drain cleaner", "Kerosene, petrol, turpentine"],
+        ["Mechanism", "Coagulation necrosis, eschar", "Liquefaction necrosis, deep", "Aspiration, surfactant loss"],
+        ["Main organ", "Stomach (antrum)", "Oesophagus", "Lung"],
+        ["Systemic effects", "Acidosis, haemolysis, AKI", "Fewer", "CNS, arrhythmia (CHAMP agents)"],
+        ["Late complication", "Gastric outlet obstruction", "Oesophageal stricture, carcinoma", "Pneumatocoele, rarely fibrosis"],
+        ["Key test", "Endoscopy 12-48 h, CT", "Endoscopy 12-48 h, CT", "Chest X-ray at 6 h, SpO2"],
+      ],
+    },
+    {
+      heading: "Investigations and timing",
+      columns: ["Test", "Timing", "What it shows", "Action"],
+      rows: [
+        ["Erect chest and abdominal X-ray", "At arrival", "Free air, mediastinal widening, battery", "Free air: surgery"],
+        ["Contrast-enhanced CT", "Arrival in severe adult ingestion", "Absent wall enhancement (grade III)", "Emergency resection"],
+        ["Upper GI endoscopy", "12-48 h; avoid days 5-15", "Zargar grade", "Diet and feeding plan"],
+        ["Blood gas, lactate, calcium", "Arrival and repeat", "Acidosis; hypocalcaemia in HF", "Bicarbonate, calcium"],
+        ["Chest X-ray (hydrocarbon)", "At 6 h or earlier if symptomatic", "Basal infiltrates, pneumatocoele", "Admit if abnormal"],
+        ["Contrast swallow", "About 3 weeks or with dysphagia", "Stricture length and number", "Plan dilatation"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Stridor, hoarseness or drooling after a corrosive ingestion",
+    "Chest pain, subcutaneous emphysema, rigid abdomen or free air (perforation)",
+    "Haematemesis or shock",
+    "Metabolic acidosis, tetany or arrhythmia (hydrofluoric acid or large acid load)",
+    "Tachypnoea, grunting, hypoxia or abnormal chest X-ray after hydrocarbon ingestion",
+    "Collapse or ventricular arrhythmia after solvent sniffing",
+    "Intentional ingestion with continuing suicidal intent",
+  ],
+  pearls: [
+    "**Four 'no's**: no emesis, no lavage, no charcoal, no neutralisation.",
+    "**Acid = coagulation = stomach**; **Alkali = liquefaction = oesophagus**.",
+    "**Normal lips do not mean a normal oesophagus** - about a third have no oral burn.",
+    "Endoscopy in **12-48 hours**; avoid **days 5-15** when the wall is weakest.",
+    "**Zargar 2b and above** predicts stricture; **CT grade III** predicts surgery.",
+    "Kerosene kills through the **lung, not the gut**: observe 6 hours with chest X-ray.",
+    "**CHAMP** hydrocarbons are systemically toxic: Camphor, Halogenated, Aromatic, Metals, Pesticides.",
+    "**Sudden sniffing death**: catecholamine-sensitised myocardium - treat VT with a beta-blocker.",
+    "Corrosive stricture carries a **1000-fold carcinoma risk** decades later; surveil from 15-20 years.",
+  ],
+  mcqs: [
+    {
+      id: "emergency-corrosive-hydrocarbon-ingestion-q1",
+      stem: "A 2-year-old drank kerosene from a soft-drink bottle 30 minutes ago and coughed once. He is now playful with SpO2 98% and a clear chest. What is the most appropriate management?",
+      options: [
+        "Induce vomiting with salt water before transfer",
+        "Observe for 6 hours with pulse oximetry and a chest X-ray, discharging if both stay normal",
+        "Give activated charcoal 1 g/kg",
+        "Start prophylactic amoxicillin and prednisolone",
+      ],
+      answer: 1,
+      explanation:
+        "Kerosene toxicity is aspiration pneumonitis, which usually declares itself within 6 hours, so an asymptomatic child is observed with SpO2 and a 6-hour chest X-ray and discharged if normal. Induced vomiting gives a second chance to aspirate, charcoal does not bind hydrocarbons and provokes vomiting, and prophylactic antibiotics and steroids have no benefit in hydrocarbon pneumonitis.",
+      difficulty: "easy",
+    },
+    {
+      id: "emergency-corrosive-hydrocarbon-ingestion-q2",
+      stem: "On endoscopy 18 hours after drinking toilet cleaner, a woman has deep circumferential ulcers in the lower oesophagus without necrosis. Her Zargar grade is:",
+      options: [
+        "Grade 1",
+        "Grade 2a",
+        "Grade 3a",
+        "Grade 2b",
+      ],
+      answer: 3,
+      explanation:
+        "Zargar grade 2b is deep discrete or circumferential ulceration, and it carries a stricture risk of roughly 70-100%. Grade 1 is only oedema and hyperaemia, grade 2a is superficial ulcers and erosions, and grade 3a requires areas of necrosis, which are absent here.",
+      difficulty: "moderate",
+    },
+    {
+      id: "emergency-corrosive-hydrocarbon-ingestion-q3",
+      stem: "Which statement best explains why alkali ingestion causes deeper oesophageal injury than acid ingestion?",
+      options: [
+        "Alkalis cause liquefaction necrosis with saponification of fats, allowing continued deep penetration",
+        "Alkalis cause coagulation necrosis that forms a protective eschar",
+        "Alkalis are rapidly neutralised by gastric acid in the oesophagus",
+        "Alkalis are absorbed systemically and cause haemolysis",
+      ],
+      answer: 0,
+      explanation:
+        "Liquefaction necrosis dissolves proteins and saponifies fats, so the alkali keeps penetrating through the oesophageal wall. Coagulation necrosis with a limiting eschar is the acid pattern, gastric acid does not reach the oesophagus to neutralise anything, and systemic haemolysis and acidosis are features of strong acid absorption rather than alkali.",
+      difficulty: "easy",
+    },
+    {
+      id: "emergency-corrosive-hydrocarbon-ingestion-q4",
+      stem: "A 25-year-old man drank battery acid 3 hours ago. He has drooling and epigastric pain, BP 110/70 mmHg, no stridor and no free air on X-ray. Which plan is correct?",
+      options: [
+        "Gastric lavage with a wide-bore tube followed by milk to neutralise the acid",
+        "Oral sodium bicarbonate and discharge if pain settles",
+        "Nil by mouth, IV fluids, IV PPI and opioid, then endoscopy (or CT) within 12-48 hours",
+        "Barium swallow today to look for stricture",
+      ],
+      answer: 2,
+      explanation:
+        "Supportive care with nil by mouth, IV fluids, PPI and analgesia, followed by grading with endoscopy in 12-48 hours (CT in severe adult cases), is the correct plan. Lavage risks perforation and aspiration, neutralisation with milk or bicarbonate produces heat and gas, and a barium swallow is used at about 3 weeks to map strictures, not on day 1.",
+      difficulty: "moderate",
+    },
+    {
+      id: "emergency-corrosive-hydrocarbon-ingestion-q5",
+      stem: "A 15-year-old collapses while running from the police after sniffing correction fluid. The monitor shows ventricular tachycardia with a pulse. Which drug is preferred?",
+      options: [
+        "Adrenaline 1 mg IV",
+        "Isoprenaline infusion",
+        "Dopamine infusion",
+        "Esmolol or propranolol",
+      ],
+      answer: 3,
+      explanation:
+        "Halogenated hydrocarbons sensitise the myocardium to catecholamines, so a fright or exertion surge triggers VT or VF ('sudden sniffing death'); a beta-blocker such as esmolol or propranolol counters this. Adrenaline, isoprenaline and dopamine all add catecholamine stimulation to a sensitised heart and can convert VT into VF.",
+      difficulty: "hard",
+    },
+  ],
+  theory: [
+    {
+      id: "emergency-corrosive-hydrocarbon-ingestion-t1",
+      paper: "II",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "common",
+      question:
+        "A 24-year-old woman is brought 1 hour after drinking a toilet-cleaning acid. Discuss the pathophysiology, clinical assessment, investigations and management, including long-term complications.",
+      openingLines: [
+        "Corrosive ingestion is injury from acids or alkalis (pH under 2 or over 12) causing necrosis of the upper gastrointestinal tract; in India, intentional acid ingestion by young adults predominates.",
+        "Management rests on airway protection, nil by mouth, PPI and analgesia, grading by endoscopy in 12-48 hours or CT, and long-term stricture care - never emesis, lavage, charcoal or neutralisation.",
+      ],
+      answer: [
+        {
+          heading: "Pathophysiology",
+          points: [
+            "Acid: coagulation necrosis, eschar, stomach (antrum, lesser curve) worst; systemic acidosis, haemolysis, AKI.",
+            "Alkali: liquefaction necrosis, deep oesophageal injury.",
+            "Phases: necrosis days 1-4, weakest wall days 3-14, stricture from week 3.",
+          ],
+        },
+        {
+          heading: "Clinical assessment",
+          points: [
+            "History: agent, amount, time, intent, container.",
+            "Airway: stridor, hoarseness, drooling.",
+            "Oral burns may be absent despite oesophageal injury.",
+            "Perforation: surgical emphysema, peritonitis, shock.",
+          ],
+        },
+        {
+          heading: "Investigations",
+          points: [
+            "CBC, ABG, lactate, RFT, LFT, coagulation, crossmatch.",
+            "Erect chest and abdominal X-ray for free air.",
+            "Endoscopy in 12-48 h with Zargar grading; CECT for transmural necrosis.",
+          ],
+        },
+        {
+          heading: "Immediate management",
+          points: [
+            "Four no's: no emesis, no lavage, no charcoal, no neutralisation.",
+            "Early intubation if stridor; nil by mouth; no blind NG tube.",
+            "IV fluids, pantoprazole 40 mg IV 12-hourly, morphine.",
+            "Correct acidosis; antibiotics only if perforation.",
+          ],
+        },
+        {
+          heading: "Management by grade",
+          points: [
+            "Grade 0-1: oral diet 24-48 h.",
+            "Grade 2a: soft diet, PPI.",
+            "Grade 2b-3: nasojejunal feeding or jejunostomy, ICU.",
+            "Perforation or CT grade III: emergency resection.",
+            "Steroids not recommended in adults.",
+          ],
+        },
+        {
+          heading: "Long-term complications and follow-up",
+          points: [
+            "Oesophageal stricture (3-8 weeks): contrast swallow, dilatation from 3-6 weeks; replacement if refractory.",
+            "Gastric outlet obstruction after acid.",
+            "Carcinoma risk 1000-3000-fold; surveillance from 15-20 years.",
+            "Psychiatric evaluation, MLC, acid-sale regulation (Supreme Court 2013).",
+          ],
+        },
+      ],
+      mustDraw: [
+        "Zargar grading table",
+        "Flow chart: corrosive ingestion to airway to X-ray to endoscopy/CT to grade-based plan",
+      ],
+      markSplit: [
+        { part: "Pathophysiology", marks: 2 },
+        { part: "Assessment and investigations", marks: 2 },
+        { part: "Immediate and grade-based management", marks: 4 },
+        { part: "Long-term complications", marks: 2 },
+      ],
+      keywords: ["coagulation necrosis", "Zargar", "endoscopy 12-48 h", "CT grade III", "stricture", "no lavage"],
+    },
+    {
+      id: "emergency-corrosive-hydrocarbon-ingestion-t2",
+      paper: "II",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Short note: Kerosene poisoning in children.",
+      openingLines: [
+        "Kerosene is a low-viscosity aliphatic hydrocarbon, among the commonest accidental poisons of Indian toddlers.",
+        "Its toxicity is aspiration chemical pneumonitis, not gut absorption, so emesis and lavage are contraindicated.",
+      ],
+      answer: [
+        {
+          heading: "Pathophysiology",
+          points: [
+            "Low viscosity, low surface tension, high volatility: spreads into airways.",
+            "Dissolves surfactant: alveolar collapse, haemorrhagic pneumonitis.",
+          ],
+        },
+        {
+          heading: "Clinical features",
+          points: [
+            "Cough or choking at ingestion; tachypnoea, grunting, cyanosis within 6 h.",
+            "Fever, CNS depression; pneumatocoele, pneumothorax later.",
+          ],
+        },
+        {
+          heading: "Management",
+          points: [
+            "No emesis, no lavage, no charcoal.",
+            "Remove soiled clothes; oxygen; salbutamol for wheeze; CPAP or ventilation.",
+            "No steroids, no prophylactic antibiotics.",
+            "Asymptomatic with normal SpO2 and chest X-ray at 6 h: discharge.",
+          ],
+        },
+        {
+          heading: "Prevention",
+          points: [
+            "Never store kerosene in drink bottles; locked storage.",
+            "LPG under PM Ujjwala Yojana reduces exposure.",
+          ],
+        },
+      ],
+      mustDraw: ["Flow chart: kerosene ingestion to symptoms? to 6-hour observation with chest X-ray to discharge or admit"],
+      markSplit: [
+        { part: "Pathophysiology", marks: 1 },
+        { part: "Clinical features", marks: 1 },
+        { part: "Management", marks: 2 },
+        { part: "Prevention", marks: 1 },
+      ],
+      keywords: ["kerosene", "aspiration pneumonitis", "no emesis", "6-hour observation", "pneumatocoele"],
+    },
+  ],
+  references: [
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025 - Poisoning and drug overdose; Diseases of the oesophagus",
+    "Goldfrank's Toxicologic Emergencies, 11th edition, 2019 - Caustics; Hydrocarbons; Inhalants",
+    "Chirica M et al. Caustic ingestion. Lancet, 2017;389:2041-52",
+    "Zargar SA et al. The role of fiberoptic endoscopy in the management of corrosive ingestion and modified endoscopic classification of burns. Gastrointestinal Endoscopy, 1991",
+    "Sleisenger and Fordtran's Gastrointestinal and Liver Disease, 11th edition, 2021",
+    "AACT/EAPCCT Position Paper: Gastric Lavage (update 2013) and Single-dose Activated Charcoal",
+    "ESPGHAN/ESGE Paediatric Gastrointestinal Endoscopy Guideline, 2017",
+    "National Suicide Prevention Strategy, MoHFW, Government of India, 2022",
+  ],
+});
+
 export default topics;
