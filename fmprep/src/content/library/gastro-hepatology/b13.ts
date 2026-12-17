@@ -212,7 +212,7 @@ topics.push({
       ],
     },
     {
-      heading: "Referral, follow-up and monitoring",
+      heading: "Referral, follow-up, prevention and programme link",
       points: [
         "**Refer for endoscopy before treatment** if alarm features, age over 45 years with new dyspepsia (Indian practice), or family history of gastric cancer. [ACG-CAG Dyspepsia 2017]",
         "**Review at 2 weeks** (end of course) for side effects and adherence; **test of cure at 6-8 weeks** after starting (at least 4 weeks after antibiotics, 2 weeks off PPI). [ACG H. pylori 2024]",
@@ -220,22 +220,14 @@ topics.push({
         "**MALT lymphoma follow-up**: endoscopy with biopsies 2-3 months after eradication and then periodically; radiotherapy if persistent. [Harrison 22e]",
         "**OLGA/OLGIM III-IV or extensive intestinal metaplasia**: high-quality endoscopy **every 3 years**; with a family history of gastric cancer, every 1-2 years. [MAPS II 2019]",
         "**Persistent dyspepsia after proven cure** is functional dyspepsia or another diagnosis - do not re-treat without a positive test. [Rome IV 2016]",
-      ],
-    },
-    {
-      heading: "Prevention, counselling and programme link",
-      points: [
         "**No vaccine** is available; prevention rests on **safe water, sanitation and hand hygiene** - aligned with Swachh Bharat Mission and Jal Jeevan Mission. [Harrison 22e]",
         "**Antibiotic stewardship**: avoid unnecessary macrolides and quinolones in the community, which feed H. pylori resistance; never prescribe clarithromycin triple empirically in India. [Maastricht VI 2022]",
-        "**Counsel the family**: infection clusters in households; ACG 2024 suggests testing household members of an infected patient. [ACG H. pylori 2024]",
         "**Lifestyle**: stop smoking, limit salt and smoked or pickled foods, eat fruit and vegetables - reduces gastric cancer risk alongside eradication. [Harrison 22e]",
-        "**Rational NSAID use**: test and treat before long-term NSAIDs; co-prescribe a PPI in high-risk users. [Maastricht VI 2022]",
         "**Affordable drugs**: omeprazole, amoxicillin and metronidazole are on the NLEM and in Jan Aushadhi outlets; colloidal bismuth subcitrate and tetracycline are available but supply of tetracycline can be patchy. [NLEM 2022]",
-        "**WHO 2017** listed clarithromycin-resistant H. pylori as a high-priority pathogen for new antibiotic research. [WHO 2017]",
       ],
     },
     {
-      heading: "Latest guideline updates (2022-2026)",
+      heading: "Latest guideline updates (2022-2026) and exam angle",
       points: [
         "**Maastricht VI/Florence 2022**: susceptibility testing (including molecular) before first line where possible; **14-day BQT** as empirical first line where clarithromycin resistance is over 15% or unknown; vonoprazan regimens accepted; **gastric cancer prevention by screen-and-treat** in high-risk populations. [Maastricht VI 2022]",
         "**ACG 2024**: **BQT 14 days preferred** for treatment-naive patients; **rifabutin triple and vonoprazan-amoxicillin dual** as alternatives; **clarithromycin triple only if susceptible**; test of cure for all; penicillin allergy de-labelling. [ACG H. pylori 2024]",
@@ -243,17 +235,10 @@ topics.push({
         "**US FDA 2022** approved vonoprazan-based dual and triple packs for H. pylori, making the potassium-competitive acid blocker a mainstream option; vonoprazan is marketed in India. [FDA 2022]",
         "**ESPGHAN/NASPGHAN 2023** paediatric update: no test-and-treat in children, endoscopy-based diagnosis, susceptibility-tailored 14-day therapy, and test of cure. [ESPGHAN/NASPGHAN 2023]",
         "**EU Council Recommendation 2022** and **Taipei Global Consensus 2020**: population **screen-and-treat** for gastric cancer prevention in high-incidence regions. [EU Council 2022]",
-      ],
-    },
-    {
-      heading: "Exam and viva angle",
-      points: [
         "Classic viva: **why is clarithromycin triple obsolete in India?** - clarithromycin resistance over 15% gives cure rates under 80%. [Maastricht VI 2022]",
         "**Commonest mistakes**: testing on a PPI (false negative), using **serology as test of cure**, prescribing 7-day therapy, and repeating clarithromycin after failure. [ACG H. pylori 2024]",
         "**Name the tests**: invasive (rapid urease, histology, culture, PCR) and non-invasive (UBT, stool antigen, serology) - and say which three can confirm cure (UBT, stool antigen, biopsy). [Harrison 22e]",
-        "Remember the **urease reaction** and the **Correa cascade** - both are asked as short notes and diagrams. [Harrison 22e]",
         "**MALT lymphoma** is the only cancer cured by antibiotics; t(11;18) predicts failure. [Harrison 22e]",
-        "**Rifabutin caution in India** (TB) and **tetracycline in pregnancy/children** are favourite examiner traps. [Maastricht VI 2022]",
       ],
     },
   ],
