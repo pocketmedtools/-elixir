@@ -421,6 +421,207 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "musculoskeletal-joint-injection": {
+    checked: "2026-10",
+    updated: [
+      "EULAR recommendations for intra-articular therapies 2021: asepsis, image guidance, anticoagulants usually continued, diabetic warning, acceptable in pregnancy",
+      "NICE NG226 2022: IA steroid for short-term relief alongside exercise; no hyaluronic acid",
+      "ACR/AF 2019 (current): IA steroid strongly recommended knee and hip; strongly against PRP and stem cells",
+      "AAOS knee OA CPG 2021: IA steroid for short-term relief",
+      "Safety signal 2019-2024: rapidly progressive OA and insufficiency fracture after IA steroid",
+      "ACR gout 2020: IA steroid first-line option for a flare in one or two large joints",
+    ],
+    master: {
+      heading: "Master revision table - Joint and soft-tissue injection",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Depot **corticosteroid ± local anaesthetic** into joint, bursa or sheath; **bridge to rehabilitation**, short-term relief."],
+        ["Indications", "Knee OA flare, inflammatory monoarthritis, gout/CPPD, **frozen shoulder**, subacromial pain, **de Quervain's**, trigger finger, carpal tunnel, trochanteric pain."],
+        ["Absolute CI", "**Septic joint**, overlying skin infection, bacteraemia, allergy; prosthetic joint (orthopaedics only)."],
+        ["Relative CI", "Poor diabetic control, high INR, within **3 months of arthroplasty**, repeated injections, tendon (never inject into), **ritonavir/cobicistat**."],
+        ["Drugs", "**MPA**: large 40-80 mg, medium 20-40, small 10-20; **TA** 40/20/10 mg; **hexacetonide for JIA**; hydrocortisone superficial; lignocaine 1%."],
+        ["Frequency", "About **3-4 per joint per year, at least 3 months apart**; repeated knee TA caused cartilage loss (McAlindon 2017)."],
+        ["Technique", "Consent, mark, **chlorhexidine-alcohol, no-touch**, **aspirate first**, inject without resistance, plaster, observe, rest 24-48 h, document."],
+        ["Knee", "**Superolateral**: 1 cm above and lateral to superolateral patella, under the patella; 21 G."],
+        ["Shoulder", "Glenohumeral posterior: 2-3 cm below, 1-2 cm medial to posterolateral acromion, aim at coracoid; subacromial under acromion."],
+        ["Hand/wrist", "Carpal tunnel ulnar to palmaris longus; de Quervain first extensor sheath; trigger finger A1 pulley; thumb CMC avoid radial artery."],
+        ["Synovial fluid", "Normal under 200; non-inflammatory 200-2000; inflammatory 2000-50 000; **septic over 50 000**; urate negative, CPPD positive birefringence."],
+        ["Complications", "**Post-injection flare** (6-24 h), sepsis (rare, 2-7 days), atrophy, depigmentation, tendon rupture, **hyperglycaemia up to 5 days**, flushing."],
+        ["Evidence", "EULAR IAT 2021; NICE NG226; ACR 2019 strongly against PRP; **tennis elbow steroid worse at 1 year**."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Safe joint injection: step by step",
+        steps: [
+          { label: "Confirm indication and exclude infection", detail: "Fever, hot joint, skin breach, prosthesis - do not inject", tone: "decision" },
+          { label: "Consent, check drug, mark landmarks" },
+          { label: "Chlorhexidine-alcohol, let dry, no-touch technique" },
+          { label: "Aspirate any effusion first", detail: "Cloudy fluid - cell count, Gram, culture, crystals; stop", tone: "warn" },
+          { label: "Inject steroid + LA without resistance", detail: "MPA 40-80 mg large, 20-40 medium, 10-20 small" },
+          { label: "Observe 15-30 min, rest 24-48 h, safety-net", detail: "Diabetics: glucose up to 5 days" },
+          { label: "Review 4-6 weeks with exercise programme", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Choosing agent and route by site",
+        root: "Site to inject",
+        arms: [
+          { label: "Large joint (knee, shoulder)", steps: ["MPA 40-80 mg or TA 40 mg", "Lignocaine 1% 2-5 mL", "Knee superolateral"] },
+          { label: "Hip", tone: "warn", steps: ["Image-guided only", "TA 40 mg", "Not within 3 months of THA"] },
+          { label: "Small joints and sheaths", steps: ["MPA 10-20 mg, small volume", "25 G needle", "Beside, not into, tendon"] },
+          { label: "Superficial sites", steps: ["Hydrocortisone to limit atrophy", "Warn about depigmentation"] },
+          { label: "Child with JIA", tone: "good", steps: ["Triamcinolone hexacetonide", "Sedation often needed"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Post-injection flare vs septic arthritis",
+        columns: ["Feature", "Flare", "Septic arthritis"],
+        rows: [
+          ["Onset", "6-24 hours", "2-7 days"],
+          ["Course", "Settles in 1-3 days", "Worsens"],
+          ["Fever", "Absent", "Often present"],
+          ["Cause", "Steroid crystals", "Bacteria"],
+          ["Action", "Rest, ice, analgesia", "Aspirate, culture, IV antibiotics"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Depot **corticosteroid** with local anaesthetic into a joint, bursa or sheath.",
+            "Gives **short-term relief** so exercise and rehabilitation can start.",
+            "**Blind injection** is often inaccurate at shoulder, small joints and hip.",
+            "In India, repeated **unregistered pain injections** cause sepsis and Cushing's.",
+          ],
+        },
+        {
+          title: "Indications and contraindications",
+          points: [
+            "Use for **knee OA flare**, frozen shoulder, de Quervain's, trigger finger, carpal tunnel.",
+            "Never inject a **possibly infected** joint or through infected skin.",
+            "**Prosthetic joints** are for the orthopaedic team only.",
+            "Avoid within **3 months** of planned joint replacement.",
+            "Never inject **into a tendon**, Achilles or patellar tendon.",
+            "**Ritonavir** with triamcinolone causes iatrogenic Cushing's.",
+          ],
+        },
+        {
+          title: "Pharmacology",
+          points: [
+            "Steroids switch off **NF-kappaB**, cutting cytokines and synovitis.",
+            "**Hexacetonide** lasts longest; preferred in JIA.",
+            "**Hydrocortisone** causes least atrophy at superficial sites.",
+            "**Lignocaine 1%** gives instant relief and confirms placement.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Large joint: **MPA 40-80 mg** or TA 40 mg.",
+            "Medium joint: **MPA 20-40 mg**; small joint: 10-20 mg.",
+            "Limit to about **3-4 injections** per joint per year, 3 months apart.",
+            "**Aspirate first**; cloudy fluid goes to the lab, not a steroid.",
+            "Clean with **chlorhexidine-alcohol** and use a no-touch technique.",
+          ],
+        },
+        {
+          title: "Techniques by site",
+          points: [
+            "**Knee**: 1 cm above and lateral to superolateral patella.",
+            "**Glenohumeral**: posterior, below acromion corner, aim at coracoid.",
+            "**Carpal tunnel**: ulnar to palmaris longus; stop if paraesthesia.",
+            "**Trigger finger**: A1 pulley at the distal palmar crease.",
+            "**Hip**: ultrasound or fluoroscopic guidance only.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Send aspirate for **cell count, Gram stain, culture, crystals**.",
+            "WBC over **50 000** suggests sepsis, but lower counts do not exclude it.",
+            "**Urate** crystals: needles, negative birefringence.",
+            "**CPPD** crystals: rhomboid, weakly positive birefringence.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Diabetes**: glucose rises for up to 5 days; monitor.",
+            "**Anticoagulants**: usually continue if INR in range or on DOAC.",
+            "**Pregnancy**: IA steroid acceptable when clearly needed.",
+            "**Children**: triamcinolone hexacetonide for JIA.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Post-injection flare** starts within hours and settles in 3 days.",
+            "**Septic arthritis** starts after 2-7 days and worsens with fever.",
+            "**Skin atrophy and depigmentation**, very visible on darker skin.",
+            "Repeated knee injections may **speed cartilage loss**.",
+          ],
+        },
+        {
+          title: "Referral and latest updates",
+          points: [
+            "Review at **4-6 weeks**; refer after two failed injections.",
+            "**EULAR 2021** intra-articular therapy recommendations are the current reference.",
+            "ACR 2019 is **strongly against PRP** and stem-cell injections.",
+            "**Tennis elbow** steroid helps at 6 weeks, harms at 1 year.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Injection drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Methylprednisolone acetate", "IA 40-80 mg large, 20-40 medium, 10-20 small", "Repeat not before 3 months", "Flare, atrophy, hyperglycaemia"],
+            ["Triamcinolone acetonide", "IA 40 mg large, 10-20 medium, 5-10 small", "Repeat not before 3 months", "Atrophy; ritonavir interaction"],
+            ["Triamcinolone hexacetonide", "IA about 1 mg/kg large joints in JIA", "Longest-acting", "Atrophy if leaked"],
+            ["Hydrocortisone acetate", "25-50 mg superficial sites", "Short-acting", "Least atrophy"],
+            ["Lignocaine 1%", "0.5-5 mL with steroid", "1-2 hours", "Toxicity if intravascular"],
+          ],
+        },
+        {
+          heading: "Synovial fluid categories",
+          columns: ["Type", "WBC per microlitre", "Causes"],
+          rows: [
+            ["Normal", "Under 200", "-"],
+            ["Non-inflammatory", "200-2000", "OA, trauma"],
+            ["Inflammatory", "2000-50 000", "RA, gout, CPPD"],
+            ["Septic", "Usually over 50 000", "Staph aureus, strep, gonococcus"],
+            ["Haemorrhagic", "Variable", "Trauma, haemophilia, anticoagulants"],
+          ],
+        },
+        {
+          heading: "Contraindications",
+          columns: ["Type", "Examples"],
+          rows: [
+            ["Absolute", "Septic joint, skin infection, bacteraemia, allergy"],
+            ["Specialist only", "Prosthetic joint, hip (image-guided)"],
+            ["Relative", "Poor diabetes control, high INR, within 3 months of arthroplasty"],
+            ["Never", "Injection into tendon substance"],
+          ],
+        },
+      ],
+      remember: [
+        "Aspirate first, inject second.",
+        "3-3-3: three a year, three months apart, not within three months of replacement.",
+        "Large 40-80, medium 20-40, small 10-20 mg methylprednisolone.",
+        "Flare early and settles; infection late and worsens.",
+        "Hexacetonide for JIA; hydrocortisone for superficial sites.",
+        "Ritonavir plus triamcinolone: Cushing's.",
+        "Knee: superolateral, under the patella.",
+      ],
+    },
+  },
 };
 
 export default revision;

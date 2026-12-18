@@ -1085,4 +1085,512 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "musculoskeletal-joint-injection",
+  title: "Joint and Soft-Tissue Injection Techniques",
+  oneLiner:
+    "**Joint and soft-tissue injection** is the placement of a **depot corticosteroid (methylprednisolone acetate or triamcinolone acetonide), often with local anaesthetic,** into a joint, bursa, tendon sheath or around a nerve by a **landmark or ultrasound-guided, aseptic no-touch technique**, used in primary care for **short-term relief of OA flares, frozen shoulder, subacromial pain, de Quervain's tenosynovitis, trigger finger, carpal tunnel syndrome and bursitis** after **excluding infection**; its safety rests on **informed consent, correct dose for joint size, no more than about 3-4 injections a year at intervals of at least 3 months, avoiding injection into tendons, through infected skin or within 3 months of joint replacement, and warning diabetics of transient hyperglycaemia** (EULAR 2021).",
+  frequency: "common",
+  keywords: [
+    "intra-articular injection",
+    "steroid injection",
+    "methylprednisolone acetate",
+    "Depo-Medrol",
+    "triamcinolone acetonide",
+    "Kenacort",
+    "triamcinolone hexacetonide",
+    "joint aspiration",
+    "arthrocentesis",
+    "subacromial injection",
+    "de Quervain injection",
+    "trigger finger injection",
+    "carpal tunnel injection",
+    "trochanteric bursa injection",
+    "ultrasound-guided injection",
+    "post-injection flare",
+    "EULAR intra-articular therapy 2021",
+    "lignocaine",
+  ],
+  sections: [
+    {
+      heading: "Definition and scope in family practice",
+      points: [
+        "**Intra-articular therapy (IAT)** is any agent injected into a joint cavity; **soft-tissue injection** targets bursae, tendon sheaths, entheses and nerve tunnels; **arthrocentesis** is joint aspiration for diagnosis or relief. [EULAR IAT 2021]",
+        "**Corticosteroid injection** is one of the commonest procedures in primary-care musculoskeletal practice; it is a **bridge to rehabilitation**, giving short-term relief (typically **1-6 weeks** for knee OA) so that exercise can be undertaken. [NICE NG226 2022; ACR 2019]",
+        "**Aspiration comes first** whenever there is an effusion of uncertain cause: **septic arthritis and crystal arthritis** must be excluded before any steroid is given. [BSR septic arthritis guideline; Harrison 22e]",
+        "**Accuracy of blind (landmark) injection varies**: high for the knee with effusion, but often **under 50-70% for the shoulder, small joints and hip** - which is why the hip should be **image-guided**. [EULAR IAT 2021]",
+        "**India**: injections are widely used and widely misused - repeated 'pain injections' of unknown steroid by unqualified practitioners cause **septic arthritis, iatrogenic Cushing's and steroid arthropathy**; trained primary-care physicians reduce this harm. [ICMR STW approach; Indian J Rheumatol]",
+        "**Competence**: the operator should know the anatomy, have performed supervised procedures, and keep a **log of indications, drug, dose, site and outcome**. [EULAR IAT 2021]",
+      ],
+    },
+    {
+      heading: "Indications",
+      points: [
+        "**Joints**: **knee OA flare with effusion**, inflammatory monoarthritis or oligoarthritis in **RA, PsA or JIA** while DMARDs take effect, **gout or CPPD** when NSAIDs and colchicine are contraindicated (after excluding sepsis). [ACR 2019; ACR gout 2020; EULAR IAT 2021]",
+        "**Shoulder**: **adhesive capsulitis** (glenohumeral injection gives faster early relief than physiotherapy alone) and **subacromial pain syndrome** (subacromial injection). [BESS/BOA 2015; Cochrane]",
+        "**Hand and wrist**: **de Quervain's tenosynovitis** (about **70-80% respond** to one injection), **trigger finger** (about 60-90%), **carpal tunnel syndrome** (short-term relief), **thumb-base OA**. [Green's Operative Hand Surgery 8e; Cochrane]",
+        "**Hip and lower limb**: **greater trochanteric pain syndrome**, hip OA (image-guided), **pes anserine bursitis**, **plantar fasciitis** (short-term relief only), **Morton's neuroma**. [ACR 2019; NICE CKS]",
+        "**Diagnostic use**: relief after local anaesthetic confirms the pain source (e.g. **subacromial lidocaine test** separating impingement pain from true cuff weakness). [Oxford Handbook of Rheumatology 4e]",
+        "**Aspiration**: diagnosis of effusion (cell count, Gram stain, culture, crystals), relief of tense effusion and **haemarthrosis**, drainage of septic joint alongside antibiotics. [Harrison 22e]",
+        "**Lateral epicondylitis**: steroid gives relief at 6 weeks but **worse outcomes and more recurrence at 1 year** than wait-and-see or physiotherapy - **not recommended routinely**. [Coombes, JAMA 2013]",
+      ],
+    },
+    {
+      heading: "Contraindications",
+      points: [
+        "**Absolute**: **suspected or proven joint infection**, **overlying skin infection or broken skin** (cellulitis, psoriasis plaque at the site), **bacteraemia**, hypersensitivity to the agent. [EULAR IAT 2021]",
+        "**Prosthetic joint**: should be injected or aspirated **only by the orthopaedic team** - risk of periprosthetic infection. [EULAR IAT 2021; BOA]",
+        "**Planned joint replacement**: avoid steroid injection in the **3 months before arthroplasty** - associated with higher periprosthetic infection rates. [NICE NG226 2022; AAHKS]",
+        "**Never inject into a tendon** (feel for resistance) and **never inject around the Achilles or patellar tendon** - risk of rupture. [Oxford Handbook of Rheumatology 4e]",
+        "**Relative**: fracture through the joint, unstable joint, **poorly controlled diabetes**, severe immunosuppression, bleeding disorder or supratherapeutic INR, uncontrolled hypertension, recent injection in the same joint. [EULAR IAT 2021]",
+        "**Anticoagulation is not a contraindication** in most cases: proceed if **INR is in the therapeutic range (about 3 or under)** and **DOACs need not be stopped**, using a fine needle and pressure. [EULAR IAT 2021; BSR]",
+        "**Drug interaction**: **ritonavir, cobicistat or itraconazole** (CYP3A4 inhibitors) with injected triamcinolone or methylprednisolone can cause **iatrogenic Cushing's and adrenal suppression** - use a non-CYP3A4 alternative or avoid. [BNF; FDA]",
+      ],
+    },
+    {
+      heading: "Pharmacology - why depot steroids work and how they harm",
+      points: [
+        "**Mechanism**: glucocorticoid receptor binding switches off **NF-kappaB and AP-1**, cutting IL-1, TNF, prostaglandins and MMPs, reducing synovitis, effusion and pain. [Harrison 22e]",
+        "**Depot preparations** are **microcrystalline esters of low solubility**: **triamcinolone hexacetonide** (least soluble, longest-acting, preferred in **JIA**), **triamcinolone acetonide**, **methylprednisolone acetate**; **hydrocortisone acetate** is short-acting and least atrophic. [EULAR IAT 2021; ACR JIA 2019]",
+        "**Equivalence**: methylprednisolone 4 mg = triamcinolone 4 mg = prednisolone 5 mg = hydrocortisone 20 mg; IA doses are absorbed systemically over days, which explains **flushing, hyperglycaemia and HPA suppression**. [BNF]",
+        "**Post-injection flare** (about **2-10%**, within **6-24 hours**, settling in **1-3 days**) is a **crystal-induced synovitis** from the steroid microcrystals - unlike infection, which worsens after 24-48 hours with fever. [Oxford Handbook of Rheumatology 4e]",
+        "**Skin and fat atrophy and depigmentation** occur when crystals leak into superficial tissue - especially with **triamcinolone in thin-skinned sites** and very visible on **darker Indian skin**. [Oxford Handbook of Rheumatology 4e]",
+        "**Local anaesthetic**: **lignocaine 1% (onset 1-2 min, 1-2 h)** or **bupivacaine 0.25-0.5% (slower, 4-8 h)** gives immediate relief and confirms placement; **bupivacaine is chondrotoxic in vitro** - use small volumes. [EULAR IAT 2021]",
+        "**Particulate steroids must never be given intravascularly**; non-particulate **dexamethasone** is used for spinal and some perineural injections. [FDA safety communication 2014]",
+      ],
+    },
+    {
+      heading: "Choice of agent and dose by site",
+      points: [
+        "**Large joints (knee, shoulder glenohumeral, hip)**: **methylprednisolone acetate 40-80 mg** or **triamcinolone acetonide 40 mg**, with **lignocaine 1% 2-5 mL** (knee often with 5 mL). [Oxford Handbook of Rheumatology 4e; BNF]",
+        "**Medium joints (elbow, wrist, ankle)**: **methylprednisolone 20-40 mg** or **triamcinolone 10-20 mg**. [BNF]",
+        "**Small joints (MCP, PIP, thumb CMC, MTP)**: **methylprednisolone 10-20 mg** or **triamcinolone 5-10 mg** in 0.5-1 mL total. [BNF]",
+        "**Bursae (subacromial, trochanteric, olecranon)**: **methylprednisolone 20-40 mg** or **triamcinolone 20-40 mg** with 2-5 mL lignocaine. [Oxford Handbook of Rheumatology 4e]",
+        "**Tendon sheaths and tunnels (de Quervain, trigger finger, carpal tunnel)**: **methylprednisolone 10-40 mg** or **triamcinolone 10-20 mg** in **small volume (under 1-2 mL)**; consider hydrocortisone for superficial sites to limit atrophy. [Green's Operative Hand Surgery 8e]",
+        "**Frequency**: no more than about **3-4 injections per joint per year**, at least **3 months apart**; repeated knee triamcinolone every 3 months for 2 years caused **more cartilage loss without better pain** than saline. [McAlindon, JAMA 2017]",
+        "**Needle**: 21 G (green) for large joints and aspiration, **23-25 G** (blue, orange) for small joints and tendon sheaths; **18-19 G** to aspirate thick or septic fluid. [Oxford Handbook of Rheumatology 4e]",
+      ],
+    },
+    {
+      heading: "General technique and asepsis",
+      points: [
+        "**Consent**: explain benefit (short-term), alternatives and risks - **infection (rare, about 1 in 10 000 or less)**, post-injection flare, **skin atrophy and depigmentation**, facial flushing, **raised blood glucose**, tendon rupture, menstrual irregularity, vasovagal reaction - and record it. [EULAR IAT 2021]",
+        "**Position** for comfort and access; **identify and mark landmarks** (pen or nail-press) before cleaning; check expiry and drug; draw up with a **separate needle**. [Oxford Handbook of Rheumatology 4e]",
+        "**Skin preparation**: **chlorhexidine 2% in 70% alcohol** or povidone-iodine, allowed to **dry fully**; **no-touch technique** - do not re-palpate the cleaned site; sterile gloves needed if palpation after cleaning is required. [EULAR IAT 2021]",
+        "**Aspirate before injecting** any effusion; **cloudy fluid**: send for **cell count, Gram stain, culture and crystal microscopy** and **do not inject steroid**. [EULAR IAT 2021; Harrison 22e]",
+        "**Joint injection** should flow **without resistance**; resistance means the tip is in tendon, ligament or cartilage - withdraw slightly. **Tendon-sheath injection** is placed alongside, not into, the tendon. [Oxford Handbook of Rheumatology 4e]",
+        "**After injection**: plaster, observe **15-30 minutes** for vasovagal or anaphylaxis, advise **relative rest for 24-48 hours** for weight-bearing joints, ice and paracetamol for flare. [EULAR IAT 2021; Chakravarty, J Rheumatol 1994]",
+        "**Ultrasound guidance** improves accuracy (often **over 90%**) and is recommended for **hip, small joints and difficult cases**; better clinical outcomes over landmark technique are not proven for every site. [EULAR IAT 2021]",
+        "**Documentation**: site, side, drug, dose, batch number, aspirate appearance and volume, complications, and **safety-net advice** (return if fever, increasing pain, redness after 24-48 hours). [EULAR IAT 2021]",
+      ],
+    },
+    {
+      heading: "Landmark techniques - upper limb",
+      points: [
+        "**Glenohumeral (posterior approach)**: patient seated, arm in lap; insert **2-3 cm below and 1-2 cm medial to the posterolateral corner of the acromion**, aiming **anteriorly toward the coracoid**; 21 G 1.5-inch needle. [Oxford Handbook of Rheumatology 4e]",
+        "**Subacromial bursa (posterior or lateral approach)**: needle just **below the posterolateral or lateral edge of the acromion**, angled slightly upward under it; inject freely without resistance. [Oxford Handbook of Rheumatology 4e]",
+        "**Acromioclavicular joint**: small volume (0.5-1 mL) from above into the palpable joint line, 25 G. [Oxford Handbook of Rheumatology 4e]",
+        "**Elbow joint (lateral approach)**: in the **triangle between the lateral epicondyle, radial head and olecranon**, elbow flexed 90 degrees. [Oxford Handbook of Rheumatology 4e]",
+        "**Carpal tunnel**: at the **proximal wrist crease just ulnar to palmaris longus**, needle at **30-45 degrees pointing distally**; stop and withdraw if **paraesthesia** (median nerve) occurs. [Green's Operative Hand Surgery 8e]",
+        "**De Quervain's**: into the **first extensor compartment sheath (APL/EPB) at the radial styloid**, needle nearly parallel to the tendons, distal to proximal; avoid the **superficial radial nerve**. [Green's Operative Hand Surgery 8e]",
+        "**Trigger finger**: over the **A1 pulley at the MCP head (distal palmar crease)**, 25 G, into the sheath beside the flexor tendon - flexing the finger should not move the needle. [Green's Operative Hand Surgery 8e]",
+        "**Thumb CMC**: at the **base of the first metacarpal on the dorsoradial side** with traction on the thumb, avoiding the **radial artery in the snuffbox**; ultrasound helps. [Oxford Handbook of Rheumatology 4e]",
+      ],
+    },
+    {
+      heading: "Landmark techniques - lower limb",
+      points: [
+        "**Knee (superolateral approach)**: supine, knee extended and relaxed; insert **1 cm above and 1 cm lateral to the superolateral corner of the patella**, angled under the patella - the most accurate approach for an effusion. [Oxford Handbook of Rheumatology 4e]",
+        "**Knee (medial or lateral midpatellar, or anterior with knee flexed 90 degrees)**: alternatives when there is no effusion; the anterior approach goes **beside the patellar tendon**, never through it. [Oxford Handbook of Rheumatology 4e]",
+        "**Hip joint**: **ultrasound or fluoroscopic guidance** (anterior approach, lateral to the femoral neurovascular bundle) - blind hip injection is not advised. [EULAR IAT 2021; ACR 2019]",
+        "**Greater trochanteric bursa**: patient lying on the opposite side; needle **perpendicular at the point of maximal tenderness down to bone**, withdraw slightly and inject in a fan. [Oxford Handbook of Rheumatology 4e]",
+        "**Ankle (anteromedial)**: ankle slightly plantarflexed; enter **medial to tibialis anterior tendon** at the joint line, avoiding the dorsalis pedis artery lateral to EHL. [Oxford Handbook of Rheumatology 4e]",
+        "**Plantar fascia**: **medial approach** at the fascia origin rather than through the heel pad - reduces **fat-pad atrophy**; risk of **fascia rupture**, so limit repeat injections. [NICE CKS; Oxford Handbook of Rheumatology 4e]",
+        "**Pes anserine bursa** and **prepatellar bursa**: superficial; small dose, avoid injecting a hot bursa without aspirating to exclude **septic bursitis**. [Oxford Handbook of Rheumatology 4e]",
+      ],
+    },
+    {
+      heading: "Synovial fluid interpretation",
+      points: [
+        "**Normal**: clear, viscous, **WBC under 200/microlitre**. [Harrison 22e]",
+        "**Non-inflammatory (OA, trauma)**: clear yellow, viscous, **WBC 200-2000/microlitre**, under 25% neutrophils. [Harrison 22e]",
+        "**Inflammatory (RA, crystal, spondyloarthritis)**: turbid, low viscosity, **WBC 2000-50 000/microlitre**, mostly neutrophils. [Harrison 22e]",
+        "**Septic**: purulent, **WBC usually over 50 000/microlitre** (often over 75% neutrophils), positive Gram stain or culture - but **lower counts do not exclude infection**, especially in immunosuppression or partial antibiotic treatment. [Harrison 22e]",
+        "**Crystals under polarised light**: **gout - needle-shaped, strongly negatively birefringent monosodium urate**; **CPPD - rhomboid, weakly positively birefringent**; crystals and infection can coexist. [Harrison 22e]",
+        "**Haemarthrosis**: trauma (ACL tear, fracture - fat globules suggest fracture), **haemophilia, anticoagulants**, pigmented villonodular synovitis. [Harrison 22e]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Diabetes**: blood glucose rises within hours, **peaks at 24-72 hours and may last up to 5 days**; warn patients, advise extra monitoring and insulin adjustment, and avoid if control is very poor. [EULAR IAT 2021]",
+        "**Pregnancy and breastfeeding**: IA corticosteroid is considered acceptable when clearly indicated; local anaesthetic is safe. [EULAR IAT 2021]",
+        "**Children (JIA)**: **triamcinolone hexacetonide** is preferred (longer remission); younger children usually need sedation or general anaesthesia. [ACR JIA 2019]",
+        "**Elderly and frail**: check for **septic arthritis** in any acutely swollen joint, review anticoagulants, and remember **osteoporosis and HPA effects with repeated injections**. [Harrison 22e]",
+        "**Immunosuppressed (biologics, chemotherapy, HIV)**: higher infection risk; ensure **strict asepsis** and lower threshold for aspiration and culture; check CYP3A4 interactions with antiretrovirals. [EULAR IAT 2021; BNF]",
+        "**Vaccination**: local steroid injection is **not** a contraindication to vaccines, including live ones, at usual doses. [Green Book; EULAR IAT 2021]",
+        "**Resource-limited setting**: landmark knee aspiration and injection is safe at a PHC/CHC with a sterile tray, chlorhexidine and single-use needles; refer hip and prosthetic joints. [ICMR STW approach]",
+      ],
+    },
+    {
+      heading: "Complications and how to manage them",
+      points: [
+        "**Septic arthritis**: rare (**about 1 in 10 000 to 1 in 50 000** procedures) but serious; presents **2-7 days later** with increasing pain, swelling, redness and fever - **aspirate, culture and start antibiotics urgently** (see the Septic arthritis topic). [Harrison 22e]",
+        "**Post-injection flare**: within 24 hours, settles by 72 hours - rest, ice, paracetamol or NSAID; **fever or worsening after 48 hours means aspirate**. [Oxford Handbook of Rheumatology 4e]",
+        "**Skin and fat atrophy, depigmentation**: in up to a few per cent of superficial injections, may take **months to years to recover**; reduce with small volumes and hydrocortisone at superficial sites. [Oxford Handbook of Rheumatology 4e]",
+        "**Tendon rupture** (Achilles, long head of biceps, finger flexors) after intratendinous injection or repeated injections; **plantar fascia rupture** and **heel fat-pad atrophy**. [Oxford Handbook of Rheumatology 4e]",
+        "**Systemic**: **facial flushing (up to 15%)**, hyperglycaemia, transient BP rise, menstrual disturbance, **HPA suppression for 1-4 weeks**, rarely anaphylaxis (to local anaesthetic or preservative). [EULAR IAT 2021; BNF]",
+        "**Accelerated joint damage**: repeated knee injections linked to cartilage loss and, in a minority, **rapidly progressive OA or subchondral insufficiency fracture** - re-image if pain worsens sharply after injection. [McAlindon, JAMA 2017; Kompel, Radiology 2019]",
+        "**Nerve injury** (median nerve in carpal tunnel, superficial radial nerve) and **vasovagal syncope** - inject with patient lying down where possible. [Green's Operative Hand Surgery 8e]",
+      ],
+    },
+    {
+      heading: "Referral, follow-up and monitoring",
+      points: [
+        "**Review at 4-6 weeks**: assess response and start or continue **physiotherapy and exercise** - injection without rehabilitation gives poor long-term results. [NICE NG226 2022]",
+        "**Refer** after **two failed injections** at a site (e.g. trigger finger, carpal tunnel, de Quervain's) for surgical release or specialist assessment. [Green's Operative Hand Surgery 8e]",
+        "**Refer for image-guided injection**: hip, small joints with uncertain anatomy, **failed landmark injection**, obese patients and deep bursae. [EULAR IAT 2021]",
+        "**Urgent same-day referral** if **suspected septic arthritis**, prosthetic joint effusion or haemarthrosis in an anticoagulated patient. [BSR septic arthritis guideline]",
+        "**Count cumulative steroid exposure** - multiple joint injections plus oral steroids add up; consider **bone protection** and HPA axis effects. [BNF]",
+        "**Carpal tunnel**: injection relief usually lasts **weeks to months**; persistent symptoms, thenar wasting or sensory loss need **nerve conduction studies and surgical decompression**. [NICE CKS; Cochrane]",
+      ],
+    },
+    {
+      heading: "Counselling and prevention of harm",
+      points: [
+        "Explain that injection **treats pain and inflammation, not the cause**, and works best combined with **exercise, weight loss and activity modification**. [NICE NG226 2022]",
+        "Give written **safety-netting**: return within 24 hours if fever, spreading redness or pain increasing after 48 hours. [EULAR IAT 2021]",
+        "**Diabetics** should check glucose more often for **3-5 days**; patients on insulin may need temporary dose increases. [EULAR IAT 2021]",
+        "Warn about **facial flushing** and, for superficial sites, **skin lightening** - important in darker skin. [Oxford Handbook of Rheumatology 4e]",
+        "**Discourage repeated unregistered 'pain injections'** and unlabelled steroid powders - educate the community through **Ayushman Arogya Mandir** NCD services. [NP-NCD 2023]",
+        "Advise patients to carry a record of **steroid injections** (drug, dose, date), especially before surgery or if on CYP3A4-interacting drugs. [BNF]",
+      ],
+    },
+    {
+      heading: "Latest guideline and evidence updates",
+      points: [
+        "**EULAR recommendations for intra-articular therapies (2021)** - the current reference: informed consent, skin antisepsis with no-touch technique, image guidance where accuracy matters, **no need to stop most anticoagulants**, warn diabetics about hyperglycaemia, and IAT is acceptable in pregnancy. [Uson, Ann Rheum Dis 2021]",
+        "**NICE NG226 (2022)**: consider intra-articular corticosteroid for **short-term relief** when other treatments are ineffective or unsuitable, always alongside exercise; **do not offer hyaluronic acid**. [NICE NG226 2022]",
+        "**ACR/Arthritis Foundation 2019 (current)**: IA steroid **strongly recommended for knee and hip OA** (hip image-guided), conditionally for hand; **strongly against PRP and stem-cell injections**; hyaluronic acid conditionally against. [Kolasinski, Arthritis Rheumatol 2020]",
+        "**AAOS knee OA CPG (2021)** supports IA corticosteroid for short-term relief; evidence on PRP remains limited and it is not routine practice. [AAOS 2021]",
+        "**Growing safety signal (2019-2024)**: rapidly progressive OA and subchondral insufficiency fractures after IA steroid in a minority of knees and hips - a reason to limit frequency and re-image unexpected deterioration. [Kompel, Radiology 2019]",
+        "**ACR 2020 gout guideline**: IA steroid is a first-line option for a flare in one or two large joints when oral drugs are unsuitable. [FitzGerald, Arthritis Care Res 2020]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "**Rule one: never inject a joint that might be infected** - aspirate, look, send fluid, then decide. [EULAR IAT 2021]",
+        "**Knee superolateral approach**: 1 cm above and 1 cm lateral to the superolateral patella, needle under the patella. [Oxford Handbook of Rheumatology 4e]",
+        "**Post-injection flare vs infection**: flare starts within hours and settles in 72 hours; infection starts after 24-48 hours, worsens, with fever. [Oxford Handbook of Rheumatology 4e]",
+        "**Hexacetonide for JIA**, acetonide or methylprednisolone acetate for adults, **hydrocortisone for superficial sites**. [ACR JIA 2019]",
+        "**3-3-3 rule** (memory aid): about **3 injections a year, 3 months apart, avoid within 3 months of joint replacement**. [EULAR IAT 2021; NICE NG226 2022]",
+        "**Common mistake**: injecting tennis elbow as first line - good at 6 weeks, worse at 1 year. [Coombes, JAMA 2013]",
+        "**Common mistake**: forgetting the **ritonavir-triamcinolone interaction** in people living with HIV - iatrogenic Cushing's. [BNF]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Drugs used in joint and soft-tissue injection",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Methylprednisolone acetate (40 mg/mL)", "Large joint 40-80 mg; medium 20-40 mg; small 10-20 mg; bursa 20-40 mg; sheath 10-40 mg", "Effect 1-6 weeks or longer; repeat not before 3 months, max 3-4/year per joint", "Flare, atrophy, depigmentation, flushing, hyperglycaemia; CYP3A4 inhibitor interaction"],
+        ["Triamcinolone acetonide (10 or 40 mg/mL)", "Large joint 40 mg; medium 10-20 mg; small 5-10 mg; bursa 20-40 mg", "Same frequency limits", "More skin atrophy at superficial sites; repeated knee use - cartilage loss"],
+        ["Triamcinolone hexacetonide", "JIA: about 1 mg/kg large joints (max 40 mg)", "Longest-acting depot", "Atrophy if leaked; preferred in children"],
+        ["Hydrocortisone acetate (25 mg/mL)", "25-50 mg superficial sites", "Short-acting", "Least atrophy; less durable relief"],
+        ["Lignocaine 1% (10 mg/mL)", "0.5-5 mL with steroid; max 3 mg/kg plain", "Onset 1-2 min, lasts 1-2 h", "Toxicity if intravascular; allergy rare"],
+        ["Bupivacaine 0.25-0.5%", "1-5 mL", "Onset 5-10 min, lasts 4-8 h", "Cardiotoxic if intravascular; chondrotoxic in vitro - small volumes"],
+        ["Chlorhexidine 2% in 70% alcohol", "Skin preparation, allow to dry", "Before each procedure", "Irritation; avoid contact with eyes and mucosa"],
+      ],
+    },
+    {
+      heading: "Indications and expected benefit by site",
+      columns: ["Condition", "Site and approach", "Typical dose (MPA)", "Expected benefit"],
+      rows: [
+        ["Knee OA flare", "Superolateral, aspirate first", "40-80 mg", "Pain relief 1-6 weeks"],
+        ["Frozen shoulder", "Glenohumeral, posterior", "40 mg", "Faster early relief; combine with physiotherapy"],
+        ["Subacromial pain", "Subacromial, posterior or lateral", "40 mg", "Short-term relief; enables rehabilitation"],
+        ["De Quervain's", "First extensor sheath at radial styloid", "20-40 mg", "About 70-80% respond"],
+        ["Trigger finger", "A1 pulley at distal palmar crease", "10-20 mg", "About 60-90% respond"],
+        ["Carpal tunnel", "Ulnar to palmaris longus, proximal wrist crease", "20-40 mg", "Relief for weeks to months"],
+        ["Trochanteric pain", "Point of maximal tenderness", "40 mg", "Short-term relief; exercise better long term"],
+        ["Tennis elbow", "Common extensor origin", "Not routinely advised", "Good at 6 weeks, worse at 1 year"],
+      ],
+    },
+    {
+      heading: "Synovial fluid analysis",
+      columns: ["Type", "Appearance", "WBC per microlitre", "Typical causes"],
+      rows: [
+        ["Normal", "Clear, viscous", "Under 200", "-"],
+        ["Non-inflammatory", "Clear yellow", "200-2000", "OA, trauma"],
+        ["Inflammatory", "Turbid, low viscosity", "2000-50 000", "RA, gout, CPPD, spondyloarthritis"],
+        ["Septic", "Purulent", "Usually over 50 000", "Staphylococcus aureus, streptococci, gonococcus, TB (lower counts)"],
+        ["Haemorrhagic", "Blood-stained", "Variable", "Trauma, haemophilia, anticoagulants, PVNS"],
+      ],
+    },
+    {
+      heading: "Post-injection flare vs septic arthritis",
+      columns: ["Feature", "Post-injection flare", "Septic arthritis"],
+      rows: [
+        ["Onset", "6-24 hours", "2-7 days"],
+        ["Course", "Settles in 1-3 days", "Progressive worsening"],
+        ["Fever and systemic upset", "Absent", "Often present"],
+        ["Cause", "Steroid crystal synovitis", "Introduced or haematogenous bacteria"],
+        ["Action", "Rest, ice, analgesia", "Aspirate, culture, IV antibiotics, refer urgently"],
+      ],
+    },
+    {
+      heading: "Contraindications and cautions",
+      columns: ["Category", "Examples", "Action"],
+      rows: [
+        ["Absolute", "Septic joint, overlying skin infection, bacteraemia, allergy", "Do not inject; aspirate and treat"],
+        ["Prosthetic joint", "Hip or knee replacement", "Orthopaedic team only"],
+        ["Planned arthroplasty", "Within 3 months", "Avoid steroid injection"],
+        ["Tendon", "Achilles, patellar tendon, injecting into tendon substance", "Never inject; place beside sheath only"],
+        ["Anticoagulation", "Warfarin with INR in range, DOAC", "Proceed with fine needle and pressure"],
+        ["Diabetes", "Poor control", "Warn, monitor 3-5 days; defer if very poor control"],
+        ["Drug interaction", "Ritonavir, cobicistat, itraconazole", "Avoid triamcinolone/methylprednisolone; seek advice"],
+      ],
+    },
+  ],
+  redFlags: [
+    "Hot, swollen joint with fever or raised CRP - suspect septic arthritis; aspirate, do not inject steroid",
+    "Cloudy or purulent aspirate - send for Gram stain and culture and refer",
+    "Increasing pain, redness and fever 2-7 days after an injection - post-injection septic arthritis",
+    "Effusion in a prosthetic joint - orthopaedic referral, never inject in clinic",
+    "New paraesthesia or weakness during carpal tunnel injection - stop and withdraw (median nerve)",
+    "Anaphylaxis or collapse after injection - adrenaline 0.5 mg IM and resuscitation",
+    "Sudden marked worsening of joint pain weeks after injection - rapidly progressive OA or insufficiency fracture",
+  ],
+  pearls: [
+    "Aspirate first, inject second - never inject a possibly infected joint.",
+    "Large joint 40-80 mg, medium 20-40 mg, small 10-20 mg methylprednisolone acetate.",
+    "3-3-3: about 3 injections a year, 3 months apart, none within 3 months of joint replacement.",
+    "Knee: superolateral approach, 1 cm above and lateral to the superolateral patella.",
+    "Hip injections should be image-guided.",
+    "Post-injection flare comes early and settles; infection comes late and worsens.",
+    "Triamcinolone hexacetonide for JIA; hydrocortisone at superficial sites to avoid atrophy.",
+    "Warn diabetics: glucose rises for up to 5 days.",
+    "Ritonavir plus injected triamcinolone causes iatrogenic Cushing's.",
+    "Tennis elbow steroid: better at 6 weeks, worse at 1 year.",
+  ],
+  mcqs: [
+    {
+      id: "musculoskeletal-joint-injection-q1",
+      stem:
+        "A 62-year-old man has a 2-day history of a hot, swollen right knee and a temperature of 38.4 C. He had a steroid injection in that knee 4 months ago. What is the most appropriate next step?",
+      options: [
+        "Inject methylprednisolone acetate 40 mg to settle the flare",
+        "Start oral colchicine and review in a week",
+        "Aspirate the knee and send fluid for Gram stain, culture and crystals",
+        "Prescribe a knee brace and NSAID",
+      ],
+      answer: 2,
+      explanation:
+        "A hot swollen joint with fever is septic arthritis until proved otherwise, so the joint must be aspirated and the fluid sent for Gram stain, culture and crystals before treatment; steroid injection into an infected joint is an absolute contraindication. Colchicine or NSAID with a brace would delay diagnosis of a joint-destroying infection, even though gout or CPPD remain in the differential.",
+      difficulty: "easy",
+    },
+    {
+      id: "musculoskeletal-joint-injection-q2",
+      stem:
+        "Twelve hours after a knee steroid injection a woman reports increased pain and mild swelling, without fever. What is the most likely cause?",
+      options: [
+        "Post-injection crystal-induced flare",
+        "Iatrogenic septic arthritis",
+        "Steroid-induced avascular necrosis",
+        "Rupture of the patellar tendon",
+      ],
+      answer: 0,
+      explanation:
+        "A post-injection flare is a synovitis caused by steroid microcrystals; it begins within 6-24 hours and settles in 1-3 days with rest, ice and analgesia. Iatrogenic septic arthritis usually appears after 2-7 days with progressive pain and fever, avascular necrosis is not an acute post-injection event, and patellar tendon rupture would cause loss of active knee extension rather than swelling alone.",
+      difficulty: "moderate",
+    },
+    {
+      id: "musculoskeletal-joint-injection-q3",
+      stem:
+        "A 45-year-old man living with HIV on a ritonavir-boosted regimen receives triamcinolone acetonide 40 mg into the shoulder. Six weeks later he has a moon face and proximal weakness. What explains this?",
+      options: [
+        "Steroid leakage into the subcutaneous fat at the injection site",
+        "HIV-associated lipodystrophy unrelated to the injection",
+        "Adrenal crisis from abrupt steroid withdrawal",
+        "CYP3A4 inhibition by ritonavir raising systemic triamcinolone levels",
+      ],
+      answer: 3,
+      explanation:
+        "Ritonavir and cobicistat strongly inhibit CYP3A4, which metabolises triamcinolone and methylprednisolone, so even one depot injection can cause prolonged high levels, iatrogenic Cushing's syndrome and later adrenal suppression. Local leakage causes skin atrophy and depigmentation, not systemic Cushingoid features; lipodystrophy does not produce proximal myopathy; and adrenal crisis presents with hypotension and collapse rather than a moon face.",
+      difficulty: "hard",
+    },
+    {
+      id: "musculoskeletal-joint-injection-q4",
+      stem:
+        "For landmark-guided aspiration of a knee effusion, which approach is generally most accurate?",
+      options: [
+        "Anterior approach straight through the patellar tendon",
+        "Superolateral approach under the patella",
+        "Posterior approach through the popliteal fossa",
+        "Inferomedial approach below the tibial tubercle",
+      ],
+      answer: 1,
+      explanation:
+        "The superolateral approach, about 1 cm above and 1 cm lateral to the superolateral corner of the patella with the needle passing under the patella into the suprapatellar pouch, is the most accurate landmark route when there is an effusion. Needles must never pass through the patellar tendon, the popliteal fossa holds the neurovascular bundle, and a site below the tibial tubercle is outside the joint.",
+      difficulty: "easy",
+    },
+    {
+      id: "musculoskeletal-joint-injection-q5",
+      stem:
+        "A 50-year-old woman with type 2 diabetes on insulin is to receive a corticosteroid injection for de Quervain's tenosynovitis. Which advice is most appropriate?",
+      options: [
+        "Glucose is unaffected by local injections, so no change is needed",
+        "Stop insulin for 24 hours to prevent hypoglycaemia",
+        "Expect a rise in blood glucose for up to about 5 days and monitor more often",
+        "Injection is absolutely contraindicated in insulin-treated diabetes",
+      ],
+      answer: 2,
+      explanation:
+        "Depot corticosteroid is absorbed systemically and raises blood glucose within hours, peaking at 24-72 hours and lasting up to about 5 days, so EULAR 2021 advises warning diabetic patients and increasing monitoring, with temporary insulin adjustment if needed. Stopping insulin would risk severe hyperglycaemia, saying there is no effect is wrong, and diabetes is a caution rather than an absolute contraindication.",
+      difficulty: "moderate",
+    },
+  ],
+  theory: [
+    {
+      id: "musculoskeletal-joint-injection-t1",
+      paper: "I",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "common",
+      question:
+        "Discuss the indications, contraindications, technique and complications of intra-articular and soft-tissue corticosteroid injection in family practice. Describe the technique of knee joint aspiration and injection.",
+      openingLines: [
+        "Corticosteroid injection places a depot steroid, often with local anaesthetic, into a joint, bursa or tendon sheath to give short-term relief of inflammation and pain so that rehabilitation can proceed.",
+        "It is safe in trained hands when infection is excluded, aseptic no-touch technique is used, doses suit the site and injections are limited to about 3-4 a year per joint (EULAR 2021).",
+      ],
+      answer: [
+        {
+          heading: "Indications",
+          points: [
+            "Knee OA flare, inflammatory monoarthritis (RA, PsA, JIA), gout or CPPD when oral drugs unsuitable.",
+            "Frozen shoulder, subacromial pain, de Quervain's, trigger finger, carpal tunnel, trochanteric pain, thumb-base OA.",
+            "Diagnostic aspiration and local anaesthetic test.",
+          ],
+        },
+        {
+          heading: "Contraindications",
+          points: [
+            "Absolute: **septic joint, overlying skin infection, bacteraemia, allergy**; prosthetic joint (orthopaedics only).",
+            "Relative: poorly controlled diabetes, bleeding disorder or high INR, within 3 months of arthroplasty, repeated injections, CYP3A4 inhibitors.",
+            "Never inject into a tendon.",
+          ],
+        },
+        {
+          heading: "Drugs and doses",
+          points: [
+            "**Methylprednisolone acetate**: large 40-80 mg, medium 20-40 mg, small 10-20 mg; **triamcinolone acetonide** 40/20/10 mg; hexacetonide for JIA.",
+            "Lignocaine 1% 1-5 mL; max 3-4 injections per joint per year, at least 3 months apart.",
+          ],
+        },
+        {
+          heading: "General technique",
+          points: [
+            "Consent, mark landmarks, chlorhexidine-alcohol, **no-touch technique**.",
+            "**Aspirate first**; cloudy fluid - send for cell count, Gram stain, culture, crystals and do not inject.",
+            "Inject without resistance; plaster; observe; relative rest 24-48 h; document.",
+          ],
+        },
+        {
+          heading: "Knee aspiration and injection",
+          points: [
+            "Supine, knee extended and relaxed; mark **1 cm above and 1 cm lateral to the superolateral patella**.",
+            "21 G needle angled under the patella into the suprapatellar pouch; aspirate fully, change syringe on the same needle and inject MPA 40-80 mg.",
+            "Alternatives: medial midpatellar; anterior with knee flexed beside the patellar tendon.",
+          ],
+        },
+        {
+          heading: "Complications",
+          points: [
+            "Local: **post-injection flare**, septic arthritis (rare), skin atrophy and depigmentation, tendon rupture, nerve injury.",
+            "Systemic: flushing, **hyperglycaemia up to 5 days**, HPA suppression, Cushing's with ritonavir.",
+            "Long-term: cartilage loss with repeated injections, rapidly progressive OA.",
+          ],
+        },
+        {
+          heading: "Follow-up",
+          points: [
+            "Review at 4-6 weeks; combine with exercise; refer after two failed injections or for image guidance.",
+          ],
+        },
+      ],
+      mustDraw: [
+        "Diagram of the knee showing the superolateral injection point",
+        "Table of synovial fluid analysis (normal, non-inflammatory, inflammatory, septic)",
+      ],
+      markSplit: [
+        { part: "Indications", marks: 1.5 },
+        { part: "Contraindications", marks: 1.5 },
+        { part: "Drugs and doses", marks: 1 },
+        { part: "General technique and asepsis", marks: 2 },
+        { part: "Knee technique", marks: 2 },
+        { part: "Complications and follow-up", marks: 2 },
+      ],
+      keywords: ["aspirate first", "methylprednisolone acetate", "triamcinolone", "no-touch", "superolateral", "post-injection flare"],
+    },
+    {
+      id: "musculoskeletal-joint-injection-t2",
+      paper: "I",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Write a short note on synovial fluid analysis.",
+      openingLines: [
+        "Synovial fluid analysis after arthrocentesis is the single most useful test in an acutely swollen joint, separating non-inflammatory, inflammatory, septic and haemorrhagic effusions.",
+        "Every hot joint must be aspirated before steroid is considered, because septic arthritis destroys cartilage within days.",
+      ],
+      answer: [
+        {
+          heading: "Indications and technique",
+          points: [
+            "Acute mono-arthritis, suspected septic or crystal arthritis, unexplained effusion.",
+            "Aseptic aspiration; send for **appearance, cell count and differential, Gram stain, culture, polarised microscopy**.",
+          ],
+        },
+        {
+          heading: "Interpretation",
+          points: [
+            "Normal: clear, WBC under 200; non-inflammatory: 200-2000 (OA, trauma).",
+            "Inflammatory: 2000-50 000, neutrophils (RA, crystal); septic: usually over 50 000, positive Gram stain or culture.",
+            "Haemorrhagic: trauma, haemophilia, anticoagulants, PVNS; fat globules suggest fracture.",
+          ],
+        },
+        {
+          heading: "Crystals",
+          points: [
+            "**Monosodium urate**: needle-shaped, strongly negatively birefringent (gout).",
+            "**Calcium pyrophosphate**: rhomboid, weakly positively birefringent (CPPD).",
+            "Crystals and infection can coexist - always culture.",
+          ],
+        },
+      ],
+      mustDraw: ["Table: synovial fluid categories with appearance, WBC count and causes"],
+      markSplit: [
+        { part: "Indications and technique", marks: 1 },
+        { part: "Categories and cell counts", marks: 2.5 },
+        { part: "Crystals and pitfalls", marks: 1.5 },
+      ],
+      keywords: ["arthrocentesis", "WBC count", "birefringence", "septic arthritis", "gout", "CPPD"],
+    },
+  ],
+  references: [
+    "Uson J et al. EULAR recommendations for intra-articular therapies. Ann Rheum Dis, 2021",
+    "NICE guideline NG226: Osteoarthritis in over 16s - diagnosis and management, 2022",
+    "Kolasinski SL et al. 2019 ACR/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee. Arthritis Rheumatol, 2020",
+    "Oxford Handbook of Rheumatology, 4th edition, 2018",
+    "McAlindon TE et al. Effect of intra-articular triamcinolone vs saline on knee cartilage volume and pain. JAMA, 2017",
+    "Coombes BK et al. Effect of corticosteroid injection, physiotherapy, or both on lateral epicondylalgia. JAMA, 2013",
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+    "British National Formulary (BNF), current edition 2025-2026",
+  ],
+});
+
 export default topics;
