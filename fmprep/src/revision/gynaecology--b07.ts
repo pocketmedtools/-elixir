@@ -198,6 +198,219 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "gynaecology-premenstrual-syndrome": {
+    checked: "2026-10",
+    updated: [
+      "ACOG Clinical Practice Guideline No. 7 (2023): 2-cycle prospective tracking; SSRIs and CBT first-line; drospirenone COC option.",
+      "ACOG 2023: GnRH agonist with add-back for refractory cases; hysterectomy with BSO only after a GnRH trial.",
+      "DSM-5-TR (2022): PMDD kept in depressive disorders, criteria A-G unchanged.",
+      "ICD-11 (2022): PMDD coded GA34.41.",
+      "RCOG Green-top Guideline 48 (2016) treatment ladder retained as the stepwise model.",
+      "Tele-MANAS 14416 (2022) added as the crisis line for suicidal ideation.",
+    ],
+    master: {
+      heading: "PMS and PMDD in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Luteal-phase physical and mood symptoms, relieved within days of menses, with impairment; PMDD is the severe mood form"],
+        ["Burden", "Molimina 80-90%; PMS 20-30%; PMDD 3-8%; India PMS about 43%, PMDD about 8% (2021 meta-analysis)"],
+        ["Cause", "Ovulatory cycles; normal hormones, abnormal brain sensitivity (Schmidt 1998); allopregnanolone and serotonin"],
+        ["Risk factors", "Trauma, stress, past depression, smoking, obesity, heredity about 50%"],
+        ["PMDD criteria", "5 or more symptoms, at least 1 of LIDA, free week after menses, impairment, 2-cycle prospective ratings"],
+        ["Classification", "ISPMD: core PMD vs variants (premenstrual exacerbation, progestogen-induced, absent menses)"],
+        ["Differential", "Depression, bipolar, hypothyroidism, anaemia, perimenopause, dysmenorrhoea"],
+        ["Investigations", "DRSP diary 2 cycles; no hormone tests; TSH, CBC only if indicated; PHQ-9 in follicular phase"],
+        ["Step 1", "Exercise, CBT, calcium 1200 mg/day, vitamin B6 up to 100 mg/day, less caffeine and alcohol"],
+        ["Step 2", "SSRI continuous or luteal (fluoxetine 20 mg, sertraline 50-150 mg); drospirenone/EE 24/4 COC"],
+        ["Step 3-4", "Transdermal oestradiol plus LNG-IUS; GnRH agonist with add-back; DXA if over 1 year"],
+        ["Step 5", "Total hysterectomy with BSO after successful GnRH trial, then oestrogen-only HRT"],
+        ["Do not", "Progesterone alone, danazol routinely, long-term benzodiazepines"],
+        ["Latest", "ACOG CPG 7 2023; DSM-5-TR 2022; ICD-11 GA34.41"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Diagnosing a premenstrual disorder",
+        caption: "Prospective ratings decide the diagnosis, not hormone levels",
+        steps: [
+          { label: "Cyclical mood or physical symptoms", detail: "Ask timing, impairment, suicidality" },
+          { label: "Exclude other causes", detail: "TSH, CBC if indicated; screen bipolar, substances" },
+          { label: "Daily diary (DRSP) for 2 cycles", detail: "Compare luteal days -5 to -1 with follicular days 6-10", tone: "decision" },
+          { label: "Symptoms all month, worse premenstrually", detail: "Premenstrual exacerbation: treat underlying disorder", tone: "warn" },
+          { label: "Luteal only, free week after menses", detail: "PMS if impairing; PMDD if 5 or more with 1 LIDA", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Stepwise treatment of PMS and PMDD",
+        caption: "Review each step after 2-3 cycles with the diary",
+        steps: [
+          { label: "Lifestyle, CBT, calcium, vitamin B6", detail: "Calcium 1200 mg/day; B6 not over 100 mg/day", tone: "neutral" },
+          { label: "SSRI or drospirenone COC", detail: "Fluoxetine 20 mg or sertraline 50-150 mg, continuous or luteal", tone: "good" },
+          { label: "Transdermal oestradiol with progestogen", detail: "Patch 100 microgram; LNG-IUS or progesterone days 17-28", tone: "decision" },
+          { label: "GnRH agonist with add-back", detail: "Leuprolide 3.75 mg monthly; tibolone 2.5 mg; DXA yearly", tone: "decision" },
+          { label: "Hysterectomy with BSO", detail: "Only after successful GnRH trial; oestrogen-only HRT", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "PMDD vs premenstrual exacerbation of depression",
+        columns: ["Feature", "PMDD", "Premenstrual exacerbation"],
+        rows: [
+          ["Timing", "Luteal only", "All cycle, worse premenstrually"],
+          ["Week after menses", "Symptom-free", "Still symptomatic"],
+          ["SSRI response", "Within days; luteal dosing works", "Weeks; continuous dosing needed"],
+          ["Ovarian suppression", "Abolishes symptoms", "Underlying disorder persists"],
+          ["Classification", "Core PMD; DSM-5-TR depressive disorder", "ISPMD variant PMD"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**PMS**: luteal-phase symptoms that resolve within days of menses and impair life.",
+            "**PMDD** is the severe, mood-dominant form; a depressive disorder in DSM-5-TR.",
+            "**Molimina** (mild premenstrual change) affects most women and is normal.",
+            "**Prevalence**: PMS 20-30%, PMDD 3-8%; India PMS about 43%.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Occurs only in **ovulatory cycles**; stops with pregnancy, GnRH or menopause.",
+            "**Normal hormone levels** but abnormal brain sensitivity to their changes.",
+            "**Allopregnanolone** acts paradoxically at GABA-A receptors in PMDD.",
+            "**Serotonin** dysfunction explains rapid SSRI response.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**DSM-5-TR**: 5 or more symptoms, at least one core mood symptom.",
+            "**LIDA** core symptoms: lability, irritability, depressed mood, anxiety.",
+            "**Prospective ratings** for 2 cycles; otherwise the diagnosis is provisional.",
+            "**ISPMD**: core PMD versus variants such as premenstrual exacerbation.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Mood**: irritability, mood swings, low mood, anxiety, feeling out of control.",
+            "**Physical**: bloating, breast tenderness, headache, fatigue, food cravings.",
+            "Symptoms start **5-10 days before menses** and lift within 2-4 days of bleeding.",
+            "Always ask about **suicidal thoughts** in the luteal phase.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Depression**: symptoms persist after menses; check PHQ-9 in follicular phase.",
+            "**Bipolar disorder**: SSRIs can trigger mania; screen first.",
+            "**Hypothyroidism** and **anaemia**: constant fatigue; check TSH and Hb.",
+            "**Dysmenorrhoea**: pain peaks during, not before, menses.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**DRSP diary** for 2 cycles is the key investigation.",
+            "**No hormone tests** for diagnosis; levels are normal.",
+            "**TSH, CBC, ferritin** only when symptoms suggest them.",
+            "**GnRH trial** for 3 months confirms a hormonal disorder in specialist care.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Exercise, CBT** and less caffeine, alcohol and salt for everyone.",
+            "**Calcium 1200 mg/day** cut symptoms by about 48% in a trial.",
+            "**Vitamin B6** 50-100 mg/day; never above 100 mg (neuropathy).",
+            "**SSRI**: fluoxetine 20 mg or sertraline 50-150 mg, continuous or luteal.",
+            "**Drospirenone 3 mg/EE 20 microgram 24/4** COC if contraception wanted.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Transdermal oestradiol** 100 microgram patch with LNG-IUS or progesterone days 17-28.",
+            "**GnRH agonist** with add-back HRT or tibolone; DXA if beyond 1 year.",
+            "**Hysterectomy with BSO** only after a successful GnRH trial.",
+            "**Avoid** progesterone alone, routine danazol and long-term benzodiazepines.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Adolescents**: SSRI suicidality warning under 25; monitor early.",
+            "**Planning pregnancy**: avoid paroxetine, COCs and GnRH; sertraline preferred.",
+            "**After pregnancy**: past PMDD raises postpartum depression risk; screen with EPDS.",
+            "**Oestrogen contraindicated**: use SSRIs and CBT instead of COCs.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**Review** every 2-3 cycles with the diary before escalating.",
+            "**Psychiatry** for suicidality, bipolar features or failure of two SSRIs.",
+            "**Gynaecology** for oestradiol, GnRH or surgical options.",
+            "**Tele-MANAS 14416** for crisis support; RKSK clinics for adolescents.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for PMS and PMDD",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Fluoxetine", "20 mg oral daily", "Continuous or luteal; review at 2-3 cycles", "Nausea, sexual dysfunction; suicidality under 25"],
+            ["Sertraline", "50-150 mg oral daily", "Continuous or luteal", "Nausea, diarrhoea; preferred in breastfeeding"],
+            ["Escitalopram", "10-20 mg oral daily", "Continuous or luteal", "Nausea, QT effect at high doses"],
+            ["Drospirenone/EE COC", "3 mg/20 microgram daily, 24/4", "Long term", "VTE about twice LNG pills; hyperkalaemia"],
+            ["Calcium carbonate", "1200 mg elemental oral daily", "Assess after 3 cycles", "Constipation, renal stones"],
+            ["Pyridoxine", "50-100 mg oral daily", "Not over 100 mg/day", "Peripheral neuropathy"],
+            ["Spironolactone", "100 mg oral daily", "Luteal phase", "Hyperkalaemia; avoid in renal disease"],
+            ["Leuprolide", "3.75 mg IM monthly", "With add-back HRT", "Hot flushes, bone loss"],
+          ],
+        },
+        {
+          heading: "DSM-5-TR PMDD criteria",
+          columns: ["Criterion", "Requirement"],
+          rows: [
+            ["A", "5 or more symptoms in final week before menses, gone in week after"],
+            ["B", "At least one of lability, irritability, depressed mood, anxiety"],
+            ["C", "Others: interest, concentration, energy, appetite, sleep, overwhelmed, physical"],
+            ["D", "Clinically significant distress or impairment"],
+            ["E", "Not just exacerbation of another disorder"],
+            ["F", "Prospective ratings for 2 cycles"],
+            ["G", "Not due to substance or medical condition"],
+          ],
+        },
+        {
+          heading: "Differential of cyclical mood symptoms",
+          columns: ["Condition", "Timing", "Clue", "Test"],
+          rows: [
+            ["PMDD", "Luteal only", "Free week after menses", "DRSP 2 cycles"],
+            ["Premenstrual exacerbation", "All cycle, worse premenstrually", "Persistent symptoms", "PHQ-9 after menses"],
+            ["Bipolar disorder", "Not tied to menses", "Past hypomania", "Psychiatric assessment"],
+            ["Hypothyroidism", "Constant", "Weight gain, cold intolerance", "TSH"],
+            ["Perimenopause", "Irregular", "Age over 40, flushes", "Clinical"],
+          ],
+        },
+      ],
+      remember: [
+        "**LIDA**: Lability, Irritability, Depressed mood, Anxiety - need one for PMDD.",
+        "**Two cycles of diary** before diagnosing PMDD.",
+        "**Normal hormones, abnormal response** (Schmidt 1998).",
+        "**SSRIs work in days** in PMDD, so luteal dosing works.",
+        "**Progesterone does not work** for PMS - a classic wrong answer.",
+        "**GnRH trial before BSO**; hysterectomy alone does not cure.",
+        "**Calcium 1200 mg** is the cheapest evidence-based step.",
+      ],
+    },
+  },
 };
 
 export default revision;
