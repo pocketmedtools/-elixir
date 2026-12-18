@@ -214,6 +214,213 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "musculoskeletal-osteoarthritis-hip-hand": {
+    checked: "2026-10",
+    updated: [
+      "EULAR 2023 classification criteria for hand OA (Ann Rheum Dis 2024)",
+      "METHODS trial (Lancet 2023): methotrexate for hand OA with synovitis - specialist option",
+      "GBD 2021 OA analysis (Lancet Rheumatol 2023): 595 million with OA, near 1 billion by 2050",
+      "NICE NG226 2022: clinical diagnosis, no routine paracetamol/weak opioids, referral for replacement without scoring tools or BMI/age cut-offs",
+      "AAOS hip OA CPG 2023 update: NSAIDs, physiotherapy, IA steroid; against hyaluronic acid",
+      "AGS Beers 2023: avoid chronic oral NSAIDs in older adults unless no alternative and with PPI",
+    ],
+    master: {
+      heading: "Master revision table - Osteoarthritis of hip and hand",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "**Whole-joint disease** of cartilage, bone, synovium; clinical diagnosis if **45+, activity pain, stiffness 30 min or less** (NICE NG226)."],
+        ["Epidemiology", "**595 million** with OA (GBD 2021); hand second, hip third; primary hip OA **less common in Indians** - think AVN and TB."],
+        ["Risk factors", "Age, female, genetics, obesity (also hand - metabolic), farming; hip: **DDH, FAI, Perthes, SCFE, AVN**."],
+        ["Pathology", "MMP-13, ADAMTS-5, IL-1 synovitis, sclerosis, cysts, osteophytes (TGF-beta); pain from synovium and bone, central sensitisation."],
+        ["Hand features", "**Heberden's (DIP), Bouchard's (PIP)**, thumb-base squaring, grind test positive; erosive OA = gull-wing."],
+        ["Hip features", "Groin pain to knee; **painful loss of internal rotation first**; Trendelenburg; FFD (Thomas test); socks and squatting difficult."],
+        ["Criteria", "Hand: **ACR 1990**, **EULAR 2023**; Hip: **ACR 1991** (pain + 2 of ESR under 20, osteophytes, JSN); KL 0-4, Tonnis, Eaton-Littler."],
+        ["Investigations", "None if typical; X-ray **LOSS**; ESR/CRP, RF/anti-CCP only to exclude; MRI for AVN/TB; US-guided hip injection."],
+        ["Core treatment", "**Education, exercise, weight loss 5-10%**; walking stick opposite hand; **thumb-base splint**."],
+        ["Drugs", "**Topical diclofenac** first (hand); oral NSAID + PPI; duloxetine 60 mg; short tramadol; no routine paracetamol (NICE)."],
+        ["Injection", "Hip: **image-guided triamcinolone 40 mg**; hand: IP/CMC selected; not within 3 months of arthroplasty."],
+        ["Not recommended", "Glucosamine, hyaluronic acid (hip), **hydroxychloroquine** (hand), bisphosphonates, strong opioids."],
+        ["Surgery", "**THA** when QoL substantially affected; no age/BMI/smoking exclusion; **trapeziectomy** for thumb; DIP fusion."],
+        ["Red flags", "Hot joint, night pain and weight loss, rapid collapse, young with steroids/alcohol (AVN), TB features."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Diagnosing hip or hand OA in the clinic",
+        steps: [
+          { label: "Joint pain in a person aged 45 or over" },
+          { label: "Activity-related, stiffness 30 min or less?", tone: "decision" },
+          { label: "Yes and typical signs - clinical OA diagnosis", detail: "Hip: painful IR loss; hand: Heberden's, Bouchard's, CMC", tone: "good" },
+          { label: "Atypical: young, long stiffness, hot joint, night pain", tone: "warn" },
+          { label: "Then X-ray, ESR/CRP, RF/anti-CCP, aspiration", detail: "MRI for AVN, TB, fracture, tumour" },
+          { label: "Assess function, mood, drug use, comorbidity", detail: "Oxford Hip Score, grip, falls" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Management ladder for hip and hand OA",
+        steps: [
+          { label: "Education, exercise, weight loss", detail: "For every patient, at every stage", tone: "good" },
+          { label: "Aids: stick, raised seat, thumb-base splint", detail: "Joint protection" },
+          { label: "Topical NSAID", detail: "Diclofenac 1% gel QID - first for hand" },
+          { label: "Oral NSAID + PPI, or duloxetine", detail: "Ibuprofen 400 mg TDS; duloxetine 30 then 60 mg" },
+          { label: "Intra-articular steroid", detail: "Hip image-guided 40 mg TA; thumb CMC 10 mg", tone: "decision" },
+          { label: "Surgery: THA, trapeziectomy, DIP fusion", detail: "When QoL substantially affected", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Hand OA vs rheumatoid arthritis",
+        columns: ["Feature", "Hand OA", "Rheumatoid arthritis"],
+        rows: [
+          ["Joints", "DIP, PIP, thumb CMC", "MCP, PIP, wrist"],
+          ["Swelling", "Hard bony", "Soft, boggy"],
+          ["Stiffness", "Under 30 min", "Over 60 min"],
+          ["X-ray", "Osteophytes, central erosions", "Osteopenia, marginal erosions"],
+          ["Serology", "Negative", "RF, anti-CCP positive"],
+          ["Treatment", "Exercise, splint, topical NSAID", "Methotrexate early"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**OA** is a whole-joint disease, not simple wear and tear.",
+            "Diagnose clinically: **45 or over**, activity pain, stiffness 30 minutes or less.",
+            "About **595 million** people have OA worldwide (GBD 2021).",
+            "**Primary hip OA** is less common in Indians; think AVN and TB in the young.",
+          ],
+        },
+        {
+          title: "Causes and pathophysiology",
+          points: [
+            "Risks: **age, female sex, genes, obesity**, farming, previous injury.",
+            "Hip secondary causes: **DDH, FAI, Perthes, SCFE, AVN, TB**.",
+            "Enzymes **MMP-13 and ADAMTS-5** break down cartilage.",
+            "Pain comes from **synovium and subchondral bone**, so X-ray and pain disagree.",
+            "**Obesity** raises hand OA too, showing a metabolic effect.",
+          ],
+        },
+        {
+          title: "Clinical features and examination",
+          points: [
+            "Hip pain in **groin and thigh**, often referred to the knee.",
+            "**Painful loss of internal rotation** is the earliest hip sign.",
+            "Late hip deformity: **flexion, adduction, external rotation**.",
+            "**Heberden's** nodes at DIP, **Bouchard's** at PIP.",
+            "Thumb base: **squaring** and positive grind test.",
+            "**Erosive OA**: sudden red swollen IP joints, gull-wing X-ray.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**ACR 1990** hand criteria; **EULAR 2023** hand classification criteria.",
+            "**ACR 1991** hip: pain plus two of ESR under 20, osteophytes, joint-space narrowing.",
+            "**Kellgren-Lawrence** 0-4; grade 2 or more is radiographic OA.",
+            "**Eaton-Littler** I-IV stages thumb-base OA.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "No tests needed when presentation is **typical**.",
+            "X-ray signs: **LOSS** - loss of space, osteophytes, sclerosis, cysts.",
+            "**RF and anti-CCP** only if MCP or wrist synovitis.",
+            "**MRI** if AVN, TB, fracture or tumour is suspected.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Education, exercise, weight loss** for every patient.",
+            "**Walking stick** in the opposite hand for hip OA.",
+            "**Thumb-base splint** for first CMC OA.",
+            "**Topical diclofenac** gel is the first drug for hand OA.",
+            "Oral NSAID at lowest dose, shortest time, **with a PPI**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Duloxetine** 60 mg daily for widespread or sensitised pain.",
+            "Hip steroid injection must be **image-guided**.",
+            "No **glucosamine, hyaluronic acid or hydroxychloroquine**.",
+            "Specialist inflammatory hand OA: **prednisolone or methotrexate** trials positive.",
+            "**THA** when quality of life is substantially affected.",
+            "Thumb base: **trapeziectomy**; DIP: fusion.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Elderly**: topical NSAIDs; avoid chronic oral NSAIDs (Beers 2023).",
+            "**CKD**: avoid oral NSAIDs if eGFR under 30.",
+            "**Heart disease**: naproxen safest NSAID; avoid coxibs.",
+            "**Diabetes**: steroid injection raises glucose for 2-5 days.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Urgent: **hot joint**, night pain, weight loss, rapid hip collapse.",
+            "Refer for THA without age, BMI or smoking **cut-offs** (NICE NG226).",
+            "On NSAIDs check **BP, eGFR and Hb** at least yearly.",
+            "Avoid steroid injection within **3 months** of planned replacement.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for hip and hand OA",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Diclofenac 1% gel", "2-4 g topical QID", "2-4 weeks, then as needed", "Local rash; safest NSAID route"],
+            ["Ibuprofen", "400 mg TDS oral", "Short, with PPI", "GI bleed, AKI, raised BP"],
+            ["Naproxen", "250-500 mg BD oral", "Short, with PPI", "GI bleed; best CV profile"],
+            ["Etoricoxib", "30-60 mg OD oral", "Short", "CV risk, oedema; avoid in IHD"],
+            ["Duloxetine", "30 mg OD then 60 mg OD", "Review 8-12 weeks", "Nausea, hyponatraemia"],
+            ["Tramadol", "50-100 mg 6-8 hourly oral", "Short term only", "Seizures, serotonin syndrome, falls"],
+            ["Triamcinolone acetonide", "Hip 40 mg IA image-guided", "Not more than every 3 months", "Flare, infection, hyperglycaemia"],
+          ],
+        },
+        {
+          heading: "Differential diagnosis of hip pain",
+          columns: ["Condition", "Clue", "Test"],
+          rows: [
+            ["Hip OA", "Groin pain, painful IR loss", "AP pelvis X-ray"],
+            ["Trochanteric pain syndrome", "Lateral pain, full rotation", "Clinical"],
+            ["Lumbar stenosis", "Buttock pain, claudication", "MRI spine"],
+            ["Avascular necrosis", "Young, steroid or alcohol", "MRI"],
+            ["TB hip", "Night cries, high ESR, osteopenia", "X-ray, MRI, biopsy"],
+            ["Occult NOF fracture", "Fall, cannot bear weight", "X-ray then MRI"],
+          ],
+        },
+        {
+          heading: "Grading systems",
+          columns: ["System", "Joint", "Key point"],
+          rows: [
+            ["Kellgren-Lawrence 0-4", "Any", "2 = definite osteophyte; 4 = severe JSN"],
+            ["Tonnis 0-3", "Hip", "3 = large cysts, head deformity"],
+            ["Eaton-Littler I-IV", "Thumb CMC", "IV = scaphotrapezial OA"],
+            ["ACR 1991", "Hip", "Pain + 2 of ESR under 20, osteophytes, JSN"],
+          ],
+        },
+      ],
+      remember: [
+        "LOSS: loss of joint space, osteophytes, subchondral sclerosis, subchondral cysts.",
+        "H is higher: Heberden's DIP; B is below: Bouchard's PIP.",
+        "Hip OA: internal rotation goes first.",
+        "Core triad: educate, exercise, lose weight.",
+        "Gull-wing = erosive OA; pencil-in-cup = psoriatic.",
+        "Refer for THA on quality of life, not X-ray, age or BMI.",
+        "Young Indian with stiff hip: AVN or TB until proved otherwise.",
+      ],
+    },
+  },
 };
 
 export default revision;
