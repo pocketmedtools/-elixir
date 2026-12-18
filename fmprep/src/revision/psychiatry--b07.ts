@@ -420,6 +420,207 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "psychiatry-grief-bereavement": {
+    checked: "2026-10",
+    updated: [
+      "DSM-5-TR (2022): prolonged grief disorder added; 12 months after the death in adults (6 months in children), yearning or preoccupation plus 3 of 8 symptoms.",
+      "ICD-11 CDDR (2024): prolonged grief disorder (6B42) at 6 months, judged against cultural and religious norms.",
+      "PG-13-Revised (2021): screening and severity tool matched to DSM-5-TR; 30 or more suggests PGD.",
+      "WHO mhGAP guideline update (2023): non-specialist grief support; no benzodiazepines or antidepressants for grief alone.",
+      "Supreme Court of India (2023): simplified procedure for living wills and advance directives.",
+      "Registration of Births and Deaths (Amendment) Act 2023: digital national death registration database.",
+    ],
+    master: {
+      heading: "Master revision table - grief and bereavement care",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definitions", "**Bereavement** = loss by death; **grief** = personal reaction; **mourning** = cultural expression; normal grief is **not a disorder**."],
+        ["Epidemiology", "PGD in about **10%** after natural deaths, about **half** after violent deaths; widowhood raises mortality, especially in the first 6 months."],
+        ["Risk factors", "Death of a **child**, sudden or violent death (suicide, homicide, COVID ICU), dependent relationship, prior depression, no rituals, poor support."],
+        ["Mechanism", "Attachment separation distress; **nucleus accumbens** craving in PGD; stress hormones raise MI risk **about 21x in first 24 h**; takotsubo."],
+        ["Models", "**Kubler-Ross DABDA** (not linear); Bowlby-Parkes phases; **Worden's 4 tasks**; **dual process model**; continuing bonds are healthy."],
+        ["Normal grief", "Shock, **waves of yearning**, sighing, throat tightness, poor sleep, sensing or hearing the deceased with insight, guilt, anger; eases over 6-12 months."],
+        ["PGD criteria", "ICD-11: **6 months**, longing or preoccupation plus emotional pain beyond cultural norms; DSM-5-TR: **12 months** (6 in children), plus 3 of 8 symptoms."],
+        ["Grief vs depression", "Grief: waves, focus on deceased, **self-esteem preserved**; depression: pervasive mood, **worthlessness**; bereavement exclusion removed in DSM-5."],
+        ["Assessment", "**PG-13-R 30 or more**; ICG over 25-30; PHQ-9, PCL-5, AUDIT; **ask about suicide**; check BP, weight, chronic disease control."],
+        ["Normal grief care", "Listen, name the deceased, explain normal reactions, encourage rituals, practical help (MCCD, registration in 21 days); **no benzodiazepines**."],
+        ["PGD treatment", "**Grief-focused therapy** (complicated grief treatment, 16 sessions; 51% vs 28% with IPT); SSRI only for co-occurring depression."],
+        ["Special groups", "Children: clear words, rituals, concept of death by age; perinatal loss; **bereaved by suicide** (postvention); elderly widowed."],
+        ["Family doctor role", "Palliative care and honest communication before death; condolence contact 2-6 weeks; review 6 and 12 months; NICE 3-component model."],
+        ["Programme links", "NPPC under **NP-NCD**; Kerala neighbourhood palliative care; Ayushman Arogya Mandir; **Tele-MANAS 14416**; advance directives (SC 2023)."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Assessing a bereaved patient in the OPD",
+        steps: [
+          { label: "Bereaved patient: ask how they are coping", detail: "Listen; name the deceased; note time since death and nature of death" },
+          { label: "Suicidal intent, psychosis, self-neglect, heavy alcohol?", detail: "Yes: same-day referral or admission", tone: "warn" },
+          { label: "Pervasive worthlessness, anhedonia for 2 weeks or more?", detail: "Yes: major depression too; PHQ-9; SSRI plus therapy", tone: "decision" },
+          { label: "Fear, intrusive images of the death?", detail: "Yes: screen PCL-5 for PTSD (traumatic grief)", tone: "decision" },
+          { label: "Intense yearning beyond 6 months (ICD) or 12 months (DSM)?", detail: "PG-13-R 30 or more: prolonged grief disorder; refer for grief therapy" },
+          { label: "Waves of grief, function returning", detail: "Normal grief: support, information, review at 6 and 12 months", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Bereavement support ladder (NICE three-component model)",
+        steps: [
+          { label: "Component 1: all bereaved", detail: "Information on grief, family doctor contact at 2-6 weeks, rituals", tone: "good" },
+          { label: "Component 2: higher-risk bereaved", detail: "Structured support: volunteers, groups, faith communities, palliative care team" },
+          { label: "Component 3: complex needs", detail: "PGD, depression, PTSD: grief-focused therapy (16 sessions), SSRI for depression", tone: "decision" },
+          { label: "Emergency psychiatric care", detail: "Suicidal intent, psychotic depression, severe self-neglect", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Normal grief vs prolonged grief disorder vs depression",
+        columns: ["Feature", "Normal grief", "Prolonged grief disorder", "Major depression"],
+        rows: [
+          ["Mood", "Waves of yearning", "Persistent intense yearning", "Pervasive low mood"],
+          ["Self-esteem", "Preserved", "Identity disrupted", "Worthlessness"],
+          ["Death wish", "To join the deceased, passing", "To join the deceased, persistent", "Feels undeserving of life"],
+          ["Time", "Eases over 6-12 months", "6 months (ICD) or 12 months (DSM) or more", "2 weeks or more"],
+          ["Treatment", "Support, no drugs", "Grief-focused therapy", "SSRI plus psychotherapy"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Bereavement** is the loss; **grief** is the reaction; **mourning** is its cultural expression.",
+            "Normal grief is **not a disorder** and eases over 6-12 months.",
+            "**Prolonged grief disorder** affects about 10% after natural deaths.",
+            "Up to **half** develop PGD after suicide, homicide or accidents.",
+            "Widowed people, especially men, have **higher mortality** in the first months.",
+          ],
+        },
+        {
+          title: "Causes and pathophysiology",
+          points: [
+            "Highest risk after the **death of a child** or a sudden, violent death.",
+            "Missed goodbyes and rituals, as in COVID-19, raise risk.",
+            "Grief is **separation distress** of the attachment system.",
+            "In PGD, reminders activate the **reward circuit**, driving constant yearning.",
+            "MI risk rises about **21 times in the first 24 hours** after a major loss.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Kubler-Ross DABDA**: denial, anger, bargaining, depression, acceptance; not linear.",
+            "**Worden's 4 tasks**: accept, process pain, adjust, find enduring connection.",
+            "**Dual process model**: healthy grief swings between loss and restoration.",
+            "PGD needs **6 months in ICD-11** and **12 months in DSM-5-TR**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Normal grief: shock, then **waves of yearning** triggered by reminders.",
+            "Body symptoms: **sighing, throat tightness**, poor sleep and appetite.",
+            "**Sensing or hearing the deceased** with insight is normal.",
+            "PGD: life feels meaningless, cannot accept the death, avoids or clings to reminders.",
+            "Grief resurges at **anniversaries**; this is expected.",
+          ],
+        },
+        {
+          title: "Differential diagnosis and assessment",
+          points: [
+            "In grief **self-esteem is preserved**; in depression it is lost.",
+            "DSM-5 removed the **bereavement exclusion** for diagnosing depression.",
+            "**PTSD** after traumatic death centres on fear and intrusive images.",
+            "Screen with **PG-13-R**; a score of 30 or more suggests PGD.",
+            "Always **ask about suicide**, alcohol, sleep and weight.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Listen, **name the deceased**, and explain normal grief reactions.",
+            "Encourage **rituals** and family and community support.",
+            "**No benzodiazepines** or antidepressants for normal grief.",
+            "Help with **death certificate**, registration and pensions.",
+            "Contact the family within **2-6 weeks**; review at 6 and 12 months.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "PGD: **grief-focused therapy**, 16 sessions, beats interpersonal therapy.",
+            "SSRIs treat **co-occurring depression**, not grief itself.",
+            "No drug is approved for PGD; **naltrexone** is under trial.",
+            "Admit for **suicidal intent**, psychotic depression or self-neglect.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Children understand death is permanent by about **5-9 years**.",
+            "Use the word **'died'** with children, not 'gone to sleep'.",
+            "Perinatal loss: offer to **see and hold the baby**; screen both parents.",
+            "Bereaved by suicide need **postvention** and suicide screening.",
+            "Elderly widowed: check **loneliness, BP, glucose** and adherence.",
+          ],
+        },
+        {
+          title: "Referral and programme links",
+          points: [
+            "Refer PGD, depression, PTSD, psychosis or **suicidality**.",
+            "Good **palliative care** and honest communication prevent complicated grief.",
+            "**NPPC under NP-NCD** funds district palliative and bereavement support.",
+            "Link to **Tele-MANAS 14416** for free counselling.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in bereavement",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["None for normal grief", "Support and rituals", "As needed", "Drugs blunt grieving"],
+            ["Sertraline (co-occurring depression)", "25-50 mg oral OD, up to 200 mg", "6-12 months after remission", "GI upset, hyponatraemia in elderly"],
+            ["Escitalopram (co-occurring depression)", "5-10 mg oral OD, up to 20 mg (10 mg over 65)", "6-12 months after remission", "QTc prolongation"],
+            ["Mirtazapine (depression with insomnia)", "7.5-15 mg at night, up to 45 mg", "6-12 months after remission", "Sedation, weight gain"],
+            ["Benzodiazepines", "Avoid", "Avoid", "Dependence, falls, blunted grief"],
+          ],
+        },
+        {
+          heading: "Prolonged grief disorder criteria",
+          columns: ["Criterion", "ICD-11", "DSM-5-TR"],
+          rows: [
+            ["Time since death", "6 months or more", "12 months or more (6 in children)"],
+            ["Core symptom", "Longing or preoccupation", "Yearning or preoccupation nearly daily"],
+            ["Other symptoms", "Intense emotional pain", "3 of 8 symptoms"],
+            ["Norms", "Beyond cultural and religious norms", "Beyond cultural norms"],
+          ],
+        },
+        {
+          heading: "Models of grief",
+          columns: ["Model", "Key idea"],
+          rows: [
+            ["Kubler-Ross", "Denial, anger, bargaining, depression, acceptance"],
+            ["Bowlby and Parkes", "Numbness, yearning, disorganisation, reorganisation"],
+            ["Worden", "Four tasks of mourning"],
+            ["Stroebe and Schut", "Dual process: loss and restoration coping"],
+            ["Continuing bonds", "Inner link with the deceased is healthy"],
+          ],
+        },
+      ],
+      remember: [
+        "**DABDA**: denial, anger, bargaining, depression, acceptance.",
+        "Worden's tasks: **accept, process, adjust, connect**.",
+        "PGD: **6 months ICD-11, 12 months DSM-5-TR**.",
+        "Grief keeps **self-esteem**; depression loses it.",
+        "Hearing the deceased with insight is **normal**.",
+        "**No benzodiazepines** for grief.",
+        "SSRIs treat **depression**, not prolonged grief itself.",
+      ],
+    },
+  },
 };
 
 export default revision;
