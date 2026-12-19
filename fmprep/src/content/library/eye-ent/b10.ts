@@ -88,7 +88,7 @@ topics.push({
       ],
     },
     {
-      heading: "Clinical features - history",
+      heading: "Clinical features - history and field defects",
       points: [
         "Usually **asymptomatic** until advanced; most cases are found on **routine eye examination, presbyopic refraction or diabetic screening**. [AAO PPP 2020]",
         "Classic Indian textbook clue: **frequent change of presbyopic glasses** (failure of accommodation from raised IOP) in a person over 40. [Khurana 8e]",
