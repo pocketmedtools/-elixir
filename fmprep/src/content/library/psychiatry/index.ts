@@ -6,8 +6,9 @@ import b04 from "./b04";
 import b05 from "./b05";
 import b06 from "./b06";
 import b07 from "./b07";
+import b08 from "./b08";
 
 /** psychiatry master library: textbook-depth topics, written in batches. */
-const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07];
+const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07, ...b08];
 
 export default topics;

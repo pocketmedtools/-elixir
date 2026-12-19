@@ -1,191 +1,205 @@
 [
  {
-  "subject": "fm-principles",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-fm-principles-b05.md",
-  "topics": [
-   {
-    "id": "fm-principles-home-visits",
-    "title": "Home Visits in Family Practice",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "preventive",
-  "batch": "b07",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-preventive-b07.md",
-  "topics": [
-   {
-    "id": "preventive-ncd-risk-screening",
-    "title": "Population-Based NCD Screening",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "cardiovascular",
-  "batch": "b13",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-cardiovascular-b13.md",
-  "topics": [
-   {
-    "id": "cardiovascular-hypertension-special-groups",
-    "title": "Hypertension in Special Groups",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "gastro-hepatology",
-  "batch": "b13",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gastro-hepatology-b13.md",
-  "topics": [
-   {
-    "id": "gastro-hepatology-h-pylori",
-    "title": "Helicobacter pylori Infection",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "psychiatry",
-  "batch": "b07",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b07.md",
-  "topics": [
-   {
-    "id": "psychiatry-ocd",
-    "title": "Obsessive-Compulsive Disorder",
-    "pyq": 0
-   },
-   {
-    "id": "psychiatry-ptsd-adjustment",
-    "title": "Adjustment Disorder, Acute Stress and PTSD",
-    "pyq": 0
-   },
-   {
-    "id": "psychiatry-grief-bereavement",
-    "title": "Grief and Bereavement Care",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "musculoskeletal",
-  "batch": "b08",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b08.md",
-  "topics": [
-   {
-    "id": "musculoskeletal-shoulder-dislocation",
-    "title": "Shoulder Dislocation",
-    "pyq": 0
-   },
-   {
-    "id": "musculoskeletal-osteoarthritis-hip-hand",
-    "title": "Osteoarthritis of Hip and Hand",
-    "pyq": 0
-   },
-   {
-    "id": "musculoskeletal-joint-injection",
-    "title": "Joint and Soft-Tissue Injection Techniques",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "gynaecology",
-  "batch": "b07",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b07.md",
-  "topics": [
-   {
-    "id": "gynaecology-sterilisation",
-    "title": "Female and Male Sterilisation",
-    "pyq": 0
-   },
-   {
-    "id": "gynaecology-premenstrual-syndrome",
-    "title": "Premenstrual Syndrome and PMDD",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "emergency",
-  "batch": "b04",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b04.md",
-  "topics": [
-   {
-    "id": "emergency-paraquat-aluminium-phosphide",
-    "title": "Aluminium Phosphide and Paraquat Poisoning",
-    "pyq": 0
-   },
-   {
-    "id": "emergency-corrosive-hydrocarbon-ingestion",
-    "title": "Corrosive and Hydrocarbon Ingestion",
-    "pyq": 0
-   }
-  ]
- },
- {
   "subject": "surgery-office",
-  "batch": "b09",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b09.md",
+  "batch": "b10",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b10.md",
   "topics": [
    {
-    "id": "surgery-office-excision-skin-lesions",
-    "title": "Excision of Skin Lesions",
+    "id": "surgery-office-tb-lymphadenitis-cold-abscess",
+    "title": "Cervical Lymphadenitis and Cold Abscess",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "geriatrics-ethics",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b05.md",
+  "batch": "b06",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b06.md",
   "topics": [
    {
-    "id": "geriatrics-ethics-sleep-elderly",
-    "title": "Sleep Problems in Older Adults",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "renal-urology",
-  "batch": "b07",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b07.md",
-  "topics": [
-   {
-    "id": "renal-urology-catheter-associated-uti",
-    "title": "Catheter-Associated UTI and Long-Term Catheter Care",
+    "id": "geriatrics-ethics-vision-hearing-elderly",
+    "title": "Sensory Impairment in the Elderly",
     "pyq": 0
    },
    {
-    "id": "renal-urology-ckd-anaemia-mbd",
-    "title": "Anaemia and Mineral Bone Disease in CKD",
+    "id": "geriatrics-ethics-home-care-geriatric",
+    "title": "Home-Based Geriatric Care",
     "pyq": 0
    }
   ]
  },
  {
-  "subject": "eye-ent",
-  "batch": "b09",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b09.md",
+  "subject": "cardiovascular",
+  "batch": "b14",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-cardiovascular-b14.md",
   "topics": [
    {
-    "id": "eye-ent-pterygium-pinguecula",
-    "title": "Pterygium, Pinguecula and Ocular Surface Disorders",
+    "id": "cardiovascular-heart-murmur-approach",
+    "title": "Approach to a Heart Murmur",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "respiratory",
+  "batch": "b13",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-respiratory-b13.md",
+  "topics": [
+   {
+    "id": "respiratory-cough-children-adults",
+    "title": "Acute Bronchitis and Post-Infectious Cough",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "endocrine",
+  "batch": "b14",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-endocrine-b14.md",
+  "topics": [
+   {
+    "id": "endocrine-vitamin-deficiencies-adult",
+    "title": "Vitamin and Mineral Deficiencies in Adults",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "infectious-fever",
+  "batch": "b29",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-infectious-fever-b29.md",
+  "topics": [
+   {
+    "id": "infectious-fever-needle-stick-pep",
+    "title": "Occupational Exposure and HIV PEP",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "pediatrics",
-  "batch": "b10",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b10.md",
+  "batch": "b11",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b11.md",
   "topics": [
    {
-    "id": "pediatrics-infant-formula-feeding",
-    "title": "Infant Formula and Feeding Difficulties",
+    "id": "pediatrics-childhood-poisoning",
+    "title": "Poisoning and Accidents in Children",
+    "pyq": 0
+   },
+   {
+    "id": "pediatrics-iv-fluids-children",
+    "title": "Intravenous Fluids in Children",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "emergency",
+  "batch": "b05",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b05.md",
+  "topics": [
+   {
+    "id": "emergency-scorpion-sting",
+    "title": "Scorpion Sting Envenomation",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "neurology",
+  "batch": "b07",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b07.md",
+  "topics": [
+   {
+    "id": "neurology-cerebral-venous-thrombosis",
+    "title": "Cerebral Venous Sinus Thrombosis",
+    "pyq": 0
+   },
+   {
+    "id": "neurology-intracerebral-haemorrhage",
+    "title": "Intracerebral and Subarachnoid Haemorrhage",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "renal-urology",
+  "batch": "b08",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b08.md",
+  "topics": [
+   {
+    "id": "renal-urology-dialysis-primary-care",
+    "title": "Dialysis Patients in Primary Care",
+    "pyq": 0
+   },
+   {
+    "id": "renal-urology-metabolic-acidosis",
+    "title": "Acid-Base Disorders: Approach",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "fm-principles",
+  "batch": "b06",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-fm-principles-b06.md",
+  "topics": [
+   {
+    "id": "fm-principles-health-promotion-consultation",
+    "title": "Opportunistic Health Promotion in the Consultation",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "gynaecology",
+  "batch": "b08",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b08.md",
+  "topics": [
+   {
+    "id": "gynaecology-vulval-disorders",
+    "title": "Vulval Itching and Vulval Dermatoses",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "obstetrics",
+  "batch": "b09",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b09.md",
+  "topics": [
+   {
+    "id": "obstetrics-fetal-wellbeing",
+    "title": "Fetal Movements and Fetal Well-Being Assessment",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "eye-ent",
+  "batch": "b10",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b10.md",
+  "topics": [
+   {
+    "id": "eye-ent-open-angle-glaucoma",
+    "title": "Primary Open-Angle Glaucoma: Screening and Follow-up",
+    "pyq": 0
+   },
+   {
+    "id": "eye-ent-hypertensive-retinopathy",
+    "title": "Hypertensive and Other Systemic Retinopathies",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "psychiatry",
+  "batch": "b08",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b08.md",
+  "topics": [
+   {
+    "id": "psychiatry-substance-use-opioids",
+    "title": "Opioid Use Disorder",
     "pyq": 0
    }
   ]

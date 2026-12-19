@@ -27,8 +27,9 @@ import b25 from "./b25";
 import b26 from "./b26";
 import b27 from "./b27";
 import b28 from "./b28";
+import b29 from "./b29";
 
-/** Infectious diseases master library: textbook-depth topics, written in batches. */
-const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07, ...b08, ...b09, ...b10, ...b11, ...b12, ...b13, ...b14, ...b15, ...b16, ...b17, ...b18, ...b19, ...b20, ...b21, ...b22, ...b23, ...b24, ...b25, ...b26, ...b27, ...b28];
+/** infectious-fever master library: textbook-depth topics, written in batches. */
+const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07, ...b08, ...b09, ...b10, ...b11, ...b12, ...b13, ...b14, ...b15, ...b16, ...b17, ...b18, ...b19, ...b20, ...b21, ...b22, ...b23, ...b24, ...b25, ...b26, ...b27, ...b28, ...b29];
 
 export default topics;
