@@ -222,6 +222,225 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "geriatrics-ethics-home-care-geriatric": {
+    checked: "2026-10",
+    updated: [
+      "WHO ICOPE Handbook 2nd edition 2024: person-centred community care plans with caregiver support.",
+      "PM-JAY Vay Vandana card (October 2024): Rs 5 lakh a year cover for everyone aged 70 and over.",
+      "Ayushman Arogya Mandir (2023 renaming): elderly and palliative care packages at primary level.",
+      "Cochrane 2023 (Clemson): home hazard modification cuts falls rate by about 26% in high-risk elders.",
+      "World Falls Guidelines 2022: multifactorial assessment and home-based exercise for high-risk elders.",
+      "NICE NG150 2020: identify carers, assess needs, train, offer respite and psychological support.",
+      "Supreme Court of India 2023: simplified advance-directive procedure relevant to end-of-life care at home.",
+      "AGS Beers 2023 and STOPP/START v3 2023 for home medicine review.",
+    ],
+    master: {
+      heading: "Master revision table - Home-based geriatric care",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Planned **medical, nursing, rehabilitation, palliative and social care** for a homebound or frail elder in their own home by a team."],
+        ["Need in India", "60+ about **10.5% in 2022**, 20.8% by 2050 (India Ageing Report 2023); LASI: 75% chronic disease, a quarter ADL-limited."],
+        ["Models", "Home-based primary care, transitional care, hospital at home, home palliative care, home rehabilitation; **4 Rs**: Review, Rehabilitation, Relief, Respite."],
+        ["Indications", "Homebound frailty, advanced dementia, stroke disability, end-stage organ disease, cancer, post-discharge, living alone, carer strain."],
+        ["Why it works", "Avoids hospital-associated disability and delirium; reveals home hazards, medicines and carer strain; rehab in real setting."],
+        ["Home visit", "Prepare, consent, visit bag; **INHOMESSS**: Immobility, Nutrition, Home, Other people, Medications, Examination, Safety, Spiritual, Services."],
+        ["Examination", "Vitals, **postural BP**, TUG 12 s or more, skin and Braden 18 or less, 4AT, Mini-Cog, GDS-15, devices, environment survey."],
+        ["Scales", "Barthel, Katz, Lawton, MNA-SF, **Zarit 0-88** (41-60 moderate-severe), Caregiver Strain Index 7 or more, NEWS2."],
+        ["Management", "One care plan, deprescribe, pill organiser, grab bars and commode, Otago exercise, protein 1.0-1.2 g/kg, symptom control, vaccines, ACP."],
+        ["Carer support", "Assess burden, skills training, psychoeducation, **respite**, PHQ-9, WHO iSupport, Tele-MANAS 14416, financial and legal help."],
+        ["Escalation", "Admit if **NEWS2 5 or more**, delirium, injury fall, stroke, bleed, uncontrolled symptoms or carer collapse."],
+        ["Follow-up", "**Within 7 days of discharge**; stable every 4-12 weeks, frail weekly; reassess carer burden every 3-6 months; document each visit."],
+        ["Programmes", "NPHCE, Ayushman Arogya Mandir, NPPC, Kerala NNPC, Makkalai Thedi Maruthuvam, eSanjeevani, PM-JAY Vay Vandana, IGNOAPS."],
+        ["Law and helplines", "**MWPSC Act 2007** (maintenance up to Rs 10,000 a month), Elderline 14567, advance directives (SC 2018, simplified 2023)."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "The geriatric home visit, start to finish",
+        steps: [
+          { label: "Referral or trigger", detail: "Homebound, discharge, carer strain, palliative need" },
+          { label: "Prepare", detail: "Records, consent, visit bag with emergency drugs, purpose of visit" },
+          { label: "Assess with INHOMESSS", detail: "Function, nutrition, home, carer, medicines, exam, safety, goals, services" },
+          { label: "Unstable? NEWS2 5 or more, delirium, injury", detail: "Arrange admission the same day", tone: "warn" },
+          { label: "Stable: one written care plan", detail: "Shared with family, CHO and ASHA; named contacts", tone: "decision" },
+          { label: "Support the carer", detail: "Zarit, training, respite, PHQ-9, helplines" },
+          { label: "Follow-up and document", detail: "7 days after discharge, then every 1-12 weeks by need", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Escalating levels of care for the dependent elder",
+        steps: [
+          { label: "Family care with OPD follow-up", detail: "Mobile patient, willing carer", tone: "good" },
+          { label: "Home-based primary care visits", detail: "Homebound; CHO, ANM, ASHA and family physician" },
+          { label: "Multidisciplinary home team", detail: "Physiotherapy, OT, palliative nurse, social worker, teleconsult" },
+          { label: "Hospital at home or respite admission", detail: "Selected acute illness or carer exhaustion", tone: "decision" },
+          { label: "Hospital admission or long-term care", detail: "Unstable illness, unsafe home, 24-hour need not met", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Is home the right setting?",
+        root: "Dependent older person needing care",
+        arms: [
+          { label: "Manage at home", tone: "good", steps: ["Stable illness", "Willing and able carer", "Safe home", "Patient prefers home"] },
+          { label: "Hospital at home", tone: "decision", steps: ["Selected acute illness", "Daily review possible", "Subcutaneous or oral therapy", "Rapid escalation route"] },
+          { label: "Admit", tone: "warn", steps: ["NEWS2 5 or more", "Needs tests or procedures", "Carer collapse", "Suspected abuse with risk"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Home-based care**: medical, nursing, rehab, palliative and social care in the elder's home.",
+            "**Homebound**: leaving home needs taxing effort or help; absences rare and short.",
+            "India's 60+ share is about **10.5%**, heading to 20.8% by 2050.",
+            "LASI: **75%** of elders have a chronic disease; a quarter have ADL limitation.",
+            "Most care is informal, given by **women in the family**.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Models: **home-based primary care**, transitional care, hospital at home, home palliative care.",
+            "**4 Rs**: Review, Rehabilitation, Relief of symptoms, Respite.",
+            "NPHCE: home care at sub-centre, clinic at PHC, ward at district hospital.",
+            "**Kerala NNPC**: volunteer-led community palliative home care.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Indications: frailty, dementia, stroke, end-stage disease, cancer, recent discharge.",
+            "Social triggers: **living alone**, carer illness, suspected neglect.",
+            "Use **INHOMESSS** to structure every home visit.",
+            "Do a **brown-bag review** of every strip, tonic and remedy.",
+            "Ask the carer about health, sleep and coping; see the patient alone.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Measure **lying and standing BP**; a 20/10 mmHg fall is orthostatic hypotension.",
+            "Watch rise and walk; **TUG 12 seconds or more** means fall risk.",
+            "Check sacrum and heels; **Braden 18 or less** means pressure risk.",
+            "Screen cognition, delirium (4AT) and mood (GDS-15).",
+            "Survey the home: rugs, lighting, toilet, stairs, gas, bed height.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Point-of-care glucose, Hb, SpO2, portable ECG; dipstick only with symptoms.",
+            "Calculate **Cockcroft-Gault clearance** before dosing drugs.",
+            "**Zarit Burden Interview**: 41-60 moderate-severe, 61-88 severe.",
+            "**Caregiver Strain Index** 7 or more means high strain.",
+            "Use **eSanjeevani** for specialist teleconsultation from home.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Write **one care plan** with goals, shared with family and CHO.",
+            "Deprescribe; use a **pill organiser** and large-print chart.",
+            "Add **grab bars**, commode chair, night lights; remove loose mats.",
+            "Home strength and balance exercise **3 times a week**.",
+            "Protein **1.0-1.2 g/kg/day**; fluids 1.5-2 L unless restricted.",
+            "Paracetamol for pain; **laxative with every opioid**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Train the carer: transfers, **turning every 2 hours**, mouth, catheter and tube care.",
+            "Arrange **respite** by rota, day care or short admission.",
+            "Screen carer with **PHQ-9**; offer iSupport and Tele-MANAS 14416.",
+            "Start **advance care planning** and record the decision-maker.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Admit if **NEWS2 5 or more** or any single score of 3.",
+            "Delirium: treat cause; **haloperidol 0.5 mg** only for severe distress.",
+            "**Hypodermoclysis** up to about 1-1.5 L/day when oral intake fails.",
+            "Expected death at home: anticipatory drugs, family briefing, prompt MCCD.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Carer collapse** ends home care faster than patient decline.",
+            "About **1 in 6** older people face abuse, mostly at home (WHO).",
+            "Immobility brings pressure injury, pneumonia, VTE, constipation, UTI.",
+            "Red flags: delirium, injury fall, stroke signs, bleed, carer says 'I cannot cope'.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Visit **within 7 days of discharge**; 48-72 hours if high risk.",
+            "Stable homebound every **4-12 weeks**; frail weekly.",
+            "Reassess carer burden every **3-6 months**.",
+            "Enrol in **PM-JAY Vay Vandana** (70+), IGNOAPS, UDID; give Elderline 14567.",
+            "**MWPSC Act 2007** for neglect by children; tribunal maintenance up to Rs 10,000.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Common drugs in home care",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Paracetamol", "500 mg-1 g oral up to 4 times daily; max 3 g if frail", "As needed or regular", "Liver toxicity with alcohol or malnutrition"],
+            ["Oral morphine IR", "2.5-5 mg oral 4-hourly", "Titrate every 24-48 h", "Constipation, drowsiness; reduce in CKD"],
+            ["Macrogol (PEG)", "8.5-17 g oral once or twice daily", "Ongoing with opioids", "Bloating; needs fluid"],
+            ["Haloperidol", "0.5 mg oral or SC, max 2-5 mg/day", "Shortest time", "Parkinsonism, QT; avoid in Lewy body"],
+            ["Vitamin D3", "800-1000 IU daily or 60,000 IU weekly x8", "Then maintenance", "Avoid annual mega-doses"],
+            ["Sertraline", "25 mg daily, up to 50-100 mg", "6-12 months", "Hyponatraemia, bleeding, falls"],
+          ],
+        },
+        {
+          heading: "INHOMESSS",
+          columns: ["Letter", "Domain", "Key check"],
+          rows: [
+            ["I", "Immobility", "ADL, gait, TUG"],
+            ["N", "Nutrition", "Kitchen, teeth, MNA-SF"],
+            ["H", "Home", "Rugs, toilet, stairs, lighting"],
+            ["O", "Other people", "Carer burden (Zarit)"],
+            ["M", "Medications", "Brown-bag review"],
+            ["E", "Examination", "Vitals, postural BP, skin, cognition"],
+            ["S", "Safety", "Falls, fire, gas, abuse"],
+            ["S", "Spiritual", "Goals, advance care planning"],
+            ["S", "Services", "Pension, PM-JAY, aids, palliative team"],
+          ],
+        },
+        {
+          heading: "Scales and cut-offs",
+          columns: ["Scale", "Cut-off", "Meaning"],
+          rows: [
+            ["Zarit (22 items, 0-88)", "41-60 / 61-88", "Moderate-severe / severe burden"],
+            ["Caregiver Strain Index", "7 or more", "High strain"],
+            ["Barthel Index", "Under 20", "Total dependence"],
+            ["Braden scale", "18 or less", "Pressure-injury risk"],
+            ["NEWS2", "5 or more", "Urgent review or admission"],
+          ],
+        },
+      ],
+      remember: [
+        "**INHOMESSS** structures every home visit.",
+        "**4 Rs**: Review, Rehabilitation, Relief, Respite.",
+        "**Assess the carer at every visit.**",
+        "**Bathroom and medicine cupboard** are part of the exam.",
+        "**7 days after discharge**: see and reconcile.",
+        "Home hazard fixes cut falls by **about a quarter**.",
+        "**Zarit over 40**: arrange respite now.",
+      ],
+    },
+  },
 };
 
 export default revision;

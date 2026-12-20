@@ -522,4 +522,515 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "geriatrics-ethics-home-care-geriatric",
+  title: "Home-Based Geriatric Care",
+  frequency: "common",
+  oneLiner:
+    "**Home-based geriatric care** is the planned delivery of **medical, nursing, rehabilitation, palliative and social care to a homebound or frail older person in their own home** by the family physician and a team (CHO, ANM, ASHA, physiotherapist, palliative nurse), built on a structured **home visit** (INHOMESSS), a **home-safety and medicine review**, and **support for the family caregiver** - it keeps people at home, prevents avoidable admission and is delivered in India through **NPHCE, Ayushman Arogya Mandir and the National Programme for Palliative Care**.",
+  keywords: [
+    "home visit",
+    "domiciliary care",
+    "home-based primary care",
+    "HBPC",
+    "hospital at home",
+    "homebound",
+    "INHOMESSS",
+    "caregiver burden",
+    "Zarit Burden Interview",
+    "respite care",
+    "home safety assessment",
+    "transitional care",
+    "NPHCE",
+    "Ayushman Arogya Mandir",
+    "Kerala Neighbourhood Network in Palliative Care",
+    "Makkalai Thedi Maruthuvam",
+    "eSanjeevani",
+    "WHO iSupport",
+    "Elderline 14567",
+    "long-term care",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Home-based care** is health and social care delivered in the patient's home; a **home visit** is a planned clinical encounter there; **domiciliary care** usually means personal care help (bathing, feeding, toileting) given by trained attendants. [Hazzard 8e]",
+        "A person is **homebound** when leaving home needs considerable and taxing effort or the help of another person or device, and absences are infrequent and short - the usual entry criterion for home-based primary care. [Hazzard 8e]",
+        "**Models**: home-based primary care (longitudinal care of the homebound), **transitional care** after discharge, **hospital at home** (acute admission-avoidance or early discharge), home palliative care, and home rehabilitation. [Hazzard 8e]",
+        "India had about **104 million** people aged 60 and over in 2011 (8.6%), about **10.5% (149 million) in 2022**, projected to reach about **20.8% (347 million) by 2050**. [UNFPA India Ageing Report 2023]",
+        "**LASI wave 1 (2017-18)**: about **75% of older Indians have at least one chronic disease**, about a quarter have a limitation in a basic ADL and nearly half in an IADL - the population for whom home care is designed. [LASI Wave 1 2020]",
+        "Most care of dependent older Indians is given **informally by family, especially women** (wives, daughters-in-law), with migration of the young and smaller nuclear families eroding this support. [UNFPA India Ageing Report 2023]",
+        "The **WHO Decade of Healthy Ageing 2021-2030** names **long-term care** as one of its four action areas, with home and community care preferred to institutions. [WHO Decade of Healthy Ageing 2020]",
+      ],
+    },
+    {
+      heading: "Indications and risk factors for needing home care",
+      points: [
+        "**Clinical indications**: homebound frailty (Clinical Frailty Scale 6-8), advanced dementia, stroke with disability, end-stage heart, lung, kidney or liver disease, advanced cancer, Parkinson's disease, and the **bedridden** patient (see the Care of the Bedridden Patient topic). [Hazzard 8e]",
+        "**Transition indications**: discharge after an acute admission, hip fracture or stroke, a new catheter, feeding tube, stoma or oxygen, and **high readmission risk** (multimorbidity, 5 or more drugs, lives alone). [NICE NG27 2015]",
+        "**Social triggers**: living alone, carer illness or 'I cannot cope', suspected neglect or abuse, isolation in a flat with stairs and no lift, and financial hardship. [Park 28e]",
+        "**Factors predicting institutional placement**: dementia with behavioural symptoms, incontinence, falls, high caregiver burden, and lack of a co-resident carer - each is a target of home care. [Hazzard 8e]",
+        "**Caregiver risk factors for burnout**: being a spouse or daughter-in-law, female sex, co-residence, long care hours, caring for dementia or behavioural symptoms, poor health, poverty and lack of respite. [NICE NG150 2020]",
+        "**Unsuitable for home care (relative)**: unstable illness needing continuous monitoring or IV therapy beyond local capacity, an unsafe home, no willing or able carer, or a patient who refuses after informed discussion. [Hazzard 8e]",
+      ],
+    },
+    {
+      heading: "Rationale - why home care works",
+      points: [
+        "Ageing reduces physiological reserve (**homeostenosis**), so hospital stays cause **hospital-associated disability**: bed rest loses about 1-5% of muscle strength per day, with delirium, falls, pressure injury and catheter infection. [Hazzard 8e]",
+        "About a third of older adults leave hospital with a **new ADL disability** - care at home avoids or shortens that exposure. [Covinsky JAGS 2003]",
+        "**Seeing the home reveals hidden causes**: the medicine cupboard, the bathroom, the stairs, food in the kitchen, alcohol, the carer's strain and the family dynamics - information no OPD history gives. [Unwin and Jerant AFP 1999]",
+        "**Function in the home** is the true measure in geriatrics; rehabilitation in the patient's own environment transfers directly to daily life. [WHO ICOPE 2024]",
+        "**Hospital at home** (admission avoidance) gives similar mortality to hospital admission and may reduce the chance of living in residential care at 6 months, with higher patient satisfaction. [Cochrane Shepperd 2016]",
+        "**Home hazard assessment and modification by an occupational therapist** reduces the rate of falls by about **26% in people at high risk** of falling. [Cochrane Clemson 2023]",
+        "**Supporting the carer** keeps the patient at home: carer interventions (education, skills training, counselling, respite) reduce carer depression and delay care-home placement in dementia. [NICE NG97 2018]",
+      ],
+    },
+    {
+      heading: "Classification of home-care services",
+      points: [
+        "**By intensity**: preventive home visits (well elderly), chronic home-based primary care, intermittent skilled nursing, intensive hospital at home, and home palliative/end-of-life care. [Hazzard 8e]",
+        "**By provider**: family physician home visits, nurse-led home care, multidisciplinary teams (doctor, nurse, physiotherapist, OT, social worker), and community volunteers (ASHA, palliative volunteers). [NPHCE MoHFW]",
+        "**By purpose (the 4 Rs)**: **R**eview (assessment), **R**ehabilitation, **R**elief of symptoms (palliation) and **R**espite (carer support). [Hazzard 8e]",
+        "**Indian three-tier NPHCE model**: home visits and home-based care at **sub-centre/Ayushman Arogya Mandir** by MPW and CHO, weekly geriatric clinic at PHC, geriatric OPD and 10-bed ward at district hospital, and Regional Geriatric Centres. [NPHCE MoHFW]",
+        "**Community palliative model**: the **Kerala Neighbourhood Network in Palliative Care (NNPC)** uses trained volunteers with nurses and doctors for home visits, backed by the Kerala Palliative Care Policy 2008. [Kerala Palliative Policy 2008]",
+        "**State examples**: Tamil Nadu's **Makkalai Thedi Maruthuvam** (2021) delivers NCD drugs, physiotherapy and palliative care at home. [Tamil Nadu Health 2021]",
+      ],
+    },
+    {
+      heading: "The home visit - history and structure",
+      points: [
+        "**Prepare**: purpose of visit, records and discharge summary, consent, a **home-visit bag** (BP apparatus, glucometer, pulse oximeter, thermometer, stethoscope, torch, otoscope, tongue depressors, gloves, dressings, catheter kit, emergency drugs), and a safe travel plan. [Hazzard 8e]",
+        "**INHOMESSS mnemonic**: **I**mmobility, **N**utrition, **H**ome environment, **O**ther people (carers), **M**edications, **E**xamination, **S**afety, **S**piritual health, **S**ervices. [Unwin and Jerant AFP 1999]",
+        "**Function history**: basic ADL (Katz or Barthel) and IADL (Lawton), what changed recently, and **who does what** for the patient during the day and night. [Hazzard 8e]",
+        "**Medication history at home**: a **brown-bag review** of every strip, tonic and ayurvedic preparation, expiry dates, duplication, who gives the doses and whether the patient can open and read them. [Beers 2023]",
+        "**Nutrition**: look in the kitchen, ask who cooks, check teeth and dentures, swallowing, and weigh if a scale is available; use the **MNA-SF** (12-14 normal, 8-11 at risk, 0-7 malnourished). [ESPEN 2019]",
+        "**Other people**: ask the carer about their health, sleep, work, money and coping, and use a burden scale; ask the patient privately about their wishes and about any mistreatment. [NICE NG150 2020]",
+        "**Spiritual and goals**: what matters most (stay at home, attend a festival, die at home), religious needs, and advance care planning preferences (see the End-of-Life topic). [WHO ICOPE 2024]",
+        "**Services**: pension (IGNOAPS), disability certificate (UDID), PM-JAY card, aids under Rashtriya Vayoshri Yojana, palliative care unit, day-care centres and Elderline 14567. [MoSJE 2024]",
+      ],
+    },
+    {
+      heading: "Examination at home",
+      points: [
+        "**Vital signs** including **lying and standing BP** (a fall of 20 mmHg systolic or 10 diastolic within 3 minutes is orthostatic hypotension), SpO2, temperature, glucose and weight. [Hazzard 8e]",
+        "**Mobility in context**: watch the patient rise from their own bed or chair, walk to the toilet and turn - **Timed Up and Go 12 seconds or more** means raised fall risk. [CDC STEADI 2017]",
+        "**Skin check**: sacrum, heels and hips for pressure injury (stage it), hygiene, bruises in unusual sites (abuse), and **Braden score 18 or less** for pressure-injury risk. [NPIAP 2019]",
+        "**Cognition and mood**: Mini-Cog or vernacular HMSE, **4AT** for delirium, GDS-15 (5 or more suggests depression). [Hazzard 8e]",
+        "**Senses and mouth**: whispered voice, near vision, dentures, oral thrush and dental pain. [WHO ICOPE 2024]",
+        "**Devices**: catheter (date inserted, bag below bladder, urine colour), Ryle's tube position and feed, PEG site, stoma, oxygen concentrator use and flow. [Hazzard 8e]",
+        "**Home environment survey**: lighting, loose rugs, wet floors, Indian squat toilet without support, high cot, stairs without rails, electrical and cooking-gas hazards, and access to water and a phone. [Cochrane Clemson 2023]",
+        "**Carer observation**: exhaustion, tearfulness, harsh handling, or reluctance to leave the patient alone with you - all prompt a private conversation. [Park 28e]",
+      ],
+    },
+    {
+      heading: "Differential - choosing the right setting",
+      points: [
+        "**Home-based primary care versus OPD care**: home care is for the homebound; mobile patients get better access to tests and specialists at the clinic. [Hazzard 8e]",
+        "**Home care versus hospital admission**: admit if the illness is unstable (sepsis, NEWS2 of 5 or more, hypoxia, new arrhythmia), needs investigations or procedures not possible at home, or the carer cannot cope. [RCP NEWS2 2017]",
+        "**Hospital at home versus hospital**: suitable for selected conditions (cellulitis, COPD exacerbation, heart failure, UTI) when daily review, IV or subcutaneous therapy and rapid escalation are available. [Cochrane Shepperd 2016]",
+        "**Home care versus institutional long-term care (old-age home, nursing home)**: consider institution when 24-hour supervision is needed and cannot be provided at home, after respite and services have been tried. [Hazzard 8e]",
+        "**Home palliative care versus hospice**: home is preferred by most patients who want to die at home if symptoms are controlled and the carer is supported; hospice beds are scarce in India. [NPPC MoHFW 2012]",
+        "**Neglect versus caregiver burnout**: neglect is failure of a duty of care; burnout is an exhausted carer still trying - both need help, but neglect also needs safeguarding (see the Elder Abuse topic). [Park 28e]",
+      ],
+    },
+    {
+      heading: "Investigations at home",
+      points: [
+        "**Point-of-care tests**: capillary glucose, haemoglobin (HemoCue), urine dipstick (only with symptoms - asymptomatic bacteriuria is not treated), pulse oximetry and portable ECG. [Hazzard 8e]",
+        "**Home sample collection** for CBC, creatinine, electrolytes, TSH and INR is offered by NHM free diagnostics initiatives and private labs - calculate **Cockcroft-Gault creatinine clearance** before dosing drugs. [Free Diagnostics Initiative NHM]",
+        "**Assessment scales** form the 'investigations' of home care: Barthel Index (0-100; under 20 total dependence), Katz ADL, Lawton IADL, MNA-SF, Braden scale, Mini-Cog, GDS-15 and Clinical Frailty Scale. [Hazzard 8e]",
+        "**Caregiver burden**: **Zarit Burden Interview** (22 items, 0-88; 0-20 little, 21-40 mild-moderate, 41-60 moderate-severe, 61-88 severe burden) or the shorter ZBI-12. [Zarit 1980]",
+        "**Caregiver Strain Index**: 13 yes/no items; a score of **7 or more** indicates high strain. [Robinson 1983]",
+        "**Teleconsultation** via **eSanjeevani** links the home or the Ayushman Arogya Mandir to a specialist, following the Telemedicine Practice Guidelines 2020. [MoHFW Telemedicine 2020]",
+      ],
+    },
+    {
+      heading: "Management at home - primary care",
+      points: [
+        "**One problem list and goal-based care plan**, shared in writing with the family and the CHO/ANM, with named contacts and what to do in an emergency. [WHO ICOPE 2024]",
+        "**Medicine management**: deprescribe (Beers 2023, STOPP/START v3), simplify to once- or twice-daily dosing, use a **pill organiser or blister pack**, and give a large-print medicine chart. [Beers 2023]",
+        "**Home safety**: remove loose mats, add night lights, **grab bars in the toilet and bath**, a raised commode chair over an Indian toilet, non-slip mats, bed at knee height, and keep a phone within reach. [Cochrane Clemson 2023]",
+        "**Rehabilitation**: home exercise for strength and balance (Otago programme) at least **3 times a week**, walking aids fitted to wrist height, and passive range of motion for the bedridden. [WHO Falls Guidelines 2022]",
+        "**Nutrition**: protein **1.0-1.2 g/kg/day** (higher in illness), small frequent meals, oral nutritional supplements if malnourished, and fluid **1.5-2 L/day** unless restricted. [ESPEN 2019]",
+        "**Symptom control**: paracetamol 500 mg-1 g up to 4 times daily (maximum 3 g/day in frail older people under 50 kg), laxatives with any opioid, and **oral morphine** for severe pain or breathlessness in palliative care (see the Palliative Symptom Control topic). [WHO Cancer Pain 2018]",
+        "**Vaccination at home**: influenza yearly, pneumococcal, recombinant zoster and Td as per adult schedule. [API Adult Immunisation 2024]",
+        "**Advance care planning** discussion at home, documented, with a named decision-maker, under the Supreme Court advance-directive framework (2018, simplified 2023). [Supreme Court of India 2023]",
+      ],
+    },
+    {
+      heading: "Caregiver support",
+      points: [
+        "**Identify and register the carer** as a person with needs: ask about their health, sleep, mood and finances at every visit. [NICE NG150 2020]",
+        "**Train the carer** in practical skills - safe transfers, positioning every 2 hours, mouth care, catheter and Ryle's tube care, giving medicines, recognising red flags - with return demonstration. [Hazzard 8e]",
+        "**Psychoeducation** about the illness (dementia, stroke, cancer) and its likely course reduces carer anxiety and conflict within the family. [NICE NG97 2018]",
+        "**WHO iSupport** (2019) is a free online skills and well-being programme for dementia carers, with an India adaptation; **Tele-MANAS 14416** gives 24-hour mental-health support to carers. [WHO iSupport 2019]",
+        "**Respite**: arrange relatives on a rota, day-care centres, volunteers or short respite admissions so the main carer gets regular breaks. [NICE NG150 2020]",
+        "**Screen the carer for depression** (PHQ-9 of 10 or more) and treat; a burnt-out carer is a risk to both people. [NICE NG150 2020]",
+        "**Financial and legal support**: pension (IGNOAPS), PM-JAY Vay Vandana card for everyone aged 70 and over, caregiver leave policies where available, and the **Maintenance and Welfare of Parents and Senior Citizens Act 2007** for neglect by children. [MWPSC Act 2007]",
+      ],
+    },
+    {
+      heading: "Escalation and emergencies at home",
+      points: [
+        "**Admit or refer the same day** when NEWS2 is 5 or more (or any single parameter scores 3), with new delirium, a fall with injury or inability to stand, chest pain, stroke signs, GI bleed, or uncontrolled symptoms. [RCP NEWS2 2017]",
+        "**Delirium at home**: look for infection, retention, constipation, dehydration, pain and drugs; manage the cause, keep glasses and hearing aids on, a familiar carer present, and avoid sedatives; **haloperidol 0.5 mg** only for severe distress or danger. [NICE CG103 2023]",
+        "**Falls at home**: teach the carer how to check for injury and get the patient up safely, and give a 'long-lie' plan (phone within reach, alarm). [WHO Falls Guidelines 2022]",
+        "**Subcutaneous route** at home for palliative drugs and fluids (hypodermoclysis up to about 1-1.5 L/day) avoids admission when oral intake fails. [Hazzard 8e]",
+        "**Blocked catheter or displaced Ryle's tube** can be managed at home by a trained nurse; aspirate pH 5.5 or less confirms gastric placement before feeding. [NHS PSA NG tube 2016]",
+        "**Death expected at home**: prepare the family, give anticipatory medicines, explain what to do and whom to call, and issue the MCCD promptly (see the End-of-Life and Death Certification topic). [RGI MCCD 2023]",
+      ],
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Dementia at home**: routine, orientation cues, safety (gas, wandering - ID bracelet), behavioural symptoms managed non-pharmacologically first, and avoid antipsychotics unless severe distress (see the Dementia and Caregiver topic). [NICE NG97 2018]",
+        "**Diabetes at home**: relax targets in frail elders (HbA1c under 8.0-8.5%), avoid sulfonylureas and hypoglycaemia, simplify insulin to once-daily basal where possible, and teach the carer to recognise hypoglycaemia. [ADA Standards of Care 2026]",
+        "**Heart failure at home**: daily weight (gain over 2 kg in 3 days means review diuretic), fluid advice, and postural BP before titrating drugs. [ESC HF 2023]",
+        "**COPD and home oxygen**: long-term oxygen if PaO2 7.3 kPa (55 mmHg) or less, used 15 hours or more a day; **no smoking or open flame** near the concentrator. [GOLD 2025]",
+        "**Elder living alone**: daily check-in by neighbour or phone, emergency contact list on the wall, and linkage to Elderline 14567 and local senior citizen associations. [MoSJE 2024]",
+        "**Rural and resource-limited areas**: ASHA and CHO home visits, eSanjeevani teleconsultation, **drug delivery at home**, and NGO or panchayat palliative networks. [NPHCE MoHFW]",
+        "**Urban migrant families**: elders often alone in the day; consider day-care centres under AVYAY (Integrated Programme for Senior Citizens) and paid home attendants. [MoSJE AVYAY 2021]",
+      ],
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Caregiver burnout and depression** is the commonest reason home care breaks down - carer collapse ends home care faster than patient decline. [NICE NG150 2020]",
+        "**Elder abuse and neglect** occur mostly at home by family members; WHO estimates about **1 in 6 older people** experienced some form of abuse in the past year. [WHO Elder Abuse 2024]",
+        "**Hazards of immobility**: pressure injury, contractures, aspiration pneumonia, VTE, constipation, urinary infection and depression (see the Bedridden Patient and Pressure Ulcers topics). [Hazzard 8e]",
+        "**Medication errors** at home: duplicate strips, missed doses, wrong timing and old discharge drugs continued. [Beers 2023]",
+        "**Avoidable readmission** when transitional follow-up fails; a visit within 7 days of discharge lowers this risk. [Naylor JAGS 2004]",
+        "**Prognosis**: well-organised home-based primary care reduces hospital days and lets more people die in their preferred place, usually home. [Hazzard 8e]",
+      ],
+    },
+    {
+      heading: "Follow-up and monitoring",
+      points: [
+        "**Visit within 7 days of discharge** (within 48-72 hours for high-risk patients) and reconcile all medicines. [Naylor JAGS 2004]",
+        "**Frequency**: stable homebound patients every 4-12 weeks; frail or unstable weekly; palliative patients as needed, with telephone review between. [Hazzard 8e]",
+        "**Each visit**: vital signs, weight, ADL change, skin, falls since last visit, medicine review, carer burden and new red flags. [WHO ICOPE 2024]",
+        "**Re-assess carer burden** (Zarit or CSI) every 3-6 months or when the patient's needs change. [NICE NG150 2020]",
+        "**Documentation**: date, time, people present, consent, findings, plan, prescriptions and the next visit - home visits are medico-legally the same as clinic visits. [NMC Professional Conduct 2023]",
+        "**Team communication**: a shared care plan kept at home, with copies for the CHO, ASHA and specialist; review the plan when the goal changes. [NPHCE MoHFW]",
+      ],
+    },
+    {
+      heading: "National programmes and policy",
+      points: [
+        "**NPHCE (2010-11)** provides preventive, curative and rehabilitative services for people aged 60 and over, including **home-based care by trained health workers at sub-centre level**, and supplies aids and appliances. [NPHCE MoHFW]",
+        "**Ayushman Arogya Mandir** (renamed from Health and Wellness Centres in 2023) includes **elderly care** and **palliative care** in its 12 service packages, delivered by CHOs with home visits. [MoHFW AAM 2023]",
+        "**National Programme for Palliative Care (2012)**, now under NPHCE/NP-NCD, supports home-based palliative care teams at district level. [NPPC MoHFW 2012]",
+        "**PM-JAY Vay Vandana card (October 2024)** gives health cover of Rs 5 lakh a year to every person aged 70 and over, irrespective of income. [NHA PM-JAY 2024]",
+        "**Indira Gandhi National Old Age Pension Scheme**: Rs 200 a month at 60-79 years and Rs 500 at 80 years and above for BPL elderly, topped up by states. [NSAP MoRD]",
+        "**Maintenance and Welfare of Parents and Senior Citizens Act 2007**: children and relatives are legally bound to maintain senior citizens; tribunals can order up to Rs 10,000 a month; abandonment is punishable. [MWPSC Act 2007]",
+        "**Elderline 14567** (national helpline, 2021) offers information, emotional support and help with abuse and services. [MoSJE Elderline 2021]",
+      ],
+    },
+    {
+      heading: "Latest guideline and policy updates (2020-2026)",
+      points: [
+        "**WHO ICOPE Handbook, 2nd edition 2024** sets out person-centred assessment and care plans in the community, including caregiver support and long-term care. [WHO ICOPE 2024]",
+        "**PM-JAY Vay Vandana (2024)** extended free hospital cover to all aged 70 and over - home teams should help families enrol. [NHA PM-JAY 2024]",
+        "**Ayushman Arogya Mandir (2023)** renaming consolidated elderly and palliative packages at the primary level. [MoHFW AAM 2023]",
+        "**Cochrane review 2023 (Clemson)**: home hazard modification reduces falls rate by about 26% in high-risk people - now a firm recommendation. [Cochrane Clemson 2023]",
+        "**World Falls Guidelines 2022** recommend multifactorial assessment and home-based exercise for high-risk older people. [WHO Falls Guidelines 2022]",
+        "**NICE NG150 (2020)** on supporting adult carers: identify carers early, assess their needs, offer training, respite and psychological support. [NICE NG150 2020]",
+        "**Supreme Court of India (January 2023)** simplified the advance-directive procedure (notary or gazetted officer attestation; hospital boards to decide within 48 hours) - relevant to end-of-life care at home. [Supreme Court of India 2023]",
+        "**AGS Beers Criteria 2023** and **STOPP/START version 3 (2023)** guide medicine review in the home. [Beers 2023]",
+      ],
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Classic question: '**What is a home visit? Describe the components of a geriatric home visit**' - define, indications, preparation, **INHOMESSS**, documentation and follow-up. [Unwin and Jerant AFP 1999]",
+        "Classic question: '**Caregiver burden - assessment and support**' - risk factors, Zarit Burden Interview cut-offs, training, respite, mental-health support and legal entitlements. [NICE NG150 2020]",
+        "Viva: '**Contents of your home-visit bag**' - BP apparatus, glucometer, oximeter, thermometer, torch, gloves, dressings, catheter kit, and emergency drugs (adrenaline, glucose, salbutamol, aspirin). [Hazzard 8e]",
+        "Viva: '**When would you admit rather than manage at home?**' - NEWS2 of 5 or more, unsafe home, carer collapse, need for tests or procedures. [RCP NEWS2 2017]",
+        "Common mistake: assessing only the patient and **ignoring the carer**, whose collapse ends home care. [NICE NG150 2020]",
+        "Common mistake: missing the **home environment** - the bathroom and the medicine cupboard are part of the examination. [Cochrane Clemson 2023]",
+        "Quote the **Indian schemes** by current name (NPHCE, Ayushman Arogya Mandir, PM-JAY Vay Vandana, IGNOAPS, MWPSC Act 2007, Elderline 14567) - examiners reward it. [NPHCE MoHFW]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Common drugs in home-based geriatric care",
+      columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Paracetamol", "500 mg-1 g orally up to 4 times daily; max 3 g/day if frail or under 50 kg", "As needed or regular for chronic pain", "Hepatotoxicity in overdose, alcohol or malnutrition"],
+        ["Oral morphine (immediate release)", "2.5-5 mg orally 4-hourly in opioid-naive elders", "Titrate by 30-50% every 24-48 h; add laxative", "Constipation, nausea, drowsiness, delirium; reduce in CKD"],
+        ["Polyethylene glycol (macrogol)", "8.5-17 g orally once or twice daily in water", "Ongoing with opioids or immobility", "Bloating; needs adequate fluid"],
+        ["Lactulose", "15 mL orally twice daily", "Titrate to soft stool", "Bloating, flatus; less useful if fluid-restricted"],
+        ["Haloperidol (severe delirium distress)", "0.5 mg orally or subcutaneously, max 2-5 mg/day", "Shortest time, review daily", "Parkinsonism, QT prolongation; avoid in Parkinson's and Lewy body dementia"],
+        ["Cholecalciferol (vitamin D3)", "800-1000 IU orally daily or 60,000 IU weekly for 8 weeks if deficient", "Then maintenance", "Hypercalcaemia with excess; avoid annual mega-doses (more falls)"],
+        ["Sertraline (carer or patient depression)", "25 mg orally daily, increase to 50-100 mg", "Review at 4-6 weeks, continue 6-12 months", "Hyponatraemia, GI bleed with NSAIDs or anticoagulants, falls"],
+        ["Normal saline by hypodermoclysis", "Up to about 1-1.5 L/day subcutaneously", "Short term while oral intake fails", "Local oedema; not for shock or rapid replacement"],
+      ],
+    },
+    {
+      heading: "INHOMESSS - structure of the geriatric home visit",
+      columns: ["Letter", "Domain", "What to assess", "Typical action"],
+      rows: [
+        ["I", "Immobility", "ADL, IADL, gait, TUG, transfers", "Physiotherapy, walking aid, Otago exercise"],
+        ["N", "Nutrition", "Kitchen, food supply, teeth, MNA-SF, weight", "Diet plan, supplements, dentures"],
+        ["H", "Home environment", "Lighting, rugs, toilet, stairs, bed height", "Grab bars, commode chair, night lights"],
+        ["O", "Other people", "Carer health, burden (Zarit), family support", "Training, respite, counselling"],
+        ["M", "Medications", "Brown-bag review, adherence, storage", "Deprescribe, pill organiser, chart"],
+        ["E", "Examination", "Vitals, postural BP, skin, cognition, mood, devices", "Treat findings, scales"],
+        ["S", "Safety", "Falls, fire, gas, abuse, wandering, living alone", "Alarm, safeguarding, helpline"],
+        ["S", "Spiritual", "Values, goals, religious needs, advance care planning", "Document goals, advance directive"],
+        ["S", "Services", "Pension, PM-JAY, UDID, aids, palliative team", "Link and enrol"],
+      ],
+    },
+    {
+      heading: "Home care, hospital at home or admission - deciding the setting",
+      columns: ["Setting", "Suitable when", "Not suitable when", "Example"],
+      rows: [
+        ["Home-based primary care", "Homebound, stable chronic illness, willing carer", "Unstable illness, unsafe home", "Advanced dementia, post-stroke disability"],
+        ["Transitional home care", "Recent discharge, high readmission risk", "Patient still acutely unwell", "After hip fracture or heart failure admission"],
+        ["Hospital at home", "Selected acute illness with daily review possible", "Needs ICU, tests or procedures", "Cellulitis, COPD exacerbation, UTI"],
+        ["Home palliative care", "Wish to die at home, symptoms controllable", "Uncontrolled symptoms, carer collapse", "Advanced cancer, end-stage organ failure"],
+        ["Hospital admission", "NEWS2 5 or more, unsafe home, need for procedures", "Patient refuses with capacity", "Sepsis, stroke, GI bleed"],
+        ["Institutional long-term care", "24-hour care needed and not possible at home", "Home support not yet tried", "Severe dementia with no carer"],
+      ],
+    },
+    {
+      heading: "Assessment scales used at home and their cut-offs",
+      columns: ["Scale", "Measures", "Cut-off", "Meaning"],
+      rows: [
+        ["Barthel Index", "Basic ADL, 0-100", "Under 20 / 20-60", "Total / severe dependence"],
+        ["Zarit Burden Interview (22 items)", "Caregiver burden, 0-88", "21-40 / 41-60 / 61-88", "Mild-moderate / moderate-severe / severe"],
+        ["Caregiver Strain Index", "Carer strain, 13 items", "7 or more", "High strain"],
+        ["MNA-SF", "Nutrition, 0-14", "8-11 / 0-7", "At risk / malnourished"],
+        ["Braden scale", "Pressure-injury risk, 6-23", "18 or less", "At risk"],
+        ["Timed Up and Go", "Mobility in seconds", "12 or more", "Raised fall risk"],
+        ["NEWS2", "Acute illness severity", "5 or more", "Urgent review or admission"],
+      ],
+    },
+  ],
+  redFlags: [
+    "**NEWS2 of 5 or more**, or any single vital sign scoring 3 - urgent review or admission.",
+    "**New acute confusion (delirium)** or a sudden loss of function over days.",
+    "**Fall with injury, head injury on an anticoagulant, or inability to get up.**",
+    "**Carer says 'I cannot cope'** or is acutely unwell - social emergency.",
+    "**Signs of abuse or neglect** - unexplained bruises, burns, dehydration, soiled bedding, withheld food or medicines.",
+    "**Uncontrolled pain, breathlessness or vomiting** in a palliative patient.",
+    "**Stroke signs, chest pain or GI bleeding** at home.",
+  ],
+  pearls: [
+    "**INHOMESSS** - Immobility, Nutrition, Home, Other people, Medications, Examination, Safety, Spiritual, Services.",
+    "**Carer collapse ends home care faster than patient decline** - assess the carer every visit.",
+    "**The bathroom and the medicine cupboard** are part of the geriatric examination.",
+    "**Visit within 7 days of discharge**; reconcile every medicine.",
+    "**Home hazard modification cuts falls by about a quarter** in high-risk elders (Cochrane 2023).",
+    "**Zarit over 40** = moderate-to-severe burden; arrange respite.",
+    "**4 Rs of home care**: Review, Rehabilitation, Relief, Respite.",
+    "**Kerala NNPC** is the model for community-based home palliative care in India.",
+  ],
+  mcqs: [
+    {
+      id: "geriatrics-ethics-home-care-geriatric-q1",
+      stem: "In the INHOMESSS framework for a geriatric home visit, the letter 'O' stands for:",
+      options: [
+        "Other people, including the caregiver and family",
+        "Orientation and cognition",
+        "Oral health and dentition",
+        "Oxygen and respiratory devices",
+      ],
+      answer: 0,
+      explanation:
+        "INHOMESSS (Unwin and Jerant) is Immobility, Nutrition, Home environment, Other people, Medications, Examination, Safety, Spiritual health and Services; 'Other people' covers carers and family dynamics. Orientation and cognition fall under Examination, oral health under Nutrition, and oxygen equipment under Examination and Safety, so none of those is the 'O'.",
+      difficulty: "easy",
+    },
+    {
+      id: "geriatrics-ethics-home-care-geriatric-q2",
+      stem: "A daughter-in-law caring for her mother-in-law with advanced dementia scores 52 on the 22-item Zarit Burden Interview. How should this be interpreted?",
+      options: [
+        "Little or no burden",
+        "Mild-to-moderate burden",
+        "Moderate-to-severe burden",
+        "Severe burden needing immediate institutional placement",
+      ],
+      answer: 2,
+      explanation:
+        "On the 22-item Zarit Burden Interview (0-88), 41-60 is moderate-to-severe burden, so 52 calls for respite, carer training and screening for depression. Scores of 0-20 mean little burden and 21-40 mild-to-moderate; 61-88 is severe, and even then the first response is support and respite, not automatic institutional placement.",
+      difficulty: "moderate",
+    },
+    {
+      id: "geriatrics-ethics-home-care-geriatric-q3",
+      stem: "According to the Cochrane review (2023) of environmental interventions, home hazard assessment and modification by an occupational therapist in older people at high risk of falling:",
+      options: [
+        "Has no effect on falls",
+        "Increases fear of falling",
+        "Reduces falls only in care-home residents",
+        "Reduces the rate of falls by about a quarter",
+      ],
+      answer: 3,
+      explanation:
+        "The 2023 Cochrane review found home hazard assessment and modification reduced the rate of falls by about 26% in people at high risk, which is why it is part of the home visit. The benefit was in community-dwelling people, not care homes, and there was no evidence that it increased fear of falling or was ineffective in the high-risk group.",
+      difficulty: "moderate",
+    },
+    {
+      id: "geriatrics-ethics-home-care-geriatric-q4",
+      stem: "An 82-year-old homebound man with heart failure is seen at home. RR 24, SpO2 90% on air, BP 98/60, pulse 112, temperature 38.4 C, alert. His wife is keen to keep him at home. What is the best course of action?",
+      options: [
+        "Increase furosemide and review in a week",
+        "Arrange urgent hospital admission",
+        "Start oral amoxicillin and review at home in 3 days",
+        "Start home oxygen and teach the wife to monitor",
+      ],
+      answer: 1,
+      explanation:
+        "His NEWS2 is well above 5 (respiratory rate, SpO2, systolic BP, pulse and temperature all score), suggesting sepsis or decompensated heart failure, so urgent admission is needed after discussing it with the couple. Adjusting diuretics or starting antibiotics with a delayed review risks deterioration, and home oxygen without diagnosis or monitoring is not a safe substitute for acute care.",
+      difficulty: "moderate",
+    },
+    {
+      id: "geriatrics-ethics-home-care-geriatric-q5",
+      stem: "Which Indian legal provision makes children and relatives responsible for maintaining a senior citizen and allows a tribunal to order a monthly maintenance allowance?",
+      options: [
+        "Rights of Persons with Disabilities Act 2016",
+        "Mental Healthcare Act 2017",
+        "Maintenance and Welfare of Parents and Senior Citizens Act 2007",
+        "Protection of Women from Domestic Violence Act 2005",
+      ],
+      answer: 2,
+      explanation:
+        "The Maintenance and Welfare of Parents and Senior Citizens Act 2007 obliges children and relatives to maintain senior citizens, sets up maintenance tribunals (up to Rs 10,000 a month) and makes abandonment an offence. The RPwD Act covers disability rights, the Mental Healthcare Act covers psychiatric care and advance directives in mental illness, and the domestic violence law protects women, not elders in general.",
+      difficulty: "easy",
+    },
+  ],
+  theory: [
+    {
+      id: "geriatrics-ethics-home-care-geriatric-t1",
+      paper: "IV",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "common",
+      question:
+        "Describe the principles and components of home-based care for the elderly. How would you plan a home visit for an 80-year-old bedbound woman with dementia? Add a note on caregiver support and relevant Indian programmes.",
+      openingLines: [
+        "Home-based geriatric care is the planned delivery of medical, nursing, rehabilitation, palliative and social care to a homebound or frail older person in their own home by the family physician and a team.",
+        "It keeps people at home, avoids hospital-associated disability and admission, and depends as much on supporting the family caregiver as on treating the patient.",
+      ],
+      answer: [
+        {
+          heading: "Need and principles",
+          points: [
+            "India's 60+ population about 10.5% in 2022, rising to about 20.8% by 2050; LASI: 75% chronic disease, a quarter with ADL limitation.",
+            "Principles: person-centred goals, function-focused, team-based, continuity, caregiver partnership, dignity and safety.",
+          ],
+        },
+        {
+          heading: "Models and team",
+          points: [
+            "Home-based primary care, transitional care, hospital at home, home palliative care, home rehabilitation.",
+            "Team: family physician, CHO, ANM, ASHA, physiotherapist, OT, palliative nurse, social worker, volunteers.",
+          ],
+        },
+        {
+          heading: "Planning the home visit",
+          points: [
+            "Prepare: purpose, records, consent, home-visit bag, emergency drugs.",
+            "INHOMESSS: immobility, nutrition, home environment, other people, medications, examination, safety, spiritual, services.",
+            "Examine: vitals, postural BP, skin (Braden, pressure injury), 4AT, devices, environment.",
+          ],
+        },
+        {
+          heading: "Care plan for this patient",
+          points: [
+            "Turning every 2 hours, air mattress, skin and mouth care, feeding and swallowing advice, catheter or continence care, passive movements.",
+            "Deprescribe, avoid antipsychotics, manage pain and constipation, advance care planning.",
+          ],
+        },
+        {
+          heading: "Caregiver support",
+          points: [
+            "Assess burden (Zarit), train in skills, psychoeducation, respite, depression screening, WHO iSupport, Tele-MANAS 14416.",
+          ],
+        },
+        {
+          heading: "Programmes and entitlements",
+          points: [
+            "NPHCE home-based care, Ayushman Arogya Mandir elderly and palliative packages, NPPC, Kerala NNPC.",
+            "PM-JAY Vay Vandana (70+), IGNOAPS, MWPSC Act 2007, Elderline 14567, eSanjeevani.",
+          ],
+        },
+        {
+          heading: "Follow-up and escalation",
+          points: [
+            "Review every 1-4 weeks; admit if NEWS2 5 or more, new delirium, injury or carer collapse; document every visit.",
+          ],
+        },
+      ],
+      mustDraw: ["INHOMESSS table", "Flow chart of the home visit from preparation to follow-up"],
+      markSplit: [
+        { part: "Definition, need and principles", marks: 2 },
+        { part: "Planning the home visit", marks: 3 },
+        { part: "Care plan", marks: 2 },
+        { part: "Caregiver support", marks: 2 },
+        { part: "Programmes", marks: 1 },
+      ],
+      keywords: ["home visit", "INHOMESSS", "caregiver burden", "NPHCE", "Ayushman Arogya Mandir", "palliative care"],
+    },
+    {
+      id: "geriatrics-ethics-home-care-geriatric-t2",
+      paper: "IV",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Write a short note on caregiver burden in the care of the elderly.",
+      openingLines: [
+        "Caregiver burden is the physical, psychological, social and financial strain experienced by a person caring for a dependent older relative.",
+        "In India most care is informal and given by women in the family, and carer collapse is the commonest reason home care fails.",
+      ],
+      answer: [
+        {
+          heading: "Risk factors",
+          points: [
+            "Female, spouse or daughter-in-law, co-resident, long care hours, dementia with behavioural symptoms, incontinence, poor carer health, poverty, no respite.",
+          ],
+        },
+        {
+          heading: "Assessment",
+          points: [
+            "Zarit Burden Interview (0-88: 21-40 mild-moderate, 41-60 moderate-severe, 61-88 severe), Caregiver Strain Index 7 or more, PHQ-9 for carer depression.",
+          ],
+        },
+        {
+          heading: "Consequences",
+          points: [
+            "Carer depression, ill health, elder neglect or abuse, early institutional placement.",
+          ],
+        },
+        {
+          heading: "Support",
+          points: [
+            "Skills training, psychoeducation, respite and day care, counselling, WHO iSupport, Tele-MANAS 14416, financial schemes (IGNOAPS, PM-JAY Vay Vandana), MWPSC Act 2007.",
+          ],
+        },
+      ],
+      mustDraw: ["Table of Zarit Burden Interview score bands"],
+      markSplit: [
+        { part: "Definition and risk factors", marks: 1.5 },
+        { part: "Assessment", marks: 1.5 },
+        { part: "Support", marks: 2 },
+      ],
+      keywords: ["caregiver burden", "Zarit", "respite", "iSupport"],
+    },
+  ],
+  references: [
+    "Hazzard's Geriatric Medicine and Gerontology, 8th edition, 2022 - Home care and transitions",
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025 - Caring for the geriatric patient",
+    "WHO Integrated Care for Older People (ICOPE) Handbook, 2nd edition, 2024",
+    "Unwin BK, Jerant AF. The home visit. American Family Physician 1999 (INHOMESSS)",
+    "NICE guideline NG150: Supporting adult carers, 2020",
+    "National Programme for Health Care of the Elderly (NPHCE) operational guidelines, MoHFW",
+    "UNFPA and IIPS: India Ageing Report 2023; LASI Wave 1 India Report, 2020",
+    "Clemson L et al. Environmental interventions for preventing falls in older people living in the community. Cochrane Database Syst Rev 2023",
+  ],
+});
+
 export default topics;

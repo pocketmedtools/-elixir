@@ -745,25 +745,18 @@ topics.push({
       ],
     },
     {
-      heading: "Referral, follow-up and monitoring",
+      heading: "Referral, follow-up and prevention",
       points: [
         "**Refer immediately** any thunderclap headache, sudden focal deficit or drop in consciousness, and every ICH or SAH to a centre with **CT, neurosurgery and ICU**. [ICMR STW]",
         "**Neurosurgical referral** is mandatory for **all aneurysmal SAH**, **cerebellar ICH**, hydrocephalus, **lobar ICH with deterioration**, and any structural cause (AVM, cavernoma). [AHA/ASA 2022; AHA/ASA 2023]",
         "**After ICH**: **BP under 130/80 mmHg** long term (ACE inhibitor or ARB plus thiazide-like diuretic or CCB), review **monthly until controlled then 3-monthly**, home BP monitoring. [AHA/ASA 2022]",
         "**After coiled aneurysm**: **follow-up imaging** (MRA or DSA) to detect recanalisation, usually at **6-12 months** and later; clipped aneurysms need less follow-up. [AHA/ASA 2023]",
         "**Screen** for depression, anxiety, cognitive decline, epilepsy, spasticity and caregiver strain at each review; arrange **rehabilitation** (see the Stroke rehabilitation topic). [AHA/ASA 2022]",
-        "**Driving**: no driving until cleared by the specialist; after a seizure follow local epilepsy rules. [AHA/ASA 2023]",
-      ],
-    },
-    {
-      heading: "Prevention, counselling and programme link",
-      points: [
         "**Hypertension control is the single most effective prevention of ICH** - each 10 mmHg fall in SBP lowers stroke risk by about 25-30%; screen all adults 30 and over under **NP-NCD** at **Ayushman Arogya Mandirs**. [MoHFW NP-NCD; Harrison 22e]",
         "The **India Hypertension Control Initiative (IHCI)** uses simple **protocol-based treatment** (amlodipine first, then telmisartan, then a thiazide-like diuretic) and free drugs to improve BP control rates. [IHCI/ICMR 2023]",
         "Counsel on **smoking cessation, limiting alcohol** (heavy drinking raises both ICH and SAH risk), avoiding stimulant drugs and keeping anticoagulant monitoring regular. [AHA/ASA 2023]",
         "**Anticoagulant safety**: correct dosing, INR monitoring every 4 weeks when stable on warfarin, renal function checks on DOACs, and avoiding NSAID and antiplatelet co-prescription without indication. [AHA/ASA 2022]",
         "**Screening for intracranial aneurysm**: offer CTA or MRA to people with **two or more first-degree relatives with aneurysm or SAH** and to selected patients with **ADPKD**; not to the general population. [AHA/ASA 2023]",
-        "**Unruptured aneurysm** found incidentally: refer to neurovascular team; control BP and stop smoking; treatment depends on size, site and age (PHASES). [Harrison 22e]",
       ],
     },
     {
