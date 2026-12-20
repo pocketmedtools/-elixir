@@ -225,6 +225,227 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "eye-ent-hypertensive-retinopathy": {
+    checked: "2026-10",
+    updated: [
+      "ESH 2023: haemorrhages, exudates, cotton-wool spots and papilloedema listed as HMOD; fundoscopy in grade 2-3 hypertension, diabetes and emergencies.",
+      "ESC 2024: 'elevated BP' category, systolic target 120-129 mmHg; malignant hypertension managed as a hypertensive emergency.",
+      "AHA/ACC 2025: target under 130/80, PREVENT risk equations, stepwise reduction in emergencies.",
+      "WHO 2021 pharmacological guideline: single-pill combinations, treat from 140/90.",
+      "India: IHCI protocol and ICMR STW; NP-NCD '75 by 25' initiative (2023); Sickle Cell Anaemia Elimination Mission (2023).",
+      "AAO 2016 hydroxychloroquine screening (still current): 5 mg/kg real weight, 24-2/30-2 fields in Asians.",
+    ],
+    master: {
+      heading: "Master revision table - Hypertensive and other systemic retinopathies",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Retinal, choroidal and optic nerve changes from raised BP; the retina is the only place where **arterioles are seen directly**."],
+        ["Burden", "Signs in **2-15%** of non-diabetic adults over 40; India hypertension **35.5%** (ICMR-INDIAB 2023), NFHS-5 24% men, 21% women."],
+        ["Causes", "BP level and duration; malignant phase with **secondary hypertension** (renal, aldosteronism, phaeochromocytoma, pre-eclampsia) and **non-adherence**."],
+        ["Pathophysiology", "**Vasoconstrictive** (narrowing), **sclerotic** (copper/silver wiring, AV nicking), **exudative** (flame haemorrhages, exudates, cotton-wool spots), disc swelling; choroid has no autoregulation."],
+        ["KWB grading", "1 narrowing; 2 focal constriction and **AV nicking**; 3 haemorrhages, cotton-wool spots, exudates; **4 papilloedema**; 3-year survival 70% grade 1, 6% grade 4 (1939)."],
+        ["Wong-Mitchell", "**Mild** (narrowing, nicking), **moderate** (haemorrhages, microaneurysms, CWS, exudates - stroke risk about 2-3 times), **malignant** (plus disc swelling)."],
+        ["Signs", "**Salus** (deflection), **Gunn** (tapering), **Bonnet** (banking); copper and silver wiring; **macular star** in Henle layer; **Elschnig spots, Siegrist streaks**."],
+        ["Other systemic retinopathies", "Diabetic, anaemic, leukaemic (**Roth spots**), hyperviscosity (sausage veins), **sickle sea-fan**, HIV (CWS, **CMV at CD4 under 50**), SLE, Purtscher, Terson, HCQ bull's eye."],
+        ["Differential", "Diabetic (microaneurysms, dot-blot), **CRVO** (unilateral), **papilloedema** (normal BP), AION (unilateral, sectoral), ocular ischaemic syndrome."],
+        ["Investigations", "Dilated fundus, OCT; HMOD: creatinine, eGFR, **urine ACR**, ECG, lipids, glucose; malignant: **platelets, smear, LDH**, troponin, brain imaging; secondary-cause screen."],
+        ["OPD treatment", "No eye treatment; **control BP**; retinopathy = HMOD, so drugs even in grade 1; **amlodipine 5-10 mg, telmisartan 40-80 mg, chlorthalidone 12.5-25 mg** (IHCI)."],
+        ["Emergency", "Admit grade 3-4 with severe BP; **IV labetalol or nicardipine**; lower **MAP 20-25% over hours**; no sublingual nifedipine; watch for volume depletion."],
+        ["Special groups", "**Pre-eclampsia**: serous detachment, PRES; labetalol, nifedipine, MgSO4. **Diabetes**: UKPDS tight BP cut retinopathy progression 34%. Elderly: do not over-grade."],
+        ["Follow-up", "Fundus at diagnosis of grade 2-3 hypertension and in diabetics; after malignant phase repeat at 4-6 weeks; HCQ annual after 5 years; NP-NCD screening from 30."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Fundus finding in a hypertensive patient",
+        caption: "The fundus decides between OPD titration and admission.",
+        steps: [
+          { label: "Measure BP properly, dilate and look", detail: "Tropicamide 1%; avoid phenylephrine 10% in severe hypertension" },
+          { label: "Narrowing or AV nicking only", detail: "Mild retinopathy: OPD treatment, HMOD work-up", tone: "good" },
+          { label: "Haemorrhages, exudates, cotton-wool spots", detail: "Moderate retinopathy: HMOD, start or step up drugs", tone: "decision" },
+          { label: "Severe BP with haemorrhages or disc swelling", detail: "Malignant hypertension: admit now", tone: "warn" },
+          { label: "Check organ damage", detail: "Creatinine, ACR, ECG, platelets, smear, LDH, brain imaging if neuro signs" },
+          { label: "Look for a secondary cause", detail: "Aldosterone-renin ratio, metanephrines, renal Doppler" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Managing malignant hypertension",
+        steps: [
+          { label: "Admit to HDU/ICU", detail: "Arterial line if possible; BP every 15 minutes", tone: "warn" },
+          { label: "IV labetalol or nicardipine", detail: "Labetalol 0.25-0.5 mg/kg or 2-4 mg/min; nicardipine 5-15 mg/h" },
+          { label: "Lower MAP 20-25% over hours", detail: "No sublingual nifedipine: risk of stroke and blindness", tone: "decision" },
+          { label: "Correct volume, protect kidneys", detail: "Avoid diuretics unless overloaded; watch creatinine and platelets" },
+          { label: "Oral combination by 24-48 hours", detail: "ARB or ACEi + CCB + thiazide-like diuretic" },
+          { label: "Target under 130/80 over weeks", detail: "Repeat fundus at 4-6 weeks; secondary cause work-up", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Hypertensive versus diabetic retinopathy",
+        columns: ["Feature", "Hypertensive", "Diabetic"],
+        rows: [
+          ["Vessel affected", "Arterioles", "Capillaries"],
+          ["Earliest sign", "Arteriolar narrowing", "Microaneurysms"],
+          ["Haemorrhage", "Flame (superficial)", "Dot-blot (deep)"],
+          ["Exudates", "Macular star", "Circinate rings"],
+          ["Advanced stage", "Disc swelling", "New vessels, vitreous haemorrhage"],
+          ["Treatment", "Control BP", "Glucose and BP control, laser, anti-VEGF"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Hypertensive retinopathy** is retinal vessel damage from raised BP.",
+            "Three parts: **retinopathy, choroidopathy, optic neuropathy**.",
+            "Signs in **2-15%** of non-diabetic adults over 40.",
+            "It is **organ damage** and predicts stroke, heart disease and death.",
+            "India: hypertension in about **35%** of adults (ICMR-INDIAB 2023).",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Vasoconstriction** first: generalised and focal narrowing.",
+            "**Sclerosis**: copper wiring, silver wiring, AV nicking.",
+            "**Exudation**: flame haemorrhages, hard exudates, cotton-wool spots.",
+            "**Cotton-wool spots** are nerve fibre infarcts from axoplasmic stasis.",
+            "Choroid has **no autoregulation**: Elschnig spots in the young and pre-eclampsia.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**KWB 1**: mild generalised arteriolar narrowing.",
+            "**KWB 2**: focal constriction and AV nicking.",
+            "**KWB 3**: haemorrhages, cotton-wool spots, hard exudates.",
+            "**KWB 4**: grade 3 plus disc swelling.",
+            "**Wong-Mitchell**: mild, moderate, malignant.",
+            "**Scheie**: S3 copper wiring, S4 silver wiring.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Chronic changes are **silent**; found on routine fundoscopy.",
+            "Malignant phase: **blurred vision**, headache, vomiting, breathlessness, low urine.",
+            "**Salus** deflects, **Gunn** tapers, **Bonnet** banks the vein.",
+            "**Macular star** of exudates around the fovea.",
+            "Bilateral **disc swelling** with severe BP means malignant hypertension.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Diabetic**: microaneurysms and dot-blot haemorrhages, no AV nicking.",
+            "**CRVO**: one eye, haemorrhages in all quadrants.",
+            "**Papilloedema**: disc swelling with normal BP.",
+            "**Anaemia or leukaemia**: pale fundus, Roth spots.",
+            "**Ocular ischaemic syndrome**: one eye, mid-peripheral haemorrhages, carotid disease.",
+          ],
+        },
+        {
+          title: "Other systemic retinopathies",
+          points: [
+            "**Roth spots**: endocarditis, leukaemia, severe anaemia.",
+            "**Sickle cell**: sea-fan new vessels, black sunburst; worst in HbSC.",
+            "**HIV**: cotton-wool spots; CMV retinitis when CD4 is under 50.",
+            "**Hyperviscosity**: sausage-shaped veins; treat with plasmapheresis.",
+            "**Purtscher**: cotton-wool spots after trauma or pancreatitis.",
+            "**Hydroxychloroquine**: bull's eye maculopathy; keep dose 5 mg/kg or less.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Dilated **fundus** with tropicamide; OCT for macular fluid.",
+            "**HMOD** tests: creatinine, urine ACR, ECG, glucose, lipids.",
+            "Malignant phase: **platelets, smear, LDH** for microangiopathy.",
+            "Young or malignant: screen for **secondary hypertension**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "No eye drops or laser - **treat the BP**.",
+            "Retinopathy means **start drugs** even in grade 1 hypertension.",
+            "**Amlodipine**, then telmisartan, then chlorthalidone (IHCI protocol).",
+            "Salt under **5 g a day**, exercise, weight loss, no tobacco.",
+            "Target under **130/80**, systolic 120-129 if tolerated.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Admit** severe BP with haemorrhages, exudates or disc swelling.",
+            "**IV labetalol** or nicardipine, titrated.",
+            "Lower **MAP 20-25%** over several hours only.",
+            "**Never** sublingual nifedipine: stroke and blindness risk.",
+            "Pregnancy: **labetalol, oral nifedipine, MgSO4** for severe pre-eclampsia.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Fundus at diagnosis of **grade 2-3 hypertension** and in all diabetics.",
+            "Repeat fundus **4-6 weeks** after a malignant phase.",
+            "Same-day ophthalmology for **sudden visual loss**.",
+            "**HCQ**: annual OCT and fields after 5 years; 24-2 fields in Asians.",
+            "**NP-NCD** screens BP in everyone over 30.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Antihypertensive drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Amlodipine", "5-10 mg orally once daily", "Long-term", "Ankle oedema, flushing"],
+            ["Telmisartan", "40-80 mg orally once daily", "Long-term", "High potassium, AKI; not in pregnancy"],
+            ["Chlorthalidone", "12.5-25 mg orally once daily", "Long-term", "Low sodium and potassium, gout"],
+            ["Labetalol IV", "0.25-0.5 mg/kg bolus or 2-4 mg/min infusion", "Hours, then oral", "Bradycardia, bronchospasm; avoid in asthma"],
+            ["Nicardipine IV", "5 mg/h, up 2.5 mg/h every 15-30 min, max 15 mg/h", "Hours, then oral", "Reflex tachycardia, headache"],
+            ["Sodium nitroprusside IV", "0.3-10 microgram/kg/min", "Shortest time", "Cyanide toxicity in renal or liver failure"],
+          ],
+        },
+        {
+          heading: "KWB and Wong-Mitchell grading",
+          columns: ["KWB grade", "Findings", "Wong-Mitchell"],
+          rows: [
+            ["1", "Generalised arteriolar narrowing", "Mild"],
+            ["2", "Focal constriction, AV nicking", "Mild"],
+            ["3", "Haemorrhages, cotton-wool spots, exudates", "Moderate"],
+            ["4", "Grade 3 plus disc swelling", "Malignant"],
+          ],
+        },
+        {
+          heading: "Fundus clues to systemic disease",
+          columns: ["Sign", "Think of"],
+          rows: [
+            ["Roth spots", "Endocarditis, leukaemia, severe anaemia"],
+            ["Sea-fan neovascularisation", "Sickle cell disease (HbSC)"],
+            ["Sausage-shaped veins", "Hyperviscosity: myeloma, Waldenstrom"],
+            ["Pizza-pie necrotic retinitis", "CMV retinitis in AIDS"],
+            ["Bull's eye maculopathy", "Hydroxychloroquine or chloroquine toxicity"],
+            ["Elschnig spots", "Acute severe hypertension, pre-eclampsia"],
+          ],
+        },
+      ],
+      remember: [
+        "**KWB**: Narrowing, Nicking, Bleeding, Bulging disc (1-4).",
+        "**Salus deflects, Gunn hides, Bonnet banks**.",
+        "**Copper wire S3, silver wire S4**.",
+        "Retinopathy is **organ damage**: start drugs even in grade 1.",
+        "Malignant hypertension: **20-25% down over hours**, not minutes.",
+        "Flame = **hypertension**; dot-blot = **diabetes**.",
+        "**HCQ** over 5 years: annual OCT plus fields.",
+      ],
+    },
+  },
 };
 
 export default revision;
