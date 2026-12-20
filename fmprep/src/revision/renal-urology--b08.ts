@@ -223,6 +223,218 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "renal-urology-metabolic-acidosis": {
+    checked: "2026-10",
+    updated: [
+      "ADA/EASD/JBDS hyperglycaemic crises consensus 2024: DKA needs BHB 3.0 mmol/L or more; bicarbonate only if pH under 7.0.",
+      "KDIGO 2024 CKD: treat to prevent persistent serum bicarbonate under 18 mmol/L.",
+      "VALOR-CKD 2022: veverimer failed; oral sodium bicarbonate stays standard.",
+      "Surviving Sepsis Campaign 2021: bicarbonate only for pH 7.2 or less with AKI.",
+      "PLUS 2022 and BaSICS 2021: no mortality difference between balanced fluids and saline.",
+      "ADA Standards 2025: stop SGLT2 inhibitors 3 days before surgery to avoid euglycaemic DKA.",
+    ],
+    master: {
+      heading: "Acid-base disorders - the whole topic",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Normal values", "pH 7.35-7.45, PaCO2 35-45, HCO3 22-26, anion gap 8-12"],
+        ["Equation", "H+ = 24 x PaCO2 / HCO3; pH = 6.1 + log (HCO3 / 0.03 PaCO2)"],
+        ["Six steps", "pH, primary change, compensation, corrected AG, delta ratio, osmolar or urine anion gap"],
+        ["Compensation", "Met acidosis PaCO2 = 1.5 HCO3 + 8; met alkalosis +0.7 per 1 HCO3; resp acute 1 or 2, chronic 3.5-4 or 4-5 per 10"],
+        ["Anion gap", "Na - (Cl + HCO3); add 2.5 per 1 g/dL albumin below 4"],
+        ["HAGMA", "GOLDMARK: glycols, oxoproline, L- and D-lactate, methanol, aspirin, renal failure, ketoacidosis"],
+        ["NAGMA", "Diarrhoea, RTA, saline, ureteric diversion, acetazolamide; urine AG negative in diarrhoea"],
+        ["RTA", "Type 1 urine pH over 5.5, low K, stones; type 2 Fanconi; type 4 high K, diabetes"],
+        ["Metabolic alkalosis", "Urine Cl under 20 saline-responsive (vomiting); over 20 resistant (aldosteronism, Bartter, Gitelman)"],
+        ["DKA", "Fluids, insulin 0.1 U/kg/h, K; bicarbonate only if pH under 7.0 (ADA/EASD 2024)"],
+        ["Toxic alcohol", "HAGMA + osmolar gap over 10; fomepizole 15 then 10 mg/kg, folinic acid, dialysis"],
+        ["IV bicarbonate", "pH 7.2 or less with AKI (BICAR-ICU, SSC 2021); deficit 0.5 x wt x (target - HCO3), give half"],
+        ["CKD", "Oral sodium bicarbonate when HCO3 under 18 (KDIGO 2024)"],
+        ["Pitfalls", "Uncorrected AG; 'fully compensated' normal pH is mixed; euglycaemic DKA on SGLT2i"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Reading an ABG in six steps",
+        caption: "Write the numbers at each step - examiners mark the working.",
+        steps: [
+          { label: "1. pH: acidaemia or alkalaemia?", detail: "Under 7.35 or over 7.45; normal pH with abnormal values = mixed", tone: "decision" },
+          { label: "2. Primary change: HCO3 or PaCO2?", detail: "The one moving in the direction of the pH change" },
+          { label: "3. Is compensation appropriate?", detail: "Winter's: PaCO2 = 1.5 x HCO3 + 8 (plus or minus 2)", tone: "decision" },
+          { label: "4. Anion gap, corrected for albumin", detail: "Na - (Cl + HCO3); + 2.5 per 1 g/dL albumin below 4" },
+          { label: "5. Delta ratio in HAGMA", detail: "Under 1 + NAGMA; 1-2 pure; over 2 + metabolic alkalosis" },
+          { label: "6. Osmolar gap or urine anion gap", detail: "Osm gap over 10 = toxic alcohol; urine AG positive = distal RTA", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Metabolic acidosis - anion gap splits the causes",
+        root: "Metabolic acidosis (HCO3 under 22, pH under 7.35)",
+        arms: [
+          { label: "High anion gap", tone: "warn", steps: ["Ketoacidosis - DKA, alcohol, starvation", "Lactic acidosis - shock, metformin", "Renal failure", "Methanol, ethylene glycol - osmolar gap", "Salicylate, 5-oxoproline"] },
+          { label: "Normal anion gap", tone: "decision", steps: ["Urine AG negative - diarrhoea, fistula", "Urine AG positive - distal RTA", "Type 4 RTA - high K", "Saline, ureteric diversion, acetazolamide"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Metabolic alkalosis - chloride-responsive vs resistant",
+        columns: ["Feature", "Chloride-responsive", "Chloride-resistant"],
+        rows: [
+          ["Urine chloride", "Under 20 mmol/L", "Over 20 mmol/L"],
+          ["Volume", "Depleted", "Normal or expanded"],
+          ["BP", "Normal or low", "Often high"],
+          ["Causes", "Vomiting, NG suction, remote diuretics", "Aldosteronism, Cushing, Bartter, Gitelman"],
+          ["Treatment", "Saline and KCl", "Treat cause; spironolactone or amiloride, K, Mg"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Acidaemia** is pH under 7.35; **alkalaemia** is pH over 7.45.",
+            "Normal: **PaCO2 35-45**, **HCO3 22-26**, **anion gap 8-12**.",
+            "A **metabolic** disorder starts with HCO3; a **respiratory** one with PaCO2.",
+            "**Compensation never overshoots**; normal pH with abnormal values means a mixed disorder.",
+            "In India, **diarrhoea, DKA, sepsis, CKD and methanol** are the big causes.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**HAGMA - GOLDMARK**: glycols, oxoproline, lactate, D-lactate, methanol, aspirin, renal failure, ketones.",
+            "**NAGMA**: diarrhoea, RTA, saline, ureteric diversion, acetazolamide.",
+            "**Lactic type A** is hypoxia; **type B** is metformin, liver failure, thiamine deficiency.",
+            "**Euglycaemic DKA** occurs on SGLT2 inhibitors with near-normal glucose.",
+            "**Alkalosis**: vomiting, diuretics, aldosteronism, Bartter, Gitelman, milk-alkali.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**H+ = 24 x PaCO2 / HCO3**; H+ is 40 nmol/L at pH 7.40.",
+            "Anion gap is mostly **albumin**; low albumin hides a high gap.",
+            "Respiratory compensation takes **12-24 hours**; renal compensation **3-5 days**.",
+            "Alkalosis is **maintained** by volume, chloride and potassium depletion.",
+            "Vomiting causes **paradoxical aciduria** until saline and KCl are given.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Winter's formula**: expected PaCO2 = 1.5 x HCO3 + 8, plus or minus 2.",
+            "Metabolic alkalosis: PaCO2 rises **0.7 per 1 mmol/L** rise in HCO3.",
+            "Respiratory acidosis: HCO3 up **1 (acute) or 3.5-4 (chronic)** per 10 mmHg.",
+            "Respiratory alkalosis: HCO3 down **2 (acute) or 4-5 (chronic)** per 10 mmHg.",
+            "**Delta ratio**: under 1 added NAGMA, 1-2 pure HAGMA, over 2 added alkalosis.",
+          ],
+        },
+        {
+          title: "Clinical features and examination",
+          points: [
+            "Acidosis: **Kussmaul breathing**, vomiting, confusion, hypotension.",
+            "Methanol: latent 12-24 hours, then **blurred 'snowfield' vision**.",
+            "Salicylate: tinnitus with **respiratory alkalosis plus HAGMA**.",
+            "Alkalosis: **tetany**, paraesthesia, weakness, arrhythmia; Chvostek and Trousseau signs.",
+            "Alkalosis with **hypertension** suggests mineralocorticoid excess.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "ABG from radial artery after **Allen test**, no air bubbles, analyse within 30 minutes.",
+            "**VBG** is fine for pH and HCO3; venous PCO2 is about 4-5 higher.",
+            "Correct AG: **add 2.5 per 1 g/dL** albumin below 4.",
+            "**Osmolar gap over 10** with HAGMA suggests methanol or ethylene glycol.",
+            "**Urine anion gap** negative in diarrhoea, positive in distal RTA.",
+            "**Urine chloride under 20** means saline-responsive alkalosis.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Treat the cause** first; bicarbonate is rarely the answer.",
+            "CKD: oral **sodium bicarbonate** when HCO3 stays under 18 mmol/L.",
+            "Distal RTA: **potassium citrate** 1-2 mmol/kg/day.",
+            "Vomiting alkalosis: **0.9% saline and KCl**.",
+            "Stop **metformin** below eGFR 30; sick-day rules for SGLT2 inhibitors.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**DKA**: fluids, insulin 0.1 U/kg/h, potassium; bicarbonate only if **pH under 7.0**.",
+            "**Sepsis**: bicarbonate only for pH 7.2 or less with **AKI**.",
+            "**Methanol**: fomepizole 15 mg/kg then 10 mg/kg 12-hourly, folinic acid, dialysis.",
+            "**Salicylate**: alkalinise urine to pH 7.5-8.5; dialyse if level over 100 mg/dL.",
+            "Bicarbonate deficit = **0.5 x weight x (target - HCO3)**; give half and recheck.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: normal PaCO2 about 30; a PaCO2 of 40 means retention.",
+            "**Children**: diarrhoea causes NAGMA; pyloric stenosis causes hypochloraemic alkalosis.",
+            "**Elderly**: diuretic alkalosis; chronic paracetamol causes **5-oxoproline** acidosis.",
+            "**CKD**: NAGMA early, HAGMA in G5; acidosis speeds bone loss and progression.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**pH under 7.2**: weak heart, catecholamine resistance, arrhythmias.",
+            "**Overcorrection**: low K, low calcium, sodium overload, overshoot alkalosis.",
+            "Admit for pH under 7.25, HCO3 under 15, lactate over 4, or toxic alcohol.",
+            "**pH over 7.55** with arrhythmia or seizure is dangerous alkalosis.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in acid-base disorders",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Sodium bicarbonate oral", "500 mg-1 g 2-3 times daily", "Long term in CKD", "Sodium load, oedema, BP rise"],
+            ["Sodium bicarbonate 8.4% IV", "50-100 mmol slowly, or half the deficit", "Recheck gas in 30-60 min", "Low K, low calcium, CO2 rise"],
+            ["Potassium citrate", "1-2 mmol/kg/day oral, divided", "Long term in distal RTA", "Hyperkalaemia in CKD"],
+            ["Potassium chloride", "40-100 mmol/day oral; 10-20 mmol/h IV", "Until K and alkalosis correct", "Hyperkalaemia, phlebitis"],
+            ["Fomepizole", "15 mg/kg IV, then 10 mg/kg 12-hourly", "Until toxic alcohol cleared", "Headache; redose during dialysis"],
+            ["Acetazolamide", "250-500 mg IV or oral, 1-2 times daily", "1-3 days", "Low K, NAGMA"],
+          ],
+        },
+        {
+          heading: "HAGMA versus NAGMA",
+          columns: ["Feature", "High anion gap", "Normal anion gap"],
+          rows: [
+            ["Mechanism", "Acid added with its anion", "Bicarbonate lost, chloride kept"],
+            ["Examples", "DKA, lactate, uraemia, methanol, salicylate", "Diarrhoea, RTA, saline"],
+            ["Chloride", "Normal", "High"],
+            ["Next test", "Ketones, lactate, creatinine, osmolar gap", "Urine anion gap, urine pH, K"],
+          ],
+        },
+        {
+          heading: "Renal tubular acidosis",
+          columns: ["Type", "Urine pH", "Serum K", "Clue"],
+          rows: [
+            ["Type 1 distal", "Over 5.5", "Low", "Stones, Sjogren"],
+            ["Type 2 proximal", "Under 5.5 once HCO3 low", "Low", "Fanconi, myeloma, tenofovir"],
+            ["Type 4", "Under 5.5", "High", "Diabetes, ACEi, spironolactone"],
+          ],
+        },
+      ],
+      remember: [
+        "**GOLDMARK** for high gap; **HARDASS** for normal gap.",
+        "**Winter's formula**: 1.5 x HCO3 + 8, plus or minus 2.",
+        "Quick check: PaCO2 roughly equals the **last two digits of pH** in metabolic acidosis.",
+        "**neGUTive** urine anion gap means diarrhoea.",
+        "**Urine Cl under 20** means give saline.",
+        "**Correct the gap** for albumin: add 2.5 per gram below 4.",
+        "**DKA bicarbonate only if pH under 7.0**.",
+      ],
+    },
+  },
 };
 
 export default revision;
