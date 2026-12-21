@@ -7,8 +7,9 @@ import b05 from "./b05";
 import b06 from "./b06";
 import b07 from "./b07";
 import b08 from "./b08";
+import b09 from "./b09";
 
 /** renal-urology master library: textbook-depth topics, written in batches. */
-const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07, ...b08];
+const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07, ...b08, ...b09];
 
 export default topics;
