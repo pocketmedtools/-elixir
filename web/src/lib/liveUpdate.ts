@@ -14,7 +14,7 @@
  * Safety: the new build is made permanent only after it has started
  * successfully (confirmBoot). A build that fails to start is never persisted:
  * the next open falls back to the previous one and that build is skipped.
- * Every file's byte size is checked before switching.
+ * Every file's size and SHA-256 are checked before switching.
  */
 import { Capacitor, CapacitorHttp, WebView } from "@capacitor/core";
 
@@ -25,11 +25,18 @@ const PENDING = "pm-live-pending"; // build being switched to, awaiting a good s
 const BAD = "pm-live-bad"; // build that failed to start; never retried
 const UPDATED = "pm-live-updated"; // build just switched to (for the notice)
 
+export interface PublishedFile {
+  p: string;
+  s: number;
+  /** SHA-256 (hex); absent in manifests published before this check existed. */
+  h?: string;
+}
+
 export interface Manifest {
   build: string;
   native: number;
   minNative: number;
-  files: { p: string; s: number }[];
+  files: PublishedFile[];
 }
 
 export type UpdateState =
@@ -56,10 +63,20 @@ function write(key: string, value: unknown): void {
   }
 }
 
+/** Only plain file names inside the build folder: nothing may point outside it. */
+export function isSafeManifest(m: Manifest): boolean {
+  return (
+    /^[\w-]{1,40}$/.test(m.build) &&
+    Array.isArray(m.files) &&
+    m.files.length <= 500 &&
+    m.files.every((f) => typeof f?.p === "string" && /^[\w@-][\w@.-]*(\/[\w@-][\w@.-]*)*$/.test(f.p) && Number.isInteger(f.s) && f.s >= 0)
+  );
+}
+
 /** True when the published build differs from this one and can run here. */
 export function isNewer(m: Manifest | null, current: string, installedNative: number): boolean {
   if (!m || typeof m.build !== "string" || !m.build || m.build === current) return false;
-  if (!Array.isArray(m.files) || !m.files.some((f) => f.p === "index.html")) return false;
+  if (!isSafeManifest(m) || !m.files.some((f) => f.p === "index.html")) return false;
   return installedNative >= (Number(m.minNative) || 0);
 }
 
@@ -100,28 +117,38 @@ async function blobToBase64(blob: Blob): Promise<string> {
   });
 }
 
-/** Download one published file into app storage and confirm its size. */
-async function saveFile(file: { p: string; s: number }, dir: string): Promise<void> {
+export async function sha256Hex(base64: string): Promise<string> {
+  const bytes = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
+  const digest = await crypto.subtle.digest("SHA-256", bytes);
+  return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+/** Download one published file into app storage and confirm its content. */
+async function saveFile(file: PublishedFile, dir: string): Promise<void> {
   const { Filesystem, Directory } = await import("@capacitor/filesystem");
   const path = `${dir}/${file.p}`;
-  const url = `${LIVE_SITE}${file.p}`;
-  const sizeOk = async () => {
+  // The hash in the query skips any copy a cache still holds of an older deploy.
+  const url = `${LIVE_SITE}${file.p}${file.h ? `?v=${file.h.slice(0, 12)}` : ""}`;
+  const contentOk = async () => {
     try {
-      return (await Filesystem.stat({ path, directory: Directory.Data })).size === file.s;
+      if ((await Filesystem.stat({ path, directory: Directory.Data })).size !== file.s) return false;
+      if (!file.h) return true;
+      const { data } = await Filesystem.readFile({ path, directory: Directory.Data });
+      return (await sha256Hex(typeof data === "string" ? data : await blobToBase64(data))) === file.h;
     } catch {
       return false;
     }
   };
   try {
     await Filesystem.downloadFile({ url, path, directory: Directory.Data, recursive: true, connectTimeout: 15000, readTimeout: 15000 });
-    if (await sizeOk()) return;
+    if (await contentOk()) return;
   } catch {
     /* fall through to the WebView download */
   }
   const res = await fetch(url, { cache: "no-store" });
   if (!res.ok) throw new Error(`download ${file.p}: ${res.status}`);
   await Filesystem.writeFile({ path, data: await blobToBase64(await res.blob()), directory: Directory.Data, recursive: true });
-  if (!(await sizeOk())) throw new Error(`size mismatch ${file.p}`);
+  if (!(await contentOk())) throw new Error(`content mismatch ${file.p}`);
 }
 
 async function download(m: Manifest): Promise<string> {

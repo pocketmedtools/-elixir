@@ -18,7 +18,7 @@ export type RenalDoseReport = {
 };
 
 /** CrCl-band dosing detail for high-use antibiotics and renally cleared drugs. */
-const RENAL_DOSE_BANDS: Record<string, RenalDoseBand[]> = {
+export const RENAL_DOSE_BANDS: Record<string, RenalDoseBand[]> = {
   amoxicillin: [
     { minCrCl: 30, action: "250–500 mg PO TID or 875 mg PO BID — standard adult dose." },
     { minCrCl: 10, maxCrCl: 29, action: "250–500 mg PO q12h (extend interval)." },
@@ -555,11 +555,12 @@ function bandsForDrug(drug: DrugRecord): RenalDoseBand[] {
 }
 
 function activeBand(bands: RenalDoseBand[], crCl: number): RenalDoseBand | null {
-  for (const band of bands) {
-    const max = band.maxCrCl ?? Number.POSITIVE_INFINITY;
-    if (crCl >= band.minCrCl && crCl <= max) return band;
-  }
-  return bands[0] ?? null;
+  // Highest band whose lower limit is reached. A CrCl of 29.5 belongs to
+  // "0–29", never to a gap between whole-number bands (which used to show the
+  // full standard dose).
+  let hit: RenalDoseBand | null = null;
+  for (const b of bands) if (crCl >= b.minCrCl && (!hit || b.minCrCl > hit.minCrCl)) hit = b;
+  return hit ?? bands.reduce<RenalDoseBand | null>((a, b) => (!a || b.minCrCl < a.minCrCl ? b : a), null);
 }
 
 export function searchRenalDrugs(query: string): DrugRecord[] {

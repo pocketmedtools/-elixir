@@ -3,11 +3,11 @@
 Pocket-Med is a free, offline clinical calculator app for doctors (paediatrics, OBG,
 medicine) built by a non-coder clinician. Health app: **accuracy first** — every
 calculation change needs tests in `web/scripts/verifyDatabases.ts` and
-`web/scripts/crosscheck.ts` (228,947 cases, must stay at 0 failures).
+`web/scripts/crosscheck.ts` (about 290,000 cases, must stay at 0 failures).
 
 - Website: https://pocketmedtools.github.io/-elixir/ (GitHub Pages, branch `gh-pages`)
 - APK: https://pocketmedtools.github.io/-elixir/Pocket-Med.apk (appId `com.pocketmed.app`)
-- Repo: github.com/pocketmedtools/-elixir (old name indrakumarh0012-bit/-elixir redirects)
+- Repo: github.com/pocketmedtools/-elixir
 - The active app is `web/` only. Root Python files (`app.py`, `elixir_ai.py`…) and
   `NEW_SMART_ELIXIR/` are an old Streamlit project — not shipped.
 
@@ -39,6 +39,14 @@ LMP+280+(cycle−28), Naegele also shown), ANC Scan (INTERGROWTH-21st biometry, 
 UA/MCA/UtA/DV Dopplers, Delphi FGR, scan schedule), Modified Bishop (NICE ≤6/>6),
 Timer/Stopwatch with sub-timers, Calculator (iPhone style), Calendar, Notes (text/photo/
 video/voice, IndexedDB), Saved calculations, Report an issue.
+
+## Dose-safety rules (learned from an independent review — keep them)
+- ml is shown only for a liquid of one certain strength (`volumeMode`); powder vials and
+  brand-dependent syrups ask for the strength on the pack. Never assume a strength.
+- Dose bands (kidney function) are picked by lower limit only: values have decimals, so
+  whole-number ranges must never leave a gap that falls back to the full dose.
+- Impossible, missing or wrong-unit input gives an error, never a clamped or guessed result.
+- An abnormal finding must lead the advice; never print "normal" beside it.
 
 ## Release loop (what "ship it" means)
 1. Work on the session branch from `origin/main`.

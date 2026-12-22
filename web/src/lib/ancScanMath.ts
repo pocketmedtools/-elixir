@@ -108,7 +108,6 @@ export interface EfwResult {
   formula: string;
 }
 
-/** Hadlock EFW from biometry in mm (uses the 4-parameter formula when possible). */
 /**
  * Physically possible fetal measurements (mm) — far wider than any centile
  * chart, only to catch typing errors (e.g. cm typed as mm ×10, extra zeros).
@@ -131,6 +130,19 @@ export function plausibleEfw(g: number | undefined): boolean {
   return g == null || (Number.isFinite(g) && g >= EFW_LIMITS_G[0] && g <= EFW_LIMITS_G[1]);
 }
 
+/**
+ * Wrong-unit check: a value typed in cm while "mm" is selected is a tenth of
+ * the expected size (33 for an AC of 330 mm) yet still looks possible for an
+ * early fetus. Even severe FGR or a skeletal dysplasia stays far above a
+ * quarter of the median for the gestation.
+ */
+export function plausibleForGa(param: BiometryParam, ga: number, mm: number | undefined): boolean {
+  if (mm == null || ga < BIOMETRY_RANGE.min || ga > BIOMETRY_RANGE.max + 6 / 7) return true;
+  const ratio = mm / igBiometryMuSigma(param, Math.min(ga, BIOMETRY_RANGE.max)).mu;
+  return ratio >= 0.25 && ratio <= 2.5;
+}
+
+/** Hadlock EFW from biometry in mm (uses the 4-parameter formula when possible). */
 export function hadlockEfw(mm: { bpd?: number; hc?: number; ac?: number; fl?: number }): EfwResult | null {
   // Never estimate from an impossible measurement.
   for (const k of ["bpd", "hc", "ac", "fl"] as const) if (!plausibleMm(k, mm[k])) return null;
@@ -231,10 +243,13 @@ export interface LiquorResult {
   label: string;
 }
 
+/** Largest believable pocket / index in cm; anything above was typed in mm. */
+export const LIQUOR_MAX_CM = { sdp: 25, afi: 70 };
+
 /** SDP (deepest vertical pocket) and/or AFI in cm. SDP is preferred when both given. */
 export function assessLiquor(sdp?: number, afi?: number): LiquorResult | null {
-  const has = (v?: number) => v != null && Number.isFinite(v) && v >= 0;
-  if (has(sdp)) {
+  const has = (v: number | undefined, max: number) => v != null && Number.isFinite(v) && v >= 0 && v <= max;
+  if (has(sdp, LIQUOR_MAX_CM.sdp)) {
     const v = sdp!;
     if (v < 2) return { kind: "oligo", label: `Oligohydramnios (SDP ${v} cm < 2 cm)` };
     if (v >= 16) return { kind: "polySevere", label: `Severe polyhydramnios (SDP ${v} cm ≥ 16)` };
@@ -242,7 +257,7 @@ export function assessLiquor(sdp?: number, afi?: number): LiquorResult | null {
     if (v >= 8) return { kind: "polyMild", label: `Mild polyhydramnios (SDP ${v} cm, 8–11.9)` };
     return { kind: "normal", label: `Normal liquor (SDP ${v} cm)` };
   }
-  if (has(afi)) {
+  if (has(afi, LIQUOR_MAX_CM.afi)) {
     const v = afi!;
     if (v <= 5) return { kind: "oligo", label: `Oligohydramnios (AFI ${v} cm ≤ 5 cm)` };
     if (v >= 35) return { kind: "polySevere", label: `Severe polyhydramnios (AFI ${v} cm ≥ 35)` };
@@ -275,6 +290,8 @@ export interface ScanInput {
   liquor: LiquorResult | null;
   mcaMoM: number | null;
   diabetes: boolean;
+  hcCentile?: number | null;
+  flCentile?: number | null;
 }
 
 export type Growth = "fgrEarly" | "fgrLate" | "sga" | "aga" | "lga" | "unknown";
@@ -332,8 +349,22 @@ export function classifyGrowth(i: ScanInput): { growth: Growth; label: string; r
   return { growth: "aga", label: "Appropriate for gestational age (10th–90th)", reasons: ["AC and EFW 10th–90th centile"] };
 }
 
-const STEROIDS = "Antenatal corticosteroids if delivery is likely before 34+6 wk (WHO 2022).";
+const STEROIDS = "Antenatal corticosteroids if birth is likely within 7 days: 24+0–33+6 wk (WHO 2022, NICE); consider 34+0–35+6 wk (NICE).";
 const MGSO4 = "Magnesium sulphate for fetal neuroprotection if delivering before 32 wk (WHO; NICE: offer 24+0–29+6, consider to 33+6).";
+
+/** Preterm-birth cover that still applies at this gestation. */
+const pretermCover = (ga: number) => [...(ga < 36 ? [STEROIDS] : []), ...(ga < 34 ? [MGSO4] : [])];
+
+/**
+ * Delivery advice for a gestation window. Once its end is reached the advice
+ * is to deliver, never a date that is already behind the patient
+ * (ACOG CO 831: "or at time of diagnosis if later").
+ */
+function deliverBy(ga: number, end: number, windowText: string): string {
+  return ga >= end - 1e-6
+    ? `Deliver now — the recommended time has been reached or passed (${windowText}). Senior review today.`
+    : `Deliver at ${windowText}`;
+}
 
 export function scanPlan(i: ScanInput): ScanPlan {
   const g = classifyGrowth(i);
@@ -341,35 +372,42 @@ export function scanPlan(i: ScanInput): ScanPlan {
   let tone: Tone = "ok";
   let title = "Growth and Doppler within normal limits";
   let surveillance = "Routine antenatal care; repeat scan only as per schedule or clinical indication.";
-  let delivery = "Await spontaneous labour; routine care.";
+  let delivery = i.ga >= 41 - 1e-6
+    ? "41+0 wk or more: offer induction of labour now (WHO, NICE); CTG and liquor twice weekly if she declines."
+    : "Await spontaneous labour; routine care. Offer induction at 41+0 wk.";
   const low = smallest(i.acCentile, i.efwCentile);
   const uaHigh = i.uaPiCentile != null && i.uaPiCentile > 95;
+  const cprLow = i.cprLow5 || (i.cpr != null && i.cpr < 1);
 
   // Doppler / fetal compromise first — they drive urgency regardless of size.
   if (i.dv === "absentA") {
     tone = "emergency";
     title = "Ductus venosus a-wave absent/reversed — imminent fetal compromise";
     surveillance = "Admit to a unit with NICU; continuous senior review.";
-    delivery = "Deliver once viable (from ~26 wk) after corticosteroids — usually by caesarean (ISUOG 2020).";
-    actions.push(STEROIDS, MGSO4, "Senior obstetrician and neonatology team now.");
+    delivery = i.ga >= 32
+      ? "Deliver now — usually by caesarean (ISUOG 2020)."
+      : "Deliver once viable (from ~26 wk) after corticosteroids — usually by caesarean (ISUOG 2020).";
+    actions.push(...pretermCover(i.ga), "Senior obstetrician and neonatology team now.");
   } else if (i.uaFlow === "redf") {
     tone = "urgent";
     title = "UA reversed end-diastolic flow";
     surveillance = "Admit; daily CTG (computerised if available) and Doppler incl. ductus venosus.";
-    delivery = "Deliver at 30+0–32+0 wk, earlier if DV or CTG abnormal (ACOG/SMFM; ISUOG ≥ 30 wk). Caesarean usually.";
-    actions.push(STEROIDS, MGSO4);
+    delivery = deliverBy(i.ga, 32, "30+0–32+0 wk, earlier if DV or CTG abnormal (ACOG/SMFM; ISUOG ≥ 30 wk); caesarean usually");
+    actions.push(...pretermCover(i.ga));
   } else if (i.uaFlow === "aedf") {
     tone = "urgent";
     title = "UA absent end-diastolic flow";
     surveillance = "Admit or 2–3×/week (daily if < 32 wk) CTG and Doppler incl. ductus venosus.";
-    delivery = "Deliver at 32+0–34+0 wk (ISUOG ≥ 32; ACOG/SMFM 33+0–34+0), earlier if DV or CTG abnormal. Caesarean usually.";
-    actions.push(STEROIDS, MGSO4);
+    delivery = deliverBy(i.ga, 34, "32+0–34+0 wk (ISUOG ≥ 32; ACOG/SMFM 33+0–34+0), earlier if DV or CTG abnormal; caesarean usually");
+    actions.push(...pretermCover(i.ga));
   } else if (i.dv === "highPi") {
     tone = "urgent";
     title = "Ductus venosus PI > 95th — fetal compromise developing";
     surveillance = "Admit; daily computerised CTG and Doppler.";
-    delivery = "Plan delivery after corticosteroids; deliver if a-wave lost or CTG abnormal (ISUOG 2020).";
-    actions.push(STEROIDS, MGSO4);
+    delivery = i.ga >= 34
+      ? "Deliver now — no benefit in waiting at this gestation; senior review today."
+      : "Plan delivery after corticosteroids; deliver if a-wave lost or CTG abnormal (ISUOG 2020).";
+    actions.push(...pretermCover(i.ga));
   }
 
   if (tone === "ok") {
@@ -378,59 +416,120 @@ export function scanPlan(i: ScanInput): ScanPlan {
       if (uaHigh) {
         title = "FGR with UA PI > 95th (end-diastolic flow present)";
         surveillance = "UA Doppler + CTG weekly (twice weekly if worsening); growth every 2 weeks.";
-        delivery = "Deliver at 37+0 wk (ACOG/SMFM; ISUOG), earlier if Doppler deteriorates.";
-      } else if (i.cprLow5 || (i.cpr != null && i.cpr < 1)) {
+        delivery = deliverBy(i.ga, 37, "37+0 wk (ACOG/SMFM; ISUOG 36+0–37+6), earlier if Doppler deteriorates");
+      } else if (low != null && low < 3) {
+        title = cprLow ? "FGR — AC/EFW below the 3rd centile with cerebral redistribution" : "FGR — AC/EFW below the 3rd centile";
+        surveillance = cprLow
+          ? "UA/MCA Doppler and CTG at least weekly; growth every 2 weeks."
+          : "UA Doppler weekly; growth every 2 weeks (not sooner).";
+        delivery = deliverBy(i.ga, 37, "37+0 wk (ACOG/SMFM; RCOG 2024)");
+      } else if (cprLow) {
         title = "FGR with cerebral redistribution (CPR < 5th centile)";
         surveillance = "UA/MCA Doppler and CTG at least weekly; growth every 2 weeks.";
-        delivery = "Deliver at 37+0–38+0 wk (ISUOG 2020).";
-      } else if (low != null && low < 3) {
-        title = "FGR — AC/EFW below the 3rd centile";
-        surveillance = "UA Doppler weekly; growth every 2 weeks (not sooner).";
-        delivery = "Deliver at 37+0 wk (ACOG/SMFM; RCOG 2024).";
+        delivery = deliverBy(i.ga, 39, "38+0–39+0 wk (ISUOG 2020), earlier if Doppler deteriorates");
       } else {
         title = g.label;
         surveillance = "UA Doppler and CTG weekly; growth every 2 weeks.";
-        delivery = "Deliver at 37+0–38+0 wk, earlier if Doppler deteriorates.";
+        delivery = deliverBy(i.ga, 39, "38+0–39+0 wk (ISUOG 2020), earlier if Doppler deteriorates");
       }
       if (i.ga < 32) actions.push("Early FGR: detailed anomaly review; offer infection screen (CMV, toxoplasma) and genetic testing (microarray) — ISUOG 2020.");
       actions.push("Fetal movement awareness; low-dose aspirin does not treat established FGR.");
     } else if (g.growth === "sga") {
       tone = "watch";
-      title = "SGA with normal Doppler";
-      surveillance = "Growth every 2 weeks (not sooner) and UA Doppler every 2 weeks (ISUOG); weekly if UA PI rises.";
-      delivery = "Deliver at 38+0–39+6 wk (ACOG/SMFM); RCOG 2024: offer delivery at 39+0 wk.";
+      const abnormal = [uaHigh && "UA PI > 95th", cprLow && "low CPR", i.utaHigh && "UtA PI > 95th"].filter(Boolean).join(", ");
+      title = abnormal ? `SGA with abnormal Doppler (${abnormal})` : "SGA with normal Doppler";
+      surveillance = abnormal
+        ? "UA/MCA Doppler and CTG weekly; growth every 2 weeks (not sooner)."
+        : "Growth every 2 weeks (not sooner) and UA Doppler every 2 weeks (ISUOG); weekly if UA PI rises.";
+      delivery = deliverBy(i.ga, 39, "38+0–39+0 wk (ACOG/SMFM, ISUOG)");
+      if (abnormal) tone = "check";
       actions.push("Recheck dating (CRL) and maternal risk factors; review anomaly scan.");
     } else if (g.growth === "lga") {
       tone = "check";
       title = i.efwGrams != null && i.efwGrams >= 4000 ? "LGA — suspected macrosomia" : "LGA";
       surveillance = "Repeat growth scan in 2–3 weeks; check liquor.";
-      delivery = i.diabetes
-        ? "Diabetes: discuss elective caesarean if EFW ≥ 4500 g (ACOG); otherwise plan delivery 38+0–39+6 wk per glycaemic control."
-        : "Discuss induction from 38+0–39+0 wk vs expectant care (NICE NG207); consider caesarean if EFW ≥ 5000 g (ACOG).";
+      delivery = i.ga >= 40
+        ? "Offer delivery now — senior review of mode; consider caesarean if EFW ≥ 5000 g (≥ 4500 g with diabetes) (ACOG)."
+        : i.diabetes
+          ? "Diabetes: discuss elective caesarean if EFW ≥ 4500 g (ACOG); otherwise plan delivery 38+0–39+6 wk per glycaemic control."
+          : "Discuss induction from 38+0–39+0 wk vs expectant care (NICE NG207); consider caesarean if EFW ≥ 5000 g (ACOG).";
       actions.push(i.diabetes ? "Review glycaemic control (SMBG, HbA1c)." : "Screen for gestational diabetes (75 g OGTT) if not done after 24 wk.");
       actions.push("Counsel about shoulder dystocia risk; senior presence at delivery.");
-    } else if (g.growth === "aga" && uaHigh) {
+    } else if (uaHigh) {
       tone = "watch";
-      title = "Normal size but UA PI > 95th";
+      title = g.growth === "aga" ? "Normal size but UA PI > 95th" : "UA PI > 95th — growth not assessed";
       surveillance = "Repeat UA Doppler in 1 week with growth in 2 weeks.";
-      delivery = "Deliver at 37+0 wk if UA PI stays > 95th (ACOG/SMFM).";
+      delivery = deliverBy(i.ga, 37, "37+0 wk if UA PI stays > 95th (ACOG/SMFM)");
+    } else if (cprLow) {
+      tone = "watch";
+      title = g.growth === "aga" ? "Normal size but low CPR (possible redistribution)" : "Low CPR — growth not assessed";
+      surveillance = "Repeat UA/MCA Doppler within 1 week; growth in 2 weeks.";
+      delivery = i.ga >= 39 ? "Offer delivery now — senior review today." : "Senior review: individualise; do not go beyond 39+0–40+0 wk if it persists.";
+    } else if (g.growth === "aga" && i.prevCentile != null && low != null && i.prevCentile - low > 50) {
+      tone = "watch";
+      title = `Growth slowing — down from the ${Math.round(i.prevCentile)}th to the ${Math.round(low)}th centile`;
+      surveillance = "UA/MCA Doppler now; repeat growth in 2 weeks (not sooner).";
+      delivery = "Depends on Doppler and the next growth scan; senior review.";
+    } else if (g.growth === "unknown") {
+      tone = "check";
+      title = "Growth not assessed — enter AC and/or EFW";
+      surveillance = "No growth conclusion can be drawn from the values entered.";
+      delivery = "No delivery advice without a growth assessment.";
     }
   } else if (g.growth === "fgrEarly" && i.ga < 32) {
     actions.push("Early FGR: detailed anomaly review; infection screen and genetic testing — ISUOG 2020.");
   }
 
+  // Head and femur are not part of the FGR definition but matter on their own.
+  if (i.hcCentile != null && i.hcCentile < 3) {
+    actions.push("HC below the 3rd centile: recheck the measurement and dating; if more than 3 SD below the mean suspect microcephaly — neurosonography, infection screen (CMV, toxoplasma, Zika if exposed), fetal medicine referral.");
+  }
+  if (i.flCentile != null && i.flCentile < 3) {
+    actions.push("FL below the 3rd centile: recheck; look for early FGR, skeletal dysplasia (other long bones, chest, FL/AC ratio) and aneuploidy markers.");
+  }
+  const smallPart = (i.hcCentile != null && i.hcCentile < 3) || (i.flCentile != null && i.flCentile < 3);
+  if (smallPart && tone === "ok") {
+    tone = "check";
+    title = i.hcCentile != null && i.hcCentile < 3 ? "Head circumference below the 3rd centile" : "Femur length below the 3rd centile";
+    surveillance = "Detailed anomaly scan now; repeat biometry in 2 weeks.";
+    delivery = "Depends on the cause; growth and Doppler alone do not call for early delivery.";
+  }
+
   // Liquor
+  const quiet = tone === "ok" || g.growth === "unknown"; // nothing else is driving the plan yet
   if (i.liquor) {
     if (i.liquor.kind === "oligo") {
+      if (quiet) {
+        title = i.liquor.label;
+        surveillance = "Exclude ruptured membranes; UA Doppler and CTG now, then liquor + CTG twice weekly.";
+        delivery = i.ga >= 36
+          ? "Isolated oligohydramnios: deliver at 36+0–37+6 wk, or now if later (ACOG/SMFM)."
+          : "Isolated oligohydramnios: deliver at 36+0–37+6 wk (ACOG/SMFM); earlier if Doppler or CTG abnormal.";
+      }
       if (tone === "ok" || tone === "watch") tone = "check";
       actions.push("Oligohydramnios: exclude ruptured membranes, FGR and renal anomalies; Doppler; if isolated at ≥ 36 wk, deliver at 36+0–37+6 wk (ACOG/SMFM).");
     } else if (i.liquor.kind !== "normal") {
-      if (tone === "ok") tone = "check";
+      if (quiet) {
+        const mild = i.liquor.kind === "polyMild";
+        title = i.liquor.label;
+        surveillance = mild ? "OGTT and anomaly review; recheck liquor in 2 weeks." : "Fetal medicine referral; weekly liquor; watch for preterm labour.";
+        delivery = mild
+          ? "Mild and unexplained: do not deliver before 39+0 wk for this alone (SMFM 2018)."
+          : "Individualise with fetal medicine; severe polyhydramnios — deliver in a tertiary centre (SMFM 2018).";
+      }
+      if (tone === "ok" || (tone === "watch" && i.liquor.kind !== "polyMild")) tone = "check";
       actions.push("Polyhydramnios: 75 g OGTT, detailed anomaly scan (GI atresia, neuromuscular), consider infection screen; severe → watch for preterm labour/cord prolapse (SMFM 2018).");
     }
   }
   // Anaemia
   if (i.mcaMoM != null && i.mcaMoM > 1.5) {
+    if (tone !== "emergency" && tone !== "urgent") {
+      title = `Suspected fetal anaemia — MCA-PSV ${i.mcaMoM} MoM`;
+      surveillance = "Same-day fetal medicine referral; antibody screen, Kleihauer, parvovirus serology; look for hydrops.";
+      delivery = i.ga >= 35
+        ? "Discuss delivery with fetal medicine today (transfusion is rarely done after 35 wk)."
+        : "Decided by the fetal medicine unit after cordocentesis / transfusion.";
+    }
     tone = tone === "emergency" ? tone : "urgent";
     actions.unshift(`MCA-PSV ${i.mcaMoM} MoM (> 1.5): suspected moderate–severe fetal anaemia — refer the same day to fetal medicine for cordocentesis / intrauterine transfusion (less reliable after 35 wk).`);
   }

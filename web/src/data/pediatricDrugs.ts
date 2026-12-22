@@ -32,6 +32,11 @@ export interface DrugFormulation {
   dropperCapacityMl?: number;
   /** Usual calibration: many pediatric droppers ≈ 20 drops/ml — confirm on bottle */
   dropsPerMl?: number;
+  /**
+   * The strength differs between brands, or a powder has to be made up first:
+   * no ml is calculated until the strength on the pack is typed in.
+   */
+  askStrength?: boolean;
 }
 
 export interface IvAdminNote {
@@ -65,6 +70,27 @@ export interface PediatricDrug {
    */
   weightBands?: { maxKg: number; perDoseMg: number }[];
   infantMgPerKgDose?: number;
+  /** Fixed per-dose amounts by age (label doses by age, not weight). null = not used at that age. */
+  ageBands?: { maxMonths: number; perDoseMg: number | null; label: string }[];
+  /** Largest single dose, whatever the frequency. */
+  maxPerDoseMg?: number;
+  /** Contraindicated below this age (days). */
+  minAgeDays?: number;
+  minAgeReason?: string;
+  /** Children up to maxKg need a lower mg/kg/day than the default. */
+  lowWeight?: { maxKg: number; mgPerKgDay: number; note: string };
+}
+
+const LIQUID_FORMS: DosageForm[] = ["Syrup", "Suspension", "Suspension (dry powder)", "Suspension (dry powder) / sachets", "Suspension / drops", "Drops"];
+
+/** Powder vials have no ml until they are made up; ready solutions state mg per ml. */
+const isPowderVial = (f: DrugFormulation) => f.form === "Injection (IV/IM)" && !/\d\s*mg\s*\/\s*(\d+\s*)?ml/i.test(f.strengthLabel);
+
+/** "ml": strength certain · "ask": type the pack strength · "none": tablet, suppository, inhaler… */
+export function volumeMode(f: DrugFormulation): "ml" | "ask" | "none" {
+  if (!f.strengthMg) return "none";
+  if (f.askStrength || isPowderVial(f)) return "ask";
+  return LIQUID_FORMS.includes(f.form) || f.form === "Injection (IV/IM)" ? "ml" : "none";
 }
 
 export function dosesPerDayFromFrequency(freq: string): number {
@@ -86,9 +112,9 @@ export function dosesPerDayFromFrequency(freq: string): number {
   return map[key] ?? map[key.toUpperCase()] ?? 1;
 }
 
-/** mg → ml using labeled strength */
+/** mg → ml, only for a liquid whose strength is certain. */
 export function mgToMl(doseMg: number, f: DrugFormulation): number | null {
-  if (!f.strengthVolumeMl || !f.strengthMg) return null;
+  if (volumeMode(f) !== "ml" || !f.strengthVolumeMl) return null;
   const mgPerMl = f.strengthMg / f.strengthVolumeMl;
   if (mgPerMl <= 0) return null;
   return doseMg / mgPerMl;
@@ -184,11 +210,9 @@ export const pediatricDrugsDB: PediatricDrug[] = [
       f("Suspension (dry powder)", "642.9 mg/5 ml (600/42.9) ES", 600, 5, ["Augmentin ES", "Clavam Forte"], {
         packSizes: ["30 ml", "50 ml", "100 ml"],
       }),
-      f("Drops", "56.25 mg/ml approx (product-specific)", 56.25, 1, ["Clavam drops", "Moxclav drops"], {
-        dropperCapacityMl: 1,
+      f("Drops", "56.25 mg/ml approx (product-specific)", 56.25, 1, ["Clavam drops", "Moxclav drops"], { askStrength: true, dropperCapacityMl: 1,
         dropsPerMl: 20,
-        packSizes: ["10 ml"],
-      }),
+        packSizes: ["10 ml"] }),
     ],
   },
   {
@@ -337,7 +361,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
   },
   {
     id: "paracetamol_po",
-    name: "Paracetamol (Acetaminophen)",
+    name: "Paracetamol (Acetaminophen) — oral / rectal",
     category: "Analgesic / Antipyretic",
     recommendedDose: "10–15 mg/kg/dose q4–6h. Max ~60–90 mg/kg/day or 4 g/day.",
     defaultDoseMgPerKg: 60,
@@ -345,16 +369,13 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     frequencyOptions: ["q4h", "q6h", "QID"],
     defaultFrequency: "q6h",
     defaultDosesPerDay: 4,
-    route: ["PO", "PR", "IV"],
+    route: ["PO", "PR"],
     cautionsAndContraindications: ["Severe liver disease", "Check total acetaminophen from combinations"],
     instructions: "Measure syrup carefully. Drops for infants — use marked dropper only.",
     referenceSource: "Harriet Lane / Cloherty (neonates)",
+    maxPerDoseMg: 1000,
     renalAdjustment: true,
     neonatalNote: "Neonatal intervals may be q6–8h — confirm Cloherty / NICU protocol.",
-    ivAdministration: {
-      giveSlowly: true,
-      note: "IV paracetamol (Ofirmev/generic): infuse over 15 minutes. Do not IV push undiluted outside protocol.",
-    },
     formulations: [
       f("Syrup", "120 mg/5 ml", 120, 5, ["Crocin", "Calpol", "Dolo", "Pyrigesic", "Fepanil", "P-250", "T-Minic PCM"], { packSizes: ["60 ml", "100 ml"] }),
       f("Syrup", "250 mg/5 ml", 250, 5, ["Dolo 250", "Calpol 250", "Crocin 250", "P-250"], { packSizes: ["60 ml"] }),
@@ -364,9 +385,29 @@ export const pediatricDrugsDB: PediatricDrug[] = [
         packSizes: ["15 ml"],
       }),
       f("Tablet / DT", "500 mg / 650 mg", 500, 1, ["Dolo 650", "Crocin", "Dolo"], {}),
-      f("Injection (IV/IM)", "10 mg/ml (100 ml bottle = 1 g)", 10, 1, ["Perfalgan", "Febrinil IV"], {}),
       f("Other", "Suppository 80 / 170 / 250 mg", 170, 1, ["Crocin supp", "Calpol supp"], {}),
     ],
+  },
+  {
+    id: "paracetamol_iv",
+    name: "Paracetamol (Acetaminophen) — IV",
+    category: "Analgesic / Antipyretic",
+    recommendedDose: "≤ 10 kg: 7.5 mg/kg/dose (max 30 mg/kg/day). > 10–50 kg: 15 mg/kg/dose (max 60 mg/kg/day, 3 g/day). > 50 kg: 1 g/dose (max 4 g/day). At least 4–6 hours between doses.",
+    defaultDoseMgPerKg: 60,
+    maxDosePerDayMg: 4000,
+    maxPerDoseMg: 1000,
+    lowWeight: { maxKg: 10, mgPerKgDay: 30, note: "10 kg or less: IV dose is 7.5 mg/kg (max 30 mg/kg/day)." },
+    frequencyOptions: ["q6h"],
+    defaultFrequency: "q6h",
+    defaultDosesPerDay: 4,
+    route: ["IV"],
+    cautionsAndContraindications: ["10-fold errors (mg ordered, ml given) have been fatal — 10 mg = 1 ml", "Severe liver disease", "Count paracetamol from all other medicines"],
+    instructions: "Infuse over 15 minutes. Draw small doses into a syringe; never hang the full 100 ml bottle for a small child.",
+    referenceSource: "BNFc / UK SmPC (IV paracetamol)",
+    neonatalNote: "Term neonate: 7.5 mg/kg/dose IV, max 30 mg/kg/day; preterm per NICU protocol.",
+    renalAdjustment: true,
+    ivAdministration: { giveSlowly: true, note: "Infuse over 15 minutes." },
+    formulations: [f("Injection (IV/IM)", "10 mg/ml (100 ml bottle = 1 g)", 10, 1, ["Perfalgan", "Febrinil IV"], {})],
   },
   {
     id: "ibuprofen_po",
@@ -386,9 +427,12 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     ],
     instructions: "Give after food. Not if child is poorly drinking.",
     referenceSource: "Harriet Lane / Nelson",
+    maxPerDoseMg: 400,
+    minAgeDays: 90,
+    minAgeReason: "Not under 3 months (kidney, bleeding and duct risk).",
     renalAdjustment: true,
     formulations: [
-      f("Syrup", "100 mg/5 ml", 100, 5, ["Ibugesic", "Brufen", "Combiflam suspension"], { packSizes: ["60 ml", "100 ml"] }),
+      f("Syrup", "100 mg/5 ml", 100, 5, ["Ibugesic", "Brufen"], { packSizes: ["60 ml", "100 ml"] }),
       f("Tablet / DT", "200 mg / 400 mg", 200, 1, ["Brufen", "Ibugesic"], {}),
     ],
   },
@@ -412,9 +456,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     referenceSource: "Brand label / caution — not Harriet Lane first-line",
     renalAdjustment: true,
     formulations: [
-      f("Syrup", "Mefenamic 50 mg + PCM 125 mg / 5 ml (brand-specific)", 125, 5, ["Meftal-P", "Hilin-P", "Pacimol MF"], {
-        packSizes: ["60 ml"],
-      }),
+      f("Syrup", "Mefenamic 50 mg + PCM 125 mg / 5 ml (brand-specific)", 125, 5, ["Hilin-P", "Pacimol MF"], { askStrength: true, packSizes: ["60 ml"] }),
       f("Tablet / DT", "Mefenamic 500 + PCM 325/500 (adult)", 500, 1, ["Meftal Forte"], {}),
     ],
   },
@@ -462,12 +504,8 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     referenceSource: "IAP caution on irrational combinations / brand label",
     renalAdjustment: false,
     formulations: [
-      f("Syrup", "Levocet 2.5 mg + Ambroxol 30 mg / 5 ml (varies)", 2.5, 5, ["Xyzal A", "1-AL AX", "Lazine Plus", "Levocet A"], {
-        packSizes: ["60 ml", "100 ml"],
-      }),
-      f("Syrup", "Montelukast 4 mg + Levocet 2.5 mg / 5 ml (varies)", 4, 5, ["Montair LC Kid", "Telekast L Kid", "Montair-LC"], {
-        packSizes: ["60 ml"],
-      }),
+      f("Syrup", "Levocet 2.5 mg + Ambroxol 30 mg / 5 ml (varies)", 2.5, 5, ["Xyzal A", "1-AL AX", "Lazine Plus", "Levocet A"], { askStrength: true, packSizes: ["60 ml", "100 ml"] }),
+      f("Syrup", "Montelukast 4 mg + Levocet 2.5 mg / 5 ml (varies)", 4, 5, ["Montair LC Kid", "Telekast L Kid", "Montair-LC"], { askStrength: true, packSizes: ["60 ml"] }),
     ],
   },
   {
@@ -529,16 +567,14 @@ export const pediatricDrugsDB: PediatricDrug[] = [
       f("Syrup", "Cetirizine 5 mg + Ambroxol 30 mg / 5 ml", 5, 5, ["Relent", "Relent Syrup"], {
         packSizes: ["60 ml", "100 ml"],
       }),
-      f("Syrup", "Relent Plus / variant (check label — may add phenylephrine)", 5, 5, ["Relent Plus"], {
-        packSizes: ["60 ml"],
-      }),
+      f("Syrup", "Relent Plus / variant (check label — may add phenylephrine)", 5, 5, ["Relent Plus"], { askStrength: true, packSizes: ["60 ml"] }),
     ],
   },
   {
     id: "levocetirizine_po",
     name: "Levocetirizine",
     category: "Antihistamine",
-    recommendedDose: "6 mo–5 y: 1.25 mg OD; 6–11 y: 2.5 mg OD; ≥12 y: 5 mg OD (or ≈0.125 mg/kg).",
+    recommendedDose: "6 mo–5 y: 1.25 mg OD; 6–11 y: 2.5 mg OD; ≥12 y: 5 mg OD.",
     defaultDoseMgPerKg: 0.125,
     maxDosePerDayMg: 5,
     frequencyOptions: ["OD", "HS", "q24h"],
@@ -548,6 +584,12 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Renal impairment — adjust", "Mild sedation", "Not preferred <6 months"],
     instructions: "Once daily, often at night. Common: Levocet, Teczine, 1-AL, Xyzal.",
     referenceSource: "Harriet Lane / brand label",
+    ageBands: [
+      { maxMonths: 6, perDoseMg: null, label: "under 6 months" },
+      { maxMonths: 72, perDoseMg: 1.25, label: "6 months–5 years" },
+      { maxMonths: 144, perDoseMg: 2.5, label: "6–11 years" },
+      { maxMonths: Infinity, perDoseMg: 5, label: "12 years and over" },
+    ],
     renalAdjustment: true,
     formulations: [
       f("Syrup", "2.5 mg/5 ml", 2.5, 5, ["Levocet", "Teczine", "1-AL", "Xyzal", "Lazine", "Okacet-L"], {
@@ -575,6 +617,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     ],
     instructions: "Meftal-P suspension is very common in Indian OPD. Take with food.",
     referenceSource: "Brand label / Nelson symptomatic",
+    maxPerDoseMg: 500,
     renalAdjustment: true,
     formulations: [
       f("Suspension", "100 mg/5 ml", 100, 5, ["Meftal-P", "Ponstan", "Mefast"], { packSizes: ["60 ml"] }),
@@ -596,6 +639,10 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Metallic taste", "Vomiting if given on empty stomach in some kids"],
     instructions: "Fixed age-based dose for acute diarrhea — set mg/kg to 0 and use label ml for elemental Zn.",
     referenceSource: "WHO / IAP diarrhea guidelines",
+    ageBands: [
+      { maxMonths: 6, perDoseMg: 10, label: "under 6 months" },
+      { maxMonths: Infinity, perDoseMg: 20, label: "6 months and over" },
+    ],
     renalAdjustment: false,
     formulations: [
       f("Syrup", "20 mg/5 ml (elemental Zn)", 20, 5, ["Zinconia", "Ascazin", "Zincovit (check Zn)", "Z&D"], {
@@ -637,49 +684,37 @@ export const pediatricDrugsDB: PediatricDrug[] = [
         "Tonoferon — check label elemental Fe (commonly FAC / colloidal iron syrup)",
         50,
         5,
-        ["Tonoferon", "Tonoferon Paediatric", "Tonoferon Syrup"],
-        { packSizes: ["100 ml", "200 ml"] },
-      ),
+        ["Tonoferon", "Tonoferon Paediatric", "Tonoferon Syrup"], { askStrength: true, packSizes: ["100 ml", "200 ml"] }),
       f(
         "Drops",
         "Tonoferon drops — elemental Fe per ml on label",
         25,
         1,
-        ["Tonoferon Drops", "Tonoferon Paediatric Drops"],
-        { dropperCapacityMl: 1, dropsPerMl: 20, packSizes: ["15 ml", "30 ml"] },
-      ),
+        ["Tonoferon Drops", "Tonoferon Paediatric Drops"], { askStrength: true, dropperCapacityMl: 1, dropsPerMl: 20, packSizes: ["15 ml", "30 ml"] }),
       f(
         "Syrup",
         "Ferrous ascorbate ~30 mg elemental Fe / 5 ml (+ folate often)",
         30,
         5,
-        ["Orofer XT Syrup", "Feronia XT Syrup", "Hbset XT Syrup", "Richar XT Syrup"],
-        { packSizes: ["150 ml"] },
-      ),
+        ["Orofer XT Syrup", "Feronia XT Syrup", "Hbset XT Syrup", "Richar XT Syrup"], { askStrength: true, packSizes: ["150 ml"] }),
       f(
         "Syrup",
         "Ferric ammonium citrate syrup (Dexorange-type) — elemental Fe on label",
         32,
         5,
-        ["Dexorange Syrup", "Dexorange Paediatric", "Haemup Syrup"],
-        { packSizes: ["100 ml", "200 ml"] },
-      ),
+        ["Dexorange Syrup", "Dexorange Paediatric", "Haemup Syrup"], { askStrength: true, packSizes: ["100 ml", "200 ml"] }),
       f(
         "Syrup",
         "Iron polymaltose ~50 mg elemental Fe / 5 ml",
         50,
         5,
-        ["Iberol", "Ferrium XT", "Anofer-S"],
-        { packSizes: ["100 ml", "150 ml"] },
-      ),
+        ["Iberol", "Ferrium XT", "Anofer-S"], { askStrength: true, packSizes: ["100 ml", "150 ml"] }),
       f(
         "Drops",
         "Iron drops ~10–25 mg elemental Fe / ml (brand-specific)",
         10,
         1,
-        ["Orofer Drops", "Feronia Drops", "Tonoferon Drops", "Chericof-Iron"],
-        { dropperCapacityMl: 1, dropsPerMl: 20, packSizes: ["15 ml", "30 ml"] },
-      ),
+        ["Orofer Drops", "Feronia Drops", "Tonoferon Drops", "Chericof-Iron"], { askStrength: true, dropperCapacityMl: 1, dropsPerMl: 20, packSizes: ["15 ml", "30 ml"] }),
       f(
         "Tablet / DT",
         "Ferrous ascorbate 100 mg elemental Fe + folic acid",
@@ -693,9 +728,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
         "Iron + folic acid + B12 haematinic syrup (combo)",
         30,
         5,
-        ["Autrin Syrup", "Fefol Syrup", "Raricap Syrup", "Tonoferon (combo variants)"],
-        { packSizes: ["100 ml", "200 ml"] },
-      ),
+        ["Autrin Syrup", "Fefol Syrup", "Raricap Syrup", "Tonoferon (combo variants)"], { askStrength: true, packSizes: ["100 ml", "200 ml"] }),
     ],
   },
   {
@@ -725,17 +758,13 @@ export const pediatricDrugsDB: PediatricDrug[] = [
         "Tonoferon syrup (elemental Fe — verify bottle)",
         50,
         5,
-        ["Tonoferon", "Tonoferon Paediatric Syrup", "Tonoferon SF"],
-        { packSizes: ["100 ml", "200 ml"] },
-      ),
+        ["Tonoferon", "Tonoferon Paediatric Syrup", "Tonoferon SF"], { askStrength: true, packSizes: ["100 ml", "200 ml"] }),
       f(
         "Drops",
         "Tonoferon paediatric drops (elemental Fe / ml — verify)",
         25,
         1,
-        ["Tonoferon Drops", "Tonoferon Paediatric Drops"],
-        { dropperCapacityMl: 1, dropsPerMl: 20, packSizes: ["15 ml", "30 ml"] },
-      ),
+        ["Tonoferon Drops", "Tonoferon Paediatric Drops"], { askStrength: true, dropperCapacityMl: 1, dropsPerMl: 20, packSizes: ["15 ml", "30 ml"] }),
     ],
   },
   {
@@ -764,17 +793,13 @@ export const pediatricDrugsDB: PediatricDrug[] = [
         "≈30 mg elemental Fe / 5 ml (+ folic acid)",
         30,
         5,
-        ["Orofer XT Syrup", "Orofer XT", "Feronia XT Syrup", "Hbset XT"],
-        { packSizes: ["150 ml"] },
-      ),
+        ["Orofer XT Syrup", "Orofer XT", "Feronia XT Syrup", "Hbset XT"], { askStrength: true, packSizes: ["150 ml"] }),
       f(
         "Drops",
         "Elemental Fe / ml on label",
         10,
         1,
-        ["Orofer Drops", "Feronia Drops"],
-        { dropperCapacityMl: 1, dropsPerMl: 20, packSizes: ["15 ml"] },
-      ),
+        ["Orofer Drops", "Feronia Drops"], { askStrength: true, dropperCapacityMl: 1, dropsPerMl: 20, packSizes: ["15 ml"] }),
     ],
   },
   {
@@ -803,9 +828,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
         "FAC haematinic syrup (elemental Fe on label)",
         32,
         5,
-        ["Dexorange Syrup", "Dexorange Paediatric", "Haemup", "Raricap"],
-        { packSizes: ["100 ml", "200 ml"] },
-      ),
+        ["Dexorange Syrup", "Dexorange Paediatric", "Haemup", "Raricap"], { askStrength: true, packSizes: ["100 ml", "200 ml"] }),
     ],
   },
   {
@@ -822,6 +845,12 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Neuropsychiatric effects (irritability, sleep disturbance) — counsel parents"],
     instructions: "Chewable / granules common. Evening dosing usual.",
     referenceSource: "Harriet Lane / GINA adjunct",
+    ageBands: [
+      { maxMonths: 6, perDoseMg: null, label: "under 6 months" },
+      { maxMonths: 72, perDoseMg: 4, label: "6 months–5 years" },
+      { maxMonths: 180, perDoseMg: 5, label: "6–14 years" },
+      { maxMonths: Infinity, perDoseMg: 10, label: "15 years and over" },
+    ],
     renalAdjustment: false,
     formulations: [
       f("Tablet / DT", "4 mg chewable / granules", 4, 1, ["Montair", "Singulair", "Telekast", "Montek"], {}),
@@ -864,7 +893,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     name: "Dextromethorphan",
     category: "Antitussive",
     recommendedDose: "≈0.5 mg/kg/dose q6–8h (max often 10–20 mg/dose by age). Avoid <2–4 y unless advised.",
-    defaultDoseMgPerKg: 0.5,
+    defaultDoseMgPerKg: 1.5,
     maxDosePerDayMg: 60,
     frequencyOptions: ["q6h", "q8h", "TDS"],
     defaultFrequency: "q8h",
@@ -873,11 +902,12 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Serotonin syndrome risk with MAOIs/SSRIs", "Sedation", "Avoid in young infants"],
     instructions: "Often in Alex / Corex DX type brands — confirm DXM content vs codeine products.",
     referenceSource: "Harriet Lane / brand label",
+    maxPerDoseMg: 20,
+    minAgeDays: 730,
+    minAgeReason: "Not under 2 years (respiratory depression); avoid under 4 years.",
     renalAdjustment: false,
     formulations: [
-      f("Syrup", "15 mg/5 ml (varies by brand)", 15, 5, ["Alex", "Corex DX", "Respicure D", "Benadryl DR"], {
-        packSizes: ["50 ml", "100 ml"],
-      }),
+      f("Syrup", "15 mg/5 ml (varies by brand)", 15, 5, ["Alex", "Corex DX", "Respicure D", "Benadryl DR"], { askStrength: true, packSizes: ["50 ml", "100 ml"] }),
     ],
   },
   {
@@ -894,6 +924,11 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Avoid fruit juice with dose (↓ absorption)", "Renal adjustment"],
     instructions: "Allegra / Fexy common. Prefer for school-age kids needing less sedation.",
     referenceSource: "Harriet Lane / brand label",
+    ageBands: [
+      { maxMonths: 24, perDoseMg: null, label: "under 2 years" },
+      { maxMonths: 144, perDoseMg: 30, label: "2–11 years" },
+      { maxMonths: Infinity, perDoseMg: 60, label: "12 years and over" },
+    ],
     renalAdjustment: true,
     formulations: [
       f("Suspension", "30 mg/5 ml", 30, 5, ["Allegra", "Fexy", "Histafree"], { packSizes: ["60 ml", "100 ml"] }),
@@ -959,6 +994,11 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Avoid in 1st trimester (adolescents)", "Hepatic caution in prolonged courses"],
     instructions: "Chewable. With food improves absorption for tissue parasites.",
     referenceSource: "IAP / WHO deworming",
+    ageBands: [
+      { maxMonths: 12, perDoseMg: null, label: "under 1 year" },
+      { maxMonths: 24, perDoseMg: 200, label: "1–2 years, single dose" },
+      { maxMonths: Infinity, perDoseMg: 400, label: "2 years and over, single dose" },
+    ],
     renalAdjustment: false,
     formulations: [
       f("Tablet / DT", "400 mg chewable", 400, 1, ["Zentel", "Noworm", "Bandy"], {}),
@@ -1027,6 +1067,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Renal adjustment needed", "Confusion rare in high dose / renal failure"],
     instructions: "Famocid / Pepcid generics. Useful when PPI not preferred.",
     referenceSource: "Harriet Lane",
+    maxPerDoseMg: 20,
     renalAdjustment: true,
     formulations: [
       f("Tablet / DT", "20 mg / 40 mg", 20, 1, ["Famocid", "Facid", "Pepcid"], {}),
@@ -1049,9 +1090,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     referenceSource: "Brand label / cardiac caution",
     renalAdjustment: false,
     formulations: [
-      f("Syrup", "Brand-specific combo (check label)", 1, 5, ["Domstal O", "Pantop-D (caps)", "Omez-D"], {
-        packSizes: ["30 ml", "capsules"],
-      }),
+      f("Syrup", "Brand-specific combo (check label)", 1, 5, ["Domstal O", "Pantop-D (caps)", "Omez-D"], { askStrength: true, packSizes: ["30 ml", "capsules"] }),
     ],
   },
   {
@@ -1074,14 +1113,10 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     referenceSource: "IAP / FDA caution on OTC cold meds in young children",
     renalAdjustment: false,
     formulations: [
-      f("Syrup", "CPM + Phenylephrine ± PCM (brand-specific)", 1, 5, ["Sinarest", "Wikoryl", "T-Minic", "Coldact"], {
-        packSizes: ["60 ml"],
-      }),
-      f("Drops", "Infant drops (check strength carefully)", 1, 1, ["T-Minic drops", "Wikoryl drops"], {
-        dropperCapacityMl: 1,
+      f("Syrup", "CPM + Phenylephrine ± PCM (brand-specific)", 1, 5, ["Sinarest", "Wikoryl", "T-Minic", "Coldact"], { askStrength: true, packSizes: ["60 ml"] }),
+      f("Drops", "Infant drops (check strength carefully)", 1, 1, ["T-Minic drops", "Wikoryl drops"], { askStrength: true, dropperCapacityMl: 1,
         dropsPerMl: 20,
-        packSizes: ["15 ml"],
-      }),
+        packSizes: ["15 ml"] }),
     ],
   },
   {
@@ -1091,13 +1126,14 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     recommendedDose: "0.1–0.15 mg/kg/dose (max often 8 mg/dose).",
     defaultDoseMgPerKg: 0.45,
     maxDosePerDayMg: 24,
-    frequencyOptions: ["q8h", "TDS", "OD"],
+    frequencyOptions: ["q8h", "TDS"],
     defaultFrequency: "q8h",
     defaultDosesPerDay: 3,
     route: ["PO", "IV", "IM"],
     cautionsAndContraindications: ["Long QT", "QT-prolonging drugs"],
     instructions: "Oral dissolve / syrup. IV: dilute and give slowly.",
     referenceSource: "Harriet Lane",
+    maxPerDoseMg: 8,
     renalAdjustment: false,
     ivAdministration: {
       giveSlowly: true,
@@ -1123,6 +1159,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["QT / cardiac risk — avoid prolonged use"],
     instructions: "Before meals. Short course only.",
     referenceSource: "Regional practice + cardiac cautions",
+    maxPerDoseMg: 10,
     renalAdjustment: false,
     formulations: [
       f("Syrup", "1 mg/ml (5 mg/5 ml)", 5, 5, ["Domstal", "Domperi", "Motinorm"], { packSizes: ["30 ml", "60 ml"] }),
@@ -1150,25 +1187,53 @@ export const pediatricDrugsDB: PediatricDrug[] = [
       note: "IV omeprazole/pantoprazole: reconstitute and infuse over 15–30 minutes (not rapid bolus unless protocol).",
     },
     formulations: [
-      f("Suspension (dry powder) / sachets", "Product-specific (often 10–20 mg)", 10, 1, ["Omez", "Ociper"], {}),
+      f("Suspension (dry powder) / sachets", "Product-specific (often 10–20 mg)", 10, 1, ["Omez", "Ociper"], { askStrength: true }),
       f("Capsule", "10 mg / 20 mg", 20, 1, ["Omez", "Losec generics"], {}),
       f("Injection (IV/IM)", "40 mg vial", 40, 1, ["Omez IV"], {}),
     ],
   },
   {
     id: "nitrofurantoin",
-    name: "Nitrofurantoin",
-    category: "UTI Prophylaxis / Treatment",
-    recommendedDose: "Treatment 5–7 mg/kg/day ÷ q6h; prophylaxis 1–2 mg/kg OD HS.",
-    defaultDoseMgPerKg: 2,
+    name: "Nitrofurantoin — UTI treatment",
+    category: "UTI Treatment",
+    recommendedDose: "Lower UTI treatment: 5–7 mg/kg/day ÷ q6h (max 100 mg/dose).",
+    defaultDoseMgPerKg: 6,
     maxDosePerDayMg: 400,
-    frequencyOptions: ["OD", "q6h", "q24h"],
-    defaultFrequency: "OD",
-    defaultDosesPerDay: 1,
+    frequencyOptions: ["q6h"],
+    defaultFrequency: "q6h",
+    defaultDosesPerDay: 4,
     route: ["PO"],
-    cautionsAndContraindications: ["<1–2 months contraindicated", "G6PD caution", "Low CrCl"],
+    cautionsAndContraindications: ["Contraindicated under 3 months (haemolysis)", "G6PD caution", "Low CrCl"],
     instructions: "With food. Suspension less common — capsules often opened per advice for older kids.",
     referenceSource: "Nelson / Harriet Lane",
+    maxPerDoseMg: 100,
+    minAgeDays: 90,
+    minAgeReason: "Contraindicated under 3 months (haemolytic anaemia).",
+    renalAdjustment: true,
+    formulations: [
+      f("Capsule", "50 mg / 100 mg", 100, 1, ["Martifur", "Furadantin", "Niftran"], {}),
+      f("Suspension (dry powder)", "25 mg/5 ml (if available)", 25, 5, ["Furadantin suspension (limited)"], {
+        packSizes: ["60 ml"],
+      }),
+    ],
+  },
+  {
+    id: "nitrofurantoin_prophylaxis",
+    name: "Nitrofurantoin — UTI prophylaxis",
+    category: "UTI Prophylaxis",
+    recommendedDose: "Prophylaxis: 1–2 mg/kg once daily at night (max 100 mg).",
+    defaultDoseMgPerKg: 1,
+    maxDosePerDayMg: 100,
+    frequencyOptions: ["HS", "OD"],
+    defaultFrequency: "HS",
+    defaultDosesPerDay: 1,
+    route: ["PO"],
+    cautionsAndContraindications: ["Contraindicated under 3 months (haemolysis)", "G6PD caution", "Low CrCl"],
+    instructions: "With food. Suspension less common — capsules often opened per advice for older kids.",
+    referenceSource: "Nelson / Harriet Lane",
+    maxPerDoseMg: 100,
+    minAgeDays: 90,
+    minAgeReason: "Contraindicated under 3 months (haemolytic anaemia).",
     renalAdjustment: true,
     formulations: [
       f("Capsule", "50 mg / 100 mg", 100, 1, ["Martifur", "Furadantin", "Niftran"], {}),
@@ -1191,6 +1256,9 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["<2 months contraindicated", "Sulfa allergy"],
     instructions: "Hydrate well. Pediatric DS strengths vary — calculate TMP carefully.",
     referenceSource: "Harriet Lane / Nelson",
+    maxPerDoseMg: 160,
+    minAgeDays: 42,
+    minAgeReason: "Contraindicated under 6 weeks (kernicterus).",
     renalAdjustment: true,
     ivAdministration: {
       giveSlowly: true,
@@ -1217,6 +1285,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Avoid alcohol (teens)", "Neurotoxicity prolonged high dose"],
     instructions: "With food if GI upset.",
     referenceSource: "Harriet Lane",
+    maxPerDoseMg: 800,
     renalAdjustment: true,
     ivAdministration: {
       giveSlowly: true,
@@ -1230,9 +1299,9 @@ export const pediatricDrugsDB: PediatricDrug[] = [
   },
   {
     id: "salbutamol_inh",
-    name: "Salbutamol / Levosalbutamol (Albuterol)",
+    name: "Salbutamol (Albuterol)",
     category: "Bronchodilator",
-    recommendedDose: "Prefer MDI+spacer / neb; oral syrup if used ~0.1–0.15 mg/kg/dose (salbutamol) or ~0.05 mg/kg/dose (levosalbutamol).",
+    recommendedDose: "Oral syrup (only if inhaler not possible): 0.1–0.15 mg/kg/dose TDS–QID (max 4 mg/dose). MDI + spacer: 2–4 puffs mild, 4–10 puffs severe (not by weight). Neb: 2.5 mg (< 5 y) or 2.5–5 mg (≥ 5 y) per dose.",
     defaultDoseMgPerKg: 0.4,
     maxDosePerDayMg: 16,
     frequencyOptions: ["q4h", "q6h", "q8h", "TDS"],
@@ -1240,8 +1309,9 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     defaultDosesPerDay: 4,
     route: ["Inhalation", "PO", "IV", "Nebulization"],
     cautionsAndContraindications: ["Tachycardia/tremor with overuse", "Hypokalemia with frequent nebs"],
-    instructions: "Use spacer with MDI. Neb: 2.5 mg/2.5 ml respules common. Levolin = levosalbutamol.",
+    instructions: "The mg/kg dose below is for ORAL SYRUP only. Inhaler and nebuliser doses are fixed — see the guideline dose.",
     referenceSource: "Harriet Lane / IAP STG",
+    maxPerDoseMg: 4,
     renalAdjustment: false,
     ivAdministration: {
       giveSlowly: true,
@@ -1249,10 +1319,30 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     },
     formulations: [
       f("Syrup", "2 mg/5 ml (salbutamol)", 2, 5, ["Asthalin", "Ventorlin"], { packSizes: ["100 ml"] }),
-      f("Syrup", "1 mg/5 ml (levosalbutamol)", 1, 5, ["Levolin", "Levolin Syrup"], { packSizes: ["100 ml"] }),
       f("Inhalation / Neb", "2.5 mg/2.5 ml respule", 2.5, 2.5, ["Asthalin respules"], {}),
-      f("Inhalation / Neb", "Levolin 0.31 / 0.63 / 1.25 mg respule", 0.63, 1, ["Levolin respules"], {}),
-      f("Inhalation / Neb", "MDI 100 mcg/puff", 0.1, 1, ["Asthalin inhaler", "Levolin inhaler"], {}),
+      f("Inhalation / Neb", "MDI 100 mcg/puff", 0.1, 1, ["Asthalin inhaler"], {}),
+    ],
+  },
+  {
+    id: "levosalbutamol",
+    name: "Levosalbutamol (Levalbuterol)",
+    category: "Bronchodilator",
+    recommendedDose: "Oral syrup (only if inhaler not possible): about 0.05 mg/kg/dose TDS–QID — HALF the salbutamol dose (max 2 mg/dose). Neb: 0.31–0.63 mg (< 12 y), 0.63–1.25 mg (≥ 12 y) q6–8h. MDI 50 mcg/puff: 2 puffs.",
+    defaultDoseMgPerKg: 0.2,
+    maxDosePerDayMg: 6,
+    frequencyOptions: ["q4h", "q6h", "q8h", "TDS"],
+    defaultFrequency: "q6h",
+    defaultDosesPerDay: 4,
+    route: ["Inhalation", "PO", "Nebulization"],
+    cautionsAndContraindications: ["Tachycardia/tremor with overuse", "Hypokalemia with frequent nebs"],
+    instructions: "The mg/kg dose below is for ORAL SYRUP only. Inhaler and nebuliser doses are fixed — see the guideline dose.",
+    referenceSource: "Harriet Lane / IAP STG",
+    maxPerDoseMg: 2,
+    renalAdjustment: false,
+    formulations: [
+      f("Syrup", "1 mg/5 ml", 1, 5, ["Levolin Syrup"], { packSizes: ["100 ml"] }),
+      f("Inhalation / Neb", "0.31 / 0.63 / 1.25 mg respule", 0.63, 1, ["Levolin respules"], {}),
+      f("Inhalation / Neb", "MDI 50 mcg/puff", 0.05, 1, ["Levolin inhaler"], {}),
     ],
   },
   {
@@ -1319,7 +1409,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     referenceSource: "WHO Pocket Book 2013 / IMNCI / IAP acute gastroenteritis",
     renalAdjustment: false,
     formulations: [
-      f("Other", "WHO ORS powder sachet → 1 L", 0, 1000, ["Electral", "ORS-L", "Peditral"], {
+      f("Other", "WHO ORS powder sachet → 1 L", 0, 1000, ["Electral", "Peditral"], {
         packSizes: ["21.8 g sachet / 4.2 g for 200 ml packs"],
       }),
     ],
@@ -1397,7 +1487,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
       "IV: cardiac arrhythmia risk if given fast",
       "Interaction-heavy",
     ],
-    instructions: "Consistent timing with/without food as advised. Suspension shake well.",
+    instructions: "Consistent timing with/without food as advised. Shake suspension well. Two strengths exist: 30 mg/5 ml and 125 mg/5 ml — read the bottle before giving ml.",
     referenceSource: "Harriet Lane / Cloherty (neonates)",
     renalAdjustment: false,
     neonatalNote: "Neonatal loading/maintenance per Cloherty — different from older children.",
@@ -1406,7 +1496,8 @@ export const pediatricDrugsDB: PediatricDrug[] = [
       note: "CRITICAL: IV phenytoin max 50 mg/min adults; children typically ≤1–3 mg/kg/min (often ≤25–50 mg/min absolute). Dilute in NS only. Prefer fosphenytoin when available. Cardiac monitoring.",
     },
     formulations: [
-      f("Suspension", "30 mg/5 ml / 125 mg/5 ml (check label)", 125, 5, ["Eptoin suspension"], { packSizes: ["100 ml"] }),
+      f("Suspension", "30 mg/5 ml", 30, 5, ["Eptoin suspension"], { packSizes: ["200 ml"] }),
+      f("Suspension", "125 mg/5 ml (4× stronger — check bottle)", 125, 5, ["Other brands / hospital supply"], {}),
       f("Tablet / DT", "50 / 100 mg", 100, 1, ["Eptoin"], {}),
       f("Injection (IV/IM)", "50 mg/ml", 50, 1, ["Eptoin inj"], {}),
     ],
@@ -1477,9 +1568,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     referenceSource: "Harriet Lane / pediatric neurology practice",
     renalAdjustment: false,
     formulations: [
-      f("Suspension / drops", "Product-specific (often 2.5–5 mg/5 ml or drops)", 2.5, 5, ["Frisium", "Lobazam"], {
-        packSizes: ["variable"],
-      }),
+      f("Suspension / drops", "Product-specific (often 2.5–5 mg/5 ml or drops)", 2.5, 5, ["Frisium", "Lobazam"], { askStrength: true, packSizes: ["variable"] }),
       f("Tablet / DT", "5 / 10 / 20 mg", 10, 1, ["Frisium", "Lobazam"], {}),
     ],
   },
@@ -1497,6 +1586,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Respiratory depression", "Only with rescue plan / oxygen available"],
     instructions: "Emergency antiseizure rescue — train caregivers. Hospital IV for status.",
     referenceSource: "IAP seizure action / Harriet Lane / Cloherty",
+    maxPerDoseMg: 10,
     renalAdjustment: false,
     neonatalNote: "Neonatal sedation/seizure use is NICU specialist only — Cloherty protocols.",
     ivAdministration: {
@@ -1504,8 +1594,9 @@ export const pediatricDrugsDB: PediatricDrug[] = [
       note: "IV midazolam for seizures/sedation: titrate slowly with airway support ready. Continuous infusion in ICU only.",
     },
     formulations: [
-      f("Injection (IV/IM)", "1 mg/ml / 5 mg/ml", 5, 1, ["Mezolam", "Fulsed"], {}),
-      f("Other", "Buccal midazolam 5–10 mg/ml preparations (brand-specific)", 5, 1, ["Buccolam / local buccal prep"], {}),
+      f("Injection (IV/IM)", "1 mg/ml", 1, 1, ["Mezolam", "Fulsed"], {}),
+      f("Injection (IV/IM)", "5 mg/ml (5× stronger — check ampoule)", 5, 1, ["Mezolam", "Fulsed"], {}),
+      f("Other", "Buccal midazolam (5 or 10 mg/ml — check pack)", 5, 1, ["Buccolam / local buccal prep"], { askStrength: true }),
     ],
   },
   {
@@ -1522,6 +1613,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Respiratory depression", "Avoid repeated stacking without airway plan"],
     instructions: "Rectal diazepam still used in some Indian homes with training; prefer buccal midazolam where available.",
     referenceSource: "Harriet Lane / IAP",
+    maxPerDoseMg: 10,
     renalAdjustment: false,
     ivAdministration: {
       giveSlowly: true,
@@ -1529,23 +1621,23 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     },
     formulations: [
       f("Injection (IV/IM)", "5 mg/ml", 5, 1, ["Calmpose", "Valium generics"], {}),
-      f("Other", "Rectal solution / tube (brand-specific)", 5, 1, ["local PR diazepam"], {}),
+      f("Other", "Rectal solution / tube (brand-specific)", 5, 1, ["local PR diazepam"], { askStrength: true }),
       f("Tablet / DT", "5 / 10 mg", 5, 1, ["Calmpose"], {}),
     ],
   },
   // ===================== ANTIVIRALS =====================
   {
     id: "acyclovir_po",
-    name: "Acyclovir",
+    name: "Acyclovir — oral",
     category: "Antiviral - Herpes group (HSV / Varicella)",
     recommendedDose:
-      "Chickenpox / HSV gingivostomatitis: 20 mg/kg/dose QID (80 mg/kg/day) × 5–7 days. Max 800 mg/dose. IV (HSV encephalitis): 10 mg/kg/dose q8h; neonatal HSV 20 mg/kg/dose q8h IV × 14–21 d.",
+      "Chickenpox / HSV gingivostomatitis: 20 mg/kg/dose QID (80 mg/kg/day) × 5–7 days. Max 800 mg/dose. For IV use choose 'Acyclovir — IV' (different dose).",
     defaultDoseMgPerKg: 80,
     maxDosePerDayMg: 3200,
-    frequencyOptions: ["QID", "q6h", "q8h", "TDS"],
+    frequencyOptions: ["QID", "q6h"],
     defaultFrequency: "QID",
     defaultDosesPerDay: 4,
-    route: ["PO", "IV"],
+    route: ["PO"],
     cautionsAndContraindications: [
       "Give plenty of fluids — crystal nephropathy risk, esp. IV / dehydration",
       "Reduce dose in renal impairment",
@@ -1554,16 +1646,37 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     instructions:
       "Start within 24 h of chickenpox rash (or at first tingle in HSV). Shake suspension well; ensure good fluid intake through the course.",
     referenceSource: "Nelson / Harriet Lane / IAP Drug Formulary",
+    maxPerDoseMg: 800,
     renalAdjustment: true,
-    ivAdministration: {
-      giveSlowly: true,
-      note: "IV: infuse over 1 hour in dilution; never bolus. Keep the child well hydrated to protect kidneys.",
-    },
     formulations: [
       f("Suspension", "400 mg/5 ml", 400, 5, ["Acivir", "Zovirax", "Herpex"]),
       f("Tablet / DT", "200 / 400 / 800 mg", 400, 1, ["Acivir DT", "Herpex", "Ocuvir"]),
-      f("Injection (IV/IM)", "250 / 500 mg vial", 500, 1, ["Acivir IV", "Zovirax IV"], { packSizes: ["vial"] }),
     ],
+  },
+  {
+    id: "acyclovir_iv",
+    name: "Acyclovir — IV",
+    category: "Antiviral - Herpes group (HSV / Varicella)",
+    recommendedDose:
+      "HSV encephalitis / varicella in immunocompromised: 10 mg/kg/dose IV q8h (30 mg/kg/day); 3 months–12 years with encephalitis many units use 10–15 mg/kg/dose. Neonatal HSV: 20 mg/kg/dose q8h × 14–21 days (specialist).",
+    defaultDoseMgPerKg: 30,
+    maxDosePerDayMg: 3000,
+    maxPerDoseMg: 1000,
+    frequencyOptions: ["q8h"],
+    defaultFrequency: "q8h",
+    defaultDosesPerDay: 3,
+    route: ["IV"],
+    cautionsAndContraindications: [
+      "Crystal nephropathy — hydrate well, infuse over 1 hour, never bolus",
+      "Reduce dose / widen interval in renal impairment",
+      "Extravasation causes tissue injury",
+    ],
+    instructions: "Dilute to ≤ 5–7 mg/ml and infuse over 1 hour. Monitor creatinine and urine output.",
+    referenceSource: "Nelson / Harriet Lane / BNFc",
+    neonatalNote: "Neonatal HSV: 20 mg/kg/dose IV q8h (60 mg/kg/day) for 14 days (skin/eye/mouth) or 21 days (CNS/disseminated); widen the interval if preterm < 30–34 wk — NICU protocol.",
+    renalAdjustment: true,
+    ivAdministration: { giveSlowly: true, note: "Infuse over 1 hour in dilution; never bolus." },
+    formulations: [f("Injection (IV/IM)", "250 / 500 mg vial (powder)", 500, 1, ["Acivir IV", "Zovirax IV"], { packSizes: ["vial"] })],
   },
   {
     id: "valacyclovir_po",
@@ -1584,6 +1697,9 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     instructions:
       "Tablets may be taken with or without food. For young children unable to swallow, ask the pharmacist about crushing/dispersing — or use acyclovir suspension instead.",
     referenceSource: "Nelson / Harriet Lane",
+    maxPerDoseMg: 1000,
+    minAgeDays: 730,
+    minAgeReason: "Not established under 2 years.",
     renalAdjustment: true,
     formulations: [
       f("Tablet / DT", "500 mg / 1 g", 500, 1, ["Valcivir", "Valavir"]),
@@ -1745,6 +1861,13 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     instructions:
       "Once daily, any time. Tablet may be split to make the weight-band dose (62.5 mg = ¼ of 250 mg tablet).",
     referenceSource: "Nelson / IAP Drug Formulary",
+    weightBands: [
+      { maxKg: 20, perDoseMg: 62.5 },
+      { maxKg: 40, perDoseMg: 125 },
+      { maxKg: Infinity, perDoseMg: 250 },
+    ],
+    minAgeDays: 730,
+    minAgeReason: "Not used under 2 years / 10 kg.",
     renalAdjustment: false,
     formulations: [
       f("Tablet / DT", "250 mg", 250, 1, ["Terbicip", "Sebifin", "Zimig"]),
@@ -1797,6 +1920,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     instructions:
       "Three times daily with water. Pediatric oral solution has limited availability in India — capsules may need pharmacist dispersion for small children.",
     referenceSource: "Nelson / Harriet Lane",
+    maxPerDoseMg: 600,
     renalAdjustment: false,
     ivAdministration: {
       giveSlowly: true,
@@ -1804,7 +1928,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     },
     formulations: [
       f("Capsule", "150 / 300 mg", 300, 1, ["Dalacin C", "Clincin"]),
-      f("Injection (IV/IM)", "300 mg / 600 mg amp", 600, 1, ["Dalacin C injection"], { packSizes: ["ampoule"] }),
+      f("Injection (IV/IM)", "150 mg/ml (300 mg/2 ml, 600 mg/4 ml)", 150, 1, ["Dalacin C injection"], { packSizes: ["ampoule"] }),
     ],
   },
   {
@@ -1926,6 +2050,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Penicillin allergy", "Rash common if given in EBV infection"],
     instructions: "Hospital use. Reconstitute per vial label; slow IV push over 3–5 min or short infusion.",
     referenceSource: "Nelson / Cloherty (neonates)",
+    maxPerDoseMg: 3000,
     renalAdjustment: true,
     ivAdministration: { giveSlowly: true, note: "Slow IV over 3–5 min; faster rates risk seizures at high doses." },
     formulations: [
@@ -1947,6 +2072,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     cautionsAndContraindications: ["Cephalosporin allergy", "Adjust in significant renal impairment"],
     instructions: "Hospital use. Safe choice in neonates where ceftriaxone is avoided.",
     referenceSource: "Nelson / Cloherty (neonates)",
+    maxPerDoseMg: 3000,
     renalAdjustment: true,
     ivAdministration: { giveSlowly: true, note: "IV push over 3–5 min or infusion over 20–30 min." },
     formulations: [
@@ -1999,7 +2125,9 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     renalAdjustment: true,
     ivAdministration: { giveSlowly: true, note: "Infuse over 30–60 minutes." },
     formulations: [
-      f("Injection (IV/IM)", "100 mg / 250 mg / 500 mg vial", 500, 1, ["Amicin", "Mikacin"], { packSizes: ["vial"] }),
+      f("Injection (IV/IM)", "100 mg/2 ml", 100, 2, ["Amicin", "Mikacin"], { packSizes: ["2 ml vial"] }),
+      f("Injection (IV/IM)", "250 mg/2 ml", 250, 2, ["Amicin", "Mikacin"], { packSizes: ["2 ml vial"] }),
+      f("Injection (IV/IM)", "500 mg/2 ml", 500, 2, ["Amicin", "Mikacin"], { packSizes: ["2 ml vial"] }),
     ],
   },
   {
@@ -2046,6 +2174,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     ],
     instructions: "Hospital use. Infuse over 15–30 min (meningitis doses often over 30 min).",
     referenceSource: "Nelson / Harriet Lane",
+    maxPerDoseMg: 2000,
     renalAdjustment: true,
     ivAdministration: { giveSlowly: true, note: "Infuse over 15–30 minutes." },
     formulations: [
@@ -2071,6 +2200,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     ],
     instructions: "Hospital use. Infuse over 30 min (extended infusions per institutional policy).",
     referenceSource: "Nelson / Harriet Lane",
+    maxPerDoseMg: 4000,
     renalAdjustment: true,
     ivAdministration: { giveSlowly: true, note: "Infuse over at least 30 minutes." },
     formulations: [

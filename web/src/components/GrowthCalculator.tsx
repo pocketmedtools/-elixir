@@ -124,13 +124,16 @@ export default function GrowthCalculator() {
   const [height, setHeight] = usePersist<number | "">("growth", "height", "");
   const [hc, setHc] = usePersist<number | "">("growth", "hc", "");
 
+  // No age typed: nothing is assessed (it used to be read as a newborn).
+  const noAge = ageValue === "" && !(ageUnit === "years" && Number(agePlusMonths) > 0);
   const ageMonths = useMemo(() => {
+    if (noAge) return NaN;
     const n = ageValue === "" ? 0 : Number(ageValue);
     if (ageUnit === "years") return n * 12 + (agePlusMonths === "" ? 0 : Number(agePlusMonths));
     if (ageUnit === "months") return n;
     if (ageUnit === "days") return n / 30.4375;
     return n / 730.5; // hours of life
-  }, [ageValue, ageUnit, agePlusMonths]);
+  }, [ageValue, ageUnit, agePlusMonths, noAge]);
 
   const overMax = ageMonths > GROWTH_MAX_MONTHS;
 
@@ -266,8 +269,8 @@ export default function GrowthCalculator() {
         </div>
 
         <p className="mt-2 text-xs text-slate-500">
-          Age entered: {ageLabel}
-          {ageMonths < 24
+          {noAge ? "Enter the age to see results" : `Age entered: ${ageLabel}`}
+          {noAge ? "" : ageMonths < 24
             ? " · under 2 years, measure length lying down"
             : " · from 2 years, measure height standing"}
           {ageMonths > 60 &&

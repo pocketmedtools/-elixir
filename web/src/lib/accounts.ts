@@ -12,7 +12,10 @@ export type Profile = {
   id: string;
   name: string;
   phone: string;
-  /** SHA-256(phone:password) hex — device-local protection, not server auth. */
+  /**
+   * "pbkdf2$<rounds>$<salt>$<hash>" (older accounts: plain SHA-256 hex, replaced
+   * at the next sign-in). Device-local protection, not server auth.
+   */
   passHash?: string;
   createdAt: number;
 };
@@ -57,11 +60,12 @@ function read<T>(key: string, fallback: T): T {
   }
 }
 
-function write(key: string, value: unknown) {
+function write(key: string, value: unknown): boolean {
   try {
     localStorage.setItem(key, JSON.stringify(value));
+    return true;
   } catch {
-    /* storage unavailable — profiles simply won't persist */
+    return false; // storage full or blocked
   }
 }
 
@@ -74,13 +78,43 @@ export function getCurrentProfile(): Profile | null {
   return getProfiles().find((p) => p.id === id) ?? null;
 }
 
-async function hashPassword(phone: string, password: string): Promise<string> {
-  const data = new TextEncoder().encode(`${phone}:${password}`);
-  const digest = await crypto.subtle.digest("SHA-256", data);
-  return Array.from(new Uint8Array(digest))
-    .map((b) => b.toString(16).padStart(2, "0"))
-    .join("");
+const hex = (b: ArrayBuffer | Uint8Array) =>
+  Array.from(b instanceof Uint8Array ? b : new Uint8Array(b), (x) => x.toString(16).padStart(2, "0")).join("");
+
+/** Accounts made before the stronger hash. */
+async function legacyHash(phone: string, password: string): Promise<string> {
+  return hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`${phone}:${password}`)));
 }
+
+const ROUNDS = 210_000;
+
+/** Salted and deliberately slow, so a copied hash cannot be guessed quickly. */
+async function hashPassword(password: string, salt = hex(crypto.getRandomValues(new Uint8Array(16))), rounds = ROUNDS): Promise<string> {
+  const enc = new TextEncoder();
+  const key = await crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveBits"]);
+  const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: enc.encode(salt), iterations: rounds }, key, 256);
+  return `pbkdf2$${rounds}$${salt}$${hex(bits)}`;
+}
+
+async function passwordMatches(p: Profile, password: string): Promise<boolean> {
+  const [kind, rounds, salt] = (p.passHash ?? "").split("$");
+  return kind === "pbkdf2"
+    ? (await hashPassword(password, salt, Number(rounds))) === p.passHash
+    : (await legacyHash(p.phone, password)) === p.passHash;
+}
+
+/** One form per number: "98765 43210", "+91-9876543210" and "09876543210" are the same account. */
+export function normalizePhone(raw: string): string {
+  const plus = raw.trim().startsWith("+");
+  const d = raw.replace(/\D/g, "");
+  if (/^(91|0)?[6-9]\d{9}$/.test(d)) return d.slice(-10);
+  return plus ? `+${d}` : d;
+}
+
+const findProfile = (phone: string) => {
+  const ph = normalizePhone(phone);
+  return ph ? getProfiles().find((p) => normalizePhone(p.phone) === ph) : undefined;
+};
 
 export type AuthResult =
   | { ok: true; profile: Profile }
@@ -91,21 +125,21 @@ export async function signUp(
   phone: string,
   password: string,
 ): Promise<AuthResult> {
-  const ph = phone.trim();
+  const ph = normalizePhone(phone);
   // Phone number doubles as the username; a display name is optional.
   const n = name.trim() || ph;
-  if (!/^[\d+][\d\s-]{7,14}$/.test(ph))
+  if (/[^\d\s()+-]/.test(phone) || !/^\+?\d{8,15}$/.test(ph))
     return { ok: false, error: "Enter a valid phone number (8–15 digits)." };
   if (password.length < 6)
     return { ok: false, error: "Password must be at least 6 digits or characters." };
   const profiles = getProfiles();
-  if (profiles.some((p) => p.phone === ph))
+  if (findProfile(ph))
     return { ok: false, error: "This phone number already has an account — sign in instead." };
   const profile: Profile = {
     id: `p${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`,
     name: n,
     phone: ph,
-    passHash: await hashPassword(ph, password),
+    passHash: await hashPassword(password),
     createdAt: Date.now(),
   };
   write(PROFILES_KEY, [...profiles, profile]);
@@ -126,15 +160,13 @@ export async function signUp(
 }
 
 export async function signIn(phone: string, password: string): Promise<AuthResult> {
-  const ph = phone.trim();
-  const profile = getProfiles().find((p) => p.phone === ph);
+  const profile = findProfile(phone);
   if (!profile) return { ok: false, error: "No account with this phone number — sign up first." };
-  if (profile.passHash) {
-    const h = await hashPassword(ph, password);
-    if (h !== profile.passHash) return { ok: false, error: "Wrong password." };
-  } else if (password) {
-    // Legacy passwordless profile: adopt the first password entered.
-    profile.passHash = await hashPassword(ph, password);
+  if (profile.passHash && !(await passwordMatches(profile, password))) return { ok: false, error: "Wrong password." };
+  if (password && !profile.passHash?.startsWith("pbkdf2$")) {
+    // Older account: move it to the stronger hash (a very old one without a
+    // password adopts the first password entered).
+    profile.passHash = await hashPassword(password);
     write(PROFILES_KEY, getProfiles().map((p) => (p.id === profile.id ? profile : p)));
   }
   write(CURRENT_KEY, profile.id);
@@ -159,9 +191,9 @@ export function saveCalculation(tool: string, title: string, detail: string): bo
     detail: detail.slice(0, 2000),
     at: Date.now(),
   });
-  write(ENTRIES_KEY, entries.slice(0, 500));
+  const ok = write(ENTRIES_KEY, entries.slice(0, 500));
   emit();
-  return true;
+  return ok;
 }
 
 export function getEntries(): SavedEntry[] {
@@ -200,8 +232,8 @@ export type ResetStart =
 
 /** Step 1: phone number must belong to an account on this device. */
 export function requestPasswordReset(phone: string, now = Date.now()): ResetStart {
-  const ph = phone.trim();
-  if (!getProfiles().some((p) => p.phone === ph))
+  const ph = normalizePhone(phone);
+  if (!findProfile(ph))
     return { ok: false, error: "No account with this phone number on this device." };
   pending = { phone: ph, code: fourDigits(), expires: now + CODE_TTL_MS, tries: 0, verified: false };
   return { ok: true, code: pending.code, expiresInMin: CODE_TTL_MS / 60000 };
@@ -209,7 +241,7 @@ export function requestPasswordReset(phone: string, now = Date.now()): ResetStar
 
 /** Step 2: check the 4-digit code (5 tries, valid 5 minutes). */
 export function verifyResetCode(phone: string, code: string, now = Date.now()): { ok: true } | { ok: false; error: string } {
-  const ph = phone.trim();
+  const ph = normalizePhone(phone);
   if (!pending || pending.phone !== ph) return { ok: false, error: "Request a new code first." };
   if (now > pending.expires) {
     pending = null;
@@ -231,14 +263,14 @@ export function verifyResetCode(phone: string, code: string, now = Date.now()): 
 
 /** Step 3: set the new password (only after the code was verified) and sign in. */
 export async function resetPassword(phone: string, newPassword: string, now = Date.now()): Promise<AuthResult> {
-  const ph = phone.trim();
+  const ph = normalizePhone(phone);
   if (!pending || pending.phone !== ph || !pending.verified || now > pending.expires + CODE_TTL_MS)
     return { ok: false, error: "Verify the code first." };
   if (newPassword.length < 6)
     return { ok: false, error: "Password must be at least 6 digits or characters." };
-  const profile = getProfiles().find((p) => p.phone === ph);
+  const profile = findProfile(ph);
   if (!profile) return { ok: false, error: "No account with this phone number on this device." };
-  const updated = { ...profile, passHash: await hashPassword(ph, newPassword) };
+  const updated = { ...profile, passHash: await hashPassword(newPassword) };
   write(PROFILES_KEY, getProfiles().map((p) => (p.id === profile.id ? updated : p)));
   write(CURRENT_KEY, profile.id);
   pending = null;

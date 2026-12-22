@@ -13,6 +13,7 @@ import {
   WHO_WFA_BOYS,
   WHO_WFA_GIRLS,
 } from "../data/whoGrowthStandards";
+import { WHO_HC_DAYS_BOYS, WHO_HC_DAYS_GIRLS, WHO_LFA_DAYS_BOYS, WHO_LFA_DAYS_GIRLS, WHO_WFA_DAYS_BOYS, WHO_WFA_DAYS_GIRLS } from "../data/whoWeightFirstMonth";
 
 export type Sex = "male" | "female";
 export const WHO_MAX_MONTHS = 60;
@@ -106,6 +107,34 @@ function whoTailCorrection(
   return z;
 }
 
+type Lms = readonly [number, number, number, number, ...number[]];
+const mix = (a: Lms, b: Lms, f: number): [number, number, number] => [1, 2, 3].map((k) => a[k] + (b[k] - a[k]) * f) as [number, number, number];
+
+/**
+ * L, M, S at the child's exact age. Using the last completed month would
+ * compare a 28-day-old with a newborn and hide poor weight gain.
+ */
+function lmsAt(table: readonly Lms[], ageMonths: number, daily?: readonly Lms[]): [number, number, number] {
+  const days = ageMonths * 30.4375;
+  if (daily && days < daily[daily.length - 1][0]) {
+    const d = Math.floor(days);
+    return mix(daily[d], daily[d + 1], days - d);
+  }
+  const lo = Math.min(Math.floor(ageMonths), table.length - 1);
+  return mix(table[lo], table[Math.min(lo + 1, table.length - 1)], ageMonths - lo);
+}
+
+/** Lying length is used up to 24 months; the 24-month row is standing height (0.7 cm less). */
+const STANDING_LESS_CM = 0.7;
+function heightLmsAt(table: readonly Lms[], ageMonths: number, daily: readonly Lms[]): [number, number, number] {
+  const lo = Math.floor(ageMonths);
+  if (lo === STANDING_HEIGHT_FROM_MONTH - 1) {
+    const [m, l, med, s] = table[lo + 1];
+    return mix(table[lo], [m, l, med + STANDING_LESS_CM, s], ageMonths - lo);
+  }
+  return lmsAt(table, ageMonths, daily);
+}
+
 /** Normal CDF (Abramowitz & Stegun 26.2.17) → percentile 0–100. */
 export function zToPercentile(z: number): number {
   const sign = z < 0 ? -1 : 1;
@@ -134,10 +163,10 @@ export function weightForAge(
 ): GrowthResult | null {
   const month = Math.floor(ageMonths);
   if (!Number.isFinite(weightKg) || weightKg <= 0) return null;
-  if (month < 0 || month > GROWTH_MAX_MONTHS) return null;
+  if (!(month >= 0 && month <= GROWTH_MAX_MONTHS)) return null;
 
   if (month > WHO_MAX_MONTHS) {
-    const row = iapRowAt(sex === "male" ? IAP_WEIGHT_BOYS : IAP_WEIGHT_GIRLS, month / 12);
+    const row = iapRowAt(sex === "male" ? IAP_WEIGHT_BOYS : IAP_WEIGHT_GIRLS, ageMonths / 12);
     const pct = iapPercentile(weightKg, row);
     const z = (weightKg - row[4]) / row[8];
     let classification: string;
@@ -146,7 +175,7 @@ export function weightForAge(
       classification = "Severely underweight (far below the 3rd IAP centile)";
       band = "alert";
     } else if (pct < 3) {
-      classification = "Underweight (below the 3rd IAP centile)";
+      classification = "Underweight (below the 3rd IAP centile) — grade severity with BMI";
       band = "caution";
     } else if (pct <= 97) {
       classification = "Normal weight for age";
@@ -166,7 +195,8 @@ export function weightForAge(
   }
 
   const table = sex === "male" ? WHO_WFA_BOYS : WHO_WFA_GIRLS;
-  const [, l, m, s, sd3neg, sd2neg, sd2pos, sd3pos] = table[month];
+  const [l, m, s] = lmsAt(table, ageMonths, sex === "male" ? WHO_WFA_DAYS_BOYS : WHO_WFA_DAYS_GIRLS);
+  const [sd3neg, sd2neg, sd2pos, sd3pos] = [-3, -2, 2, 3].map((k) => lmsValueAtZ(l, m, s, k));
   const z = whoTailCorrection(
     weightKg,
     lmsZ(weightKg, l, m, s),
@@ -211,10 +241,10 @@ export function heightForAge(
 ): GrowthResult | null {
   const month = Math.floor(ageMonths);
   if (!Number.isFinite(heightCm) || heightCm <= 0) return null;
-  if (month < 0 || month > GROWTH_MAX_MONTHS) return null;
+  if (!(month >= 0 && month <= GROWTH_MAX_MONTHS)) return null;
 
   if (month > WHO_MAX_MONTHS) {
-    const row = iapRowAt(sex === "male" ? IAP_HEIGHT_BOYS : IAP_HEIGHT_GIRLS, month / 12);
+    const row = iapRowAt(sex === "male" ? IAP_HEIGHT_BOYS : IAP_HEIGHT_GIRLS, ageMonths / 12);
     const pct = iapPercentile(heightCm, row);
     const z = (heightCm - row[4]) / row[8];
     let classification: string;
@@ -244,7 +274,7 @@ export function heightForAge(
   }
 
   const table = sex === "male" ? WHO_HFA_BOYS : WHO_HFA_GIRLS;
-  const [, l, m, s] = table[month];
+  const [l, m, s] = heightLmsAt(table, ageMonths, sex === "male" ? WHO_LFA_DAYS_BOYS : WHO_LFA_DAYS_GIRLS);
   const z = lmsZ(heightCm, l, m, s); // no tail correction for height-for-age
 
   let classification: string;
@@ -367,9 +397,9 @@ export function headCircForAge(
 ): GrowthResult | null {
   const month = Math.floor(ageMonths);
   if (!Number.isFinite(hcCm) || hcCm <= 0) return null;
-  if (month < 0 || month > WHO_MAX_MONTHS) return null;
+  if (!(month >= 0 && month <= WHO_MAX_MONTHS)) return null;
   const table = sex === "male" ? WHO_HC_BOYS : WHO_HC_GIRLS;
-  const [, l, m, s] = table[month];
+  const [l, m, s] = lmsAt(table, ageMonths, sex === "male" ? WHO_HC_DAYS_BOYS : WHO_HC_DAYS_GIRLS);
   const z = lmsZ(hcCm, l, m, s);
   let classification: string;
   let band: GrowthResult["band"];

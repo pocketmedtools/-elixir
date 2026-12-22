@@ -190,9 +190,15 @@ export default function BpCentiles() {
           </label>
         </div>
         {basis === "height" && height !== "" && !heightOk && (
-          <p className="mt-2 text-xs text-amber-700">
-            Height reference covers roughly 120–185 cm; values outside are
-            clamped to the nearest edge.
+          <p className="mt-2 text-xs font-semibold text-red-700">
+            Height must be 105–200 cm for this reference (true range
+            120–185 cm). No result shown.
+          </p>
+        )}
+        {basis === "height" && height !== "" && heightOk && (Number(height) < 120 || Number(height) > 185) && (
+          <p className="mt-2 text-xs font-semibold text-amber-800">
+            Outside the reference (120–185 cm): compared with the nearest
+            height in the table, so the centile is only approximate.
           </p>
         )}
         {basis === "height" && height === "" && (
@@ -270,7 +276,7 @@ export default function BpCentiles() {
         build={() => {
           if (!assessments.length) return null;
           return {
-            title: `Ped-BP — ${sex === "male" ? "boy" : "girl"} ${height} cm`,
+            title: `Ped-BP — ${sex === "male" ? "boy" : "girl"} ${basis === "height" ? `${height} cm` : ageText}`,
             detail: assessments
               .map(({ label, value, a }) => `${label} ${value}: ${a.classification} (${centileBandLabel(a.percentile)})`)
               .join("\n") + (dip != null ? `\nNocturnal dip ${dip}%` : ""),

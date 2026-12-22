@@ -9,6 +9,7 @@ name: Weekly health check and backup
 #   pocket-med-npm-cache.tgz   every npm package needed, for an offline rebuild
 #   pocket-med-site.zip        the built website, ready to host anywhere
 #   Pocket-Med.apk             the current Android app
+#   pocketmed-release.keystore the original (public) signing key
 # See RESTORE.md. Also runs on pull requests as a test gate.
 
 on:
@@ -54,13 +55,14 @@ jobs:
           tar -czf "$B/pocket-med-npm-cache.tgz" -C "$RUNNER_TEMP" npm-cache
           (cd web/dist && zip -qr "$B/pocket-med-site.zip" .)
           curl -fL -o "$B/Pocket-Med.apk" "https://github.com/${{ github.repository }}/releases/download/apk-latest/Pocket-Med.apk" || echo "no APK yet"
+          curl -fL --retry 3 -o "$B/pocketmed-release.keystore" "https://github.com/${{ github.repository }}/releases/download/signing-key/pocketmed-release.keystore"
           echo "TAG=backup-$(date -u +%Y-%m)" >> "$GITHUB_ENV"
           echo "STAMP=$(date -u '+%Y-%m-%d %H:%M UTC')" >> "$GITHUB_ENV"
           ls -la "$B"
 
       - name: Store backup as a release
         if: github.event_name != 'pull_request'
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@3bb12739c298aeb8a4eeaf626c5b8d85266b0e65 # v2
         with:
           tag_name: ${{ env.TAG }}
           name: Backup ${{ env.TAG }}

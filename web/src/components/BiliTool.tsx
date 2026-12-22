@@ -144,7 +144,9 @@ export default function BiliTool() {
   const isAap = guideline === "aap";
   // AAP 2022 covers ≥ 35 weeks only; NICE CG98 covers every gestation.
   const aapOutOfRange = isAap && ga < 35;
-  const anyRf = riskMode === "with";
+  // Albumin below 3.0 g/dL is itself an AAP neurotoxicity risk factor.
+  const lowAlbumin = !isTcb && num(albumin) != null && num(albumin)! > 0 && num(albumin)! < 3;
+  const anyRf = riskMode === "with" || lowAlbumin;
   const gaText = `${ga}+${gaDays} wk`;
   const tableGa = isAap ? (ga >= 40 ? "≥ 40" : `${ga}`) : ga >= 38 ? "≥ 38" : `${ga}`;
   const toggleRf = (i: number) => {
@@ -173,6 +175,9 @@ export default function BiliTool() {
   const umol = b == null ? null : toUmol(b, unit);
   if (umol != null && (umol <= 0 || umol > 1000))
     err = unit === "mgdl" ? "That looks like µmol/L — change the unit." : "Check the bilirubin value.";
+  // A wrong unit must never look reassuring: 15 mg/dL read as 15 µmol/L is "normal".
+  else if (b != null && unit === "umol" && b < 35) err = "Under 35 µmol/L is not a jaundice value — did you mean mg/dL? Change the unit.";
+  else if (b != null && unit === "mgdl" && b > 45) err = "Over 45 mg/dL — did you mean µmol/L? Change the unit.";
   const ready = !err && ageHours != null && umol != null;
 
   const pB = num(prevBili), pA = num(prevAge);
@@ -189,7 +194,7 @@ export default function BiliTool() {
   const unitTxt = unit === "mgdl" ? "mg/dL" : "µmol/L";
   let detail: string[] = [];
 
-  const needRisk = isAap && riskMode === null;
+  const needRisk = isAap && riskMode === null && !lowAlbumin;
   if (ready && isAap && !needRisk && !aapOutOfRange) {
     const mg = umol! / 17.1;
     const a = assessAap({
@@ -357,7 +362,7 @@ export default function BiliTool() {
           </div>
         )}
 
-        <details className="rounded-lg border border-slate-200 px-3 py-2">
+        <details open={prevBili !== "" || prevAge !== "" || albumin !== ""} className="rounded-lg border border-slate-200 px-3 py-2">
           <summary className="cursor-pointer text-xs font-bold text-slate-700">More: previous reading{isAap ? ", albumin" : ""}</summary>
           <div className="mt-2 grid grid-cols-2 gap-3">
             <label className="block text-xs font-bold text-slate-700">
@@ -370,8 +375,9 @@ export default function BiliTool() {
             </label>
             {isAap && !isTcb && (
               <label className="col-span-2 block text-xs font-bold text-slate-700">
-                Serum albumin (g/dL) — for B/A ratio
+                Serum albumin (g/dL)
                 <input type="number" inputMode="decimal" min={0} value={albumin} onChange={(e) => setAlbumin(e.target.value)} className={`mt-1 ${field}`} />
+                {lowAlbumin && <span className="mt-1 block text-red-700">Albumin below 3.0 is an AAP risk factor — the “with risk factors” table is used.</span>}
               </label>
             )}
           </div>

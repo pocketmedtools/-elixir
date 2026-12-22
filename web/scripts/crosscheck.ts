@@ -17,7 +17,7 @@ import {
   dkaRate, regimenSplit, tddPerKgRange, vriiiRate, type Regimen,
 } from "../src/lib/insulinMath";
 import { calculatePediatricDose } from "../src/lib/pediatricDoseMath";
-import { pediatricDrugsDB, dosesPerDayFromFrequency } from "../src/data/pediatricDrugs";
+import { pediatricDrugsDB, dosesPerDayFromFrequency, volumeMode } from "../src/data/pediatricDrugs";
 import { weightForAge, heightForAge, headCircForAge, zToPercentile } from "../src/lib/growthMath";
 import { WHO_WFA_BOYS, WHO_WFA_GIRLS, WHO_HFA_BOYS, WHO_HFA_GIRLS } from "../src/data/whoGrowthStandards";
 import { WHO_HC_BOYS, WHO_HC_GIRLS } from "../src/data/whoHeadCircumference";
@@ -34,8 +34,11 @@ import { drugsDB, getDrugById, interactionsDB } from "../src/clinical/clinicalDa
 import { naegeleEdd, isValidCycle, scanGaDays, formatDMY } from "../src/lib/obMath";
 import {
   biometryCentile, igBiometryMuSigma, hadlockEfw, efwCentile, efwFromZ, uaCentile, uaValueAtZ,
-  mcaPsvMoM, assessLiquor, classifyGrowth, scanPlan, scheduleStatus, mmFromGaEquivalent, plausibleMm, BIOMETRY_LIMITS_MM,
+  mcaPsvMoM, assessLiquor, classifyGrowth, scanPlan, scheduleStatus, mmFromGaEquivalent, plausibleMm, plausibleForGa, BIOMETRY_LIMITS_MM,
 } from "../src/lib/ancScanMath";
+import { WHO_DAILY } from "./data/whoDaily";
+import { PED_RENAL_BANDS, pedRenalAction } from "../src/lib/pedRenal";
+import { RENAL_DOSE_BANDS, buildRenalDoseReport } from "../src/lib/renalDoseAdjust";
 import { IG_BIOMETRY_TABLES } from "./data/igBiometryTables";
 import { BISHOP_ITEMS, bishopTotal, bishopPlan } from "../src/lib/bishopMath";
 import { evaluate } from "../src/lib/calcMath";
@@ -181,7 +184,8 @@ tool("OB dating (Naegele, cycle, IVF, scan, EDD)", (check) => {
       case "scan": lmpDay = base - scanGa; break;
       case "edd": lmpDay = base - 280; break;
     }
-    const todayDay = lmpDay + Math.floor(uni(0, 300));
+    // "Today" is never before the scan / transfer itself (a future date is refused).
+    const todayDay = Math.max(lmpDay + Math.floor(uni(0, 300)), method === "edd" ? 0 : base);
     const r = calculateGestation(method, anchor, fromDay(todayDay), cycle, scanGa);
     const ga = todayDay - lmpDay;
     check(!!r && r.gaWeeks === Math.floor(ga / 7) && r.gaDays === ga % 7, () => `OB ${method} GA: ${r?.gaWeeks}w${r?.gaDays}d vs ${Math.floor(ga / 7)}w${ga % 7}d`);
@@ -234,14 +238,14 @@ tool("Insulin (TDD, splits, ISF/ICR, titration, VRIII, DKA)", (check) => {
 // ---------- 7. Pediatric doses ----------
 tool("Pediatric dose calculator (all drugs × weights × frequencies)", (check) => {
   for (const d of pediatricDrugsDB) {
-    if (!(d.defaultDoseMgPerKg > 0) || d.weightBands) continue;
+    if (!(d.defaultDoseMgPerKg > 0) || d.weightBands || d.ageBands) continue;
     for (let i = 0; i < 6; i++) {
       const w = r1(uni(2, 70));
       const freq = pick(d.frequencyOptions.length ? d.frequencyOptions : [d.defaultFrequency]);
       const div = dosesPerDayFromFrequency(freq) || 1;
-      const raw = w * d.defaultDoseMgPerKg;
-      const daily = d.maxDosePerDayMg > 0 ? Math.min(raw, d.maxDosePerDayMg) : raw;
-      const f = d.formulations.find((x) => x.strengthMg > 0 && x.strengthVolumeMl > 0) ?? null;
+      const raw = w * (d.lowWeight && w <= d.lowWeight.maxKg ? d.lowWeight.mgPerKgDay : d.defaultDoseMgPerKg);
+      const daily = Math.min(d.maxDosePerDayMg > 0 ? Math.min(raw, d.maxDosePerDayMg) : raw, (d.maxPerDoseMg ?? Infinity) * div);
+      const f = d.formulations.find((x) => volumeMode(x) === "ml") ?? null;
       const r = calculatePediatricDose({ weightKg: w, doseMgPerKgDay: d.defaultDoseMgPerKg, frequency: freq, drug: d, formulation: f });
       check(near(r.dailyMg, Math.round(daily * 100) / 100, 0.011) && near(r.perDoseMg, Math.round((daily / div) * 100) / 100, 0.011),
         () => `${d.id} ${w}kg ${freq}: daily ${r.dailyMg} per-dose ${r.perDoseMg} vs ${daily.toFixed(2)} / ${(daily / div).toFixed(2)}`);
@@ -268,6 +272,7 @@ tool("Pediatric dose calculator (all drugs × weights × frequencies)", (check) 
   for (const d of pediatricDrugsDB) {
     const m = /(\d+(?:\.\d+)?)\s*[–-]\s*(\d+(?:\.\d+)?)\s*mg\/kg\/dose/.exec(d.recommendedDose);
     if (!m || !(d.defaultDoseMgPerKg > 0)) continue;
+    if (d.lowWeight || d.id === "acyclovir_iv") continue; // text lists several situations
     const perDose = d.defaultDoseMgPerKg / (dosesPerDayFromFrequency(d.defaultFrequency) || 1);
     check(perDose >= Number(m[1]) - 1e-9 && perDose <= Number(m[2]) + 1e-9,
       () => `${d.id}: default ${d.defaultDoseMgPerKg} mg/kg/day ÷ ${d.defaultFrequency} = ${perDose.toFixed(3)} mg/kg/dose, outside its own "${m[0]}"`);
@@ -291,7 +296,10 @@ tool("Growth (WHO LMS z-scores, centiles, bands)", (check) => {
   for (let i = 0; i < 300; i++) {
     const male = rnd() < 0.5, mo = Math.floor(uni(0, 61));
     const row = (male ? WHO_WFA_BOYS : WHO_WFA_GIRLS)[mo];
-    const [, l, m, s, sd3n, sd2n, sd2p, sd3p] = row;
+    const [, l, m, s] = row;
+    // Exact SD lines (the table's own are rounded to 1 decimal).
+    const at = (k: number) => m * (1 + l * s * k) ** (1 / l);
+    const sd3n = at(-3), sd2n = at(-2), sd2p = at(2), sd3p = at(3);
     const w = Math.round(m * uni(0.7, 1.35) * 100) / 100;
     let z = lmsZ(w, l, m, s);
     if (z > 3) z = 3 + (w - sd3p) / (sd3p - sd2p);           // WHO tail rule
@@ -307,7 +315,7 @@ tool("Growth (WHO LMS z-scores, centiles, bands)", (check) => {
     const hc = r1(m * uni(0.85, 1.15));
     const z = lmsZ(hc, l, m, s);
     const r = headCircForAge(hc, mo, male ? "male" : "female")!;
-    check(near(r.z, Math.round(z * 100) / 100, 0.011), () => `HC ${mo}m ${hc}: z ${r.z} vs ${z.toFixed(2)}`);
+    check(near(r.z, Math.round(z * 100) / 100, mo < 2 ? 0.05 : 0.011), () => `HC ${mo}m ${hc}: z ${r.z} vs ${z.toFixed(2)}`);
     const want = z < -3 ? "Severe microcephaly" : z < -2 ? "Microcephaly" : z <= 2 ? "Normal" : "Macrocephaly";
     check(r.classification.startsWith(want), () => `HC band at z ${z.toFixed(2)}: ${r.classification}`);
   }
@@ -496,7 +504,8 @@ tool("OB dating — every LMP 2023–2027 × cycle, EDD/scan/IVF round trips, Na
         check(!!s && same(s.edd, eddWant), () => `scan round trip ${y}-${m + 1}-${d} ga ${ga}`);
       }
       const ivf = calculateGestation("ivf5", new Date(...fromUtc(n + cycle - 14 + 5) as [number, number, number]), today);
-      check(!!ivf && same(ivf.edd, eddWant), () => `IVF day-5 round trip ${y}-${m + 1}-${d}`);
+      if (daysOn < cycle - 14 + 5) check(ivf === null, () => `future transfer refused ${y}-${m + 1}-${d}`);
+      else check(!!ivf && same(ivf.edd, eddWant), () => `IVF day-5 round trip ${y}-${m + 1}-${d}`);
     }
     // Naegele: +7 d, +9 months (−3 months +1 year), clamp to month end, + cycle shift.
     const p7 = fromUtc(n + 7);
@@ -618,8 +627,8 @@ tool("ANC scan — INTERGROWTH biometry tables, EFW/UA round trips, Hadlock, liq
     const plan = scanPlan(inp);
     const wantTone = flow === "redf" || flow === "aedf" ? "urgent" : null;
     if (wantTone) check(plan.tone === wantTone && plan.delivery.includes(flow === "redf" ? "30+0" : "32+0"), () => `plan ${flow} tone ${plan.tone}`);
-    if (want === "sga" && flow === "normal" && !uaHigh) check(plan.tone === "watch" && plan.delivery.includes("38+0"), () => `SGA plan ${plan.tone}`);
-    if ((want === "fgrEarly" || want === "fgrLate") && flow === "normal") check(plan.tone === "treat" && plan.delivery.includes("37+0"), () => `FGR plan ${plan.tone} ${plan.delivery}`);
+    if (want === "sga" && flow === "normal" && !uaHigh) check(plan.tone === (cprLow5 || (cpr != null && cpr < 1) || utaHigh ? "check" : "watch") && plan.delivery.includes("38+0"), () => `SGA plan ${plan.tone}`);
+    if ((want === "fgrEarly" || want === "fgrLate") && flow === "normal") check(plan.tone === "treat" && plan.delivery.includes(uaHigh || low! < 3 ? "37+0" : "38+0"), () => `FGR plan ${plan.tone} ${plan.delivery}`);
   }
   for (let w = 4; w <= 43; w += 0.5) {
     const s = scheduleStatus(w);
@@ -998,6 +1007,114 @@ tool("eGFR adult — CKD-EPI 2021 Cr and Cr–CysC (independent oracle), KDIGO G
   check(kidneyPlan(95, 50).headline.includes("G1A2"), () => "G1A2 is CKD");
   check(kidneyPlan(40, 400).refer && /3–4 times/.test(kidneyPlan(40, 400).monitor), () => "G3bA3 refer, 3–4×/yr");
   check(kidneyPlan(29.9, null).refer && !kidneyPlan(30, null).refer, () => "refer below 30");
+});
+
+// ---------- Pediatric dose safety ----------
+tool("Pediatric dose safety — ml only from a known strength, single-dose max, newborns, age bands", (check) => {
+  const get = (id: string) => pediatricDrugsDB.find((d) => d.id === id)!;
+  const calc = (id: string, w: number, o: Partial<Parameters<typeof calculatePediatricDose>[0]> = {}, label?: string) => {
+    const d = get(id);
+    return calculatePediatricDose({ weightKg: w, doseMgPerKgDay: d.defaultDoseMgPerKg, frequency: d.defaultFrequency, drug: d, formulation: label ? d.formulations.find((f) => f.strengthLabel.startsWith(label))! : null, ageMonths: 60, ...o });
+  };
+  // Every formulation of every drug: ml is shown only when the label states one certain strength.
+  for (const d of pediatricDrugsDB) for (const f of d.formulations) {
+    const mode = volumeMode(f);
+    const solid = ["Tablet / DT", "Capsule", "Inhalation / Neb", "Cream / Topical"].includes(f.form);
+    check(!solid || mode === "none", () => `${d.id} ${f.strengthLabel}: ml for a solid/inhaler`);
+    check(!/^(?!.*mg\s*\/\s*(\d+ )?ml).*vial|check|verify|varies|approx|specific|on label/i.test(f.strengthLabel) || mode !== "ml" || /stronger/.test(f.strengthLabel), () => `${d.id} ${f.strengthLabel}: ml from an uncertain strength`);
+    if (mode !== "ml") continue;
+    // The strength used must be the one printed in the label.
+    const m = /(\d+(?:\.\d+)?)\s*mg\s*\/\s*(\d+(?:\.\d+)?)?\s*ml/i.exec(f.strengthLabel) ;
+    if (m && !/\(200|\(400|\(600|SMX|Ambroxol/.test(f.strengthLabel)) check(near(Number(m[1]) / Number(m[2] ?? 1), f.strengthMg / f.strengthVolumeMl, 1e-9), () => `${d.id}: label "${f.strengthLabel}" but ${f.strengthMg}/${f.strengthVolumeMl} used`);
+    const r = calculatePediatricDose({ weightKg: 12, doseMgPerKgDay: d.defaultDoseMgPerKg || 1, frequency: d.defaultFrequency, drug: d, formulation: f, ageMonths: 48 });
+    if (r.perDoseMg > 0) check(near(r.volumeMl, (r.perDoseMg * f.strengthVolumeMl) / f.strengthMg, 0.02), () => `${d.id} volume`);
+  }
+  // Worked examples (dose ÷ strength by hand).
+  check(near(calc("phenytoin", 10, {}, "30 mg").volumeMl, 4.17, 0.01), () => "Eptoin 30 mg/5 ml, 10 kg = 25 mg = 4.2 ml");
+  check(near(calc("amikacin_iv", 14, {}, "500 mg/2").volumeMl, 0.84, 0.001) && near(calc("amikacin_iv", 14, {}, "100 mg/2").volumeMl, 4.2, 0.001), () => "amikacin ml");
+  check(near(calc("clindamycin_po", 14, {}, "150 mg/ml").volumeMl, 0.778, 0.002), () => "clindamycin injection ml");
+  check(near(calc("midazolam", 14, {}, "1 mg/ml").volumeMl, 2.8, 0.001) && near(calc("midazolam", 14, {}, "5 mg/ml").volumeMl, 0.56, 0.001), () => "midazolam ml per strength");
+  check(calc("ceftriaxone_iv", 14, {}, "250").volumeMl === null && near(calc("ceftriaxone_iv", 14, { packStrength: { mg: 1000, ml: 10 } }, "250").volumeMl, 7, 0.001), () => "ceftriaxone: ml only after typing 1 g in 10 ml");
+  check(near(calc("levosalbutamol", 14, {}, "1 mg/5").volumeMl, 3.5, 0.001) && near(calc("salbutamol_inh", 14, {}, "2 mg/5").volumeMl, 3.5, 0.001), () => "levosalbutamol is half the salbutamol dose");
+  check(calc("acyclovir_iv", 10).perDoseMg === 100 && calc("acyclovir_po", 10).perDoseMg === 200, () => "acyclovir IV 10 mg/kg vs oral 20 mg/kg");
+  check(calc("paracetamol_iv", 8).perDoseMg === 60 && calc("paracetamol_iv", 20).perDoseMg === 300, () => "IV paracetamol ≤10 kg 7.5 mg/kg, above 15 mg/kg");
+  check(near(calc("dextromethorphan_po", 20).perDoseMg, 10, 0.01) && near(calc("nitrofurantoin", 20).perDoseMg, 30, 0.01), () => "dextromethorphan / nitrofurantoin per dose");
+  check(calc("terbinafine_po", 38).perDoseMg === 125 && calc("terbinafine_po", 15).perDoseMg === 62.5 && calc("terbinafine_po", 45).perDoseMg === 250, () => "terbinafine bands");
+  // Single-dose maximum for every drug that has one, at every frequency and weight.
+  for (const d of pediatricDrugsDB) if (d.maxPerDoseMg) for (const f of d.frequencyOptions) for (let w = 3; w <= 100; w += 7)
+    check(calc(d.id, w, { frequency: f }).perDoseMg <= d.maxPerDoseMg + 0.006, () => `${d.id} ${w} kg ${f} exceeds ${d.maxPerDoseMg} mg`);
+  // Newborns: never the child dose; a typed protocol dose is calculated.
+  for (const d of pediatricDrugsDB) if (d.defaultDoseMgPerKg > 0 || d.ageBands) {
+    const r = calc(d.id, 3, { ageMonths: 5 / 30.4375 });
+    check(r.blocked != null && r.perDoseMg === 0 && r.volumeMl === null, () => `${d.id}: child dose shown to a newborn`);
+  }
+  check(near(calc("gentamicin_iv", 3, { ageMonths: 0.2, doseMgPerKgDay: 4 }).perDoseMg, 12, 0.01), () => "typed neonatal dose is calculated");
+  check(calc("nitrofurantoin", 4, { ageMonths: 2 }).blocked != null && calc("nitrofurantoin", 6, { ageMonths: 4 }).blocked === null, () => "nitrofurantoin from 3 months");
+  // Age-dosed drugs: every age, against the label written out here.
+  const AGE: Record<string, (mo: number) => number | null> = {
+    levocetirizine_po: (m) => (m < 6 ? null : m < 72 ? 1.25 : m < 144 ? 2.5 : 5), zinc_po: (m) => (m < 6 ? 10 : 20),
+    montelukast_po: (m) => (m < 6 ? null : m < 72 ? 4 : m < 180 ? 5 : 10), albendazole_po: (m) => (m < 12 ? null : m < 24 ? 200 : 400),
+    fexofenadine_po: (m) => (m < 24 ? null : m < 144 ? 30 : 60),
+  };
+  for (const [id, want] of Object.entries(AGE)) {
+    for (let m = 1; m <= 216; m++) { const r = calc(id, 20, { ageMonths: m }); check(r.perDoseMg === (want(m) ?? 0) && (r.blocked != null) === (want(m) == null), () => `${id} at ${m} months: ${r.perDoseMg}`); }
+    check(calc(id, 20, { ageMonths: null }).blocked != null, () => `${id} asks for age`);
+  }
+  for (const w of [0, -3, NaN, 3200]) check(calc("amox_po", w).perDoseMg === 0 && !calc("amox_po", w).valid, () => `weight ${w} gives no dose`);
+});
+
+// ---------- Kidney bands: no gaps ----------
+tool("Kidney dose bands — every drug at every 0.1 mL/min (no gap may fall back to the full dose)", (check) => {
+  for (const [id, bands] of Object.entries(PED_RENAL_BANDS)) for (let g = 0; g <= 1300; g += 3) {
+    const v = g / 10, want = [...bands].sort((a, b) => b.minGfr - a.minGfr).find((b) => v >= b.minGfr)!;
+    check(pedRenalAction(id, v, true) === want.action, () => `${id} at eGFR ${v}`);
+  }
+  for (const d of drugsDB) if (RENAL_DOSE_BANDS[d.id]) for (let g = 0; g <= 1300; g += 7) {
+    const v = g / 10, want = [...RENAL_DOSE_BANDS[d.id]].sort((a, b) => b.minCrCl - a.minCrCl).find((b) => v >= b.minCrCl)!;
+    check(buildRenalDoseReport(d, v).recommendations[0]?.includes(want.action), () => `${d.id} at CrCl ${v}`);
+  }
+  check(/single|level/i.test(pedRenalAction("vancomycin_iv", 29.5, true)) && /AVOID/.test(pedRenalAction("nitrofurantoin", 59.5, true)), () => "vancomycin 29.5 / nitrofurantoin 59.5");
+  check(/stop|avoid|contra/i.test(buildRenalDoseReport(getDrugById("metformin")!, 29.5).recommendations[0]), () => "metformin at 29.5 must stop");
+});
+
+// ---------- Growth against WHO's own day-by-day tables ----------
+tool("Growth between whole months — against WHO daily tables", (check) => {
+  const lmsZ = (x: number, l: number, m: number, s: number) => (l === 0 ? Math.log(x / m) / s : ((x / m) ** l - 1) / (l * s));
+  for (const [key, rows] of Object.entries(WHO_DAILY)) {
+    const [kind, sex] = key.split("-") as ["wfa" | "hfa" | "hc", "male" | "female"];
+    for (const [days, l, m, s] of rows) for (const k of [0.88, 0.95, 1, 1.06, 1.12]) {
+      const x = m * k, mo = days / 30.4375, z = lmsZ(x, l, m, s);
+      if (Math.abs(z) > 3) continue;
+      const r = (kind === "wfa" ? weightForAge : kind === "hfa" ? heightForAge : headCircForAge)(x, mo, sex)!;
+      check(near(r.z, z, 0.08), () => `${key} day ${days}: z ${r.z} vs WHO ${z.toFixed(2)}`);
+    }
+  }
+  const b = weightForAge(3.2, 28 / 30.4375, "male")!;
+  check(near(b.z, -2.22, 0.02) && b.classification === "Underweight", () => `boy 28 days 3.2 kg: ${b.z} ${b.classification}`);
+  check(weightForAge(14, NaN, "male") === null, () => "no age → no result");
+});
+
+// ---------- ANC plan: abnormal findings lead the advice ----------
+tool("ANC plan — no abnormal finding is called normal, no delivery date in the past", (check) => {
+  const base = { ga: 34, acCentile: 40, efwCentile: 40, efwGrams: 2300, prevCentile: null, uaPiCentile: 50, uaFlow: "normal" as const, cpr: 1.6, cprLow5: false, utaHigh: false, dv: "normal" as const, liquor: null, mcaMoM: null, diabetes: false, hcCentile: 40, flCentile: 40 };
+  type In = Parameters<typeof scanPlan>[0];
+  const P = (o: Partial<In>) => scanPlan({ ...base, ...o } as In);
+  const abnormal: Partial<In>[] = [{ mcaMoM: 1.8 }, { cpr: 0.8 }, { cprLow5: true }, { liquor: assessLiquor(1) }, { liquor: assessLiquor(17) }, { liquor: assessLiquor(9) }, { hcCentile: 1 }, { flCentile: 1 }, { uaPiCentile: 97 }, { uaFlow: "aedf" }, { uaFlow: "redf" }, { dv: "highPi" }, { dv: "absentA" }, { acCentile: 5 }, { acCentile: 1 }, { acCentile: 97 }, { prevCentile: 95 }];
+  for (let ga = 20; ga < 43; ga += 1 / 7) for (const o of abnormal) for (const growth of [{}, { acCentile: null, efwCentile: null }]) {
+    const p = P({ ga, ...growth, ...o });
+    if (o.prevCentile && "acCentile" in growth) continue;
+    check(!/within normal limits/.test(p.title) && p.tone !== "ok" && !/routine care/.test(p.delivery), () => `${JSON.stringify(o)} at ${ga.toFixed(1)}: ${p.title} / ${p.delivery}`);
+    // A stated window that has ended must say "deliver now".
+    const w = /^Deliver at (\d+)\+(\d)(?:–(\d+)\+(\d))?/.exec(p.delivery);
+    if (w) { const end = Number(w[3] ?? w[1]) + Number(w[4] ?? w[2]) / 7; check(ga < end + 1e-6, () => `${JSON.stringify(o)} at ${ga.toFixed(2)} wk: "${p.delivery}" is in the past`); }
+  }
+  check(P({ mcaMoM: 1.8 }).title.includes("anaemia") && P({ mcaMoM: 1.8 }).tone === "urgent", () => "anaemia leads");
+  check(/unknown|not assessed/i.test(P({ acCentile: null, efwCentile: null, uaPiCentile: null, cpr: null }).title), () => "no growth values → not assessed");
+  check(/normal Doppler/.test(P({ ga: 30, acCentile: 6 }).title) && /abnormal Doppler/.test(P({ ga: 30, acCentile: 6, cpr: 0.8 }).title), () => "SGA with low CPR is not normal Doppler");
+  check(/induction of labour now/.test(P({ ga: 41 }).delivery) && /Deliver now/.test(P({ ga: 35, uaFlow: "redf", acCentile: 1 }).delivery) && /Deliver now/.test(P({ ga: 39, acCentile: 1 }).delivery), () => "past windows");
+  check(P({}).title.includes("within normal limits"), () => "normal stays normal");
+  // Centimetres typed as millimetres.
+  check(!plausibleForGa("ac", 37, 33) && !plausibleForGa("fl", 37, 7) && plausibleForGa("ac", 37, 330) && plausibleForGa("fl", 37, 30), () => "wrong unit is caught, dysplasia is not");
 });
 
 // ---------- report ----------

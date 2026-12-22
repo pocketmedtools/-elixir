@@ -1,5 +1,6 @@
-import { Fragment, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { clearLast, usePersist, type Codec } from "./lib/lastState";
+import ErrorBoundary from "./components/ErrorBoundary";
 import HomeScreen from "./components/HomeScreen";
 import SavedScreen from "./components/SavedScreen";
 import SideMenu, { type MenuTarget } from "./components/SideMenu";
@@ -402,7 +403,7 @@ export default function App() {
             </button>
           </div>
         )}
-        <Fragment key={resetKey}>
+        <ErrorBoundary key={`${tab}-${resetKey}`} onReset={() => clearLast(tab)}>
         {tab === "home" && <HomeScreen onOpen={(t) => setTab(t)} />}
         {tab === "saved" && <SavedScreen />}
         {tab === "pedDose" && <PediatricDosageCalculator />}
@@ -425,7 +426,7 @@ export default function App() {
         {tab === "notes" && <NotesTool />}
         {tab === "calendar" && <CalendarTool />}
         {tab === "report" && <ReportIssue />}
-        </Fragment>
+        </ErrorBoundary>
       </main>
 
       {/* Clinical disclaimer: not shown on the general tools (calculator, timer, calendar). */}

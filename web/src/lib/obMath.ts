@@ -54,6 +54,8 @@ export function calculateGestation(
   gaAtScanDays?: number,
 ): ObResult | null {
   if (Number.isNaN(anchorDate.getTime())) return null;
+  // A period, scan or transfer cannot lie in the future (an EDD can).
+  if (method !== "edd" && daysBetween(anchorDate, today) < 0) return null;
 
   let conception: Date;
   let note: string;

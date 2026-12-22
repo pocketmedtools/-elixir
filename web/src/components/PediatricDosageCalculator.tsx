@@ -5,6 +5,7 @@ import {
   dosesPerDayFromFrequency,
   mlToDrops,
   searchPediatricDrugs,
+  volumeMode,
   type DrugFormulation,
   pediatricDrugsDB,
   type PediatricDrug,
@@ -54,6 +55,9 @@ export default function PediatricDosageCalculator() {
   const [selectedFormulation, setSelectedFormulation] = usePersist<DrugFormulation | null>("pedDose", "formulation", null, FORM_CODEC);
   const [targetMgPerKgDay, setTargetMgPerKgDay] = usePersist<number | "">("pedDose", "targetMgPerKgDay", "");
   const [frequency, setFrequency] = usePersist("pedDose", "frequency", "q12h");
+  // Strength read off the pack / made-up vial, when it differs between brands.
+  const [packMg, setPackMg] = usePersist<number | "">("pedDose", "packMg", "");
+  const [packMl, setPackMl] = usePersist<number | "">("pedDose", "packMl", "");
   const [dehydration, setDehydration] = usePersist<DehydrationLevel | "">("pedDose", "dehydration", "");
 
   const filteredDrugs = useMemo(
@@ -83,13 +87,15 @@ export default function PediatricDosageCalculator() {
     setTargetMgPerKgDay(drug.defaultDoseMgPerKg);
     setFrequency(drug.defaultFrequency);
     setSelectedFormulation(drug.formulations[0] ?? null);
+    setPackMg("");
+    setPackMl("");
     setSearchQuery("");
   };
 
   const weightNum = weight === "" ? 0 : Number(weight);
   const doseNum = targetMgPerKgDay === "" ? 0 : Number(targetMgPerKgDay);
   const isTopicalOrNonMg = Boolean(
-    selectedDrug && selectedDrug.defaultDoseMgPerKg === 0 && selectedDrug.maxDosePerDayMg === 0,
+    selectedDrug && selectedDrug.defaultDoseMgPerKg === 0 && !selectedDrug.ageBands,
   );
 
   const doseCalc = useMemo(() => {
@@ -99,6 +105,8 @@ export default function PediatricDosageCalculator() {
         perDoseMg: 0,
         volumeMl: null as number | null,
         capped: false,
+        perDoseCapped: false,
+        blocked: null as string | null,
         bandNote: null as string | null,
         valid: false,
         errors: [] as string[],
@@ -111,8 +119,12 @@ export default function PediatricDosageCalculator() {
       drug: selectedDrug,
       formulation: selectedFormulation,
       ageMonths,
+      packStrength: packMg !== "" && packMl !== "" ? { mg: packMg, ml: packMl } : null,
     });
-  }, [selectedDrug, weightNum, doseNum, frequency, selectedFormulation, ageMonths]);
+  }, [selectedDrug, weightNum, doseNum, frequency, selectedFormulation, ageMonths, packMg, packMl]);
+  const fixedDose = Boolean(selectedDrug?.ageBands || selectedDrug?.weightBands);
+  const askPack = selectedFormulation != null && volumeMode(selectedFormulation) === "ask";
+  const isPowder = selectedFormulation?.form === "Injection (IV/IM)";
 
   const cappedDaily = doseCalc.dailyMg;
   const perDose = doseCalc.perDoseMg;
@@ -122,8 +134,11 @@ export default function PediatricDosageCalculator() {
     ageDays != null && scr != null ? creatinineUpperLimitForAge(ageDays) : null;
   const crElevated =
     crCutoff != null && scr != null && scr > crCutoff.limit;
+  // Bedside Schwartz was derived in children of 1–16 years; under 1 year it
+  // labels normal babies as renal failure.
+  const tooYoungForEgfr = ageMonths != null && ageMonths < 12;
   const egfr =
-    scr != null && heightCm !== "" && Number(heightCm) > 0
+    !tooYoungForEgfr && scr != null && scr > 0 && heightCm !== "" && Number(heightCm) > 0
       ? schwartzEgfr(Number(heightCm), scr)
       : null;
   const egfrInfo = egfr != null ? gfrStage(egfr) : null;
@@ -133,6 +148,9 @@ export default function PediatricDosageCalculator() {
       : null;
   const renalWarn =
     Boolean(selectedDrug?.renalAdjustment) && crElevated && egfr == null;
+  // A slipped decimal or grams typed as kg: compare with the usual weight for age.
+  const usualKg = ageMonths == null ? null : ageMonths < 12 ? (ageMonths + 9) / 2 : ageMonths < 84 ? (ageMonths / 12) * 2 + 8 : Math.min(((ageMonths / 12) * 7 - 5) / 2, 50);
+  const weightOdd = usualKg != null && weightNum > 0 && (weightNum < usualKg * 0.45 || weightNum > usualKg * 2.5);
   const weightInvalid = weight !== "" && !(Number.isFinite(weightNum) && weightNum > 0);
 
   const volumeMl = doseCalc.volumeMl;
@@ -226,6 +244,11 @@ export default function PediatricDosageCalculator() {
             />
             {weightInvalid && (
               <p className="mt-1 text-xs font-medium text-red-600">Weight must be &gt; 0</p>
+            )}
+            {weightOdd && (
+              <p className="mt-1 text-xs font-bold text-red-700">
+                Unusual for this age (about {usualKg!.toFixed(0)} kg expected) — check the weight (kg, not grams) and the age.
+              </p>
             )}
           </div>
           <div>
@@ -428,6 +451,14 @@ export default function PediatricDosageCalculator() {
                   </p>
                 );
               }
+              if (isNeonate) {
+                return (
+                  <p className="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm font-semibold text-amber-950">
+                    Newborn: Holliday–Segar does NOT apply — use day-of-life fluid
+                    protocols (start ~60 ml/kg/day, step up daily per NICU policy).
+                  </p>
+                );
+              }
               return (
                 <div className="mt-2">
                   <p className="rounded-lg border border-sky-200 bg-sky-50 p-3 text-sm font-bold text-sky-950">
@@ -444,13 +475,6 @@ export default function PediatricDosageCalculator() {
                       </li>
                     ))}
                   </ul>
-                  {isNeonate && (
-                    <p className="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-950">
-                      Neonate: Holliday–Segar does NOT apply — use day-of-life
-                      fluid protocols (start ~60 ml/kg/day, step up daily per
-                      NICU policy).
-                    </p>
-                  )}
                   <p className="mt-2 text-xs text-slate-600">
                     Use isotonic maintenance fluids with dextrose in acutely ill
                     children (hypotonic fluids risk hyponatremia). Ref:
@@ -504,6 +528,8 @@ export default function PediatricDosageCalculator() {
                   selectedDrug.formulations.find((x) => x.strengthLabel === e.target.value) ??
                   null;
                 setSelectedFormulation(next);
+                setPackMg("");
+                setPackMl("");
               }}
               className="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm outline-none focus:border-[var(--accent)]"
             >
@@ -543,17 +569,48 @@ export default function PediatricDosageCalculator() {
 
 
 
+          {askPack && !isTopicalOrNonMg && (
+            <div className="mb-4 rounded-lg border-2 border-amber-400 bg-amber-50 p-3" data-testid="pack-strength">
+              <p className="text-sm font-bold text-amber-950">
+                {isPowder ? "Powder vial: type the concentration after you make it up, to get ml" : "Strength differs between brands: type it from the bottle, to get ml"}
+              </p>
+              <div className="mt-2 flex items-center gap-2 text-sm font-semibold text-amber-950">
+                <input type="number" inputMode="decimal" min={0} aria-label="Pack strength mg" placeholder="mg" value={packMg}
+                  onChange={(e) => setPackMg(e.target.value === "" ? "" : Number(e.target.value))}
+                  className="w-24 rounded-lg border border-slate-300 px-2 py-2 text-slate-900" />
+                <span>mg in</span>
+                <input type="number" inputMode="decimal" min={0} aria-label="Pack strength ml" placeholder="ml" value={packMl}
+                  onChange={(e) => setPackMl(e.target.value === "" ? "" : Number(e.target.value))}
+                  className="w-20 rounded-lg border border-slate-300 px-2 py-2 text-slate-900" />
+                <span>ml</span>
+              </div>
+              {selectedDrug.category.toLowerCase().includes("iron") || /iron|orange|orofer/i.test(selectedDrug.id) ? (
+                <p className="mt-1 text-xs text-amber-900">Use the ELEMENTAL iron figure, not the salt.</p>
+              ) : null}
+            </div>
+          )}
+
           <SaveButton
             tool="Ped Dose"
             build={() => {
               if (!selectedDrug || !(perDose > 0)) return null;
               return {
-                title: `${selectedDrug.name} — ${weightNum ?? "?"} kg`,
+                title: `${selectedDrug.name}${weightNum > 0 ? ` — ${weightNum} kg` : ""}`,
                 detail: `${perDose.toFixed(1)} mg/dose (${frequency}), daily ${cappedDaily.toFixed(0)} mg${volumeMl != null ? `, ${volumeMl.toFixed(2)} ml/dose` : ""}${egfr != null ? ` | eGFR ${egfr}` : ""}`,
               };
             }}
           />
 
+          {scr != null && !crCutoff && (
+            <div className="mb-4 rounded-lg border border-amber-300 bg-amber-50 p-3 text-sm font-semibold text-amber-950">
+              Creatinine {scr} mg/dL entered without an age — enter the age to judge it.
+              {egfr != null && egfrInfo && (
+                <p className="mt-1">
+                  eGFR (bedside Schwartz, from 1 year): {egfr} mL/min/1.73 m² — {egfrInfo.label}. {selectedDrug.name}: {renalAction}
+                </p>
+              )}
+            </div>
+          )}
           {scr != null && crCutoff && (
             <div
               className={`mb-4 rounded-lg border p-3 text-sm ${
@@ -586,6 +643,10 @@ export default function PediatricDosageCalculator() {
                     {renalAction}
                   </p>
                 </div>
+              ) : tooYoungForEgfr ? (
+                <p className="mt-2 text-xs font-semibold">
+                  Under 1 year: no eGFR (the Schwartz formula is not valid). Judge by the trend of creatinine and urine output; dose renally cleared drugs by level / unit protocol.
+                </p>
               ) : (
                 crElevated && (
                   <p className="mt-2 text-xs">
@@ -618,7 +679,7 @@ export default function PediatricDosageCalculator() {
           ) : (
             <>
               <div className="mb-4 grid gap-4 sm:grid-cols-2">
-                <div>
+                <div className={fixedDose ? "hidden" : ""}>
                   <label className="mb-1 block text-sm font-medium text-slate-700">
                     Target dose (mg/kg/day) — editable
                   </label>
@@ -654,9 +715,17 @@ export default function PediatricDosageCalculator() {
                 </div>
               </div>
 
-              {weightNum <= 0 ? (
+              {doseCalc.blocked ? (
+                <p className="mb-4 rounded-xl border-2 border-red-600 bg-red-50 p-4 text-sm font-bold text-red-800" data-testid="dose-blocked">
+                  {doseCalc.blocked}
+                </p>
+              ) : weightNum <= 0 && !selectedDrug.ageBands ? (
                 <p className="mb-4 text-sm font-medium text-red-600">
                   Enter a valid weight (&gt; 0 kg) to calculate.
+                </p>
+              ) : doseCalc.errors.length > 0 ? (
+                <p className="mb-4 rounded-xl border-2 border-red-600 bg-red-50 p-4 text-sm font-bold text-red-800">
+                  No dose shown: {doseCalc.errors.join("; ")}
                 </p>
               ) : (
                 <div className="mb-4 rounded-xl border border-emerald-200 bg-[var(--ok-bg)] p-4">
@@ -678,7 +747,7 @@ export default function PediatricDosageCalculator() {
                   {volumeMl != null && selectedFormulation && (
                     <div className="mt-3 border-t border-emerald-200 pt-3 text-sm text-emerald-950">
                       <p>
-                        <strong>Volume per dose</strong> (using {selectedFormulation.strengthLabel}
+                        <strong>Volume per dose</strong> (using {askPack ? `${packMg} mg in ${packMl} ml` : selectedFormulation.strengthLabel}
                         ): <strong>{volumeMl.toFixed(2)} ml</strong>
                       </p>
                       {drops != null && (
@@ -714,6 +783,14 @@ export default function PediatricDosageCalculator() {
                 </div>
               )}
 
+              {doseCalc.perDoseCapped && (
+                <div className="mb-4 rounded-lg border border-red-200 bg-[var(--danger-bg)] p-3 text-sm font-semibold text-red-700">
+                  Capped at {selectedDrug.maxPerDoseMg} mg per single dose
+                </div>
+              )}
+              {selectedDrug.minAgeDays != null && ageDays == null && (
+                <p className="mb-4 text-sm font-semibold text-amber-900">Enter the age to check: {selectedDrug.minAgeReason}</p>
+              )}
               {exceedsMax && (
                 <div className="mb-4 rounded-lg border border-red-200 bg-[var(--danger-bg)] p-3 text-sm font-semibold text-red-700">
                   Capped at {selectedDrug.maxDosePerDayMg} mg/day

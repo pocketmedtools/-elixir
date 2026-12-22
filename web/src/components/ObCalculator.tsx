@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import DateDMY from "./DateDMY";
-import { usePersist } from "../lib/lastState";
+import { readLast, usePersist } from "../lib/lastState";
 import { searchDrugs } from "../clinical/clinicalData";
 import { estimateCrCl } from "../lib/creatinineClearanceMath";
 import { buildRenalDoseReport } from "../lib/renalDoseAdjust";
@@ -66,7 +66,17 @@ export default function ObCalculator() {
   // Scan (USG) covers both entries in one place: GA read on the scan, or the
   // EDD printed on the report (which back-calculates the LMP).
   const [scanMode, setScanMode] = usePersist<"ga" | "edd">("ob", "scanMode", "ga");
-  const [dateStr, setDateStr] = usePersist("ob", "dateStr", "");
+  const effMethod: ObMethod = method === "scan" && scanMode === "edd" ? "edd" : method;
+  // One date per method: an LMP must never be read as a transfer or scan date.
+  const [dates, setDates] = usePersist<Record<string, string>>("ob", "dates", () => {
+    const old = readLast("ob", "dateStr"); // entry saved before dates were kept apart
+    return typeof old === "string" && old ? { [effMethod]: old } : {};
+  });
+  const dateStr = typeof dates[effMethod] === "string" ? dates[effMethod] : "";
+  const setDateStr = (iso: string) => {
+    setManualWeeks("");
+    setDates((d) => ({ ...d, [effMethod]: iso }));
+  };
   const [cycle, setCycle] = usePersist<number | "">("ob", "cycle", 28);
   const [scanWeeks, setScanWeeks] = usePersist<number | "">("ob", "scanWeeks", "");
   const [scanDays, setScanDays] = usePersist<number | "">("ob", "scanDays", 0);
@@ -100,8 +110,6 @@ export default function ObCalculator() {
     return r.valid ? r.crCl : null;
   }, [momAge, momWeight, scr]);
 
-  const effMethod: ObMethod = method === "scan" && scanMode === "edd" ? "edd" : method;
-
   const scanGa = effMethod === "scan" ? scanGaDays(scanWeeks, scanDays) : null;
   const gaAtScan = scanGa && "days" in scanGa ? scanGa.days : null;
   const scanError = scanGa && "error" in scanGa ? scanGa.error : null;
@@ -113,7 +121,7 @@ export default function ObCalculator() {
       ? "Cycle length must be a whole number of days from 20 to 45 — no EDD until corrected."
       : null;
 
-  const result = useMemo(() => {
+  const entered = useMemo(() => {
     if (!dateStr) return null;
     if (effMethod === "scan" && gaAtScan == null) return null;
     if (cycleError) return null;
@@ -126,29 +134,31 @@ export default function ObCalculator() {
     );
   }, [effMethod, dateStr, cycleDays, cycleError, gaAtScan, today]);
 
+  // LMP vs scan comparison per ACOG CO 700 when both are entered. The allowed
+  // difference depends on the gestation by LMP on the day of the scan.
+  const redating = useMemo(() => {
+    if (effMethod !== "scan" || !entered || !lmpCompare || gaAtScan == null) return null;
+    const lmpDate = new Date(lmpCompare + "T00:00:00");
+    const lmpRes = calculateGestation("lmp", lmpDate, today, 28);
+    if (!lmpRes) return null;
+    const gaByLmp = diffDays(lmpDate, new Date(dateStr + "T00:00:00"));
+    if (gaByLmp < 0) return null;
+    const diff = Math.abs(diffDays(lmpRes.edd, entered.edd));
+    const { threshold, window } = acogRedatingThresholdDays(gaByLmp);
+    return { lmpRes, lmpEdd: lmpRes.edd, scanEdd: entered.edd, diff, threshold, window, useScan: diff > threshold };
+  }, [effMethod, entered, lmpCompare, gaAtScan, today, dateStr]);
+
+  // The headline always shows the official dating: the LMP stands unless the
+  // scan differs by more than the accepted window.
+  const lmpStands = redating != null && !redating.useScan;
+  const result = lmpStands ? redating.lmpRes : entered;
+
   // Naegele's calendar rule alongside the 280-day EDD (LMP method only).
   const naegele = useMemo(() => {
     if (effMethod !== "lmp" || !result || !dateStr) return null;
     const date = naegeleEdd(new Date(dateStr + "T00:00:00"), cycleDays);
     return { date, diff: diffDays(result.edd, date) };
   }, [effMethod, result, dateStr, cycleDays]);
-
-  // LMP vs scan comparison per ACOG CO 700 when both are entered.
-  const redating = useMemo(() => {
-    if (effMethod !== "scan" || !result || !lmpCompare || gaAtScan == null) return null;
-    const lmpRes = calculateGestation("lmp", new Date(lmpCompare + "T00:00:00"), today, 28);
-    if (!lmpRes) return null;
-    const diff = Math.abs(diffDays(lmpRes.edd, result.edd));
-    const { threshold, window } = acogRedatingThresholdDays(gaAtScan);
-    return {
-      lmpEdd: lmpRes.edd,
-      scanEdd: result.edd,
-      diff,
-      threshold,
-      window,
-      useScan: diff > threshold,
-    };
-  }, [effMethod, result, lmpCompare, gaAtScan, today]);
 
   const active = METHODS.find((m) => m.id === method)!;
 
@@ -282,6 +292,11 @@ export default function ObCalculator() {
             {effMethod === "lmp" && ` · ${cycleDays}-day cycle`}
             {effMethod === "scan" && gaAtScan != null && ` · ${Math.floor(gaAtScan / 7)}w${gaAtScan % 7}d on that day`}
           </p>
+          {lmpStands && (
+            <p className="mt-2 rounded-md border-2 border-emerald-600 bg-emerald-50 px-3 py-2 text-xs font-bold text-emerald-950" data-testid="ob-lmp-stands">
+              The scan agrees with the LMP (within {redating.threshold} days), so the LMP dating below is official — not the scan EDD.
+            </p>
+          )}
           {effMethod === "lmp" && cycleDays !== 28 && (
             <div className="mt-2 rounded-md border-2 border-amber-400 bg-amber-50 px-3 py-2 text-xs font-semibold text-amber-950">
               EDD moved {cycleDays > 28 ? "later" : "earlier"} by {Math.abs(cycleDays - 28)} day
@@ -333,7 +348,7 @@ export default function ObCalculator() {
             {method !== "lmp" && (
               <div className="rounded-md border border-slate-300 bg-white px-3 py-2">
                 <dt className="text-[11px] font-semibold uppercase tracking-wide text-slate-500">
-                  {effMethod === "scan" || effMethod === "edd"
+                  {lmpStands ? "LMP (entered)" : effMethod === "scan" || effMethod === "edd"
                     ? "LMP (calculated backwards)"
                     : "Working LMP (calculated)"}
                 </dt>
@@ -343,14 +358,14 @@ export default function ObCalculator() {
               </div>
             )}
           </dl>
-          {(effMethod === "scan" || effMethod === "edd") && (
+          {(effMethod === "scan" || effMethod === "edd") && !lmpStands && (
             <p className="mt-2 text-xs text-slate-600">
               LMP unknown? Use this calculated LMP ({formatDMY(result.derivedLmp)})
               as the working LMP for records and gestational charting —{" "}
               {effMethod === "edd"
                 ? "it is the EDD minus 280 days (Naegele reversed)."
                 : "it is the scan date minus the scan GA."}{" "}
-              (ACOG CO 700: the ultrasound dating then serves as official.)
+              (ACOG CO 700: without a reliable LMP the ultrasound dating is official.)
             </p>
           )}
           <p className="mt-3 text-xs text-slate-700">{result.note}</p>
@@ -370,7 +385,7 @@ export default function ObCalculator() {
       {result && (
         <ObWheel
           lmp={effMethod === "lmp" ? new Date(dateStr + "T00:00:00") : result.derivedLmp}
-          lmpLabel={effMethod === "lmp" ? (cycleDays === 28 ? "LMP (wk 0)" : "LMP entered") : "LMP (calculated)"}
+          lmpLabel={effMethod === "lmp" ? (cycleDays === 28 ? "LMP (wk 0)" : "LMP entered") : lmpStands ? "LMP (entered)" : "LMP (calculated)"}
           edd={result.edd}
           gaDays={result.gaWeeks * 7 + result.gaDays}
           gaLabel={result.gaLabel}
@@ -379,7 +394,7 @@ export default function ObCalculator() {
       )}
       {dateStr !== "" && !result && !cycleError && !scanError && !(effMethod === "scan" && gaAtScan == null) && (
         <p className="mt-4 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
-          That date doesn't give a plausible ongoing pregnancy (negative or
+          That date doesn't give a plausible ongoing pregnancy (in the future, or
           &gt; 45 weeks). Check the date and method.
         </p>
       )}
@@ -391,7 +406,7 @@ export default function ObCalculator() {
             result
               ? {
                   title: `GA ${result.gaLabel} · EDD ${formatDMY(result.edd)}`,
-                  detail: `From ${METHOD_NAMES[effMethod]} ${formatDMY(new Date(dateStr + "T00:00:00"))}${effMethod === "lmp" ? ` (${cycleDays}-day cycle)` : ""} · EDD ${formatDMY(result.edd)} · trimester ${result.trimester} · ${result.note}`,
+                  detail: `From ${lmpStands ? `LMP ${formatDMY(new Date(lmpCompare + "T00:00:00"))} (confirmed by scan)` : METHOD_NAMES[effMethod]} ${formatDMY(new Date(dateStr + "T00:00:00"))}${effMethod === "lmp" ? ` (${cycleDays}-day cycle)` : ""} · EDD ${formatDMY(result.edd)} · trimester ${result.trimester} · ${result.note}`,
                 }
               : null
           }
@@ -424,8 +439,8 @@ export default function ObCalculator() {
                 : "border-emerald-200 bg-emerald-50 text-emerald-950"
             }`}
           >
-            Difference {redating.diff} day{redating.diff === 1 ? "" : "s"}. At a
-            scan GA of {redating.window}, ultrasound re-dates the pregnancy when
+            Difference {redating.diff} day{redating.diff === 1 ? "" : "s"}. At
+            {" "}{redating.window} by LMP on the scan date, ultrasound re-dates the pregnancy when
             the difference exceeds {redating.threshold} days —{" "}
             {redating.useScan
               ? "USE THE ULTRASOUND EDD as the official due date."
@@ -435,7 +450,7 @@ export default function ObCalculator() {
             <table className="w-full min-w-[420px] text-xs text-slate-700">
               <thead>
                 <tr className="text-left text-[11px] uppercase tracking-wide text-slate-500">
-                  <th className="py-1 pr-2">GA at scan</th>
+                  <th className="py-1 pr-2">GA by LMP</th>
                   <th className="py-1 pr-2">Method</th>
                   <th className="py-1">Re-date if scan differs by</th>
                 </tr>
@@ -461,8 +476,9 @@ export default function ObCalculator() {
 
       {/* Drugs & comorbidities in pregnancy — one combined section */}
       {(() => {
+        const manualOk = manualWeeks !== "" && manualWeeks >= 1 && manualWeeks <= 44;
         const gaWeeks =
-          manualWeeks !== "" ? Number(manualWeeks) : result ? result.gaWeeks : null;
+          manualWeeks !== "" ? (manualOk ? Number(manualWeeks) : null) : result ? result.gaWeeks : null;
         const renal = scr !== "" && Number(scr) > 0 ? pregnancyRenalNote(Number(scr)) : null;
         const condMatches = searchPregnancyConditions(q).filter(
           (e) => !selectedConds.includes(e.condition),
@@ -485,7 +501,7 @@ export default function ObCalculator() {
               <label className="block">
                 <span className="text-xs font-semibold text-slate-700">Weeks</span>
                 <input type="number" inputMode="numeric" min={1} max={44} data-adv="2"
-                  value={manualWeeks !== "" ? manualWeeks : (result?.gaWeeks ?? "")}
+                  value={manualWeeks}
                   onChange={(e) => { const v = e.target.value; setManualWeeks(v === "" ? "" : Number(v)); }}
                   placeholder={result ? String(result.gaWeeks) : "GA"}
                   className="mt-1 w-full rounded-lg border border-slate-300 px-2 py-2 text-sm text-slate-900 outline-none focus:ring-2 focus:ring-slate-500" />
@@ -512,6 +528,15 @@ export default function ObCalculator() {
                   className="mt-1 w-full rounded-lg border border-slate-300 px-2 py-2 text-sm text-slate-900 outline-none focus:ring-2 focus:ring-slate-500" />
               </label>
             </div>
+            {manualWeeks !== "" && !manualOk && (
+              <p className="mt-1 text-xs font-bold text-red-700">Weeks must be 1–44 — not used.</p>
+            )}
+            {manualOk && result && result.gaWeeks !== manualWeeks && (
+              <p className="mt-1 text-xs font-bold text-amber-900">
+                Using {manualWeeks} wk typed here, not the calculated {result.gaWeeks} wk.{" "}
+                <button type="button" className="underline" onClick={() => setManualWeeks("")}>Use calculated</button>
+              </p>
+            )}
             {renal && (
               <p className={`mt-2 rounded-lg border p-2.5 text-xs ${renalStyle}`}>{renal.text}</p>
             )}

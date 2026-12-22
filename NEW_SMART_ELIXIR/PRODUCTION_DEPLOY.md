@@ -13,14 +13,14 @@ Quick settings:
 | Publish directory | `web/dist` |
 | Environment variable | `GROQ_API_KEY` = your `gsk_…` key |
 
-1. https://app.netlify.com/start → import `indrakumarh0012-bit/-elixir`
+1. https://app.netlify.com/start → import `pocketmedtools/-elixir`
 2. Set build settings above → deploy
 3. Add `GROQ_API_KEY` → trigger redeploy
 4. Users open your HTTPS URL in Chrome → **Install app**
 
 ## Alternative: Vercel
 
-1. Go to [https://vercel.com/new](https://vercel.com/new) and import `indrakumarh0012-bit/-elixir`
+1. Go to [https://vercel.com/new](https://vercel.com/new) and import `pocketmedtools/-elixir`
 2. Set **Root Directory** to `web`
 3. Add environment variable (server-side, **not** `VITE_`):
    - `GROQ_API_KEY` = your `gsk_…` key from https://console.groq.com/keys

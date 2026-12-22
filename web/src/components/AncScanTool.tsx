@@ -1,7 +1,7 @@
 import { usePersist } from "../lib/lastState";
 import {
   BIOMETRY_RANGE, SCAN_SCHEDULE, lagLabel, mmFromGaEquivalent, SERIAL_NOTES, UA_RANGE, assessLiquor, biometryCentile, efwCentile,
-  gaLabel, hadlockEfw, plausibleMm, plausibleEfw, BIOMETRY_LIMITS_MM, EFW_LIMITS_G, mcaPsvMoM, scanPlan, scheduleStatus, uaCentile,
+  gaLabel, hadlockEfw, plausibleMm, plausibleForGa, plausibleEfw, LIQUOR_MAX_CM, BIOMETRY_LIMITS_MM, EFW_LIMITS_G, mcaPsvMoM, scanPlan, scheduleStatus, uaCentile,
   type BiometryParam, type Centile, type DvFlow, type Tone, type UaFlow,
 } from "../lib/ancScanMath";
 import SaveButton from "./SaveButton";
@@ -138,7 +138,8 @@ export default function AncScanTool() {
     bpd: fromAge("bpd", bpd), hc: fromAge("hc", hc), ac: fromAge("ac", ac), fl: fromAge("fl", fl),
   };
   // An impossible value (typing error) is flagged and left out of every calculation.
-  const badMm = (p: BiometryParam) => !plausibleMm(p, typedVals[p]);
+  const wrongUnit = (p: BiometryParam) => plausibleMm(p, typedVals[p]) && !plausibleForGa(p, ga, typedVals[p]);
+  const badMm = (p: BiometryParam) => !plausibleMm(p, typedVals[p]) || wrongUnit(p);
   const vals: Record<BiometryParam, number | undefined> = {
     bpd: badMm("bpd") ? undefined : typedVals.bpd, hc: badMm("hc") ? undefined : typedVals.hc,
     ac: badMm("ac") ? undefined : typedVals.ac, fl: badMm("fl") ? undefined : typedVals.fl,
@@ -160,7 +161,12 @@ export default function AncScanTool() {
   const utaMean = utaRN != null && utaLN != null ? Math.round(((utaRN + utaLN) / 2) * 100) / 100 : utaRN ?? utaLN ?? null;
   const mcaPiN = num(mcaPi);
   const cpr = uaPiN && mcaPiN ? Math.round((mcaPiN / uaPiN) * 100) / 100 : null;
+  const sdpBad = num(sdp) != null && !(num(sdp)! >= 0 && num(sdp)! <= LIQUOR_MAX_CM.sdp);
+  const afiBad = num(afi) != null && !(num(afi)! >= 0 && num(afi)! <= LIQUOR_MAX_CM.afi);
   const liquor = assessLiquor(num(sdp), num(afi));
+  const prevN = num(prev);
+  const prevBad = prevN != null && !(prevN >= 0 && prevN <= 100);
+  const hcC = cent("hc"), flC = cent("fl");
   const mom = num(psv) != null ? mcaPsvMoM(ga, num(psv)!) : null;
   const acC = cent("ac");
 
@@ -169,7 +175,7 @@ export default function AncScanTool() {
     acCentile: acC?.centile ?? null,
     efwCentile: efwC?.centile ?? null,
     efwGrams: efwG,
-    prevCentile: num(prev) ?? null,
+    prevCentile: prevBad ? null : prevN ?? null,
     // PI is the standard index; use RI or S/D only when the report gives no PI.
     uaPiCentile: uaC?.centile ?? uaRiC?.centile ?? uaSdC?.centile ?? null,
     uaFlow,
@@ -180,8 +186,10 @@ export default function AncScanTool() {
     liquor,
     mcaMoM: mom,
     diabetes,
+    hcCentile: hcC?.centile ?? null,
+    flCentile: flC?.centile ?? null,
   });
-  const anyInput = acC != null || efwC != null || uaFlow !== "normal" || dv !== "normal" || liquor != null || mom != null || uaC != null || uaRiC != null || uaSdC != null;
+  const anyInput = hcC != null || flC != null || cpr != null || cprLow5 || utaHigh || acC != null || efwC != null || uaFlow !== "normal" || dv !== "normal" || liquor != null || mom != null || uaC != null || uaRiC != null || uaSdC != null;
   const sched = scheduleStatus(ga);
 
   return (
@@ -269,7 +277,7 @@ export default function AncScanTool() {
                       <div className="flex overflow-hidden rounded-md border-2 border-slate-300 text-[11px] font-black" role="radiogroup" aria-label={`${p.label} entry`}>
                         <button type="button" role="radio" aria-checked={!e.on} onClick={() => setEntry(p.id, { on: false })}
                           className={`px-2 py-0.5 ${!e.on ? "bg-slate-900 text-white" : "bg-white text-slate-700"}`}>{unit}</button>
-                        <button type="button" role="radio" aria-checked={e.on} onClick={() => !e.on && setEntry(p.id, { on: true, w: gaW, d: gaD })}
+                        <button type="button" role="radio" aria-checked={e.on} onClick={() => !e.on && setEntry(p.id, { on: true, w: Math.min(Math.max(gaW, 14), 40), d: gaD })}
                           className={`px-2 py-0.5 ${e.on ? "bg-slate-900 text-white" : "bg-white text-slate-700"}`}>wk+d</button>
                       </div>
                     </div>
@@ -294,7 +302,7 @@ export default function AncScanTool() {
                           onChange={(ev) => setters[p.id][1](ev.target.value)} className={`mt-1 ${field}`} />
                         {badMm(p.id) && (
                           <span className="mt-0.5 block text-[11px] font-bold text-red-700">
-                            Check value — expected {unit === "cm" ? `${BIOMETRY_LIMITS_MM[p.id][0] / 10}–${BIOMETRY_LIMITS_MM[p.id][1] / 10} cm` : `${BIOMETRY_LIMITS_MM[p.id][0]}–${BIOMETRY_LIMITS_MM[p.id][1]} mm`}. Not used.
+                            {wrongUnit(p.id) ? `Check the unit (mm or cm) — far from any size at ${gaLabel(ga)} wk. Not used.` : <>Check value — expected {unit === "cm" ? `${BIOMETRY_LIMITS_MM[p.id][0] / 10}–${BIOMETRY_LIMITS_MM[p.id][1] / 10} cm` : `${BIOMETRY_LIMITS_MM[p.id][0]}–${BIOMETRY_LIMITS_MM[p.id][1]} mm`}. Not used.</>}
                           </span>
                         )}
                       </>
@@ -311,6 +319,7 @@ export default function AncScanTool() {
               <label className={label}>
                 Previous AC/EFW centile — optional
                 <input type="number" inputMode="decimal" aria-label="Previous centile" value={prev} onChange={(e) => setPrev(e.target.value)} className={`mt-1 ${field}`} />
+                {prevBad && <span className="mt-0.5 block text-[11px] font-bold text-red-700">A centile is 0–100. Not used.</span>}
               </label>
             </div>
             {PARAMS.some((p) => ageEntry[p.id]?.on) && (
@@ -329,10 +338,12 @@ export default function AncScanTool() {
               <label className={label}>
                 SDP / DVP (cm) — preferred
                 <input type="number" inputMode="decimal" aria-label="SDP" value={sdp} onChange={(e) => setSdp(e.target.value)} className={`mt-1 ${field}`} />
+                {sdpBad && <span className="mt-0.5 block text-[11px] font-bold text-red-700">Check value — enter cm, not mm. Not used.</span>}
               </label>
               <label className={label}>
                 AFI (cm)
                 <input type="number" inputMode="decimal" aria-label="AFI" value={afi} onChange={(e) => setAfi(e.target.value)} className={`mt-1 ${field}`} />
+                {afiBad && <span className="mt-0.5 block text-[11px] font-bold text-red-700">Check value — enter cm, not mm. Not used.</span>}
               </label>
             </div>
           </section>
