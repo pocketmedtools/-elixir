@@ -2,6 +2,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { join, relative, resolve } from 'node:path'
 import type { Plugin } from 'vite'
 import postcss from 'postcss'
@@ -26,8 +27,9 @@ function nativeVersion(): number {
 
 /**
  * Writes version.json next to index.html: the build id plus every file the
- * installed app must download to run this version (with byte sizes, checked
- * after download so a cut-off transfer is never switched to).
+ * installed app must download to run this version, with byte size and SHA-256.
+ * Both are checked after download, so a cut-off transfer or a stale cached
+ * copy (an old index.html can have the same size) is never switched to.
  */
 function versionManifest(): Plugin {
   let outDir = 'dist'
@@ -39,12 +41,12 @@ function versionManifest(): Plugin {
     },
     closeBundle() {
       const skip = new Set(['version.json', 'sw.js', 'icon-1024.png', 'Pocket-Med.apk'])
-      const files: { p: string; s: number }[] = []
+      const files: { p: string; s: number; h: string }[] = []
       const walk = (dir: string) => {
         for (const name of readdirSync(dir)) {
           const full = join(dir, name)
           if (statSync(full).isDirectory()) walk(full)
-          else if (!skip.has(name)) files.push({ p: relative(outDir, full).split('\\').join('/'), s: statSync(full).size })
+          else if (!skip.has(name)) files.push({ p: relative(outDir, full).split('\\').join('/'), s: statSync(full).size, h: createHash('sha256').update(readFileSync(full)).digest('hex') })
         }
       }
       walk(outDir)

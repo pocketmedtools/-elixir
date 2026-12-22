@@ -10,7 +10,7 @@
 - Optional WhatsApp Cloud API for true auto-send
 
 ## GitHub repo
-https://github.com/indrakumarh0012-bit/-elixir
+https://github.com/pocketmedtools/-elixir
 
 ---
 
@@ -107,7 +107,7 @@ Put your key in `GROQ_API_KEY`, save, restart Streamlit.
 
 1. Open https://share.streamlit.io and sign in with GitHub.
 2. **New app** (first time) or open existing app:
-   - Repository: `indrakumarh0012-bit/-elixir`
+   - Repository: `pocketmedtools/-elixir`
    - Branch: `main`
    - Main file: `app.py`
 3. **Settings → Secrets** → paste **once**:
@@ -121,7 +121,7 @@ You will **not** need to enter the API key in the UI after this.
 
 ### After every new GitHub push
 Streamlit Cloud usually redeploys alone. If UI looks old:
-1. Confirm latest commit is on https://github.com/indrakumarh0012-bit/-elixir
+1. Confirm latest commit is on https://github.com/pocketmedtools/-elixir
 2. Reboot the Streamlit app
 3. Hard-refresh browser (Ctrl+F5)
 

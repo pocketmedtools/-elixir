@@ -6,7 +6,7 @@ Do these **3 steps once**. After that, Summarizer, Books, image upload, Ped Dose
 
 ## Step 1 — Deploy on Netlify (5 min)
 
-1. https://app.netlify.com/start → import **`indrakumarh0012-bit/-elixir`**
+1. https://app.netlify.com/start → import **`pocketmedtools/-elixir`**
 2. Build settings (or leave defaults — `netlify.toml` in the repo sets these):
    - Base directory: **`web`**
    - Build command: **`npm run build`**

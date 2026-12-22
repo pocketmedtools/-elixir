@@ -38,7 +38,7 @@ Deploy Smart-Elixir once on Netlify. After that, every `git push` to `main` rede
 1. On Netlify dashboard, click **Add new site** → **Import an existing project**
 2. Choose **GitHub**
 3. If asked, grant Netlify access to your repositories
-4. Select repo: **`indrakumarh0012-bit/-elixir`**
+4. Select repo: **`pocketmedtools/-elixir`**
 5. Netlify shows build settings. The repo includes **`netlify.toml` at the root** — it sets `base = "web"` automatically.
 
    **Easiest:** leave build settings at defaults and click **Deploy site**.
@@ -207,7 +207,7 @@ Confirm the deploy log shows `base: /opt/build/repo/web`, not `/opt/build/repo`.
 ## Quick reference
 
 ```
-Repo:        indrakumarh0012-bit/-elixir
+Repo:        pocketmedtools/-elixir
 Branch:      main
 Config:      netlify.toml (repo root, base = web)
 Build:       npm run build  (runs inside web/)

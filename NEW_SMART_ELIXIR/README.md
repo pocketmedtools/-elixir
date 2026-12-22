@@ -43,7 +43,7 @@ It **cannot** host the Vite/React `web/` app. So connecting the same GitHub repo
 ### Option A — Vercel (recommended for React)
 
 1. Go to [https://vercel.com/new](https://vercel.com/new)
-2. Import GitHub repo: `indrakumarh0012-bit/-elixir`
+2. Import GitHub repo: `pocketmedtools/-elixir`
 3. Set:
    - **Root Directory:** `web`
    - **Framework:** Vite
@@ -67,7 +67,7 @@ Put the real product URL from Vercel/Netlify in that banner later.
 
 ## GitHub
 
-Repo (already pushed): https://github.com/indrakumarh0012-bit/-elixir  
+Repo (already pushed): https://github.com/pocketmedtools/-elixir  
 
 New code path: `web/src/…`  
 This folder: `NEW_SMART_ELIXIR/` (documentation only)

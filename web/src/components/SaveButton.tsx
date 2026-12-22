@@ -46,6 +46,8 @@ export default function SaveButton({
       setFlash("Sign in (or sign up) in the menu, then tap Save again.");
     } else if (saveCalculation(tool, payload.title, payload.detail)) {
       setFlash(`Saved to ${profile.name}'s account ✓`);
+    } else {
+      setFlash("NOT saved — the phone's storage is full.");
     }
     window.setTimeout(() => setFlash(null), 2600);
   };

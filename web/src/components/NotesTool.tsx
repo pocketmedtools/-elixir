@@ -126,6 +126,14 @@ function ToolButton({ label, onClick, children }: { label: keyof typeof TINT; on
   );
 }
 
+/** What to tell the user when the phone refused to store something. */
+const saveProblem = (e: unknown) => ({
+  save: true,
+  text: (e as { name?: string })?.name === "QuotaExceededError"
+    ? "NOT SAVED — the phone's storage is full. Free some space (or delete old videos here), then try again."
+    : "NOT SAVED — the phone could not store this note. Copy the text somewhere safe, then reopen the app.",
+});
+
 const hasContent = (n: Note) => !!n.text.trim() || n.attachments.length > 0;
 
 function Editor({ note, savedCount, onChange, onAll, onNew }: {
@@ -138,7 +146,7 @@ function Editor({ note, savedCount, onChange, onAll, onNew }: {
   const [draft, setDraft] = useState<Note>(note);
   const [urls, setUrls] = useState<Record<string, string>>({});
   const [viewer, setViewer] = useState<string | null>(null);
-  const [msg, setMsg] = useState<{ text: string; apk?: boolean } | null>(null);
+  const [msg, setMsg] = useState<{ text: string; apk?: boolean; save?: boolean } | null>(null);
   const photoIn = useRef<HTMLInputElement>(null);
   const galleryIn = useRef<HTMLInputElement>(null);
   const videoIn = useRef<HTMLInputElement>(null);
@@ -158,6 +166,7 @@ function Editor({ note, savedCount, onChange, onAll, onNew }: {
         if (b) map[a.id] = URL.createObjectURL(b);
       }
       if (alive) setUrls((u) => ({ ...map, ...u }));
+      else Object.values(map).forEach((u) => URL.revokeObjectURL(u));
     })();
     return () => { alive = false; };
   }, [note]);
@@ -165,13 +174,19 @@ function Editor({ note, savedCount, onChange, onAll, onNew }: {
 
   // A note is stored only once it has something in it.
   const persist = useCallback(async (n: Note) => {
-    if (hasContent(n)) await saveNote(n);
-    else await deleteNote(n);
+    try {
+      if (hasContent(n)) await saveNote(n);
+      else await deleteNote(n);
+      setMsg((m) => (m?.save ? null : m));
+    } catch (e) {
+      setMsg(saveProblem(e)); // never lose a note silently
+    }
     onChange();
   }, [onChange]);
 
   const update = (patch: Partial<Note>, now = true) => {
     const next = { ...latest.current, ...patch, updatedAt: Date.now() };
+    latest.current = next; // the next change builds on this one even before a re-render
     setDraft(next);
     if (saveTimer.current) window.clearTimeout(saveTimer.current);
     if (now) persist(next);
@@ -183,14 +198,30 @@ function Editor({ note, savedCount, onChange, onAll, onNew }: {
   };
   // Leaving the tool mid-typing still saves the last words.
   useEffect(() => () => {
-    if (saveTimer.current) { window.clearTimeout(saveTimer.current); if (hasContent(latest.current)) saveNote(latest.current); }
+    if (saveTimer.current) { window.clearTimeout(saveTimer.current); if (hasContent(latest.current)) saveNote(latest.current).catch(() => {}); }
   }, []);
+  // So does switching to another app: the phone may close this one.
+  useEffect(() => {
+    const onHide = () => {
+      if (document.visibilityState !== "hidden" || !saveTimer.current) return;
+      window.clearTimeout(saveTimer.current);
+      saveTimer.current = null;
+      persist(latest.current);
+    };
+    document.addEventListener("visibilitychange", onHide);
+    return () => document.removeEventListener("visibilitychange", onHide);
+  }, [persist]);
 
   const addBlob = async (blob: Blob, name: string) => {
     const kind = kindOf(blob.type || "");
     if (!kind) { setMsg({ text: "That file type is not supported." }); return; }
     const id = newId();
-    await putBlob(id, blob);
+    try {
+      await putBlob(id, blob);
+    } catch (e) {
+      setMsg(saveProblem(e));
+      return;
+    }
     const a: Attachment = { id, kind, mime: blob.type, name, size: blob.size, createdAt: Date.now() };
     setUrls((u) => ({ ...u, [id]: URL.createObjectURL(blob) }));
     update({ attachments: [...latest.current.attachments, a] });

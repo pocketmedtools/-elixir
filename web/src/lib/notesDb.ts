@@ -36,13 +36,34 @@ function db(): Promise<IDBDatabase> {
       if (!d.objectStoreNames.contains("notes")) d.createObjectStore("notes", { keyPath: "id" });
       if (!d.objectStoreNames.contains("blobs")) d.createObjectStore("blobs");
     };
-    req.onsuccess = () => resolve(req.result);
-    req.onerror = () => reject(req.error);
+    req.onsuccess = () => {
+      const d = req.result;
+      // Phones (iOS above all) close the database while the app is in the
+      // background; reopen on next use instead of failing until a restart.
+      const drop = () => { dbPromise = null; };
+      d.onclose = drop;
+      d.onversionchange = () => { d.close(); drop(); };
+      resolve(d);
+    };
+    req.onerror = () => { dbPromise = null; reject(req.error); };
   });
   return dbPromise;
 }
 
-function run<T>(store: "notes" | "blobs", mode: IDBTransactionMode, fn: (s: IDBObjectStore) => IDBRequest<T> | void): Promise<T | undefined> {
+type StoreFn<T> = (s: IDBObjectStore) => IDBRequest<T> | void;
+
+/** Run once; if the connection turned out to be dead, reopen and retry once. */
+async function run<T>(store: "notes" | "blobs", mode: IDBTransactionMode, fn: StoreFn<T>): Promise<T | undefined> {
+  try {
+    return await attempt(store, mode, fn);
+  } catch (e) {
+    if (e instanceof DOMException && e.name === "QuotaExceededError") throw e;
+    dbPromise = null;
+    return attempt(store, mode, fn);
+  }
+}
+
+function attempt<T>(store: "notes" | "blobs", mode: IDBTransactionMode, fn: StoreFn<T>): Promise<T | undefined> {
   return db().then(
     (d) =>
       new Promise((resolve, reject) => {

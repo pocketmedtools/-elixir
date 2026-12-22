@@ -110,6 +110,12 @@ export function usePersist<T>(
   return [value, set];
 }
 
+/** Forget everything remembered, and start on Home (recovery after a crash). */
+export function resetLast(): void {
+  store = {};
+  flush();
+}
+
 /** Forget every entry of one tool ("New patient"). */
 export function clearLast(tool: string): void {
   delete data()[tool];

@@ -25,12 +25,21 @@ export interface TimerState {
 
 const KEY = "POCKETMED_TIMER";
 
+/** Damaged or half-written data starts a fresh timer instead of crashing the tool. */
+function intact(s: TimerState | null): s is TimerState {
+  return (
+    !!s?.cd && ["idle", "running", "paused", "done"].includes(s.cd.status) &&
+    Number.isFinite(s.cd.totalMs) && Number.isFinite(s.cd.remainingMs) &&
+    !!s.sw && Array.isArray(s.sw.laps) && Number.isFinite(s.sw.baseMs)
+  );
+}
+
 function load(): TimerState {
   try {
     const raw = localStorage.getItem(KEY);
     if (raw) {
       const s = JSON.parse(raw) as TimerState;
-      if (s && s.cd && s.sw) return { ...s, alarm: false, run: s.run ?? newRunClock(), segs: Array.isArray(s.segs) ? s.segs : [] };
+      if (intact(s)) return { ...s, alarm: false, run: s.run ?? newRunClock(), segs: Array.isArray(s.segs) ? s.segs : [] };
     }
   } catch {
     /* fall through to a fresh state */

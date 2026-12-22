@@ -7,7 +7,7 @@ calculation change needs tests in `web/scripts/verifyDatabases.ts` and
 
 - Website: https://pocketmedtools.github.io/-elixir/ (GitHub Pages, branch `gh-pages`)
 - APK: https://pocketmedtools.github.io/-elixir/Pocket-Med.apk (appId `com.pocketmed.app`)
-- Repo: github.com/pocketmedtools/-elixir (old name indrakumarh0012-bit/-elixir redirects)
+- Repo: github.com/pocketmedtools/-elixir
 - The active app is `web/` only. Root Python files (`app.py`, `elixir_ai.py`…) and
   `NEW_SMART_ELIXIR/` are an old Streamlit project — not shipped.
 
