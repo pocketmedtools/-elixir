@@ -1,4 +1,10 @@
-# Daily library job (20 topics a day, most-asked PYQ topics first)
+# Daily library job (60 topics a round, back to back)
+
+CHANGED 2026-12-22: the user asked to go faster and cover most topics now. This replaces the
+20-a-day rule below. Run 60 topics per round (`daily_batch.py $S 60`), and start the next round
+as soon as a round is finished, committed and its topic list posted; do not wait for the next
+firing. One writer may take several one- or two-topic batches. Stop only at a usage limit (the
+next firing resumes) or when the user says pause.
 
 User's rules (2026-11-19): target stays 10x topics per subject, but write only ~20 topics per
 day; most important DNB FM PYQ topics first, then the rest; the app must update itself (live
@@ -15,7 +21,7 @@ S = this session's current scratchpad directory (it can change after a container
    in plan/agents-today.json; SendMessage "Continue: finish your remaining topics and revision
    entries, save each, run tsc+verify, report. Do not commit."). If an id fails, launch a new
    general-purpose agent on the same prompt file. Do NOT start new topics until those finish.
-3. Otherwise (all finished): from fmprep/ run `python3 scripts/library/daily_batch.py $S 20`,
+3. Otherwise (all finished): from fmprep/ run `python3 scripts/library/daily_batch.py $S 60`,
    commit the stubs, then launch one background general-purpose agent per batch with:
    "Read your full instructions from <prompt> and carry them out exactly. Save each topic to disk
    as soon as it is written. Edit only your two assigned files; do not commit. Keep any scratch

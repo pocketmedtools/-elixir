@@ -1,1 +1,19 @@
-{"dermatology/b04":"acdf761058a0d5598","obstetrics/b10":"ad15c669364108fe8","pediatrics/b12":"afe37d567366c6732","emergency/b06":"a4bbc846a5853bc80","surgery-office/b11":"a9b3e9de12f396efe","fm-principles/b07":"ac9d60cd3d38896de","preventive/b08":"a7d75f64692214a26","respiratory/b14":"a9c905f3d6e7a2177","gastro-hepatology/b14":"a87f238f962700389","infectious-fever/b30":"a7342473893aebeb5","neurology/b08":"a4db114ddd54b4de0","psychiatry/b09":"ad44192e58b4293dd","eye-ent/b11":"aac29b22dc6950a59","gynaecology/b09":"aedd7fd8e74cbea89","symptom-approach/b06":"aea9925334628f624","geriatrics-ethics/b07":"a5d5cd006007387a2","renal-urology/b09":"a23c48a70a94fef1c"}
+{
+ "eye-ent-b12": "ab7519c0c907733e0",
+ "eye-ent-b13": "a8c7672d391e91bd2",
+ "dermatology-b05": "ad4af97efbe151e14",
+ "dermatology-b06+surgery-office-b12": "ab3aea6d4d9f46f62",
+ "fm-principles-b08+preventive-b09": "ae697243a2c2c46ef",
+ "emergency-b07": "a44e685f76c4f5757",
+ "neurology-b09": "a8c7301768f531ac8",
+ "neurology-b10+endocrine-b15": "a71d70d7af811550c",
+ "renal-urology-b10": "a8db8b5e65386d9ba",
+ "renal-urology-b11": "a7165db926a4a7699",
+ "musculoskeletal-b09": "ab255a3510c289fb2",
+ "obstetrics-b11": "a6612c338589eb4aa",
+ "pediatrics-b13": "aafe2274fc3efaaa2",
+ "symptom-approach-b07": "a9fad854425874b00",
+ "geriatrics-ethics-b08+cardiovascular-b15+respiratory-b15": "a9e8a9a90e9a49bb8",
+ "gynaecology-b10": "afd18716a07840090",
+ "psychiatry-b10": "a3d3dbdb1ed47e587"
+}
