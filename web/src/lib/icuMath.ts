@@ -244,7 +244,7 @@ export function pedMaintenanceFluids(weightKg: number): { daily: number; hourly:
   if (weightKg <= 10) { daily = 100 * weightKg; hourly = 4 * weightKg; }
   else if (weightKg <= 20) { daily = 1000 + 50 * (weightKg - 10); hourly = 40 + 2 * (weightKg - 10); }
   else { daily = 1500 + 20 * (weightKg - 20); hourly = 60 + 1 * (weightKg - 20); }
-  return { daily: Math.min(Math.round(daily), 2400), hourly: Math.round(hourly * 10) / 10 };
+  return { daily: Math.min(Math.round(daily), 2400), hourly: Math.min(Math.round(hourly * 10) / 10, 100) }; // 2400 ml/day = 100 ml/h
 }
 
 /** NICE CG174: 25–30 mL/kg/day; 20–25 for the frail/elderly, cardiac or renal impairment, malnourished. */

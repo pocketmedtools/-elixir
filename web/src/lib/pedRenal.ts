@@ -225,6 +225,21 @@ export const PED_RENAL_BANDS: Record<string, PedRenalBand[]> = {
   clotrimazole_topical: [{ minGfr: 0, action: "Topical — no renal consideration." }],
   albendazole_po: [{ minGfr: 0, action: "No renal adjustment (hepatic clearance)." }],
   montelukast_po: [{ minGfr: 0, action: "No renal adjustment." }],
+  acyclovir_iv: [
+    { minGfr: 50, action: "Normal IV dosing (q8h); keep well hydrated." },
+    { minGfr: 25, maxGfr: 49, action: "Same dose every 12 h." },
+    { minGfr: 10, maxGfr: 24, action: "Same dose every 24 h." },
+    { minGfr: 0, maxGfr: 9, action: "HALF dose every 24 h (after dialysis on dialysis days)." },
+  ],
+  levosalbutamol: [{ minGfr: 0, action: "No renal adjustment." }],
+  paracetamol_iv: [
+    { minGfr: 30, action: "No dose change." },
+    { minGfr: 0, maxGfr: 29, action: "Same dose, minimum 6-hourly interval." },
+  ],
+  nitrofurantoin_prophylaxis: [
+    { minGfr: 60, action: "Normal prophylaxis dosing." },
+    { minGfr: 0, maxGfr: 59, action: "AVOID — poor urine levels and toxicity in renal impairment." },
+  ],
   salbutamol_inh: [{ minGfr: 0, action: "Inhaled — no renal adjustment." }],
   prednisolone_po: [{ minGfr: 0, action: "No renal adjustment." }],
   omeprazole_po: [{ minGfr: 0, action: "No renal adjustment." }],
@@ -251,8 +266,9 @@ export function pedRenalAction(
       ? "Renally cleared — no validated pediatric band in this app: refer pediatric nephrology and dose by eGFR."
       : "No renal dose adjustment required for this drug.";
   }
-  for (const b of bands) {
-    if (gfr >= b.minGfr && gfr <= (b.maxGfr ?? Infinity)) return b.action;
-  }
-  return bands[0].action;
+  // Highest band whose lower limit is reached. An eGFR of 29.5 belongs to
+  // "0–29", never to a gap between whole-number bands.
+  let hit = null as (typeof bands)[number] | null;
+  for (const b of bands) if (gfr >= b.minGfr && (!hit || b.minGfr > hit.minGfr)) hit = b;
+  return (hit ?? bands.reduce((a, b) => (b.minGfr < a.minGfr ? b : a))).action;
 }

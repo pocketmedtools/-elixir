@@ -605,7 +605,7 @@ section("ICU titrations and corrections");
     const got = m.milrinoneRenalMax(c);
     if (want < 0 ? got !== null : got !== want) fail(`milrinone CrCl ${c}: ${got} want ${want}`);
   }
-  const hs: [number, number, number][] = [[8, 800, 32], [10, 1000, 40], [15, 1250, 50], [23, 1560, 63], [40, 1900, 80], [70, 2400, 110]];
+  const hs: [number, number, number][] = [[8, 800, 32], [10, 1000, 40], [15, 1250, 50], [23, 1560, 63], [40, 1900, 80], [70, 2400, 100]];
   let fok = 0;
   for (const [wt, daily, hourly] of hs) {
     const r = m.pedMaintenanceFluids(wt);
@@ -699,7 +699,7 @@ section("300-sample ped dose/renal crosscheck");
   const weights = [6, 22, 3 + (seed % 38), 10 + ((seed * 7) % 50)];
   const gfrs = [70, 25, 8 + (seed % 80)];
   // Band-dosed drugs (oseltamivir) are checked against their bands in crosscheck.ts.
-  for (const d of pediatricDrugsDB.filter((x) => !x.weightBands)) {
+  for (const d of pediatricDrugsDB.filter((x) => !x.weightBands && !x.ageBands)) {
     for (const w of weights) {
       const r = calculatePediatricDose({
         weightKg: w,
@@ -709,8 +709,8 @@ section("300-sample ped dose/renal crosscheck");
         formulation: d.formulations[0] ?? null,
       });
       // independent recomputation of the arithmetic
-      const rawDaily = d.defaultDoseMgPerKg * w;
-      const expDaily = d.maxDosePerDayMg > 0 ? Math.min(rawDaily, d.maxDosePerDayMg) : rawDaily;
+      const rawDaily = (d.lowWeight && w <= d.lowWeight.maxKg ? d.lowWeight.mgPerKgDay : d.defaultDoseMgPerKg) * w;
+      const expDaily = Math.min(d.maxDosePerDayMg > 0 ? Math.min(rawDaily, d.maxDosePerDayMg) : rawDaily, (d.maxPerDoseMg ?? Infinity) * d.defaultDosesPerDay);
       const expPer = expDaily / d.defaultDosesPerDay;
       checks++;
       if (d.defaultDoseMgPerKg > 0) {

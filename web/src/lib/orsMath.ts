@@ -84,14 +84,16 @@ export function orsPlan(
     };
   }
 
-  const infant = ageMonths != null && ageMonths < 12;
+  // No age: a child under 10 kg is treated as an infant (the slower, safer rate).
+  const assumed = ageMonths == null && weightKg != null && weightKg < 10;
+  const infant = assumed || (ageMonths != null && ageMonths < 12);
   const first = weightKg != null ? `${round25(weightKg * 30)} ml` : "30 ml/kg";
   const second = weightKg != null ? `${round25(weightKg * 70)} ml` : "70 ml/kg";
   const orsSip = weightKg != null ? `${Math.round(weightKg * 5)} ml/h` : "5 ml/kg/h";
   return {
     plan: "C",
     title: "Plan C — severe dehydration (IV fluids NOW)",
-    volumeText: `Ringer's lactate 100 ml/kg IV: first ${first} over ${infant ? "1 hour" : "30 minutes"}, then ${second} over ${infant ? "5 hours" : "2.5 hours"}${infant ? " (infant < 12 months)" : ""}.`,
+    volumeText: `Ringer's lactate 100 ml/kg IV: first ${first} over ${infant ? "1 hour" : "30 minutes"}, then ${second} over ${infant ? "5 hours" : "2.5 hours"}${assumed ? " (age not entered: infant rate used under 10 kg; from 12 months give 30 min + 2.5 h)" : infant ? " (infant < 12 months)" : ageMonths == null ? " (12 months or older; infants: 1 hour + 5 hours)" : ""}.`,
     steps: [
       "Start IV/IO immediately (NS if RL unavailable). If the radial pulse is still very weak after the first bolus, repeat it.",
       `Start ORS ${orsSip} by mouth as soon as the child can drink, alongside the IV.`,

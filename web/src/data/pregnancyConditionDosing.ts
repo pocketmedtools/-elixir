@@ -52,7 +52,7 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
     condition: "Diabetes mellitus (pre-existing, type 1 or 2)",
     aliases: ["T1DM", "T2DM", "insulin", "sugar"],
     changes: [
-      "Stop SGLT2 inhibitors, GLP-1 agonists, and sulfonylureas other than glibenclamide before or at conception; insulin is the standard; metformin may be continued.",
+      "Stop SGLT2 inhibitors, GLP-1 agonists, and all sulfonylureas before or at conception; insulin is the standard; metformin may be continued.",
       "Insulin needs often DIP around 9–16 weeks (hypoglycaemia risk — reduce basal 10–20% if lows), then RISE steadily from ~16 weeks, commonly to 1.5–2× the pre-pregnancy dose by the third trimester.",
       "Targets: fasting < 95 mg/dL, 1-h post-meal < 140, 2-h < 120; check HbA1c each trimester.",
       "Halve insulin immediately after delivery of the placenta — requirements crash to at or below pre-pregnancy doses.",
@@ -113,7 +113,7 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
     changes: [
       "Switch warfarin and all DOACs (rivaroxaban, apixaban, dabigatran) to low-molecular-weight heparin as soon as pregnancy is confirmed — ideally by 6 weeks.",
       "Treatment dose: enoxaparin 1 mg/kg every 12 h based on booking weight (dalteparin 100 IU/kg q12h).",
-      "Prophylactic dose: enoxaparin 40 mg once daily (60 mg if 90–130 kg).",
+      "Prophylactic dose: enoxaparin by booking weight — < 50 kg: 20 mg; 50–90 kg: 40 mg; 91–130 kg: 60 mg; 131–170 kg: 80 mg once daily; > 170 kg: 0.6 mg/kg/day (RCOG GTG 37a).",
       "Timing around delivery: omit LMWH once labour starts; no regional anaesthesia within 24 h of a treatment dose (12 h of a prophylactic dose).",
       "Continue anticoagulation at least 6 weeks postpartum (minimum 3 months total for an antenatal event); warfarin and LMWH are both safe in breastfeeding.",
     ],
@@ -266,7 +266,8 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
     condition: "Malaria",
     aliases: ["falciparum", "vivax", "chloroquine"],
     changes: [
-      "Uncomplicated falciparum: artemisinin combination therapy (ACT) at standard doses in ALL trimesters (WHO 2022 now includes the first trimester).",
+      "Uncomplicated falciparum, FIRST trimester: artemether-lumefantrine (the only ACT WHO recommends in the first trimester, 2022) or quinine + clindamycin per national policy. NEVER artesunate + sulfadoxine-pyrimethamine (AS+SP) in the first trimester — SP is an antifolate.",
+      "Second and third trimester: ACT at standard doses (AS+SP, or artemether-lumefantrine in the north-eastern states — Indian national policy).",
       "Severe malaria: IV artesunate at standard weight-based dosing — do not reduce the dose.",
       "Vivax: chloroquine standard 3-day course; DEFER primaquine until after delivery (fetal G6PD unknown) — give weekly chloroquine prophylaxis instead until then.",
     ],
@@ -290,7 +291,7 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
       "STOP hydroxyurea ideally 3 months before conception; stop immediately if found pregnant on it.",
       "Folic acid 5 mg daily throughout; continue penicillin prophylaxis if asplenic.",
       "Aspirin 75–150 mg from 12 weeks (pre-eclampsia risk); consider prophylactic LMWH with additional risk factors or admission.",
-      "Crises: treat aggressively — hydration, oxygen, opioid analgesia at standard doses (avoid NSAIDs after 28 weeks).",
+      "Crises: treat aggressively — hydration, oxygen, opioid analgesia at standard doses (NSAIDs: only if essential at 20–27 weeks, contraindicated from 28 weeks).",
     ],
     ref: "RCOG Green-top 61",
   },
@@ -319,10 +320,10 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
     changes: [
       "STOP methotrexate 1–3 months before conception (folic acid 5 mg after exposure); STOP leflunomide with cholestyramine washout.",
       "SAFE to continue: hydroxychloroquine, sulfasalazine (with folic acid 5 mg), azathioprine, low-dose prednisolone.",
-      "NSAIDs: avoid in the first trimester if possible and STOP by 28 weeks (ductus arteriosus).",
+      "NSAIDs: avoid in the first trimester if possible; from 20 weeks only if essential, lowest dose ≤ 48 h (fetal kidney/oligohydramnios — FDA 2020); STOP by 28 weeks (ductus arteriosus).",
       "Biologics: certolizumab has least placental transfer and can continue throughout; other TNF inhibitors usually stop in the third trimester.",
     ],
-    timed: [{ from: 28, note: "All NSAIDs contraindicated from now." }],
+    timed: [{ from: 20, to: 27, note: "NSAIDs only if essential, ≤ 48 h (fetal kidney)." }, { from: 28, note: "All NSAIDs contraindicated from now." }],
     ref: "EULAR 2016 · BSR 2023",
   },
   {
@@ -384,10 +385,10 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
     aliases: ["headache"],
     changes: [
       "Acute: paracetamol 1 g first-line; sumatriptan is acceptable when needed; anti-emetic (metoclopramide short-course) helps.",
-      "AVOID: ergotamine (uterotonic — contraindicated), aspirin analgesic doses and NSAIDs after 28 weeks, opioid overuse.",
+      "AVOID: ergotamine (uterotonic — contraindicated), aspirin analgesic doses, NSAIDs from 20 weeks (contraindicated from 28 weeks), opioid overuse.",
       "Prophylaxis if needed: propranolol 40–80 mg twice daily (lowest effective) or amitriptyline 10–25 mg at night; STOP topiramate and valproate; stop candesartan/lisinopril prophylaxis.",
     ],
-    timed: [{ from: 28, note: "NSAIDs contraindicated from now." }],
+    timed: [{ from: 20, to: 27, note: "Avoid NSAIDs (fetal kidney/oligohydramnios)." }, { from: 28, note: "NSAIDs contraindicated from now." }],
     ref: "AHS · NICE headaches",
   },
   {
@@ -508,7 +509,7 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
     changes: [
       "Folic acid 5 mg (not 400 µg) until 12 weeks; vitamin D 10 µg daily.",
       "Aspirin 75–150 mg from 12 weeks when another moderate risk factor is present.",
-      "LMWH prophylaxis doses go UP by weight band (e.g. enoxaparin 40 mg → 60 mg for 90–130 kg); reassess VTE risk at every admission.",
+      "LMWH prophylaxis doses go UP by weight band (enoxaparin 40 mg → 60 mg for 91–130 kg, 80 mg for 131–170 kg, 0.6 mg/kg/day above; only 20 mg if < 50 kg); reassess VTE risk at every admission.",
     ],
     ref: "RCOG Green-top 72 · NICE",
   },
@@ -536,7 +537,7 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
     changes: [
       "Continue pyridostigmine at the usual oral dose (may need more frequent smaller doses as gastric emptying changes); avoid IV cholinesterase inhibitors (uterine contractions).",
       "Prednisolone/azathioprine may continue; STOP mycophenolate and methotrexate.",
-      "CAUTION: magnesium sulfate (for pre-eclampsia) can precipitate severe crisis — use only for eclampsia itself with anaesthetic support; many aminoglycosides also worsen weakness.",
+      "AVOID magnesium sulfate, including for eclampsia — its neuromuscular block can precipitate crisis; use levetiracetam or phenytoin for seizures, with anaesthetic/ICU support (international MG consensus 2016); many aminoglycosides also worsen weakness.",
     ],
     ref: "International MG consensus 2020",
   },
@@ -589,7 +590,7 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
       "Tocolysis: nifedipine 20 mg oral then 10–20 mg q6–8h (first-line); avoid combining with magnesium; atosiban where available.",
       "Magnesium sulfate 4 g IV for fetal neuroprotection when delivery < 32 weeks is imminent.",
     ],
-    timed: [{ from: 24, to: 34, note: "Corticosteroid window — give betamethasone if delivery risk." }],
+    timed: [{ from: 24, to: 33, note: "Corticosteroid window — give betamethasone if delivery risk." }],
     ref: "NICE NG25 · ACOG",
   },
   {
@@ -640,7 +641,7 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
     condition: "COVID-19",
     aliases: ["coronavirus", "SARS-CoV-2"],
     changes: [
-      "Symptomatic treatment with paracetamol; avoid NSAIDs after 28 weeks as usual.",
+      "Symptomatic treatment with paracetamol; avoid NSAIDs from 20 weeks (contraindicated from 28 weeks).",
       "Hospitalised needing oxygen: prednisolone 40 mg oral/hydrocortisone IV replaces dexamethasone for maternal benefit when fetal lung maturation is NOT the aim; use dexamethasone doses only when steroids for fetal lungs are also indicated.",
       "LMWH thromboprophylaxis for admitted patients unless delivery imminent.",
     ],
