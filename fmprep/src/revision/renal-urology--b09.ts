@@ -1,6 +1,241 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
+  "renal-urology-diuretics-in-practice": {
+    checked: "2026-10",
+    updated: [
+      "ESC HF 2021 + 2023 focused update: natriuresis-guided IV loop dosing; SGLT2i Class I across EF; finerenone for T2D with CKD.",
+      "ADVOR 2022: acetazolamide 500 mg IV daily added to loop improves decongestion in acute HF.",
+      "CLOROTIC 2023: HCTZ add-on improves weight loss but more hypokalaemia and creatinine rise.",
+      "TRANSFORM-HF 2023: torsemide not superior to furosemide for mortality.",
+      "Diuretic Comparison Project 2022: chlorthalidone equals HCTZ for CV outcomes, more hypokalaemia.",
+      "CLICK 2021: chlorthalidone lowers BP in CKD G4.",
+      "ESH 2023 / ESC 2024: thiazide-like in single-pill combination; spironolactone preferred fourth drug.",
+      "FINEARTS-HF 2024: finerenone reduces HF events in HFmrEF/HFpEF.",
+    ],
+    master: {
+      heading: "Diuretics in practice - the whole topic",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Drugs increasing Na and water excretion by blocking a tubular transporter; potency set by Na reabsorbed at that site"],
+        ["Na handling", "PCT 65%, TAL 25%, DCT 5-10%, CD 2-5%; max FENa loop 20-25%, thiazide 5-8%, K-sparing 2-3%"],
+        ["Classes", "CAI (acetazolamide), osmotic (mannitol), loop (NKCC2), thiazide (NCC), ENaC blocker, MRA, V2 antagonist"],
+        ["Delivery", "Protein-bound, secreted by OAT in PCT; CKD and nephrotic need higher doses; threshold and ceiling"],
+        ["Hypertension", "Chlorthalidone 12.5-25 mg, indapamide 1.5 mg, HCTZ 12.5-25 mg OD; IHCI step 3; spironolactone 4th drug"],
+        ["Heart failure", "Loop for congestion (no mortality gain); MRA in HFrEF; IV 1-2 x oral dose in ADHF, check urine Na at 2 h"],
+        ["Ascites", "Spironolactone 100 + furosemide 40, up to 400 + 160; lose 0.5-1 kg/day"],
+        ["Electrolytes", "Loop/thiazide: low K, Mg, alkalosis, high urate; thiazide: low Na, high Ca; MRA/amiloride: high K"],
+        ["Monitoring", "Baseline U&E; repeat at 1-2 weeks after start or dose change; MRA at 1 and 4 weeks; then 3-6 monthly"],
+        ["Resistance", "Double dose, then acetazolamide (ADVOR) or thiazide/metolazone (CLOROTIC), then ultrafiltration"],
+        ["Special groups", "Elderly: hyponatraemia, falls; pregnancy: not for pre-eclampsia, avoid spironolactone; gout: avoid if possible"],
+        ["Interactions", "NSAIDs (triple whammy AKI), lithium (toxicity), digoxin (low K), trimethoprim and ACEi with MRA"],
+        ["Mimics", "Bartter = loop, Gitelman = thiazide, Liddle = treated by amiloride"],
+        ["Updates", "DCP 2022, CLICK 2021, TRANSFORM-HF 2023, FINEARTS-HF 2024, ESH 2023, ESC 2024"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Abnormal electrolytes in a patient on a diuretic",
+        caption: "Identify the drug, the electrolyte and the severity before changing anything.",
+        steps: [
+          { label: "Which diuretic, dose, and when started or changed?", detail: "Thiazide hyponatraemia peaks in first 2 weeks", tone: "decision" },
+          { label: "Sodium under 125 or symptomatic?", detail: "Stop thiazide, admit; correct no more than 8-10 mmol/L in 24 h", tone: "warn" },
+          { label: "Potassium under 3.0 or ECG change?", detail: "Admit for IV KCl; check Mg; hold digoxin", tone: "warn" },
+          { label: "Potassium over 6.0 on MRA or amiloride?", detail: "Stop MRA, ACEi review, emergency hyperkalaemia care", tone: "warn" },
+          { label: "Mild change (K 3.0-3.5, K 5.5-6.0, Na 130-134)", detail: "Adjust dose, add KCl or amiloride, or halve MRA; re-check 3-7 days" },
+          { label: "Check volume, creatinine and drug interactions", detail: "NSAIDs, lithium, trimethoprim, salt substitutes" },
+          { label: "Stable: re-check U&E in 1-2 weeks, then 3-6 monthly", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Diuretic escalation in acute heart failure (ESC 2021/2023)",
+        caption: "Double, then combine; measure natriuresis at every step.",
+        steps: [
+          { label: "IV loop at 1-2 x total daily oral dose", detail: "Furosemide 20-40 mg IV if diuretic-naive" },
+          { label: "Check urine Na at 2 h and output at 6 h", detail: "Adequate: Na over 50-70 mmol/L or over 100-150 mL/h", tone: "decision" },
+          { label: "Inadequate: double the IV loop dose", detail: "Up to about 400-600 mg/day furosemide" },
+          { label: "Still resistant: sequential nephron blockade", detail: "Acetazolamide 500 mg IV OD, or metolazone 2.5-5 mg / HCTZ 25-100 mg", tone: "warn" },
+          { label: "Refractory: ultrafiltration or dialysis", detail: "Consider inotropes if low output", tone: "warn" },
+          { label: "Euvolaemic: oral loop, MRA, SGLT2i, follow-up in 1-2 weeks", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Loop vs thiazide vs potassium-sparing",
+        columns: ["Feature", "Loop", "Thiazide", "K-sparing (MRA/ENaC)"],
+        rows: [
+          ["Site", "TAL, NKCC2", "DCT, NCC", "Collecting duct, ENaC or MR"],
+          ["Potency (max FENa)", "20-25%", "5-8%", "2-3%"],
+          ["Main use", "Oedema, acute HF", "Hypertension, stones", "HFrEF, resistant HTN, ascites"],
+          ["Potassium", "Low", "Low", "High"],
+          ["Sodium", "Mild fall", "Hyponatraemia", "Mild fall"],
+          ["Calcium", "Urine Ca up", "Urine Ca down", "Little change"],
+          ["Works in low eGFR", "Yes, higher dose", "Chlorthalidone to G4", "Caution below eGFR 30"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Diuretics** raise sodium and water excretion by blocking a tubular sodium transporter.",
+            "Sodium reabsorbed: **PCT 65%, loop 25%, DCT 5-10%, collecting duct 2-5%**.",
+            "Maximum FENa: **loop 20-25%**, thiazide 5-8%, potassium-sparing 2-3%.",
+            "**Furosemide, HCTZ, spironolactone and mannitol** are on NLEM 2022.",
+            "**IHCI** uses a thiazide-like diuretic as the third antihypertensive step.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Proximal**: acetazolamide, mannitol; **loop**: furosemide, torsemide, bumetanide (NKCC2).",
+            "**DCT**: HCTZ, chlorthalidone, indapamide, metolazone (NCC).",
+            "**Collecting duct**: amiloride, triamterene (ENaC); spironolactone, eplerenone, finerenone (MR).",
+            "**Tolvaptan** blocks V2 receptors and removes free water only.",
+            "**Bartter** mimics loop, **Gitelman** mimics thiazide, **Liddle** responds to amiloride.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Diuretics are **secreted by OAT** in the proximal tubule to reach their luminal target.",
+            "**CKD and nephrotic syndrome** need higher doses: less secretion, albumin binding in lumen.",
+            "Loops have a **threshold**: double the dose, do not repeat a failed one.",
+            "**Hypokalaemia** comes from more distal sodium delivery plus aldosterone.",
+            "**Thiazides cause hyponatraemia** because the medullary gradient stays intact.",
+            "Loops **lose calcium**; thiazides **retain calcium**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Ask **which diuretic, why, what dose** and whether it is still needed.",
+            "**Hypovolaemia**: thirst, dizziness, falls, low urine output.",
+            "**Thiazide hyponatraemia**: elderly thin woman, first 2 weeks, confusion and falls.",
+            "**Spironolactone**: gynaecomastia and breast pain in about 10% of men.",
+            "Check for **NSAIDs, lithium, digoxin, trimethoprim** and salt substitutes.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Baseline** Na, K, creatinine, glucose, urate; Mg and Ca before loops.",
+            "Repeat U&E **1-2 weeks** after starting or changing dose, then 3-6 monthly.",
+            "**MRA**: K and creatinine at 1 and 4 weeks; do not start if K over 5.0.",
+            "Acute HF: **urine Na over 50-70 mmol/L at 2 h** means adequate response.",
+            "Urine sodium is **unreliable** within 24-48 h of a diuretic dose.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Hypertension**: chlorthalidone 12.5-25 mg or indapamide 1.5 mg OD, in single-pill combination.",
+            "**Resistant hypertension**: add spironolactone 25-50 mg if K and eGFR allow.",
+            "**Chronic HF**: lowest loop dose that keeps the patient dry; MRA in HFrEF.",
+            "**Ascites**: spironolactone 100 mg plus furosemide 40 mg, up to 400 plus 160.",
+            "Prevent low K with **ACEi/ARB, amiloride, MRA or KCl**; correct magnesium too.",
+            "Do **not** give furosemide for amlodipine or venous ankle oedema.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Acute HF: **IV loop at 1-2 times oral dose**; double if natriuresis inadequate.",
+            "Resistance: add **acetazolamide 500 mg IV** or metolazone, with daily electrolytes.",
+            "Give IV furosemide **no faster than 4 mg/min** to avoid ototoxicity.",
+            "**Mannitol** 0.25-1 g/kg IV for raised ICP; hold if osmolality over 320.",
+            "Diuretics do **not** prevent or treat AKI except for fluid overload.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Elderly**: start low, give in the morning, check sodium at 1-2 weeks.",
+            "**Pregnancy**: not for pre-eclampsia; furosemide for pulmonary oedema; avoid spironolactone.",
+            "**CKD**: loops at higher doses; **chlorthalidone** still works in G4.",
+            "**Gout**: prefer losartan or CCB over a diuretic.",
+            "**Lithium**: thiazides raise levels; check lithium in 5-7 days.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Admit for **Na under 125**, K under 3.0 or over 6.0, AKI or symptomatic hypotension.",
+            "**Triple whammy**: diuretic, ACEi/ARB and NSAID together cause AKI.",
+            "**Acetazolamide** causes normal-anion-gap acidosis and stones; avoid in cirrhosis.",
+            "Long-term **HCTZ** is linked to non-melanoma skin cancer.",
+            "Confusion in a cirrhotic on diuretics suggests **encephalopathy or hepatorenal AKI**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ADVOR 2022**: acetazolamide add-on improves decongestion in acute HF.",
+            "**DCP 2022**: chlorthalidone equals HCTZ for outcomes, with more hypokalaemia.",
+            "**TRANSFORM-HF 2023**: torsemide no better than furosemide for mortality.",
+            "**FINEARTS-HF 2024**: finerenone reduces HF events in HFmrEF and HFpEF.",
+            "**ESH 2023 / ESC 2024**: spironolactone is the preferred fourth drug.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Diuretic drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Furosemide", "20-80 mg oral OD-BD; IV 1-2 x oral dose in ADHF", "Acts 6 h; long term as needed", "Low K and Mg, hypovolaemia, ototoxicity, gout"],
+            ["Torsemide", "10-20 mg oral OD", "Acts 12-16 h", "As furosemide; better oral absorption"],
+            ["Chlorthalidone", "12.5-25 mg oral OD", "Long term; half-life 40-60 h", "Hypokalaemia, hyponatraemia, gout"],
+            ["Hydrochlorothiazide", "12.5-25 mg oral OD", "Long term", "Hyponatraemia, photosensitivity, skin cancer, raises lithium"],
+            ["Indapamide SR", "1.5 mg oral OD", "Long term", "Hyponatraemia, hypokalaemia"],
+            ["Metolazone", "2.5-5 mg oral with a loop", "Short courses only", "Severe low K and Na; check U&E every 2-3 days"],
+            ["Spironolactone", "25-50 mg OD (HF, HTN); 100-400 mg (ascites)", "Long term; K at 1 and 4 weeks", "Hyperkalaemia, gynaecomastia; avoid K over 5.0"],
+            ["Finerenone", "10-20 mg oral OD by eGFR", "Long term; K at 4 weeks", "Hyperkalaemia; start only if K 4.8 or less"],
+            ["Amiloride", "5-10 mg oral OD", "Long term", "Hyperkalaemia with ACEi or CKD"],
+            ["Acetazolamide", "500 mg IV OD (ADHF); 250 mg BD oral", "3 days in ADHF", "Acidosis, paraesthesia, stones; avoid in cirrhosis"],
+            ["Mannitol 20%", "0.25-1 g/kg IV over 15-20 min", "4-6 hourly as needed", "Pulmonary oedema, AKI; not in anuria"],
+          ],
+        },
+        {
+          heading: "Electrolyte effects by class",
+          columns: ["Effect", "Loop", "Thiazide", "MRA / amiloride", "Acetazolamide"],
+          rows: [
+            ["Potassium", "Low", "Low", "High", "Low"],
+            ["Sodium", "Mild fall", "Hyponatraemia", "Mild fall", "Little change"],
+            ["Calcium", "Urine Ca up", "Urine Ca down, serum up", "Little change", "Stones"],
+            ["Magnesium", "Low", "Low", "Spared", "Little change"],
+            ["Acid-base", "Alkalosis", "Alkalosis", "Acidosis", "Acidosis"],
+            ["Uric acid", "High", "High", "Neutral", "Neutral"],
+          ],
+        },
+        {
+          heading: "Diuretic mimics - differential",
+          columns: ["Condition", "Mimics", "BP", "Urine calcium", "Clue"],
+          rows: [
+            ["Bartter syndrome", "Loop", "Normal or low", "High", "Childhood, nephrocalcinosis"],
+            ["Gitelman syndrome", "Thiazide", "Normal or low", "Low", "Low Mg; negative diuretic screen"],
+            ["Liddle syndrome", "Opposite of amiloride", "High", "Normal", "Low renin and aldosterone"],
+            ["Primary aldosteronism", "Opposite of MRA", "High", "Normal", "High aldosterone-renin ratio"],
+            ["Diuretic misuse", "Loop or thiazide", "Normal or low", "Varies", "Positive urine diuretic screen"],
+            ["Vomiting", "Alkalosis of diuretics", "Normal or low", "Normal", "Urine chloride under 20 mmol/L"],
+          ],
+        },
+      ],
+      remember: [
+        "**Double, don't repeat**: loops have a threshold dose.",
+        "**Loops Lose calcium, Thiazides Take it back**.",
+        "**Gitelman = thiazide, Bartter = loop, Liddle = amiloride**.",
+        "**100 : 40** spironolactone to furosemide for ascites, up to 400 : 160.",
+        "**U&E at 1-2 weeks** after any diuretic start; MRA at 1 and 4 weeks.",
+        "**Triple whammy**: diuretic plus ACEi/ARB plus NSAID equals AKI.",
+        "**IV furosemide 20 mg is roughly oral 40 mg**; torsemide 1:1.",
+        "Trials to quote: **ADVOR, CLOROTIC, DOSE, TRANSFORM-HF, DCP, CLICK**.",
+      ],
+    },
+  },
 };
 
 export default revision;
