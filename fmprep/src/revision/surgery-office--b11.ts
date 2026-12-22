@@ -220,6 +220,225 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "surgery-office-burns-dressing": {
+    checked: "2026-10",
+    updated: [
+      "ABA Guidelines for Burn Patient Referral 2022: tiered immediate-consultation versus consultation-recommended criteria, tele-consultation",
+      "ABA Clinical Practice Guideline on Burn Shock Resuscitation 2024: start near 2 mL/kg/%TBSA, titrate to urine output, consider albumin",
+      "WHO Burns Fact Sheet 2023: cool running water first aid, safer cooking and clean fuel",
+      "Cochrane evidence reflected: moist silver, hydrocolloid or foam dressings preferred over SSD for superficial partial-thickness burns",
+      "FDA 2022 (adults) and 2024 (children): bromelain-based enzymatic debridement for deep burns in burns units",
+    ],
+    master: {
+      heading: "Burn wound care and dressings in the office - what to write",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Tissue injury from heat, electricity, chemicals, friction or radiation; scald commonest in children, flame in adults"],
+        ["Epidemiology", "WHO about 180,000 deaths a year; India about 6-7 million burns, 1.4 lakh deaths a year (NPPMBI); women and children most affected"],
+        ["Pathophysiology", "Jackson's zones of coagulation, stasis, hyperaemia; burn conversion over 48-72 hours; moist healing faster"],
+        ["Depth", "Superficial, superficial partial (blisters, heals 7-14 days), deep partial (over 3 weeks, graft), full thickness (painless, leathery)"],
+        ["Extent", "Rule of nines in adults, Lund and Browder in children, palm with fingers 1%; exclude erythema"],
+        ["Minor burn", "Under 10% TBSA adult, under 5% child or elderly, no special area, no electrical, chemical or inhalation injury"],
+        ["First aid", "Stop burning, remove rings, cool running water 20 minutes up to 3 hours, no ice or home remedies, keep warm"],
+        ["Office care", "Analgesia, clean, leave small blisters, deroof large or tense, tetanus, no prophylactic antibiotics"],
+        ["Dressings", "Superficial: moisturiser; partial: paraffin gauze, hydrocolloid, foam or silver dressing; SSD for deep or contaminated; face open method"],
+        ["SSD", "1% cream 2-3 mm once or twice daily; pseudo-eschar, transient leucopenia; avoid sulfa allergy, late pregnancy, neonates; caution G6PD"],
+        ["Emergency", "ATLS; RL 2-4 mL/kg/%TBSA, half in 8 hours; urine 0.5 mL/kg/h adult, 1 mL/kg/h child; escharotomy"],
+        ["Complications", "Infection, conversion, toxic shock in children, hypertrophic scar, contracture, pigment change, Marjolin's ulcer"],
+        ["Follow-up", "Review 24-48 hours, then every 2-3 days; refer if not healed by 10-14 days; sunscreen 12 months; pressure garments"],
+        ["Prevention", "NPPMBI, waist-level cooking, LPG via PM Ujjwala, cotton clothing, geyser below 50 degrees C, cool-cover-call"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Office approach to a fresh burn",
+        steps: [
+          { label: "Stop burning and cool", detail: "Running water 20 minutes; remove rings; no ice", tone: "good" },
+          { label: "Airway, mechanism and special areas", detail: "Inhalation, electrical, chemical, face, hands, perineum, joints", tone: "decision" },
+          { label: "Any red flag: refer or admit", detail: "10% TBSA adult, 5% child, full thickness, circumferential, abuse", tone: "warn" },
+          { label: "Estimate depth and TBSA", detail: "Pinprick, capillary refill; palm with fingers is 1%; exclude erythema" },
+          { label: "Clean, blisters, analgesia, tetanus", detail: "Leave small blisters; paracetamol plus ibuprofen; Td with or without TIG" },
+          { label: "Dressing by depth", detail: "Non-adherent, hydrocolloid, foam or silver; SSD if deep or contaminated" },
+          { label: "Review at 24-48 hours", detail: "Re-assess depth; refer if not healed by 10-14 days", tone: "decision" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Dressing ladder by burn depth",
+        steps: [
+          { label: "Erythema only", detail: "Moisturiser or aloe vera; no dressing", tone: "good" },
+          { label: "Superficial partial, clean", detail: "Paraffin gauze, hydrocolloid or foam; change every 2-3 days" },
+          { label: "Partial, larger or exuding", detail: "Silver dressing left 3-7 days" },
+          { label: "Deep or contaminated", detail: "SSD 1% once or twice daily; refer for assessment", tone: "decision" },
+          { label: "Deep partial or full thickness", detail: "Burns unit: excision and grafting", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Topical silver agents compared",
+        columns: ["Feature", "Silver sulfadiazine", "Mafenide", "Silver nitrate 0.5%"],
+        rows: [
+          ["Eschar penetration", "Poor", "Good", "Poor"],
+          ["Pain", "Painless", "Painful", "Painless"],
+          ["Key toxicity", "Transient leucopenia", "Metabolic acidosis", "Hyponatraemia"],
+          ["Other", "Pseudo-eschar; avoid neonates", "Ear cartilage burns", "Black staining"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "A **burn** is injury from heat, electricity, chemicals, friction or radiation.",
+            "**Scalds** are commonest in children; **flame burns** in adults.",
+            "India has about **6-7 million burns** and 1.4 lakh deaths a year.",
+            "Healing within **14 days** rarely scars; over **21 days** often forms hypertrophic scar.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Jackson's zones**: coagulation (dead), stasis (salvageable) and hyperaemia (recovers).",
+            "The zone of stasis can die over **48-72 hours**; this is burn conversion.",
+            "**Ice**, drying and infection deepen a burn; cool water saves tissue.",
+            "Superficial burns heal from **hair follicles and sweat glands**.",
+            "**Moist dressings** let epithelium migrate faster than under a dry scab.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Superficial**: red, no blisters, painful; heals in 3-7 days; not counted in TBSA.",
+            "**Superficial partial**: blisters, moist, brisk refill; heals in 7-14 days.",
+            "**Deep partial**: blotchy, sluggish refill, less sensation; over 3 weeks; needs graft.",
+            "**Full thickness**: leathery, painless, no refill; heals only by grafting.",
+            "**Rule of nines** for adults; **palm with fingers is 1%**; Lund and Browder for children.",
+            "**Minor burn**: under 10% TBSA adult, under 5% child, no special area.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Record the **time, agent, contact duration** and first aid given.",
+            "Smoke in a closed room, hoarseness or soot suggest **inhalation injury**.",
+            "**Pinprick**: sharp means superficial; dull or absent means deep.",
+            "**Glove-and-stocking scalds** with sharp margins suggest child abuse.",
+            "Ask about **sulfonamide allergy**, G6PD deficiency, pregnancy and tetanus status.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Cool running water for 20 minutes**, useful up to 3 hours; never ice.",
+            "No **ghee, toothpaste or turmeric**; cover with cling film or a clean cloth.",
+            "**Paracetamol and ibuprofen** by weight for pain.",
+            "Leave **small intact blisters**; deroof large, tense or ruptured ones.",
+            "Give **tetanus toxoid**; add immunoglobulin if unimmunised.",
+            "**No prophylactic oral antibiotics** for minor burns.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Superficial burns need only **moisturiser or aloe vera**.",
+            "Superficial partial burns: **paraffin gauze, hydrocolloid or foam**, changed every 2-3 days.",
+            "**Silver dressings** can stay 3-7 days and hurt less at changes.",
+            "**SSD 1%**, 2-3 mm layer, once or twice daily for deep or contaminated burns.",
+            "SSD slows superficial healing, forms **pseudo-eschar** and causes transient leucopenia.",
+            "Face: **open method** with ointment; hands: elevate, safe position, early movement.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Follow **ATLS ABCDE**; give 100% oxygen if inhalation or CO poisoning is suspected.",
+            "IV fluids over **20% TBSA adult** or 10-15% child: RL 2-4 mL/kg/%TBSA.",
+            "Give **half in the first 8 hours** from the time of the burn.",
+            "Target urine **0.5 mL/kg/hour** in adults and **1 mL/kg/hour** in children.",
+            "**Escharotomy** for circumferential burns that compromise perfusion or breathing.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Children**: refer at 5% TBSA, watch for toxic shock and abuse, avoid SSD under 2 months.",
+            "**Elderly**: deeper burns; revised Baux score is age plus TBSA plus 17 for inhalation.",
+            "**Diabetic neuropathy**: painless deep foot burns; refer early.",
+            "**Pregnancy**: avoid SSD near term; protect maternal oxygenation and volume.",
+            "**Chemical eye burn**: irrigate at least 30 minutes until pH is neutral.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Infection**: spreading redness, pus, smell, fever; treat with cephalexin for 5-7 days.",
+            "**Toxic shock syndrome**: fever, rash, diarrhoea and shock on days 2-4 in children.",
+            "**Hypertrophic scar**: pressure garments about 25 mmHg for 6-12 months.",
+            "**Contractures** across joints; splint in anti-deformity positions.",
+            "**Marjolin's ulcer** is squamous cancer in an old burn scar.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review at **24-48 hours** to re-assess depth.",
+            "Refer any burn **not healed by 10-14 days**.",
+            "Same-day referral for special areas, electrical, chemical, inhalation and suspected abuse.",
+            "After healing: moisturiser, massage and **sunscreen for 12 months**.",
+            "**ABA 2022** tiers referral and supports tele-consultation with photographs.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs and dressings for office burns",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Silver sulfadiazine 1% cream", "2-3 mm layer topically once or twice daily", "Until healed or grafted", "Pseudo-eschar, leucopenia; avoid sulfa allergy, late pregnancy, neonates"],
+            ["Silver dressing", "Sheet applied to wound", "Changed every 3-7 days", "Staining, cost"],
+            ["Paraffin gauze", "Single layer under gauze", "Changed every 2-3 days", "May stick when dry"],
+            ["Paracetamol", "15 mg/kg orally 6 hourly (adult 1 g)", "While painful", "Liver toxicity in overdose"],
+            ["Ibuprofen", "10 mg/kg orally 8 hourly (adult 400 mg)", "3-5 days", "Gastritis, AKI if dehydrated"],
+            ["Cephalexin", "500 mg orally 6 hourly", "5-7 days, infection only", "Allergy, diarrhoea"],
+            ["Tetanus immunoglobulin", "250 IU IM", "Single dose with Td if unimmunised", "Local pain"],
+          ],
+        },
+        {
+          heading: "Burn depth",
+          columns: ["Depth", "Look", "Refill and pain", "Heals"],
+          rows: [
+            ["Superficial", "Red, no blisters", "Brisk, painful", "3-7 days"],
+            ["Superficial partial", "Blisters, moist pink", "Brisk, very painful", "7-14 days"],
+            ["Deep partial", "Blotchy red-white", "Sluggish, reduced", "Over 3 weeks, graft"],
+            ["Full thickness", "Leathery white or black", "Absent, painless", "Graft only"],
+          ],
+        },
+        {
+          heading: "Office or refer",
+          columns: ["Feature", "Office", "Refer"],
+          rows: [
+            ["TBSA adult", "Under 10%", "10% or more"],
+            ["TBSA child or elderly", "Under 5%", "5% or more"],
+            ["Site", "Trunk, limbs", "Face, hands, feet, genitalia, perineum, joints"],
+            ["Mechanism", "Scald, flame, contact", "Electrical, chemical, inhalation"],
+            ["Healing", "By 10-14 days", "Not healed by 2 weeks"],
+          ],
+        },
+      ],
+      remember: [
+        "Cool the burn, warm the patient - 20 minutes of running water, never ice.",
+        "Palm with fingers is 1%; never count erythema.",
+        "Children: Lund and Browder, not the rule of nines.",
+        "Pinprick sharp - superficial; dull - deep.",
+        "Two-week rule: not healed by 10-14 days, refer.",
+        "SSD - leucopenia; mafenide - acidosis; silver nitrate - hyponatraemia.",
+        "Small scald, sick child on day 2-4: toxic shock syndrome.",
+        "Cool, cover, call - first aid for the public.",
+      ],
+    },
+  },
 };
 
 export default revision;

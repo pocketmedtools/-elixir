@@ -211,6 +211,212 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "obstetrics-previous-caesarean": {
+    checked: "2026-10",
+    updated: [
+      "ACOG Practice Bulletin 205 (2019): TOLAC for one or two low transverse scars; no misoprostol at term; mechanical ripening acceptable",
+      "NICE NG192 Caesarean birth (2021, updated 2024): balanced counselling and support for informed choice of VBAC or repeat caesarean",
+      "MFMU VBAC calculator (Grobman 2021): race and ethnicity removed from prediction",
+      "RCOG Green-top 45 (2015, under revision): 72-75% success and 0.5% rupture remain the quoted figures",
+      "WHO abortion care 2022 and FIGO 2023: misoprostol regimens usable for termination or IUFD with a previous scar",
+      "NFHS-5 (2019-21): India caesarean rate 21.5%, 47% in private facilities",
+    ],
+    master: {
+      heading: "Pregnancy after previous caesarean - the whole topic",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "TOLAC is planned labour after CS; VBAC its success; ERCS the planned repeat caesarean"],
+        ["Burden", "NFHS-5 CS 21.5% (public 14%, private 47%); Robson group 5 largest contributor"],
+        ["Success", "72-75% overall; 85-90% with previous vaginal birth; about 40% if all adverse factors"],
+        ["Rupture risk", "0.5% after one LSCS in spontaneous labour; 2-3 fold with induction; classical 2-9%; two LSCS about 1.4%"],
+        ["Contraindications", "Previous rupture, classical or T/J incision, praevia, other indication for CS; three or more CS usually ERCS"],
+        ["History", "Indication, incision type from notes, complications, previous vaginal birth, inter-delivery interval"],
+        ["Antenatal", "Early dating, placental site at anomaly scan, PAS screen if low anterior, decision documented by 36 weeks"],
+        ["Counselling", "VBAC benefits vs rupture 0.5%; ERCS maternal death 13 vs 4 per 100,000; accreta 11-40-61% with praevia"],
+        ["Place", "FRU or CEmONC with 24x7 OT, blood bank, anaesthetist, continuous CTG, neonatal resuscitation"],
+        ["Intrapartum", "IV access, cross-match, continuous CTG, partograph, oxytocin only after senior review, epidural allowed"],
+        ["Induction", "Sweep, Foley catheter, amniotomy, low-dose oxytocin; no misoprostol at term; PGE2 only with caution"],
+        ["Rupture", "Abnormal CTG first; pain between contractions, bleeding, haematuria, loss of station, shock; category 1 CS"],
+        ["ERCS", "At 39+0 weeks or later; steroids if earlier; cefazolin 2 g IV prophylaxis"],
+        ["Follow-up", "Spacing 18-24 months, PPIUCD or tubectomy at CS, accurate operation note"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "From booking to mode of birth after one caesarean",
+        steps: [
+          { label: "Booking: obtain previous operation note", detail: "Indication, incision, complications, prior vaginal birth, interval" },
+          { label: "Any contraindication to TOLAC?", tone: "decision", detail: "Rupture, classical or T/J scar, praevia, other CS indication" },
+          { label: "Yes: plan ERCS", tone: "warn", detail: "Classical scar 36-37 weeks; otherwise 39+0 weeks" },
+          { label: "No: counsel VBAC vs ERCS", detail: "Success 72-75%, rupture 0.5%; MFMU calculator; written leaflet" },
+          { label: "Anomaly scan: placenta over scar?", tone: "decision", detail: "Low anterior: specialist scan for accreta spectrum" },
+          { label: "Decision documented by 36 weeks", detail: "Plan for labour before ERCS date; birth plan to FRU with 102/108" },
+          { label: "TOLAC at FRU or ERCS at 39 weeks", tone: "good", detail: "Continuous CTG, cross-match, senior team informed" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Induction ladder with a uterine scar",
+        steps: [
+          { label: "Membrane sweep from 39-40 weeks", tone: "good", detail: "Safe; may avoid formal induction" },
+          { label: "Foley catheter balloon for unripe cervix", detail: "30-80 mL; preferred mechanical method" },
+          { label: "Amniotomy once cervix favourable", detail: "Then reassess contractions" },
+          { label: "Low-dose oxytocin after senior review", tone: "decision", detail: "1-2 mU/min, increase every 30 minutes; avoid tachysystole" },
+          { label: "Dinoprostone only after consultant counselling", tone: "warn", detail: "Higher rupture than mechanical methods" },
+          { label: "Misoprostol at term: contraindicated", tone: "warn", detail: "High rupture rate; ERCS if induction unsuitable" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Scar dehiscence versus uterine rupture",
+        columns: ["Feature", "Dehiscence", "Rupture"],
+        rows: [
+          ["Layers involved", "Myometrium, serosa intact", "Full thickness including serosa"],
+          ["Symptoms", "Usually silent", "Severe pain, bleeding, shock"],
+          ["CTG", "Usually normal", "Prolonged deceleration or bradycardia"],
+          ["Presenting part", "Station unchanged", "Loss of station, fetal parts palpable"],
+          ["Diagnosis", "Found at repeat caesarean", "Clinical emergency, laparotomy"],
+          ["Outcome", "Benign", "Hysterectomy, HIE, perinatal death possible"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**TOLAC** is planned labour after a previous caesarean; **VBAC** is its successful vaginal birth.",
+            "**ERCS** is the planned repeat caesarean at or after 39+0 weeks.",
+            "**NFHS-5**: India caesarean rate 21.5%, nearly half of private-sector births.",
+            "**Success** 72-75% overall, 85-90% after a previous vaginal birth.",
+            "**Rupture** about 0.5% (1 in 200) after one lower-segment scar in spontaneous labour.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Higher success**: prior vaginal birth, non-recurring indication, spontaneous labour, BMI under 30.",
+            "**Lower success**: previous dystocia, induction, obesity, EFW 4 kg or more, beyond 40 weeks.",
+            "**Higher rupture**: classical scar, induction, inter-delivery interval under 18 months, two or more scars.",
+            "**MFMU calculator** (2021) predicts success without race or ethnicity.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Suitable**: one or two low transverse scars, singleton cephalic, no other indication.",
+            "**Contraindicated**: previous rupture, classical or T/J incision, placenta praevia.",
+            "**Three or more caesareans**: usually ERCS.",
+            "**Not contraindications**: twins, obesity, suspected macrosomia, breech for ECV.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Take the **indication**, incision type and complications from the operation note.",
+            "**Skin scar** does not reveal the uterine incision type.",
+            "Check **placental site** at the anomaly scan; low anterior needs accreta assessment.",
+            "Confirm **presentation** and plan at 36 weeks.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Counsel** at booking and document the decision by 36 weeks.",
+            "**VBAC benefits**: no surgery, quick recovery, fewer praevia and accreta later.",
+            "**TOLAC risks**: rupture 0.5%, emergency caesarean 25-30%, HIE about 8 per 10,000.",
+            "**ERCS risks**: maternal death 13 vs 4 per 100,000, neonatal breathing problems, rising accreta risk.",
+            "**Accreta with praevia**: 11%, 40%, 61% after one, two, three previous caesareans.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Deliver at an **FRU** with 24x7 theatre, blood bank, anaesthetist and neonatal care.",
+            "In labour: **IV line**, cross-match, continuous CTG, partograph, senior informed.",
+            "**Oxytocin** only after senior review; epidural is allowed.",
+            "**Induction**: sweep, Foley balloon, amniotomy, low-dose oxytocin; no misoprostol at term.",
+            "**Rupture**: abnormal CTG first, then pain, bleeding, haematuria, loss of station, shock.",
+            "Rupture needs **category 1 laparotomy**, repair or hysterectomy, and neonatal team.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**ECV** for breech is allowed after one low transverse caesarean.",
+            "**Twins** with cephalic first twin can have TOLAC.",
+            "**Early pregnancy**: scan to exclude caesarean scar ectopic.",
+            "**Second-trimester termination** with a scar can use misoprostol regimens with care.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Women labouring with a scar at a **PHC** are referred to an FRU with a skilled attendant.",
+            "**Spacing** of at least 18-24 months before the next pregnancy.",
+            "Offer **PPIUCD** or tubectomy at caesarean under the family planning programme.",
+            "Every discharge summary states **indication, incision and complications**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ACOG PB 205 (2019)**: TOLAC for one or two low transverse scars.",
+            "**NICE NG192 (updated 2024)**: support informed choice of VBAC or repeat caesarean.",
+            "**MFMU calculator 2021** removed race and ethnicity.",
+            "**WHO Robson** audit and Labour Care Guide help prevent the first caesarean.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs around TOLAC and repeat caesarean",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Oxytocin", "1-2 mU/min IV, increase by 1-2 mU/min every 30 minutes", "Until 3-4 contractions in 10 minutes", "Tachysystole, rupture; senior decision with a scar"],
+            ["Dinoprostone gel", "0.5 mg intracervical", "Repeat 6-hourly if needed", "Higher rupture risk; consultant counselling only"],
+            ["Misoprostol", "Not used for term induction with a scar", "Second trimester only, reduced-dose regimens", "High rupture rate at term"],
+            ["Cefazolin", "2 g IV (3 g if over 120 kg)", "Single dose within 60 minutes of incision", "Allergy: clindamycin plus gentamicin"],
+            ["Carbetocin", "100 micrograms IV slowly", "Single dose after birth at caesarean", "Hypotension, flushing"],
+            ["Tranexamic acid", "1 g IV over 10 minutes", "Within 3 hours of birth; repeat once after 30 minutes", "Avoid in active thromboembolism"],
+            ["Betamethasone", "12 mg IM, two doses 24 hours apart", "If ERCS planned before 39 weeks", "Neonatal hypoglycaemia"],
+          ],
+        },
+        {
+          heading: "Planned VBAC versus planned ERCS",
+          columns: ["Outcome", "Planned VBAC", "Planned ERCS"],
+          rows: [
+            ["Vaginal birth", "72-75%", "None"],
+            ["Uterine rupture", "About 0.5%", "About 0.02%"],
+            ["Maternal death", "About 4 per 100,000", "About 13 per 100,000"],
+            ["Perinatal death", "About 4 per 10,000", "About 1 per 10,000"],
+            ["Neonatal respiratory problems", "2-3%", "3-4%"],
+            ["Future praevia and accreta", "Lower", "Rises with each caesarean"],
+          ],
+        },
+        {
+          heading: "Selection for TOLAC",
+          columns: ["Group", "Examples", "Plan"],
+          rows: [
+            ["Favourable", "One LSCS for breech or fetal distress, prior vaginal birth", "Offer TOLAC"],
+            ["Needs senior counselling", "Two LSCS, twins, induction, BMI over 30, big baby", "TOLAC or ERCS by choice"],
+            ["Contraindicated", "Previous rupture, classical or T/J scar, praevia", "ERCS"],
+            ["Usually ERCS", "Three or more caesareans", "ERCS unless consultant plan"],
+          ],
+        },
+      ],
+      remember: [
+        "**72-75 and 1 in 200**: VBAC success and rupture risk.",
+        "**CTG first**: abnormal fetal heart is the earliest rupture sign.",
+        "**Skin scar lies**: always read the operation note.",
+        "**No miso at term** with a scar; Foley plus oxytocin instead.",
+        "**ERCS at 39+0** to cut neonatal breathing problems.",
+        "**Accreta 11-40-61** with praevia after one, two, three caesareans.",
+        "**Decide by 36, deliver at an FRU**.",
+      ],
+    },
+  },
 };
 
 export default revision;
