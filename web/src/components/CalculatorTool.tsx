@@ -14,7 +14,8 @@ const KEYS: { k: string; kind?: "op" | "fn" | "eq" }[][] = [
 const isOp = (c: string) => "+−×÷".includes(c);
 
 export default function CalculatorTool() {
-  const [expr, setExpr] = usePersist("calc", "expr", "");
+  const [exprNow, setExpr] = usePersist("calc", "expr", "");
+  const expr = exprNow;
   const [history, setHistory] = usePersist<string[]>("calc", "history", []);
 
   const live = expr ? evaluate(expr) : null;
@@ -26,13 +27,19 @@ export default function CalculatorTool() {
     press(k);
   };
 
+  // After "=", a digit starts a new sum; an operator carries on with the answer.
+  const [answered, setAnswered] = usePersist("calc", "answered", false);
   const press = (k: string) => {
+    const fresh = answered && /^([0-9.]|\( \))$/.test(k);
+    if (answered && k !== "=") setAnswered(false);
+    const expr = fresh ? "" : exprNow;
     if (k === "AC") return setExpr("");
     if (k === "⌫") return setExpr((e) => e.slice(0, -1));
     if (k === "=") {
       const r = evaluate(expr);
       if (r == null) return;
       setHistory((h) => [`${expr} = ${formatResult(r)}`, ...h].slice(0, 5));
+      if (!/e/i.test(String(r))) setAnswered(true);
       return setExpr(/e/i.test(String(r)) ? expr : String(r));
     }
     if (k === "( )") {

@@ -39,7 +39,7 @@ export default function RegimenAnalyzerUI() {
 
   const suggestions = useMemo(() => searchDrugs(drugQuery), [drugQuery]);
 
-  const patientReady = ageYears !== "" && ageYears > 0 && weightKg !== "" && weightKg > 0;
+  const patientReady = ageYears !== "" && ageYears > 0 && ageYears <= 120 && weightKg !== "" && weightKg > 0 && weightKg <= 400;
   const patient: PatientProfile = useMemo(
     () => ({
       ageYears: ageYears === "" ? 0 : ageYears,
@@ -405,7 +405,7 @@ export default function RegimenAnalyzerUI() {
                         key={`${g.type}-${i}`}
                         className="rounded-lg border border-yellow-200 bg-yellow-50 p-3 text-sm text-yellow-900"
                       >
-                        <p className="font-bold">{g.type}</p>
+                        <p className="font-bold">{g.drugName ? `${g.drugName} — ` : ""}{g.type}</p>
                         <p className="mt-1">{g.ruleDescription}</p>
                         <p className="mt-1 font-semibold">
                           Recommendation: {g.recommendation}
@@ -475,7 +475,13 @@ export default function RegimenAnalyzerUI() {
                     : "Enter age, weight, and creatinine"}
                 </strong>
               </p>
-              {report.renalAlerts.length === 0 ? (
+              {report.estimatedCrClMlMin == null ? (
+                <p className="mt-2 rounded-lg border-2 border-red-600 bg-red-50 p-3 text-sm font-bold text-red-800">
+                  {report.ageCategory === "pediatric"
+                    ? "Under 18: adult CrCl and adult doses do not apply — use the Ped Dose tool."
+                    : "Kidney function NOT checked — enter a valid creatinine (0.1–30 mg/dL). No kidney-dose warnings can be shown."}
+                </p>
+              ) : report.renalAlerts.length === 0 ? (
                 <p className="mt-2 text-sm text-slate-500">
                   No renal adjustment flags at current CrCl.
                 </p>
@@ -487,7 +493,7 @@ export default function RegimenAnalyzerUI() {
                       className="rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm text-amber-950"
                     >
                       <p className="font-bold">
-                        {r.drugName} — CrCl below {r.renalAdjustmentLimit} mL/min
+                        {r.drugName}
                       </p>
                       <p className="mt-1">{r.note}</p>
                     </li>
@@ -603,7 +609,7 @@ export default function RegimenAnalyzerUI() {
                           </span>
                         </div>
                         <p className="mt-0.5 text-xs text-slate-600">
-                          {d.drugClass} · {d.standardDose}
+                          {d.drugClass} · {report.ageCategory === "pediatric" ? "adult dose not shown (under 18)" : d.standardDose}
                           {d.anticholinergic ? " · anticholinergic" : ""}
                         </p>
                         {d.alternatives && (

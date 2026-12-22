@@ -9,7 +9,9 @@ import {
   correctionFactor,
   dkaRate,
   regimenSplit,
-  tddPerKgRange,
+  allowedRegimens,
+  insulinWeightOk,
+  startingTdd,
   vriiiRate,
   type DmType,
   type Regimen,
@@ -42,34 +44,34 @@ export default function InsulinTool() {
   const [setting, setSetting] = usePersist<Setting>("insulin", "setting", "adult");
   const [mode, setMode] = usePersist<"opd" | "infusion">("insulin", "mode", "opd");
   const [dm, setDm] = usePersist<DmType>("insulin", "dm", "t2");
-  const [regimen, setRegimen] = usePersist<Regimen>("insulin", "regimen", "basal");
+  const [chosenRegimen, setRegimen] = usePersist<Regimen>("insulin", "regimen", "basal");
   const [weight, setWeight] = usePersist<number | "">("insulin", "weight", "");
   const [fbs, setFbs] = usePersist<number | "">("insulin", "fbs", "");
   const [ppbs, setPpbs] = usePersist<number | "">("insulin", "ppbs", "");
   const [grbs, setGrbs] = usePersist<number | "">("insulin", "grbs", "");
   const [egfrLow, setEgfrLow] = usePersist("insulin", "egfrLow", false);
 
-  const w = weight === "" ? null : Number(weight);
+  const weightBad = weight !== "" && !insulinWeightOk(Number(weight), setting);
+  const w = weight === "" || weightBad ? null : Number(weight);
+  // Type 1 and children always need mealtime insulin: basal-only is never offered.
+  const allowed = allowedRegimens(setting, dm);
+  const regimen: Regimen = allowed.includes(chosenRegimen) ? chosenRegimen : "basalBolus";
 
-  const tdd = useMemo(() => {
-    if (w == null) return null;
-    const { low, high, note } = tddPerKgRange(setting, dm, regimen);
-    const factor = egfrLow ? 0.75 : 1;
-    const lowU = Math.round(low * w * factor);
-    const highU = Math.round(high * w * factor);
-    const floor = regimen === "basal" && setting === "adult" && dm === "t2" ? 10 : 1;
-    const mid = Math.max(Math.round(((low + high) / 2) * w * factor), floor);
-    return { lowU: Math.max(lowU, floor), highU: Math.max(highU, floor), mid, note };
-  }, [w, setting, dm, regimen, egfrLow]);
+  const tdd = useMemo(
+    () => (w == null ? null : startingTdd(w, setting, dm, regimen, egfrLow)),
+    [w, setting, dm, regimen, egfrLow],
+  );
 
   const split = tdd ? regimenSplit(regimen, tdd.mid, setting) : null;
-  const fbsAdvice = fbs === "" ? null : basalTitration(Number(fbs));
-  const ppbsAdvice = ppbs === "" ? null : bolusTitration(Number(ppbs));
+  const splitSum = split ? split.reduce((a, s) => a + s.units, 0) : 0;
+  const tooSmall = tdd != null && splitSum > tdd.mid * 1.25;
+  const fbsAdvice = fbs === "" ? null : basalTitration(Number(fbs), setting);
+  const ppbsAdvice = ppbs === "" ? null : bolusTitration(Number(ppbs), setting);
   const rapid = regimen !== "splitMixed";
   const cf = tdd ? correctionFactor(tdd.mid, rapid) : null;
   const icr = tdd ? carbRatio(tdd.mid, rapid) : null;
   const corr = tdd && grbs !== "" ? correctionDose(Number(grbs), tdd.mid, 150, rapid) : null;
-  const vriii = mode === "infusion" && grbs !== "" ? vriiiRate(Number(grbs)) : null;
+  const vriii = mode === "infusion" && setting === "adult" && grbs !== "" ? vriiiRate(Number(grbs)) : null;
   const dka = mode === "infusion" && w != null ? dkaRate(w, setting) : null;
 
   return (
@@ -95,7 +97,8 @@ export default function InsulinTool() {
         <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
           <label className="block"><span className={label}>Weight (kg)</span>
             <input type="number" inputMode="decimal" min={2} step="0.5" value={weight}
-              onChange={(e) => setWeight(num(e.target.value))} className={input} /></label>
+              onChange={(e) => setWeight(num(e.target.value))} className={input} />
+            {weightBad && <span className="mt-1 block text-xs font-bold text-red-700">Check the weight ({setting === "child" ? "2" : "25"}–300 kg) — no dose shown.</span>}</label>
           <label className="block"><span className={label}>FBS (mg/dL)</span>
             <input type="number" inputMode="numeric" data-adv="3" value={fbs}
               onChange={(e) => setFbs(num(e.target.value))} className={input} /></label>
@@ -119,7 +122,7 @@ export default function InsulinTool() {
               </>
             )}
             <select value={regimen} onChange={(e) => setRegimen(e.target.value as Regimen)} className={`${input} mt-0 w-auto flex-1`}>
-              {(Object.keys(REGIMEN_LABELS) as Regimen[]).map((r) => (
+              {allowed.map((r) => (
                 <option key={r} value={r}>{REGIMEN_LABELS[r]}</option>
               ))}
             </select>
@@ -146,7 +149,14 @@ export default function InsulinTool() {
           )}
 
           {/* 3. Regimen split */}
-          {split && tdd && (
+          {tooSmall && (
+            <section className={`mt-4 ${card}`}>
+              <p className="text-sm font-bold text-red-800">
+                The day's total ({tdd!.mid} U) is too small to split with a pen or syringe — each part would round up to an overdose. Use diluted insulin or a pump under a paediatric endocrinologist.
+              </p>
+            </section>
+          )}
+          {split && tdd && !tooSmall && (
             <section className={`mt-4 ${card}`}>
               <h3 className="text-base font-bold text-slate-900">2. Doses & timing — {REGIMEN_LABELS[regimen]}</h3>
               <ul className="mt-2 space-y-2">
@@ -207,7 +217,7 @@ export default function InsulinTool() {
             </ol>
           </section>
 
-          {tdd && split && (
+          {tdd && split && !tooSmall && (
             <SaveButton
               tool="Insulin"
               build={() => ({
@@ -234,15 +244,27 @@ export default function InsulinTool() {
 
           {dka && (
             <section className={`mt-4 ${card}`}>
-              <h3 className="text-base font-bold text-slate-900">2. DKA / HHS rate ({w} kg)</h3>
+              <h3 className="text-base font-bold text-slate-900">2. {setting === "child" ? "DKA" : "DKA (and mixed DKA/HHS)"} rate ({w} kg)</h3>
               <p className="mt-2 text-2xl font-bold text-slate-900">
                 {setting === "child" ? `${dka.low}–${dka.high}` : dka.low} U/h
                 <span className="ml-2 text-sm font-semibold text-slate-600">= same ml/h at 1 U/ml</span>
               </p>
               <ul className="mt-2 list-decimal space-y-1.5 pl-5 text-sm text-slate-800">
+                {setting === "adult" && (
+                  <li className="font-semibold text-red-900">Pure HHS (no significant ketones): HALF this — 0.05 U/kg/h = {Math.round(0.05 * w! * 10) / 10} U/h, only after fluids have been started (ADA/EASD 2024).</li>
+                )}
                 <li>{setting === "child" ? "Children: 0.05–0.1 U/kg/h, NO IV bolus (cerebral edema risk); start insulin only AFTER 1 h of fluids." : "Adults: 0.1 U/kg/h (an initial 0.1 U/kg bolus is optional)."}</li>
-                <li>Target fall 50–70 mg/dL/h; add 5–10% dextrose to fluids once glucose &lt; 250 and CONTINUE insulin until ketones clear and the gap closes.</li>
-                <li>K⁺ rules: &lt; 3.3 hold insulin and replace K first; 3.3–5.3 add 20–40 mEq/L to fluids; &gt; 5.3 no K until it falls with urine output.</li>
+                {setting === "adult" ? (
+                  <>
+                    <li>Target fall 50–70 mg/dL/h. Once glucose &lt; 250: add 5–10% dextrose AND reduce insulin to 0.05 U/kg/h ({Math.round(0.05 * w! * 10) / 10} U/h); continue until ketones clear and the gap closes.</li>
+                    <li>K⁺ (ADA/EASD 2024): &lt; 3.5 HOLD insulin and replace K⁺ first; 3.5–5.0 add 10–20 mmol to each litre (older protocols 20–40); &gt; 5.0 no K⁺, recheck 2-hourly.</li>
+                  </>
+                ) : (
+                  <>
+                    <li>Target fall 36–90 mg/dL/h. Once glucose falls to 250–300 add 5–10% dextrose and CONTINUE insulin until the acidosis resolves (ISPAD 2022).</li>
+                    <li>K⁺ (ISPAD 2022): add 40 mmol/L to fluids when insulin starts; if K⁺ is low replace at once, and delay insulin if &lt; 3.0; if high, wait for urine output.</li>
+                  </>
+                )}
                 {setting === "child" && (
                   <li className="font-semibold text-red-900">Cerebral edema: headache, falling sensorium or bradycardia during DKA treatment → 3% NaCl 3–5 ml/kg over 10–15 min, slow the fluids, call PICU.</li>
                 )}
@@ -252,20 +274,25 @@ export default function InsulinTool() {
 
           <section className={`mt-4 ${card}`}>
             <h3 className="text-base font-bold text-slate-900">3. Ward variable-rate scale (non-DKA) — target 140–180</h3>
-            {vriii ? (
+            {setting === "child" ? (
+              <p className="mt-2 rounded-lg border border-red-200 bg-red-50 p-3 text-sm font-bold text-red-900">
+                Not for children: these units per hour are adult doses. Use a weight-based paediatric protocol (usually 0.02–0.05 U/kg/h, titrated hourly) with the paediatric team.
+              </p>
+            ) : vriii ? (
               <p className={`mt-2 rounded-lg border p-3 text-sm font-semibold ${BAND[vriii.band]}`}>
                 GRBS {grbs}: {vriii.rate != null && vriii.rate > 0 ? `run ${vriii.rate} U/h (${vriii.rate} ml/h). ` : ""}{vriii.text}
               </p>
             ) : (
               <p className="mt-2 text-sm text-slate-600">Enter the Random/GRBS value above to get the rate.</p>
             )}
-            <div className="mt-3 overflow-x-auto">
+            <div className={`mt-3 overflow-x-auto ${setting === "child" ? "hidden" : ""}`}>
               <table className="w-full min-w-[380px] text-xs text-slate-700">
                 <thead><tr className="text-left text-[11px] uppercase tracking-wide text-slate-500">
                   <th className="py-1 pr-2">GRBS (mg/dL)</th><th className="py-1">Rate (U/h)</th></tr></thead>
                 <tbody>
                   <tr className="border-t border-slate-100"><td className="py-1 pr-2">&lt; 70</td><td className="py-1 font-semibold text-red-700">STOP + treat hypo</td></tr>
-                  <tr className="border-t border-slate-100"><td className="py-1 pr-2">70–140</td><td className="py-1">0.5</td></tr>
+                  <tr className="border-t border-slate-100"><td className="py-1 pr-2">70–99</td><td className="py-1 font-semibold">HOLD, recheck 30–60 min</td></tr>
+                  <tr className="border-t border-slate-100"><td className="py-1 pr-2">100–140</td><td className="py-1">0.5</td></tr>
                   <tr className="border-t border-slate-100"><td className="py-1 pr-2">141–180</td><td className="py-1">1</td></tr>
                   <tr className="border-t border-slate-100"><td className="py-1 pr-2">181–250</td><td className="py-1">2</td></tr>
                   <tr className="border-t border-slate-100"><td className="py-1 pr-2">251–300</td><td className="py-1">3</td></tr>

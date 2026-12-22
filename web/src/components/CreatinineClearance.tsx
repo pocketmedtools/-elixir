@@ -76,7 +76,6 @@ export default function CreatinineClearance() {
             type="number"
             min={1}
             max={110}
-            data-adv="2"
             value={age}
             onChange={(e) => setAge(numOrEmpty(e.target.value))}
             className="mt-1 w-full rounded-lg border border-[var(--line)] px-3 py-2"
@@ -125,7 +124,9 @@ export default function CreatinineClearance() {
               onChange={(e) => {
                 const next = e.target.value as "mg/dL" | "µmol/L";
                 setUnit(next);
-                setCreatinine(next === "mg/dL" ? 1.2 : 106);
+                // Convert what was typed; never invent a value.
+                if (creatinine !== "" && next !== unit)
+                  setCreatinine(next === "mg/dL" ? Math.round((creatinine / 88.4) * 100) / 100 : Math.round(creatinine * 88.4));
               }}
               className="rounded-lg border border-[var(--line)] bg-slate-50 px-2 py-2 text-sm"
             >

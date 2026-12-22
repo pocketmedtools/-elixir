@@ -122,7 +122,7 @@ export default function App() {
       const el = e.target;
       if (!(el instanceof HTMLInputElement)) return;
       const adv = Number(el.dataset.adv);
-      if (!adv) return;
+      if (!adv || el.inputMode === "decimal") return; // more digits may follow the point
       if (el.value.replace(/\D/g, "").length < adv) return;
       const scope = el.closest("main") ?? document.body;
       const fields = Array.from(

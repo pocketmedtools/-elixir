@@ -61,12 +61,17 @@ export function estimateCrCl(input: CrClInput): CrClResult {
       : null;
 
   if (!Number.isFinite(age) || age <= 0) errors.push("Age must be > 0");
+  else if (age < 18) errors.push("Cockcroft–Gault is for adults (18+). For a child use the Ped Dose tool (Schwartz eGFR)");
   if (!Number.isFinite(weight) || weight <= 0) errors.push("Weight must be > 0");
   if (!Number.isFinite(creat) || creat <= 0) {
     errors.push("Creatinine must be > 0");
   }
   if (age > 120) errors.push("Age unrealistically high");
   if (weight > 400) errors.push("Weight unrealistically high");
+  if (creat > 0 && (unit === "mg/dL" ? creat < 0.1 : creat < 9)) {
+    errors.push(unit === "mg/dL" ? "Creatinine below 0.1 mg/dL — check the value" : "Creatinine below 9 µmol/L — did you mean mg/dL?");
+  }
+  if (height != null && (height < 100 || height > 250)) errors.push("Height must be in cm (100–250), or leave it blank");
   if (unit === "mg/dL" && creat > 30) errors.push("Creatinine (mg/dL) unusually high");
   if (unit === "µmol/L" && creat > 3000) {
     errors.push("Creatinine (µmol/L) unusually high");

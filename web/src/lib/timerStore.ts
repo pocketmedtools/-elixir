@@ -154,6 +154,11 @@ if (typeof window !== "undefined") {
   // A timer that ended while the app was closed: show it as finished, quietly.
   const ended = cdTick(state.cd, Date.now());
   if (ended !== state.cd) set(finished(state.cd, ended, false));
+  // After a reopen the phone blocks sound until a tap: use the first tap while
+  // a timer runs, so its alarm can still ring.
+  document.addEventListener("pointerdown", () => {
+    if (state.cd.status === "running" && audio?.state !== "running") unlockAudio();
+  }, true);
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") check();
   });

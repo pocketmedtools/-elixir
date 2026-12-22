@@ -106,7 +106,7 @@ export default function BmiCalculator() {
           )}
           <label className="block">
             <span className={label}>Age (years)</span>
-            <input type="number" inputMode="numeric" min={2} max={110} data-adv="2" value={age}
+            <input type="number" inputMode="numeric" min={2} max={110} value={age}
               onChange={(e) => setAge(num(e.target.value))} className={input} />
           </label>
           <label className="block">
@@ -172,8 +172,8 @@ export default function BmiCalculator() {
         <SaveButton
           tool="BMI"
           build={() => ({
-            title: `BMI ${bmi} kg/m²`,
-            detail: `${cls.label} · weight ${weight} kg, height ${effHeight} cm${waist !== "" ? `, waist ${waist} cm` : ""}`,
+            title: `BMI ${bmi} kg/m²${child != null ? ` — child ${childAgeYears} y` : ""}`,
+            detail: `${child != null ? `${child.label} (z ${child.z} SD)` : cls.label} · weight ${weight} kg, height ${effHeight} cm${waist !== "" ? `, waist ${waist} cm` : ""}`,
           })}
         />
       )}

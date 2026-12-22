@@ -527,13 +527,8 @@ export const RENAL_DOSE_BANDS: Record<string, RenalDoseBand[]> = {
   ],
 };
 
-function urgencyFor(crCl: number, limit?: number): RenalDoseReport["urgency"] {
-  if (limit == null) return "none";
-  if (crCl >= limit) return "none";
-  if (crCl >= limit * 0.5) return "caution";
-  if (crCl >= 10) return "adjust";
-  return "avoid";
-}
+/** A band that forbids the drug (says so at the start of its text). */
+export const bandForbids = (action: string) => /^(stop|avoid|contraindicated|do not|not recommended)/i.test(action.trim());
 
 function bandsForDrug(drug: DrugRecord): RenalDoseBand[] {
   if (RENAL_DOSE_BANDS[drug.id]) return RENAL_DOSE_BANDS[drug.id];
@@ -581,36 +576,20 @@ export function searchRenalDrugs(query: string): DrugRecord[] {
 
 export function buildRenalDoseReport(drug: DrugRecord, crCl: number): RenalDoseReport {
   const bands = bandsForDrug(drug);
-  const limit = drug.renalAdjustmentLimit;
-  const adjustmentRequired = limit != null && crCl < limit;
-  const urgency = urgencyFor(crCl, limit);
   const active = activeBand(bands, crCl);
+  // The band in force is the single source of truth: badge, text and "standard
+  // dose" line can no longer contradict each other.
+  const isTop = active != null && bands.every((b) => b.minCrCl <= active.minCrCl);
+  const adjustmentRequired = active != null && !isTop;
+  const urgency: RenalDoseReport["urgency"] = !adjustmentRequired
+    ? "none"
+    : bandForbids(active.action) ? "avoid" : crCl < 30 ? "adjust" : "caution";
 
   const recommendations: string[] = [];
-  if (active) {
-    recommendations.push(`At CrCl ${crCl} mL/min: ${active.action}`);
-  }
-  if (drug.renalNote && adjustmentRequired) {
-    recommendations.push(drug.renalNote);
-  }
-  if (!adjustmentRequired && limit != null) {
-    recommendations.push(
-      `CrCl ≥ ${limit} mL/min — standard dosing generally acceptable: ${drug.standardDose}`,
-    );
-  }
-  if (limit == null && !active && drug.renalNote) {
-    recommendations.push(drug.renalNote);
-  }
+  if (active) recommendations.push(`At CrCl ${crCl} mL/min: ${active.action}`);
+  if (drug.renalNote && (adjustmentRequired || !active)) recommendations.push(drug.renalNote);
 
-  return {
-    drug,
-    crCl,
-    adjustmentRequired,
-    urgency,
-    standardDose: drug.standardDose,
-    bands,
-    recommendations,
-  };
+  return { drug, crCl, adjustmentRequired, urgency, standardDose: drug.standardDose, bands, recommendations };
 }
 
 export const URGENCY_STYLES: Record<

@@ -1,6 +1,7 @@
 /**
  * Calculator expression evaluator (no eval). Supports + − × ÷, parentheses,
- * decimals, unary minus and postfix % (divide by 100). Results are rounded to
+ * decimals, unary minus and % (after + or − a percentage of the number before
+ * it, otherwise divide by 100). Results are rounded to
  * 12 significant digits so 0.1 + 0.2 shows 0.3.
  */
 
@@ -38,11 +39,17 @@ export function evaluate(src: string): number | null {
   const output: (number | string)[] = [];
   const ops: string[] = [];
   let prev: Tok | null = null;
-  for (const tk of toks) {
+  for (let k = 0; k < toks.length; k++) {
+    const tk = toks[k];
     if (tk.t === "num") output.push(tk.v);
     else if (tk.t === "%") {
       if (!prev || (prev.t !== "num" && prev.t !== ")" && prev.t !== "%")) return null;
-      output.push("%");
+      // "200 + 10%" means 10% OF 200 (as on a phone calculator); "200 × 10%" is × 0.1.
+      const top = ops[ops.length - 1];
+      const next = toks[k + 1];
+      const ends = !next || next.t === ")" || (next.t === "op" && PREC[next.v] === 1);
+      const lone = prev.t === "num" && (k < 2 || toks[k - 2].t === "op");
+      output.push((top === "+" || top === "-") && ends && lone ? "%of" : "%");
     } else if (tk.t === "op") {
       const unary = !prev || prev.t === "op" || prev.t === "(";
       if (unary) {
@@ -72,7 +79,10 @@ export function evaluate(src: string): number | null {
   const st: number[] = [];
   for (const x of output) {
     if (typeof x === "number") st.push(x);
-    else if (x === "%" || x === "neg") {
+    else if (x === "%of") {
+      if (st.length < 2) return null;
+      st.push((st[st.length - 2] * st.pop()!) / 100);
+    } else if (x === "%" || x === "neg") {
       if (!st.length) return null;
       const a = st.pop()!;
       st.push(x === "%" ? a / 100 : -a);

@@ -3,6 +3,7 @@ import {
   MMOL_TO_MGDL,
   RISK_ENHANCERS,
   formatPct,
+  ldlProblem,
   pceRisk,
   preventRisk,
   riskBand,
@@ -72,6 +73,7 @@ const DECISION_STYLE: Record<StatinAdvice["decision"], string> = {
   start: "bg-red-700",
   consider: "bg-amber-600",
   no: "bg-emerald-800",
+  continue: "bg-slate-900",
 };
 
 export default function AscvdTool() {
@@ -98,7 +100,8 @@ export default function AscvdTool() {
   const toMg = (v: number | "") => (v === "" ? null : unit === "mmol" ? v * MMOL_TO_MGDL : v);
   const tc = toMg(tcIn);
   const hdl = toMg(hdlIn);
-  const ldl = toMg(ldlIn);
+  const ldlBad = ldlProblem(toMg(ldlIn), tc);
+  const ldl = ldlBad ? null : toMg(ldlIn);
 
   const egfr =
     kidney === "egfr"
@@ -117,10 +120,12 @@ export default function AscvdTool() {
 
   const plan =
     age !== "" && (known || (dm !== "" && (pce != null || ldl != null)))
-      ? statinPlan({ age, dm: dm === true, ldl, pce: pce?.ok ? pce.risk : null, enhancers: enh.length, ascvd: known })
+      ? statinPlan({ age, dm: dm === true, ldl, pce: pce?.ok ? pce.risk : null, enhancers: enh.length, ascvd: known, onStatin: statin === true })
       : null;
 
-  const advice = plan ? statinAdvice(plan) : null;
+  const advice = plan && age !== ""
+    ? statinAdvice(plan, { onStatin: statin === true, age, sex: sex || undefined, egfr, asian: race === "other" })
+    : null;
   const band = pce?.ok ? riskBand(pce.risk) : null;
 
   const unitLabel = unit === "mg" ? "mg/dL" : "mmol/L";
@@ -154,7 +159,7 @@ export default function AscvdTool() {
         <div className="mt-3 grid grid-cols-2 gap-3">
           <label className="block">
             <span className={label}>Age (years)</span>
-            <input type="number" inputMode="numeric" data-adv="2" value={age} onChange={(e) => setAge(num(e.target.value))} className={input} />
+            <input type="number" inputMode="numeric" value={age} onChange={(e) => setAge(num(e.target.value))} className={input} />
           </label>
           <div>
             <span className={label}>Sex</span>
@@ -194,6 +199,7 @@ export default function AscvdTool() {
             <input type="number" inputMode="decimal" value={ldlIn} onChange={(e) => setLdl(num(e.target.value))} className={input} aria-label={`LDL cholesterol ${unitLabel}`} />
           </label>
         </div>
+        {ldlBad && <p className="mt-1 text-xs font-bold text-red-700">{ldlBad} Not used.</p>}
 
         <label className="mt-3 block">
           <span className={label}>Systolic BP (mmHg)</span>
@@ -204,7 +210,7 @@ export default function AscvdTool() {
           <div><span className={label}>On BP treatment</span><Choice value={bpTx === "" ? null : bpTx} onChange={setBpTx} options={YES_NO} ariaLabel="On BP treatment" /></div>
           <div><span className={label}>Diabetes</span><Choice value={dm === "" ? null : dm} onChange={setDm} options={YES_NO} ariaLabel="Diabetes" /></div>
           <div><span className={label}>Current smoker</span><Choice value={smoker === "" ? null : smoker} onChange={setSmoker} options={YES_NO} ariaLabel="Current smoker" /></div>
-          <div><span className={label}>On statin (PREVENT)</span><Choice value={statin === "" ? null : statin} onChange={setStatin} options={YES_NO} ariaLabel="On statin" /></div>
+          <div><span className={label}>Already on a statin</span><Choice value={statin === "" ? null : statin} onChange={setStatin} options={YES_NO} ariaLabel="On statin" /></div>
         </div>
 
         <p className="mt-4 text-xs font-black uppercase tracking-wide text-slate-500">Optional — only for the PREVENT second opinion</p>
@@ -252,7 +258,7 @@ export default function AscvdTool() {
           <ul className="mt-1 list-disc pl-5">{pce.errors.map((e) => <li key={e}>{e}</li>)}</ul>
         </section>
       )}
-      {advice && (known || pce?.ok) && (
+      {advice && (known || pce?.ok || plan?.withoutRisk) && (
         <section className="mt-4 overflow-hidden rounded-xl border-2 border-slate-900 bg-white" data-testid="answer">
           {known ? (
             <div className="bg-slate-900 px-4 py-3 text-white">
@@ -279,6 +285,9 @@ export default function AscvdTool() {
                 <p className="mt-0.5 text-base font-extrabold leading-snug text-slate-900" data-testid="statin-dose">{advice.dose}</p>
               </>
             )}
+            {advice.warnings.map((w) => (
+              <p key={w} className="mt-2 rounded-md border-2 border-red-600 bg-red-50 px-2 py-1.5 text-xs font-bold text-red-800">{w}</p>
+            ))}
             <p className="mt-2 text-xs font-semibold leading-snug text-slate-600">{advice.followUp}</p>
           </div>
         </section>
@@ -340,7 +349,7 @@ export default function AscvdTool() {
           )}
           {!known && !(band === "borderline" && dm === false && age !== "" && age <= 75 && (ldl == null || (ldl >= 70 && ldl < 190))) && <div className="mt-3">{enhancerBox("Risk enhancers (favour a statin at borderline/intermediate risk).")}</div>}
           <p className="mt-3 text-[11px] leading-snug text-slate-500">
-            Risk: 2013 ACC/AHA Pooled Cohort Equations (same as MDCalc). Advice: 2018 AHA/ACC multisociety cholesterol guideline. PREVENT: Khan SS et al., Circulation 2024.
+            Risk: 2013 ACC/AHA Pooled Cohort Equations (same as MDCalc). Advice: 2018 AHA/ACC multisociety cholesterol guideline (a 2026 update based on PREVENT exists and uses lower thresholds — check it for borderline decisions). PREVENT: Khan SS et al., Circulation 2024.
           </p>
         </details>
       )}

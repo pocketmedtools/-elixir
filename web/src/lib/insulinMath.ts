@@ -44,9 +44,32 @@ export function tddPerKgRange(
 
 export type RegimenSplit = { when: string; insulin: string; units: number }[];
 
-/** Split a chosen TDD across the regimen. Rounded to whole units. */
+/** Regimens that are safe to start for this patient: type 1 and children always need mealtime insulin. */
+export function allowedRegimens(setting: Setting, dm: DmType): Regimen[] {
+  return setting === "child" || dm === "t1"
+    ? ["basalBolus", "splitMixed", "premix"]
+    : ["basal", "basalPlus", "basalBolus", "premix", "splitMixed"];
+}
+
+/** Believable weights; anything else gives no dose. */
+export function insulinWeightOk(kg: number, setting: Setting): boolean {
+  return Number.isFinite(kg) && kg >= (setting === "child" ? 2 : 25) && kg <= 300;
+}
+
+/** Starting total daily dose. The usual 10 U basal minimum is dropped when the dose is being reduced for frailty / low eGFR. */
+export function startingTdd(kg: number, setting: Setting, dm: DmType, regimen: Regimen, reduce: boolean) {
+  if (!insulinWeightOk(kg, setting)) return null;
+  const { low, high, note } = tddPerKgRange(setting, dm, regimen);
+  const f = reduce ? 0.75 : 1;
+  const floor = regimen === "basal" && setting === "adult" && dm === "t2" && !reduce ? 10 : 1;
+  const u = (x: number) => Math.max(Math.round(x * kg * f), floor);
+  return { lowU: u(low), highU: u(high), mid: u((low + high) / 2), note };
+}
+
+/** Split a chosen TDD across the regimen: whole units, half units for small children. */
 export function regimenSplit(regimen: Regimen, tdd: number, setting: Setting): RegimenSplit {
-  const r = (x: number) => Math.max(1, Math.round(x));
+  const half = setting === "child" && tdd < 20;
+  const r = (x: number) => (half ? Math.max(0.5, Math.round(x * 2) / 2) : Math.max(1, Math.round(x)));
   switch (regimen) {
     case "basal":
       return [{ when: "Bedtime (same time daily)", insulin: "Glargine / degludec / detemir or NPH", units: r(tdd) }];
@@ -96,8 +119,15 @@ export function carbRatio(tdd: number, rapid = true): number | null {
 export type TitrationAdvice = { band: "normal" | "caution" | "alert"; text: string };
 
 /** Basal titration driven by fasting glucose (ADA treat-to-target style). */
-export function basalTitration(fbs: number): TitrationAdvice | null {
+export function basalTitration(fbs: number, setting: Setting = "adult"): TitrationAdvice | null {
   if (!(fbs > 20) || fbs > 1000) return null;
+  if (setting === "child") {
+    // Percent steps only: 2–4 units is a 40% change for a toddler.
+    if (fbs < 70)
+      return { band: "alert", text: `FBS ${fbs} — HYPOGLYCEMIA. Treat now (0.3 g/kg fast glucose, recheck in 15 min). Reduce the basal dose by 10–20% and look for the cause.` };
+    if (fbs <= 144) return { band: "normal", text: `FBS ${fbs} is at target for a child (70–144, ISPAD). Continue the current basal dose.` };
+    return { band: fbs <= 180 ? "caution" : "alert", text: `FBS ${fbs} above target. Increase basal by about 10% (at most 20%) every 2–3 days, only if there is no night-time hypoglycaemia; check ketones if > 250 or unwell. Decide with the paediatric diabetes team.` };
+  }
   if (fbs < 70)
     return {
       band: "alert",
@@ -117,8 +147,13 @@ export function basalTitration(fbs: number): TitrationAdvice | null {
 }
 
 /** Bolus/premix titration driven by post-prandial (2-h) glucose. */
-export function bolusTitration(ppbs: number): TitrationAdvice | null {
+export function bolusTitration(ppbs: number, setting: Setting = "adult"): TitrationAdvice | null {
   if (!(ppbs > 20) || ppbs > 1200) return null;
+  if (setting === "child") {
+    if (ppbs < 70) return { band: "alert", text: `Post-meal ${ppbs} — hypoglycemia. Treat now; reduce that meal's bolus by 10–20% and review carbohydrate and activity.` };
+    if (ppbs <= 180) return { band: "normal", text: `Post-meal ${ppbs} is at target (< 180). Continue the current bolus dose.` };
+    return { band: ppbs <= 250 ? "caution" : "alert", text: `Post-meal ${ppbs} above target. Increase that meal's bolus by about 10% every 2–3 days (or adjust the carb ratio); check ketones if > 250 or unwell.` };
+  }
   if (ppbs < 70)
     return {
       band: "alert",
@@ -145,7 +180,7 @@ export function correctionDose(
   rapid = true,
 ): number | null {
   const cf = correctionFactor(tdd, rapid);
-  if (cf == null || !(grbs > target)) return null;
+  if (cf == null || !(grbs > target) || grbs > 1000) return null;
   return Math.round(((grbs - target) / cf) * 2) / 2;
 }
 
@@ -162,6 +197,8 @@ export function vriiiRate(grbs: number): { rate: number | null; text: string; ba
       text: "STOP insulin. Give 15–20 g IV glucose over 10–15 min — 10% dextrose 150–200 ml or 25% dextrose 60–80 ml (child: 2 ml/kg 10% dextrose) — recheck in 15 min (JBDS / ADA).",
       band: "alert",
     };
+  if (grbs < 100)
+    return { rate: 0, text: "HOLD the infusion — below target. Recheck in 30–60 min and restart at 0.5 U/h once ≥ 100. Type 1: never leave without insulin — continue basal insulin, or run 0.5 U/h with IV dextrose.", band: "caution" };
   if (grbs <= 140) return { rate: 0.5, text: "0.5 U/h — at/near target; watch for drift down.", band: "normal" };
   if (grbs <= 180) return { rate: 1, text: "1 U/h — target band 140–180.", band: "normal" };
   if (grbs <= 250) return { rate: 2, text: "2 U/h — recheck in 1 h.", band: "caution" };
