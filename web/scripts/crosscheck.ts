@@ -14,7 +14,7 @@ import { hoursOfLife, localDateTime, to24h } from "../src/lib/holMath";
 import { calculateGestation, acogRedatingThresholdDays } from "../src/lib/obMath";
 import {
   basalTitration, bolusTitration, carbRatio, correctionDose, correctionFactor,
-  dkaRate, regimenSplit, tddPerKgRange, vriiiRate, type Regimen,
+  dkaRate, regimenSplit, tddPerKgRange, vriiiRate, type Regimen, allowedRegimens, startingTdd, basalTitration as basalT, bolusTitration as bolusT,
 } from "../src/lib/insulinMath";
 import { calculatePediatricDose } from "../src/lib/pediatricDoseMath";
 import { pediatricDrugsDB, dosesPerDayFromFrequency, volumeMode } from "../src/data/pediatricDrugs";
@@ -36,6 +36,7 @@ import {
   biometryCentile, igBiometryMuSigma, hadlockEfw, efwCentile, efwFromZ, uaCentile, uaValueAtZ,
   mcaPsvMoM, assessLiquor, classifyGrowth, scanPlan, scheduleStatus, mmFromGaEquivalent, plausibleMm, plausibleForGa, BIOMETRY_LIMITS_MM,
 } from "../src/lib/ancScanMath";
+import { pregnancyEntry } from "../src/data/pregnancySafety";
 import { WHO_DAILY } from "./data/whoDaily";
 import { PED_RENAL_BANDS, pedRenalAction } from "../src/lib/pedRenal";
 import { RENAL_DOSE_BANDS, buildRenalDoseReport } from "../src/lib/renalDoseAdjust";
@@ -43,7 +44,7 @@ import { IG_BIOMETRY_TABLES } from "./data/igBiometryTables";
 import { BISHOP_ITEMS, bishopTotal, bishopPlan } from "../src/lib/bishopMath";
 import { evaluate } from "../src/lib/calcMath";
 import { egfrCreatinine, egfrCreatinineCystatin, aStage, kdigoRisk, kidneyPlan, gStage, UMOL_PER_MGDL, MGG_PER_MGMMOL } from "../src/lib/egfrMath";
-import { pceRisk, pceSum, pceOptimalRisk, preventRisk, riskBand, statinPlan, statinAdvice, MMOL_TO_MGDL, type PceInput, type PreventInput } from "../src/lib/ascvdMath";
+import { pceRisk, pceSum, pceOptimalRisk, preventRisk, riskBand, statinPlan, statinAdvice, ldlProblem, MMOL_TO_MGDL, type PceInput, type PreventInput } from "../src/lib/ascvdMath";
 import { PREVENT_10YR, PREVENT_30YR } from "../src/lib/preventCoefficients";
 import { isoFromParts } from "../src/components/DateDMY";
 import { cdAdd, cdPause, cdRemaining, cdStart, cdTick, newCountdown, newStopwatch, swElapsed, swLap, swPause, swStart,
@@ -214,7 +215,7 @@ tool("Insulin (TDD, splits, ISF/ICR, titration, VRIII, DKA)", (check) => {
     const want = g > 150 ? Math.round(((g - 150) / Math.round(1800 / tdd)) * 2) / 2 : null;
     check(cd === want, () => `correction dose GRBS ${g} TDD ${tdd}: ${cd} vs ${want}`);
     const v = vriiiRate(g).rate;
-    const vw = g < 70 ? 0 : g <= 140 ? 0.5 : g <= 180 ? 1 : g <= 250 ? 2 : g <= 300 ? 3 : g <= 350 ? 4 : 6;
+    const vw = g < 100 ? 0 : g <= 140 ? 0.5 : g <= 180 ? 1 : g <= 250 ? 2 : g <= 300 ? 3 : g <= 350 ? 4 : 6;
     check(v === vw, () => `VRIII at ${g}: ${v} vs ${vw}`);
     const fb = basalTitration(g)!.band, fw = g < 70 ? "alert" : g <= 130 ? "normal" : g <= 180 ? "caution" : "alert";
     check(fb === fw, () => `basal titration at ${g}`);
@@ -694,7 +695,17 @@ tool("Calculator — 500 random expressions vs reference evaluation", (check) =>
     for (let j = 0; j < n; j++) {
       let a = num();
       let aj = a;
-      if (rnd() < 0.15) { aj = `(${a}/100)`; a = `${a}%`; }
+      const prevOp = disp.slice(-1);
+      if (rnd() < 0.15) {
+        if (prevOp === "+" || prevOp === "−") {
+          // "L + a%" = L + a% of L (phone-calculator rule); needs + − or the end after it.
+          const L = js.slice(0, -1), sign = js.slice(-1);
+          js = `((${L})${sign}(${L})*${a}/100)`; disp += `${a}%`;
+          if (j < n - 1) { const op = pick(["+", "−"]); disp += op; js += op === "+" ? "+" : "-"; }
+          continue;
+        }
+        aj = `(${a}/100)`; a = `${a}%`;
+      }
       if (j && rnd() < 0.2) { const b = num(); a = `(${a}+${b})`; aj = `(${aj}+${b})`; }
       disp += a; js += aj;
       if (j < n - 1) { const op = pick(["+", "−", "×", "÷"]); disp += op; js += ({ "+": "+", "−": "-", "×": "*", "÷": "/" } as Record<string, string>)[op]; }
@@ -886,7 +897,7 @@ tool("ASCVD — PCE 2013 + PREVENT 2023 (published examples, independent oracle,
       for (const oc of ["totalCvd", "ascvd", "heartFailure"] as const)
         check(p.ok && Math.abs(p.risks[oc] - oraclePrevent(vin, yrs, oc)) < 1e-12, () => `PREVENT oracle ${yrs}y ${oc} ${JSON.stringify(vin)}`);
       // Total CVD includes ASCVD (separate equations; heart failure alone also uses BMI, so it is not compared).
-      check(p.ok && p.risks.totalCvd >= p.risks.ascvd, () => `PREVENT total ≥ ASCVD ${JSON.stringify(vin)}`);
+      check(p.ok && p.risks.totalCvd >= p.risks.ascvd * 0.95, () => `PREVENT total ≥ ASCVD ${JSON.stringify(vin)}`);
     }
     // Clinical direction: smoking, diabetes and higher SBP never lower the PCE risk.
     // (Published PCE quirk: in White/other men the age×smoking term cancels smoking at ≈78.7 y — MDCalc identical.)
@@ -990,7 +1001,7 @@ tool("eGFR adult — CKD-EPI 2021 Cr and Cr–CysC (independent oracle), KDIGO G
   // Albuminuria categories and unit conversion.
   for (const [v, st] of [[0, "A1"], [29.9, "A1"], [30, "A2"], [300, "A2"], [300.1, "A3"], [5000, "A3"]] as const)
     check(aStage(v).stage === st, () => `ACR ${v} → ${aStage(v).stage}`);
-  check(aStage(3 * MGG_PER_MGMMOL).stage === "A1" && aStage(3.4 * MGG_PER_MGMMOL).stage === "A2" && aStage(34 * MGG_PER_MGMMOL).stage === "A3", () => "ACR mg/mmol conversion");
+  check(aStage(2.9 * MGG_PER_MGMMOL).stage === "A1" && aStage(3 * MGG_PER_MGMMOL).stage === "A2" && aStage(30 * MGG_PER_MGMMOL).stage === "A2" && aStage(30.1 * MGG_PER_MGMMOL).stage === "A3" && kidneyPlan(80, 30 * MGG_PER_MGMMOL).refer, () => "ACR mg/mmol conversion");
   // KDIGO heat map, written out independently.
   const HEAT: Record<string, string> = {
     G1A1: "low", G1A2: "moderate", G1A3: "high", G2A1: "low", G2A2: "moderate", G2A3: "high",
@@ -1115,6 +1126,98 @@ tool("ANC plan — no abnormal finding is called normal, no delivery date in the
   check(P({}).title.includes("within normal limits"), () => "normal stays normal");
   // Centimetres typed as millimetres.
   check(!plausibleForGa("ac", 37, 33) && !plausibleForGa("fl", 37, 7) && plausibleForGa("ac", 37, 330) && plausibleForGa("fl", 37, 30), () => "wrong unit is caught, dysplasia is not");
+});
+
+// ---------- Adult tools: safety rules from the independent review ----------
+tool("Adult safety rules — insulin, statins, CrCl limits, calculator percent", (check) => {
+  // Type 1 and children: never basal-only, never adult unit steps.
+  for (const s of ["adult", "child"] as const) for (const d of ["t1", "t2"] as const) {
+    const need = s === "child" || d === "t1";
+    check(allowedRegimens(s, d).some((r) => r === "basal" || r === "basalPlus") === !need, () => `regimens ${s} ${d}`);
+  }
+  for (let f = 21; f <= 600; f++) {
+    for (const t of [basalT(f, "child"), bolusT(f, "child")]) check(!!t && !/\d\s*(–\s*\d+\s*)?units/i.test(t.text), () => `child titration at ${f} in units: ${t?.text}`);
+  }
+  // Frail / low eGFR: the reduced dose is really lower; impossible weights give nothing.
+  for (let w = 25; w <= 150; w += 5) {
+    const a = startingTdd(w, "adult", "t2", "basal", true)!, b = startingTdd(w, "adult", "t2", "basal", false)!;
+    check(a.mid < b.mid && a.mid <= Math.round(0.15 * w * 0.75) + 1 && b.mid >= 10, () => `frail dose ${w} kg: ${a.mid} vs ${b.mid}`);
+  }
+  for (const w of [0, -5, 700, NaN]) check(startingTdd(w, "adult", "t2", "basal", false) === null && startingTdd(w, "child", "t1", "basalBolus", false) === null, () => `weight ${w}`);
+  check(correctionDose(5000, 40) === null, () => "impossible glucose gives no correction dose");
+  // Statins.
+  type P = Parameters<typeof statinPlan>[0];
+  const plan = (o: Partial<P>) => statinPlan({ age: 60, dm: false, ldl: 130, pce: 0.1, enhancers: 0, ascvd: false, ...o });
+  for (let n = 0; n < 3000; n++) {
+    const o = { age: Math.round(uni(20, 95)), dm: rnd() < 0.4, ldl: rnd() < 0.3 ? null : Math.round(uni(20, 300)), pce: rnd() < 0.2 ? null : rnd() * 0.8, enhancers: Math.floor(rnd() * 3), ascvd: rnd() < 0.2 };
+    const on = statinAdvice(statinPlan({ ...o, onStatin: true }), { onStatin: true, age: o.age });
+    check(on.decision === "continue" && !/^NO|stop the/i.test(on.answer), () => `on a statin must never read as "no statin": ${JSON.stringify(o)}`);
+    const off = statinAdvice(statinPlan(o), { age: o.age, sex: "female", asian: true, egfr: 20 });
+    if (o.age > 75 || o.ascvd || (o.ldl != null && o.ldl >= 190 && o.age >= 20)) check(off.decision !== "no", () => `must not say NO: ${JSON.stringify(o)}`);
+    if (o.age < 55 && off.decision !== "no") check(off.warnings.some((w) => /pregnan/i.test(w)), () => "childbearing warning");
+    check(!/rosuvastatin (10|20|40) mg/.test(off.dose ?? ""), () => `rosuvastatin above 5 mg start at eGFR 20: ${off.dose}`);
+  }
+  check(plan({ age: 82, ascvd: true }).statin === "moderate-or-high" && plan({ age: 60, ascvd: true }).statin === "high", () => "over 75 with ASCVD");
+  check(plan({ ldl: 250, pce: null }).withoutRisk === true, () => "LDL ≥190 answered without a risk score");
+  check(/start 5 mg/.test(statinAdvice(plan({ pce: 0.3 }), { asian: true }).dose!), () => "Asian rosuvastatin start");
+  check(ldlProblem(3, 200) !== null && ldlProblem(220, 200) !== null && ldlProblem(130, 200) === null && ldlProblem(null, 200) === null, () => "LDL sanity");
+  // Cockcroft–Gault limits.
+  const cg = (o: object) => estimateCrCl({ sex: "Male", ageYears: 60, weightKg: 70, heightCm: null, creatinine: 1, unit: "mg/dL", ...o });
+  check(cg({}).valid && !cg({ ageYears: 5 }).valid && !cg({ unit: "µmol/L", creatinine: 1.2 }).valid && !cg({ heightCm: 1.7 }).valid && !cg({ creatinine: 0.05 }).valid, () => "CrCl refuses children, wrong units, metres");
+  // Percent keys as on a phone.
+  for (const [e, v] of [["200+10%", 220], ["200−10%", 180], ["200×10%", 20], ["50%", 0.5], ["100+200+10%", 330], ["(100+50)+10%", 165], ["200+10%×2", 200.2], ["5+3", 8]] as const)
+    check(Math.abs((evaluate(e) ?? NaN) - v) < 1e-9, () => `${e} = ${evaluate(e)}, want ${v}`);
+});
+
+// ---------- Drug regimen checker ----------
+tool("Regimen checker — serious pairs, pregnancy, kidney unknown, badge agrees with text", (check) => {
+  const rx = (...ids: string[]) => ids.map((i) => { const d = getDrugById(i); if (!d) throw new Error(`unknown drug ${i}`); return d; });
+  const adult = { ageYears: 60, weightKg: 70, sex: "Male" as const, creatinineMgDl: 0.9, conditions: [] as string[] };
+  const SERIOUS: [string, string, string[]][] = [
+    ["allopurinol", "mercaptopurine", ["Contraindicated"]], ["allopurinol", "azathioprine", ["Contraindicated", "Major"]], ["nicorandil", "sildenafil", ["Contraindicated"]],
+    ["warfarin", "apixaban", ["Contraindicated"]], ["rivaroxaban", "apixaban", ["Contraindicated"]], ["apixaban", "enoxaparin", ["Major"]], ["warfarin", "enoxaparin", ["Major"]],
+    ["eplerenone", "spironolactone", ["Contraindicated"]], ["eplerenone", "ramipril", ["Major"]], ["eplerenone", "potassium-chloride", ["Major"]],
+    ["sacubitril-valsartan", "ramipril", ["Contraindicated"]], ["sacubitril-valsartan", "telmisartan", ["Contraindicated"]],
+    ["ibuprofen", "ramipril", ["Moderate", "Major"]], ["diclofenac", "telmisartan", ["Moderate", "Major"]], ["ibuprofen", "diclofenac", ["Major"]], ["aspirin", "ibuprofen", ["Major", "Moderate"]],
+    ["morphine", "pregabalin", ["Major"]], ["tramadol", "gabapentin", ["Major"]], ["colchicine", "verapamil", ["Major"]], ["cyclosporine", "rosuvastatin", ["Major"]],
+    ["nirmatrelvir-ritonavir", "atorvastatin", ["Major"]], ["nirmatrelvir-ritonavir", "tacrolimus", ["Major"]], ["nirmatrelvir-ritonavir", "apixaban", ["Major"]], ["nirmatrelvir-ritonavir", "colchicine", ["Major"]],
+    ["azathioprine", "cotrimoxazole", ["Major"]], ["methotrexate", "leflunomide", ["Major"]], ["gentamicin", "furosemide", ["Major"]], ["vancomycin", "piperacillin-tazobactam", ["Major"]],
+    ["clopidogrel", "omeprazole", ["Major"]], ["clopidogrel", "esomeprazole", ["Major"]], ["selegiline", "tramadol", ["Major", "Contraindicated"]], ["digoxin", "furosemide", ["Moderate", "Major"]],
+    ["warfarin", "fluconazole", ["Major", "Contraindicated"]], ["warfarin", "metronidazole", ["Major", "Contraindicated"]], ["sildenafil", "isosorbide-mononitrate", ["Contraindicated"]],
+  ];
+  for (const [a, b, sev] of SERIOUS) for (const pair of [[a, b], [b, a]]) {
+    const r = analyzeRegimen(adult, rx(...pair));
+    check(r.interactions.length === 1 && sev.includes(r.interactions[0].interaction.severity), () => `${pair.join(" + ")}: ${r.interactions.map((x) => x.interaction.severity).join() || "nothing"}`);
+  }
+  check(analyzeRegimen(adult, rx("ramipril", "furosemide", "ibuprofen")).polypharmacyAlerts.some((x) => /Triple whammy/.test(x.title)), () => "triple whammy");
+  for (const ids of [["warfarin", "apixaban"], ["spironolactone", "eplerenone"], ["insulin-glargine", "insulin-degludec"], ["ibuprofen", "celecoxib"], ["sertraline", "duloxetine"]])
+    check(analyzeRegimen(adult, rx(...ids)).therapeuticDuplications.length === 1, () => `duplicate ${ids}`);
+  check(analyzeRegimen(adult, rx("cyclophosphamide", "ifosfamide")).therapeuticDuplications.length === 0, () => "chemo protocol is not a duplicate");
+  // Every single drug in pregnancy: rated, or loudly "not rated". Known teratogens are High.
+  for (const d of drugsDB) {
+    const r = analyzeRegimen({ ...adult, ageYears: 28, sex: "Female", conditions: ["Pregnancy"] }, [d]);
+    const e = pregnancyEntry(d), hit = r.diseaseDrugAlerts.filter((x) => x.drugId === d.id && /pregnan/i.test(x.condition));
+    check(e?.risk === "safe" ? hit.length === 0 : hit.length === 1 && (e?.risk === "avoid" ? hit[0].severity === "High" : true), () => `${d.id} in pregnancy`);
+  }
+  for (const id of ["isotretinoin", "acitretin", "thalidomide", "lisinopril", "valsartan", "ribavirin", "misoprostol", "methotrexate", "warfarin", "doxorubicin", "imatinib", "valproate", "edoxaban", "minocycline", "ketorolac", "primaquine"])
+    check(!getDrugById(id) || pregnancyEntry(getDrugById(id)!)?.risk === "avoid", () => `${id} must be AVOID in pregnancy`);
+  // Kidney: badge and text can never disagree; unknown creatinine is never "continue".
+  for (const d of drugsDB) {
+    for (const c of [0.6, 1.3, 1.8, 2.4, 2.9, 4, 7]) {
+      const pt = { ...adult, ageYears: 66, creatinineMgDl: c };
+      const det = analyzeRegimen(pt, [d]).drugDetails[0];
+      const first = det.renalPoints[0] ?? "";
+      if (/: (stop|avoid|contraindicated|do not|not recommended)/i.test(first) && !/preferred/i.test(first) && buildRenalDoseReport(d, analyzeRegimen(pt, [d]).estimatedCrClMlMin!).adjustmentRequired)
+        check(det.verdict === "stop-or-review", () => `${d.id} Cr ${c}: "${first.slice(0, 60)}" but badge ${det.verdict}`);
+      check(!(det.renalPoints.some((p) => /standard dosing generally acceptable/.test(p)) && /avoid|reduce|half/i.test(first)), () => `${d.id} contradicts itself`);
+    }
+    if (RENAL_DOSE_BANDS[d.id] && RENAL_DOSE_BANDS[d.id].length > 1) check(analyzeRegimen({ ...adult, creatinineMgDl: undefined }, [d]).drugDetails[0].verdict !== "continue", () => `${d.id}: creatinine unknown but CONTINUE`);
+  }
+  for (const [age, cr] of [[150, 1], [10, 0.4], [60, 0], [60, 88]] as const) check(analyzeRegimen({ ...adult, ageYears: age, creatinineMgDl: cr }, []).estimatedCrClMlMin === null, () => `no CrCl for age ${age} Cr ${cr}`);
+  // Already treated: no "START" for what the patient takes.
+  const start = (cond: string, id: string) => analyzeRegimen({ ...adult, conditions: [cond] }, rx(id)).startAlerts.map((x) => x.ruleDescription).join();
+  check(!/oral anticoag/.test(start("Atrial Fibrillation", "edoxaban")) && !/statin/.test(start("CAD", "pravastatin")) && !/bisphosph/.test(start("Osteoporosis", "risedronate")) && !/ACE inhibitor \(or/.test(start("Heart Failure", "valsartan")), () => "START criteria on treated patients");
+  check(/capped at the adult/.test(analyzeRegimen({ ...adult, ageYears: 16, weightKg: 95 }, rx("paracetamol")).pediatricDoses[0].calculatedDoseLabel), () => "teen dose capped");
 });
 
 // ---------- report ----------

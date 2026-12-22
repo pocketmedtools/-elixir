@@ -11,8 +11,11 @@ import { egfrCkdEpi2021, gfrCategory } from "./creatinineClearanceMath";
 export type Sex = "Male" | "Female";
 
 export const UMOL_PER_MGDL = 88.42;
-/** 1 mg/mmol = 8.84 mg/g (creatinine 113.12 g/mol). */
-export const MGG_PER_MGMMOL = 8.84;
+/**
+ * KDIGO stages ACR at 3 and 30 mg/mmol = 30 and 300 mg/g, i.e. ×10. The exact
+ * chemical factor (8.84) would put 30–34 mg/mmol in the wrong category.
+ */
+export const MGG_PER_MGMMOL = 10;
 
 /** Physically possible values — wider than any real patient, to catch typing errors. */
 export const LIMITS = {
@@ -134,8 +137,8 @@ export function kidneyPlan(egfr: number, acrMgG: number | null): KidneyPlan {
   if (refer) points.push(egfr < 30 ? "Refer to nephrology: eGFR below 30." : "Refer to nephrology: ACR ≥300 mg/g (≥30 mg/mmol).");
   if (egfr < 15) points.push("eGFR below 15 (kidney failure range): plan for kidney replacement therapy or conservative care.");
   points.push("Confirm with a repeat test: CKD needs the abnormality to persist for more than 3 months.");
-  points.push("Control BP (systolic <120 if tolerated); ACE inhibitor or ARB if albuminuria (A2–A3).");
-  points.push("SGLT2 inhibitor if eGFR ≥20 with diabetes, ACR ≥200 mg/g or heart failure. Statin if age ≥50.");
+  points.push("Control BP (systolic <120 if tolerated); ACE inhibitor or ARB if albuminuria (A2–A3) — never in pregnancy or when planning one.");
+  points.push("SGLT2 inhibitor if eGFR ≥20 with type 2 diabetes, ACR ≥200 mg/g or heart failure (not in type 1 — ketoacidosis). Statin if age ≥50 (do not newly start on dialysis).");
   points.push("Review every drug dose for this eGFR; avoid NSAIDs.");
 
   return {

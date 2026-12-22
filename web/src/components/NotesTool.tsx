@@ -265,27 +265,36 @@ function Editor({ note, savedCount, onChange, onAll, onNew }: {
     return { text: "Could not start the microphone on this device." };
   };
 
+  const starting = useRef(false);
+  const gone = useRef(false); // note closed or deleted
+  useEffect(() => { gone.current = false; return () => { gone.current = true; }; }, []);
+  const discard = useRef(false);
   const startAudio = async () => {
+    if (starting.current || rec) return;
     setMsg(null);
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === "undefined") {
       setMsg(await micProblem(new Error("unsupported")));
       return;
     }
     try {
+      starting.current = true;
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      if (gone.current) { stream.getTracks().forEach((t) => t.stop()); return; } // left while the permission question was open
       const mr = new MediaRecorder(stream);
       chunks.current = [];
       mr.ondataavailable = (e) => { if (e.data.size) chunks.current.push(e.data); };
       mr.onstop = () => {
         stream.getTracks().forEach((t) => t.stop());
         const blob = new Blob(chunks.current, { type: mr.mimeType || "audio/webm" });
-        if (blob.size) addBlob(blob, `Voice note · ${new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit", hour12: true })}`);
+        if (blob.size && !discard.current) addBlob(blob, `Voice note · ${new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit", hour12: true })}`);
       };
       mr.start(250);
       setSecs(0);
       setRec({ mr, started: Date.now() });
     } catch (err) {
       setMsg(await micProblem(err));
+    } finally {
+      starting.current = false;
     }
   };
   const stopAudio = () => { if (rec && rec.mr.state !== "inactive") rec.mr.stop(); setRec(null); };
@@ -310,6 +319,7 @@ function Editor({ note, savedCount, onChange, onAll, onNew }: {
             onClick={async () => {
               if (hasContent(latest.current) && !window.confirm("Delete this note?")) return;
               if (saveTimer.current) { window.clearTimeout(saveTimer.current); saveTimer.current = null; }
+              discard.current = true; // a recording still running must not bring the note back
               await deleteNote(latest.current); onChange(); onNew();
             }}
             className="rounded-full p-2 text-[#8e8e93] transition active:scale-90"><Trash2 size={21} /></button>

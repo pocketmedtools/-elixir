@@ -9,6 +9,8 @@ export interface PatientProfile {
 }
 
 export interface GeriatricGuideline {
+  /** Filled in for the patient's alert list. */
+  drugName?: string;
   type: "Beers" | "STOPP" | "START";
   ruleDescription: string;
   recommendation: string;

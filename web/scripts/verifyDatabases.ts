@@ -261,7 +261,7 @@ section("Drug-by-drug analysis behavior");
     fail("2-anticholinergic burden note wrong");
 
   const youngContinue = analyzeRegimen(
-    { ageYears: 40, weightKg: 70, sex: "Male", conditions: [] },
+    { ageYears: 40, weightKg: 70, sex: "Male", creatinineMgDl: 0.9, conditions: [] },
     rx(["paracetamol", "cetirizine"]),
   );
   if (!youngContinue.drugDetails.every((d) => d.verdict === "continue"))

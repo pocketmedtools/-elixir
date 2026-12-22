@@ -243,12 +243,24 @@ export interface PlanInput {
   enhancers: number;
   /** Known clinical ASCVD (secondary prevention). */
   ascvd: boolean;
+  /** Already taking a statin. */
+  onStatin?: boolean;
 }
 
 export interface Plan {
   title: string;
   statin: "none" | "consider-moderate" | "moderate" | "moderate-or-high" | "high";
   points: string[];
+  /** The advice holds without a calculated 10-year risk (known ASCVD, LDL ≥190, diabetes, age >75). */
+  withoutRisk?: boolean;
+}
+
+/** LDL typed in the wrong unit, or larger than the total cholesterol. */
+export function ldlProblem(ldl: number | null, tc: number | null): string | null {
+  if (ldl == null) return null;
+  if (!(ldl >= 20 && ldl <= 600)) return "LDL looks wrong — check the value and the unit.";
+  if (tc != null && ldl >= tc) return "LDL cannot be higher than total cholesterol — check both.";
+  return null;
 }
 
 /** Statin decision per 2018 AHA/ACC multisociety cholesterol guideline. */
@@ -256,7 +268,8 @@ export function statinPlan(p: PlanInput): Plan {
   if (p.ascvd)
     return {
       title: "Clinical ASCVD — secondary prevention (risk calculators do not apply)",
-      statin: "high",
+      statin: p.age <= 75 ? "high" : "moderate-or-high",
+      withoutRisk: true,
       points: [
         p.age <= 75
           ? "High-intensity statin, aiming for ≥50% LDL-C reduction."
@@ -268,6 +281,7 @@ export function statinPlan(p: PlanInput): Plan {
     return {
       title: "Severe hypercholesterolaemia (LDL-C ≥190 mg/dL)",
       statin: "high",
+      withoutRisk: true,
       points: [
         "High-intensity statin without needing a risk estimate.",
         "If LDL-C stays ≥100 mg/dL, adding ezetimibe is reasonable. Screen family members (possible familial hypercholesterolaemia).",
@@ -277,6 +291,7 @@ export function statinPlan(p: PlanInput): Plan {
     return {
       title: "Diabetes, age 40–75",
       statin: p.pce != null && p.pce >= 0.2 ? "high" : "moderate-or-high",
+      withoutRisk: true,
       points: [
         "Moderate-intensity statin regardless of the 10-year risk.",
         p.pce != null && p.pce >= 0.2
@@ -297,13 +312,14 @@ export function statinPlan(p: PlanInput): Plan {
   if (p.age > 75)
     return {
       title: "Age over 75 — individual assessment",
-      statin: p.ldl != null && p.ldl >= 70 && p.ldl < 190 ? "consider-moderate" : "none",
+      statin: "consider-moderate",
+      withoutRisk: true,
       points: [
         "Clinical assessment and risk discussion before starting a statin.",
         "With LDL-C 70–189 mg/dL a moderate-intensity statin may be reasonable; age 76–80: a CAC score of 0 can help avoid one.",
       ],
     };
-  if (p.ldl != null && p.ldl < 70)
+  if (p.ldl != null && p.ldl < 70 && !p.onStatin)
     return {
       title: "LDL-C below 70 mg/dL",
       statin: "none",
@@ -352,48 +368,75 @@ export function statinPlan(p: PlanInput): Plan {
 }
 
 export interface StatinAdvice {
-  decision: "start" | "consider" | "no";
+  decision: "start" | "consider" | "no" | "continue";
   /** Short answer, e.g. "YES — start high-intensity statin". */
   answer: string;
   /** Starting dose, once daily. */
   dose: string | null;
   followUp: string;
+  /** Safety lines that must be seen before prescribing. */
+  warnings: string[];
+}
+
+export interface StatinContext {
+  onStatin?: boolean;
+  age?: number;
+  sex?: Sex;
+  /** mL/min/1.73 m², if known. */
+  egfr?: number | null;
+  /** South / East Asian patient: higher rosuvastatin levels. */
+  asian?: boolean;
+}
+
+/** Rosuvastatin wording: Asian patients start at 5 mg (US label), severe CKD max 10 mg. */
+function rosuva(ctx: StatinContext, usual: string, max: string): string {
+  if (ctx.egfr != null && ctx.egfr < 30) return "rosuvastatin only 5 mg, max 10 mg (eGFR < 30)";
+  if (ctx.asian) return `rosuvastatin: start 5 mg in Asian patients, max 20 mg — not ${max === "40 mg" ? "40 mg" : "more"}`;
+  return usual;
 }
 
 /**
  * One clear answer from the plan: start or not, and the starting dose
  * (2018 AHA/ACC statin-intensity table; usual starting doses within it).
  */
-export function statinAdvice(plan: Plan): StatinAdvice {
+export function statinAdvice(plan: Plan, ctx: StatinContext = {}): StatinAdvice {
   const recheck = "Recheck fasting lipids in 4–12 weeks, then every 3–12 months; check adherence and side effects.";
+  const warnings: string[] = [];
+  if (ctx.sex === "female" && ctx.age != null && ctx.age < 55)
+    warnings.push("Could she become pregnant? Statins are stopped before conception, in pregnancy and while breastfeeding — check before prescribing.");
+  const highDose = `Atorvastatin 40 mg once daily (or ${rosuva(ctx, "rosuvastatin 20 mg", "40 mg")}). Increase to atorvastatin 80 mg if LDL-C has not fallen by ≥50%.`;
+  const modDose = `Atorvastatin 20 mg once daily (or ${rosuva(ctx, "rosuvastatin 10 mg", "20 mg")}).`;
+
+  if (ctx.onStatin)
+    return {
+      decision: "continue",
+      answer: "ALREADY ON A STATIN — continue, do not stop on this result",
+      dose: plan.statin === "high" ? `Aim for high intensity: ${highDose}`
+        : plan.statin === "moderate" || plan.statin === "moderate-or-high" ? `At least moderate intensity: ${modDose}` : null,
+      followUp: "The LDL and the risk shown are already lowered by treatment. " + recheck,
+      warnings,
+    };
+
   switch (plan.statin) {
     case "high":
-      return {
-        decision: "start",
-        answer: "YES — start a HIGH-intensity statin",
-        dose: "Atorvastatin 40 mg once daily (or rosuvastatin 20 mg). Increase to atorvastatin 80 mg / rosuvastatin 40 mg if LDL-C has not fallen by ≥50%.",
-        followUp: recheck,
-      };
+      return { decision: "start", answer: "YES — start a HIGH-intensity statin", dose: highDose, followUp: recheck, warnings };
     case "moderate-or-high":
       return {
         decision: "start",
         answer: "YES — start a statin (moderate intensity at least)",
-        dose: "Atorvastatin 20 mg once daily (or rosuvastatin 10 mg). Use atorvastatin 40 mg / rosuvastatin 20 mg if multiple risk factors or age 50–75.",
+        dose: `${modDose} Use atorvastatin 40 mg if multiple risk factors or age 50–75.`,
         followUp: recheck,
+        warnings,
       };
     case "moderate":
-      return {
-        decision: "start",
-        answer: "YES — start a MODERATE-intensity statin",
-        dose: "Atorvastatin 20 mg once daily (or rosuvastatin 10 mg).",
-        followUp: recheck,
-      };
+      return { decision: "start", answer: "YES — start a MODERATE-intensity statin", dose: modDose, followUp: recheck, warnings };
     case "consider-moderate":
       return {
         decision: "consider",
         answer: "CONSIDER — discuss with the patient; statin is reasonable",
-        dose: "If started: atorvastatin 10–20 mg once daily (or rosuvastatin 5–10 mg).",
+        dose: `If started: atorvastatin 10–20 mg once daily (or ${rosuva(ctx, "rosuvastatin 5–10 mg", "20 mg")}).`,
         followUp: "A CAC score can settle the decision if unsure. " + recheck,
+        warnings,
       };
     case "none":
       return {
@@ -401,6 +444,7 @@ export function statinAdvice(plan: Plan): StatinAdvice {
         answer: "NO statin needed now",
         dose: null,
         followUp: "Lifestyle: diet, exercise, weight, BP, stop smoking. Reassess risk every 4–6 years.",
+        warnings: [],
       };
   }
 }

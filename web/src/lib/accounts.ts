@@ -191,7 +191,9 @@ export function saveCalculation(tool: string, title: string, detail: string): bo
     detail: detail.slice(0, 2000),
     at: Date.now(),
   });
-  const ok = write(ENTRIES_KEY, entries.slice(0, 500));
+  // The limit is per account, so one user's saves never push out another's.
+  let mine = 0;
+  const ok = write(ENTRIES_KEY, entries.filter((e) => e.profileId !== profile.id || ++mine <= 500));
   emit();
   return ok;
 }

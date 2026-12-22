@@ -4,7 +4,7 @@ import { readLast, usePersist } from "../lib/lastState";
 import { searchDrugs } from "../clinical/clinicalData";
 import { estimateCrCl } from "../lib/creatinineClearanceMath";
 import { buildRenalDoseReport } from "../lib/renalDoseAdjust";
-import { PREGNANCY_SAFETY } from "../data/pregnancySafety";
+import { pregnancyEntry } from "../data/pregnancySafety";
 import {
   PREGNANCY_CONDITION_DOSING,
   pregnancyRenalNote,
@@ -554,7 +554,8 @@ export default function ObCalculator() {
             {drugMatches.length > 0 && (
               <ul className="mt-3 space-y-2">
                 {drugMatches.map((d) => {
-                  const entry = PREGNANCY_SAFETY[d.id];
+                  const entry = pregnancyEntry(d);
+                  const usable = entry?.risk === "safe" || entry?.risk === "caution";
                   const risk = entry?.risk;
                   const style =
                     risk === "avoid"
@@ -565,7 +566,7 @@ export default function ObCalculator() {
                           ? "border-emerald-200 bg-emerald-50 text-emerald-950"
                           : "border-slate-200 bg-slate-50 text-slate-700";
                   const badge =
-                    risk === "avoid" ? "AVOID" : risk === "caution" ? "CAUTION" : risk === "safe" ? "SAFE" : "NO DATA HERE";
+                    risk === "avoid" ? "AVOID" : risk === "caution" ? "CAUTION" : risk === "safe" ? "SAFE" : "NOT RATED";
                   const badgeBg =
                     risk === "avoid" ? "bg-red-700" : risk === "caution" ? "bg-amber-800" : risk === "safe" ? "bg-emerald-700" : "bg-slate-500";
                   return (
@@ -585,10 +586,11 @@ export default function ObCalculator() {
                         </>
                       ) : (
                         <p className="mt-1">
-                          Not yet rated in this app — check a formulary before prescribing in pregnancy.
+                          Not rated in this app — that does NOT mean safe. No dose is shown; check a formulary before prescribing in pregnancy.
                         </p>
                       )}
-                      {risk !== "avoid" && momCrCl != null && (() => {
+                      {entry?.dose && <p className="mt-2 rounded-md border border-slate-300 bg-white/80 p-2 font-semibold text-slate-900">{entry.dose}</p>}
+                      {usable && !entry?.dose && momCrCl != null && (() => {
                         const report = buildRenalDoseReport(d, momCrCl);
                         return (
                           <div className="mt-2 rounded-md border border-slate-300 bg-white/80 p-2 text-slate-900">
@@ -599,13 +601,13 @@ export default function ObCalculator() {
                               report.recommendations.map((r, i) => <p key={i} className="mt-1">{r}</p>)
                             ) : (
                               <p className="mt-1">
-                                Standard dose: {d.standardDose} — no renal adjustment data held for this drug.
+                                General adult dose (not pregnancy-specific): {d.standardDose}
                               </p>
                             )}
                           </div>
                         );
                       })()}
-                      {risk !== "avoid" && momCrCl == null && scr !== "" && Number(scr) > 0 && (
+                      {usable && momCrCl == null && scr !== "" && Number(scr) > 0 && (
                         <p className="mt-2 text-xs font-semibold">
                           Add age and weight above for the exact renal dose at this creatinine.
                         </p>

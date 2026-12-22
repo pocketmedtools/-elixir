@@ -96,7 +96,7 @@ export default function EgfrTool() {
         <div className="grid grid-cols-2 gap-3">
           <label className="block">
             <span className={label}>Age (years)</span>
-            <input type="number" inputMode="numeric" data-adv="2" value={age} onChange={(e) => setAge(num(e.target.value))} className={input} />
+            <input type="number" inputMode="numeric" value={age} onChange={(e) => setAge(num(e.target.value))} className={input} />
           </label>
           <div>
             <span className={label}>Sex</span>

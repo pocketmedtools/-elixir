@@ -1,6 +1,6 @@
 import { drugsDB, getDrugById, interactionsDB } from "./clinicalData";
-import { buildRenalDoseReport } from "../lib/renalDoseAdjust";
-import { PREGNANCY_SAFETY } from "../data/pregnancySafety";
+import { buildRenalDoseReport, RENAL_DOSE_BANDS } from "../lib/renalDoseAdjust";
+import { pregnancyEntry } from "../data/pregnancySafety";
 import type {
   AgeCategory,
   AnticholinergicBurden,
@@ -24,10 +24,10 @@ function categorizeAge(ageYears: number): AgeCategory {
   return "adult";
 }
 
-/** Cockcroft–Gault CrCl (mL/min); assumes male if sex omitted. */
+/** Cockcroft–Gault CrCl (mL/min), adults only; assumes male if sex omitted. */
 export function estimateCrClMlMin(patient: PatientProfile): number | null {
   const scr = patient.creatinineMgDl;
-  if (scr == null || scr <= 0 || patient.ageYears <= 0 || patient.weightKg <= 0) {
+  if (scr == null || !(scr >= 0.1 && scr <= 30) || !(patient.ageYears >= 18 && patient.ageYears <= 120) || !(patient.weightKg > 0 && patient.weightKg <= 400)) {
     return null;
   }
   const genderFactor = patient.sex === "Female" ? 0.85 : 1.0;
@@ -71,6 +71,8 @@ function isAceInhibitor(drug: DrugRecord): boolean {
   return drug.class.toLowerCase().includes("ace inhibitor");
 }
 
+const ANTICOAGULANTS = /warfarin|apixaban|rivaroxaban|dabigatran|edoxaban|heparin|enoxaparin|dalteparin|fondaparinux/;
+
 function evaluateStartCriteria(
   patient: PatientProfile,
   currentMeds: DrugRecord[],
@@ -80,7 +82,7 @@ function evaluateStartCriteria(
   const onClass = (re: RegExp) => currentMeds.some((d) => re.test(d.class));
   const onId = (re: RegExp) => currentMeds.some((d) => re.test(d.id));
 
-  if (has(/heart failure/i) && !currentMeds.some(isAceInhibitor) && !onId(/sacubitril/)) {
+  if (has(/heart failure/i) && !currentMeds.some(isAceInhibitor) && !onId(/sacubitril/) && !onClass(/^ARB\b|angiotensin receptor/i)) {
     alerts.push({
       relatedCondition: "Heart Failure",
       ruleDescription:
@@ -97,7 +99,7 @@ function evaluateStartCriteria(
       recommendation: "Start low and up-titrate 2-weekly once euvolemic.",
     });
   }
-  if (has(/atrial fibrillation/i) && !onId(/warfarin|apixaban|rivaroxaban|dabigatran/)) {
+  if (has(/atrial fibrillation/i) && !onId(ANTICOAGULANTS)) {
     alerts.push({
       relatedCondition: "Atrial Fibrillation",
       ruleDescription:
@@ -105,14 +107,14 @@ function evaluateStartCriteria(
       recommendation: "Consider a DOAC (apixaban preferred in elderly/CKD) or warfarin.",
     });
   }
-  if (has(/CAD|ACS|Post-MI/i) && !onId(/atorvastatin|rosuvastatin/)) {
+  if (has(/CAD|ACS|Post-MI/i) && !onId(/statin$|evolocumab/)) {
     alerts.push({
       relatedCondition: "CAD / Post-MI",
       ruleDescription: "START: statin for secondary prevention in documented atherosclerotic disease.",
       recommendation: "High-intensity statin (Atorvastatin 40-80 / Rosuvastatin 20) unless limited life expectancy.",
     });
   }
-  if (has(/CAD|ACS|Post-MI|Stroke|TIA/i) && !onId(/aspirin|clopidogrel|ticagrelor|warfarin|apixaban|rivaroxaban|dabigatran/)) {
+  if (has(/CAD|ACS|Post-MI|Stroke|TIA/i) && !onId(/aspirin|clopidogrel|ticagrelor|prasugrel|dipyridamole|cilostazol/) && !onId(ANTICOAGULANTS)) {
     alerts.push({
       relatedCondition: "CAD / Stroke / TIA",
       ruleDescription:
@@ -120,7 +122,7 @@ function evaluateStartCriteria(
       recommendation: "Aspirin 75 mg or Clopidogrel 75 mg daily unless bleeding contraindication.",
     });
   }
-  if (has(/osteoporosis|fragility fracture|hip fracture/i) && !onId(/alendronate/)) {
+  if (has(/osteoporosis|fragility fracture|hip fracture/i) && !onId(/dronate|zoledronic-acid|denosumab|teriparatide/)) {
     alerts.push({
       relatedCondition: "Osteoporosis / Fragility Fracture",
       ruleDescription:
@@ -128,7 +130,7 @@ function evaluateStartCriteria(
       recommendation: "Alendronate 70 mg weekly (check CrCl ≥ 35) + calcium/vitamin D.",
     });
   }
-  if (has(/diabetic nephropathy|diabetes.*CKD|CKD.*diabet/i) && !currentMeds.some(isAceInhibitor) && !onId(/telmisartan|losartan|olmesartan/)) {
+  if (has(/diabetic nephropathy|diabetes.*CKD|CKD.*diabet/i) && !currentMeds.some(isAceInhibitor) && !onId(/sartan/)) {
     alerts.push({
       relatedCondition: "Diabetic Kidney Disease",
       ruleDescription: "START: ACE inhibitor or ARB in diabetes with nephropathy/albuminuria.",
@@ -149,6 +151,8 @@ function evaluateStartCriteria(
  * STOPP-style disease-drug rules: drugs that are risky or wrong for one of
  * this patient's stated conditions.
  */
+const NSAID_IDS = /^(ibuprofen|diclofenac|naproxen|etoricoxib|indomethacin|mefenamic-acid|piroxicam|ketorolac|celecoxib)$/;
+
 const DISEASE_DRUG_RULES: {
   drugId: RegExp;
   condition: RegExp;
@@ -157,7 +161,7 @@ const DISEASE_DRUG_RULES: {
   recommendation: string;
 }[] = [
   {
-    drugId: /^(ibuprofen|diclofenac|naproxen|etoricoxib|indomethacin|aspirin)$/,
+    drugId: NSAID_IDS,
     condition: /heart failure/i,
     severity: "High",
     rule: "NSAIDs cause fluid retention and worsen heart failure (STOPP).",
@@ -213,17 +217,24 @@ const DISEASE_DRUG_RULES: {
     recommendation: "Confirm indication against protocol.",
   },
   {
-    drugId: /^(ibuprofen|diclofenac|naproxen|etoricoxib|indomethacin)$/,
+    drugId: NSAID_IDS,
     condition: /CKD|nephropathy|ESRD/i,
     severity: "High",
     rule: "NSAIDs reduce renal perfusion — AKI on CKD (STOPP).",
     recommendation: "Avoid NSAIDs in CKD; paracetamol first.",
   },
   {
-    drugId: /^(ibuprofen|diclofenac|naproxen|etoricoxib|indomethacin|aspirin)$/,
+    drugId: /^aspirin$/,
+    condition: /peptic ulcer|GI bleed/i,
+    severity: "Moderate",
+    rule: "Aspirin with ulcer or GI-bleed history — rebleeding risk.",
+    recommendation: "For secondary prevention: CONTINUE with a PPI. For primary prevention: stop.",
+  },
+  {
+    drugId: NSAID_IDS,
     condition: /peptic ulcer|GI bleed/i,
     severity: "High",
-    rule: "NSAID/aspirin with ulcer or GI-bleed history — rebleeding risk (STOPP).",
+    rule: "NSAID with ulcer or GI-bleed history — rebleeding risk (STOPP).",
     recommendation: "Avoid, or only with PPI cover after clear indication review.",
   },
   {
@@ -357,8 +368,15 @@ function findDiseaseDrugAlerts(
   const pregCond = patient.conditions.find((c) => /pregnan/i.test(c));
   if (pregCond) {
     for (const d of meds) {
-      const entry = PREGNANCY_SAFETY[d.id];
-      if (entry && entry.risk !== "safe") {
+      const entry = pregnancyEntry(d);
+      if (!entry) {
+        // Silence would read as "safe".
+        out.push({
+          severity: "Moderate", drugId: d.id, drugName: d.name, condition: pregCond,
+          rule: "Not rated for pregnancy in this app — this does NOT mean it is safe.",
+          recommendation: "Check a formulary or teratology reference before giving it.",
+        });
+      } else if ( entry.risk !== "safe") {
         out.push({
           severity: entry.risk === "avoid" ? "High" : "Moderate",
           drugId: d.id,
@@ -389,6 +407,12 @@ function findDiseaseDrugAlerts(
   return out;
 }
 
+/** Adult maxima (mg) in the unit of each drug's child rule: per dose for paracetamol, per day for the rest. */
+const ADULT_MAX_MG: Record<string, number> = {
+  paracetamol: 1000, ibuprofen: 2400, amoxicillin: 3000, "amoxicillin-clavulanate": 3000, azithromycin: 500, cefixime: 400, cefpodoxime: 400,
+  cefuroxime: 1000, ceftriaxone: 4000, cefalexin: 4000, metronidazole: 2000, cotrimoxazole: 320, clindamycin: 1800, ondansetron: 24,
+};
+
 function pediatricDoses(
   patient: PatientProfile,
   currentMeds: DrugRecord[],
@@ -399,7 +423,10 @@ function pediatricDoses(
       let calculated = "See rule — confirm max daily dose";
       if (d.pediatricMgPerKgDay != null && patient.weightKg > 0) {
         const mg = Math.round(d.pediatricMgPerKgDay * patient.weightKg * 10) / 10;
-        if (d.pediatricDoseUnit === "mg/kg/dose") {
+        const cap = ADULT_MAX_MG[d.id];
+        if (cap != null && mg > cap) {
+          calculated = `${cap} mg ${d.pediatricDoseUnit === "mg/kg/dose" ? "per dose" : "per day"} — capped at the adult maximum (${d.pediatricMgPerKgDay} mg/kg would give ${mg} mg)`;
+        } else if (d.pediatricDoseUnit === "mg/kg/dose") {
           calculated = `≈ ${mg} mg per dose (using ${d.pediatricMgPerKgDay} mg/kg/dose × ${patient.weightKg} kg)`;
         } else {
           calculated = `≈ ${mg} mg/day (using ${d.pediatricMgPerKgDay} mg/kg/day × ${patient.weightKg} kg)`;
@@ -421,14 +448,14 @@ function renalAlerts(
   if (crCl == null) return [];
   return currentMeds
     .filter(
-      (d) =>
-        d.renalAdjustmentLimit != null && crCl < d.renalAdjustmentLimit,
+      (d) => d.renalAdjustmentLimit != null && (crCl < d.renalAdjustmentLimit || buildRenalDoseReport(d, crCl).adjustmentRequired),
     )
     .map((d) => ({
       drugId: d.id,
       drugName: d.name,
       renalAdjustmentLimit: d.renalAdjustmentLimit!,
       note:
+        buildRenalDoseReport(d, crCl).recommendations[0] ??
         d.renalNote ??
         `CrCl ${crCl} mL/min is below adjustment threshold (${d.renalAdjustmentLimit} mL/min).`,
     }));
@@ -468,9 +495,20 @@ function analyzePolypharmacy(
     });
   }
 
+  const has = (re: RegExp) => currentMeds.filter((d) => re.test(d.id)).map((d) => d.name);
+  const raas = has(/(pril|sartan)$/), nsaid = has(NSAID_IDS), diur = has(/^(furosemide|torsemide|hydrochlorothiazide|chlorthalidone|indapamide|spironolactone|eplerenone)$/);
+  if (raas.length && nsaid.length && diur.length) {
+    alerts.push({
+      severity: "High",
+      title: "Triple whammy — acute kidney injury risk",
+      detail: `${raas[0]} + ${diur[0]} + ${nsaid[0]} together can shut down kidney filtration, especially when dehydrated.`,
+      recommendation: "Stop the NSAID (paracetamol instead). If it cannot be stopped, check creatinine and K⁺ within a week; pause all three in vomiting/diarrhoea.",
+    });
+  }
+
   const byClass = new Map<string, string[]>();
   for (const d of currentMeds) {
-    const key = d.class.toLowerCase();
+    const key = normalizedClass(d);
     const list = byClass.get(key) ?? [];
     list.push(d.name);
     byClass.set(key, list);
@@ -504,9 +542,8 @@ function analyzePolypharmacy(
     ageCategory === "geriatric";
   const sedating = currentMeds.filter(
     (d) =>
-      d.id === "zolpidem" ||
-      d.id === "amitriptyline" ||
-      d.class.toLowerCase().includes("sedative"),
+      /benzodiazepine|sedative|hypnotic|opioid|antipsychotic|tricyclic|1st-generation antihistamine/i.test(d.class.replace(/antidote|antitussive/gi, "")) && !/antidote/i.test(d.class) ||
+      /^(zolpidem|amitriptyline|imipramine|nortriptyline|mirtazapine|gabapentin|pregabalin|tramadol|baclofen|tizanidine|chlorzoxazone|phenobarbital)$/.test(d.id),
   );
   if (fallRisk && sedating.length > 0) {
     alerts.push({
@@ -601,6 +638,17 @@ const ANTICHOLINERGIC_IDS = new Set([
   "chlorpheniramine",
   "pheniramine",
   "cinnarizine",
+  "flunarizine",
+  "imipramine",
+  "nortriptyline",
+  "paroxetine",
+  "clozapine",
+  "olanzapine",
+  "chlorpromazine",
+  "trifluoperazine",
+  "hyoscine-butylbromide",
+  "glycopyrrolate",
+  "atropine",
 ]);
 
 function isAnticholinergic(d: DrugRecord): boolean {
@@ -608,7 +656,23 @@ function isAnticholinergic(d: DrugRecord): boolean {
 }
 
 /** "NSAID (COX-2 selective)" and "NSAID" count as the same class for duplication. */
+const DUPLICATE_GROUPS: [string, RegExp][] = [
+  ["anticoagulant", /^(warfarin|apixaban|rivaroxaban|dabigatran|edoxaban|heparin|enoxaparin|dalteparin|fondaparinux)$/],
+  ["aldosterone antagonist", /^(spironolactone|eplerenone)$/],
+  ["NSAID", NSAID_IDS],
+  ["basal insulin", /^insulin-(glargine|degludec|detemir|nph)$/],
+  ["inhaled steroid", /^(budesonide|budesonide-formoterol|salmeterol-fluticasone|fluticasone|beclomethasone)$/],
+  ["SSRI / SNRI", /^(sertraline|escitalopram|fluoxetine|paroxetine|fluvoxamine|duloxetine|venlafaxine|vortioxetine)$/],
+  ["benzodiazepine / sleeping pill", /^(diazepam|diazepam-adult|lorazepam|clonazepam|alprazolam|clobazam|zolpidem)$/],
+  ["sulfonylurea", /^(glimepiride|gliclazide|glipizide|glibenclamide)$/],
+  ["statin", /statin$/],
+  ["ACE inhibitor / ARB", /(pril|sartan)$/],
+];
+
 function normalizedClass(d: DrugRecord): string {
+  for (const [group, re] of DUPLICATE_GROUPS) if (re.test(d.id)) return group;
+  // Cancer protocols combine drugs of one class on purpose.
+  if (/^(chemo|targeted|monoclonal|immunotherapy|hormonal|supportive)/i.test(d.class)) return `protocol:${d.id}`;
   return d.class.toLowerCase().split("(")[0].trim();
 }
 
@@ -621,7 +685,7 @@ function findDuplications(meds: DrugRecord[]): TherapeuticDuplication[] {
   const out: TherapeuticDuplication[] = [];
   for (const [key, list] of byClass) {
     if (list.length >= 2) {
-      out.push({ className: list[0].class.split("(")[0].trim() || key, drugNames: list.map((d) => d.name) });
+      out.push({ className: DUPLICATE_GROUPS.some(([g]) => g === key) ? key : list[0].class.split("(")[0].trim() || key, drugNames: list.map((d) => d.name) });
     }
   }
   return out;
@@ -668,10 +732,13 @@ function buildDrugDetails(
 
     const renalPoints: string[] = [];
     let renalUrgency: "none" | "caution" | "adjust" | "avoid" = "none";
-    if (crCl != null && d.renalAdjustmentLimit != null) {
+    if (crCl != null && (d.renalAdjustmentLimit != null || RENAL_DOSE_BANDS[d.id])) {
       const rep = buildRenalDoseReport(d, crCl);
       renalUrgency = rep.urgency;
       renalPoints.push(...rep.recommendations);
+    } else if (crCl == null && ageCategory !== "pediatric" && (d.renalAdjustmentLimit != null || RENAL_DOSE_BANDS[d.id])) {
+      renalUrgency = "caution";
+      renalPoints.push("Kidney function unknown — enter creatinine: this drug's dose depends on it.");
     }
 
     const mine = interactions.filter(
@@ -688,10 +755,9 @@ function buildDrugDetails(
     // The band text is the authority: a band that says STOP/Avoid at this CrCl
     // outranks the generic urgency thresholds (e.g. metformin stops at CrCl 30,
     // well above the generic "avoid below 10" cutoff).
-    const renalSaysStop = /\b(STOP|Avoid)\b/.test(renalPoints.join(" "));
     const diseaseHigh = myDiseaseAlerts.some((a) => a.severity === "High");
     let verdict: DrugPointAnalysis["verdict"] = "continue";
-    if (hasContra || beersAvoid || renalUrgency === "avoid" || renalSaysStop || diseaseHigh)
+    if (hasContra || beersAvoid || renalUrgency === "avoid" || diseaseHigh)
       verdict = "stop-or-review";
     else if (renalUrgency === "adjust") verdict = "adjust";
     else if (
@@ -729,7 +795,7 @@ export function analyzeRegimen(
 
   const geriatricAlerts: GeriatricGuideline[] =
     ageCategory === "geriatric"
-      ? currentMeds.flatMap((d) => d.geriatricGuidelines ?? [])
+      ? currentMeds.flatMap((d) => (d.geriatricGuidelines ?? []).map((g) => ({ ...g, drugName: d.name })))
       : [];
 
   const startAlerts =

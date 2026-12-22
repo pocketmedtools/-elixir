@@ -36,6 +36,8 @@ export function getHistory(tool: string): HistoryEntry[] {
 /** Newest first; an identical result moves to the top instead of repeating. */
 export function addHistory(tool: string, title: string, detail: string, at = Date.now()): void {
   const s = read();
+  // Reopening a tool shows its last result again: that is not a new calculation.
+  if (s[tool]?.[0]?.title === title && s[tool][0].detail === detail) return;
   const prev = (s[tool] ?? []).filter((e) => !(e.title === title && e.detail === detail));
   s[tool] = [{ at, title, detail }, ...prev].slice(0, MAX);
   try {
