@@ -140,8 +140,31 @@ jobs:
           body: "Stable APK signing identity used by the FM Prep build workflow so updates install over previous versions."
           files: fmprep/keystore/fmprep-release.keystore
 
+      # Maven Central sometimes answers 429 (too many requests) to GitHub's
+      # shared runners, which failed builds 360, 422 and 474. Keeping the
+      # downloaded libraries between runs avoids most of those requests, and
+      # the retry below waits out the rest.
+      - name: Cache Gradle downloads
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches/modules-2
+            ~/.gradle/wrapper
+          key: fmprep-gradle-${{ hashFiles('fmprep/package-lock.json') }}
+          restore-keys: fmprep-gradle-
+
       - name: Build release APK (unsigned)
-        run: cd android && chmod +x gradlew && ./gradlew assembleRelease --no-daemon
+        run: |
+          set -o pipefail
+          cd android && chmod +x gradlew
+          for wait in 60 120 240 0; do
+            if ./gradlew assembleRelease --no-daemon 2>&1 | tee /tmp/gradle.log; then exit 0; fi
+            # Only a refused download is worth another try; a real build error is not.
+            grep -qE 'status code (429|5[0-9][0-9])|timed out|Connection reset' /tmp/gradle.log || exit 1
+            [ "$wait" = 0 ] && exit 1
+            echo "Download refused; trying again in ${wait}s"
+            sleep "$wait"
+          done
 
       # Sign with apksigner rather than editing the generated Gradle file, so
       # the project stays exactly what Capacitor emits.
