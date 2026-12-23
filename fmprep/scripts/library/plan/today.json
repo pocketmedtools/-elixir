@@ -1,454 +1,454 @@
 [
  {
-  "subject": "eye-ent",
-  "batch": "b12",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b12.md",
-  "topics": [
-   {
-    "id": "eye-ent-tinnitus",
-    "title": "Tinnitus",
-    "pyq": 0
-   },
-   {
-    "id": "eye-ent-sudden-snhl",
-    "title": "Sudden Sensorineural Hearing Loss",
-    "pyq": 0
-   },
-   {
-    "id": "eye-ent-presbycusis-hearing-aids",
-    "title": "Age-Related Hearing Loss and Hearing Aids",
-    "pyq": 0
-   },
-   {
-    "id": "eye-ent-otitis-media-effusion",
-    "title": "Otitis Media with Effusion (Glue Ear)",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "eye-ent",
-  "batch": "b13",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b13.md",
-  "topics": [
-   {
-    "id": "eye-ent-head-neck-cancer",
-    "title": "Head and Neck Cancer: Early Detection",
-    "pyq": 0
-   },
-   {
-    "id": "eye-ent-adenoid-hypertrophy",
-    "title": "Adenoid Hypertrophy and Snoring in Children",
-    "pyq": 0
-   },
-   {
-    "id": "eye-ent-deviated-septum-nasal-obstruction",
-    "title": "Deviated Nasal Septum and Chronic Nasal Obstruction",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "dermatology",
-  "batch": "b05",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b05.md",
-  "topics": [
-   {
-    "id": "dermatology-cutaneous-candidiasis",
-    "title": "Cutaneous Candidiasis and Intertrigo",
-    "pyq": 0
-   },
-   {
-    "id": "dermatology-pityriasis-versicolor",
-    "title": "Pityriasis Versicolor and Malassezia Infections",
-    "pyq": 0
-   },
-   {
-    "id": "dermatology-lichen-planus",
-    "title": "Lichen Planus",
-    "pyq": 0
-   },
-   {
-    "id": "dermatology-pityriasis-rosea",
-    "title": "Pityriasis Rosea and Papulosquamous Disorders",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "dermatology",
-  "batch": "b06",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b06.md",
-  "topics": [
-   {
-    "id": "dermatology-cutaneous-adverse-drug-reactions",
-    "title": "Fixed Drug Eruption and Common Drug Rashes",
-    "pyq": 0
-   },
-   {
-    "id": "dermatology-nail-disorders",
-    "title": "Nail Disorders",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "fm-principles",
-  "batch": "b08",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-fm-principles-b08.md",
-  "topics": [
-   {
-    "id": "fm-principles-quality-patient-safety",
-    "title": "Quality Improvement and Patient Safety",
-    "pyq": 0
-   },
-   {
-    "id": "fm-principles-uncertainty-diagnosis",
-    "title": "Managing Uncertainty and Diagnostic Reasoning",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "preventive",
-  "batch": "b09",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-preventive-b09.md",
-  "topics": [
-   {
-    "id": "preventive-nutrition-assessment",
-    "title": "Nutritional Assessment in the Community",
-    "pyq": 0
-   },
-   {
-    "id": "preventive-rmncha-plus",
-    "title": "RMNCH+A Strategy",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "emergency",
-  "batch": "b07",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b07.md",
-  "topics": [
-   {
-    "id": "emergency-abdominal-trauma",
-    "title": "Abdominal and Pelvic Trauma",
-    "pyq": 0
-   },
-   {
-    "id": "emergency-fracture-first-aid",
-    "title": "Fracture First Aid and Limb Trauma",
-    "pyq": 0
-   },
-   {
-    "id": "emergency-wound-emergency",
-    "title": "Lacerations and Wound Emergencies",
-    "pyq": 0
-   },
-   {
-    "id": "emergency-mass-casualty-triage",
-    "title": "Mass Casualty and Triage",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "neurology",
-  "batch": "b09",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b09.md",
-  "topics": [
-   {
-    "id": "neurology-compressive-myelopathy",
-    "title": "Compressive Myelopathy and Cervical Spondylotic Myelopathy",
-    "pyq": 0
-   },
-   {
-    "id": "neurology-tremor",
-    "title": "Approach to Tremor and Essential Tremor",
-    "pyq": 0
-   },
-   {
-    "id": "neurology-movement-disorders-drug-induced",
-    "title": "Drug-Induced Movement Disorders",
-    "pyq": 0
-   },
-   {
-    "id": "neurology-trigeminal-neuralgia",
-    "title": "Trigeminal Neuralgia and Facial Pain",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "neurology",
-  "batch": "b10",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b10.md",
-  "topics": [
-   {
-    "id": "neurology-restless-legs",
-    "title": "Restless Legs Syndrome",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "renal-urology",
-  "batch": "b10",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b10.md",
-  "topics": [
-   {
-    "id": "renal-urology-contrast-nephropathy-nephrotoxins",
-    "title": "Nephrotoxic Drugs and Contrast-Associated AKI",
-    "pyq": 0
-   },
-   {
-    "id": "renal-urology-glomerulonephritis-adults",
-    "title": "Glomerulonephritis in Adults",
-    "pyq": 0
-   },
-   {
-    "id": "renal-urology-prostatitis",
-    "title": "Prostatitis and Chronic Pelvic Pain Syndrome",
-    "pyq": 0
-   },
-   {
-    "id": "renal-urology-epididymo-orchitis",
-    "title": "Epididymo-Orchitis",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "renal-urology",
+  "subject": "psychiatry",
   "batch": "b11",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b11.md",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b11.md",
   "topics": [
    {
-    "id": "renal-urology-male-infertility",
-    "title": "Male Infertility",
+    "id": "psychiatry-sexual-dysfunction-psych",
+    "title": "Sexual Problems and Dhat Syndrome",
     "pyq": 0
    },
    {
-    "id": "renal-urology-nocturia-overactive-bladder",
-    "title": "Overactive Bladder and Nocturia",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "musculoskeletal",
-  "batch": "b09",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b09.md",
-  "topics": [
-   {
-    "id": "musculoskeletal-childhood-orthopaedics",
-    "title": "Common Paediatric Orthopaedic Problems",
+    "id": "psychiatry-late-life-depression",
+    "title": "Depression and Anxiety in Older Adults",
     "pyq": 0
    },
    {
-    "id": "musculoskeletal-limping-child",
-    "title": "The Limping Child",
+    "id": "psychiatry-mental-healthcare-act-capacity",
+    "title": "Mental Healthcare Act 2017: Admission and Capacity",
     "pyq": 0
    },
    {
-    "id": "musculoskeletal-autoimmune-serology",
-    "title": "Autoimmune Serology Interpretation",
-    "pyq": 0
-   },
-   {
-    "id": "musculoskeletal-fibromyalgia",
-    "title": "Fibromyalgia",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "endocrine",
-  "batch": "b15",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-endocrine-b15.md",
-  "topics": [
-   {
-    "id": "endocrine-thyroid-subclinical",
-    "title": "Subclinical Thyroid Disease",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "obstetrics",
-  "batch": "b11",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b11.md",
-  "topics": [
-   {
-    "id": "obstetrics-nutrition-obesity-pregnancy",
-    "title": "Obesity and Nutrition in Pregnancy",
-    "pyq": 0
-   },
-   {
-    "id": "obstetrics-puerperal-sepsis",
-    "title": "Puerperal Sepsis",
-    "pyq": 0
-   },
-   {
-    "id": "obstetrics-medications-breastfeeding",
-    "title": "Breastfeeding and Medications",
-    "pyq": 0
-   },
-   {
-    "id": "obstetrics-vaccination-pregnancy",
-    "title": "Vaccination in Pregnancy",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "pediatrics",
-  "batch": "b13",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b13.md",
-  "topics": [
-   {
-    "id": "pediatrics-cerebral-palsy-child",
-    "title": "Cerebral Palsy",
-    "pyq": 0
-   },
-   {
-    "id": "pediatrics-hearing-speech-delay",
-    "title": "Speech and Language Delay",
-    "pyq": 0
-   },
-   {
-    "id": "pediatrics-hypothyroidism-congenital",
-    "title": "Congenital Hypothyroidism and Newborn Screening",
-    "pyq": 0
-   },
-   {
-    "id": "pediatrics-childhood-meningitis-encephalitis",
-    "title": "Meningitis and Encephalitis in Children",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "symptom-approach",
-  "batch": "b07",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-symptom-approach-b07.md",
-  "topics": [
-   {
-    "id": "symptom-approach-weakness-generalised",
-    "title": "Generalised Weakness",
-    "pyq": 0
-   },
-   {
-    "id": "symptom-approach-excessive-daytime-sleepiness",
-    "title": "Excessive Daytime Sleepiness",
-    "pyq": 0
-   },
-   {
-    "id": "symptom-approach-splenomegaly-hepatomegaly",
-    "title": "Hepatosplenomegaly",
-    "pyq": 0
-   },
-   {
-    "id": "symptom-approach-pancytopenia-abnormal-counts",
-    "title": "Pancytopenia and Abnormal Blood Counts",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "geriatrics-ethics",
-  "batch": "b08",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b08.md",
-  "topics": [
-   {
-    "id": "geriatrics-ethics-nmc-regulations",
-    "title": "NMC Professional Conduct Regulations",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "gynaecology",
-  "batch": "b10",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b10.md",
-  "topics": [
-   {
-    "id": "gynaecology-cervical-lesions-colposcopy",
-    "title": "Abnormal Pap/VIA Results and Colposcopy",
-    "pyq": 0
-   },
-   {
-    "id": "gynaecology-hpv-vaccination",
-    "title": "HPV Vaccination",
-    "pyq": 0
-   },
-   {
-    "id": "gynaecology-gynae-emergencies",
-    "title": "Gynaecological Emergencies",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "surgery-office",
-  "batch": "b12",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b12.md",
-  "topics": [
-   {
-    "id": "surgery-office-hydrocele-varicocele",
-    "title": "Hydrocele and Varicocele",
-    "pyq": 0
-   },
-   {
-    "id": "surgery-office-post-op-complications",
-    "title": "Postoperative Complications at Home",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "cardiovascular",
-  "batch": "b15",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-cardiovascular-b15.md",
-  "topics": [
-   {
-    "id": "cardiovascular-hf-self-care",
-    "title": "Heart Failure Self-Care and Community Follow-up",
+    "id": "psychiatry-lithium-valproate-monitoring",
+    "title": "Mood Stabiliser Monitoring",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "psychiatry",
-  "batch": "b10",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b10.md",
+  "batch": "b12",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b12.md",
   "topics": [
    {
-    "id": "psychiatry-conversion-dissociative",
-    "title": "Dissociative and Functional Neurological Disorders",
+    "id": "psychiatry-benzodiazepine-dependence",
+    "title": "Benzodiazepine and Sedative Dependence",
     "pyq": 0
    },
    {
-    "id": "psychiatry-child-adolescent-mental-health",
-    "title": "Child and Adolescent Mental Health",
+    "id": "psychiatry-psychological-therapies",
+    "title": "Psychological Therapies in Primary Care",
     "pyq": 0
    },
    {
-    "id": "psychiatry-autism-spectrum",
-    "title": "Autism Spectrum Disorder",
+    "id": "psychiatry-chronic-illness-mental-health",
+    "title": "Mental Health in Chronic Physical Illness",
     "pyq": 0
    }
   ]
  },
  {
-  "subject": "respiratory",
-  "batch": "b15",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-respiratory-b15.md",
+  "subject": "musculoskeletal",
+  "batch": "b10",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b10.md",
   "topics": [
    {
-    "id": "respiratory-tb-nutrition",
-    "title": "Nutrition in Tuberculosis",
+    "id": "musculoskeletal-hip-pain-adults",
+    "title": "Hip Pain in Adults including AVN",
+    "pyq": 0
+   },
+   {
+    "id": "musculoskeletal-hand-injuries",
+    "title": "Hand Injuries and Tendon Injuries",
+    "pyq": 0
+   },
+   {
+    "id": "musculoskeletal-exercise-prescription",
+    "title": "Exercise Prescription and Musculoskeletal Rehabilitation",
+    "pyq": 0
+   },
+   {
+    "id": "musculoskeletal-work-related-msk",
+    "title": "Work-Related Musculoskeletal Disorders and Ergonomics",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "musculoskeletal",
+  "batch": "b11",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b11.md",
+  "topics": [
+   {
+    "id": "musculoskeletal-knee-anterior-pain",
+    "title": "Anterior Knee Pain and Patellofemoral Syndrome",
+    "pyq": 0
+   },
+   {
+    "id": "musculoskeletal-gout-chronic-ult",
+    "title": "Urate-Lowering Therapy and Recurrent Gout",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "eye-ent",
+  "batch": "b14",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b14.md",
+  "topics": [
+   {
+    "id": "eye-ent-menieres",
+    "title": "Meniere's Disease",
+    "pyq": 0
+   },
+   {
+    "id": "eye-ent-foreign-body-throat",
+    "title": "Foreign Body in Throat and Oesophagus",
+    "pyq": 0
+   },
+   {
+    "id": "eye-ent-salivary-gland",
+    "title": "Salivary Gland Swellings and Parotitis",
+    "pyq": 0
+   },
+   {
+    "id": "eye-ent-low-vision-blindness",
+    "title": "Blindness, Low Vision and NPCBVI",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "eye-ent",
+  "batch": "b15",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b15.md",
+  "topics": [
+   {
+    "id": "eye-ent-retinal-detachment",
+    "title": "Retinal Detachment and Floaters",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "dermatology",
+  "batch": "b07",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b07.md",
+  "topics": [
+   {
+    "id": "dermatology-photodermatoses",
+    "title": "Photodermatoses and Sun Protection",
+    "pyq": 0
+   },
+   {
+    "id": "dermatology-rosacea",
+    "title": "Rosacea and Perioral Dermatitis",
+    "pyq": 0
+   },
+   {
+    "id": "dermatology-xerosis-ichthyosis",
+    "title": "Xerosis and Ichthyosis",
+    "pyq": 0
+   },
+   {
+    "id": "dermatology-skin-in-systemic-disease",
+    "title": "Skin Signs of Systemic Disease",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "dermatology",
+  "batch": "b08",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b08.md",
+  "topics": [
+   {
+    "id": "dermatology-neonatal-infant-skin",
+    "title": "Neonatal and Infant Skin Conditions",
+    "pyq": 0
+   },
+   {
+    "id": "dermatology-keloid-scars",
+    "title": "Keloids and Hypertrophic Scars",
+    "pyq": 0
+   },
+   {
+    "id": "dermatology-dermatology-procedures",
+    "title": "Office Dermatology Procedures",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "gynaecology",
+  "batch": "b11",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b11.md",
+  "topics": [
+   {
+    "id": "gynaecology-sexual-health-counselling",
+    "title": "Sexual Health History and Counselling",
+    "pyq": 0
+   },
+   {
+    "id": "gynaecology-menstrual-hygiene",
+    "title": "Menstrual Hygiene and Menstrual Health",
+    "pyq": 0
+   },
+   {
+    "id": "gynaecology-recurrent-vaginitis",
+    "title": "Recurrent Vulvovaginal Candidiasis and Bacterial Vaginosis",
+    "pyq": 0
+   },
+   {
+    "id": "gynaecology-pcos-adolescent",
+    "title": "PCOS in Adolescents",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "pediatrics",
+  "batch": "b14",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b14.md",
+  "topics": [
+   {
+    "id": "pediatrics-oral-health-children",
+    "title": "Oral Health and Teething in Children",
+    "pyq": 0
+   },
+   {
+    "id": "pediatrics-rbsk-screening",
+    "title": "RBSK and Child Health Screening",
+    "pyq": 0
+   },
+   {
+    "id": "pediatrics-immunisation-catch-up",
+    "title": "Catch-Up Immunisation and Special Situations",
+    "pyq": 0
+   },
+   {
+    "id": "pediatrics-growth-faltering-infant",
+    "title": "Faltering Growth in Infancy",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "pediatrics",
+  "batch": "b15",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b15.md",
+  "topics": [
+   {
+    "id": "pediatrics-umbilical-cord-care",
+    "title": "Umbilical Cord Care and Common Newborn Concerns",
+    "pyq": 0
+   },
+   {
+    "id": "pediatrics-recurrent-abdominal-pain-child",
+    "title": "Recurrent Abdominal Pain in Children",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "emergency",
+  "batch": "b08",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b08.md",
+  "topics": [
+   {
+    "id": "emergency-emergency-transport",
+    "title": "Patient Transfer and Ambulance Services",
+    "pyq": 0
+   },
+   {
+    "id": "emergency-acute-drug-overdose",
+    "title": "Acute Alcohol and Drug Overdose",
+    "pyq": 0
+   },
+   {
+    "id": "emergency-acute-pain-ed",
+    "title": "Acute Pain Management in the Emergency Department",
+    "pyq": 0
+   },
+   {
+    "id": "emergency-sexual-assault-ed",
+    "title": "Sexual Assault: Emergency Care and Evidence",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "symptom-approach",
+  "batch": "b08",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-symptom-approach-b08.md",
+  "topics": [
+   {
+    "id": "symptom-approach-abnormal-lab-results",
+    "title": "Raised ESR/CRP and Abnormal Lab Results",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "infectious-fever",
+  "batch": "b31",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-infectious-fever-b31.md",
+  "topics": [
+   {
+    "id": "infectious-fever-amoebiasis",
+    "title": "Amoebiasis and Giardiasis",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "neurology",
+  "batch": "b11",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b11.md",
+  "topics": [
+   {
+    "id": "neurology-lumbar-puncture-csf",
+    "title": "Lumbar Puncture and CSF Interpretation",
+    "pyq": 0
+   },
+   {
+    "id": "neurology-tuberculous-meningitis",
+    "title": "Tuberculous Meningitis",
+    "pyq": 0
+   },
+   {
+    "id": "neurology-hypokalaemic-periodic-paralysis",
+    "title": "Hypokalaemic Paralysis",
+    "pyq": 0
+   },
+   {
+    "id": "neurology-wernicke-korsakoff",
+    "title": "Wernicke's Encephalopathy and Alcohol-Related Neurology",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "neurology",
+  "batch": "b12",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b12.md",
+  "topics": [
+   {
+    "id": "neurology-autonomic-dysfunction",
+    "title": "Autonomic Dysfunction and Orthostatic Hypotension",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "renal-urology",
+  "batch": "b12",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b12.md",
+  "topics": [
+   {
+    "id": "renal-urology-urethral-discharge-male",
+    "title": "Urethritis in Men",
+    "pyq": 0
+   },
+   {
+    "id": "renal-urology-tropical-aki",
+    "title": "Tropical Acute Kidney Injury",
+    "pyq": 0
+   },
+   {
+    "id": "renal-urology-childhood-uti-vur",
+    "title": "UTI and Vesicoureteric Reflux in Children",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "surgery-office",
+  "batch": "b13",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b13.md",
+  "topics": [
+   {
+    "id": "surgery-office-abdominal-mass",
+    "title": "Approach to an Abdominal Mass",
+    "pyq": 0
+   },
+   {
+    "id": "surgery-office-foreign-body-soft-tissue",
+    "title": "Soft-Tissue Foreign Bodies and Fish-Hook Removal",
+    "pyq": 0
+   },
+   {
+    "id": "surgery-office-nail-bed-injuries",
+    "title": "Nail Bed Injuries and Subungual Haematoma",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "fm-principles",
+  "batch": "b09",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-fm-principles-b09.md",
+  "topics": [
+   {
+    "id": "fm-principles-compliance-adherence",
+    "title": "Medication Adherence",
+    "pyq": 0
+   },
+   {
+    "id": "fm-principles-time-management-opd",
+    "title": "Managing High-Volume OPDs",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "preventive",
+  "batch": "b10",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-preventive-b10.md",
+  "topics": [
+   {
+    "id": "preventive-hand-hygiene-infection-control",
+    "title": "Infection Prevention and Control in Clinics",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "obstetrics",
+  "batch": "b12",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b12.md",
+  "topics": [
+   {
+    "id": "obstetrics-teenage-pregnancy",
+    "title": "Teenage Pregnancy",
+    "pyq": 0
+   },
+   {
+    "id": "obstetrics-episiotomy-perineal-care",
+    "title": "Episiotomy and Perineal Tears",
+    "pyq": 0
+   },
+   {
+    "id": "obstetrics-birth-preparedness",
+    "title": "Birth Preparedness and Complication Readiness",
+    "pyq": 0
+   },
+   {
+    "id": "obstetrics-anaemia-severe-iv-iron",
+    "title": "Intravenous Iron Therapy in Pregnancy",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "obstetrics",
+  "batch": "b13",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b13.md",
+  "topics": [
+   {
+    "id": "obstetrics-gdm-postpartum",
+    "title": "Postpartum Follow-up After GDM and HDP",
     "pyq": 0
    }
   ]
