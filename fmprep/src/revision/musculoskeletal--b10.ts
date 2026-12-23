@@ -1,6 +1,192 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
+  "musculoskeletal-hip-pain-adults": {
+    checked: "2026-10",
+    updated: [
+      "ARCO 2026: first international guideline on non-traumatic femoral head osteonecrosis; MRI for diagnosis, no primary hip replacement before collapse",
+      "ARCO 2019 staging: stage III divided at 2 mm of head depression",
+      "ACR/AAHKS 2023: do not delay replacement for more conservative care; do delay for glucose control and nicotine",
+      "BJSM 2024: trochanteric bursitis is now greater trochanteric pain syndrome; education and exercise first",
+    ],
+    master: {
+      heading: "Adult hip pain and AVN on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "AVN: ischaemic death of femoral head bone leading to subchondral fracture, collapse and osteoarthritis"],
+        ["Site rule", "Groin - joint; lateral - GTPS; buttock - spine or sacroiliac"],
+        ["Causes of AVN", "Steroid, alcohol, trauma, sickle cell, SLE, transplant, HIV, Gaucher, caisson, radiotherapy"],
+        ["Mechanism", "Marrow fat and clots raise pressure and block flow; repair weakens bone; crescent then collapse"],
+        ["History", "Groin or knee pain on loading; steroid dose, alcohol grams, fever, TB, trauma"],
+        ["Signs", "Loss of internal rotation and abduction, sectoral sign, Trendelenburg; jump sign in GTPS"],
+        ["Tests", "X-ray AP and frog-leg lateral; MRI both hips; ESR, CRP, sickle test, lipids, glucose"],
+        ["ARCO stage", "I MRI only; II sclerosis, round head; IIIA 2 mm or less, IIIB over 2 mm; IV osteoarthritis"],
+        ["OPD care", "Remove cause, stick in opposite hand, paracetamol or short NSAID, refer within 2 weeks"],
+        ["Surgery", "Pre-collapse: core decompression; late collapse with pain: total hip arthroplasty"],
+        ["GTPS", "Load advice and gluteal exercise 8-12 weeks; one steroid injection if pain blocks rehab"],
+        ["Red flags", "Fever, cannot bear weight, night pain, cancer, sudden worsening, steroid user with groin pain"],
+        ["Prevention", "Rational steroid use, alcohol brief advice, sickle screening"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Adult with hip pain: diagnosis",
+        steps: [
+          { label: "Fever, trauma, cannot bear weight or cancer?", detail: "Yes: same-day X-ray, bloods and referral", tone: "warn" },
+          { label: "Where is the pain?", detail: "Groin, lateral or buttock; ask the patient to point", tone: "decision" },
+          { label: "Test internal rotation and trochanteric tenderness", detail: "Rotation painful: joint. Trochanter tender: GTPS" },
+          { label: "Groin pain: X-ray AP pelvis and frog-leg lateral", detail: "Look for sclerosis, crescent, flattening, joint space" },
+          { label: "X-ray normal but steroid, alcohol or sickle risk?", detail: "MRI of both hips, no contrast needed", tone: "decision" },
+          { label: "Stage by ARCO and refer to orthopaedics", detail: "Pre-collapse referral within about 2 weeks", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "AVN: treatment by stage",
+        steps: [
+          { label: "All stages", detail: "Stop alcohol, lowest steroid dose, stick in opposite hand, analgesia" },
+          { label: "ARCO I-II (pre-collapse)", detail: "Core decompression with or without marrow concentrate; no primary replacement", tone: "good" },
+          { label: "ARCO IIIA", detail: "Depression 2 mm or less: individual choice of preservation or replacement", tone: "decision" },
+          { label: "ARCO IIIB-IV with disabling pain", detail: "Total hip arthroplasty; first improve glucose and stop nicotine", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "AVN versus trochanteric pain syndrome",
+        columns: ["Feature", "AVN", "GTPS"],
+        rows: [
+          ["Site", "Groin, thigh, knee", "Outer hip and thigh"],
+          ["Patient", "30-50 years, steroid or alcohol", "Woman 40-60 years, overweight"],
+          ["Worse with", "Weight bearing, later at rest", "Lying on side, stairs, one-leg stance"],
+          ["Internal rotation", "Painful and limited", "Usually full"],
+          ["Best test", "MRI both hips", "Clinical examination"],
+          ["Treatment", "Core decompression or replacement", "Education and gluteal exercise"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: [
+          "**True hip pain is in the groin**; it may be felt only in the knee.",
+          "**AVN** is death of femoral head bone from lost blood supply, ending in collapse.",
+          "Usual age is **30-50 years**; up to **70% of non-traumatic cases are bilateral**.",
+          "AVN is a leading reason for hip replacement in India.",
+          "**Trochanteric bursitis** is now called GTPS and is mostly gluteal tendinopathy.",
+        ] },
+        { title: "Causes and risk factors", points: [
+          "**Steroids and alcohol** cause most non-traumatic AVN.",
+          "Steroid definition: over **2 g prednisolone within 3 months** (ARCO).",
+          "Alcohol definition: over **400 mL pure ethanol a week** for more than 6 months.",
+          "Trauma: displaced neck fracture, or dislocation reduced after **6 hours**.",
+          "Others: **sickle cell**, SLE, transplant, HIV, Gaucher, radiotherapy, caisson disease.",
+          "GTPS: female sex, obesity, back pain, arthritis, sudden rise in walking.",
+        ] },
+        { title: "Pathophysiology", points: [
+          "The head depends on the **medial circumflex femoral artery**.",
+          "Steroid and alcohol increase marrow fat, which **raises pressure and blocks flow**.",
+          "Repair removes dead bone faster than new bone forms, so the subchondral bone breaks.",
+          "The **crescent sign** is this fracture; the head has now failed.",
+          "Cartilage survives at first, so **joint space stays normal until late**.",
+        ] },
+        { title: "Classification that matters", points: [
+          "**ARCO I**: normal X-ray, abnormal MRI.",
+          "**ARCO II**: sclerosis or cysts, head still round.",
+          "**ARCO IIIA**: depression 2 mm or less; **IIIB**: more than 2 mm.",
+          "**ARCO IV**: secondary osteoarthritis.",
+          "Kerboul angle over **240 degrees** means high risk of collapse.",
+        ] },
+        { title: "Examination", points: [
+          "**Internal rotation** is lost first in joint disease.",
+          "**Sectoral sign**: rotation is worse in flexion than in extension.",
+          "**Trendelenburg test**: opposite pelvis drops when abductors are weak.",
+          "**Thomas test** reveals fixed flexion deformity.",
+          "GTPS: **jump sign** and pain within 30 seconds of single-leg stance.",
+          "Always examine spine, knee, hernial sites and pulses.",
+        ] },
+        { title: "Investigations", points: [
+          "Start with **X-ray pelvis AP and frog-leg lateral**.",
+          "Normal X-ray with risk factors: **MRI of both hips**.",
+          "MRI signs: low-signal band on T1 and **double line sign** on T2.",
+          "Bloods: CBC, ESR, CRP, glucose, lipids, sickle test, HIV with consent.",
+          "Suspected infection: **aspirate before antibiotics** and send CBNAAT for TB.",
+        ] },
+        { title: "Treatment - first line", points: [
+          "**Remove the cause**: stop alcohol; taper steroid only with the specialist.",
+          "Use a stick in the **opposite hand** and avoid impact.",
+          "Give **paracetamol or a short naproxen course** with stomach protection.",
+          "Alendronate 70 mg weekly is **off-label with uncertain benefit**.",
+          "GTPS: **education and gluteal exercise for 8-12 weeks**, about 77% success.",
+          "GTPS: avoid leg crossing; sleep with a pillow between the knees.",
+        ] },
+        { title: "Treatment - next steps", points: [
+          "Before collapse: **core decompression**, sometimes with bone marrow concentrate.",
+          "**Do not replace the hip first** in pre-collapse disease (ARCO 2026).",
+          "Late collapse or arthritis: **total hip arthroplasty**.",
+          "Delay surgery only to improve **glucose control and stop nicotine**.",
+          "GTPS with severe pain: one injection of **triamcinolone 40 mg** with lidocaine.",
+        ] },
+        { title: "Complications and red flags", points: [
+          "Fever with a very painful hip is **septic arthritis** until excluded.",
+          "Cannot bear weight after a fall: **fracture even if the X-ray is normal**.",
+          "Sudden worsening in AVN suggests **collapse**.",
+          "Night pain with weight loss suggests tumour or TB.",
+          "Thigh pain on long bisphosphonate use: X-ray the **whole femur**.",
+        ] },
+        { title: "Referral and follow-up", points: [
+          "Refer confirmed AVN within about **2 weeks**, on crutches.",
+          "X-ray at about 3, 6 and 12 months; watch the **other hip**.",
+          "GTPS: review at 4-6 and 12 weeks; refer if exercise fails.",
+          "Give rational steroid advice, **AUDIT** screening and sickle counselling.",
+        ] },
+      ],
+      tables: [
+        {
+          heading: "Drugs for hip pain",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Paracetamol", "500 mg-1 g oral up to 6-hourly", "As needed", "Liver toxicity; max 3-4 g/day"],
+            ["Naproxen", "250-500 mg oral BD with food", "Shortest time", "Ulcer, AKI; avoid in CKD and heart failure"],
+            ["Etoricoxib", "60 mg oral OD", "Short course", "Avoid in heart disease and high BP"],
+            ["Triamcinolone (GTPS)", "40 mg local with 1% lidocaine", "Single dose", "Glucose rise, skin atrophy, infection"],
+            ["Alendronate (off-label)", "70 mg oral weekly", "Specialist decision", "Oesophagitis; avoid if CrCl under 35"],
+            ["Enoxaparin after THA", "40 mg SC OD", "Up to 35 days", "Bleeding; reduce in CrCl under 30"],
+          ],
+        },
+        {
+          heading: "ARCO 2019 stages",
+          columns: ["Stage", "Finding", "Action"],
+          rows: [
+            ["I", "X-ray normal, MRI band", "Remove cause; consider core decompression"],
+            ["II", "Sclerosis or cysts, round head", "Core decompression"],
+            ["IIIA", "Crescent, depression 2 mm or less", "Individualise"],
+            ["IIIB", "Depression over 2 mm", "Replacement if disabling pain"],
+            ["IV", "Secondary osteoarthritis", "Replacement"],
+          ],
+        },
+        {
+          heading: "Mimics of AVN",
+          columns: ["Condition", "Clue", "Test"],
+          rows: [
+            ["Hip osteoarthritis", "Older, short morning stiffness", "Joint space narrowing"],
+            ["Tuberculosis", "Evening fever, wasting, night pain", "MRI, aspirate CBNAAT"],
+            ["Transient osteoporosis", "Third trimester or middle-aged man", "MRI oedema, no band"],
+            ["Stress fracture", "Runner, recruit, osteomalacia", "MRI fracture line"],
+            ["Impingement", "Young, pain on sitting, FADIR", "Cam or pincer on X-ray"],
+          ],
+        },
+      ],
+      remember: [
+        "**Groin is joint, side is trochanter, buttock is back.**",
+        "**PLASTIC RAGS** lists AVN causes: Pancreatitis, Lupus, Alcohol, Steroid, Trauma, Idiopathic, Caisson, Radiation, Amyloid, Gaucher, Sickle.",
+        "**Normal X-ray does not exclude AVN**; ask for MRI of both hips.",
+        "**Crescent means failed head**: preserve before, replace after.",
+        "**2 mm** separates ARCO IIIA from IIIB.",
+        "**Stick in the opposite hand.**",
+        "LEAP at 8 weeks: **exercise 77%, injection 58%, waiting 29%**.",
+      ],
+    },
+  },
 };
 
 export default revision;
