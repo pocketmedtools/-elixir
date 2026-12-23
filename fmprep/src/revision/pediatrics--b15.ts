@@ -216,6 +216,220 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "pediatrics-recurrent-abdominal-pain-child": {
+    checked: "2026-10",
+    updated: [
+      "ESPGHAN/NASPGHAN 2025: first joint guideline for IBS and FAP-NOS at 4-18 years; hypnotherapy and CBT strongly recommended.",
+      "Rome V 2026: disorders of gut-brain interaction; FAP-NOS becomes APS-NOS (intermittent pain); continuous pain is centrally mediated.",
+      "ESPGHAN/NASPGHAN 2023: no Helicobacter pylori testing in functional abdominal pain.",
+      "ESPGHAN 2020: coeliac disease without biopsy if tTG-IgA is 10 times the upper limit or more plus positive EMA.",
+    ],
+    master: {
+      heading: "Master revision table - Recurrent abdominal pain in children",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "**Apley**: 3 or more episodes over 3 or more months, affecting activity. Modern: disorder of **gut-brain interaction**."],
+        ["Size", "About **1 in 10** school-age children; organic cause in a minority (about 5-10%)."],
+        ["Functional types", "**IBS, functional dyspepsia, abdominal migraine, FAP-NOS** (APS-NOS in Rome V)."],
+        ["Organic causes", "**Constipation**, worms, giardiasis, UTI, coeliac, TB, IBD, PUJ obstruction, gallstones, pancreatitis, lead."],
+        ["Mechanism", "**Visceral hypersensitivity** plus central amplification; triggers: gastroenteritis, stress, abuse."],
+        ["Red flags", "**Weight loss, falling height**, delayed puberty, fever, bilious vomit, blood, nocturnal diarrhoea, arthritis, RUQ or RLQ pain, mass."],
+        ["Examination", "**Growth chart**, faecal mass, perianal area, **Carnett sign**, BP, urine dipstick."],
+        ["Limited screen", "Blood count, CRP or ESR, urine, stool microscopy, **tTG-IgA with total IgA**. Say they should be normal."],
+        ["Only with red flags", "Calprotectin, ultrasound, endoscopy, TB work-up, lead. **No H. pylori test**."],
+        ["Explain", "Sensitive alarm: **pain is real, no dangerous disease**. Return to **full school**; parents stop checking pain."],
+        ["Best evidence", "**Gut-directed hypnotherapy and CBT** (strong recommendation, 2025)."],
+        ["Drugs (usual doses, not guideline doses)", "Psyllium or L. rhamnosus GG (IBS), peppermint oil, amitriptyline 10-20 mg after ECG, cyproheptadine. **Not drotaverine or mebeverine**."],
+        ["Follow-up", "Review in **2-4 weeks**; re-plot growth. About **30%** still have pain at 5 years."],
+        ["Refer", "Any red flag, positive tTG, high calprotectin, school refusal, no response in 3 months."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Child with recurrent abdominal pain - the approach",
+        steps: [
+          { label: "History, growth chart, full examination", detail: "Pain, stool chart, school, stress, diet, family fears; see older child alone" },
+          { label: "Any red flag?", tone: "decision", detail: "Weight or height loss, fever, bilious vomit, blood, night diarrhoea, mass" },
+          { label: "Yes: targeted tests and referral", tone: "warn", detail: "Calprotectin, ultrasound, TB work-up, endoscopy" },
+          { label: "No: constipation or worms?", tone: "decision", detail: "PEG for constipation; albendazole 400 mg if due" },
+          { label: "Limited screen, once", detail: "Blood count, CRP, urine, stool, tTG-IgA with total IgA" },
+          { label: "Positive functional diagnosis", tone: "good", detail: "Name it, explain it, school return, review in 2-4 weeks" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment of functional abdominal pain",
+        caption: "Choice of treatment follows ESPGHAN/NASPGHAN 2025; drug doses are usual textbook doses.",
+        steps: [
+          { label: "Explain and restore function", tone: "good", detail: "Full school, sleep, meals, play; coach the parents" },
+          { label: "Simple aids", detail: "Psyllium 6-12 g/day or L. rhamnosus GG in IBS; slow breathing" },
+          { label: "Hypnotherapy or CBT", tone: "good", detail: "Strongest evidence; home audio if no therapist" },
+          { label: "Peppermint oil 187 mg capsules", detail: "1-2 capsules three times daily for 2 weeks" },
+          { label: "Specialist drugs", tone: "warn", detail: "Amitriptyline 10-20 mg at night after ECG, or cyproheptadine 0.25-0.5 mg/kg/day" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Functional versus organic pain",
+        columns: ["Feature", "Functional", "Organic"],
+        rows: [
+          ["Site", "Around umbilicus", "Away from umbilicus"],
+          ["Night", "Sleeps through", "Wakes with pain"],
+          ["Growth", "Normal", "Falling centiles"],
+          ["Associated", "Headache, school worry", "Fever, blood, vomiting, arthritis"],
+          ["Tests", "Normal screen", "Anaemia, high CRP, positive tTG"],
+          ["Plan", "Explain, school, CBT", "Investigate and refer"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Apley**: 3 or more episodes over 3 or more months, enough to affect activity.",
+            "Most cases are **functional**, now called disorders of gut-brain interaction.",
+            "About **1 in 10** school-age children are affected; girls more than boys.",
+            "It is a **positive clinical diagnosis**, not a diagnosis of exclusion.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Functional: **IBS, dyspepsia, abdominal migraine, FAP-NOS**.",
+            "Commonest treatable organic cause: **constipation**.",
+            "In India also think of worms, giardiasis, UTI, coeliac disease and TB.",
+            "Triggers: gastroenteritis, exams, bullying, family conflict, **abuse**.",
+            "Parental worry and missed school keep the pain going.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Visceral hypersensitivity**: normal gas and stool are felt as pain.",
+            "The brain amplifies signals when the child is anxious or sleeps badly.",
+            "Midgut nerves enter at **T10**, so functional pain is felt around the umbilicus.",
+            "The pain is **real**, even when every test is normal.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**IBS**: pain 4 or more days a month, linked to defecation or stool change.",
+            "**Dyspepsia**: early fullness or epigastric pain, 4 or more days a month.",
+            "**Abdominal migraine**: 2 or more identical attacks in 6 months, 1 hour or longer, well between.",
+            "**FAP-NOS**: pain 4 or more times a month that fits none of these.",
+            "Rome V: **intermittent pain is APS-NOS**; continuous pain is centrally mediated.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Functional: vague pain around the umbilicus on **school mornings**, well at weekends.",
+            "Ask about stools, diet, school days missed and **what the family fears**.",
+            "See the older child **alone** for bullying, mood and abuse.",
+            "**Plot height and weight**; falling height means organic disease until proved otherwise.",
+            "**Carnett sign**: pain worse on tensing the wall means abdominal wall pain.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Limited screen: blood count, CRP, urine, stool microscopy, **tTG-IgA with total IgA**.",
+            "Tell the family first that you **expect normal results**.",
+            "Calprotectin **under 50** makes IBD unlikely; **over 250** needs endoscopy.",
+            "Ultrasound only for red flags; small mesenteric nodes are usually incidental.",
+            "Do **not** test for H. pylori in functional pain.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Name the diagnosis and explain the **sensitive alarm**.",
+            "Return to **full school**; write to the teacher.",
+            "Parents praise normal activity and stop asking about pain.",
+            "**Hypnotherapy and CBT** have the strongest evidence.",
+            "Treat constipation, worms and giardiasis when present.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "IBS: psyllium **6 g/day at 7-11 years, 12 g/day at 12-18 years**.",
+            "Peppermint oil capsules for 2 weeks in older children.",
+            "**Amitriptyline 10 mg under 35 kg, 20 mg over 35 kg** at night, after ECG.",
+            "Cyproheptadine for dyspepsia or abdominal migraine.",
+            "Avoid **drotaverine, mebeverine, citalopram and opioids**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Weight loss, poor height gain, delayed puberty, fever.**",
+            "**Bilious vomiting, GI bleeding, nocturnal diarrhoea.**",
+            "Joint pain, mouth ulcers, perianal disease, jaundice, dysphagia.",
+            "Pain in the right upper or right lower quadrant, or a mass.",
+            "Onset under **4 years**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review in **2-4 weeks**; re-plot growth and re-ask red flags each time.",
+            "Refer for red flags, positive tTG, school refusal or no response in 3 months.",
+            "About **30%** still have pain after 5 years.",
+            "Suspected sexual abuse must be reported under the **POCSO Act**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs (usual textbook doses, not from the 2025 guideline)",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Psyllium", "6 g/day (7-11 y), 12 g/day (12-18 y) oral", "6-week trial", "Bloating; take with water"],
+            ["Peppermint oil 187 mg", "1 capsule TDS (30-45 kg), 2 TDS (over 45 kg)", "2 weeks", "Heartburn; do not chew"],
+            ["Amitriptyline", "10 mg (under 35 kg) or 20 mg oral at night", "Review 4-8 weeks", "ECG; drowsiness, overdose risk"],
+            ["Cyproheptadine", "0.25-0.5 mg/kg/day oral in 2-3 doses", "2-3 months", "Sleepiness, weight gain"],
+            ["Omeprazole", "1 mg/kg oral once daily, max 40 mg", "4 weeks", "Dyspepsia only"],
+            ["Paracetamol", "15 mg/kg oral 6-hourly if needed", "Attacks only", "Liver toxicity in overdose"],
+          ],
+        },
+        {
+          heading: "Rome IV criteria in one look",
+          columns: ["Disorder", "Key feature", "Frequency"],
+          rows: [
+            ["IBS", "Linked to defecation or stool change", "4 days a month, 2 months"],
+            ["Functional dyspepsia", "Fullness, early satiety, epigastric pain", "4 days a month, 2 months"],
+            ["Abdominal migraine", "Stereotyped attacks, well between", "2 attacks in 6 months"],
+            ["FAP-NOS", "Fits none of the above", "4 times a month, 2 months"],
+          ],
+        },
+        {
+          heading: "Organic cause by clue",
+          columns: ["Clue", "Think of", "Test"],
+          rows: [
+            ["Large hard stools, soiling", "Constipation", "Clinical, trial of PEG"],
+            ["Anaemia, distension, short", "Coeliac disease", "tTG-IgA, total IgA"],
+            ["Foul greasy stools", "Giardiasis", "Stool microscopy or antigen"],
+            ["Blood, perianal disease", "IBD", "Calprotectin, endoscopy"],
+            ["Contact, fever, ascites", "Abdominal TB", "Ultrasound, CBNAAT"],
+            ["Flank attacks with vomiting", "PUJ obstruction", "Ultrasound during pain"],
+          ],
+        },
+      ],
+      remember: [
+        "**Apley's 3-3-A**: 3 episodes, 3 months, Affects activity.",
+        "The **further from the umbilicus**, the more likely organic.",
+        "The **growth chart** is the best test in the room.",
+        "**Treat constipation first**, then talk about IBS.",
+        "**School return is treatment**, not a reward for recovery.",
+        "Test for coeliac disease **before** stopping wheat.",
+        "**Hypnotherapy and CBT in; drotaverine out** (2025).",
+      ],
+    },
+  },
 };
 
 export default revision;

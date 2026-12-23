@@ -513,6 +513,526 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "emergency-acute-pain-ed": {
+    checked: "2026-12",
+    updated: [
+      "RCEM 2024: adult acute pain guideline - early score, multimodal therapy, reassessment.",
+      "RCEM October 2025: fascia iliaca block should be available in every ED for hip fracture.",
+      "American Headache Society 2025: occipital nerve block and prochlorperazine first line; avoid IV hydromorphone.",
+      "FDA January 2025: suzetrigine, a NaV1.8 blocker, approved for acute pain; check Indian availability.",
+    ],
+    master: {
+      heading: "Acute pain in the ED - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Recent pain, under 3 months, usually with a cause; under-treatment is oligoanalgesia"],
+        ["Assess", "SOCRATES plus score: NRS, FACES, FLACC, PAINAD, CPOT"],
+        ["Severity", "Mild 1-3, moderate 4-6, severe 7-10"],
+        ["Rule", "Treat before the diagnosis; rescore about 15 minutes after an IV dose"],
+        ["Non-drug", "Explain, splint, elevate, cool"],
+        ["Mild to moderate", "Paracetamol 1 g plus ibuprofen 400 mg; diclofenac 75 mg IM for colic"],
+        ["Severe", "Morphine 0.1 mg/kg IV in 2-3 mg steps; fentanyl in shock or CKD"],
+        ["Child", "Intranasal fentanyl 1.5 microgram/kg; no codeine or tramadol under 12"],
+        ["Ketamine", "0.1-0.3 mg/kg IV over 10-15 min for pain; 1-1.5 mg/kg for procedures"],
+        ["Blocks", "Digital, haematoma, fascia iliaca, femoral, serratus anterior"],
+        ["Maximum doses", "Lignocaine 3 or 7 mg/kg; bupivacaine 2 mg/kg; ropivacaine 3 mg/kg"],
+        ["LAST", "20% lipid 1.5 mL/kg, then 0.25 mL/kg/min"],
+        ["Hidden emergency", "Pain out of proportion: ischaemia, compartment syndrome, necrotising infection"],
+        ["Discharge", "Non-opioid base; opioid for 3 days or less; danger signs written"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Acute pain: score, treat, rescore",
+        steps: [
+          {
+            label: "Score at triage, rest and movement",
+            detail: "NRS, FACES, FLACC or PAINAD",
+          },
+          {
+            label: "Splint, position, explain",
+            detail: "Check pulse and nerves first",
+          },
+          {
+            label: "Dangerous cause?",
+            detail: "Out of proportion, shock, neurology: call the specialist",
+            tone: "decision",
+          },
+          {
+            label: "Mild to moderate, 1-6",
+            detail: "Paracetamol 1 g plus ibuprofen 400 mg",
+          },
+          {
+            label: "Severe, 7-10",
+            detail: "Morphine 2-3 mg IV every 5 min, or fentanyl",
+            tone: "warn",
+          },
+          {
+            label: "Rescore at 15 minutes",
+            detail: "Add ketamine 0.1-0.3 mg/kg or a nerve block",
+            tone: "decision",
+          },
+          {
+            label: "Comfortable: treat the cause",
+            detail: "Written discharge plan with a stop date",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "The emergency analgesic ladder",
+        steps: [
+          {
+            label: "Non-drug care",
+            detail: "Splint, ice, elevation, reassurance",
+          },
+          {
+            label: "Paracetamol and NSAID",
+            detail: "1 g and 400 mg oral; ketorolac 10-15 mg IV",
+          },
+          {
+            label: "Weak opioid",
+            detail: "Tramadol 50 mg; short course only",
+          },
+          {
+            label: "Strong opioid",
+            detail: "Morphine 0.1 mg/kg IV titrated; fentanyl 0.5-1 microgram/kg",
+            tone: "warn",
+          },
+          {
+            label: "Ketamine",
+            detail: "0.1-0.3 mg/kg IV over 10-15 min",
+            tone: "warn",
+          },
+          {
+            label: "Nerve block",
+            detail: "Fascia iliaca, digital, haematoma; can be used at any step",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Morphine, fentanyl and low-dose ketamine",
+        columns: ["Feature", "Morphine", "Fentanyl", "Ketamine (low dose)"],
+        rows: [
+          ["Onset IV", "5-10 min", "1-2 min", "1-5 min"],
+          ["Duration", "3-4 h", "30-60 min", "15-45 min"],
+          ["Blood pressure", "May fall", "Usually stable", "Stable or rises"],
+          ["Kidney disease", "Avoid or reduce", "Preferred", "Can be used"],
+          ["Main problem", "Respiratory depression", "Respiratory depression", "Dizziness, unreality"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Acute pain lasts under **3 months** and usually has a clear cause.",
+            "Pain is the commonest reason for an emergency visit.",
+            "**Oligoanalgesia** means under-treated pain; children, the elderly and people with dementia suffer most.",
+            "Analgesia does **not** hide the diagnosis in acute abdominal pain.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**NSAIDs** act on prostaglandins at the injury.",
+            "**Nerve blocks** stop transmission along sodium channels.",
+            "**Opioids** act on mu receptors in the cord and brain.",
+            "**Ketamine** blocks NMDA receptors and reduces wind-up.",
+            "Combining targets lets each dose be smaller.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Mild is **1-3**, moderate **4-6**, severe **7-10** on the NRS.",
+            "The WHO ladder was made for cancer pain.",
+            "In severe acute pain, start at the **top step** and come down.",
+            "Nerve blocks can be used at any step.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Use **NRS** for adults and older children.",
+            "Use **FACES** from about 3 years and **FLACC** for younger or non-verbal children.",
+            "Use **PAINAD** in dementia and **CPOT** if ventilated.",
+            "Check pulse, sensation and compartments before and after a splint or block.",
+            "Rescore about **15 minutes** after an IV dose.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Pain out of proportion**: mesenteric or limb ischaemia, compartment syndrome, necrotising fasciitis.",
+            "First renal colic after 60 years: scan the **aorta**.",
+            "Back pain with retention: **cauda equina**.",
+            "Pain persisting after two good opioid doses needs a fresh look.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Explain, splint, elevate and cool.",
+            "**Paracetamol 1 g** plus **ibuprofen 400 mg** works for most limb pain.",
+            "Renal colic: **diclofenac 75 mg IM** or ketorolac 10-15 mg IV.",
+            "Avoid NSAIDs in CKD, ulcer, heart failure and late pregnancy.",
+            "Tramadol only for a few days; avoid in epilepsy and with SSRIs.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Morphine 0.1 mg/kg IV**, in 2-3 mg steps every 5 minutes.",
+            "**Fentanyl 0.5-1 microgram/kg** suits shock and kidney disease.",
+            "**Ketamine 0.1-0.3 mg/kg IV** over 10-15 minutes for pain.",
+            "**Fascia iliaca block** for hip fracture: 30-40 mL dilute agent, within the maximum dose.",
+            "Watch respiratory rate and sedation; avoid IM opioids and pethidine.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Child: paracetamol 15 mg/kg, ibuprofen 10 mg/kg, intranasal fentanyl 1.5 microgram/kg.",
+            "No codeine or tramadol under **12 years**.",
+            "Elderly: half-dose opioid and an early block.",
+            "Pregnancy: paracetamol; avoid NSAIDs from **20 weeks**.",
+            "Migraine: prochlorperazine or metoclopramide 10 mg IV, not opioids.",
+            "Sickle crisis: strong analgesic within **1 hour**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Slow breathing after opioid: ventilate, then naloxone **0.04-0.1 mg IV** steps.",
+            "**LAST**: tingling lips, tinnitus, seizure, arrhythmia.",
+            "Treat LAST with **20% lipid 1.5 mL/kg**, then 0.25 mL/kg/min.",
+            "NSAID with ACE inhibitor and diuretic is the **triple whammy** for the kidney.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Admit if pain is uncontrolled or a surgical or vascular cause is likely.",
+            "Discharge opioids, if any, for **3 days or less**.",
+            "Write the dose, maximum, stop date and danger signs.",
+            "No driving for **24 hours** after sedation.",
+            "**RCEM 2025**: fascia iliaca block should be routine in hip fracture.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Analgesic drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Paracetamol", "1 g oral or IV", "6-hourly, max 4 g/day", "Liver disease: 2 g/day"],
+            ["Ibuprofen", "400 mg oral", "8-hourly, 3-5 days", "Ulcer, AKI, asthma"],
+            ["Diclofenac", "75 mg IM", "Max 150 mg/day", "Avoid in heart disease and CKD"],
+            ["Morphine", "0.1 mg/kg IV titrated", "Lasts 3-4 h", "Slow breathing; CKD"],
+            ["Fentanyl", "0.5-1 microgram/kg IV", "Lasts 30-60 min", "Slow breathing"],
+            ["Ketamine", "0.1-0.3 mg/kg IV over 10-15 min", "Repeat or infuse", "Dizziness, raised BP"],
+            ["Lipid emulsion 20%", "1.5 mL/kg IV", "Then 0.25 mL/kg/min", "For LAST"],
+          ],
+        },
+        {
+          heading: "Local anaesthetic limits",
+          columns: ["Agent", "Maximum", "Lasts"],
+          rows: [
+            ["Lignocaine plain", "3 mg/kg", "1-2 h"],
+            ["Lignocaine with adrenaline", "7 mg/kg", "2-4 h"],
+            ["Bupivacaine", "2 mg/kg", "4-8 h"],
+            ["Ropivacaine", "3 mg/kg", "4-8 h"],
+          ],
+        },
+        {
+          heading: "Hidden emergencies",
+          columns: ["Pain", "Think of", "Clue"],
+          rows: [
+            ["Tight cast or tense limb", "Compartment syndrome", "Pain on passive stretch"],
+            ["Cold pale limb", "Acute ischaemia", "No pulse"],
+            ["Abdomen with few signs", "Mesenteric ischaemia", "AF, raised lactate"],
+            ["Loin, over 60 years", "Aortic aneurysm", "Syncope"],
+            ["Low back", "Cauda equina", "Retention, saddle numbness"],
+          ],
+        },
+      ],
+      remember: [
+        "Score it, treat it, find the cause, score it again.",
+        "A splint is an analgesic.",
+        "Ketamine: 0.1-0.3 for pain, 1-1.5 for procedures (mg/kg IV).",
+        "1% means 10 mg per mL.",
+        "Fascia iliaca: lateral third, 1 cm down, two pops.",
+        "LAST needs lipid.",
+        "NSAIDs have a ceiling; more is not better.",
+      ],
+    },
+  },
+  "emergency-sexual-assault-ed": {
+    checked: "2026-12",
+    updated: [
+      "BNS and BNSS 2023 in force from 1 July 2024: Sections 184, 397 and 200 replace the old CrPC and IPC sections.",
+      "IS 18757:2024: national standard protocol for medico-legal examination of survivors.",
+      "CDC 2025 and WHO 2024 PEP guidance: integrase-inhibitor regimen, first dose without waiting for tests.",
+      "Supreme Court 2022: two-finger test is misconduct; minor's identity may be withheld in the POCSO report when seeking abortion.",
+    ],
+    master: {
+      heading: "Sexual assault care - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Principle", "Free, immediate, private, survivor-centred; treatment first, evidence second, consent throughout"],
+        ["Definition", "Rape is a legal term (BNS 63); the doctor writes 'consistent with'"],
+        ["Consent", "12 years or older: survivor; under 12: parent or guardian; separate consent for each step"],
+        ["First contact", "Private room, LIVES, no FIR or payment, no blame"],
+        ["History", "Once, in her own words: time, contact, force, drugs, washing, LMP"],
+        ["Examination", "Head to toe, neck, then genital; body chart; no two-finger test"],
+        ["Evidence", "By history; swabs to 96 h; paper bags; seal, label, chain of custody"],
+        ["Pregnancy", "Levonorgestrel 1.5 mg at once; copper IUD within 5 days"],
+        ["HIV", "TLD once daily for 28 days, within 72 h"],
+        ["STI", "Ceftriaxone 500 mg IM, doxycycline and metronidazole for 7 days"],
+        ["Other", "Hepatitis B vaccine, HBIG if source positive, Td, HPV"],
+        ["Mind", "Psychological first aid, suicide check; PTSD care after 1 month"],
+        ["Law", "BNSS 184, 397; BNS 72, 200; POCSO 19, 21, 27"],
+        ["Follow-up", "2-3 days, 2 weeks, 3-4 weeks, 6 weeks, 3 and 6 months"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Survivor arrives: what to do in order",
+        steps: [
+          {
+            label: "Private room, support person, kind words",
+            detail: "No FIR, no payment, no queue",
+          },
+          {
+            label: "Life-threatening injury?",
+            detail: "Bleeding, head injury, strangulation: treat first",
+            tone: "decision",
+          },
+          {
+            label: "Take consent for each step",
+            detail: "12 years or older consents; refusal is respected",
+          },
+          {
+            label: "First doses now",
+            detail: "TLD, levonorgestrel 1.5 mg, antiemetic",
+            tone: "warn",
+          },
+          {
+            label: "History once, head-to-toe examination",
+            detail: "Body chart; no two-finger test",
+          },
+          {
+            label: "Evidence by history",
+            detail: "Air-dry, paper, seal, label, sign",
+          },
+          {
+            label: "STI, hepatitis B, tetanus cover",
+            detail: "Ceftriaxone, doxycycline, metronidazole, vaccines",
+          },
+          {
+            label: "Safety plan and follow-up",
+            detail: "One Stop Centre, 181; review in 48-72 h",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "What can still be done?",
+        root: "Time since the assault",
+        arms: [
+          {
+            label: "Under 72 hours",
+            tone: "warn",
+            steps: ["HIV PEP now", "Emergency contraception", "Full evidence by history"],
+          },
+          {
+            label: "72 to 96 hours",
+            tone: "decision",
+            steps: ["No PEP", "Copper IUD or pill", "Swabs still useful"],
+          },
+          {
+            label: "Up to 5 days",
+            tone: "neutral",
+            steps: ["Copper IUD or ulipristal", "Injury record", "STI and hepatitis B cover"],
+          },
+          {
+            label: "Over 5 days",
+            tone: "neutral",
+            steps: ["Pregnancy and HIV tests", "Treat and vaccinate", "Counselling and referral"],
+          },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Adult and child survivor",
+        columns: ["Point", "Adult", "Child under 18"],
+        rows: [
+          ["Consent", "Survivor", "12 or older: child; under 12: guardian"],
+          ["Police", "Inform; may decline to take part", "Report is mandatory (POCSO 19)"],
+          ["Examiner", "Any doctor; woman preferred", "Woman doctor for a girl"],
+          ["Who is present", "Person of her choice", "Parent or trusted person"],
+          ["Speculum", "Only if needed", "Avoid; under anaesthesia if needed"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Sexual assault is a **medical emergency**; care is free in every hospital.",
+            "**Rape is a legal term**, not a medical diagnosis.",
+            "Any sexual act with a person **under 18** is an offence.",
+            "Most assailants are **known** to the survivor.",
+            "Men, boys and transgender people need the same care.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Freezing** is an involuntary fear response, not consent.",
+            "Injury is often absent, and small tears heal within days.",
+            "Sperm are seldom found after **72 hours**.",
+            "HIV PEP works only if started before infection is established.",
+            "Neck compression can cause late airway swelling or **stroke**.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**BNSS 397**: free treatment by every hospital. **BNS 200**: penalty for refusal.",
+            "**BNSS 184**: examination with consent; report within **7 days**.",
+            "**POCSO 19**: report is mandatory for a child; **27**: how to examine.",
+            "**BNS 72**: do not disclose identity.",
+            "Survivors can have a legal abortion up to **24 weeks**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "See the survivor alone in a **private room** and use LIVES.",
+            "Take separate consent for care, examination, evidence, photographs and police.",
+            "Aged **12 or older** consents; under 12 the guardian consents.",
+            "Record the history **once**, in the survivor's own words.",
+            "Ask about contact, force, drugs, washing, periods and vaccination.",
+            "Never ask about past sexual life.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Treat bleeding, head injury and strangulation first.",
+            "Examine head to toe and mark injuries on a **body chart**.",
+            "**Look at the neck** and ask about voice change and blackout.",
+            "Use a speculum only for bleeding or suspected internal injury.",
+            "The **two-finger test is prohibited**; do not comment on the hymen.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Tests: pregnancy, HIV, HBsAg, syphilis, HCV and creatinine.",
+            "Collect swabs by history up to **96 hours**.",
+            "Air-dry and pack in **paper**, never plastic.",
+            "Seal, label and sign: this keeps the **chain of custody**.",
+            "Send products of conception in **saline**, not formalin.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Levonorgestrel 1.5 mg** at once; copper IUD works up to 5 days.",
+            "**TLD once daily for 28 days**, started within **72 hours**.",
+            "**Ceftriaxone 500 mg IM**, doxycycline 100 mg twice daily and metronidazole for 7 days.",
+            "Hepatitis B vaccine; add HBIG if the source is positive.",
+            "Give Td vaccine and pain relief.",
+            "In pregnancy use **azithromycin 1 g** in place of doxycycline.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Girl child: **woman doctor**, trusted person present, no speculum.",
+            "A minor seeking abortion may ask to keep her **name out** of the report.",
+            "Male survivors: erection does not mean consent.",
+            "Disability: allow time and use a neutral interpreter.",
+            "The accused is examined by a different doctor.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Admit for heavy bleeding, strangulation signs, head injury or suicidal thoughts.",
+            "Admit if there is **no safe place** to go.",
+            "Late problems: **PTSD**, depression, pelvic pain and STI.",
+            "Avoid forced debriefing and routine benzodiazepines.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review at **2-3 days**, 2 weeks, 3-4 weeks, 6 weeks, 3 months and 6 months.",
+            "Repeat the pregnancy test at **3-4 weeks**.",
+            "PTSD beyond **1 month**: trauma-focused CBT or EMDR.",
+            "Link to **One Stop Centre**, 181, 1098 and Tele-MANAS 14416.",
+            "New standard: **IS 18757:2024** for medico-legal examination.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Prophylaxis",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Levonorgestrel", "1.5 mg oral", "Single dose, up to 120 h", "Repeat if vomited within 3 h"],
+            ["TLD", "One tablet daily", "28 days, start within 72 h", "Check creatinine; separate from iron"],
+            ["Ceftriaxone", "500 mg IM", "Single dose", "Allergy"],
+            ["Doxycycline", "100 mg oral twice daily", "7 days", "Not in pregnancy"],
+            ["Metronidazole", "500 mg (or 400 mg) twice daily", "7 days", "Nausea"],
+            ["Hepatitis B vaccine", "1 mL IM", "0, 1, 6 months", "HBIG 0.06 mL/kg if source positive"],
+          ],
+        },
+        {
+          heading: "Time limits",
+          columns: ["Care", "Limit"],
+          rows: [
+            ["HIV PEP", "72 hours"],
+            ["Levonorgestrel", "Best within 72 hours, up to 120 hours"],
+            ["Copper IUD", "5 days"],
+            ["Swabs", "96 hours; sperm unlikely after 72 hours"],
+            ["Medical report to police", "7 days"],
+          ],
+        },
+        {
+          heading: "Write this, not that",
+          columns: ["Avoid", "Write instead"],
+          rows: [
+            ["Rape confirmed", "Findings are consistent with recent force"],
+            ["No rape", "No injury seen; does not rule out assault"],
+            ["Habituated to sex", "Nothing on past sexual history"],
+            ["Alleged victim refused", "Informed refusal recorded, treatment given"],
+          ],
+        },
+      ],
+      remember: [
+        "Treatment first, evidence second, consent throughout.",
+        "**72 - 96 - 120**: PEP, swabs, emergency contraception (hours).",
+        "Paper, not plastic.",
+        "12 to consent to examination, 18 to consent to sex.",
+        "**LIVES**: Listen, Inquire, Validate, Enhance safety, Support.",
+        "BNSS 184 examines, 397 treats, 396 compensates.",
+        "No injury does not mean no assault.",
+      ],
+    },
+  },
 };
 
 export default revision;

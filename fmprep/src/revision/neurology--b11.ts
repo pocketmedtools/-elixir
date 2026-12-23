@@ -414,6 +414,428 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "neurology-hypokalaemic-periodic-paralysis": {
+    checked: "2026-10",
+    updated: [
+      "Endocrine Society 2025: screen all people with hypertension for primary aldosteronism.",
+      "Genetic testing has replaced glucose-insulin provocation in primary periodic paralysis.",
+      "Thyrotoxic periodic paralysis: treatment unchanged - propranolol, little potassium, cure the thyroid.",
+    ],
+    master: {
+      heading: "Hypokalaemic paralysis - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Acute flaccid areflexic weakness, low potassium, normal sensation and alertness"],
+        ["Two groups", "Shift (familial, thyrotoxic) and loss (RTA, Gitelman, aldosteronism, diarrhoea)"],
+        ["Typical patient", "Young man, wakes paralysed after heavy meal, alcohol or exercise"],
+        ["Signs", "Legs first, proximal, symmetrical; cranial and breathing muscles usually spared"],
+        ["ECG", "Flat T, ST depression, U wave, long QU, VT or torsades"],
+        ["Tests", "K, Mg, phosphate, CK, gas, spot urine K and creatinine, TSH"],
+        ["Cause by urine K", "Low: shift or gut. High: renal, then use acid-base and BP"],
+        ["Oral KCl", "Loss: 40-60 mmol per dose. HypoPP: 0.5-1 mmol/kg, then 0.3 mmol/kg every 30 minutes"],
+        ["IV KCl", "Peripheral 10 mmol/hour at 40 mmol/L; central 20 mmol/hour; in saline, never bolus"],
+        ["Magnesium", "2 g IV if severe or potassium will not rise"],
+        ["TPP", "Propranolol 3 mg/kg oral, small KCl doses, carbimazole, definitive therapy"],
+        ["HypoPP prevention", "Low-carbohydrate meals, acetazolamide or dichlorphenamide"],
+        ["Danger", "Arrhythmia, breathing failure, rhabdomyolysis, rebound hyperkalaemia"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Low potassium: find the cause",
+        steps: [
+          { label: "ECG, potassium, magnesium, gas, TSH", detail: "Spot urine K and creatinine before replacement if no delay", tone: "neutral" },
+          { label: "Urine K to creatinine above 13 mmol/g?", detail: "Yes: renal loss. No: shift or gut loss", tone: "decision" },
+          { label: "Low urine K, normal acid-base: shift", detail: "Low TSH = TPP; normal TSH = familial HypoPP", tone: "good" },
+          { label: "Low urine K with acidosis: diarrhoea", detail: "Replace fluid, K and Mg", tone: "neutral" },
+          { label: "High urine K with acidosis: distal RTA", detail: "Urine pH above 5.5; look for Sjogren", tone: "neutral" },
+          { label: "High urine K with alkalosis: check BP", detail: "High BP: aldosteronism. Normal BP: Gitelman, Bartter, diuretic", tone: "decision" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Potassium replacement",
+        steps: [
+          { label: "Can swallow, normal ECG: oral KCl", detail: "40-60 mmol per dose; in HypoPP 0.5-1 mmol/kg", tone: "good" },
+          { label: "Vomiting or ECG change: peripheral IV", detail: "Up to 10 mmol/hour, 40 mmol/L in 0.9% saline", tone: "neutral" },
+          { label: "Arrhythmia or breathing weakness: central line, ICU", detail: "Up to 20 mmol/hour on ECG monitor", tone: "warn" },
+          { label: "Not rising: magnesium sulfate 2 g IV", detail: "Check knee jerk and creatinine", tone: "decision" },
+          { label: "Movement returns: slow or stop", detail: "Recheck K 2-4 hourly; rebound in TPP", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Familial or thyrotoxic?",
+        columns: ["Feature", "Familial HypoPP", "TPP"],
+        rows: [
+          ["Onset", "Under 20", "20-40"],
+          ["Family history", "Often yes", "Usually no"],
+          ["TSH", "Normal", "Low"],
+          ["Attack", "KCl", "Propranolol and little KCl"],
+          ["Prevention", "Acetazolamide, diet", "Become euthyroid"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Flaccid, areflexic weakness** with low potassium, normal sensation and full alertness.",
+            "Paralysis usually needs potassium **below 2.5 mmol/L**, or a very fast fall.",
+            "Familial type: about **1 in 100,000**, autosomal dominant.",
+            "In one Indian series of 56 patients, **43% had a secondary cause**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Shift**: familial, thyrotoxic, insulin, salbutamol, barium.",
+            "**Renal loss with acidosis**: distal RTA, often from Sjogren syndrome.",
+            "**Renal loss with alkalosis**: Gitelman, Bartter, diuretics, aldosteronism.",
+            "**Gut loss**: diarrhoea and laxatives.",
+            "**Triggers**: heavy carbohydrate, alcohol, rest after exercise, stress.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Thyroid hormone, insulin and adrenaline drive the **Na/K pump**.",
+            "Familial: **CACNA1S or SCN4A** leak makes muscle inexcitable when potassium falls.",
+            "In shift disorders **total body potassium is normal**.",
+            "So large doses cause **rebound hyperkalaemia**.",
+            "Low magnesium keeps potassium **leaking into urine**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Young man **wakes unable to move his legs**.",
+            "Proximal more than distal; legs before arms; symmetrical.",
+            "Cranial, bulbar and breathing muscles are **usually spared**.",
+            "**Tachycardia, tremor or goitre** suggests TPP, though symptoms may be mild.",
+            "**High BP** suggests aldosteronism.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**GBS**: over days, tingling, facial weakness, normal potassium.",
+            "**Krait bite**: ptosis and bulbar weakness come first.",
+            "**Myelitis**: sensory level and retention.",
+            "**Hyperkalaemia**: CKD, tall T waves; never give potassium blind.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**ECG first**: flat T, ST depression, U wave, long QU.",
+            "Send potassium, magnesium, phosphate, CK, gas and **TSH**.",
+            "**Spot urine K to creatinine**: above 13 mmol/g means renal loss.",
+            "Urine pH above **5.5** with acidosis: distal RTA.",
+            "Gitelman: **low magnesium and low urine calcium**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Admit and **monitor the ECG**.",
+            "**Oral KCl** if swallowing is safe and the ECG is normal.",
+            "IV: **10 mmol/hour peripheral, 20 mmol/hour central**.",
+            "Mix in **0.9% saline, not dextrose**; never push.",
+            "Give **magnesium sulfate 2 g IV** if severe or not responding.",
+            "Recheck potassium every **2-4 hours**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**TPP**: propranolol 3 mg/kg orally, small KCl doses, then carbimazole.",
+            "TPP stops when **euthyroid**; avoid acetazolamide.",
+            "**Familial**: small low-carbohydrate meals, acetazolamide or dichlorphenamide.",
+            "**RTA**: potassium first, then potassium citrate.",
+            "**Gitelman**: lifelong magnesium and KCl.",
+            "**Aldosteronism**: surgery or spironolactone.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Arrhythmia, breathing failure, ileus, rhabdomyolysis.**",
+            "Weak neck flexion or shallow breathing: **ICU**.",
+            "Over **90 mmol KCl in 24 hours** in TPP raises rebound risk.",
+            "Digoxin users: keep potassium above **4.0 mmol/L**.",
+            "Tell the anaesthetist; avoid **suxamethonium** and dextrose loads.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**Endocrine Society 2025**: screen every hypertensive for primary aldosteronism.",
+            "**Genetic testing** replaces risky glucose-insulin provocation.",
+            "**Dichlorphenamide** has trial evidence, but supply in India may be limited.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in hypokalaemic paralysis",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Oral KCl", "40-60 mmol per dose; HypoPP 0.5-1 mmol/kg", "Until K above 3.5", "Gastritis, overshoot"],
+            ["IV KCl", "10 mmol/hour peripheral; 20 central", "Recheck 2-4 hourly", "Arrest if bolus"],
+            ["Magnesium sulfate", "2 g IV over 15-30 minutes", "Repeat by level", "Loss of reflexes, CKD"],
+            ["Propranolol", "3 mg/kg oral, then 20-80 mg 8-hourly", "Until euthyroid", "Asthma, heart block"],
+            ["Carbimazole", "20-40 mg oral daily", "12-18 months or until cure", "Agranulocytosis"],
+            ["Acetazolamide", "125 mg twice daily, up to 500 mg twice daily", "Long term in HypoPP", "Stones; avoid in TPP"],
+            ["Spironolactone", "25-100 mg oral daily", "Long term", "High K, gynaecomastia"],
+          ],
+        },
+        {
+          heading: "Cause at a glance",
+          columns: ["Cause", "Urine K", "Acid-base", "BP", "Clue"],
+          rows: [
+            ["TPP", "Low", "Normal", "Normal", "Low TSH"],
+            ["Familial", "Low", "Normal", "Normal", "Family history"],
+            ["Distal RTA", "High", "Acidosis", "Normal", "Stones, Sjogren"],
+            ["Gitelman", "High", "Alkalosis", "Low or normal", "Low magnesium"],
+            ["Aldosteronism", "High", "Alkalosis", "High", "Low renin"],
+            ["Diarrhoea", "Low", "Acidosis", "Low or normal", "History"],
+          ],
+        },
+        {
+          heading: "GBS or hypokalaemic paralysis?",
+          columns: ["Feature", "GBS", "Hypokalaemic paralysis"],
+          rows: [
+            ["Onset", "Days", "Hours"],
+            ["Sensation", "Tingling, mild loss", "Normal"],
+            ["Face and bulbar", "Often weak", "Spared"],
+            ["Potassium", "Normal", "Low"],
+            ["Recovery", "Weeks to months", "Hours to 2 days"],
+          ],
+        },
+      ],
+      remember: [
+        "**Shift: give little. Loss: give a lot.**",
+        "**10 and 20**: mmol per hour, peripheral and central.",
+        "Feast, sleep, wake up weak, fast pulse: **think thyroid**.",
+        "**Mg before more K** if potassium will not rise.",
+        "Three questions: **urine K, acid-base, BP**.",
+        "Acetazolamide: **familial yes, thyrotoxic no**.",
+        "Potassium in **saline, never dextrose, never a push**.",
+      ],
+    },
+  },
+  "neurology-wernicke-korsakoff": {
+    checked: "2026-10",
+    updated: [
+      "Dingwall trial 2022: no clear benefit of higher thiamine doses; small trial, so high-dose practice continues.",
+      "RCOG Green-top 69 (2024): thiamine for prolonged vomiting and before dextrose in pregnancy.",
+      "WHO 2023: no level of alcohol is safe for health.",
+    ],
+    master: {
+      heading: "Wernicke-Korsakoff and alcohol neurology - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Acute encephalopathy from thiamine deficiency; Korsakoff is the chronic amnesia"],
+        ["Causes", "Alcohol, hyperemesis, bariatric surgery, refeeding, cancer, dialysis, dextrose without vitamins"],
+        ["Mechanism", "Pyruvate dehydrogenase and transketolase fail; energy failure near the ventricles"],
+        ["Sites", "Mammillary bodies, medial thalamus, periaqueductal grey, vermis"],
+        ["Triad", "Confusion 80%, eye signs 30%, ataxia 23%; all three in 16%"],
+        ["Caine criteria", "Two of four: poor diet, eye signs, cerebellar signs, mental change"],
+        ["Tests", "Glucose, Na, K, Mg, phosphate, CT; MRI 53% sensitive, 93% specific"],
+        ["Treatment", "Thiamine 500 mg IV 3 times a day for 2-3 days, then 250 mg daily for 3-5 days, then oral"],
+        ["Rules", "Thiamine before or with glucose; correct magnesium; treat withdrawal"],
+        ["Korsakoff", "Anterograde amnesia, confabulation, normal attention; a quarter recover well"],
+        ["Neuropathy", "Burning feet, axonal, sensory more than motor; abstinence, vitamins, foot care"],
+        ["Cerebellum", "Anterior superior vermis: gait and legs, arms spared"],
+        ["Prevention", "High risk: 250 mg IV or IM daily for 3-5 days; low risk: oral 100 mg 2-3 times a day"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Confused drinker or malnourished patient",
+        steps: [
+          { label: "Airway, breathing, glucose, temperature", detail: "Hypoglycaemia: glucose now, thiamine with it", tone: "warn" },
+          { label: "Two of four Caine criteria?", detail: "Poor diet, eye signs, cerebellar signs, mental change", tone: "decision" },
+          { label: "Yes or unsure: thiamine 500 mg IV", detail: "Over 30 minutes, 3 times a day", tone: "good" },
+          { label: "Correct magnesium, potassium, phosphate", detail: "Magnesium sulfate 2 g IV if low", tone: "neutral" },
+          { label: "Look for a second cause", detail: "CT for subdural, infection, liver failure, withdrawal", tone: "decision" },
+          { label: "Improving: 250 mg daily for 3-5 days, then oral", detail: "Alcohol treatment and nutrition before discharge", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Thiamine by risk",
+        steps: [
+          { label: "Low risk, eating: oral 100 mg", detail: "2-3 times a day", tone: "neutral" },
+          { label: "Prolonged vomiting in pregnancy", detail: "100 mg oral 3 times a day, or IV; before dextrose", tone: "neutral" },
+          { label: "High risk: 250 mg IV or IM daily", detail: "3-5 days: malnourished, withdrawal admission, liver failure", tone: "decision" },
+          { label: "Suspected Wernicke's: 500 mg IV", detail: "3 times a day for 2-3 days (EFNS: 200 mg)", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Wernicke's or Korsakoff?",
+        columns: ["Feature", "Wernicke's", "Korsakoff"],
+        rows: [
+          ["Course", "Acute, reversible", "Chronic, mostly lasting"],
+          ["Attention", "Poor", "Normal"],
+          ["Main sign", "Confusion, eyes, ataxia", "Anterograde amnesia, confabulation"],
+          ["MRI", "Bright signal near third ventricle", "Small mammillary bodies"],
+          ["Treatment", "Parenteral thiamine now", "Thiamine, abstinence, support"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Wernicke's** is acute thiamine deficiency of the brain; **Korsakoff** is the lasting amnesia.",
+            "Most cases are **missed in life**.",
+            "India: **2.7%** of people aged 10-75 are alcohol dependent.",
+            "It also occurs **without alcohol**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Stores are about **30 mg** and last only 2-6 weeks.",
+            "**Alcohol**: poor diet, poor absorption, poor storage and poor activation.",
+            "**Vomiting**: hyperemesis, chemotherapy, gastric outlet obstruction.",
+            "**Surgery**: gastric bypass or sleeve with vomiting.",
+            "**Iatrogenic**: dextrose or feeding without vitamins.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Thiamine runs **pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase and transketolase**.",
+            "Without it, brain cells run out of energy and make lactate.",
+            "**Periaqueductal grey**: eye signs. **Vermis**: ataxia.",
+            "**Thalamus and mammillary bodies**: confusion and amnesia.",
+            "**Magnesium** is needed to activate thiamine.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Confusion** in 80%, eye signs in 30%, ataxia in 23%.",
+            "The **full triad is seen in only 16%**.",
+            "**Caine criteria**: any two of poor diet, eye signs, cerebellar signs, mental change.",
+            "Low temperature and low BP are late signs.",
+            "**Korsakoff**: cannot learn new facts, fills gaps with false stories, attention normal.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Delirium tremens**: agitated, sweating, tremor, hallucinations.",
+            "**Hepatic encephalopathy**: flapping tremor, jaundice.",
+            "**Subdural haematoma**: fall, headache, fluctuation; do CT.",
+            "**Miller Fisher**: eye signs and ataxia, but absent reflexes and a clear mind.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Clinical diagnosis**: never wait for tests.",
+            "Check glucose, sodium, potassium, **magnesium** and phosphate.",
+            "**MRI**: symmetrical signal in medial thalami, mammillary bodies and periaqueductal grey.",
+            "MRI finds only about **half**; a normal scan does not exclude it.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Thiamine 500 mg IV three times a day** for 2-3 days.",
+            "Then **250 mg daily for 3-5 days**, then oral 100 mg.",
+            "EFNS uses **200 mg three times a day**.",
+            "Give thiamine **before or with glucose**; never delay glucose in hypoglycaemia.",
+            "Replace **magnesium**, potassium and phosphate.",
+            "Treat alcohol withdrawal at the same time.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Abstinence** matters most.",
+            "**Neuropathy**: burning feet, axonal; correct vitamins, foot care, pain drug.",
+            "**Cerebellar disease**: gait and legs suffer, arms spared; physiotherapy.",
+            "**Relapse prevention**: acamprosate, naltrexone or supervised disulfiram.",
+            "De-addiction helpline **14446**; Tele-MANAS **14416**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: prolonged vomiting needs thiamine before dextrose.",
+            "**Refeeding risk**: thiamine first, slow feeds, watch phosphate.",
+            "**Low sodium**: raise by no more than **8 mmol/L in 24 hours**.",
+            "**Infants** of deficient mothers: hoarse cry, heart failure; treat both.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Untreated: about **20% die**, and most survivors keep amnesia.",
+            "**Gaze palsy** clears first, in hours to days.",
+            "No response in 48-72 hours: check **magnesium**, dose and diagnosis.",
+            "Shock with high lactate: think **Shoshin beriberi**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs and doses",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Thiamine, treatment", "500 mg IV 3 times a day", "2-3 days, then 250 mg daily for 3-5 days", "Rare anaphylaxis"],
+            ["Thiamine, prevention", "250 mg IV or IM daily if high risk", "3-5 days, then oral", "No IM if INR high"],
+            ["Thiamine, oral", "100 mg 2-3 times a day", "While at risk", "Poorly absorbed"],
+            ["Magnesium sulfate", "2 g IV, then by level", "Until normal", "Reduce in CKD"],
+            ["Pregabalin", "75 mg oral twice daily", "Titrate weekly", "Sedation, misuse"],
+            ["Acamprosate", "666 mg oral 3 times a day", "6 months or more", "Not in severe CKD"],
+            ["Naltrexone", "50 mg oral daily", "6 months or more", "Not with opioids"],
+          ],
+        },
+        {
+          heading: "Three confused drinkers",
+          columns: ["Feature", "Wernicke's", "Delirium tremens", "Hepatic"],
+          rows: [
+            ["Behaviour", "Quiet", "Agitated", "Drowsy"],
+            ["Clue", "Eye signs, ataxia", "Sweat, tremor, fever", "Flap, jaundice"],
+            ["Timing", "Weeks of poor diet", "48-96 hours after last drink", "After bleed or infection"],
+            ["Treat", "Thiamine IV", "Benzodiazepine, thiamine", "Lactulose"],
+          ],
+        },
+        {
+          heading: "Alcohol and the nervous system",
+          columns: ["Site", "Disorder", "Clue"],
+          rows: [
+            ["Thalamus, midbrain", "Wernicke-Korsakoff", "Eyes, gait, memory"],
+            ["Vermis", "Cerebellar degeneration", "Broad gait, arms spared"],
+            ["Nerve", "Axonal neuropathy", "Burning feet"],
+            ["Muscle", "Myopathy", "Proximal weakness, high CK if acute"],
+            ["Corpus callosum", "Marchiafava-Bignami", "Seizures, coma"],
+            ["Pons", "Osmotic demyelination", "After fast sodium rise"],
+          ],
+        },
+      ],
+      remember: [
+        "**COAT** = Confusion, Ophthalmoplegia, Ataxia, give Thiamine.",
+        "**RACK** = Retrograde and Anterograde amnesia, Confabulation, Korsakoff.",
+        "**Two of four (Caine)** is enough to treat.",
+        "**Thiamine first or together, glucose never delayed.**",
+        "**Quiet is Wernicke's, noisy is DTs.**",
+        "No response? **Magnesium.**",
+        "Vomiting plus dextrose plus double vision in pregnancy = **Wernicke's**.",
+      ],
+    },
+  },
 };
 
 export default revision;

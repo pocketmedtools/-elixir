@@ -413,6 +413,412 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "psychiatry-mental-healthcare-act-capacity": {
+    checked: "2026-10",
+    updated: [
+      "Supreme Court (October 2025): National Human Rights Commission to monitor implementation of the Act.",
+      "Supreme Court (July 2025, Sukdeb Saha): mental health is part of the right to life under Article 21.",
+      "Bharatiya Nyaya Sanhita 2023: no general offence of attempted suicide.",
+      "Central Mental Health Authority Regulations 2020: how to write and register an advance directive.",
+    ],
+    master: {
+      heading: "Capacity and admission under the MHCA 2017 in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["The Act", "Replaced the 1987 Act; rights-based; presumes capacity"],
+        ["Capacity (s4)", "Understand, appreciate consequences, communicate; specific to decision and time"],
+        ["Not proof of incapacity", "Diagnosis, unwise choice, low MMSE score"],
+        ["Advance directive (s5)", "Any adult, written, two witnesses, registered free; active when capacity is lost"],
+        ["Representative (s14)", "Written choice; default order relative, caregiver, Board appointee"],
+        ["Independent (s86)", "Own consent; may leave; 24-hour hold for assessment (s88)"],
+        ["Supported (s89)", "Representative applies; psychiatrist plus one; harm or self-neglect; 30 days"],
+        ["Beyond 30 days (s90)", "Two psychiatrists; Board decides in 21 days; 90, 120, 180 days"],
+        ["Minor (s87)", "Guardian applies; attendant stays; Board told in 72 hours"],
+        ["Emergency (s94)", "Any registered doctor; 72 hours; no ECT"],
+        ["Prohibited (s95)", "Unmodified ECT, sterilisation as treatment, chaining"],
+        ["Restraint (s97)", "Imminent harm only; psychiatrist authorises; no seclusion"],
+        ["Review Board", "District Judge chairs; appeal to High Court in 30 days"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Patient refuses treatment: what to do",
+        steps: [
+          { label: "Is there immediate danger?", detail: "Yes: section 94, up to 72 hours, no ECT", tone: "warn" },
+          { label: "Exclude delirium, low sugar, intoxication", detail: "Treat reversible causes first" },
+          { label: "Give support, then test capacity", detail: "Understand, appreciate, reason, communicate", tone: "decision" },
+          { label: "Capacity present", detail: "Respect the decision; explain risks; early review", tone: "good" },
+          { label: "Capacity absent: check the directive", detail: "Follow it, or apply to the Board" },
+          { label: "Section 89 criteria met?", detail: "Harm to self, harm to others or self-neglect; least restrictive", tone: "decision" },
+          { label: "Supported admission for up to 30 days", detail: "Board told in 3 or 7 days; capacity review every 7 days" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Which admission route?",
+        root: "Person with mental illness needs inpatient care",
+        arms: [
+          { label: "Adult with capacity", tone: "good", steps: ["Section 86, own consent", "May leave on request", "24-hour hold if risk appears (s88)"] },
+          { label: "Adult needing very high support", tone: "decision", steps: ["Section 89, representative applies", "Psychiatrist plus one other", "30 days, then section 90"] },
+          { label: "Minor", tone: "warn", steps: ["Section 87, guardian applies", "Separate from adults, attendant stays", "Board told in 72 hours"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Section 89 versus section 90",
+        columns: ["Point", "Section 89", "Section 90"],
+        rows: [
+          ["Duration", "Up to 30 days", "90, then 120, then 180 days"],
+          ["Examiners", "Psychiatrist plus one other professional", "Two psychiatrists"],
+          ["Risk pattern", "Recent", "Consistent or repeated"],
+          ["Capacity review", "Every 7 days", "Every fortnight"],
+          ["Board", "Told in 3 days (woman, minor) or 7 days", "Told in 7 days, decides in 21 days"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**MHCA 2017** replaced the Mental Health Act 1987 and protects patients' rights.",
+            "**Mental illness** is a substantial disorder that grossly impairs function; intellectual disability is excluded.",
+            "**Capacity is presumed** for every person.",
+            "**Family signature is not consent** when the patient has capacity.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Test four steps: **understand, appreciate, reason, communicate**.",
+            "Ask the patient to **repeat the information in own words**.",
+            "Correct delirium, pain, deafness and language barriers first.",
+            "Capacity is **decision-specific and time-specific**.",
+            "Write the patient's own words and the date of the next review.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Reversible loss: **delirium, hypoxia, low sugar, intoxication, sepsis**.",
+            "Psychiatric: acute psychosis, mania, severe depression, catatonia.",
+            "Cognitive: moderate or severe dementia.",
+            "**Lack of insight is not the same as incapacity**.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Section 86**: independent, own consent.",
+            "**Section 87**: minors, through the guardian.",
+            "**Section 89**: supported, up to 30 days.",
+            "**Section 90**: supported, beyond 30 days.",
+            "**Section 94**: emergency treatment for 72 hours; not an admission route.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Offer care with **informed consent and the least restriction**.",
+            "Look for an **advance directive**; it is binding when capacity is lost.",
+            "Disagree with the directive? **Apply to the Board**.",
+            "Involve the **nominated representative**: named person, relative, caregiver, Board appointee.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Section 94**: any registered doctor, to prevent death, serious harm or serious property damage.",
+            "**No ECT** and no treatment unrelated to the emergency.",
+            "**Section 89 criteria**: recent self-harm risk, violence or inability to care for self.",
+            "One examiner is a psychiatrist; the other may be a **family physician**.",
+            "Restraint only for **imminent harm**; seclusion is banned.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Minor**: separate ward, attendant stays, Board told in 72 hours.",
+            "**Woman**: Board told within 3 days; a child under 3 stays with her.",
+            "**Early dementia**: write the directive now.",
+            "**Alcohol dependence with capacity**: no admission against will.",
+            "**Delirium on a medical ward**: treat urgently in best interests.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Discharge request with suicide risk: **24-hour hold** for assessment.",
+            "Chaining, locked rooms and hidden tablets violate rights.",
+            "Penalty: up to **6 months in prison or Rs 10,000 fine**, or both, for a first offence.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Transfer with a note on danger, capacity, drugs and consent.",
+            "Review capacity **every 7 days** in section 89 and every fortnight in section 90.",
+            "Plan discharge with patient, representative and local doctor.",
+            "Use **DMHP and Tele-MANAS 14416**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**NHRC** monitors implementation after a Supreme Court order in October 2025.",
+            "**Article 21** includes mental health (Supreme Court, July 2025).",
+            "**BNS 2023** dropped the general offence of attempted suicide.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Emergency drug table",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Lorazepam", "1-2 mg oral or IM; 0.5-1 mg in elderly", "Repeat after 30-60 min; usual maximum 4 mg/day", "Respiratory depression"],
+            ["Haloperidol + promethazine", "5 mg IM + 25-50 mg IM", "Repeat after 30-60 min if needed", "Dystonia, long QTc; avoid in Parkinson disease"],
+            ["Olanzapine", "5-10 mg oral or 10 mg IM", "Repeat IM after 2 hours; maximum 20 mg/day", "Hypotension; not with IM benzodiazepine"],
+          ],
+        },
+        {
+          heading: "Admission routes",
+          columns: ["Section", "Who applies", "Examiners", "Limit"],
+          rows: [
+            ["86", "Patient", "Medical officer or mental health professional", "Leaves on request"],
+            ["87", "Guardian", "Psychiatrist plus one other", "Board review beyond 30 days"],
+            ["89", "Representative", "Psychiatrist plus one other", "30 days"],
+            ["90", "Representative", "Two psychiatrists", "90, 120, 180 days"],
+          ],
+        },
+        {
+          heading: "Time limits",
+          columns: ["Limit", "What it is"],
+          rows: [
+            ["24 hours", "Hold on discharge; tell representative about restraint"],
+            ["72 hours", "Emergency treatment; report a minor's admission"],
+            ["3 or 7 days", "Report section 89 admission to the Board"],
+            ["21 days", "Board decision under section 90"],
+            ["30 days", "End of section 89; appeal to the High Court"],
+          ],
+        },
+      ],
+      remember: [
+        "**UAC**: Understand, Appreciate, Communicate.",
+        "**Unwise is not incapable.**",
+        "**94 = 72 hours, any doctor, no ECT.**",
+        "**3-7-21-30** for Board and section 89 time limits.",
+        "**Directive works only when capacity is lost**, and not in an emergency.",
+        "**MMSE does not decide capacity.**",
+        "**One psychiatrist is a must; the second examiner can be you.**",
+      ],
+    },
+  },
+  "psychiatry-lithium-valproate-monitoring": {
+    checked: "2026-10",
+    updated: [
+      "IGSLI/ISBD task force (2026): algorithm for kidney monitoring on lithium, with early nephrology referral.",
+      "MHRA (February 2025): second specialist review not required for men already on valproate.",
+      "MHRA (January and September 2024): two specialists before starting valproate under 55; contraception advice for men.",
+      "WHO mhGAP (2023): advises against valproate in women and girls of childbearing potential.",
+    ],
+    master: {
+      heading: "Mood stabiliser monitoring in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Why", "Lithium has a narrow therapeutic index; valproate is a major teratogen"],
+        ["Lithium baseline", "eGFR, electrolytes, calcium, TSH, weight, CBC, ECG if at risk"],
+        ["Level timing", "12 hours after the dose; 5-7 days after starting or change"],
+        ["Level frequency", "Weekly until stable, 3-monthly in year 1, then 6-monthly"],
+        ["Target", "0.6-0.8 mmol/L; 0.4-0.8 at 60-79 years; 0.4-0.7 from 80 years"],
+        ["Organ tests", "eGFR, TSH, calcium, weight every 6 months"],
+        ["Raises lithium", "Thiazide, ACE inhibitor, ARB, NSAID, dehydration, low salt"],
+        ["Toxicity", "Coarse tremor, vomiting, ataxia, slurred speech, confusion, seizures"],
+        ["Toxicity treatment", "Stop, IV saline, 6-hourly levels, dialysis by EXTRIP"],
+        ["Valproate tests", "LFT, CBC, weight at baseline and within 6 months; ammonia if drowsy"],
+        ["Valproate in women", "Avoid; 11% malformations, 30-40% neurodevelopmental disorders"],
+        ["Carbamazepine", "HLA-B*1502, CBC, LFT, sodium; enzyme inducer"],
+        ["Lamotrigine", "Slow titration; half schedule with valproate; stop for rash"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Starting and monitoring lithium",
+        steps: [
+          { label: "Baseline tests", detail: "eGFR, electrolytes, calcium, TSH, weight; ECG if at risk" },
+          { label: "Start 300 mg twice daily", detail: "150-300 mg daily in the elderly" },
+          { label: "Level at 5-7 days, 12 hours after the dose", detail: "Not in a lithium-heparin tube", tone: "decision" },
+          { label: "Adjust and repeat weekly until stable", detail: "Target 0.6-0.8 mmol/L", tone: "good" },
+          { label: "Level every 3 months in year 1", detail: "Then every 6 months; stay 3-monthly if high risk" },
+          { label: "eGFR, TSH, calcium, weight every 6 months" },
+          { label: "Illness, dehydration or a new drug?", detail: "Extra level; stop lithium if vomiting or diarrhoea", tone: "warn" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Suspected lithium toxicity",
+        steps: [
+          { label: "Stop lithium; ABC, glucose, ECG", tone: "warn" },
+          { label: "Level, creatinine, sodium, calcium", detail: "Repeat the level every 6 hours" },
+          { label: "IV 0.9% saline", detail: "Watch sodium; no diuretics; charcoal does not work" },
+          { label: "Coma, seizure or serious arrhythmia?", detail: "Yes: haemodialysis at any level", tone: "decision" },
+          { label: "Level above 4.0 with impaired kidneys?", detail: "Yes: haemodialysis; also consider above 5.0 mmol/L", tone: "decision" },
+          { label: "Recheck over 12 hours for rebound" },
+          { label: "Find the cause and assess suicide risk", detail: "Sick-day card before discharge", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "A woman taking valproate",
+        root: "Can she become pregnant?",
+        arms: [
+          { label: "Pregnant now", tone: "warn", steps: ["Do not stop suddenly", "Specialist review this week", "Detailed anomaly scan"] },
+          { label: "Planning pregnancy", tone: "decision", steps: ["Continue contraception", "Change drug with a specialist", "Folic acid 5 mg daily"] },
+          { label: "Not planning", tone: "neutral", steps: ["Offer a safer drug", "If none: IUCD or implant", "Yearly signed risk review"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Monitor four things: **baseline, level, organs, safety advice**.",
+            "**Lithium**: benefit from about 0.6 mmol/L, toxicity likely above 1.5 mmol/L.",
+            "**Valproate** is the most teratogenic mood stabiliser.",
+            "NIMHANS audit: about **17% of women** patients got valproate; most were of childbearing age.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Lithium rises with **dehydration, diarrhoea, fever, heat, fasting, low salt**.",
+            "Drugs that raise it: **thiazides, ACE inhibitors, ARBs, NSAIDs**.",
+            "**SGLT2 inhibitors, theophylline and caffeine** lower it.",
+            "Old age, CKD and heart failure raise the risk.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "The kidney handles **lithium like sodium**.",
+            "Lithium blocks ADH action in the collecting duct: **nephrogenic diabetes insipidus**.",
+            "It blocks thyroid hormone release and raises **PTH and calcium**.",
+            "Valproate depletes carnitine and blocks the urea cycle, so **ammonia rises**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Side effect: **fine tremor**, thirst, polyuria, weight gain.",
+            "Toxicity: **coarse tremor, vomiting, ataxia, slurred speech, confusion**.",
+            "**Chronic toxicity** is mainly neurological and can occur at modest levels.",
+            "Valproate: weight gain, hair loss, PCOS, **jaundice, pancreatitis, bruising**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Lithium level: **12 hours after the dose, 5-7 days after a change**.",
+            "Then **3-monthly in year 1, 6-monthly later**; high-risk patients stay 3-monthly.",
+            "**Kidney, thyroid, calcium and weight every 6 months.**",
+            "Valproate: **LFT, CBC, weight** at baseline and within 6 months.",
+            "Carbamazepine: CBC, LFT, sodium and **HLA-B*1502** where available.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Maintenance target **0.6-0.8 mmol/L**; lower in elders.",
+            "Hypothyroid: **levothyroxine, continue lithium**.",
+            "BP: **amlodipine**. Pain: **paracetamol**.",
+            "Stop slowly over **4 weeks to 3 months**.",
+            "Lamotrigine: slow titration, **half schedule with valproate**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Stop lithium, **IV 0.9% saline**, level every 6 hours, watch sodium.",
+            "**No diuretics; charcoal does not bind lithium**.",
+            "**Dialysis**: above 4.0 mmol/L with impaired kidneys, or coma, seizure or arrhythmia at any level.",
+            "Check for **rebound** over 12 hours after dialysis.",
+            "Drowsy on valproate: **ammonia**, then levocarnitine with specialist advice.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Women who can become pregnant: avoid valproate**; malformations about 11%, neurodevelopmental problems 30-40%.",
+            "**Pregnant on valproate**: do not stop suddenly; urgent specialist review.",
+            "**Lithium in pregnancy**: level every 4 weeks, weekly from 36 weeks.",
+            "**Men on valproate**: contraception, and plan 3 months before conception.",
+            "**Fasting or major surgery**: plan ahead; stop lithium 24 hours before major surgery.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**Sick-day rule**: stop lithium, take ORS, level within 24 hours.",
+            "Nephrology: **eGFR below 45**, fast fall or proteinuria.",
+            "Keep a clinic **register** with test dates.",
+            "**SILENT**: cerebellar damage that lasts 2 months or more after stopping.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**MHRA 2024**: two specialists before starting valproate under 55 years.",
+            "**MHRA 2025**: no second reviewer for men already on it.",
+            "**IGSLI/ISBD 2026**: early nephrology referral, not automatic stopping of lithium.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drug table",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Lithium carbonate", "300 mg oral twice daily; usual 600-1200 mg/day by level", "Long term", "Tremor, polyuria, thyroid, kidney, calcium"],
+            ["Valproate", "500 mg oral twice daily; 1000-2000 mg/day", "Long term", "Teratogen, liver, pancreas, platelets, weight"],
+            ["Carbamazepine", "100-200 mg oral twice daily; 600-1200 mg/day", "Long term", "SJS/TEN, low sodium, enzyme inducer"],
+            ["Lamotrigine", "25 mg oral daily for 2 weeks, 50 mg for 2 weeks, up to 200 mg", "Long term", "Rash; halve with valproate"],
+          ],
+        },
+        {
+          heading: "Lithium toxicity grades",
+          columns: ["Level (mmol/L)", "Signs", "Action"],
+          rows: [
+            ["1.5-2.0", "Coarse tremor, vomiting, diarrhoea", "Stop, IV saline, repeat level"],
+            ["2.0-2.5", "Ataxia, slurred speech, confusion", "High-dependency care, nephrology"],
+            ["Above 2.5", "Seizure, coma, arrhythmia", "ICU, haemodialysis"],
+          ],
+        },
+        {
+          heading: "Monitoring schedule",
+          columns: ["Test", "Lithium", "Valproate"],
+          rows: [
+            ["Level", "3-monthly in year 1, then 6-monthly", "Only if doubt"],
+            ["Kidney, calcium, TSH", "6-monthly", "Not routine"],
+            ["LFT and CBC", "CBC at baseline", "Baseline, within 6 months, yearly"],
+            ["Weight", "6-monthly", "6-monthly"],
+            ["Contraception", "Each visit", "Each visit; avoid the drug"],
+          ],
+        },
+      ],
+      remember: [
+        "**DAN raises lithium**: Diuretics, ACE inhibitors and ARBs, NSAIDs.",
+        "**KTC every 6 months**: Kidney, Thyroid, Calcium.",
+        "**Fine tremor is a side effect; coarse tremor is toxicity.**",
+        "**Never a lithium-heparin tube** for a lithium level.",
+        "**Folic acid does not make valproate safe.**",
+        "**Meropenem lowers valproate** - expect seizures.",
+        "**Drowsy on valproate: send ammonia.**",
+      ],
+    },
+  },
 };
 
 export default revision;

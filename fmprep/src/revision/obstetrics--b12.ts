@@ -1,7 +1,7 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
-"obstetrics-teenage-pregnancy": {
+  "obstetrics-teenage-pregnancy": {
     checked: "2026-10",
     updated: [
       "WHO 2025 guideline on preventing early pregnancy among adolescents: ending child marriage and better contraceptive use",
@@ -122,7 +122,7 @@ const revision: RevisionSet = {
       ],
     },
   },
-"obstetrics-episiotomy-perineal-care": {
+  "obstetrics-episiotomy-perineal-care": {
     checked: "2026-10",
     updated: [
       "NICE NG235 (2023): warm compresses and massage in the second stage; no routine episiotomy",
@@ -244,6 +244,249 @@ const revision: RevisionSet = {
         "Missed **buttonhole** becomes a rectovaginal fistula.",
         "Repair inside out: **Mucosa, Internal, External, Muscle, Skin**.",
         "**Pain out of proportion** is a haematoma until proved otherwise.",
+      ],
+    },
+  },
+  "obstetrics-birth-preparedness": {
+    checked: "2026-10",
+    updated: [
+      "SRS: MMR 88 (2021-23), reported 87 (2022-24)",
+      "NFHS-6 (2023-24): institutional births reported as 90.6%",
+      "WHO/FIGO/ICM 2025: treat PPH from 300 mL with an abnormal vital sign or 500 mL",
+      "WHO postnatal care 2022: 24-hour stay and three further contacts",
+    ],
+    master: {
+      heading: "Birth preparedness - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Plan a normal birth with a skilled attendant and prepare for emergencies"],
+        ["Need", "15% get a serious complication; MMR 88 (2021-23); risk scoring misses many"],
+        ["Three delays", "Deciding, reaching, receiving"],
+        ["Time to death", "PPH 2 h, APH 12 h, rupture 1 day, eclampsia 2 days, obstruction 3 days, sepsis 6 days"],
+        ["Plan components", "Place, attendant, transport, money, companion, donor, bag, danger signs"],
+        ["Place", "Low risk: PHC. High risk: FRU with caesarean and blood"],
+        ["BEmONC / CEmONC", "7 signal functions; plus caesarean and blood"],
+        ["When to go", "Regular pains, any bleeding, leaking, fewer movements"],
+        ["Counselling", "GATHER, couple together, teach-back, write on MCP card"],
+        ["Emergency", "108, left side, first dose, phone ahead, escort"],
+        ["Schemes", "JSY cash, JSSK free care, PMMVY, PMSMA 9th, SUMAN zero denial"],
+        ["Special", "Waiting home, misoprostol 600 microgram after birth, migrant plan"],
+        ["Evidence", "18% fewer newborn and 28% fewer maternal deaths with community groups"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Making the birth plan at 28-36 weeks",
+        steps: [
+          { label: "Check risk today", detail: "BP, Hb, lie, DIPSI, past caesarean or PPH" },
+          { label: "High risk?", tone: "decision", detail: "Yes: FRU with caesarean and blood. No: 24x7 PHC or CHC" },
+          { label: "Fix transport and money", detail: "102/108, second vehicle, bank account, JSY, MCP card" },
+          { label: "Name companion, decision-maker and donor", detail: "Plan for husband being away" },
+          { label: "Teach danger signs with teach-back", tone: "warn", detail: "Bleeding, fits, headache, fever, leaking, fewer movements" },
+          { label: "Write it on the MCP card", tone: "good", detail: "Review at 36 weeks; bag packed" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Emergency at home: first 10 minutes",
+        steps: [
+          { label: "Call 108 and the chosen facility", detail: "Give gestation, problem, travel time" },
+          { label: "Left side, warm, nothing by mouth", detail: "Someone stays with her" },
+          { label: "Give the first dose if trained", tone: "warn", detail: "Oxytocin 10 IU IM; magnesium 10 g IM; first antibiotic" },
+          { label: "Send donor, card, money and companion", detail: "Do not wait for relatives" },
+          { label: "Go straight to a facility that can treat", tone: "good", detail: "Blood and theatre for bleeding" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "The three delays and their answers",
+        root: "Why mothers die of treatable problems",
+        arms: [
+          { label: "Deciding", tone: "decision", steps: ["Signs not known, no authority", "Teach danger signs", "Name a decision-maker"] },
+          { label: "Reaching", tone: "warn", steps: ["Distance, night, cost", "108, savings, waiting home", "Choose facility early"] },
+          { label: "Receiving", tone: "warn", steps: ["No blood, staff or drugs", "BEmONC and CEmONC readiness", "Call ahead, zero denial, MDSR"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["**BPCR** means planning a normal birth and preparing for an emergency.", "About **15%** of pregnancies develop a serious complication.", "**MMR 88** (2021-23); institutional births **88.6%** in NFHS-5.", "WHO advises it for **every** woman, not only high-risk ones."] },
+        { title: "Causes and risk factors", points: ["**First delay**: deciding to seek care.", "**Second delay**: reaching the facility.", "**Third delay**: receiving proper care.", "PPH kills in about **2 hours**, so treatment starts before transfer."] },
+        { title: "Classification that matters", points: ["**BEmONC**: 7 signal functions.", "**CEmONC**: adds caesarean and blood.", "**FRU birth**: past caesarean, twins, breech, praevia, pre-eclampsia, Hb under 7, heart disease."] },
+        { title: "Clinical features", points: ["**True labour**: regular, stronger, back to front, with show.", "**False labour**: irregular and eased by rest.", "**Leaking**: go at once even without pain.", "Far away or second baby: leave at the **first regular pains**."] },
+        { title: "Investigations", points: ["**Hb** at booking, 28 and 36 weeks.", "**Blood group** in large letters on the card.", "BP, urine, DIPSI, HIV, syphilis, HBsAg; check **lie at 36 weeks**."] },
+        { title: "Treatment - first line", points: ["Plan **place, attendant, transport, money, companion, donor, bag, danger signs**.", "Counsel the **couple and elders**; use teach-back.", "**Write the plan** on the MCP card and review at 36 weeks."] },
+        { title: "Inpatient / emergency care", points: ["Call **108**, left side, send donor and papers.", "**Bleeding**: oxytocin 10 IU IM, fluids, tranexamic acid 1 g IV.", "**Fit**: magnesium sulphate 10 g deep IM before transfer.", "**Phone ahead** and send a referral slip with times."] },
+        { title: "Special groups", points: ["**Remote areas**: waiting home from 37-38 weeks.", "**Unavoidable home birth**: misoprostol 600 microgram only after the baby is out.", "**Migrants, teenagers**: portable record and a named companion."] },
+        { title: "Complications and red flags", points: ["**Mother**: bleeding, fits, headache, fever, leaking, breathlessness.", "**Labour**: over 12 hours, cord or limb showing, placenta not out in 30 minutes.", "**Newborn**: not feeding, fast breathing, fits, too cold or hot, early jaundice."] },
+        { title: "Latest updates", points: ["**JSY** cash Rs 1400 rural and Rs 1000 urban in low-performing states.", "**JSSK** free care; **PMMVY** Rs 5000, then Rs 6000 if the second child is a girl.", "**WHO 2025**: start PPH treatment earlier, at 300-500 mL.", "**WHO 2022**: stay 24 hours after birth."] },
+      ],
+      tables: [
+        {
+          heading: "First-dose and take-home drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["IFA", "1 tablet oral daily", "180 days before and after birth", "Black stools"],
+            ["Oxytocin", "10 IU IM", "Once after birth", "Store at 2-8 C"],
+            ["Misoprostol", "600 microgram oral (prevent); 800 sublingual (treat)", "Once", "Shivering; never before birth"],
+            ["Tranexamic acid", "1 g IV over 10 min", "Within 3 h; may repeat once", "Thrombosis"],
+            ["Magnesium sulphate", "10 g deep IM", "Before transfer", "Check reflexes and breathing"],
+            ["Dexamethasone", "6 mg IM every 12 h", "4 doses, 24-34 weeks", "High glucose, infection"],
+          ],
+        },
+        {
+          heading: "Time from onset to death",
+          columns: ["Problem", "Time"],
+          rows: [
+            ["PPH", "2 hours"],
+            ["APH", "12 hours"],
+            ["Ruptured uterus", "1 day"],
+            ["Eclampsia", "2 days"],
+            ["Obstructed labour", "3 days"],
+            ["Sepsis", "6 days"],
+          ],
+        },
+        {
+          heading: "Schemes",
+          columns: ["Scheme", "Gives", "Remember"],
+          rows: [
+            ["JSY", "Cash", "Institutional birth"],
+            ["JSSK", "Free care and transport", "Mother and infant to 1 year"],
+            ["PMMVY", "Rs 5000 / Rs 6000", "First child / second child if a girl"],
+            ["PMSMA", "Specialist check", "9th of each month"],
+            ["SUMAN", "Zero denial", "Respectful care"],
+          ],
+        },
+      ],
+      remember: [
+        "**PLACED B**: Place, Labour attendant, Ambulance, Cash and card, Escort, Danger signs, Blood donor.",
+        "**Decide, Reach, Receive** - the three delays.",
+        "**2-12-1-2-3-6**: PPH, APH (hours); rupture, eclampsia, obstruction, sepsis (days).",
+        "**Seven plus two**: BEmONC functions, then caesarean and blood.",
+        "**JSY is cash, JSSK is care.**",
+        "An **unwritten plan** is no plan.",
+      ],
+    },
+  },
+  "obstetrics-anaemia-severe-iv-iron": {
+    checked: "2026-10",
+    updated: [
+      "RAPIDIRON (India, 2025): single-dose FCM lowered low birth weight against oral iron (relative risk 0.87)",
+      "REVAMP (2023) and IVON (2024): better iron stores, but anaemia near term not clearly lower than with oral iron",
+      "FOGSI 2025: patient FAQ on IV ferric carboxymaltose",
+    ],
+    master: {
+      heading: "IV iron in pregnancy - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Iron-carbohydrate complex given by vein after the first trimester"],
+        ["Burden", "52.2% of pregnant women anaemic (NFHS-5); IFA for 100 days only 44.1%"],
+        ["Indications", "Oral failure, intolerance, malabsorption, late or moderate-severe anaemia, bleeding risk"],
+        ["Contraindications", "First trimester, past serious reaction, infection, iron overload, other anaemia"],
+        ["Why it works", "Bypasses gut and hepcidin; macrophages release iron to transferrin"],
+        ["Dose formula", "2.4 x weight x (target - actual Hb) + 500"],
+        ["FCM", "20 mg/kg, maximum 1000 mg, 250 mL saline, 15 min, 7 days apart"],
+        ["Iron sucrose", "200 mg, 100-200 mL saline, 20-30 min, alternate days, 600 mg a week"],
+        ["Ferric derisomaltose", "Up to 20 mg/kg once; 30 min if over 1000 mg"],
+        ["Safety", "No test dose; adrenaline ready; observe 30 min; fetal heart"],
+        ["Reactions", "Fishbane: stop and restart slowly. Anaphylaxis: adrenaline 0.5 mg IM"],
+        ["Late effects", "Skin staining; low phosphate with FCM through FGF23"],
+        ["Blood instead", "Hb under 5 any time, under 7 after 34 weeks, heart failure, bleeding"],
+        ["Follow-up", "Hb at 3-4 weeks, rise about 2 g/dL; IFA after 5 days"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Anaemia in pregnancy: which route?",
+        steps: [
+          { label: "Hb under 11 g/dL", detail: "Indices, smear; ferritin under 30 ng/mL confirms" },
+          { label: "Unstable, bleeding or heart failure?", tone: "warn", detail: "Admit; packed cells" },
+          { label: "Hb under 5, or under 7 after 34 weeks?", tone: "decision", detail: "Yes: admit and transfuse, then iron" },
+          { label: "First trimester?", tone: "decision", detail: "Yes: oral iron only" },
+          { label: "Mild, time available", detail: "2 IFA tablets daily; Hb in 4 weeks" },
+          { label: "Rise under 1 g/dL, intolerance or late", detail: "IV iron: FCM or iron sucrose" },
+          { label: "Hb at 3-4 weeks", tone: "good", detail: "Rise about 2 g/dL; then daily IFA" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Reaction during the infusion",
+        steps: [
+          { label: "Stop the infusion, keep the line", detail: "Check airway, BP, SpO2" },
+          { label: "Flushing or tightness, BP normal", tone: "good", detail: "Fishbane: wait 15 min, restart at half rate" },
+          { label: "Urticaria, nausea, mild low BP", tone: "decision", detail: "Saline 500 mL, hydrocortisone 100-200 mg IV; do not restart" },
+          { label: "Wheeze, swelling or shock", tone: "warn", detail: "Adrenaline 0.5 mg IM, repeat every 5 min" },
+          { label: "Left tilt, oxygen, fluids, admit", tone: "warn", detail: "Monitor the fetal heart; never repeat that product" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "FCM and iron sucrose",
+        columns: ["Feature", "FCM", "Iron sucrose"],
+        rows: [
+          ["One dose", "Up to 1000 mg (20 mg/kg)", "200 mg"],
+          ["Time", "15 min", "20-30 min"],
+          ["Weekly limit", "1000 mg", "600 mg"],
+          ["Visits", "1-2", "About 5"],
+          ["Special risk", "Low phosphate", "Low BP if dose is large"],
+          ["Cost per dose", "Higher", "Lower"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["**IV iron** fills stores in one or a few visits.", "**52.2%** of pregnant Indian women are anaemic (NFHS-5).", "Use it **after 12-14 weeks** and after birth.", "It is not a substitute for **blood** in shock."] },
+        { title: "Causes and risk factors", points: ["**Use it for**: oral failure, intolerance, malabsorption, late or moderate-severe anaemia.", "**Oral failure**: Hb rise under 1 g/dL in 4 weeks.", "**Avoid in**: first trimester, infection, iron overload, past serious reaction."] },
+        { title: "Pathophysiology", points: ["Pregnancy needs about **1000 mg** extra iron.", "Tablets raise **hepcidin**, which blocks absorption; IV iron bypasses this.", "**FCM** holds iron tightly, so 1000 mg is safe at once.", "**Iron sucrose** frees iron in large doses, causing low BP."] },
+        { title: "Investigations", points: ["Hb, indices and smear first; **ferritin under 30** confirms.", "**HPLC** if MCV is low with many red cells.", "No ferritin for **4 weeks** after IV iron.", "**Phosphate** if FCM is repeated or bones hurt."] },
+        { title: "Treatment - first line", points: ["**Deficit** = 2.4 x weight x Hb gap + 500 mg.", "50 kg, Hb 8, target 11: **860 mg**.", "**FCM**: 20 mg/kg, maximum 1000 mg, in 250 mL saline over 15 minutes.", "**Iron sucrose**: 200 mg on alternate days, maximum 600 mg a week."] },
+        { title: "Inpatient / emergency care", points: ["No **test dose**; keep adrenaline ready; watch 30 minutes.", "**Fishbane**: stop 15 minutes, restart at half rate.", "**Anaphylaxis**: adrenaline 0.5 mg IM, left tilt, oxygen, fluids.", "**Transfuse**: Hb under 5, under 7 after 34 weeks, heart failure, bleeding."] },
+        { title: "Special groups", points: ["**Postpartum**: FCM before discharge; breastfeeding continues.", "**Thalassaemia trait**: only if ferritin proves iron lack.", "**Asthma or many allergies**: hospital only.", "**Bowel disease or bariatric surgery**: go straight to IV iron."] },
+        { title: "Complications and red flags", points: ["Headache, taste change, muscle pain for 1-3 days.", "**Skin staining** if it leaks; may be permanent.", "**Low phosphate** with FCM through FGF23; bone pain and weakness.", "**Fetal bradycardia** can follow a maternal reaction."] },
+        { title: "Referral and follow-up", points: ["**Hb at 3-4 weeks**; expect a rise of about 2 g/dL.", "Restart **IFA** at least 5 days after the last dose.", "No response: check dose, bleeding, infection, B12, HPLC."] },
+        { title: "Latest updates", points: ["**RAPIDIRON 2025**: FCM lowered low birth weight (relative risk 0.87).", "Non-anaemia rates were **not clearly better** than with tablets.", "The US label limits FCM to **15 mg/kg**; India and Europe allow 20."] },
+      ],
+      tables: [
+        {
+          heading: "IV iron drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Ferric carboxymaltose", "20 mg/kg, maximum 1000 mg IV over 15 min", "Once; repeat after 7 days if needed", "Low phosphate, staining"],
+            ["Iron sucrose", "200 mg IV over 20-30 min", "Alternate days, 600 mg a week", "Low BP, phlebitis, taste change"],
+            ["Ferric derisomaltose", "Up to 20 mg/kg IV over 15-30 min", "Usually once", "Rash; limited supply"],
+            ["Adrenaline", "0.5 mg IM", "Every 5 min if needed", "For anaphylaxis only"],
+          ],
+        },
+        {
+          heading: "Hb and treatment",
+          columns: ["Hb (g/dL)", "Before 34 weeks", "After 34 weeks"],
+          rows: [
+            ["10-10.9", "Oral iron", "Oral, or IV if late"],
+            ["7-9.9", "Oral; IV if it fails", "IV iron"],
+            ["5-6.9", "IV iron in hospital", "Packed cells"],
+            ["Under 5", "Packed cells", "Packed cells"],
+          ],
+        },
+        {
+          heading: "Minor reaction or anaphylaxis?",
+          columns: ["Feature", "Fishbane", "Anaphylaxis"],
+          rows: [
+            ["Signs", "Flushing, tightness", "Wheeze, swelling, shock"],
+            ["BP", "Normal", "Low"],
+            ["Action", "Stop, restart slowly", "Adrenaline 0.5 mg IM"],
+            ["Next time", "Allowed", "Never that product"],
+          ],
+        },
+      ],
+      remember: [
+        "FCM **20-1000-15-7**: mg/kg, maximum mg, minutes, days.",
+        "Iron sucrose **2-2-6**: 200 mg, every 2 days, 600 mg a week.",
+        "**2.4 x weight x gap + 500.**",
+        "**Flush without fall** in BP is Fishbane, not anaphylaxis.",
+        "**First trimester and fever**: no IV iron.",
+        "**5 any time, 7 after 34 weeks**: give blood.",
       ],
     },
   },

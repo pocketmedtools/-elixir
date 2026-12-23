@@ -504,4 +504,942 @@ topics.push({
   ],
 });
 
+topics.push({
+  id: "surgery-office-foreign-body-soft-tissue",
+  title: "Soft-Tissue Foreign Bodies and Fish-Hook Removal",
+  oneLiner:
+    "A **soft-tissue foreign body** is any retained object such as glass, wood, thorn, metal or a fish hook lying in skin or deeper tissue; **suspect it in every wound from breakage or puncture, X-ray for glass and metal, ultrasound for wood and thorn**, remove it when it is **reactive, contaminated, painful or near a joint, tendon, nerve or vessel**, and take a hook out by the **retrograde, string-yank, needle-cover or advance-and-cut** technique.",
+  frequency: "common",
+  keywords: [
+    "retained foreign body", "splinter", "thorn", "glass", "wood", "needle", "fish hook", "fishhook", "string-yank technique",
+    "advance and cut", "needle cover technique", "retrograde technique", "barb", "ultrasound-guided removal", "subungual splinter",
+    "high-pressure injection injury", "sporotrichosis", "mycetoma", "plant thorn synovitis", "foreign body granuloma",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "A **soft-tissue foreign body** is material from outside the body retained in skin, fat, muscle, tendon sheath or joint after a penetrating injury. [Bailey and Love 28e]",
+        "**Wood, glass and metal** are the commonest materials; the **hand and foot** are the commonest sites. [Roberts and Hedges 7e]",
+        "In a classic series of 200 hand foreign bodies, **75 (38%) were missed at the first visit**, so the first examiner's suspicion matters most. [Anderson 1982]",
+        "In **India** the usual stories are a **thorn or bamboo splinter** in a barefoot farm worker, a **sewing needle** in the hand or foot, bangle or bottle glass, metal chips at work, and fish hooks or fish spines along the coast and rivers. [SRB 6e]",
+        "No Indian registry counts these injuries; they appear only in single-hospital series, so say this if asked for national figures. [Park 28e]",
+        "A **missed foreign body is a common reason for complaints and litigation** after wound care, and a written note that it was looked for is the defence. [Roberts and Hedges 7e]",
+      ],
+    },
+    {
+      heading: "Aetiology and risk factors for a retained object",
+      points: [
+        "**Mechanism**: broken glass, stepping on an object, punching a window, a fall on gravel, a wooden splinter, a needle that snapped, nail-gun or grinding work. [Roberts and Hedges 7e]",
+        "**Wound features**: a **deep puncture, a wound whose base cannot be seen**, or a wound in fat. [Roberts and Hedges 7e]",
+        "**Patient features**: child, intoxicated, neuropathic foot (diabetes, leprosy), learning disability or self-harm - none can give a reliable history. [IWGDF 2023]",
+        "**Work and play**: barefoot farming, tailoring, carpentry, welding, fishing and gardening. [Park 28e]",
+        "**Doctor factors**: poor light, no anaesthesia, no bloodless field and no imaging. [Bailey and Love 28e]",
+        "**Medical foreign bodies** include broken needles, sutures, cannula tips, drain fragments and **a forgotten gauze pack**. [Bailey and Love 28e]",
+      ],
+    },
+    {
+      heading: "Pathophysiology: why some objects must come out",
+      points: [
+        "**Reactive (organic) material** - wood, thorn, soil, cloth, spine - carries microbes and irritant plant matter and causes early inflammation and infection. [Bailey and Love 28e]",
+        "**Inert material** - clean glass, most metal, plastic - may be walled off by a fibrous capsule and stay silent for years. [Bailey and Love 28e]",
+        "**Infection is easier** because bacteria on the surface form a **biofilm** that neutrophils and antibiotics cannot clear; the infection settles with drugs and returns when they stop. [Harrison 22e]",
+        "**Foreign-body granuloma**: macrophages that cannot digest the material fuse into giant cells, leaving a firm lump or a discharging sinus weeks to years later. [Robbins 10e]",
+        "**Migration** along tendon sheaths and tissue planes explains why a needle may lie far from its entry point, and why an old X-ray cannot guide today's incision. [Bailey and Love 28e]",
+        "**Mechanical harm**: a sharp fragment can cut a tendon, nerve or vessel during movement or blind grasping. [Bailey and Love 28e]",
+        "**Plant-thorn synovitis**: a thorn in or near a joint causes a sterile single-joint arthritis that looks like septic, tubercular or juvenile arthritis. [Harrison 22e]",
+        "**Hook mechanics**: the **barb** faces backwards, so a straight pull drives it into tissue; every removal technique works by disengaging, covering or cutting off the barb. [AAFP 2001]",
+      ],
+    },
+    {
+      heading: "Classification that guides the plan",
+      points: [
+        "**By radiodensity**: radio-opaque (glass, metal, gravel, tooth, most fish spines) or radiolucent (**wood, thorn, plastic, rubber**). [Roberts and Hedges 7e]",
+        "**By tissue reaction**: inert or reactive; reactive objects are removed early. [Bailey and Love 28e]",
+        "**By depth**: subungual, superficial (visible or palpable), deep to fascia, or within a joint, tendon sheath or body cavity. [Bailey and Love 28e]",
+        "**By direction in the skin**: horizontal, vertical or subungual, since each has its own incision. [Roberts and Hedges 7e]",
+        "**By time**: acute (hours to days), subacute with infection, or chronic with granuloma or sinus. [Bailey and Love 28e]",
+        "**Fish hooks**: single, multiple or **treble**, and barbed or barbless. Parts to name are the **eye, shank, bend (belly), barb and point**. [AAFP 2001]",
+      ],
+    },
+    {
+      heading: "Clinical features: history",
+      points: [
+        "Ask **what broke, was the object complete when it came out, and does it still feel as if something is there**; the sensation of a foreign body is worth taking seriously even though its absence does not exclude one. [Roberts and Hedges 7e]",
+        "Record **time, place, material, footwear, water exposure (fresh or sea)** and the job. [IDSA 2014]",
+        "**Late clues**: a wound that will not heal, repeated abscess at one site, a discharging sinus, a firm nodule, or pain on one precise movement. [Bailey and Love 28e]",
+        "Ask about **numbness, weakness or cold digit**, which make it more than an office procedure. [Bailey and Love 28e]",
+        "**Host factors**: diabetes, immune suppression, prosthetic valve or joint, anticoagulants, allergy to local anaesthetic, and **tetanus vaccination**. [CDC Pink Book 14e]",
+        "**A small painless entry hole after a grease gun, paint gun or hydraulic leak** is a high-pressure injection injury; it looks harmless for hours. [Hogan and Ruland 2006]",
+        "**Children** may show only a limp, refusal to use a hand, or a sore that keeps returning. [Nelson 22e]",
+      ],
+    },
+    {
+      heading: "Examination findings",
+      points: [
+        "**Test nerve, tendon and circulation before the anaesthetic**: light touch or two-point discrimination, each tendon against resistance, capillary refill. [Bailey and Love 28e]",
+        "**Look** at the entry point, dark line under skin or nail, bruising, discharge and lymphangitis. [Bailey and Love 28e]",
+        "**Feel** gently with a gloved finger or blunt probe for sharp point tenderness, a lump or a grating feel; never sweep a wound with a bare finger. [Roberts and Hedges 7e]",
+        "**Explore in good light, with anaesthesia, in a bloodless field and through full movement**, because the hole in a tendon moves with the joint. [Bailey and Love 28e]",
+        "**Signs of deep trouble**: pain on passive stretch or the four **Kanavel signs** (sheath infection), joint effusion, crepitus, pulsatile swelling or a bruit. [Green's Operative Hand Surgery 8e]",
+        "**Fish hook**: note the number of points, depth, direction, whether the tip is tenting the skin, and what lies beneath. **Do not touch a hook in the eye**. [AAFP 2001]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Simple wound infection** improves steadily with cleaning; one that comes back at the same place has an object, dead tissue, or untreated diabetes behind it. [Bailey and Love 28e]",
+        "**Sporotrichosis**: nodules **in a line up the limb** weeks after a thorn or plant injury, common in the sub-Himalayan belt; treated with **itraconazole 200 mg daily, usually 3-6 months**. [IDSA Sporotrichosis 2007]",
+        "**Mycetoma**: painless foot swelling, **sinuses and coloured grains** in a barefoot farm worker. [Rook 10e 2024]",
+        "**Osteomyelitis or septic arthritis** after a deep puncture: bone pain, fever, raised CRP. [Harrison 22e]",
+        "**Ganglion, epidermoid implantation cyst, giant cell tumour of tendon sheath** and glomus tumour mimic a chronic nodule. [Bailey and Love 28e]",
+        "**Traumatic neuroma** gives electric pain on tapping without a lump on the scan. [Green's Operative Hand Surgery 8e]",
+        "**Gout, plantar wart or corn** can mimic a splinter in the sole; paring shows the pinpoint vessels of a wart. [Rook 10e 2024]",
+      ],
+    },
+    {
+      heading: "Investigations: OPD and district hospital",
+      points: [
+        "**Two-view X-ray with a soft-tissue exposure and a skin marker** (paper clip or needle) at the entry is the first test in any wound from glass, metal or gravel. [Roberts and Hedges 7e]",
+        "**Nearly all glass is radio-opaque, whatever its colour or lead content**; fragments of about **2 mm or more** are usually seen. [Roberts and Hedges 7e]",
+        "**X-ray finds only about 15% of wood**, so a normal film never excludes wood, thorn or plastic. [Roberts and Hedges 7e]",
+        "**High-frequency linear ultrasound** is the best next test: the object is a bright line with a shadow or comet tail, and after a day or so a **dark halo** of oedema or pus surrounds it. [Davis 2015]",
+        "Pooled ultrasound **sensitivity is 72% and specificity 92%**: a positive scan is reliable, a negative one does not close the case. [Davis 2015]",
+        "Use a **water bath or a gel stand-off pad** for fingers and toes, scan in two planes, and mark the skin with depth in mm. [Roberts and Hedges 7e]",
+        "**Blood tests are rarely needed**: glucose in any slow or infected wound; CBC and CRP if deep infection is suspected; pus for culture, plus **fungal and mycobacterial culture** when chronic. [IDSA 2014]",
+      ],
+    },
+    {
+      heading: "Investigations: advanced",
+      points: [
+        "**CT** shows small density differences, multiple fragments and the relation to bone and joint; use it when X-ray and ultrasound do not answer a strong suspicion. [Roberts and Hedges 7e]",
+        "**MRI** is good for wood, thorn and chronic inflammation, but is **contraindicated if the object may be magnetic metal**. [Harrison 22e]",
+        "**CT angiography** when the object lies near a major vessel or there is haematoma, bruit or a weak pulse. [Bailey and Love 28e]",
+        "**Fluoroscopy (image intensifier)** gives live guidance for needles and metal in theatre; two needles placed at right angles help find the object. [Roberts and Hedges 7e]",
+        "**Repeat the image on the day of removal**, in the position of surgery, since needles migrate. [Bailey and Love 28e]",
+        "**Send granuloma or synovium for histology and culture**; polarised light may show plant fragments. [Robbins 10e]",
+      ],
+    },
+    {
+      heading: "Decision: remove now, refer or leave",
+      points: [
+        "**Remove** if the object is reactive or dirty, painful, infected, toxic, in a pressure area or the hand, near a joint, tendon, nerve or vessel, or a cosmetic problem. [Roberts and Hedges 7e]",
+        "**It can be left** if it is small, inert, deep, painless and away from vital structures, when the search would do more damage than the object. Tell the patient and write it down. [Roberts and Hedges 7e]",
+        "**Bullets and pellets** in muscle are often left; those **in a joint** are removed because of mechanical damage and **lead absorption**. [Bailey and Love 28e]",
+        "**Office removal is for objects that are visible, palpable or clearly mapped**, superficial and in a cooperative patient. [Bailey and Love 28e]",
+        "**Never start without a time limit**: stop after about **15-30 minutes** of failed search, dress the wound and refer. [Roberts and Hedges 7e]",
+        "**Do not pull out an impaled large object** in the neck, chest, abdomen, groin or eye; pad it, fix it and transfer. [ATLS]",
+      ],
+    },
+    {
+      heading: "Office removal: step by step",
+      points: [
+        "**Prepare**: consent that includes failure and retained fragments, good light, magnification, fine forceps, scalpel No. 11 and 15, haemostat, and imaging on view. [Bailey and Love 28e]",
+        "**Anaesthetise**: digital block or infiltration with **1% lignocaine, maximum 3 mg/kg plain or 7 mg/kg with adrenaline**; a nerve block avoids swelling that hides the object. [Bailey and Love 28e]",
+        "**Bloodless field**: finger tourniquet or cuff, with the **time written down and the shortest use possible (about 20-30 minutes)**. [Roberts and Hedges 7e]",
+        "**Horizontal splinter**: cut the skin **along its whole length** and lift it out sideways. Pulling wood out by its end leaves fragments behind. [Roberts and Hedges 7e]",
+        "**Vertical splinter or needle**: make a small incision over the entry or beside the object, free the tissue around it, grasp and withdraw along its line. Never grab blindly in the hand. [Roberts and Hedges 7e]",
+        "**Subungual splinter**: under digital block cut a **V-shaped window** in the nail plate over the tip, then lift it out without scraping the bed. [Roberts and Hedges 7e]",
+        "**Many fine cactus or caterpillar hairs**: tweezers for large ones, then adhesive tape or a thin layer of white glue on gauze peeled off when dry. [Roberts and Hedges 7e]",
+        "**Finish**: irrigate well, check that the object is whole, **repeat the X-ray for radio-opaque objects**, leave dirty wounds open, and plan delayed closure at 3-5 days. [Bailey and Love 28e]",
+      ],
+    },
+    {
+      heading: "Fish-hook removal techniques",
+      points: [
+        "**Before any technique**: remove line, bait and extra hooks, **tape or cut off the free points of a treble hook**, clean the skin, give local anaesthetic, and wear **eye protection**. [AAFP 2001]",
+        "**Retrograde**: press the shank down to free the barb and back the hook out along its path. It is the simplest and least successful; best for barbless and superficial hooks. [AAFP 2001]",
+        "**String-yank**: loop strong thread or fishing line round the bend, **press the shank down flat on the skin**, then give a quick firm pull parallel to the shank. Keep bystanders out of the line of flight. [AAFP 2001]",
+        "String-yank needs little or no anaesthetic and makes no new wound, but it **must not be used on a part that is not fixed, such as the ear lobe**. [AAFP 2001]",
+        "**Needle cover**: pass an **18 G needle** along the entry wound with the bevel facing the inside of the bend until its opening covers the barb, then withdraw needle and hook together. It suits larger, superficial hooks. [AAFP 2001]",
+        "**Advance and cut**: under anaesthetic push the point out through the skin, **cut off the point and barb with pliers, and back out the rest**; if the hook has several barbs, cut the eye and pull it forwards. [AAFP 2001]",
+        "Advance and cut **almost always works**, even for large hooks, and is ideal when the point is already near the surface; its cost is a second wound. [AAFP 2001]",
+        "**Order to try**: retrograde or string-yank first as they injure least, then needle cover, then advance and cut; incision along the hook is the last resort. [AAFP 2001]",
+      ],
+    },
+    {
+      heading: "Aftercare: antibiotics, tetanus and special contaminants",
+      points: [
+        "**Antibiotics are not routine** after clean removal of a splinter or hook; cleaning and complete removal prevent infection. [AAFP 2001]",
+        "**Consider a 3-5 day course** for heavy contamination, joint, tendon or cartilage involvement, deep foot puncture or poor immunity: **amoxicillin-clavulanate 625 mg three times daily** or **cefalexin 500 mg four times daily**. [IDSA 2014]",
+        "**Water wounds**: think of **Aeromonas** in fresh water and **Vibrio vulnificus** in sea water; established infection needs **doxycycline 100 mg twice daily plus a third-generation cephalosporin** for Vibrio, and a **fluoroquinolone** for Aeromonas. [IDSA 2014; CDC Vibrio]",
+        "**Puncture through a rubber-soled shoe**: late infection may be **Pseudomonas osteochondritis**; treat after imaging and culture, not by blind long-term prophylaxis. [Harrison 22e]",
+        "**Tetanus**: these are tetanus-prone wounds. Give **Td 0.5 mL IM** if the last dose was 5 or more years ago, and add **TIG 250 IU IM** if fewer than 3 or unknown doses; see the Tetanus topic. [CDC Pink Book 14e]",
+        "**Fish-spine sting (catfish, stingray)**: immerse in **hot water that is tolerable, not scalding (about 40-45 degrees C)** for 30-90 minutes to relieve pain, then look for a retained spine. [Harrison 22e]",
+        "**Review at 48 hours**, and say that new pain, swelling or discharge weeks later means the object may still be there. [Bailey and Love 28e]",
+      ],
+    },
+    {
+      heading: "Emergency and inpatient care",
+      points: [
+        "**High-pressure injection injury**: admit at once for wide surgical debridement, IV antibiotics, tetanus cover and elevation. **Do not give a digital block**, since it adds pressure. [Green's Operative Hand Surgery 8e]",
+        "About **30% end in amputation**; for paint, thinner, petrol or oil, surgery **within 6 hours** was linked to less amputation. [Hogan and Ruland 2006]",
+        "**Hook or fragment in the eye**: no pulling, no pressure, rigid shield, nil by mouth, analgesic and antiemetic, and urgent ophthalmology transfer. [AAFP 2001]",
+        "**Joint, tendon sheath or deep hand space**: theatre exploration, washout and IV antibiotics. [Green's Operative Hand Surgery 8e]",
+        "**Spreading infection, crepitus or severe pain** is necrotising infection until excluded; see that topic. [IDSA 2014]",
+        "**Object against a major vessel**: leave it, image it and have vascular control ready before removal. [Bailey and Love 28e]",
+      ],
+    },
+    {
+      heading: "Special situations and referral",
+      points: [
+        "**Child**: one planned attempt with topical or local anaesthetic, or procedural sedation with ketamine by a trained team; repeated struggling attempts are worse than referral. [Nelson 22e]",
+        "**Diabetes or neuropathy**: painless objects are found by inspecting feet and shoes; X-ray any foot ulcer with an unclear cause. [IWGDF 2023]",
+        "**Pregnancy**: ultrasound first; a shielded limb X-ray is safe, as are lignocaine and cefalexin; avoid doxycycline and fluoroquinolones. [BNF]",
+        "**Anticoagulated patients**: most superficial removals go ahead with local pressure; check INR first in a warfarin user. [BNF]",
+        "**Refer** if deep, near a neurovascular bundle, in a joint, face, eye or genitalia, if a tendon or nerve is injured, or after a failed search. [Bailey and Love 28e]",
+        "**Medico-legal cases**: gunshot, assault and suspected self-harm need an MLC entry, and a removed bullet is labelled, sealed and handed to the police with a receipt. [Reddy Forensic Medicine 35e]",
+      ],
+    },
+    {
+      heading: "Prevention, updates and exam angle",
+      points: [
+        "**Prevention**: footwear in fields, gloves and goggles at work, safe disposal of glass and sharps, looking behind before casting a line, and **barbless hooks**. [Park 28e]",
+        "**Evidence update**: the 2015 meta-analysis (17 studies) supports bedside ultrasound to find a foreign body but warns that study quality was low and results varied widely. [Davis 2015]",
+        "There is **no national guideline on fish-hook removal**; teaching still rests on the 2001 American Family Physician review and small series. [AAFP 2001]",
+        "**Adrenaline in a digital block** is now accepted in healthy fingers; keep plain lignocaine for digits with poor circulation. [Bailey and Love 28e]",
+        "**Common mistakes**: relying on a normal X-ray for a thorn, closing the wound over a fragment, pulling a hook straight back, and searching without a tourniquet or time limit. [Bailey and Love 28e]",
+        "**Viva favourites**: draw a hook and label it, describe four removal methods, list radiolucent objects, and say when to leave an object alone. [AAFP 2001]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Material, imaging and what to do",
+      columns: ["Material", "X-ray", "Ultrasound", "Tissue reaction", "Plan"],
+      rows: [
+        ["Glass", "Seen if about 2 mm or more", "Bright, shadow or comet tail", "Low", "Remove if accessible, painful or in hand or foot"],
+        ["Metal, needle", "Seen", "Bright, comet tail", "Low, may migrate", "Same-day image, then remove; theatre if deep"],
+        ["Wood, bamboo", "Usually missed", "Bright line, shadow, halo", "High", "Remove early and completely"],
+        ["Thorn", "Missed", "Often seen if not too small", "High; synovitis, fungus", "Remove early; think of sporotrichosis"],
+        ["Plastic, rubber", "Usually missed", "Variable", "Low to moderate", "Ultrasound or CT, remove if symptomatic"],
+        ["Gravel, soil", "Gravel seen", "Bright foci", "High contamination", "Scrub, irrigate, leave open"],
+        ["Fish or sea-urchin spine", "Often seen", "Bright", "High; venom, water bacteria", "Hot water, remove, watch for infection"],
+      ],
+    },
+    {
+      heading: "Fish-hook removal: four techniques compared",
+      columns: ["Technique", "Key movement", "Best for", "Drawback or caution"],
+      rows: [
+        ["Retrograde", "Press shank down, back out along the entry path", "Barbless or superficial hook", "Fails most often"],
+        ["String-yank", "Loop round bend, shank pressed flat, quick parallel pull", "Small or medium hook in a fixed part", "Flying hook; not for ear lobe or free skin"],
+        ["Needle cover", "18 G needle opening placed over the barb, withdraw both", "Larger superficial single-barb hook", "Needs anaesthetic and practice"],
+        ["Advance and cut", "Push point out, cut barb, back out the shank", "Point near the surface, large hook", "Extra wound; keep away from nerve and tendon"],
+      ],
+    },
+    {
+      heading: "Drugs used in foreign-body care",
+      columns: ["Drug", "Dose and route", "Duration / titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Lignocaine 1%", "Up to 3 mg/kg plain, 7 mg/kg with adrenaline, by infiltration or block", "Wait 3-5 min (infiltration), 5-10 min (block)", "Systemic toxicity: tinnitus, fits, arrhythmia"],
+        ["Td vaccine", "0.5 mL IM deltoid", "If last dose 5 or more years ago or course incomplete", "Sore arm; previous severe allergy"],
+        ["Tetanus immunoglobulin", "250 IU IM at another site (500 IU if over 24 h old or heavily soiled)", "Single dose if under 3 or unknown doses", "Local pain, rare allergy"],
+        ["Amoxicillin-clavulanate", "625 mg oral three times daily", "3-5 days if high risk; longer if infected", "Diarrhoea, rash, cholestasis"],
+        ["Cefalexin", "500 mg oral four times daily", "3-5 days if high risk", "Allergy; poor anaerobic cover"],
+        ["Doxycycline", "100 mg oral twice daily", "With a cephalosporin in sea-water infection", "Oesophagitis, photosensitivity; avoid in pregnancy"],
+        ["Ciprofloxacin", "500 mg oral twice daily", "Fresh-water or Pseudomonas infection, guided by culture", "Tendon rupture, QT, low glucose"],
+        ["Itraconazole", "200 mg oral daily after food", "Usually 3-6 months in sporotrichosis", "Hepatitis, heart failure, interactions"],
+      ],
+    },
+    {
+      heading: "Chronic lump or sinus after a puncture: differential",
+      columns: ["Condition", "Clue", "Test", "Treatment"],
+      rows: [
+        ["Retained foreign body", "One tender point, recurrent abscess", "X-ray and ultrasound", "Complete removal"],
+        ["Sporotrichosis", "Nodules in a line along lymphatics", "Fungal culture, histology", "Itraconazole"],
+        ["Mycetoma", "Painless foot swelling, grains", "Grain microscopy, culture, imaging", "Long antibacterial or antifungal course, sometimes surgery"],
+        ["Tuberculosis of skin or bone", "Slow, undermined, contact history", "Histology, CBNAAT, culture", "Anti-tuberculosis drugs under NTEP"],
+        ["Osteomyelitis", "Bone pain, raised CRP", "X-ray, MRI, bone culture", "Surgery and long antibiotic course"],
+        ["Implantation cyst", "Smooth, painless, old injury", "Ultrasound", "Excision with the wall"],
+      ],
+    },
+    {
+      heading: "Remove, refer or leave",
+      columns: ["Decision", "Situation", "Reason"],
+      rows: [
+        ["Remove in office", "Visible, palpable or mapped; superficial; cooperative patient", "Low risk, high success"],
+        ["Remove in theatre", "Deep, joint, sheath, near vessel or nerve, child needing sedation", "Needs control and light"],
+        ["Emergency transfer", "Eye, high-pressure injection, impaled object, ischaemia", "Limb, sight or life at risk"],
+        ["Leave and follow", "Small, inert, deep, painless", "Search does more harm"],
+      ],
+    },
+  ],
+  redFlags: [
+    "**High-pressure grease, paint or oil injection**, however small the hole.",
+    "**Object in or near the eye**, neck, chest, abdomen or groin.",
+    "**Loss of sensation, tendon weakness, pale or cold digit**, expanding haematoma or bruit.",
+    "**Joint effusion or pain on passive movement** after a puncture.",
+    "**Kanavel signs or deep palmar swelling**.",
+    "**Rapid spread, crepitus, blisters or pain out of proportion**, especially after sea-water exposure with liver disease.",
+    "**Foot puncture in diabetes** with fever, swelling or bone pain.",
+    "**Recurrent abscess or sinus** at an old injury site.",
+  ],
+  pearls: [
+    "**Glass shows, wood hides**: X-ray for glass and metal, ultrasound for wood and thorn.",
+    "**A normal X-ray never excludes a thorn**.",
+    "**Cut along the splinter, do not pull it by the tail**.",
+    "**Down and out**: press the shank down before any backward movement of a hook.",
+    "**No string-yank on the ear lobe** - the part must be fixed.",
+    "**Tape the other points of a treble hook first**.",
+    "**A wound that keeps breaking down holds something**: object, dead bone, tuberculosis or cancer.",
+    "**Set a time limit of 15-30 minutes**, then refer.",
+    "**A tiny hole from a grease gun is a surgical emergency**.",
+  ],
+  mcqs: [
+    {
+      id: "surgery-office-foreign-body-soft-tissue-q1",
+      stem: "A farmer has had a painful, swollen sole for 6 days after stepping on an acacia thorn. The two-view X-ray is normal. What is the best next step?",
+      options: [
+        "Reassure, because a normal X-ray excludes a foreign body",
+        "High-frequency ultrasound of the tender point",
+        "Immediate blind exploration without anaesthetic",
+        "MRI as the first test in every such patient",
+      ],
+      answer: 1,
+      explanation:
+        "Thorn and wood are radiolucent, so a normal film excludes nothing, and a linear-probe ultrasound can show the thorn, its depth and any pus. Blind exploration damages tissue and often fails. MRI is a later test for doubtful cases, not first line.",
+      difficulty: "easy",
+    },
+    {
+      id: "surgery-office-foreign-body-soft-tissue-q2",
+      stem: "A small single barbed fish hook is embedded in the ear lobe of a 30-year-old man. Which removal technique should be avoided?",
+      options: ["Advance and cut", "Needle cover", "Retrograde with shank depression", "String-yank"],
+      answer: 3,
+      explanation:
+        "The string-yank method depends on the skin being fixed; a mobile part such as the ear lobe moves with the pull and may tear. Advance and cut works well in the ear lobe, and the needle-cover and retrograde methods do not need a sudden jerk.",
+      difficulty: "moderate",
+    },
+    {
+      id: "surgery-office-foreign-body-soft-tissue-q3",
+      stem: "A 28-year-old painter has a pinhole wound on the index fingertip from an airless paint gun 2 hours ago. The finger is mildly swollen and only slightly painful. What is the correct management?",
+      options: [
+        "Immediate transfer for emergency surgical debridement with IV antibiotics and tetanus cover",
+        "Oral antibiotics and review in 48 hours",
+        "Digital block and squeezing the paint out through the hole",
+        "Warm soaks and a compression bandage",
+      ],
+      answer: 0,
+      explanation:
+        "High-pressure injection drives solvent along the tendon sheath, and about 30% of cases end in amputation; early wide debridement, within 6 hours for organic solvents, lowers that risk. The harmless early look is the trap. A digital block or compression raises pressure in a threatened finger.",
+      difficulty: "hard",
+    },
+    {
+      id: "surgery-office-foreign-body-soft-tissue-q4",
+      stem: "Which retained object can most reasonably be left in place with explanation and follow-up?",
+      options: [
+        "A bamboo splinter in the palm",
+        "A glass fragment within the knee joint",
+        "A 2 mm metal pellet deep in the thigh muscle, painless for a year",
+        "A soil-covered thorn beside a flexor tendon",
+      ],
+      answer: 2,
+      explanation:
+        "A small, inert, deep and painless object away from vital structures can be left, because the search may do more harm. Bamboo and thorn are organic and cause infection and granuloma, and any object in a joint damages cartilage and needs removal.",
+      difficulty: "moderate",
+    },
+    {
+      id: "surgery-office-foreign-body-soft-tissue-q5",
+      stem: "A gardener has painless nodules in a line from the hand up the forearm, 5 weeks after a thorn prick. Two courses of cefalexin have failed. What is the most likely diagnosis and treatment?",
+      options: [
+        "Streptococcal lymphangitis; penicillin for 10 days",
+        "Cutaneous tuberculosis; prednisolone",
+        "Lymphocutaneous sporotrichosis; itraconazole 200 mg daily for months",
+        "Mycetoma; immediate amputation",
+      ],
+      answer: 2,
+      explanation:
+        "Painless nodules spreading along the lymphatics weeks after a plant injury are typical of sporotrichosis, confirmed by culture or histology and treated with itraconazole for about 3-6 months. Streptococcal lymphangitis is acute and painful, steroids alone would worsen tuberculosis, and mycetoma gives a swollen foot with sinuses and grains.",
+      difficulty: "moderate",
+    },
+  ],
+  theory: [
+    {
+      id: "surgery-office-foreign-body-soft-tissue-t1",
+      paper: "II",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "less-common",
+      question:
+        "A carpenter presents with a painful wound of the palm after a wooden splinter injury 3 days ago. (a) How will you localise a retained foreign body? (b) Describe its removal in office practice. (c) When will you refer, and what aftercare will you give? [3+4+3]",
+      openingLines: [
+        "A soft-tissue foreign body is outside material retained in the tissues after a penetrating injury, and it must be suspected in every puncture or breakage wound.",
+        "Wood is radiolucent and strongly reactive, so ultrasound is needed to find it and early complete removal is needed to prevent infection.",
+      ],
+      answer: [
+        {
+          heading: "History and examination",
+          points: [
+            "Mechanism, material, whether the splinter came out whole, tetanus status, diabetes.",
+            "Point tenderness, swelling, discharge; **nerve, tendon and vessel tests before anaesthesia**; Kanavel signs.",
+          ],
+        },
+        {
+          heading: "Localisation",
+          points: [
+            "**X-ray in two views with a skin marker** for glass or metal; it misses most wood.",
+            "**Linear ultrasound**: bright line, shadow, dark halo; mark skin and depth. Sensitivity 72%, specificity 92%.",
+            "CT or MRI if doubt remains; no MRI if magnetic metal is possible.",
+          ],
+        },
+        {
+          heading: "Removal",
+          points: [
+            "Consent, light, instruments, nerve block with lignocaine within **3 mg/kg plain**.",
+            "Tourniquet with the time noted; incise along the splinter; lift it out whole.",
+            "Do not grasp blindly; irrigate; check completeness; **stop after 15-30 minutes** if not found.",
+          ],
+        },
+        {
+          heading: "Aftercare",
+          points: [
+            "Leave open if contaminated; delayed closure at 3-5 days.",
+            "**Td, with TIG 250 IU** if under 3 or unknown doses.",
+            "Antibiotic only if infected or high risk, for example amoxicillin-clavulanate 625 mg three times daily.",
+            "Review at 48 hours; return for late swelling or sinus.",
+          ],
+        },
+        {
+          heading: "Referral",
+          points: [
+            "Joint, sheath, nerve, vessel or deep palmar space involvement.",
+            "Eye, high-pressure injection, uncooperative child, failed search.",
+          ],
+        },
+      ],
+      mustDraw: ["Flow chart: suspect, X-ray, ultrasound, remove or refer", "Table of radio-opaque and radiolucent materials"],
+      markSplit: [
+        { part: "Localisation", marks: 3 },
+        { part: "Removal", marks: 4 },
+        { part: "Referral and aftercare", marks: 3 },
+      ],
+      keywords: ["radiolucent", "ultrasound", "tourniquet", "time limit", "tetanus", "sheath"],
+    },
+    {
+      id: "surgery-office-foreign-body-soft-tissue-t2",
+      paper: "II",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "less-common",
+      question: "Write a short note on techniques of fish-hook removal.",
+      openingLines: [
+        "A barbed fish hook cannot be pulled straight back, because the barb faces backwards and engages the tissue.",
+        "Four office techniques free, cover or cut off the barb: retrograde, string-yank, needle cover, and advance and cut.",
+      ],
+      answer: [
+        {
+          heading: "Preparation",
+          points: [
+            "Check eye, vessel, nerve and tendon risk; remove line and bait; tape the other points; clean; anaesthetise; wear goggles.",
+          ],
+        },
+        {
+          heading: "Techniques",
+          points: [
+            "**Retrograde**: shank down, back out; for barbless or superficial hooks.",
+            "**String-yank**: loop on bend, shank flat on skin, quick parallel pull; not for the ear lobe.",
+            "**Needle cover**: 18 G needle over the barb, withdraw both together.",
+            "**Advance and cut**: push point through, cut the barb, back out the shank; almost always works.",
+          ],
+        },
+        {
+          heading: "Aftercare and referral",
+          points: [
+            "Irrigate, simple dressing, tetanus cover; no routine antibiotic.",
+            "**Hook in the eye**: shield and refer; never pull.",
+          ],
+        },
+      ],
+      mustDraw: ["Labelled fish hook: eye, shank, bend, barb, point", "Line sketches of the four techniques"],
+      markSplit: [
+        { part: "Preparation", marks: 1 },
+        { part: "Four techniques", marks: 3 },
+        { part: "Aftercare and referral", marks: 1 },
+      ],
+      keywords: ["barb", "shank", "string-yank", "advance and cut", "needle cover"],
+    },
+  ],
+  references: [
+    "Bailey and Love's Short Practice of Surgery, 28th edition, 2023",
+    "Roberts and Hedges' Clinical Procedures in Emergency Medicine and Acute Care, 7th edition, 2019",
+    "Fishhook Removal. American Family Physician, 2001;63(11):2231",
+    "Davis J, et al. Diagnostic accuracy of ultrasonography in retained soft tissue foreign bodies: a systematic review and meta-analysis. Academic Emergency Medicine, 2015",
+    "Hogan CJ, Ruland RT. High-pressure injection injuries to the upper extremity: a review of the literature. Journal of Orthopaedic Trauma, 2006",
+    "IDSA Practice Guidelines for Skin and Soft Tissue Infections, 2014; IDSA Guidelines for Sporotrichosis, 2007",
+    "CDC Pink Book, 14th edition (tetanus); CDC clinical overview of Vibrio infection",
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+  ],
+});
+
+topics.push({
+  id: "surgery-office-nail-bed-injuries",
+  title: "Nail Bed Injuries and Subungual Haematoma",
+  oneLiner:
+    "A **nail bed injury** is damage to the germinal or sterile matrix under the nail plate, usually from a **crushed fingertip**; a painful **subungual haematoma with an intact nail plate and margins needs trephination alone, whatever its size**, while an **avulsed or broken plate, displaced fracture or Seymour fracture** needs plate removal, washout and **matrix repair with fine 6-0 or 7-0 absorbable suture or tissue glue**.",
+  frequency: "common",
+  keywords: [
+    "subungual haematoma", "subungual hematoma", "trephination", "nail trephining", "nail bed laceration", "germinal matrix",
+    "sterile matrix", "fingertip injury", "crush injury finger", "tuft fracture", "Seymour fracture", "nail avulsion",
+    "NINJA trial", "nail plate replacement", "octylcyanoacrylate", "digital block", "hook nail", "split nail",
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "A **nail bed injury** is a contusion, laceration, crush or avulsion of the matrix beneath the nail plate; a **subungual haematoma** is blood trapped between plate and bed. [Green's Operative Hand Surgery 8e]",
+        "**Fingertip injuries are the commonest hand injuries in children** - about two-thirds of them - and the nail bed is involved in roughly **15-24%**. [Queensland Children's Hospital guideline]",
+        "**A finger shut in a door** is the leading cause in children; hammers, machines and sport lead in adults. [Green's Operative Hand Surgery 8e]",
+        "The **long (middle) finger** is hurt most often because it sticks out furthest and leaves the machine or door last. [Green's Operative Hand Surgery 8e]",
+        "About **half of nail bed injuries have a fracture of the distal phalanx**, so an X-ray is part of the routine. [Green's Operative Hand Surgery 8e]",
+        "**India** has no national count; hospital reports describe door-crush injuries in children, **fodder (chaff) cutter injuries in farm families of the north** and press-machine injuries in small workshops. [SRB 6e]",
+      ],
+    },
+    {
+      heading: "Applied anatomy",
+      points: [
+        "**Perionychium** means the whole nail unit: plate, nail bed, and the surrounding skin folds. [Green's Operative Hand Surgery 8e]",
+        "**Germinal matrix** lies under the proximal fold as far as the **lunula** and makes about **90% of the nail plate**; damage here gives a split, ridged or absent nail. [Green's Operative Hand Surgery 8e]",
+        "**Sterile matrix** runs from lunula to hyponychium, adds a little thickness and **holds the plate down**; scarring here gives a loose nail. [Green's Operative Hand Surgery 8e]",
+        "**Eponychium** (cuticle side) covers the root and gives the shine; **paronychium** is the side fold; **hyponychium** seals the free edge against infection. [Green's Operative Hand Surgery 8e]",
+        "The bed lies **directly on the periosteum**, so a laceration over a fracture is by definition an **open fracture**. [Green's Operative Hand Surgery 8e]",
+        "The **extensor tendon inserts on the epiphysis** and the **FDP on the shaft**; that pull flexes the shaft in a Seymour fracture. [Green's Operative Hand Surgery 8e]",
+        "The two **palmar digital nerves and arteries** supply the pulp and, by dorsal branches, the nail bed; so both sides must be blocked. [Green's Operative Hand Surgery 8e]",
+      ],
+    },
+    {
+      heading: "Pathophysiology and healing",
+      points: [
+        "**Crush** squeezes the bed between a hard plate and bone, so it bursts; the plate may look almost normal over a torn bed. [Green's Operative Hand Surgery 8e]",
+        "**Throbbing pain** comes from blood under pressure in a closed, richly nerve-supplied space; one small hole relieves it within seconds. [Roberts and Hedges 7e]",
+        "**Fresh blood is liquid and drains; clotted blood does not**, which is why trephination works best within about **24-48 hours**. [Roberts and Hedges 7e]",
+        "**Nail grows about 3 mm a month** in fingers, so a new nail takes about **6 months**, and a toenail **12-18 months**. [Rook 10e 2024]",
+        "After injury, growth **pauses for about 3 weeks**, then a thick ridge moves forward; warn the patient. [Green's Operative Hand Surgery 8e]",
+        "**Scar between proximal fold and bed** (synechia) splits the new nail; this was the reasoning behind replacing the plate as a splint. [Green's Operative Hand Surgery 8e]",
+        "**Loss of bony support** at the tip lets the bed curl over the end, giving a **hook nail**. [Green's Operative Hand Surgery 8e]",
+      ],
+    },
+    {
+      heading: "Classification",
+      points: [
+        "**By pattern**: subungual haematoma, simple laceration, stellate laceration, severe crush, and avulsion of plate or bed. [Green's Operative Hand Surgery 8e]",
+        "**By zone**: sterile matrix, germinal matrix, or both; germinal injury has the worse outlook. [Green's Operative Hand Surgery 8e]",
+        "**By fracture**: none, **tuft**, shaft, or **physeal (Seymour)**. [Green's Operative Hand Surgery 8e]",
+        "**Allen classification of fingertip amputation**: **I** pulp only, **II** pulp and nail bed, **III** with loss of part of the distal phalanx, **IV** at or proximal to the lunula. [Green's Operative Hand Surgery 8e]",
+        "**Seymour fracture**: a displaced **open physeal or juxta-physeal fracture of a child's distal phalanx** with nail bed tear; the plate root lies on top of the proximal fold and tissue may be caught in the fracture. [Green's Operative Hand Surgery 8e]",
+        "**Haematoma size** (under or over 25% or 50% of the nail) was once used to choose plate removal; it **no longer decides treatment by itself**. [Seaberg 1991; Roser and Gellman 1999]",
+      ],
+    },
+    {
+      heading: "Clinical features: history",
+      points: [
+        "Ask **time, mechanism (crush, cut, grinder, press), hand dominance and occupation**. [Bailey and Love 28e]",
+        "**Severe throbbing with a blue-black nail** soon after a blow is a subungual haematoma. [Roberts and Hedges 7e]",
+        "**Contamination**: soil, animal feed, machine oil, mouth or bite contact. [Bailey and Love 28e]",
+        "**Tetanus history, diabetes, peripheral arterial disease, Raynaud, smoking, anticoagulants and immune suppression**. [CDC Pink Book 14e]",
+        "**No clear injury** with a dark nail means think of **subungual melanoma**, not haematoma. [Rook 10e 2024]",
+        "In a child, does the **story match the injury and the developmental stage**? If not, consider abuse. [Nelson 22e]",
+        "**Late presentations**: pus, bad smell, a nail that will not grow, or a finger that droops. [Green's Operative Hand Surgery 8e]",
+      ],
+    },
+    {
+      heading: "Examination",
+      points: [
+        "**Before the block** check light touch on both sides of the pulp, capillary refill and colour. [Bailey and Love 28e]",
+        "**Test active extension and flexion at the DIP joint** for mallet and FDP injury. [Green's Operative Hand Surgery 8e]",
+        "**Look at the plate and margins**: intact, split, loose, or with the root lying on top of the proximal fold. [Green's Operative Hand Surgery 8e]",
+        "**Estimate the haematoma** as a percentage of the visible nail and record it, with a photograph if allowed. [Roberts and Hedges 7e]",
+        "**A child with a flexed fingertip, bleeding at the cuticle and a nail that looks too long** has a **Seymour fracture until the lateral X-ray says no**. [Green's Operative Hand Surgery 8e]",
+        "**Assess tissue loss and bone exposure** after cleaning; note rotation of the fingertip. [Green's Operative Hand Surgery 8e]",
+        "**Check the neighbours**: other fingers, and in machine injuries the whole hand and forearm. [Bailey and Love 28e]",
+      ],
+    },
+    {
+      heading: "Differential diagnosis of a dark or painful nail",
+      points: [
+        "**Subungual melanoma**: brown-black band, widening, one digit (thumb or great toe), pigment on the fold (**Hutchinson sign**), no clear injury. [Rook 10e 2024]",
+        "**A haematoma grows out with clear nail behind it; a melanoma streak stays joined to the fold.** Mark the edge and look again in 4-6 weeks. [Rook 10e 2024]",
+        "**Acute paronychia or subungual abscess**: hours to days, red hot fold, pus. [Bailey and Love 28e]",
+        "**Glomus tumour**: pinpoint pain, cold sensitivity and a blue spot, without injury. [Green's Operative Hand Surgery 8e]",
+        "**Mallet finger**: droop with a closed injury and normal nail; **do not label a Seymour fracture as a mallet finger**. [Green's Operative Hand Surgery 8e]",
+        "**Splinter haemorrhages, drug pigmentation and fungal nail**: several nails or no injury; see the Nail Disorders topic. [Rook 10e 2024]",
+      ],
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "**X-ray in two views, with a true lateral of the injured finger alone**, for any crush, large haematoma, plate avulsion or deformity. [Green's Operative Hand Surgery 8e]",
+        "**Tuft fracture** is stable and mostly heals with protection; a **displaced shaft fracture** needs reduction and may need a wire. [Green's Operative Hand Surgery 8e]",
+        "**Seymour fracture is easily missed on the front view**; look for a widened or angled physis on the lateral. [Green's Operative Hand Surgery 8e]",
+        "**Blood tests are not routine**; check glucose in an infected or slow wound and INR in a warfarin user. [Bailey and Love 28e]",
+        "**Pus for culture, CRP and repeat X-ray** if infection appears; MRI for suspected osteomyelitis. [IDSA 2014]",
+        "**Dermoscopy and matrix biopsy** for a dark streak that does not grow out. [Rook 10e 2024]",
+      ],
+    },
+    {
+      heading: "Subungual haematoma: who needs what",
+      points: [
+        "**Trephine** a painful haematoma with an **intact plate and intact margins**, whatever its size, ideally within 24-48 hours. [Roser and Gellman 1999; Seaberg 1991]",
+        "In a prospective study of **48 patients**, trephination alone gave **no infection and no major nail deformity**, regardless of haematoma size. [Seaberg 1991]",
+        "In a study of **children with an intact nail and margins**, nail removal and repair gave no better result than trephination or watching, and cost about **four times** as much. [Roser and Gellman 1999]",
+        "**Leave alone** a small, painless or old clotted haematoma; elevation, cold pack and simple analgesic are enough. [Roberts and Hedges 7e]",
+        "**An undisplaced tuft fracture is not a reason to remove an intact nail**; trephination is still acceptable, with a splint and advice. [Roberts and Hedges 7e]",
+        "**Remove the plate and repair** if it is broken, loose or avulsed, if the margin is torn, or with a displaced or Seymour fracture. [Green's Operative Hand Surgery 8e]",
+        "**Sources differ**: a 2023 review still suggests plate removal for a haematoma over 50% or with a fracture, but the comparative studies do not show better nails. [Silva 2023]",
+      ],
+    },
+    {
+      heading: "Trephination: step by step",
+      points: [
+        "**Explain and reassure**: the plate has no nerves, so **no anaesthetic is usually needed**; use a digital block if the child or adult is very sore. [Roberts and Hedges 7e]",
+        "**Clean with povidone-iodine and let it dry**. Do not use spirit if a hot device is planned, and **never use heat on an acrylic nail**, since both can catch fire. [Roberts and Hedges 7e]",
+        "**Site**: over the centre of the haematoma, **away from the lunula** so that the germinal matrix is safe. [Roberts and Hedges 7e]",
+        "**Needle method**: rest an **18 G needle** upright on the plate and twirl it with light pressure until dark blood wells up, then stop. [Roberts and Hedges 7e]",
+        "**Heat method**: a battery cautery or a red-hot paper clip held in a clamp melts through; the blood cools the tip and protects the bed. [Roberts and Hedges 7e]",
+        "**Make the hole big enough (about 2-4 mm) or make two**, so that it does not seal; press gently and soak up the blood. [Roberts and Hedges 7e]",
+        "**After**: dry gauze, finger splint if fractured, elevation for 24-48 hours, no soaking for 2 days; expect ooze for a day or so and possible nail loss later. [Roberts and Hedges 7e]",
+        "**Do not trephine** a nail that needs removal, an established infection that needs wider drainage, or a dark patch with no injury. [Rook 10e 2024]",
+      ],
+    },
+    {
+      heading: "Nail bed repair: step by step",
+      points: [
+        "**Anaesthetise** with a digital block of **1-2% plain lignocaine, about 2-3 mL on each side** in an adult, within **3 mg/kg**; allow 5-10 minutes. [Bailey and Love 28e]",
+        "**Bloodless field and magnification**: finger tourniquet with the time written down, loupe, fine instruments. [Green's Operative Hand Surgery 8e]",
+        "**Lift the plate** by spreading a fine elevator or scissors under it, with the tip pointing **up towards the plate**, then ease it out of the proximal fold. [Green's Operative Hand Surgery 8e]",
+        "**Irrigate, and trim almost nothing**: the bed has no spare tissue, and even ragged pieces usually survive. [Green's Operative Hand Surgery 8e]",
+        "**Repair with 6-0 or 7-0 absorbable suture** (chromic catgut or rapid polyglactin), fine round-bodied needle, edges just touching; repair the skin folds first to line things up. [Green's Operative Hand Surgery 8e]",
+        "**Tissue glue (2-octylcyanoacrylate)** gave similar nails in a small randomised trial and was quicker: about **9.5 minutes against 28 minutes**. [Strauss 2008]",
+        "**Expose the germinal matrix** by two small cuts at the corners of the proximal fold, folded back like a flap. [Green's Operative Hand Surgery 8e]",
+        "**Tissue loss**: a piece of bed attached to the avulsed plate is put back; larger loss needs a **split sterile-matrix graft** in hand surgery. [Green's Operative Hand Surgery 8e]",
+      ],
+    },
+    {
+      heading: "Should the nail plate be put back?",
+      points: [
+        "The **NINJA trial** (20 UK hospitals, **451 children under 16**) compared replacing with discarding the plate after nail bed repair. [NINJA 2023]",
+        "There was **no difference in infection at about 7 days or in nail appearance at 4 months or more**. [NINJA 2023]",
+        "**Discarding the plate cost less**, so routine replacement in children is **no longer needed**. [NINJA 2023]",
+        "**The trial does not cover adults**, where practice varies; many still splint the fold in germinal matrix or fold injuries. [Green's Operative Hand Surgery 8e]",
+        "If a splint is used, clean the plate, make a **drain hole** and hold it with a stitch or glue; **sterile foil or a non-stick sheet** is the substitute. [Green's Operative Hand Surgery 8e]",
+        "**Whichever is chosen, use a non-stick dressing** on the raw bed, since dry gauze sticks and tears it at the first change. [Roberts and Hedges 7e]",
+      ],
+    },
+    {
+      heading: "Fractures, antibiotics and tetanus",
+      points: [
+        "**Tuft or undisplaced shaft fracture**: protect the tip and DIP joint in a splint for **2-3 weeks, leaving the PIP joint free**. [Green's Operative Hand Surgery 8e]",
+        "**Seymour fracture is an open fracture**: remove the plate, take trapped tissue out of the physis, wash out, reduce, repair the bed, and splint in extension or fix with a wire. [Green's Operative Hand Surgery 8e]",
+        "**Antibiotic within 24 hours** in Seymour fracture cut infection by about four-fifths (**relative risk 0.21**) in pooled, mostly observational data. [Kiely 2022]",
+        "**Routine antibiotics after a clean nail bed repair are not supported**: infection was **1 of 66 with and 1 of 69 without** a 7-day course, though this is one small trial. [Cochrane CD009808]",
+        "**Give antibiotics** for heavy contamination, bites, Seymour or displaced open fracture, poor circulation or immune suppression: **cefalexin 500 mg four times daily** (child 25-50 mg/kg/day divided) or **amoxicillin-clavulanate 625 mg three times daily** for soil or bites. [IDSA 2014]",
+        "**Trephination alone needs no antibiotic**, even with a tuft fracture in a healthy person. [Roberts and Hedges 7e]",
+        "**Tetanus**: crush and soiled wounds are tetanus-prone; give **Td 0.5 mL IM if 5 or more years** since the last dose, plus **TIG 250 IU** if under 3 or unknown doses. [CDC Pink Book 14e]",
+      ],
+    },
+    {
+      heading: "Emergency care, special groups and referral",
+      points: [
+        "**Amputated tip**: wrap in saline-damp gauze, seal in a bag, place the **bag on ice and water**, never the tissue directly on ice, and transfer with the patient. [Green's Operative Hand Surgery 8e]",
+        "**Pulp loss under about 1 cm2 without exposed bone** heals well with moist or semi-occlusive dressings over weeks; larger loss or bare bone needs hand surgery. [Green's Operative Hand Surgery 8e]",
+        "**Children**: most repairs need sedation or general anaesthesia; ordinary haematoma can be managed in the clinic with play and a needle twirl. [Nelson 22e]",
+        "**Diabetes or arterial disease**: check the pulses before any toe procedure, avoid a tourniquet and adrenaline, and review early. [IWGDF 2023]",
+        "**Anticoagulated patients**: trephination is safe with pressure; discuss a repair with the surgeon rather than stopping the drug. [BNF]",
+        "**Refer the same day**: Seymour or displaced fracture, germinal matrix injury, tissue loss, exposed bone, tendon or nerve injury, amputation, or an uncooperative child. [Green's Operative Hand Surgery 8e]",
+        "**If theatre is hours away**: wash, non-stick dressing, splint, elevate, tetanus cover, and antibiotic if open fracture. [Bailey and Love 28e]",
+      ],
+    },
+    {
+      heading: "Complications, prognosis and follow-up",
+      points: [
+        "**Most simple haematomas and lacerations end with a normal or nearly normal nail**; crush, avulsion, germinal injury and fracture do worse. [Green's Operative Hand Surgery 8e]",
+        "**Late deformities**: split nail, ridge, non-adherent nail, **hook nail**, adhesion to the fold (pterygium), nail horn and cyst. [Green's Operative Hand Surgery 8e]",
+        "**Infection and osteomyelitis**: rare after closed injury, important after a **missed Seymour fracture**, with **growth arrest** in children. [Green's Operative Hand Surgery 8e]",
+        "**Cold sensitivity, numbness and tender pulp** are common for months; start tapping and rubbing the healed tip early. [Green's Operative Hand Surgery 8e]",
+        "**Review at 2-5 days** for wound and dressing, at **2-3 weeks** for splint removal, and at **3-6 months** for the new nail. [Green's Operative Hand Surgery 8e]",
+        "**Wait for one full nail cycle, about 6-12 months, before correcting a deformity**. [Green's Operative Hand Surgery 8e]",
+        "**Return at once** for rising pain, pus, fever, a dusky tip or a drooping fingertip. [Bailey and Love 28e]",
+      ],
+    },
+    {
+      heading: "Prevention, updates and exam angle",
+      points: [
+        "**Prevention**: door stoppers and hinge guards at home and school, guards on fodder cutters and presses, and closed shoes at work. [Park 28e]",
+        "**Work injury**: record it fully; compensation or care may come through **ESI or the employees' compensation law**. [Park 28e]",
+        "**What changed**: NINJA (2023) ended routine plate replacement in children; the old rule of removing the plate for a haematoma over 50% has lost support. [NINJA 2023]",
+        "**Limits of the evidence**: trials are small, adults are under-studied, and there is no Indian national guideline. [Cochrane CD009808]",
+        "**Common mistakes**: no lateral X-ray, alcohol before cautery, trephining the lunula, over-trimming the bed, forgetting the tourniquet, and dry gauze on a raw bed. [Green's Operative Hand Surgery 8e]",
+        "**Viva favourites**: draw the nail unit, define germinal and sterile matrix, describe trephination, and explain why Seymour is an open fracture. [Green's Operative Hand Surgery 8e]",
+      ],
+    },
+  ],
+  tables: [
+    {
+      heading: "Injury pattern and treatment",
+      columns: ["Pattern", "Plate and margin", "X-ray", "Treatment", "Where"],
+      rows: [
+        ["Small or painless haematoma", "Intact", "If crush", "Analgesia, elevation, watch", "Clinic"],
+        ["Painful haematoma, any size", "Intact", "Yes", "Trephination", "Clinic"],
+        ["Haematoma with undisplaced tuft fracture", "Intact", "Tuft fracture", "Trephination and splint 2-3 weeks", "Clinic"],
+        ["Simple bed laceration", "Torn or loose plate", "Yes", "Remove plate, 6-0 or 7-0 absorbable suture or glue", "Minor theatre with skill"],
+        ["Stellate or crush, germinal matrix", "Avulsed", "Often fracture", "Repair under magnification", "Hand surgery"],
+        ["Seymour fracture", "Root lying over the fold", "Physis open or angled on lateral", "Washout, free trapped tissue, reduce, repair, antibiotic", "Theatre, same day"],
+        ["Bed or tip loss, bare bone", "Missing", "Yes", "Graft, flap or shortening", "Hand surgery"],
+      ],
+    },
+    {
+      heading: "Trephination or plate removal",
+      columns: ["Point", "Trephination", "Plate removal and repair"],
+      rows: [
+        ["Indication", "Painful haematoma, plate and margins intact", "Broken or avulsed plate, torn margin, displaced or Seymour fracture"],
+        ["Anaesthetic", "Usually none", "Digital block; sedation or GA in children"],
+        ["Tools", "18 G needle or cautery", "Loupe, tourniquet, elevator, fine absorbable suture or glue"],
+        ["Time", "Minutes", "About 10-30 minutes"],
+        ["Main risk", "Hole seals, minor ooze", "Added injury to bed, infection, cost"],
+        ["Evidence", "Good nails whatever the size", "No better when plate and margins are intact"],
+      ],
+    },
+    {
+      heading: "Drugs used in nail bed injury",
+      columns: ["Drug", "Dose and route", "Duration / titration", "Key adverse effects / contraindications"],
+      rows: [
+        ["Lignocaine 1-2% plain", "2-3 mL each side of the digit; maximum 3 mg/kg", "Wait 5-10 min; lasts about 1 h", "Toxicity; use small volume in children"],
+        ["Bupivacaine 0.25-0.5%", "Digital block; maximum 2 mg/kg", "Lasts 4-8 h for pain after repair", "Heart toxicity; never IV"],
+        ["Paracetamol", "1 g oral 6-hourly; child 15 mg/kg/dose", "2-3 days; adult maximum 4 g a day", "Liver injury in overdose"],
+        ["Ibuprofen", "400 mg oral three times daily; child 5-10 mg/kg/dose", "2-3 days with food", "Avoid in CKD, ulcer, late pregnancy"],
+        ["Cefalexin", "500 mg oral four times daily; child 25-50 mg/kg/day divided", "3-5 days, only if high risk", "Allergy, diarrhoea"],
+        ["Amoxicillin-clavulanate", "625 mg oral three times daily", "3-5 days for bite or soil", "Diarrhoea, rash, cholestasis"],
+        ["Td and TIG", "Td 0.5 mL IM; TIG 250 IU IM at another site", "By vaccine history", "Local pain"],
+      ],
+    },
+    {
+      heading: "Dark nail: haematoma or melanoma",
+      columns: ["Feature", "Subungual haematoma", "Subungual melanoma"],
+      rows: [
+        ["Onset", "Hours after injury", "Months, no clear injury"],
+        ["Pain", "Throbbing at first", "Usually none"],
+        ["Colour and shape", "Red to blue-black patch", "Brown-black band, uneven, widening"],
+        ["Skin fold", "Clear", "Pigmented (Hutchinson sign)"],
+        ["Over 4-6 weeks", "Moves out, clear nail behind", "Stays joined to the fold"],
+        ["Action", "Trephine if painful", "Dermoscopy, matrix biopsy, urgent referral"],
+      ],
+    },
+    {
+      heading: "Allen classification of fingertip amputation",
+      columns: ["Type", "Tissue lost", "Usual treatment"],
+      rows: [
+        ["I", "Pulp only", "Dressings if small, no bone exposed"],
+        ["II", "Pulp and nail bed, bone intact or just exposed", "Dressings, graft or local flap"],
+        ["III", "Pulp, nail bed and part of distal phalanx", "Local flap or replantation in selected cases"],
+        ["IV", "At or proximal to the lunula", "Replantation, flap or revision amputation"],
+      ],
+    },
+  ],
+  redFlags: [
+    "**Child with a flexed fingertip and nail root lying outside the fold** - Seymour fracture.",
+    "**Pale, dusky or numb fingertip** after crush.",
+    "**Exposed bone, tissue loss or amputation**.",
+    "**Loss of active movement at the DIP joint**.",
+    "**Pus, fever, spreading redness or pain rising after 48 hours**.",
+    "**Dark streak with pigment on the fold or no injury** - melanoma.",
+    "**Toe injury with absent pulses or diabetes**.",
+    "**Injury that does not fit the story in a child**.",
+  ],
+  pearls: [
+    "**Intact plate and margins: make a hole. Broken plate or margins: lift and repair**.",
+    "**Size of haematoma alone does not decide**.",
+    "**Germinal matrix grows the nail; sterile matrix holds it down**.",
+    "**No spirit and no acrylic with cautery** - both burn.",
+    "**Stay off the lunula**.",
+    "**NINJA: in children, bin the nail plate**.",
+    "**Seymour is not a mallet**: it is an open growth-plate fracture.",
+    "**3 mm a month**: 6 months for a finger nail, 12-18 months for a toenail.",
+    "**Haematoma grows out, melanoma stays**.",
+  ],
+  mcqs: [
+    {
+      id: "surgery-office-nail-bed-injuries-q1",
+      stem: "A 30-year-old man hit his thumb with a hammer 3 hours ago. A very painful haematoma covers 60% of the nail. The plate and nail margins are intact and the X-ray shows an undisplaced tuft fracture. What is the best treatment?",
+      options: [
+        "Remove the plate and explore the bed because over half the nail is involved",
+        "Trephine the nail and protect the tip with a splint",
+        "Oral antibiotics for 7 days without drainage",
+        "Kirschner wire fixation of the tuft",
+      ],
+      answer: 1,
+      explanation:
+        "With an intact plate and margins, trephination relieves pain and gives results as good as removal and repair, whatever the size of the haematoma. The 50% rule for plate removal is not supported by comparative studies, a tuft fracture needs only a splint, and antibiotics do not relieve the pressure.",
+      difficulty: "easy",
+    },
+    {
+      id: "surgery-office-nail-bed-injuries-q2",
+      stem: "A 10-year-old boy crushed his middle finger. The tip is held flexed, there is blood at the cuticle, and the nail root lies on top of the proximal fold. The front X-ray is reported normal. What should be done next?",
+      options: [
+        "Mallet splint for 6 weeks",
+        "Trephine the nail and discharge",
+        "Push the nail back and review in 2 weeks",
+        "True lateral X-ray, antibiotic and same-day hand surgery referral",
+      ],
+      answer: 3,
+      explanation:
+        "This is a Seymour fracture, an open physeal fracture of the distal phalanx often missed on the front view. It needs washout, removal of trapped tissue, reduction and nail bed repair, with an early antibiotic. A mallet splint or simply pushing the nail back leaves a contaminated physis, with risk of osteomyelitis and growth arrest.",
+      difficulty: "hard",
+    },
+    {
+      id: "surgery-office-nail-bed-injuries-q3",
+      stem: "According to the NINJA trial, which statement about children who have a nail bed repair is correct?",
+      options: [
+        "Discarding the nail plate gave similar infection and appearance to replacing it, at lower cost",
+        "Replacing the nail plate halved the infection rate",
+        "Discarding the nail plate caused more split nails",
+        "Replacing the nail plate was cheaper",
+      ],
+      answer: 0,
+      explanation:
+        "In 451 children, infection at about 7 days and nail appearance at 4 months or more did not differ between groups, and discarding the plate cost less. So replacement did not reduce infection, did not improve the nail, and was not cheaper.",
+      difficulty: "moderate",
+    },
+    {
+      id: "surgery-office-nail-bed-injuries-q4",
+      stem: "Injury to which part of the nail unit is most likely to leave a permanently split or absent nail?",
+      options: ["Hyponychium", "Paronychium", "Germinal matrix", "Distal sterile matrix"],
+      answer: 2,
+      explanation:
+        "The germinal matrix, under the proximal fold and up to the lunula, makes about 90% of the plate, so scarring here gives a split or absent nail. Sterile matrix damage mainly causes poor adherence. The hyponychium is a seal at the free edge, and the paronychium is the side skin fold.",
+      difficulty: "easy",
+    },
+    {
+      id: "surgery-office-nail-bed-injuries-q5",
+      stem: "A 62-year-old woman has a brown-black band on the thumbnail that has widened over 5 months, with pigment on the proximal nail fold. She recalls no injury. What is the best action?",
+      options: [
+        "Trephine the nail to release old blood",
+        "Refer urgently for dermoscopy and nail matrix biopsy",
+        "Oral terbinafine for 3 months",
+        "Reassure and review after a year",
+      ],
+      answer: 1,
+      explanation:
+        "A widening band in a single digit with pigment on the fold (Hutchinson sign) and no injury is subungual melanoma until biopsy excludes it. A haematoma follows trauma and grows out with clear nail behind it, and both antifungal treatment and waiting delay the diagnosis of a cancer.",
+      difficulty: "moderate",
+    },
+  ],
+  theory: [
+    {
+      id: "surgery-office-nail-bed-injuries-t1",
+      paper: "II",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "less-common",
+      question:
+        "A 6-year-old child is brought with a crushed fingertip after a door injury. (a) Describe the anatomy of the nail unit and classify nail bed injuries. (b) Discuss assessment and management. (c) List the complications and advice to parents. [3+5+2]",
+      openingLines: [
+        "Nail bed injury is damage to the germinal or sterile matrix beneath the nail plate, most often from a crush in a door.",
+        "Treatment depends on whether the plate and margins are intact and whether there is a fracture, not on haematoma size alone.",
+      ],
+      answer: [
+        {
+          heading: "Anatomy",
+          points: [
+            "Plate, **germinal matrix** (under the fold to the lunula, makes about 90% of the nail), **sterile matrix** (adherence).",
+            "Eponychium, paronychium, hyponychium; bed lies on periosteum.",
+          ],
+        },
+        {
+          heading: "Classification",
+          points: [
+            "Haematoma, simple laceration, stellate laceration, crush, avulsion.",
+            "By matrix zone and by fracture: tuft, shaft, **Seymour**.",
+          ],
+        },
+        {
+          heading: "Assessment",
+          points: [
+            "Mechanism, contamination, tetanus, whether the story fits.",
+            "Sensation, perfusion, DIP movement, plate and margins; **two-view X-ray with true lateral**.",
+          ],
+        },
+        {
+          heading: "Management",
+          points: [
+            "**Intact plate and margins**: trephine with an 18 G needle or cautery, away from the lunula.",
+            "**Broken or avulsed plate**: block or sedation, tourniquet, lift plate, irrigate, minimal trimming, 6-0 or 7-0 absorbable suture or glue.",
+            "**Plate can be discarded in children (NINJA 2023)**; non-stick dressing.",
+            "**Seymour**: early antibiotic, washout, reduction, repair, splint or wire. Splint a tuft fracture 2-3 weeks.",
+            "Analgesia, elevation, tetanus cover; no routine antibiotic.",
+          ],
+        },
+        {
+          heading: "Complications and advice",
+          points: [
+            "Split, ridged, loose or hook nail; infection, osteomyelitis, growth arrest.",
+            "New nail takes about 6 months; review at 2-5 days; return for pus, fever or dusky tip; fit door guards.",
+          ],
+        },
+      ],
+      mustDraw: ["Labelled side view of the nail unit", "Flow chart: plate intact or not, fracture or not"],
+      markSplit: [
+        { part: "Anatomy and classification", marks: 3 },
+        { part: "Assessment and management", marks: 5 },
+        { part: "Complications and advice", marks: 2 },
+      ],
+      keywords: ["germinal matrix", "sterile matrix", "trephination", "Seymour fracture", "NINJA", "absorbable suture"],
+    },
+    {
+      id: "surgery-office-nail-bed-injuries-t2",
+      paper: "II",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Write a short note on subungual haematoma and nail trephination.",
+      openingLines: [
+        "A subungual haematoma is blood trapped under pressure between the nail plate and the nail bed after a crush or blow.",
+        "If the plate and margins are intact, simple trephination relieves pain and is enough, whatever the size.",
+      ],
+      answer: [
+        {
+          heading: "Assessment",
+          points: [
+            "Throbbing pain, blue-black nail; check plate, margins, sensation and DIP movement; X-ray for fracture.",
+            "No injury, or pigment on the fold: consider **melanoma**.",
+          ],
+        },
+        {
+          heading: "Procedure",
+          points: [
+            "Povidone-iodine, dry; no spirit or acrylic nail with heat.",
+            "Twirl an **18 G needle** or touch with cautery over the haematoma, away from the lunula; stop when blood appears.",
+            "Hole of 2-4 mm; gauze, elevation, splint if fractured.",
+          ],
+        },
+        {
+          heading: "Aftercare and when not to trephine alone",
+          points: [
+            "No routine antibiotic; tetanus only if the skin is broken; nail may fall and regrow in about 6 months.",
+            "Broken or avulsed plate, torn margin, displaced or Seymour fracture: refer for repair.",
+          ],
+        },
+      ],
+      mustDraw: ["Side view showing the needle entering plate over haematoma, away from the lunula"],
+      markSplit: [
+        { part: "Assessment", marks: 1.5 },
+        { part: "Procedure", marks: 2 },
+        { part: "Aftercare and exceptions", marks: 1.5 },
+      ],
+      keywords: ["trephination", "18 G needle", "cautery", "lunula", "intact margins"],
+    },
+  ],
+  references: [
+    "Green's Operative Hand Surgery, 8th edition, 2022",
+    "NINJA Collaborative. Effectiveness of nail bed repair in children with or without replacing the fingernail. British Journal of Surgery, 2023;110:432-438",
+    "Roser SE, Gellman H. Comparison of nail bed repair versus nail trephination for subungual hematomas in children. Journal of Hand Surgery (American), 1999; Seaberg DC, et al. American Journal of Emergency Medicine, 1991",
+    "Strauss EJ, et al. 2-octylcyanoacrylate versus suture repair for nail bed injuries. Journal of Hand Surgery (American), 2008",
+    "Kiely AL, Nolan GS, Cooper LRL. Management of Seymour fractures in children and adolescents: systematic review and meta-analysis. Journal of Hand Surgery (American), 2022;47(12):1223",
+    "Cochrane Review CD009808: Interventions for treating fingertip entrapment injuries in children",
+    "Bailey and Love's Short Practice of Surgery, 28th edition, 2023; Roberts and Hedges' Clinical Procedures in Emergency Medicine and Acute Care, 7th edition, 2019",
+    "Rook's Textbook of Dermatology, 10th edition, 2024",
+  ],
+});
+
 export default topics;

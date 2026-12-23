@@ -406,6 +406,209 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "psychiatry-chronic-illness-mental-health": {
+    checked: "2026-12",
+    updated: [
+      "ESC 2025: first consensus statement on mental health and cardiovascular disease; Psycho-Cardio teams and ACTIVE principles.",
+      "ADA 2026: at least yearly screening for anxiety and fear of hypoglycaemia; ADA 2027 widens psychosocial screening further.",
+      "ASCO 2023: psychological treatment before drugs in adult cancer survivors.",
+    ],
+    master: {
+      heading: "Mental health in chronic physical illness at a glance",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Mental disorder together with a long-term physical disease; the link is two-way"],
+        ["Burden", "2-3 times commoner; South Asia screening: COPD 44%, diabetes 40%, stroke 39%, cancer 37%"],
+        ["Mechanism", "Cortisol, inflammation, autonomic imbalance, platelets, poor self-care"],
+        ["Types", "Normal adjustment, illness distress, adjustment disorder, depression, organic, demoralisation"],
+        ["Screen", "PHQ-2, then PHQ-9; GAD-7; HADS in wards; PAID or DDS in diabetes"],
+        ["Exclude", "Delirium, hypothyroidism, anaemia, B12, sodium, calcium, drugs, sleep apnoea"],
+        ["Model", "Collaborative care; INDEPENDENT India 71.6% versus 57.4%"],
+        ["Non-drug", "CBT, activation, exercise, rehabilitation, DSMES"],
+        ["Drug", "Sertraline 50 mg or escitalopram 5-10 mg once daily; avoid tricyclics in heart disease"],
+        ["Cancer", "Therapy first; no paroxetine, fluoxetine or bupropion with tamoxifen"],
+        ["Cautions", "Bleeding with antiplatelets, sodium, QT, glucose"],
+        ["Refer", "Suicidal plan, psychosis, treatment refusal, two failed trials"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Low mood in a patient with chronic illness",
+        steps: [
+          { label: "Ask the PHQ-2", detail: "3 or more: do the PHQ-9" },
+          { label: "Suicidal plan or psychosis?", detail: "Yes: same-day specialist care", tone: "warn" },
+          { label: "Fluctuating attention?", detail: "Yes: delirium work-up", tone: "decision" },
+          { label: "Medical or drug cause?", detail: "TSH, B12, CBC, sodium, calcium; steroid, levetiracetam", tone: "decision" },
+          { label: "Distress or depression?", detail: "Pleasure kept: distress. Pleasure lost: depression", tone: "decision" },
+          { label: "Treat mood and disease together", detail: "Collaborative care, score every 2-4 weeks", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Stepped treatment",
+        caption: "NICE CG91; drug details from current practice",
+        steps: [
+          { label: "All: educate, treat pain, sleep, anaemia" },
+          { label: "Mild: exercise, guided self-help, peer support" },
+          { label: "Moderate: CBT, activation, problem-solving", detail: "Add an SSRI by preference or past response" },
+          { label: "Severe: therapy plus sertraline 50 mg daily", detail: "Review at 1-2 weeks" },
+          { label: "No response or risk: psychiatrist", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Choosing care by disease",
+        root: "Depression confirmed",
+        arms: [
+          { label: "Diabetes", steps: ["SSRI and CBT", "Duloxetine if neuropathic pain", "Avoid weight-gaining drugs"] },
+          { label: "After MI", steps: ["Sertraline", "Cardiac rehabilitation", "PPI if bleeding risk"], tone: "good" },
+          { label: "Heart failure", steps: ["CBT and exercise first", "SSRIs did not beat placebo"] },
+          { label: "Cancer", steps: ["Psychological first", "Check tamoxifen", "Mirtazapine for sleep, appetite"] },
+          { label: "Never after MI", steps: ["Tricyclics"], tone: "warn" },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Depression is **2-3 times commoner** in chronic physical illness.",
+            "South Asian screening studies found it in **about 40% of people with diabetes**.",
+            "About **1 in 5** has major depression after a heart attack.",
+            "An understandable cause does not make it **untreatable**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Pain, disability, new diagnosis, dialysis, insulin start and **treatment cost**.",
+            "Past depression, isolation, stigma and alcohol.",
+            "Culprit drugs: **steroids, interferon, levetiracetam, isotretinoin, cycloserine and efavirenz**.",
+            "**Beta-blockers** are not a proven cause.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "High **cortisol** adds insulin resistance, visceral fat and hypertension.",
+            "**Cytokines** cause tiredness, poor appetite and low interest.",
+            "High sympathetic tone and **platelet activation** harm the heart.",
+            "Missed tablets, smoking and inactivity complete the **two-way loop**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Suspect it when **disease control slips** or tablets are missed.",
+            "Trust **anhedonia, guilt and hopelessness**; fatigue and appetite loss may be the disease.",
+            "**Distress** is about the illness; depression spoils all of life.",
+            "Ask about suicide and access to **insulin, opioids and pesticides**.",
+            "**Fluctuating attention** means delirium.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**PHQ-2** of 3 or more leads to a PHQ-9; act at 10 or more.",
+            "**HADS** suits wards and cancer: 11 or more is a probable case.",
+            "**PAID** of 40 or more, or DDS of 2.0 or more, shows diabetes distress.",
+            "Check **TSH, B12, CBC, sodium, calcium**, kidney and liver function.",
+            "Do an **ECG** before escitalopram or a tricyclic in heart disease.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Use **collaborative care**: one coordinator, regular scores, specialist backup.",
+            "Offer **CBT, behavioural activation, exercise** and rehabilitation.",
+            "**Sertraline 50 mg once daily** is the usual first drug; escitalopram 5-10 mg is an alternative.",
+            "Continue for **at least 6 months after remission**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**After MI**: sertraline is safe; avoid tricyclics; no proven fall in deaths.",
+            "**Heart failure and CKD**: SSRIs did not beat placebo; favour therapy and review benefit.",
+            "**Diabetes**: watch for hypoglycaemia; duloxetine helps neuropathic pain with depression.",
+            "**Cancer**: therapy first; with tamoxifen avoid paroxetine, fluoxetine and bupropion.",
+            "**TB**: linezolid with an SSRI risks serotonin syndrome.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Suicidal plan**, unexplained hypoglycaemia or refusal of treatment needs same-day help.",
+            "SSRI with **aspirin, clopidogrel or NSAID** raises bleeding; consider a PPI.",
+            "Check **sodium** at about 2 weeks in elders.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review at **1-2 weeks**, then every 2-4 weeks.",
+            "Track **PHQ-9 with BP and HbA1c** on one page.",
+            "Refer for psychosis, bipolar disorder or two failed adequate trials.",
+            "**Tele-MANAS 14416** gives free support.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ESC 2025** wants two-way screening and Psycho-Cardio teams.",
+            "**ADA 2027** widens regular screening to sleep, substance use and disordered eating.",
+            "**ASCO 2023** puts therapy before drugs in cancer survivors.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Antidepressants in physical illness",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Sertraline", "25-50 mg oral once daily, up to 200 mg", "At least 6 months after remission", "Bleeding, low sodium; best in heart disease"],
+            ["Escitalopram", "5-10 mg oral once daily, max 20 mg (10 mg over 65)", "At least 6 months after remission", "QT prolongation, low sodium"],
+            ["Mirtazapine", "15 mg oral at night, up to 45 mg", "At least 6 months after remission", "Weight gain; useful in cancer with poor appetite"],
+            ["Duloxetine", "30 mg oral for 1 week, then 60 mg once daily", "At least 6 months after remission", "Raised BP; avoid in severe kidney or liver disease"],
+            ["Venlafaxine XR", "37.5-75 mg oral once daily, up to 225 mg", "At least 6 months after remission", "Raised BP; suitable with tamoxifen"],
+            ["Amitriptyline", "10-25 mg oral at night for pain", "Review regularly", "Avoid after MI; fatal in overdose"],
+          ],
+        },
+        {
+          heading: "Distress or depression in diabetes?",
+          columns: ["Feature", "Distress", "Depression"],
+          rows: [
+            ["Focus", "Diabetes care", "All of life"],
+            ["Pleasure", "Kept", "Lost"],
+            ["Tool", "PAID 40 or more", "PHQ-9 of 10 or more"],
+            ["Treatment", "Education, simpler regimen", "Therapy, SSRI"],
+          ],
+        },
+        {
+          heading: "Trials to quote",
+          columns: ["Trial", "Message"],
+          rows: [
+            ["SADHART", "Sertraline is safe after ACS"],
+            ["ENRICHD", "CBT helps mood, not survival"],
+            ["MOOD-HF", "Escitalopram no better than placebo in heart failure"],
+            ["CAST", "Sertraline no better than placebo in non-dialysis CKD"],
+            ["INDEPENDENT", "Collaborative care works in Indian diabetes clinics"],
+          ],
+        },
+      ],
+      remember: [
+        "**Two questions in every NCD clinic**: interest and mood.",
+        "**Understandable is not untreatable**.",
+        "**Sertraline for the heart, no tricyclics**.",
+        "**Tamoxifen**: no paroxetine, fluoxetine or bupropion.",
+        "**Distress needs education, depression needs treatment**.",
+        "**ACTIVE**: Acknowledge, Check, Tools, Implement, Venture, Evaluate.",
+        "**SSRI plus antiplatelet**: think PPI.",
+      ],
+    },
+  },
 };
 
 export default revision;

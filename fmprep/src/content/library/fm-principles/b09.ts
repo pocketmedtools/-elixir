@@ -577,23 +577,14 @@ topics.push({
   ],
   sections: [
     {
-      heading: "Definitions - triage, demand, capacity and flow",
+      heading: "Definitions and burden - demand, capacity and the short consultation",
       points: [
         "**Time management** is the planned use of limited time for the tasks of **highest value**, by setting priorities, delegating and removing waste. [Park 28e]",
         "**Triage** (French *trier*, to sort) is the rapid sorting of patients by **urgency of need**, not by order of arrival, status or ability to pay. [WHO ETAT 2016]",
         "**Demand** is all requests for care in a period; **activity** is what was done; **capacity** is what could be done with present staff and rooms; **backlog** is the work waiting. [NHS England]",
         "**Bottleneck** is the slowest step; it sets the speed of the whole clinic, so improving any other step does not shorten the wait. [NHS England]",
-        "**Cycle time** is the total time from entry to exit; **value-adding time** is the part spent on actual care, often a small fraction of the visit. [Lean]",
-        "**Triage in the clinic differs from disaster triage**: the clinic gives most resources to the **sickest**; disaster triage gives them to those **most likely to survive** with them. [WHO ETAT 2016]",
-        "High volume is a **system problem**. Asking the doctor to work faster without redesign gives missed diagnoses and burnout. [Harrison 22e]",
-      ],
-    },
-    {
-      heading: "Burden - how short is the consultation?",
-      points: [
         "A review of **67 countries and 28.5 million consultations** found average primary care visits from **48 seconds in Bangladesh to 22.5 minutes in Sweden**. [Irving BMJ Open 2017]",
         "**India** was reported at about **2 minutes**; the estimate rests on limited data, mainly from busy public clinics. [Irving BMJ Open 2017]",
-        "About **half of the world's population** lives in countries where the average primary care visit is **5 minutes or less**. [Irving BMJ Open 2017]",
         "A WHO/INRUD facility review uses **10 minutes or more** of consulting time and **90 seconds or more** of dispensing time as the desirable reference values. [WHO/INRUD]",
         "**IPHS 2012** expected at least **40 patients per doctor per day** in a PHC OPD; many Indian doctors see two to three times this number. [IPHS 2012]",
         "Short visits are associated with **more drugs per prescription, less advice, missed psychosocial problems and doctor burnout**. [Irving BMJ Open 2017]",
