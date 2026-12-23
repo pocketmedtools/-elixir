@@ -5,6 +5,8 @@ CHANGED 2026-12-22: the user asked to go faster and cover most topics now. This 
 as soon as a round is finished, committed and its topic list posted; do not wait for the next
 firing. One writer may take several one- or two-topic batches. Stop only at a usage limit (the
 next firing resumes) or when the user says pause.
+After every push, check that the build succeeded (`gh api .../actions/workflows/fmprep-apk.yml/runs`)
+before telling the user the topics are in the app. Put [skip ci] in commits that only touch plan/.
 
 User's rules (2026-11-19): target stays 10x topics per subject, but write only ~20 topics per
 day; most important DNB FM PYQ topics first, then the rest; the app must update itself (live
