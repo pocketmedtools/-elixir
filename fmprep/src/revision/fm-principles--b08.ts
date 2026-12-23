@@ -213,6 +213,219 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "fm-principles-uncertainty-diagnosis": {
+    checked: "2026-10",
+    updated: [
+      "WHO World Patient Safety Day 2024: improving diagnosis for patient safety",
+      "Surviving Sepsis Campaign 2026: antibiotics ideally within 1 hour in shock or probable sepsis, 3 hours in possible sepsis",
+      "ESC 2023: 0/1 h or 0/2 h high-sensitivity troponin algorithm in acute chest pain",
+    ],
+    master: {
+      heading: "Uncertainty and diagnostic reasoning in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Perception that an accurate explanation cannot yet be given; normal in early, undifferentiated illness"],
+        ["Quote", "Marinker: tolerate uncertainty, explore probability, marginalise danger"],
+        ["Causes", "Disease, patient, doctor and system; Beresford: technical, personal, conceptual"],
+        ["How we think", "System 1 pattern recognition and System 2 analytical; hypothetico-deductive method"],
+        ["Bayes", "Post-test odds = pre-test odds x LR; rare disease gives more false positives"],
+        ["Threshold approach", "Test only between test and treatment thresholds"],
+        ["Murtagh", "Probable, serious, pitfalls, masquerades, hidden message"],
+        ["Heuristics and biases", "Availability, representativeness, anchoring, premature closure, confirmation, attribution"],
+        ["Debiasing", "What else? What does not fit? Two problems? Rules, second opinion, follow-up"],
+        ["Test of time", "No red flag, known natural history, dated review, safety net"],
+        ["Test of treatment", "Safe drug, clear end point, stop date; no steroids or quinolones blindly"],
+        ["In the consultation", "Treat, test, wait, refer or consult; share uncertainty; record"],
+        ["Never wait", "Thunderclap headache, rest chest pain, torsion, ectopic, sepsis, febrile young infant"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Safe diagnostic approach to an unclear symptom",
+        steps: [
+          { label: "Open history, vital signs, focused examination", detail: "Ask why now; ideas, concerns, expectations" },
+          { label: "Any red flag or abnormal vital sign?", detail: "Yes: stabilise and refer now", tone: "warn" },
+          { label: "Write the problem in one line", detail: "Age, risk, time course, syndrome" },
+          { label: "Likely, serious, pitfalls, masquerades, message", detail: "Murtagh's five questions" },
+          { label: "Where is the probability?", detail: "Below test threshold: wait. Between: test. Above: treat", tone: "decision" },
+          { label: "Share the doubt and the plan", detail: "What I expect, by when, what would worry me" },
+          { label: "Safety net and dated review", detail: "24-48 h for fever; 2-4 weeks for fatigue or a node", tone: "good" },
+          { label: "Not as expected at review?", detail: "Diagnostic time-out, second opinion or referral", tone: "decision" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Ladder for managing uncertainty",
+        steps: [
+          { label: "Explain and relieve symptoms", detail: "Paracetamol, fluids, honest explanation", tone: "good" },
+          { label: "Test of time", detail: "Known natural history, review date, safety net" },
+          { label: "Targeted test or clinical rule", detail: "Only if the result changes the plan" },
+          { label: "Test of treatment", detail: "One safe drug, one end point, one stop date" },
+          { label: "Colleague or specialist opinion", detail: "Third visit or unexpected course", tone: "decision" },
+          { label: "Admit and observe", detail: "Feared disease is fast or vital signs abnormal", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "The threshold approach",
+        root: "Probability of disease after history and examination",
+        arms: [
+          { label: "Below test threshold", tone: "good", steps: ["Do not test", "Do not treat", "Safety net and review"] },
+          { label: "Between thresholds", tone: "decision", steps: ["Test", "Use the likelihood ratio", "Decide again"] },
+          { label: "Above treatment threshold", tone: "warn", steps: ["Treat now", "Test only to guide treatment", "Do not wait for proof"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Uncertainty** is normal in primary care because illness is seen early.",
+            "Marinker: **tolerate uncertainty, explore probability, marginalise danger**.",
+            "A firm diagnosis is reached for only **about half** of new symptoms.",
+            "**History** gives the diagnosis in about three quarters of outpatients.",
+            "**Diagnostic error** affects about 1 in 20 adult outpatients a year (US data).",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Disease**: early, atypical, rare or more than one.",
+            "**Patient**: very young, old, language barrier, hidden agenda.",
+            "**Doctor**: fatigue, bias, overconfidence, fear of litigation.",
+            "**System**: short visits, no records, poor access to tests.",
+            "Beresford: **technical, personal and conceptual** uncertainty.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**System 1** is fast and pattern-based; **System 2** is slow and analytical.",
+            "**Hypothetico-deductive** method: form 2-5 hypotheses early and test them.",
+            "**Bayes**: pre-test odds x likelihood ratio = post-test odds.",
+            "A **2% prior** with LR 9 becomes only about 16%.",
+            "A sense of **alarm** in a sick child deserves action.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Heneghan's stages: **initiation, refinement, final definition**.",
+            "**Availability**: the recent case comes to mind first.",
+            "**Representativeness**: the classic picture replaces probability.",
+            "**Anchoring**: the first impression is not revised.",
+            "**Premature closure**: the search stops too early.",
+            "**Attribution error**: the person is blamed instead of the disease.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "Murtagh asks: **probable, serious, pitfalls, masquerades, message**.",
+            "Seven masquerades: **depression, diabetes, drugs, anaemia, thyroid, spine, urine**.",
+            "In India add **TB, HIV, enteric fever and B12 deficiency**.",
+            "**Occam** for the young; **Hickam** for the elderly.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Test only if the result **will change the plan**.",
+            "**LR+ above 10** or **LR- below 0.1** usually settles the question.",
+            "Between the thresholds test; below, wait; above, treat.",
+            "Use rules: **Marburg, Wells, CRB-65, Centor, Ottawa**.",
+            "NICE cancer referral uses a predictive value of **3%**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Use **time** only with no red flag, known course and dated review.",
+            "Sore throat lasts **1 week**; acute cough lasts **3-4 weeks**.",
+            "Cough for **2 weeks or more** needs a TB test in India.",
+            "Share the doubt honestly and say what you have excluded.",
+            "**Safety net**: what to expect, what to watch, when and where to return.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Test of treatment** needs one safe drug, one end point, one stop date.",
+            "Never give **steroids** for undiagnosed fever or node.",
+            "Avoid **fluoroquinolones** in undiagnosed chronic cough.",
+            "**Time-out**: what else, what does not fit, two problems?",
+            "Third visit without a diagnosis: **rethink or refer**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Stabilise first; the **label can wait**.",
+            "Shock or probable sepsis: antibiotics ideally **within 1 hour**.",
+            "Possible sepsis without shock: decide **within 3 hours**.",
+            "Chest pain: **ECG within 10 minutes** and serial troponin.",
+            "At handover, say clearly what is **not known**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Never wait with **thunderclap headache, torsion, ectopic or rest chest pain**.",
+            "Fever in an infant **under 3 months** needs same-day referral.",
+            "Unexplained **abnormal vital signs** mean the visit is not over.",
+            "Over-testing leads to **false positives, cost and harm**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Test of treatment",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Pantoprazole (reflux)", "40 mg oral once daily before breakfast", "4-8 weeks", "Not if alarm features"],
+            ["Budesonide (asthma)", "200 microgram inhaled twice daily", "4-8 weeks with PEF or spirometry", "Thrush; rinse the mouth"],
+            ["Oral iron", "60 mg elemental oral daily or alternate days", "Hb up about 1 g/dL in 2 weeks", "Find the cause of loss"],
+            ["Prednisolone (PMR)", "15 mg oral once daily", "Response within 1 week", "Exclude infection and temporal arteritis"],
+            ["Doxycycline (scrub typhus)", "100 mg oral twice daily", "7 days", "Azithromycin in pregnancy"],
+          ],
+        },
+        {
+          heading: "Bias and antidote",
+          columns: ["Bias", "OPD example", "Antidote"],
+          rows: [
+            ["Availability", "All fever is dengue", "Think of base rate"],
+            ["Representativeness", "No classic pain, so not MI", "Recall atypical forms"],
+            ["Anchoring", "Old acidity, new MI", "List what does not fit"],
+            ["Premature closure", "Viral label, stiff neck missed", "Ask what else"],
+            ["Attribution error", "Anxious woman with PE", "Vital signs first"],
+          ],
+        },
+        {
+          heading: "Can I wait?",
+          columns: ["Presentation", "Wait?", "Plan"],
+          rows: [
+            ["Fever day 2, well", "Yes", "Review in 24-48 h"],
+            ["Cough 1 week, clear chest", "Yes", "TB test if 2 weeks"],
+            ["Fatigue, no red flag", "Short", "Few tests, 2-4 weeks"],
+            ["Sudden severe headache", "No", "CT and transfer"],
+            ["Testicular pain", "No", "Explore within about 6 h"],
+            ["Pain with missed period", "No", "Pregnancy test, scan"],
+          ],
+        },
+      ],
+      remember: [
+        "**LR 2, 5, 10** add 15, 30 and 45% to probability.",
+        "**3 D's and TASU**: Depression, Diabetes, Drugs, Thyroid, Anaemia, Spine, Urine.",
+        "Waiting without a **safety net** is neglect.",
+        "**Treat, test, wait, refer or ask** - the five choices.",
+        "Treatment threshold = **harm / (harm + benefit)**.",
+        "**Three visits**, no diagnosis: start again.",
+        "Always add **one bias with one OPD example**.",
+      ],
+    },
+  },
 };
 
 export default revision;

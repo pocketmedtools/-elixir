@@ -530,12 +530,14 @@ topics.push({
     "isolated hypothyroxinaemia",
     "universal thyroid screening pregnancy",
     "MoHFW 2014 hypothyroidism pregnancy guideline",
+    "ATA 2026 pregnancy guideline",
+    "RCOG 2025 thyroid guideline",
   ],
   sections: [
     {
       heading: "Definition and epidemiology",
       points: [
-        "**Overt hypothyroidism** in pregnancy is a TSH above the trimester-specific range with **low free T4**, or **TSH over 10 mIU/L** whatever the T4; **subclinical hypothyroidism** is a raised TSH with normal free T4. [ATA 2017]",
+        "**Overt hypothyroidism** in pregnancy is a TSH above the trimester-specific range with **low free T4**; **subclinical hypothyroidism** is a raised TSH with normal free T4, called severe or profound when **TSH is over 10 mIU/L** - which is always treated. [ATA 2026; RCOG 2025]",
         "Globally overt hypothyroidism affects about **0.3-0.5%** and subclinical hypothyroidism **2-3%** of pregnancies; **TPO antibodies** are present in **5-15%** of women of reproductive age. [ATA 2017]",
         "India has a much higher burden: a multicentre study from **11 cities in 9 states** found **hypothyroidism in about 13%** of first-trimester women, mostly subclinical. [Dhanwal, IJEM 2013]",
         "**Hyperthyroidism** complicates about **0.1-0.4%** (Graves disease 85% of true hyperthyroidism), while **gestational transient thyrotoxicosis** affects **1-3%** of pregnancies, more in Asian women and with hyperemesis. [ATA 2017]",
@@ -560,7 +562,7 @@ topics.push({
       points: [
         "Hypothyroidism: **Hashimoto (autoimmune) thyroiditis** is the commonest cause where iodine is sufficient; **iodine deficiency** remains a cause in endemic districts; others are post-thyroidectomy, post-RAI and drugs. [ATA 2017]",
         "Hyperthyroidism: **gestational transient thyrotoxicosis** and **Graves disease** account for most; toxic nodules, molar pregnancy and thyroiditis are rare. [ATA 2017]",
-        "High-risk features for targeted testing: **past thyroid disease or surgery**, symptoms or goitre, **TPO positivity**, type 1 diabetes or other autoimmune disease, **age over 30**, BMI 40 or more, **recurrent miscarriage or preterm birth**, infertility, head-neck radiation, family history, amiodarone, lithium or recent iodinated contrast, and residence in an iodine-deficient area. [ATA 2017]",
+        "High-risk features for targeted testing: **past thyroid disease or surgery**, symptoms or goitre, **TPO positivity**, type 1 diabetes or other autoimmune disease, **recurrent miscarriage or preterm birth**, infertility, head-neck radiation, family history, amiodarone, lithium or recent iodinated contrast, and residence in an iodine-deficient area; **ATA 2026 dropped age, BMI and parity**, which were on the 2017 list. [ATA 2017; ATA 2026]",
         "**TPO antibody positivity** doubles the risk of miscarriage and preterm birth and predicts progression of TSH during pregnancy and postpartum thyroiditis. [ATA 2017]",
         "Infertility and **IVF (controlled ovarian stimulation)** raise oestrogen and TBG abruptly and can precipitate hypothyroidism in TPO-positive women. [ATA 2017]",
       ],
@@ -612,7 +614,7 @@ topics.push({
       heading: "Investigations",
       points: [
         "**TSH at the first antenatal visit** (ideally before 9 weeks or at pregnancy confirmation); add **free T4** if TSH is abnormal. [MoHFW 2014]",
-        "**TPO antibody** when TSH is above 2.5 mIU/L - it decides treatment of subclinical hypothyroidism. [ATA 2017]",
+        "**TPO antibody** shows the cause and warns of postpartum thyroiditis, but **no longer decides treatment** of subclinical hypothyroidism (ATA 2026); under ATA 2017 it did, and was tested when TSH was above 2.5 mIU/L. [ATA 2026; ATA 2017]",
         "**TRAb** at diagnosis of thyrotoxicosis to separate Graves from GTT; in Graves (current or treated by RAI/surgery) repeat at **18-22 weeks**, and again at **30-34 weeks** if still raised or the mother is on antithyroid drugs. [ATA 2017]",
         "A **TRAb over 3 times the upper limit** predicts fetal or neonatal thyrotoxicosis and needs serial fetal ultrasound and neonatal thyroid testing. [ATA 2017]",
         "**Radioiodine uptake and scans are contraindicated** in pregnancy; in lactation a **technetium scan** is preferred with milk pumped and discarded for 24 hours. [ATA 2017]",
@@ -627,10 +629,11 @@ topics.push({
         "**Known hypothyroid woman**: increase levothyroxine by **25-30% as soon as pregnancy is confirmed** - simplest is **two extra tablets a week** (9 doses a week instead of 7); after thyroidectomy or RAI the rise may need to be 40-50%. [ATA 2017]",
         "**Treatment target**: TSH in the **lower half of the trimester range, or under 2.5 mIU/L** where no local range exists. [ATA 2017]",
         "**Overt hypothyroidism diagnosed in pregnancy**: start levothyroxine **1.6-2 microgram/kg/day** (full dose, not titrated up slowly) and recheck in 4 weeks. [ATA 2017]",
-        "**Subclinical hypothyroidism - treat**: TPO positive with TSH above the range, and TPO negative with **TSH over 10**; **consider** for TPO positive with TSH 2.5 to upper limit and TPO negative with TSH above the range but under 10; starting dose about **25-50 microgram/day**. [ATA 2017]",
-        "**Do not treat** TPO-negative women with a normal TSH, or **isolated hypothyroxinaemia** routinely - the CATS and TSH trials showed no IQ benefit from late treatment. [ATA 2017]",
+        "**Subclinical hypothyroidism - current advice**: treat if **TSH is over 10**; if milder, **repeat the test first**, then levothyroxine (about **25-50 microgram/day**) **may be considered** before conception or in the first trimester; **do not start it if first found after the first trimester** - repeat TSH in 4-6 weeks. [ATA 2026]",
+        "**How other sources differ**: ATA 2017 treated by **TPO status** (table below); **RCOG 2025** treats TSH over 10 and can consider milder disease, especially if TPO positive or in the first trimester; **MoHFW 2014** aims for TSH under 2.5 in the first trimester and under 3 later. [ATA 2017; RCOG 2025; MoHFW 2014]",
+        "**Do not treat** women with a normal TSH, whatever the TPO status, or **isolated hypothyroxinaemia** routinely - the CATS and TSH trials showed no IQ benefit from late treatment. [ATA 2026 for normal TSH; ATA 2017 for hypothyroxinaemia]",
         "Levothyroxine on an **empty stomach**, separated by **4 hours from iron and calcium** supplements given in antenatal care - the commonest reason for a rising TSH in Indian practice. [ATA 2017]",
-        "**Euthyroid TPO-positive** women: check TSH every 4 weeks until mid-pregnancy; levothyroxine for recurrent miscarriage did not improve live births in **TABLET (2019)** and **T4LIFE (2024)** trials. [ESHRE 2022]",
+        "**Euthyroid TPO-positive** women, including those with infertility or recurrent miscarriage, should **not** be given levothyroxine: it did not improve live births in **TABLET (2019)** or **T4LIFE (2022)**. Check TSH every 3-6 months before conception, and in pregnancy every 4 weeks to mid-pregnancy (ATA 2017 schedule). [ATA 2026; RCOG 2025; ESHRE 2022]",
         "After delivery, **return to the pre-pregnancy dose** and check TSH at **6 weeks**; stop levothyroxine started for subclinical hypothyroidism (TSH under 5, low dose) and recheck TSH in 6 weeks. [ATA 2017]",
       ],
     },
@@ -671,7 +674,7 @@ topics.push({
       heading: "Complications and prognosis",
       points: [
         "Untreated overt hypothyroidism: **miscarriage, pre-eclampsia, placental abruption, preterm birth, low birth weight, stillbirth** and lower child IQ (about 7 points in Haddow's cohort). [ATA 2017]",
-        "Subclinical hypothyroidism, especially with TPO positivity, is linked to miscarriage and preterm birth; benefit of treatment is clearest for **TSH over 4 with TPO positivity**. [ATA 2017]",
+        "Subclinical hypothyroidism, especially with TPO positivity, is linked to miscarriage and preterm birth, but **ATA 2026 judged the extra risk from TPO positivity small**; ATA 2017 had held that benefit was clearest for TSH over 4 with TPO positivity. [ATA 2026; ATA 2017]",
         "Uncontrolled hyperthyroidism: **miscarriage, pre-eclampsia, maternal heart failure, thyroid storm, preterm birth, growth restriction and stillbirth**. [ATA 2017]",
         "Fetal and neonatal: **fetal/neonatal thyrotoxicosis in 1-5%** of Graves pregnancies (TRAb), **fetal hypothyroidism and goitre** from excessive ATD, and **methimazole embryopathy** or PTU hepatotoxicity. [ATA 2017]",
         "With good control, maternal and fetal outcomes are **similar to the general population**. [ATA 2017]",
@@ -680,7 +683,7 @@ topics.push({
     {
       heading: "Screening, prevention and the Indian debate",
       points: [
-        "**ATA 2017** found insufficient evidence for or against **universal screening** and recommends **targeted case finding** in high-risk women (list above) - this misses 30-80% of affected women. [ATA 2017]",
+        "**ATA 2026** recommends **targeted, not universal, TSH testing** in women with risk factors (list above); ATA 2017 took the same line, finding evidence insufficient for universal screening. Targeted testing misses 30-80% of affected women. [ATA 2026; ATA 2017]",
         "**ACOG 2020** does not recommend universal screening and does not recommend treating subclinical hypothyroidism in pregnancy. [ACOG PB 223, 2020]",
         "**MoHFW 2014 national guideline** recommends **universal TSH screening of all pregnant women at the first antenatal visit** in India because of the high prevalence; the **Indian Thyroid Society** and FOGSI support this. [MoHFW 2014]",
         "Pre-conception: check TSH in women on levothyroxine and aim for **TSH under 2.5** before conceiving; counsel the **two-extra-tablets** rule. [ATA 2017]",
@@ -691,9 +694,12 @@ topics.push({
     {
       heading: "Latest guideline updates",
       points: [
-        "**ATA 2017** is still the main pregnancy thyroid guideline: it dropped the fixed 2.5/3.0 upper limits for a **local range or about 4.0 mIU/L**, and graded subclinical treatment by **TPO status**. [ATA 2017]",
-        "**ESHRE 2022 recurrent pregnancy loss guideline** does not recommend levothyroxine for **euthyroid TPO-positive** women; **T4LIFE (2024)** confirmed no benefit on live birth. [ESHRE 2022]",
-        "**ACOG Practice Bulletin 223 (2020)** stays more conservative than ATA and MoHFW on screening and subclinical treatment - name the conflict in the exam. [ACOG PB 223, 2020]",
+        "**ATA 2026** is the current pregnancy guideline and replaces ATA 2017: **timing of diagnosis, not TPO status**, guides treatment of mild subclinical hypothyroidism, a repeat test comes first, and euthyroid TPO-positive women are not treated. [ATA 2026]",
+        "**ATA 2017 (previous)** dropped the fixed 2.5/3.0 upper limits for a **local range or about 4.0 mIU/L**, which still stands, and graded subclinical treatment by **TPO status**, which does not. [ATA 2017]",
+        "**RCOG 2025** (Green-top Guideline 76) agrees on TSH over 10 and on not treating euthyroid TPO-positive women, but **still gives TPO weight** in milder subclinical disease. [RCOG 2025]",
+        "**Graves disease**: ATA 2026 is reported to keep PTU as the choice in early pregnancy and to allow stopping the drug early in low-risk women; the details here remain those of ATA 2017. [ATA 2026, reported; ATA 2017]",
+        "**ESHRE 2022 recurrent pregnancy loss guideline** does not recommend levothyroxine for **euthyroid TPO-positive** women; **T4LIFE (2022)** confirmed no benefit on live birth. [ESHRE 2022]",
+        "**ACOG Practice Bulletin 223 (2020)** does not treat subclinical disease in pregnancy, which is more conservative than ATA, RCOG and MoHFW - name the conflict in the exam. [ACOG PB 223, 2020]",
         "**ATA 2016 hyperthyroidism guideline**: PTU to 16 weeks, then PTU or methimazole; switching is no longer mandatory. [ATA 2016 hyperthyroidism]",
         "Indian practice continues to follow **MoHFW 2014 universal screening**, with the **Indian Thyroid Society** emphasising Indian trimester-specific ranges. [MoHFW 2014]",
       ],
@@ -706,7 +712,8 @@ topics.push({
         "Common mistake: using **carbimazole in the first trimester** (embryopathy) or **block-and-replace** in pregnancy. [ATA 2017]",
         "Common mistake: forgetting **TRAb in a woman previously treated with RAI or surgery** for Graves - the fetus can still be thyrotoxic. [ATA 2017]",
         "Remember the **'9 tablets a week' rule** and the **4-weekly TSH** until mid-pregnancy. [ATA 2017]",
-        "Know the **conflict**: ATA targeted case finding, ACOG no screening, **MoHFW universal screening** in India. [MoHFW 2014]",
+        "Know the **conflict**: ATA 2026 targeted case finding, ACOG no universal screening, **MoHFW universal screening** in India. [MoHFW 2014]",
+        "Common mistake: treating mild subclinical hypothyroidism **because TPO is positive** - that was the ATA 2017 answer; give the ATA 2026 answer first, then name the older one. [ATA 2026]",
       ],
     },
   ],
@@ -717,7 +724,7 @@ topics.push({
       rows: [
         ["Levothyroxine (known hypothyroid)", "Pre-pregnancy dose plus 25-30% (two extra tablets a week) orally", "TSH every 4 weeks to 20 weeks; back to pre-pregnancy dose after delivery", "Separate from iron and calcium by 4 hours; over-replacement causes thyrotoxicosis"],
         ["Levothyroxine (new overt)", "1.6-2 microgram/kg/day orally", "Recheck TSH and free T4 in 4 weeks", "As above"],
-        ["Levothyroxine (subclinical)", "25-50 microgram/day orally", "Target TSH under 2.5; reassess postpartum", "Safe; may stop after delivery if low dose"],
+        ["Levothyroxine (subclinical)", "25-50 microgram/day orally if mild; about 1.6 microgram/kg/day if TSH is over 10 (RCOG 2025)", "Target TSH under 2.5; TSH every 4 weeks to mid-pregnancy and near 30 weeks; reassess postpartum", "Safe; may stop after delivery if low dose"],
         ["Propylthiouracil", "50-150 mg orally three times daily", "First trimester (to 16 weeks); lowest dose for free T4 at upper limit", "Fulminant hepatitis, agranulocytosis, ANCA vasculitis; up to 450 mg/day in lactation"],
         ["Methimazole / carbimazole", "Methimazole 5-15 mg/day or carbimazole 10-20 mg/day orally", "Second and third trimesters; lactation up to 20 mg methimazole", "Embryopathy in weeks 6-10; agranulocytosis, rash, cholestasis"],
         ["Propranolol", "10-40 mg orally every 6-8 hours", "Short term (2-6 weeks) for symptoms", "Fetal growth restriction, neonatal bradycardia and hypoglycaemia with long use"],
@@ -739,13 +746,25 @@ topics.push({
       ],
     },
     {
-      heading: "Who to treat: subclinical hypothyroidism in pregnancy (ATA 2017)",
-      columns: ["TSH", "TPO antibody positive", "TPO antibody negative"],
+      heading: "Who to treat: subclinical hypothyroidism, current and previous ATA advice",
+      columns: ["TSH", "ATA 2026 (current, any TPO status)", "ATA 2017, TPO positive", "ATA 2017, TPO negative"],
       rows: [
-        ["Over 10 mIU/L", "Treat", "Treat"],
-        ["Above trimester range, under 10", "Treat", "Consider treatment"],
-        ["2.5 to upper limit of range", "Consider treatment", "Do not treat"],
-        ["Normal, under 2.5", "Do not treat; monitor TSH every 4 weeks", "Do not treat"],
+        ["Over 10 mIU/L", "Treat", "Treat", "Treat"],
+        ["Above range, under 10: before conception or first trimester", "Repeat; may be considered if persistent", "Treat", "Consider treatment"],
+        ["Above range, under 10: found after the first trimester", "Do not start; repeat TSH in 4-6 weeks", "Treat", "Consider treatment"],
+        ["2.5 to upper limit of range", "Do not treat", "Consider treatment", "Do not treat"],
+        ["Normal, under 2.5", "Do not treat", "Do not treat; monitor TSH every 4 weeks", "Do not treat"],
+      ],
+    },
+    {
+      heading: "How the sources differ",
+      columns: ["Source", "Mild subclinical hypothyroidism", "Role of TPO antibody", "Screening"],
+      rows: [
+        ["ATA 2026 (current)", "Repeat; may be considered up to the first trimester, not started later", "Finds the cause; does not decide treatment", "Targeted"],
+        ["ATA 2017 (previous)", "Decided by TSH and TPO status", "Decides treatment", "Targeted"],
+        ["RCOG 2025", "Can be considered, more so in the first trimester or if TPO positive", "Favours treatment in mild disease; no treatment if TSH is normal", "Targeted"],
+        ["ACOG 2020", "Not treated", "Routine testing not advised", "Not universal"],
+        ["MoHFW 2014 (India)", "TSH target under 2.5 first trimester, under 3 later", "Targets are set on TSH", "Universal at first antenatal visit"],
       ],
     },
     {
@@ -769,7 +788,7 @@ topics.push({
         ["On levothyroxine", "TSH", "Every 4 weeks to 16-20 weeks, once at 26-32 weeks, 6 weeks postpartum"],
         ["Graves on drugs", "Free or total T4 and TSH", "Every 2-4 weeks initially, then 4-6 weeks"],
         ["Graves, current or past", "TRAb", "First trimester, 18-22 weeks, 30-34 weeks if raised"],
-        ["TPO-positive euthyroid", "TSH", "Every 4 weeks to mid-pregnancy; 3 and 6 months postpartum"],
+        ["TPO-positive euthyroid", "TSH", "Every 3-6 months before conception (ATA 2026); every 4 weeks to mid-pregnancy, 3 and 6 months postpartum (ATA 2017)"],
         ["After postpartum thyroiditis", "TSH", "Yearly lifelong"],
       ],
     },
@@ -793,6 +812,7 @@ topics.push({
     "Keep free T4 at the **upper limit of normal** on ATD - the fetus is more sensitive than the mother.",
     "**Every postpartum depression needs a TSH.**",
     "India: **MoHFW 2014 universal TSH screening** versus ATA targeted case finding.",
+    "**ATA 2026: timing, not TPO** - over 10 treat; mild and early, repeat and consider; mild and late, leave.",
   ],
   mcqs: [
     {
@@ -839,7 +859,7 @@ topics.push({
     },
     {
       id: "endocrine-thyroid-pregnancy-q4",
-      stem: "At 8 weeks, a woman has TSH 6.2 mIU/L (laboratory first-trimester upper limit 4.0), normal free T4 and negative TPO antibody. According to ATA 2017, what is the best approach?",
+      stem: "At 8 weeks, a woman has TSH 6.2 mIU/L (laboratory first-trimester upper limit 4.0), normal free T4 and negative TPO antibody. A repeat test 2 weeks later is the same. According to ATA 2026, what is the best approach?",
       options: [
         "No treatment is ever indicated when TPO antibody is negative",
         "Treatment is mandatory, with levothyroxine 100 microgram daily",
@@ -848,7 +868,7 @@ topics.push({
       ],
       answer: 2,
       explanation:
-        "ATA 2017 grades treatment by TSH and TPO status: TPO-negative women with TSH above the trimester range but under 10 'may be considered' for low-dose levothyroxine, while treatment is recommended only if TPO-positive or TSH is over 10. It is therefore not mandatory at a full dose, but neither is treatment forbidden, and high-dose iodine does not correct hypothyroidism and may worsen autoimmune thyroid disease.",
+        "ATA 2026 says levothyroxine may be considered for persistent mild subclinical hypothyroidism before conception or in the first trimester, whatever the TPO status; treatment is definite only when TSH is over 10. A full dose is therefore not mandatory, and a negative TPO antibody does not forbid treatment. ATA 2017 gave the same answer here, but by TPO status. High-dose iodine does not correct hypothyroidism and may worsen autoimmune disease.",
       difficulty: "moderate",
     },
     {
@@ -894,15 +914,17 @@ topics.push({
           heading: "Hypothyroidism - diagnosis",
           points: [
             "Trimester-specific TSH; if unavailable upper limit about **4.0** in first trimester.",
-            "Overt: TSH raised with low free T4, or TSH over 10; subclinical: raised TSH, normal free T4.",
-            "TPO antibody when TSH over 2.5.",
+            "Overt: TSH raised with low free T4; subclinical: raised TSH, normal free T4 (severe if TSH over 10).",
+            "Repeat a mildly raised TSH before treating. TPO antibody shows the cause; it no longer decides treatment (ATA 2026).",
           ],
         },
         {
           heading: "Hypothyroidism - management",
           points: [
             "Known hypothyroid: **increase dose 25-30% (9 tablets a week)** at positive test.",
-            "New overt: 1.6-2 microgram/kg/day; subclinical by TPO status table (25-50 microgram).",
+            "New overt: 1.6-2 microgram/kg/day.",
+            "Subclinical (**ATA 2026**): TSH over 10 treat; mild and persistent up to the first trimester, consider 25-50 microgram; found later, do not start.",
+            "Differences: ATA 2017 used TPO status; RCOG 2025 still gives TPO weight; MoHFW 2014 targets TSH under 2.5, then under 3.",
             "Target TSH under 2.5 or lower half of range; TSH every 4 weeks to 20 weeks.",
             "Postpartum: pre-pregnancy dose, TSH at 6 weeks.",
           ],
@@ -925,14 +947,14 @@ topics.push({
         {
           heading: "Screening in India",
           points: [
-            "ATA 2017: targeted case finding; ACOG 2020: no universal screening.",
+            "ATA 2026 (and 2017): targeted case finding; ACOG 2020: no universal screening.",
             "**MoHFW 2014: universal TSH at first antenatal visit**, supported by Indian Thyroid Society.",
           ],
         },
       ],
       mustDraw: [
         "Graph or table: TSH and hCG across trimesters",
-        "Flow chart: TSH at first visit to TPO to treatment decision",
+        "Flow chart: TSH at first visit, repeat if mild, then decide by TSH level and trimester",
         "Table: gestational transient thyrotoxicosis versus Graves",
       ],
       markSplit: [
@@ -941,7 +963,7 @@ topics.push({
         { part: "Hyperthyroidism", marks: 3 },
         { part: "Screening debate", marks: 2 },
       ],
-      keywords: ["hCG", "TBG", "trimester-specific TSH", "levothyroxine increase", "PTU", "TRAb", "MoHFW 2014"],
+      keywords: ["hCG", "TBG", "trimester-specific TSH", "levothyroxine increase", "PTU", "TRAb", "ATA 2026", "MoHFW 2014"],
     },
     {
       id: "endocrine-thyroid-pregnancy-t2",
@@ -989,7 +1011,9 @@ topics.push({
     },
   ],
   references: [
-    "Alexander EK, et al. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid, 2017",
+    "Korevaar TIM, et al. American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum. Thyroid, 2026;36(5):481-544 (current)",
+    "Chan SY, et al. Management of Thyroid Disorders in Pregnancy: RCOG Green-top Guideline No. 76. BJOG, 2025;132(8):e130-e161",
+    "Alexander EK, et al. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid, 2017 (previous version)",
     "Ross DS, et al. 2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis. Thyroid, 2016",
     "Ministry of Health and Family Welfare, Government of India. National Guidelines for Screening of Hypothyroidism during Pregnancy, 2014",
     "ACOG Practice Bulletin No. 223: Thyroid Disease in Pregnancy, 2020",

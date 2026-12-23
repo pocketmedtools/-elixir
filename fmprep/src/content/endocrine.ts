@@ -2082,7 +2082,7 @@ topics.push({
         "**Repeat the TSH with free T4 and anti-TPO after 6-12 weeks before treating** - up to a third of raised TSH values normalise spontaneously. [ATA 2014]",
         "**Exclude recovery from illness, assay interference and the age-related rise in TSH** first - TSH drifts upward normally with ageing. [ATA 2014]",
         "**Treat when TSH is 10 mIU/L or more** on two occasions, symptoms or not - progression to overt disease and adverse lipid and cardiac outcomes are substantial. [ATA 2014]",
-        "**Treat a TSH of 4.5-10 mIU/L in pregnancy, planned pregnancy or infertility** - first-trimester foetal neurodevelopment depends on maternal thyroxine. [ATA 2014]",
+        "**Consider treating a persistent TSH of 4.5-10 mIU/L in planned pregnancy or the first trimester** - repeat the test first; do not start for a mild rise found later. [ATA 2026]",
         "**Treat a TSH of 4.5-10 mIU/L with positive anti-TPO or a goitre** - antibody positivity roughly doubles the annual rate of progression. [ATA 2014]",
         "Treat 4.5-10 mIU/L with convincing symptoms, dyslipidaemia or age under 65 with cardiovascular risk - **start levothyroxine 25-50 mcg daily** and titrate. [ATA 2014]",
         "**Do not treat an asymptomatic antibody-negative person over 65-70 with a TSH of 4.5-7 mIU/L** - TRUST showed no symptom or quality-of-life benefit. [ATA 2014]",
@@ -2095,10 +2095,10 @@ topics.push({
       heading: "Pregnancy and the newborn",
       points: [
         "**Screen every pregnant woman with a TSH at the first antenatal visit** - FOGSI and the ITS prefer universal screening to case-finding at Indian prevalence. [ICMR 2018]",
-        "**Trimester-specific TSH upper limits are about 2.5 mIU/L in the first and 3.0 mIU/L in the second and third** without local ranges - hCG lowers TSH early. [ATA 2014]",
+        "**Without local ranges, take a TSH upper limit of about 4.0 mIU/L in pregnancy** - hCG lowers TSH early; the older 2.5 and 3.0 mIU/L limits over-diagnose. [ATA 2017]",
         "**Indian studies place the first-trimester upper limit nearer 3.0-4.0 mIU/L** - use assay and population specific ranges before labelling a woman hypothyroid. [ICMR 2018]",
         "**Treat overt hypothyroidism in pregnancy the same day it is found** - maternal thyroxine supplies the foetal brain until the foetal thyroid works. [ATA 2014]",
-        "**Treat subclinical hypothyroidism above the trimester-specific limit**, particularly when anti-TPO is positive - antibody positivity adds miscarriage risk. [ATA 2014]",
+        "**Treat subclinical hypothyroidism if TSH is over 10 mIU/L; if milder, repeat, then consider treatment up to the first trimester** - anti-TPO decided this in ATA 2017 but no longer does. [ATA 2026]",
         "**The levothyroxine requirement rises by 25-50% in pregnancy** - oestrogen raises thyroxine-binding globulin and placental deiodinase degrades T4. [ATA 2014]",
         "**Tell a known hypothyroid woman to take two extra tablets a week, nine doses instead of seven**, as soon as the pregnancy test is positive. [ATA 2014]",
         "**Check TSH every 4 weeks until mid-gestation, then once in the third trimester** - the requirement plateaus after about 20 weeks. [ATA 2014]",
@@ -2381,7 +2381,7 @@ topics.push({
       ],
       answer: 0,
       explanation:
-        "This is subclinical hypothyroidism with positive anti-TPO antibodies in a woman planning pregnancy - two independent indications to treat, since antibody positivity predicts progression and maternal hypothyroidism is associated with miscarriage and impaired fetal neurodevelopment. Observation for a year is unsafe when conception is planned. Waiting for TSH to exceed 10 mIU/L ignores the pregnancy and antibody indications, which lower the treatment threshold. Combination T4 and T3 therapy is not recommended routinely and has no place at initiation.",
+        "This is symptomatic subclinical hypothyroidism in a woman planning pregnancy. ATA 2026 allows levothyroxine to be considered before conception once a repeat test confirms the raised TSH, and that makes it the best choice here. Anti-TPO predicts progression, but it no longer decides treatment as it did in ATA 2017. Observation for a year is unsafe when conception is planned. A TSH over 10 mIU/L makes treatment definite, but it is not the only point at which treatment can be offered before pregnancy. Combination T4 and T3 therapy is not recommended routinely and has no place at initiation.",
       difficulty: "easy",
     },
     {

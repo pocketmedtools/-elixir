@@ -1063,7 +1063,7 @@ const revision: RevisionSet = {
           { label: "Free T4 low?", detail: "Overt - start levothyroxine 1.6 mcg/kg/day", tone: "decision" },
           { label: "Free T4 normal: repeat TSH in 6-12 weeks + anti-TPO", detail: "Up to a third normalise" },
           { label: "Persistent TSH 10 or more?", detail: "Treat - 25-50 mcg and titrate", tone: "decision" },
-          { label: "TSH 4.5-9.9: pregnancy, planning, symptoms + TPOAb?", detail: "Consider treatment; over 70 - observe" },
+          { label: "TSH 4.5-9.9: planning, first trimester, or symptoms?", detail: "Repeat, then consider treatment; found later in pregnancy - do not start; over 70 - observe" },
           { label: "Recheck TSH 6-8 weeks; target 0.5-2.5", tone: "good" },
         ],
       },

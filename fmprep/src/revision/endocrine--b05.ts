@@ -222,10 +222,12 @@ const revision: RevisionSet = {
   "endocrine-thyroid-pregnancy": {
     checked: "2026-10",
     updated: [
-      "ATA 2017 pregnancy guideline: local trimester range or first-trimester TSH upper limit about 4.0 replaces fixed 2.5/3.0",
-      "ATA 2017: subclinical hypothyroidism treated by TSH level and TPO status",
+      "ATA 2026 (current, replaces ATA 2017): mild subclinical hypothyroidism decided by timing, not TPO status; repeat the test first",
+      "ATA 2026: no levothyroxine for euthyroid TPO-positive women; targeted testing, with age, BMI and parity dropped as risk factors",
+      "RCOG 2025: treat TSH over 10; milder disease can be considered, with TPO status still given weight",
+      "ATA 2017 (previous): local trimester range or first-trimester TSH upper limit about 4.0 replaced fixed 2.5/3.0; treated by TPO status",
       "ATA 2016 hyperthyroidism: PTU to 16 weeks, then PTU or methimazole; switch not mandatory",
-      "ESHRE 2022 and T4LIFE 2024: no levothyroxine for euthyroid TPO-positive recurrent miscarriage",
+      "ESHRE 2022 and T4LIFE 2022: no levothyroxine for euthyroid TPO-positive recurrent miscarriage",
       "MoHFW 2014 universal TSH screening in India versus ATA targeted case finding and ACOG 2020",
     ],
     master: {
@@ -236,7 +238,7 @@ const revision: RevisionSet = {
         ["Burden", "Hypothyroidism about 13% in Indian first trimester; GTT 1-3%; Graves 0.1-0.4%; postpartum thyroiditis 5%"],
         ["Reference range", "Local trimester range; else first-trimester upper limit about 4.0 mIU/L"],
         ["Known hypothyroid", "Raise dose 25-30% (9 tablets a week) at positive test; TSH 4-weekly to 20 weeks"],
-        ["Subclinical", "Treat TPO+ above range or any TSH over 10; consider TPO+ 2.5 to limit or TPO- above range"],
+        ["Subclinical", "ATA 2026: TSH over 10 treat; mild, repeat, then consider up to the first trimester; found later, do not start. ATA 2017 used TPO status; RCOG 2025 still weighs it"],
         ["Hypothyroxinaemia", "Not treated routinely (CATS and TSH trials)"],
         ["GTT", "Hyperemesis, no goitre or eye signs, TRAb negative; supportive only"],
         ["Graves", "PTU to 16 weeks, then PTU or methimazole; free T4 at upper limit; no block-and-replace"],
@@ -244,7 +246,7 @@ const revision: RevisionSet = {
         ["Contraindicated", "Radioiodine, block-and-replace, methimazole in weeks 6-10"],
         ["Postpartum thyroiditis", "Thyrotoxic 1-6 months, hypothyroid 4-8 months; propranolol; TSH yearly"],
         ["Lactation", "Methimazole up to 20 mg/day, PTU up to 450 mg/day, levothyroxine safe"],
-        ["Screening", "ATA targeted; ACOG none; MoHFW 2014 universal TSH at first visit"],
+        ["Screening", "ATA 2026 targeted; ACOG not universal; MoHFW 2014 universal TSH at first visit"],
       ],
     },
     flows: [
@@ -253,10 +255,10 @@ const revision: RevisionSet = {
         heading: "TSH at the first antenatal visit",
         steps: [
           { label: "TSH at booking or pregnancy confirmation", detail: "Universal in India (MoHFW 2014)" },
-          { label: "TSH above 2.5 mIU/L", tone: "decision", detail: "Add free T4 and TPO antibody" },
-          { label: "Low free T4 or TSH over 10", tone: "warn", detail: "Overt: levothyroxine 1.6-2 microgram/kg/day" },
-          { label: "Normal free T4, TSH raised", tone: "decision", detail: "Subclinical: decide by TPO status and TSH level" },
-          { label: "Levothyroxine 25-50 microgram/day", detail: "Target TSH under 2.5; recheck every 4 weeks" },
+          { label: "TSH above the trimester range (or about 4.0)", tone: "decision", detail: "Add free T4; TPO antibody shows the cause. MoHFW 2014 acts from 2.5" },
+          { label: "Low free T4 or TSH over 10", tone: "warn", detail: "Treat now: levothyroxine 1.6-2 microgram/kg/day if overt, about 1.6 if TSH over 10 with normal free T4" },
+          { label: "Normal free T4, TSH raised but under 10", tone: "decision", detail: "Repeat first. Up to the first trimester: may be considered. Later: do not start (ATA 2026)" },
+          { label: "If treating mild disease: 25-50 microgram/day", detail: "Target TSH under 2.5; recheck every 4 weeks" },
           { label: "Postpartum review", tone: "good", detail: "Stop low dose or return to pre-pregnancy dose; TSH at 6 weeks" },
         ],
       },
@@ -301,8 +303,8 @@ const revision: RevisionSet = {
         {
           title: "Definition and key facts",
           points: [
-            "**Overt hypothyroidism**: TSH above trimester range with low free T4, or TSH over 10.",
-            "**Subclinical**: raised TSH with normal free T4.",
+            "**Overt hypothyroidism**: TSH above trimester range with low free T4.",
+            "**Subclinical**: raised TSH with normal free T4; severe if TSH is over 10.",
             "India: about **13%** of first-trimester women are hypothyroid.",
             "**Gestational transient thyrotoxicosis** affects 1-3%; Graves 0.1-0.4%.",
             "**Postpartum thyroiditis** affects about 5%, and 30-50% of TPO-positive women.",
@@ -341,7 +343,8 @@ const revision: RevisionSet = {
           title: "Investigations",
           points: [
             "**TSH at the first antenatal visit**; free T4 if abnormal.",
-            "**TPO antibody** when TSH is over 2.5.",
+            "**TPO antibody** shows the cause; since ATA 2026 it does not decide treatment.",
+            "**Repeat a mildly raised TSH** before treating.",
             "**TRAb** at diagnosis, 18-22 weeks and 30-34 weeks if raised.",
             "**Radioiodine scans are contraindicated** in pregnancy.",
             "On levothyroxine: **TSH every 4 weeks** to 20 weeks, then once at 26-32 weeks.",
@@ -352,7 +355,8 @@ const revision: RevisionSet = {
           points: [
             "Known hypothyroid: **two extra tablets a week** at the positive test.",
             "New overt: **1.6-2 microgram/kg/day**; target TSH under 2.5.",
-            "Subclinical: treat by **TSH and TPO status**, 25-50 microgram/day.",
+            "**Subclinical, TSH over 10**: treat at any stage.",
+            "**Subclinical, milder**: consider 25-50 microgram/day up to the first trimester; do not start later (ATA 2026).",
             "Separate levothyroxine from **iron and calcium** by 4 hours.",
             "**GTT**: fluids, antiemetics, short propranolol; no antithyroid drug.",
           ],
@@ -390,8 +394,9 @@ const revision: RevisionSet = {
         {
           title: "Latest updates",
           points: [
-            "**ATA 2017** remains the reference pregnancy guideline.",
-            "**ESHRE 2022** and **T4LIFE 2024**: no levothyroxine for euthyroid TPO-positive miscarriage.",
+            "**ATA 2026** is current: timing, not TPO status, decides treatment of mild disease.",
+            "**ATA 2017** (previous) treated by TPO status; **RCOG 2025** still gives it weight.",
+            "**Normal TSH with TPO antibodies**: no levothyroxine, even after miscarriage (ATA 2026, RCOG 2025, ESHRE 2022).",
             "**ACOG 2020** advises no universal screening.",
             "**MoHFW 2014** advises universal TSH screening in India.",
           ],
@@ -412,12 +417,13 @@ const revision: RevisionSet = {
         },
         {
           heading: "Subclinical hypothyroidism: whom to treat",
-          columns: ["TSH", "TPO positive", "TPO negative"],
+          columns: ["TSH", "ATA 2026 (current)", "ATA 2017, TPO positive", "ATA 2017, TPO negative"],
           rows: [
-            ["Over 10", "Treat", "Treat"],
-            ["Above range, under 10", "Treat", "Consider"],
-            ["2.5 to upper limit", "Consider", "Do not treat"],
-            ["Under 2.5", "Monitor", "Do not treat"],
+            ["Over 10", "Treat", "Treat", "Treat"],
+            ["Mild, up to first trimester", "Repeat; may be considered", "Treat", "Consider"],
+            ["Mild, found later", "Do not start; repeat TSH", "Treat", "Consider"],
+            ["2.5 to upper limit", "Do not treat", "Consider", "Do not treat"],
+            ["Under 2.5", "Do not treat", "Monitor", "Do not treat"],
           ],
         },
         {
@@ -441,6 +447,7 @@ const revision: RevisionSet = {
         "**No block-and-replace, no radioiodine** in pregnancy.",
         "**Postpartum depression? Check TSH.**",
         "India: **MoHFW 2014 universal screening**.",
+        "**ATA 2026: timing, not TPO.** Over 10 treat; mild and early, consider; mild and late, leave.",
       ],
     },
   },

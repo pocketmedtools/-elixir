@@ -1212,7 +1212,7 @@ const topics: Topic[] = [
           "**Overt hypothyroidism** (raised TSH, low FT4) causes miscarriage, pre-eclampsia, preterm birth and impaired child IQ - always treat. [ATA 2017]",
           "**Levothyroxine** 1.6 microgram/kg/day for overt disease; pre-existing hypothyroid women should **increase their dose by 25-30 per cent** (2 extra tablets weekly) once pregnant. [ATA 2017]",
           "Target **TSH under 2.5 mIU/L**; check TSH every 4 weeks until 20 weeks, then once at 30 weeks. [ATA 2017]",
-          "**Subclinical hypothyroidism** with TPO antibodies and TSH above 2.5 - consider levothyroxine; treat all with TSH above 10. [ATA 2017]",
+          "**Subclinical hypothyroidism**: treat all with TSH above 10; if milder, repeat the test, consider levothyroxine up to the first trimester, and do not start it later. ATA 2017 used TPO antibodies to decide. [ATA 2026]",
           "**Gestational transient thyrotoxicosis** (hCG-mediated, with hyperemesis) needs no antithyroid drug; TRAb negative, no goitre. [ATA 2017]",
           "**Graves disease**: PTU 50-150 mg thrice daily in the first trimester (carbimazole embryopathy - aplasia cutis, choanal atresia). [ATA 2017]",
           "Switch to **carbimazole (or methimazole) from the second trimester** because PTU causes hepatotoxicity. [ATA 2017]",

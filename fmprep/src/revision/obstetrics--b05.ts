@@ -127,7 +127,7 @@ const revision: RevisionSet = {
             "**APS**: aspirin 75-150 mg daily plus enoxaparin 40 mg SC daily from a positive test.",
             "Continue LMWH for **6 weeks postpartum**.",
             "Bleeding with a previous loss: **vaginal progesterone 400 mg twice daily** until 16 weeks.",
-            "Subclinical hypothyroidism: **levothyroxine**, target TSH under 2.5.",
+            "Subclinical hypothyroidism: **levothyroxine** if TSH is over 10; if milder, repeat, then consider up to the first trimester. Not for TPO antibodies alone.",
             "Unexplained: **supportive care** and early reassurance scans.",
           ],
         },

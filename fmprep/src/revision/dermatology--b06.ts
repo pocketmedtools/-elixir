@@ -218,6 +218,223 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "dermatology-nail-disorders": {
+    checked: "2026-10",
+    updated: [
+      "BAD onychomycosis guideline 2026 (replaces 2014): terbinafine first line, itraconazole second, no griseofulvin or ketoconazole, observation is acceptable",
+      "Nail Society of India 2023: first Indian drug guideline for onychomycosis",
+      "Nail Society of India 2024: advice for children, elderly, pregnancy, liver, kidney disease and diabetes",
+    ],
+    master: {
+      heading: "Master revision table - Nail disorders",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "**Onychomycosis** = fungal infection of the nail unit. **Paronychia** = nail fold inflammation, acute under 6 weeks, chronic 6 weeks or more."],
+        ["Key fact", "Only **half of dystrophic nails are fungal** - confirm before tablets."],
+        ["Growth", "Fingernail **3 mm a month**, toenail **1 mm a month**; matrix makes the plate."],
+        ["Types", "**DLSO** (commonest), white superficial, **proximal subungual (HIV)**, endonyx, candidal, total dystrophic."],
+        ["Organisms", "T. rubrum, T. interdigitale; Candida in wet-work fingernails; moulds in one injured toenail."],
+        ["Differential", "Psoriasis (pits, oil drop), lichen planus (pterygium), trauma, onychogryphosis, **melanoma** for a dark band."],
+        ["Tests", "KOH 20-40%, culture, **PAS clipping (most sensitive, about 90%)**; ALT, glucose; foot pulses and sensation."],
+        ["Oral treatment", "**Terbinafine 250 mg daily, 6 weeks fingers, 12 weeks toes.** Itraconazole 200 mg twice daily, 1 week a month, 2 or 3 pulses. Fluconazole 150 mg weekly."],
+        ["Topical and mechanical", "Amorolfine 5% weekly if under 50% of plate and matrix clear; urea 40%, trimming."],
+        ["Special groups", "Pregnancy: ciclopirox. Heart failure: no itraconazole. Liver disease: topical. Diabetes: topical plus oral."],
+        ["Paronychia", "Acute: soaks, **drain pus**, cephalexin 500 mg four times daily if cellulitis. Chronic: **dry hands, betamethasone 0.1% or tacrolimus 0.1%**."],
+        ["Systemic signs", "Clubbing, koilonychia (iron), Terry (cirrhosis), Lindsay (CKD), Muehrcke (albumin), Mees (arsenic), splinters (endocarditis)."],
+        ["Red flag", "One nail, widening band 3 mm or more, **Hutchinson sign** - matrix biopsy."],
+        ["Follow-up", "Clear toenail takes 12-18 months; relapse common; stop drug if ALT over 3 times normal."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Thick or yellow nail - how to proceed",
+        steps: [
+          { label: "Look at all 20 nails, skin, scalp, joints and foot pulses", detail: "Single dark band or destroyed nail: go to biopsy" },
+          { label: "Clip and take proximal subungual debris", detail: "KOH 20-40%, culture; PAS on the clipping if KOH negative" },
+          { label: "Fungus confirmed?", tone: "decision", detail: "If two samples are negative, treat as psoriasis, trauma or lichen planus" },
+          { label: "Under 50% of plate and matrix clear", detail: "Amorolfine 5% weekly, 6 months fingers, 9-12 months toes" },
+          { label: "Matrix or several nails: oral terbinafine", detail: "250 mg daily, 6 weeks fingers, 12 weeks toes; ALT if liver risk" },
+          { label: "Review 4-6 weeks, then 3 and 6 months", tone: "good", detail: "Clear nail growing at the base means success" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Paronychia - acute or chronic",
+        root: "Swollen nail fold",
+        arms: [
+          { label: "Acute, no pus", steps: ["Warm saline soaks 3-4 times daily", "Mupirocin 2% three times daily", "Cephalexin 500 mg four times daily if cellulitis"] },
+          { label: "Acute with pus", tone: "warn", steps: ["Digital block", "Lift fold and drain", "Sausage finger: refer same day"] },
+          { label: "Grouped vesicles", tone: "warn", steps: ["Herpetic whitlow", "Do not incise", "Aciclovir 400 mg three times daily"] },
+          { label: "Chronic, 6 weeks or more", tone: "good", steps: ["Stop wet work, cotton-lined gloves", "Betamethasone 0.1% or tacrolimus 0.1% twice daily", "One digit not healing: biopsy"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "White nails: which one is it?",
+        columns: ["Sign", "Look", "Blanches", "Moves with growth", "Think of"],
+        rows: [
+          ["Terry", "White, thin pink tip band", "Yes", "No", "Cirrhosis"],
+          ["Lindsay", "Half white, half brown", "Partly", "No", "CKD"],
+          ["Muehrcke", "Paired bands", "Yes", "No", "Low albumin"],
+          ["Mees", "Single band", "No", "Yes", "Arsenic, chemotherapy"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Onychomycosis** is fungal infection of the nail unit; it causes about half of nail disease.",
+            "**Paronychia** is nail fold inflammation: acute under 6 weeks, chronic 6 weeks or more.",
+            "Fingernails grow **3 mm a month**, toenails **1 mm a month**.",
+            "**Matrix damage scars for life**; nail bed disease can recover.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Trichophyton rubrum** is the leading cause; Candida follows wet work.",
+            "**Risks**: age, diabetes, poor circulation, HIV, tinea pedis, closed shoes, nail trauma.",
+            "Acute paronychia is mostly **Staphylococcus aureus** after nail biting or manicure.",
+            "Chronic paronychia comes from **water, soap and a lost cuticle**; Candida only colonises.",
+            "Drugs: **isotretinoin, EGFR inhibitors**, taxanes, indinavir.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**DLSO** starts under the free edge and is the commonest type.",
+            "**White superficial** type scrapes off and suits topical treatment.",
+            "**Proximal subungual** type near the lunula: test for HIV.",
+            "**Candidal** type has a boggy fold and a lifted fingernail.",
+            "**Total dystrophic** is the end stage.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "**Clubbing**: angle over 180 degrees, spongy bed, Schamroth window lost.",
+            "**Koilonychia**: spoon nail of iron deficiency.",
+            "**Pits and oil drop** mean psoriasis; **dorsal pterygium** means lichen planus.",
+            "**Hutchinson sign** is pigment on the fold; think melanoma.",
+            "**Love pin test** finds a glomus tumour.",
+            "Feel **foot pulses** and test sensation before cutting a toenail.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Trauma**: matching toes, no debris, KOH negative.",
+            "**Psoriasis** may coexist with fungus, so look at scalp and joints.",
+            "**Haematoma** grows out with clear nail behind; a melanoma streak stays attached.",
+            "**Racial bands** are many and stable; a melanoma band is single and widening.",
+            "**COPD does not club**; look for lung cancer.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Take **debris from the most proximal part** of the lesion.",
+            "**KOH 20-40%** is the PHC test; culture names the species.",
+            "**PAS on a nail clipping** is most sensitive, about 90%.",
+            "Check **glucose and ALT** before tablets; labels advise ALT for all patients.",
+            "Match tests to signs: **ferritin, chest X-ray, albumin, creatinine, TSH**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Terbinafine 250 mg daily**: 6 weeks for fingernails, 12 weeks for toenails.",
+            "**Amorolfine 5% weekly** alone if under half the plate and matrix is clear.",
+            "Trim, file and use **urea 40%** on thick nails.",
+            "Acute paronychia: warm soaks; **drain any pus**; cephalexin 500 mg four times daily for cellulitis.",
+            "Chronic paronychia: **dry hands** and betamethasone 0.1% or tacrolimus 0.1% twice daily.",
+            "**Never incise** a herpetic whitlow.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Itraconazole 200 mg twice daily**, one week a month: 2 pulses fingers, 3 pulses toes.",
+            "Itraconazole is **first line for moulds and Candida**.",
+            "**Fluconazole 150 mg weekly** for 6-12 months is the third choice.",
+            "Failure: repeat mycology, look for a **dermatophytoma**, ask about missed doses.",
+            "**Griseofulvin and ketoconazole** tablets are no longer advised.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: ciclopirox lacquer, or amorolfine; no tablets.",
+            "**Children**: terbinafine 62.5, 125 or 250 mg daily by weight.",
+            "**Heart failure**: never itraconazole.",
+            "**Diabetes**: topical plus oral plus trimming, with foot check.",
+            "**Liver disease**: topical only. **CKD**: topical first.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer **one dark widening band**, a destroyed nail or a non-healing fold for biopsy.",
+            "Clear toenail needs **12-18 months**; tell the patient on day one.",
+            "Stop terbinafine for **jaundice, rash or ALT over 3 times normal**.",
+            "**Relapse is common**; treat tinea pedis, shoes and family.",
+            "**BAD 2026** accepts no treatment when risk is greater than benefit.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs for nail disease",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Terbinafine", "250 mg oral once daily", "6 weeks fingers, 12 weeks toes", "Taste loss, rash, liver injury"],
+            ["Itraconazole", "200 mg oral twice daily, 1 week a month", "2 pulses fingers, 3 toes", "Heart failure, statin and rifampicin interaction"],
+            ["Fluconazole", "150 mg oral weekly", "6-12 months", "Liver enzymes, warfarin interaction"],
+            ["Amorolfine 5%", "Lacquer once weekly", "6 months fingers, 9-12 toes", "Local burning"],
+            ["Ciclopirox 8%", "Lacquer once daily", "Up to 48 weeks", "Low cure rate; use in pregnancy"],
+            ["Betamethasone 0.1% or tacrolimus 0.1%", "Topical twice daily to fold", "2-3 weeks or more", "Exclude pus and herpes"],
+          ],
+        },
+        {
+          heading: "Nail signs of systemic disease",
+          columns: ["Sign", "Look", "Think of"],
+          rows: [
+            ["Clubbing", "Angle over 180 degrees", "Lung cancer, bronchiectasis, endocarditis, cirrhosis"],
+            ["Koilonychia", "Spoon", "Iron deficiency"],
+            ["Terry", "White, pink tip band", "Cirrhosis"],
+            ["Lindsay", "Half and half", "CKD"],
+            ["Muehrcke", "Paired bands, blanch", "Albumin under 2.2 g/dL"],
+            ["Mees", "Single band, grows out", "Arsenic, thallium"],
+            ["Splinters", "Thin red lines", "Trauma, endocarditis"],
+            ["Azure lunula", "Blue base", "Wilson disease"],
+          ],
+        },
+        {
+          heading: "Fungus, psoriasis or lichen planus",
+          columns: ["Feature", "Onychomycosis", "Psoriasis", "Lichen planus"],
+          rows: [
+            ["Nails", "Few, toes", "Many", "Many, fingers"],
+            ["Plate", "Yellow, crumbly", "Pits", "Thin, ridged"],
+            ["Special sign", "Subungual debris", "Oil drop", "Dorsal pterygium"],
+            ["Elsewhere", "Tinea pedis", "Scalp, joints", "Mouth, wrists"],
+            ["KOH", "Positive", "Usually negative", "Negative"],
+          ],
+        },
+      ],
+      remember: [
+        "**No mycology, no tablets.**",
+        "Terbinafine: **6 weeks fingers, 12 weeks toes**.",
+        "**Muehrcke stays, Mees moves.**",
+        "Acute paronychia: **blade**. Chronic paronychia: **gloves and steroid**.",
+        "Proximal white nail: **HIV test**.",
+        "Melanoma **ABCDEF**: Age, Band, Change, Digit, Extension, Family.",
+        "Clubbing in a smoker with COPD is **lung cancer until disproved**.",
+      ],
+    },
+  },
 };
 
 export default revision;

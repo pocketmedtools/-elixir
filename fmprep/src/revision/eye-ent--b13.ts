@@ -220,6 +220,432 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "eye-ent-adenoid-hypertrophy": {
+    checked: "2026-10",
+    updated: [
+      "ATS 2024: persistent OSA after adenotonsillectomy - sleep endoscopy, CPAP, maxillary expansion",
+      "PATS trial 2023: surgery for mild sleep-disordered breathing is a shared decision",
+      "MIST trial 2023: nasal steroid no better than saline for uncomplicated snoring",
+      "CDSCO 2023 and gazette 2025: no chlorpheniramine-phenylephrine under 4 years",
+      "MHRA April 2026: decongestant sprays for 5 days at most",
+    ],
+    master: {
+      heading: "Master revision table - Adenoid hypertrophy and snoring in children",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Enlarged **nasopharyngeal tonsil**; largest at 3-7 years; shrinks from puberty."],
+        ["Burden", "Habitual snoring about 1 in 10; proven OSA **1-5%**. Indian questionnaire survey 9.6% (Goyal 2018)."],
+        ["Causes", "Physiological, infection, **allergy**, smoke, obesity; Down syndrome and craniofacial disease."],
+        ["Mechanism", "Nasal block, tube block, collapse in **REM sleep**, hypoxaemia, arousals."],
+        ["Grading", "Endoscopic I-IV; A/N ratio **above 0.8**; Brodsky 1-4; **AHI 1, 5, 10** for mild, moderate, severe."],
+        ["Features", "Mouth breathing, hyponasal voice, snoring, pauses, glue ear, enuresis, hyperactivity, poor growth."],
+        ["Examination", "Adenoid facies, cold spatula, tonsil grade, **submucous cleft**, ears, BP, loud P2."],
+        ["Tests", "Endoscopy or lateral X-ray; tympanometry; **polysomnography is the reference test**."],
+        ["OPD treatment", "Saline, smoke-free home, **mometasone 50 mcg per nostril OD, 6-12 weeks**; montelukast second line."],
+        ["Surgery", "**Adenotonsillectomy for OSA**; adenoidectomy for obstruction, adenoiditis, effusion at 4 years or older."],
+        ["Contraindications", "**Cleft or submucous cleft**, bleeding disorder, acute infection."],
+        ["Complications", "Bleeding, velopharyngeal insufficiency, Grisel syndrome, regrowth; persistent OSA up to 40%."],
+        ["Follow-up", "6-8 weeks after surgery; repeat sleep study if severe, obese or syndromic."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "The snoring child in the OPD",
+        steps: [
+          { label: "Snores on 3 or more nights a week", detail: "Ask for a 1-2 minute sleep video" },
+          { label: "Awake hypoxaemia or heart failure?", detail: "Yes: admit, oxygen, ENT and PICU; no sedation", tone: "warn" },
+          { label: "Pauses, poor growth, under 2 years or syndrome?", detail: "Yes: refer ENT early with a sleep study", tone: "decision" },
+          { label: "Examine nose, tonsils, palate, ears, BP, growth", detail: "Add tympanometry or audiometry" },
+          { label: "Mild disease: saline, treat allergy, nasal steroid", detail: "Mometasone 50 mcg per nostril once daily, 6-12 weeks" },
+          { label: "Review", detail: "Better: stop and observe. Not better: refer", tone: "decision" },
+          { label: "Proven OSA: adenotonsillectomy", detail: "Recheck at 6-8 weeks", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment ladder for paediatric OSA",
+        steps: [
+          { label: "Watchful waiting and saline", detail: "Primary snoring or mild disease, normal growth" },
+          { label: "Nasal steroid for 6-12 weeks", detail: "Mild OSA or allergic rhinitis" },
+          { label: "Adenotonsillectomy", detail: "First line for OSA with large tonsils and adenoids", tone: "good" },
+          { label: "Overnight monitoring", detail: "Under 3 years, AHI 10 or more, or lowest saturation below 80%", tone: "warn" },
+          { label: "Persistent OSA: find the site", detail: "Sleep endoscopy, then CPAP, lingual tonsillectomy or maxillary expansion" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "OSA in children and adults",
+        columns: ["Feature", "Child", "Adult"],
+        rows: [
+          ["Main cause", "Tonsils and adenoids", "Obesity, narrow pharynx"],
+          ["Daytime picture", "Hyperactive, inattentive", "Sleepy"],
+          ["Abnormal AHI", "1 or more", "5 or more"],
+          ["Severe AHI", "10 or more", "30 or more"],
+          ["First-line treatment", "Adenotonsillectomy", "CPAP and weight loss"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "The adenoid is the **nasopharyngeal tonsil** on the roof and back wall.",
+            "It is relatively largest at **3-7 years** and shrinks from puberty.",
+            "It has **no capsule and no crypts**, so it can regrow.",
+            "Snoring on **3 or more nights a week** is habitual snoring.",
+            "Proven OSA affects **1-5%** of children.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Normal childhood growth and **repeated infection**.",
+            "**Allergic rhinitis**, smoke exposure and overcrowding.",
+            "**Obesity**, the main reason OSA persists after surgery.",
+            "Down syndrome, craniofacial disease and neuromuscular disease.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Nasal block causes **mouth breathing**, a narrow palate and crowded teeth.",
+            "Eustachian tube block causes **glue ear** and hearing loss.",
+            "Muscle tone falls in **REM sleep**, so the airway collapses.",
+            "Repeated hypoxaemia raises blood pressure and can cause **cor pulmonale**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Nose: mouth breathing, discharge, **hyponasal voice**.",
+            "Ear: hearing loss, repeated otitis.",
+            "Night: snoring, **pauses, gasping**, sweating, bed-wetting.",
+            "Day: **hyperactive and inattentive**, morning headache.",
+            "Sleep questionnaire score of **0.33 or more** is positive.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Look for **adenoid facies** and a high-arched palate.",
+            "**Cold spatula test** shows less misting.",
+            "Look for a **bifid uvula and palatal notch**: submucous cleft.",
+            "Grade tonsils, examine drums, plot BMI, measure BP.",
+            "A **normal awake examination does not exclude OSA**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Nasal endoscopy** gives the best view.",
+            "Lateral X-ray: A/N ratio **above 0.8** is enlarged.",
+            "**Polysomnography**: AHI 1 or more is abnormal, 10 or more is severe.",
+            "Sleep study before surgery if **under 2 years**, obese or syndromic.",
+            "Add **tympanometry** and audiometry.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Smoke-free home, weight control and **saline**.",
+            "**Mometasone 50 mcg** per nostril once daily for 6-12 weeks.",
+            "Montelukast is second line; warn about **mood and behaviour change**.",
+            "Antibiotics **do not shrink** adenoids.",
+            "No decongestant drops beyond **5 days**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Adenotonsillectomy** is first line for OSA with large tonsils.",
+            "CHAT: sleep study normal in **79% v 46%** with waiting.",
+            "Adenoidectomy for persistent block, adenoiditis or **effusion at 4 years or older**.",
+            "Avoid in **cleft palate**, bleeding disorder or acute infection.",
+            "Dexamethasone in theatre; paracetamol and ibuprofen after; **no codeine under 12**.",
+            "Stay overnight if **under 3 years or severe OSA**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Frequent swallowing after surgery means **hidden bleeding**.",
+            "**Secondary bleed** is usual on days 5-10.",
+            "Hypernasal speech means **velopharyngeal insufficiency**.",
+            "Torticollis after surgery means **Grisel syndrome**.",
+            "Awake saturation below **92%** or loud P2: admit.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer early for **witnessed apnoea**, poor growth or syndromes.",
+            "Refer after 6-12 weeks if treatment fails.",
+            "Review **6-8 weeks** after surgery.",
+            "OSA persists in **up to 40%**; consider CPAP or maxillary expansion (ATS 2024).",
+            "Down syndrome: sleep study **by 4 years** for all.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drug table",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Saline", "2-3 drops or sprays, 2-3 times daily", "6 weeks", "None important"],
+            ["Mometasone spray", "50 mcg per nostril OD", "6-12 weeks", "Epistaxis; monitor height"],
+            ["Montelukast", "4 mg (2-5 y), 5 mg (6-14 y) at night", "Up to 12 weeks", "Mood change, nightmares: stop"],
+            ["Paracetamol", "15 mg/kg every 6 h", "5-7 days after surgery", "Max 60 mg/kg/day"],
+            ["Ibuprofen", "10 mg/kg every 6-8 h", "5-7 days after surgery", "Avoid if dehydrated"],
+          ],
+        },
+        {
+          heading: "Blocked nose in a child",
+          columns: ["Condition", "Clue", "Test"],
+          rows: [
+            ["Adenoid", "Bilateral, mouth breathing, glue ear", "Endoscopy or X-ray"],
+            ["Allergic rhinitis", "Itch, sneeze, pale turbinates", "Clinical"],
+            ["Foreign body", "One side, foul discharge", "Look and remove"],
+            ["Choanal atresia", "Newborn, better on crying", "Catheter, CT"],
+            ["Angiofibroma", "Teenage boy, epistaxis", "CT or MRI, no biopsy"],
+          ],
+        },
+        {
+          heading: "OSA severity in children",
+          columns: ["Grade", "AHI per hour", "Action"],
+          rows: [
+            ["Normal", "Under 1", "Reassure, observe"],
+            ["Mild", "1 to under 5", "Watch or nasal steroid; surgery if symptomatic"],
+            ["Moderate", "5 to under 10", "Adenotonsillectomy"],
+            ["Severe", "10 or more", "Adenotonsillectomy with overnight stay"],
+          ],
+        },
+      ],
+      remember: [
+        "**ADENOID**: Apnoea, Deafness, Enuresis, Nasal voice, Open mouth, Infections, Development slowed.",
+        "**Child AHI 1, adult AHI 5.**",
+        "**Sleepy adult, hyperactive child.**",
+        "**Palate before curette.**",
+        "**CHAT 79 v 46.**",
+        "Hyponasal before surgery, hypernasal after.",
+        "Adenotonsillectomy for **OSA**, adenoid alone for **ears**.",
+      ],
+    },
+  },
+  "eye-ent-deviated-septum-nasal-obstruction": {
+    checked: "2026-10",
+    updated: [
+      "MHRA April 2026: xylometazoline and oxymetazoline limited to 5 days (was 7)",
+      "NAIROS trial, BMJ 2023: septoplasty better than nasal steroid and saline",
+      "ARIA-EAACI 2024-2025: combined antihistamine-steroid spray suggested over either alone",
+      "EMA 2024: pseudoephedrine contraindicated in severe hypertension and severe kidney disease",
+      "FDA November 2024: proposal to remove oral phenylephrine as ineffective",
+    ],
+    master: {
+      heading: "Master revision table - Deviated septum and chronic nasal obstruction",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Blocked nose for **12 weeks or more**; DNS is septal displacement that matters only if it causes symptoms."],
+        ["Causes of DNS", "**Trauma** (birth, childhood, adult), developmental, hereditary, pressure from a mass."],
+        ["Other causes", "Turbinates, valve, polyps, tumour; allergic, vasomotor and **decongestant-induced** rhinitis; drugs."],
+        ["Mechanism", "Resistance varies with radius to the fourth power; **valve is the narrowest point**; opposite turbinate enlarges."],
+        ["Types", "Caudal, C-shaped, S-shaped, spur, thickened. NOSE: 5-25, 30-50, 55-75, 80-100."],
+        ["History", "Side, constant or alternating, trauma, itch, smell, **drops and duration**, alarm signs."],
+        ["Examination", "Spatula, tip lift, **Cottle and modified Cottle**, rhinoscopy before and after decongestion."],
+        ["Tests", "Clinical diagnosis; endoscopy; **CT not routine**; no plain sinus X-ray."],
+        ["OPD treatment", "Saline, **mometasone or fluticasone 100 mcg per nostril OD, 6-8 weeks**; reassure if no symptoms."],
+        ["Decongestant misuse", "Stop, steroid spray, saline, one nostril first; review at 1 week. **Limit 5 days.**"],
+        ["Surgery", "**Septoplasty** after failed medical trial; NAIROS SNOT-22 19.9 v 39.5."],
+        ["Emergencies", "**Septal haematoma: drain the same day**; abscess: admit, IV antibiotics."],
+        ["Complications", "Perforation, saddle nose, adhesions, haematoma, residual deviation."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Blocked nose for 12 weeks or more",
+        steps: [
+          { label: "Alarm signs?", detail: "One-sided with blood, eye signs, numb cheek, black crust: urgent ENT", tone: "warn" },
+          { label: "Recent injury?", detail: "Check both sides of the septum; haematoma needs same-day drainage", tone: "warn" },
+          { label: "Drops used for more than 5 days?", detail: "Yes: withdraw and start nasal steroid", tone: "decision" },
+          { label: "Examine, decongest, look again at 10 minutes", detail: "Improves: mucosal. No change: structural", tone: "decision" },
+          { label: "Saline and nasal steroid for 6-8 weeks", detail: "Mometasone or fluticasone 100 mcg per nostril once daily" },
+          { label: "Review symptoms and NOSE score", detail: "Better: step down. Still blocked: refer ENT", tone: "decision" },
+          { label: "Endoscopy and septoplasty if DNS fits", detail: "Add turbinate or valve surgery when needed", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Getting a patient off decongestant drops",
+        steps: [
+          { label: "Explain the rebound", detail: "The spray now causes the blockage" },
+          { label: "Start steroid spray and saline on day 1", detail: "Fluticasone or mometasone 100 mcg per nostril once daily" },
+          { label: "Stop drops, one nostril first if needed", detail: "Second nostril a week later" },
+          { label: "Contact at 1 week", detail: "Hardest time; most relapses occur now", tone: "warn" },
+          { label: "Treat the original cause", detail: "Allergy, DNS or polyps; refer if still blocked", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Structural or mucosal blockage?",
+        columns: ["Feature", "Structural (DNS)", "Mucosal (rhinitis)"],
+        rows: [
+          ["Side", "Constant, one-sided", "Both or alternating"],
+          ["Itch and sneeze", "Absent", "Common in allergy"],
+          ["Turbinates", "Large on the opposite side", "Pale (allergy) or red (drops)"],
+          ["Decongestion test", "Little change", "Clear improvement"],
+          ["Treatment", "Septoplasty if symptomatic", "Steroid spray, stop drops"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Chronic nasal obstruction lasts **12 weeks or more**.",
+            "A **straight septum is uncommon**; many deviations cause no symptoms.",
+            "Mucosal disease is commoner than structural disease in the OPD.",
+            "Always ask about **over-the-counter drops**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Trauma** is the main cause of DNS, including birth injury.",
+            "Unequal facial growth also bends the septum.",
+            "Other blocks: turbinate, **nasal valve**, polyp, tumour.",
+            "Mucosal: allergic, vasomotor, pregnancy, **decongestant overuse**.",
+            "Drugs: alpha-blockers, beta-blockers, ACE inhibitors, oestrogens.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Resistance depends on **radius to the fourth power**.",
+            "The **internal nasal valve** (10-15 degrees) is the narrowest point.",
+            "The turbinate on the wide side enlarges: **paradoxical obstruction**.",
+            "Long decongestant use causes **tachyphylaxis and rebound swelling**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Constant one-sided** block suggests structural disease.",
+            "**Alternating** block suggests mucosal disease.",
+            "Itch and sneeze suggest **allergy**.",
+            "Relief for only an hour or two suggests **rebound**.",
+            "DNS may also cause epistaxis, headache and snoring.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "**Lift the nasal tip** to see caudal dislocation.",
+            "**Cottle test** checks the valve; the modified test is more specific.",
+            "Look again **10 minutes after decongestant**.",
+            "Pale turbinate: allergy. **Beefy red**: drops. Grey and insensitive: polyp.",
+            "After trauma examine **both sides** of the septum.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "DNS is a **clinical diagnosis**.",
+            "**Endoscopy** shows posterior deviation, polyps and masses.",
+            "**CT is not routine** before septoplasty.",
+            "Plain sinus X-ray is not advised.",
+            "NOSE score of **30 or more** means at least moderate symptoms.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "No symptoms: **reassure**, no treatment.",
+            "**Saline** once or twice daily with boiled, cooled water.",
+            "**Mometasone or fluticasone 100 mcg** per nostril once daily for 6-8 weeks.",
+            "Severe allergy: azelastine-fluticasone spray twice daily.",
+            "Decongestant spray for **5 days at most**.",
+            "Rebound: **stop drops**, steroid spray, saline, review at 1 week.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Septoplasty** if symptoms match the deviation and medicines fail.",
+            "NAIROS: SNOT-22 **19.9 v 39.5** at 6 months.",
+            "SMR only after growth ends, about **17-18 years**.",
+            "Reduce large turbinates; avoid total turbinectomy.",
+            "**Septal haematoma**: drain the same day, pack, antibiotics.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Pregnancy: saline, strips, **budesonide spray**; no oral decongestant.",
+            "Hypertension and heart disease: **avoid pseudoephedrine**.",
+            "Children: treat allergy and adenoids first.",
+            "Diabetic with black crust: **mucormycosis** until excluded.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Same day: **haematoma, abscess, eye signs, black crust**.",
+            "Within 2 weeks: **one-sided block with blood**.",
+            "Routine: no better after 6-8 weeks of correct treatment.",
+            "Recheck the septum **2-3 days after nasal injury**.",
+            "MHRA 2026 cut decongestant use from 7 to **5 days**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drug table",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Mometasone spray", "100 mcg per nostril OD", "6-8 weeks, then halve", "Epistaxis, crusting"],
+            ["Fluticasone spray", "100 mcg per nostril OD", "6-8 weeks, then halve", "Avoid with ritonavir"],
+            ["Azelastine-fluticasone", "1 spray per nostril BD", "While symptomatic", "Bitter taste, drowsiness"],
+            ["Xylometazoline 0.1%", "1 spray per nostril, up to TDS", "5 days at most", "Rebound; not with MAO inhibitors"],
+            ["Cetirizine", "10 mg oral OD", "While symptomatic", "Drowsy; little effect on block"],
+          ],
+        },
+        {
+          heading: "Septoplasty and SMR",
+          columns: ["Feature", "Septoplasty", "SMR"],
+          rows: [
+            ["Principle", "Reposition", "Remove"],
+            ["Incision", "Freer, caudal edge", "Killian, 5 mm behind"],
+            ["Caudal dislocation", "Correctable", "Not correctable"],
+            ["Children", "Selected cases", "Avoid"],
+            ["Perforation", "Less", "More"],
+          ],
+        },
+        {
+          heading: "Common causes compared",
+          columns: ["Cause", "Clue", "Action"],
+          rows: [
+            ["DNS", "Constant one side", "Medical trial, septoplasty"],
+            ["Allergic rhinitis", "Itch, pale turbinates", "Steroid spray"],
+            ["Rhinitis medicamentosa", "Daily drops, red mucosa", "Stop drops"],
+            ["Polyp", "Loss of smell", "Steroid spray, ENT"],
+            ["Tumour", "One-sided, blood", "Urgent ENT"],
+          ],
+        },
+      ],
+      remember: [
+        "**Five days, then stop.**",
+        "**Constant is structural, changing is mucosal.**",
+        "**Pale is allergy, red is drops, grey is polyp.**",
+        "**SMR sacrifices, septoplasty saves.**",
+        "**Paradoxical block**: the wide side feels blocked.",
+        "**Both sides of the septum** after every nasal injury.",
+        "NAIROS: **20 points better**; 9 points is meaningful.",
+      ],
+    },
+  },
 };
 
 export default revision;

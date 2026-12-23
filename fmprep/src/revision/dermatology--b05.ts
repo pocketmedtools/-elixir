@@ -425,6 +425,432 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "dermatology-lichen-planus": {
+    checked: "2026-10",
+    updated: [
+      "European S1 guideline 2020 (still current): potent topical steroid first, systemic steroid, acitretin or phototherapy if extensive",
+      "WHO Collaborating Centre consensus 2021: oral lichen planus is an oral potentially malignant disorder",
+      "Meta-analysis 2024: malignant change 1.43% in oral lichen planus, about 5% with dysplasia",
+      "Cochrane 2020: low-certainty evidence that topical steroid relieves oral pain",
+      "JAK inhibitors (baricitinib phase 2) promising but off-label",
+    ],
+    master: {
+      heading: "Lichen planus - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Chronic T-cell interface dermatitis of skin, mucosa, hair and nails; six Ps with Wickham striae"],
+        ["Who", "30-60 years; skin under 1%, oral about 1%; half of skin patients have mouth lesions"],
+        ["Causes", "Unknown antigen; drugs, hepatitis C (weak link in India), dental metals, betel quid, trauma"],
+        ["Mechanism", "Interferon, CXCL9/10, CD8 T cells kill basal cells; Civatte bodies; pigment incontinence"],
+        ["Types", "Classic, hypertrophic, annular, linear, actinic, pigmentosus, bullous, oral, genital, scalp, nail"],
+        ["Oral types", "Reticular, papular, plaque-like, atrophic, erosive, bullous"],
+        ["Differentials", "Lichenoid drug eruption, psoriasis, syphilis; mouth: leukoplakia, candida, pemphigus, carcinoma"],
+        ["Tests", "Clinical; biopsy if erosive or doubtful; RPR or VDRL, glucose, lipids; hepatitis C if risk or erosive oral"],
+        ["Skin treatment", "Clobetasol 0.05% for 2-4 weeks; intralesional triamcinolone for thick plaques"],
+        ["Extensive disease", "Prednisolone 30-40 mg with taper, NB-UVB, acitretin 25-30 mg, hydroxychloroquine, methotrexate"],
+        ["Oral treatment", "None if painless; triamcinolone paste or betamethasone rinse; tacrolimus second line"],
+        ["Prognosis", "Skin clears in 12-18 months in most; oral persists; cancer about 1.4%"],
+        ["Follow-up", "Oral review every 6-12 months for life; biopsy any ulcer over 2-3 weeks"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Itchy purple papules - diagnosis",
+        steps: [
+          { label: "Flat, polygonal, shiny papules with white lines?", detail: "Classic lichen planus - clinical diagnosis", tone: "decision" },
+          { label: "Look in mouth, scalp, nails and genitals", detail: "Scarring sites need early referral" },
+          { label: "Trunk or sun-exposed, scaly, no striae?", detail: "List all drugs of the last 12 months: lichenoid eruption", tone: "decision" },
+          { label: "Palms, soles or nodes involved?", detail: "RPR or VDRL with treponemal test", tone: "warn" },
+          { label: "Atypical, erosive or changing", detail: "Biopsy; add immunofluorescence if blisters or erosions", tone: "warn" },
+          { label: "Classic: treat and review at 4 weeks", detail: "Clobetasol 0.05% ointment", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Skin lichen planus treatment ladder",
+        steps: [
+          { label: "Very potent topical steroid", detail: "Clobetasol 0.05% once or twice daily for 2-4 weeks" },
+          { label: "Thick shin plaques", detail: "Occlusion or triamcinolone 10 mg/mL into plaque every 4 weeks" },
+          { label: "Generalised: short systemic steroid or NB-UVB", detail: "Prednisolone 30-40 mg daily 2-4 weeks, taper; UVB 2-3 times weekly", tone: "decision" },
+          { label: "Relapsing: steroid-sparing drug", detail: "Acitretin 25-30 mg, hydroxychloroquine, methotrexate 10-15 mg weekly", tone: "decision" },
+          { label: "No acitretin or methotrexate in pregnancy", detail: "Acitretin: contraception for 3 years after stopping", tone: "warn" },
+          { label: "Clear: stop steroid, treat pigment with sunscreen", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Oral lichen planus - what to do",
+        root: "Bilateral white lacy lesions that do not rub off",
+        arms: [
+          { label: "Painless reticular", tone: "good", steps: ["No drug", "Stop tobacco and betel quid", "Review every 6-12 months"] },
+          { label: "Painful or erosive", tone: "decision", steps: ["Biopsy", "Triamcinolone paste or betamethasone rinse", "Prevent thrush", "Review every 3-6 months"] },
+          { label: "Ulcer, lump or dysplasia", tone: "warn", steps: ["Urgent biopsy", "Refer to oral or head-neck surgery"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Lichen planus** is a T-cell attack on basal cells of skin, mouth, hair and nails.",
+            "Usual age is **30-60 years**.",
+            "**Half** of patients with skin disease also have mouth lesions.",
+            "It is **not contagious**; oral disease can rarely become cancer.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Drugs**: ACE inhibitor, beta-blocker, thiazide, antimalarial, antituberculous drugs, NSAID, PD-1 inhibitor.",
+            "**Hepatitis C** is linked in some countries; Indian studies show little or no link.",
+            "**Dental metal and betel quid** cause local mouth lesions.",
+            "**Trauma** gives lesions in scratch lines (Koebner).",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**CD8 T cells** kill basal keratinocytes under interferon signals.",
+            "Dead cells are **Civatte bodies**.",
+            "**Hypergranulosis** gives Wickham striae.",
+            "**Pigment incontinence** leaves long-lasting dark marks.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Skin: **classic, hypertrophic, annular, linear, actinic, pigmentosus, bullous**.",
+            "Mouth: **reticular** is commonest; **erosive** is painful and riskier.",
+            "Scalp: **lichen planopilaris** scars.",
+            "Nail: **pterygium** is permanent.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "**Six Ps**: pruritic, purple, polygonal, planar, papules, plaques.",
+            "Sites: **flexor wrists**, ankles, lower back, genitals.",
+            "**Wickham striae** show better with a drop of oil.",
+            "Mouth: **lacy white lines** on both cheeks that do not rub off.",
+            "Always check **scalp, nails and genitals**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Classic disease is a **clinical diagnosis**.",
+            "**Biopsy** erosive, plaque-like, changing or doubtful lesions.",
+            "Histology: **saw-tooth ridges**, hypergranulosis, band-like lymphocytes.",
+            "**Eosinophils and parakeratosis** point to a drug.",
+            "**RPR or VDRL** if atypical; hepatitis C test if risk or erosive mouth disease.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Clobetasol 0.05%** once or twice daily for 2-4 weeks.",
+            "Thick plaques: **triamcinolone 10 mg/mL** injected every 4 weeks.",
+            "**Stop the suspect drug** with the prescriber's agreement.",
+            "Painful mouth: **triamcinolone 0.1% paste** 2-3 times daily after food.",
+            "Painless mouth lines need **review only**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Generalised: **prednisolone 30-40 mg daily** for 2-4 weeks, then taper.",
+            "**NB-UVB** 2-3 times weekly is safe in pregnancy.",
+            "**Acitretin 25-30 mg** daily has the best trial evidence.",
+            "Others: **hydroxychloroquine**, methotrexate weekly, oral mini pulse.",
+            "Mouth second line: **tacrolimus 0.1%**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Oral cancer** develops in about 1.4%; about 5% with dysplasia.",
+            "Risk is higher with **tongue, erosive type, tobacco and alcohol**.",
+            "**Mouth ulcer over 2-3 weeks** needs urgent biopsy.",
+            "**Difficulty swallowing** suggests oesophageal disease.",
+            "Fever with erosions after a drug is **SJS/TEN** until excluded.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Skin clears in **12-18 months** in most patients.",
+            "Oral review every **6-12 months for life**; 3-6 months if erosive.",
+            "**Refer** scalp, nail, genital, erosive or generalised disease.",
+            "Stop **tobacco and betel quid**; quitline 1800-11-2356.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Clobetasol 0.05%", "Topical 1-2 times daily", "2-4 weeks", "Atrophy; not on face or folds"],
+            ["Triamcinolone 0.1% paste", "Mouth 2-3 times daily after food", "2-4 weeks", "Thrush"],
+            ["Betamethasone rinse", "0.5 mg in 10-20 mL, rinse and spit", "Until healed", "Thrush; do not swallow"],
+            ["Prednisolone", "30-40 mg oral daily", "2-4 weeks, then taper", "Glucose, BP, infection"],
+            ["Acitretin", "25-30 mg oral daily", "8-12 weeks", "No pregnancy for 3 years; lipids, liver"],
+            ["Hydroxychloroquine", "200-400 mg daily, up to 5 mg/kg", "3-6 months", "Eye checks; may cause lichenoid rash"],
+            ["Methotrexate", "10-15 mg oral once weekly", "Review at 3 months", "Marrow, liver; not in pregnancy"],
+          ],
+        },
+        {
+          heading: "Lichen planus versus lichenoid drug eruption",
+          columns: ["Feature", "Lichen planus", "Drug eruption"],
+          rows: [
+            ["Sites", "Wrists, ankles, genitals", "Trunk, sun-exposed skin"],
+            ["Striae", "Present", "Usually absent"],
+            ["Mouth", "Often involved", "Usually spared"],
+            ["Biopsy", "No parakeratosis", "Eosinophils, parakeratosis"],
+            ["Course", "1-2 years", "Weeks to months after stopping"],
+          ],
+        },
+        {
+          heading: "White patch in the mouth",
+          columns: ["Condition", "Clue", "Action"],
+          rows: [
+            ["Lichen planus", "Lacy, both cheeks", "Review; biopsy if erosive"],
+            ["Leukoplakia", "Single plaque, tobacco", "Biopsy"],
+            ["Candidiasis", "Rubs off", "KOH, glucose, HIV"],
+            ["Submucous fibrosis", "Stiff bands, small opening", "Stop areca nut, refer"],
+            ["Carcinoma", "Hard ulcer over 2-3 weeks", "Urgent biopsy"],
+          ],
+        },
+      ],
+      remember: [
+        "Six Ps: pruritic, purple, polygonal, planar, papules, plaques.",
+        "See the wrist, check the mouth.",
+        "Koebner trio: psoriasis, lichen planus, vitiligo.",
+        "Hypergranulosis gives Wickham striae; saw-tooth ridges give the exam mark.",
+        "Eosinophils mean a drug.",
+        "Skin LP leaves in 1-2 years; oral LP stays.",
+        "Pterygium and scarring hair loss do not come back.",
+      ],
+    },
+  },
+  "dermatology-pityriasis-rosea": {
+    checked: "2026-10",
+    updated: [
+      "Cochrane 2019 (14 trials): aciclovir probably improves rash; erythromycin probably reduces itch",
+      "Network meta-analysis 2024: only oral steroid, alone or with antihistamine, beat placebo for itch",
+      "WHO 2024: updated syphilis treatment in pregnancy, testing and partner services",
+      "CDC 2021 (still current): benzathine penicillin 2.4 million units IM once for secondary syphilis",
+      "Reviews 2022-2024: pityriasis rosea and look-alike rashes occur after COVID-19 and its vaccines",
+    ],
+    master: {
+      heading: "Pityriasis rosea and papulosquamous disorders - the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Acute self-limiting scaly eruption: herald patch, then Christmas-tree rash with collarette scale"],
+        ["Papulosquamous list", "Psoriasis, PR, lichen planus, PRP, parapsoriasis, pityriasis lichenoides, syphilis, tinea, drug, lupus"],
+        ["Who", "10-35 years; about 0.68 per 100 skin patients; second attacks uncommon"],
+        ["Cause", "HHV-7 and HHV-6 reactivation; drugs and vaccines give a look-alike rash"],
+        ["Herald patch", "Single oval 2-5 cm scaly patch on trunk, days to 2 weeks before the rash"],
+        ["Rash", "Oval plaques, collarette scale, T-shirt and shorts area, palms and soles spared"],
+        ["Atypical", "Inverse, papular, vesicular, purpuric, unilateral, relapsing, persistent"],
+        ["Must exclude", "Secondary syphilis: palms, soles, nodes, mucous patches; RPR or VDRL, dilute for prozone"],
+        ["Other tests", "KOH, HIV, pregnancy test; biopsy if purpuric or beyond 12 weeks"],
+        ["Treatment", "Explain, emollient, antihistamine, mild topical steroid for 1-2 weeks"],
+        ["If severe and early", "Aciclovir 800 mg five times daily for 7 days; NB-UVB"],
+        ["Pregnancy", "Onset before 15 weeks: possible miscarriage risk, evidence conflicts; obstetric review"],
+        ["Prognosis", "Clears in 6-8 weeks without scars; pigmentation for months"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Scaly truncal rash in a young adult",
+        steps: [
+          { label: "Fever, erythroderma, necrosis or facial swelling?", detail: "Not pityriasis rosea - admit", tone: "warn" },
+          { label: "Palms, soles, nodes or mucous patches?", detail: "RPR or VDRL with treponemal test; HIV test", tone: "warn" },
+          { label: "Herald patch, then oval lesions along skin lines?", detail: "Pityriasis rosea; still do serology if sexually active", tone: "decision" },
+          { label: "Ring with active outer edge?", detail: "KOH for tinea", tone: "decision" },
+          { label: "Drop-like papules after sore throat?", detail: "Guttate psoriasis", tone: "decision" },
+          { label: "New drug, no herald patch, itchy?", detail: "Drug eruption - stop the drug", tone: "decision" },
+          { label: "Lasts over 12 weeks", detail: "Biopsy: pityriasis lichenoides or mycosis fungoides", tone: "warn" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Pityriasis rosea treatment ladder",
+        steps: [
+          { label: "Explain and wait", detail: "Clears in 6-8 weeks; not ringworm, not contagious", tone: "good" },
+          { label: "Relieve itch", detail: "Emollient, cetirizine 10 mg daily, calamine" },
+          { label: "Itchy lesions: mild to moderate steroid", detail: "Hydrocortisone 1% or mometasone 0.1% once daily, 1-2 weeks" },
+          { label: "Severe and in the first week: aciclovir", detail: "800 mg five times daily for 7 days", tone: "decision" },
+          { label: "Severe and persistent itch", detail: "NB-UVB by dermatologist", tone: "decision" },
+          { label: "Beyond 12 weeks", detail: "Refer and biopsy", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Pityriasis rosea and its two great mimics",
+        columns: ["Feature", "Pityriasis rosea", "Secondary syphilis", "Tinea corporis"],
+        rows: [
+          ["First sign", "Herald patch", "Painless genital ulcer", "Single ring"],
+          ["Palms and soles", "Spared", "Involved", "Separate tinea possible"],
+          ["Itch", "Mild to moderate", "Usually none", "Marked"],
+          ["Scale", "Collarette, inside edge", "Fine, coppery papules", "Active outer edge"],
+          ["Test", "Serology negative", "RPR or VDRL reactive", "KOH hyphae"],
+          ["Treatment", "Symptom relief", "Benzathine penicillin", "Antifungal"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Pityriasis rosea** is an acute scaly rash that clears by itself in 6-8 weeks.",
+            "Usual age is **10-35 years**.",
+            "**Papulosquamous** means scaly papules and plaques.",
+            "It is **not ringworm**, and family spread is unusual.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**HHV-7 and HHV-6** reactivation is the likely cause.",
+            "**Stress, pregnancy, infection** and COVID-19 can trigger it.",
+            "**Drugs** cause a look-alike: captopril, metronidazole, isotretinoin, terbinafine, NSAIDs, imatinib.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Herald patch**: single, oval, 2-5 cm, on the trunk.",
+            "The main rash comes **days to 2 weeks later**.",
+            "**Oval lesions with collarette scale** in a Christmas-tree pattern.",
+            "**T-shirt and shorts** area; palms and soles are spared.",
+            "In Indian skin, lesions look **brown or grey** and may be papular.",
+            "**Inverse type** involves face, armpits and groins.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Secondary syphilis**: palms, soles, nodes, mucous patches.",
+            "**Tinea corporis**: active outer edge, KOH positive.",
+            "**Guttate psoriasis**: silvery papules after sore throat.",
+            "**Pityriasis lichenoides chronica**: mica-like scale for months.",
+            "**Pityriasis rubra pilaris**: orange-red, islands of normal skin, waxy palms.",
+            "**Mycosis fungoides**: fixed atrophic patches on buttocks.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**RPR or VDRL with a treponemal test** in every sexually active patient.",
+            "**Prozone**: ask for diluted serum if suspicion is strong.",
+            "**KOH** from a single ring-shaped patch.",
+            "**HIV and pregnancy tests** when relevant.",
+            "**Biopsy** if purpuric, necrotic or beyond 12 weeks.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Explain** that it clears without scars.",
+            "**Emollient**, mild soap, cool baths and cotton clothes.",
+            "**Cetirizine 10 mg** daily for itch.",
+            "**Hydrocortisone 1%** or mometasone 0.1% once daily for 1-2 weeks.",
+            "**Stop** antifungal-steroid combination creams.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Aciclovir 800 mg** five times daily for 7 days if severe and early.",
+            "**Erythromycin** may reduce itch; azithromycin does not help.",
+            "**NB-UVB** for severe widespread itch.",
+            "**Syphilis**: benzathine penicillin 2.4 million units IM once.",
+            "Follow syphilis titre at **6 and 12 months** for a four-fold fall.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy before 15 weeks**: one study showed 62% miscarriage; a later study showed none.",
+            "Do **syphilis and HIV tests** and arrange obstetric review.",
+            "**Syphilis in pregnancy**: penicillin only, never doxycycline.",
+            "**Kidney disease**: reduce the aciclovir dose.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Dark or pale marks** may last months.",
+            "**Fever with necrotic ulcers**: severe Mucha-Habermann disease - admit.",
+            "**Over 90% body redness** is erythroderma - admit.",
+            "**Visual or hearing loss** with syphilis needs IV penicillin.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**Review at 4-6 weeks**.",
+            "**Refer** if it lasts beyond 12 weeks or in pregnancy.",
+            "**Repeat serology** in 2-4 weeks after recent exposure.",
+            "Send syphilis patients and partners to the **STI clinic and ICTC**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Cetirizine", "10 mg oral once daily", "2-4 weeks as needed", "Drowsiness; reduce in kidney disease"],
+            ["Hydrocortisone 1%", "Topical once daily", "1-2 weeks", "Atrophy if prolonged"],
+            ["Aciclovir", "800 mg oral five times daily", "7 days", "Hydrate; adjust in kidney disease"],
+            ["Erythromycin", "250 mg oral four times daily", "2 weeks", "GI upset, QT, interactions"],
+            ["Benzathine penicillin G", "2.4 million units deep IM", "Single dose (syphilis)", "Anaphylaxis, Herxheimer reaction"],
+            ["Doxycycline", "100 mg oral twice daily", "14 days (syphilis, allergy)", "Not in pregnancy"],
+          ],
+        },
+        {
+          heading: "Papulosquamous differential",
+          columns: ["Disease", "Scale", "Clue"],
+          rows: [
+            ["Pityriasis rosea", "Collarette", "Herald patch"],
+            ["Psoriasis", "Silvery, thick", "Nails, extensors"],
+            ["Lichen planus", "Little, white lines", "Purple flat papules, mouth"],
+            ["Syphilis", "Fine, coppery", "Palms and soles"],
+            ["Pityriasis versicolor", "Branny", "Scratch sign"],
+            ["Pityriasis lichenoides chronica", "Mica-like", "Crops for months"],
+            ["Pityriasis rubra pilaris", "Follicular, rough", "Islands of normal skin"],
+          ],
+        },
+        {
+          heading: "Pityriasis rosea versus look-alike drug eruption",
+          columns: ["Feature", "Pityriasis rosea", "Drug eruption"],
+          rows: [
+            ["Prodrome", "May be present", "Absent"],
+            ["Herald patch", "Usual", "Usually absent"],
+            ["Itch", "Mild to moderate", "Often marked"],
+            ["Eosinophils", "No", "Often"],
+            ["Course", "6-8 weeks", "Weeks after stopping drug"],
+          ],
+        },
+      ],
+      remember: [
+        "Herald patch, Christmas tree, gone in 6-8 weeks.",
+        "Sexually active with PR: do an RPR or VDRL.",
+        "Palms and soles mean syphilis until proved otherwise.",
+        "Scale by disease: collarette PR, silver psoriasis, bran versicolor, mica PLC.",
+        "5 Ps and 2 Ls: Psoriasis, PR, PRP, Parapsoriasis, Pityriasis lichenoides, Lichen planus, Lues.",
+        "Beyond 12 weeks it is not PR - biopsy.",
+        "No herald patch plus a new drug: suspect the drug.",
+      ],
+    },
+  },
 };
 
 export default revision;

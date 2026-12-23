@@ -2208,11 +2208,11 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Prescribing**: generic names, **legibly, preferably in capitals**, rational drugs and no unnecessary fixed-dose combinations, with the **registration number** on prescriptions, certificates and receipts. [NMC RMP Regulations 2023]",
           "**Industry relationships**: doctors and their families must not accept **gifts, travel, hospitality, cash or grants** from pharmaceutical or allied health companies - mirrored for companies by the **Uniform Code for Pharmaceutical Marketing Practices (UCPMP) 2024**. [UCPMP 2024]",
           "**Records**: maintain indoor records for **3 years** from the start of treatment and supply copies on request **within 72 hours** (IMC 2002); MLC records are kept until the case concludes. [IMC Regulations 2002]",
-          "**Advertising** is limited to name, qualifications, specialty, timings and address; **patient testimonials, before-after photographs and paid promotion** on social media are misconduct. [NMC RMP Regulations 2023]",
+          "**Advertising** is limited to name, qualifications, specialty, timings and address; **patient testimonials, before-after photographs and paid promotion** on social media are misconduct. The NMC also issued **advertising guidelines on 6 October 2026** covering doctors and hospitals - check their details against the official NMC notice. [NMC RMP Regulations 2023]",
           "A doctor may **decline to treat** an abusive or violent patient (documented and reported) but **never in an emergency**, and must not abandon a patient under care without arranging continuity. [NMC RMP Regulations 2023]",
           "**Telemedicine** follows the **Telemedicine Practice Guidelines 2020** with the same standard of care and record-keeping as in-person practice, and restricted drug lists for teleconsultation. [MoHFW 2020]",
           "**Complaints** go to the **State Medical Council**, with appeal to the **Ethics and Medical Registration Board (EMRB)** of NMC under the **NMC Act 2019**; penalties range from warning and fine to **suspension or removal from the register**. [NMC Act 2019]",
-          "**Continuing professional development**: the 2023 regulations require **50 credit hours in every 5-year cycle** for licence renewal. [NMC RMP Regulations 2023]",
+          "**Continuing professional development**: the 2023 regulations (held in abeyance) set **30 credit hours every 5 years** for licence renewal. [NMC RMP Regulations 2023]",
         ],
       },
       {

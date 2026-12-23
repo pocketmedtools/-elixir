@@ -415,6 +415,408 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "obstetrics-medications-breastfeeding": {
+    checked: "2026-10",
+    updated: [
+      "FSRH (January 2025): no feeding break after a single dose of ulipristal acetate",
+      "MHRA (2025): GLP-1 medicines not advised in breastfeeding, although injected semaglutide was not found in milk in a small study",
+      "ABM Protocol 21 (2023): breastfeeding supported on stable methadone or buprenorphine",
+      "NFHS-6 (2023-24): exclusive breastfeeding 55.8%, down from 63.7%",
+    ],
+    master: {
+      heading: "Breastfeeding and medicines on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Main message", "Most drugs are compatible; do not stop breastfeeding without checking LactMed"],
+        ["RID", "Infant dose / maternal dose per kg x 100; under 10% usually acceptable"],
+        ["Infant dose", "Milk level x 150 mL/kg/day"],
+        ["More transfer", "Small, fat-soluble, low protein binding, weak base, long half-life"],
+        ["High-risk baby", "Preterm, under 2 months, jaundiced, G6PD deficient"],
+        ["Pain", "Paracetamol, ibuprofen; never codeine or tramadol"],
+        ["Infection", "Penicillins, cephalosporins, azithromycin; metronidazole acceptable"],
+        ["Chronic disease", "Enalapril, insulin, metformin, warfarin, sertraline, levetiracetam, HRZE"],
+        ["Stop feeding", "Cytotoxics, radioactive iodine-131"],
+        ["Avoid", "Ergotamine, amiodarone, high-dose aspirin, chloramphenicol"],
+        ["Lowers milk", "Oestrogen, pseudoephedrine, cabergoline"],
+        ["No break needed", "Contrast, anaesthesia, levonorgestrel, most vaccines"],
+        ["Watch baby", "Drowsiness, poor feeding, jaundice, slow weight gain"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Can she take this drug and breastfeed?",
+        steps: [
+          { label: "Does she need the drug now?", detail: "Try local or non-drug treatment first", tone: "decision" },
+          { label: "Look it up", detail: "LactMed, e-lactancia or Hale" },
+          { label: "Is it on the stop list?", detail: "Cytotoxics or radioactive iodine: stop feeding", tone: "warn" },
+          { label: "RID under 10% and low toxicity?", detail: "If not, find a safer drug", tone: "decision" },
+          { label: "Is the baby at high risk?", detail: "Preterm, under 2 months, jaundice, G6PD", tone: "decision" },
+          { label: "Prescribe and continue breastfeeding", detail: "Lowest dose, short course, dose after a feed", tone: "good" },
+          { label: "Review the baby in 48-72 hours", detail: "Alertness, feeding, weight" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Pain relief ladder in breastfeeding",
+        steps: [
+          { label: "Paracetamol", detail: "500 mg-1 g oral 6-hourly", tone: "good" },
+          { label: "Add ibuprofen", detail: "400 mg oral 8-hourly with food" },
+          { label: "Morphine, low dose, in hospital", detail: "Short course; watch baby for drowsiness" },
+          { label: "Never codeine or tramadol", detail: "Breathing depression in the baby", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Drugs in breastfeeding",
+        root: "Maternal drug",
+        arms: [
+          { label: "Safe", tone: "good", steps: ["Paracetamol, ibuprofen", "Penicillins, cephalosporins", "Warfarin, LMWH", "Insulin, metformin", "Sertraline"] },
+          { label: "Use with care", tone: "decision", steps: ["Lamotrigine", "Lithium with specialist", "Doxycycline short course", "Metronidazole 2 g single dose"] },
+          { label: "Avoid", tone: "warn", steps: ["Cytotoxics", "Iodine-131", "Codeine, tramadol", "Ergotamine", "Amiodarone"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Most drugs are safe** in breastfeeding; stopping feeds is the commoner mistake.",
+            "WHO: feed within 1 hour, exclusively for **6 months**, and continue to 2 years.",
+            "Exclusive breastfeeding in India is **55.8%** (NFHS-6), down from 63.7%.",
+            "Babies **under 2 months** have most of the drug reactions.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Drugs enter milk by **passive diffusion** of the free part.",
+            "Small, fat-soluble, poorly bound drugs and **weak bases** pass more.",
+            "Heparin and insulin are too large; warfarin is too **protein bound**.",
+            "Drug leaves milk as blood levels fall, so **pump and dump** does not help.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**RID** is infant dose divided by maternal dose per kg, times 100.",
+            "**Under 10%** is usually acceptable; over 25% should be avoided.",
+            "Infant dose is milk level times **150 mL/kg/day**.",
+            "**Hale L1 to L5** runs from compatible to hazardous.",
+            "Toxicity matters more than RID, as with chemotherapy.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Ask the baby's **age, weight gain, jaundice and G6PD status**.",
+            "Ask about over-the-counter, herbal, tobacco and alcohol use.",
+            "**Drowsy baby** with a mother on opioids is an emergency.",
+            "**Jaundice** after sulfonamide or nitrofurantoin suggests haemolysis.",
+            "Exclude **sepsis and low glucose** before blaming a drug.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Pain**: paracetamol and ibuprofen. **Never codeine or tramadol.**",
+            "**Infection**: penicillins, cephalosporins, azithromycin.",
+            "**Allergy**: cetirizine or loratadine; avoid pseudoephedrine.",
+            "Use the lowest dose and shortest course, taken **after a feed**.",
+            "Check **LactMed**, not only the package insert.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**BP**: enalapril, nifedipine or labetalol.",
+            "**Diabetes**: insulin or metformin; avoid SGLT2 inhibitors.",
+            "**Clots**: LMWH or warfarin. **Depression**: sertraline.",
+            "**TB**: continue HRZE with pyridoxine.",
+            "**Thyroid**: levothyroxine, or carbimazole up to 20 mg a day.",
+            "**Epilepsy**: continue drugs; never stop suddenly.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "After **anaesthesia**, feed once awake.",
+            "After **contrast**, feed at once.",
+            "**Magnesium sulphate** and most IV antibiotics are compatible.",
+            "For opioid effect in the baby: support breathing, give **naloxone 0.1 mg/kg** and admit.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Combined pill**: never before 6 weeks; prefer to wait until 6 months.",
+            "**Levonorgestrel 1.5 mg** needs no feeding break.",
+            "**HIV**: ART plus exclusive breastfeeding for 6 months.",
+            "**Primaquine** only if the baby is not G6PD deficient.",
+            "**Domperidone** is off-label and can prolong QT.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Stop feeding** for cytotoxics and radioactive iodine-131.",
+            "Avoid **ergotamine, amiodarone and high-dose aspirin**.",
+            "Refer a baby with breathing pauses, poor feeding, jaundice or poor weight gain.",
+            "Refer mothers needing **lithium, clozapine or chemotherapy**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**FSRH 2025**: ulipristal no longer needs a one-week break.",
+            "**MHRA 2025**: avoid GLP-1 drugs while breastfeeding.",
+            "**ABM 2023**: feeding is supported on stable methadone or buprenorphine.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Common drugs in lactation",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Paracetamol", "500 mg-1 g oral 6-hourly", "As needed", "Maximum 4 g/day"],
+            ["Ibuprofen", "400 mg oral 8-hourly", "3-5 days", "Ulcer, kidney disease"],
+            ["Amoxicillin", "500 mg oral 8-hourly", "5-7 days", "Loose stools in baby"],
+            ["Sertraline", "50-200 mg oral daily", "6-12 months after recovery", "Baby irritable, rarely"],
+            ["Enalapril", "5-20 mg oral daily", "Long term", "Check potassium, creatinine"],
+            ["Domperidone", "10 mg oral 8-hourly, off-label", "1-2 weeks", "Long QT, macrolides"],
+            ["Cabergoline", "1 mg oral once", "Single dose to stop milk", "Hypertension, psychosis"],
+          ],
+        },
+        {
+          heading: "Safe versus avoid",
+          columns: ["Problem", "Safe", "Avoid"],
+          rows: [
+            ["Pain", "Paracetamol, ibuprofen", "Codeine, tramadol"],
+            ["Infection", "Penicillins, cephalosporins", "Chloramphenicol"],
+            ["Diabetes", "Insulin, metformin", "SGLT2 inhibitors"],
+            ["Clots", "Warfarin, LMWH", "DOACs"],
+            ["Thyroid", "Levothyroxine, carbimazole", "Radioactive iodine"],
+            ["Migraine", "Sumatriptan", "Ergotamine"],
+          ],
+        },
+        {
+          heading: "Baby's symptom and likely cause",
+          columns: ["Symptom", "Drug", "Exclude first"],
+          rows: [
+            ["Drowsy", "Opioid, benzodiazepine", "Sepsis, low glucose"],
+            ["Jaundice", "Sulfonamide, nitrofurantoin", "Blood-group mismatch, G6PD"],
+            ["Irritable", "Caffeine, fluoxetine", "Colic, hunger"],
+            ["Slow weight gain", "Oestrogen, pseudoephedrine", "Poor latch"],
+          ],
+        },
+      ],
+      remember: [
+        "**If the baby can take it, the mother can take it.**",
+        "**10% rule** for relative infant dose.",
+        "**CRAMPED** drugs to avoid: Cytotoxics, Radioiodine, Amiodarone, Methotrexate, Pseudoephedrine, Ergotamine, Dopamine agonists.",
+        "**Codeine: mother's genes, baby's breathing.**",
+        "**Warfarin**: bad for the fetus, fine for the breastfed baby.",
+        "**Contrast and anaesthesia: no break.**",
+        "**LactMed before you say stop.**",
+      ],
+    },
+  },
+  "obstetrics-vaccination-pregnancy": {
+    checked: "2026-10",
+    updated: [
+      "FOGSI (April 2026): Td, Tdap and influenza vaccine in every pregnancy; Tdap at 27-36 weeks preferred to the second Td",
+      "WHO (2026): one COVID-19 vaccine dose in each pregnancy, best in the second trimester",
+      "CDC (2025) moved COVID-19 vaccine to individual decision; ACOG (2026) still recommends it routinely",
+      "WHO (March 2025) prequalified the first maternal RSV vaccine",
+    ],
+    master: {
+      heading: "Vaccination in pregnancy on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Aim", "Protect the mother, and the baby through IgG crossing the placenta"],
+        ["Rule", "Non-live vaccines are safe; live vaccines are contraindicated"],
+        ["Td", "0.5 mL IM: two doses 4 weeks apart; one booster if 2 doses within 3 years"],
+        ["Tdap", "One dose at 27-36 weeks in each pregnancy (FOGSI 2026)"],
+        ["Influenza", "One inactivated dose in any trimester, each season"],
+        ["COVID-19", "One dose each pregnancy (WHO 2026); follow current MoHFW advice"],
+        ["RSV", "Abrysvo at 32-36 weeks (USA) or from 28 weeks (WHO); not in India's programme"],
+        ["Hepatitis B", "0, 1, 6 months if at risk"],
+        ["Rabies", "Always after a bite; immunoglobulin for category III"],
+        ["Contraindicated", "MMR, varicella, BCG, nasal influenza, oral typhoid, live JE"],
+        ["Accidental live vaccine", "Not a reason for abortion; reassure"],
+        ["After birth", "MMR, varicella, missed Tdap, HPV; safe in breastfeeding"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Td decision at the booking visit",
+        steps: [
+          { label: "Ask for past Td or TT dates", detail: "See old MCP card" },
+          { label: "Two doses in a pregnancy within 3 years?", tone: "decision" },
+          { label: "Yes: one Td booster now", detail: "Or Tdap at 27-36 weeks", tone: "good" },
+          { label: "No or unknown: Td-1 now", detail: "0.5 mL IM deltoid" },
+          { label: "Second dose after 4 weeks", detail: "Td-2, or Tdap at 27-36 weeks" },
+          { label: "Late or in labour and unvaccinated?", detail: "Give Td today", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Which vaccine in pregnancy?",
+        root: "Vaccines in pregnancy",
+        arms: [
+          { label: "Give to all", tone: "good", steps: ["Td", "Tdap 27-36 weeks", "Inactivated influenza", "COVID-19 by current advice"] },
+          { label: "Give if at risk", tone: "decision", steps: ["Hepatitis B", "Rabies after a bite", "Pneumococcal, meningococcal", "Injectable typhoid"] },
+          { label: "Do not give", tone: "warn", steps: ["MMR", "Varicella", "BCG", "Nasal influenza", "Oral typhoid, live JE"] },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Vaccine timeline from planning to after birth",
+        steps: [
+          { label: "Before pregnancy", detail: "MMR and varicella; wait 1 month before conceiving" },
+          { label: "Booking visit", detail: "Td-1, HBsAg test" },
+          { label: "Four weeks later", detail: "Td-2 if Tdap will not be available" },
+          { label: "Any trimester", detail: "Inactivated influenza; COVID-19 best in mid-pregnancy" },
+          { label: "27-36 weeks", detail: "Tdap; RSV vaccine where available", tone: "good" },
+          { label: "Before discharge", detail: "MMR, varicella if non-immune; baby gets BCG, OPV-0, hepatitis B" },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Maternal vaccination** protects the mother and the newborn together.",
+            "India **eliminated maternal and neonatal tetanus in 2015**.",
+            "**Td replaced TT** so that adults also get diphtheria cover.",
+            "Pertussis deaths are mostly in babies **under 3 months**.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**IgG crosses the placenta** by FcRn receptors, mostly after 28 weeks.",
+            "Antibody needs about **2 weeks** to rise after a dose.",
+            "**IgM does not cross**; breast milk gives IgA.",
+            "Live vaccines can multiply, so they carry a theoretical risk to the fetus.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**For all**: Td, Tdap, inactivated influenza, and COVID-19 by current advice.",
+            "**If at risk**: hepatitis B, pneumococcal, meningococcal, injectable typhoid.",
+            "**Always after a bite**: rabies vaccine.",
+            "**Never routine**: MMR, varicella, BCG, nasal influenza, oral typhoid.",
+            "**Defer**: HPV until after birth.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Td-1** early, **Td-2** after 4 weeks.",
+            "**One booster** is enough if two doses were given within 3 years.",
+            "**Tdap at 27-36 weeks** in every pregnancy; it can replace Td-2 (FOGSI 2026).",
+            "**Inactivated influenza** once, in any trimester.",
+            "Unvaccinated in labour: **still give Td**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**COVID-19**: one dose in each pregnancy (WHO 2026).",
+            "**RSV vaccine**: 32-36 weeks in the USA; from 28 weeks by WHO.",
+            "**Hepatitis B**: 0, 1 and 6 months for women at risk.",
+            "**Rabies**: ID days 0, 3, 7, 28; add immunoglobulin for category III bites.",
+            "**Tetanus-prone wound**, unvaccinated: Td plus TIG 250 IU.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Give **0.5 mL IM in the deltoid**, never the buttock.",
+            "Store at **2-8 C**; do not freeze Td, hepatitis B or influenza vaccine.",
+            "**Observe for 30 minutes** with adrenaline ready.",
+            "Mild cold or low fever is **not a reason to delay**.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Accidental MMR** in early pregnancy: reassure; no abortion.",
+            "Avoid conception for **1 month** after MMR or varicella vaccine.",
+            "**Breastfeeding**: all vaccines except yellow fever when the baby is under 9 months.",
+            "**After birth**: MMR and varicella before discharge if non-immune.",
+            "Her other children can have **live vaccines** safely.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Sore arm and mild fever for 1-2 days are common.",
+            "**Anaphylaxis**: adrenaline 0.5 mg IM in the outer thigh.",
+            "Fever over **48 hours** needs a search for infection.",
+            "**Contact with measles, rubella or chickenpox** needs same-day advice if non-immune.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**FOGSI 2026** recommends Td, Tdap and influenza vaccine in every pregnancy.",
+            "**WHO and ACOG** advise COVID-19 vaccine; the US CDC leaves it to individual choice.",
+            "**WHO prequalified** a maternal RSV vaccine in March 2025.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Vaccines in pregnancy",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Td", "0.5 mL IM", "2 doses, 4 weeks apart, or 1 booster", "Sore arm"],
+            ["Tdap", "0.5 mL IM", "Once at 27-36 weeks", "Sore arm; repeat each pregnancy"],
+            ["Influenza, inactivated", "0.5 mL IM", "Once each season", "Not the nasal vaccine"],
+            ["COVID-19", "As per product, IM", "One dose each pregnancy (WHO)", "Fever, sore arm"],
+            ["Hepatitis B", "20 microgram IM", "0, 1, 6 months", "If at risk"],
+            ["Rabies", "0.1 mL ID at 2 sites", "Days 0, 3, 7, 28", "No contraindication after a bite"],
+          ],
+        },
+        {
+          heading: "Live versus non-live",
+          columns: ["Point", "Live", "Non-live"],
+          rows: [
+            ["Examples", "MMR, varicella, BCG, yellow fever", "Td, Tdap, influenza, hepatitis B, rabies"],
+            ["Pregnancy", "Contraindicated", "Safe"],
+            ["Before conceiving", "Wait 1 month", "No wait"],
+            ["Breastfeeding", "Safe, except yellow fever", "Safe"],
+          ],
+        },
+        {
+          heading: "Fainting or anaphylaxis",
+          columns: ["Point", "Fainting", "Anaphylaxis"],
+          rows: [
+            ["Pulse", "Slow", "Fast"],
+            ["Skin", "Pale, sweaty", "Rash, flushing, swelling"],
+            ["Breathing", "Normal", "Wheeze or stridor"],
+            ["Action", "Lie on the left side", "Adrenaline 0.5 mg IM, admit"],
+          ],
+        },
+      ],
+      remember: [
+        "**One injection, two patients.**",
+        "**MMR VaBY** are live: MMR, Varicella, BCG, Yellow fever.",
+        "**Td 2-4-3**: 2 doses, 4 weeks apart, booster if within 3 years.",
+        "**Tdap 27-36, every time.**",
+        "**Rabies: no contraindication, ever.**",
+        "**Accidental MMR is not a reason for abortion.**",
+        "**IgG goes across; IgM stays with Mum.**",
+      ],
+    },
+  },
 };
 
 export default revision;

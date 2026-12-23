@@ -136,7 +136,7 @@ topics.push({
       heading: "OPD interpretation and action",
       points: [
         "**Never treat a single abnormal TSH** in an asymptomatic person: repeat TSH with FT4 in **6-12 weeks**, because up to half of mildly abnormal values normalise. [ATA 2014]",
-        "**Subclinical hypothyroidism**: treat if **TSH 10 or more**, or TSH 4.5-9.9 with symptoms, positive anti-TPO, pregnancy or planning pregnancy; avoid treating mild rises in people **over 65-70** (TRUST trial). [ETA 2013; TRUST 2017]",
+        "**Subclinical hypothyroidism**: treat if **TSH 10 or more**, or consider it at TSH 4.5-9.9 with symptoms, especially if anti-TPO is positive; avoid treating mild rises in people **over 65-70** (TRUST trial). In pregnancy treat TSH over 10; if milder, repeat, then consider before conception or in the first trimester whatever the anti-TPO result. [ETA 2013; TRUST 2017; ATA 2026]",
         "**Subclinical hyperthyroidism with TSH below 0.1**: treat in people **over 65**, with heart disease, AF or osteoporosis; observe grade 1 in the young. [ATA 2016]",
         "On **levothyroxine**, check TSH **6-8 weeks** after any dose change, then every **6-12 months** once stable; aim for the lab range (about 0.5-2.5 in pregnancy planning). [ATA 2014]",
         "On **antithyroid drugs**, follow **FT4 and FT3**, not TSH, for the first **3 months**: TSH stays suppressed even when the patient becomes hypothyroid. [ATA 2016]",

@@ -118,7 +118,7 @@ revision["endocrine-thyroid-function-tests"] = {
         title: "Treatment - first line",
         points: [
           "**Repeat** a mild abnormality in 6-12 weeks before treating.",
-          "Treat subclinical hypo if **TSH 10 or more**, or symptoms, TPO positive or pregnancy.",
+          "Treat subclinical hypo if **TSH 10 or more**; if milder, consider for symptoms, planned pregnancy or first trimester, after a repeat test.",
           "Avoid treating mild TSH rises in people over 65-70.",
           "On levothyroxine check TSH **6-8 weeks** after a dose change.",
           "On carbimazole follow **FT4 and FT3**, not TSH, for 3 months.",

@@ -1241,7 +1241,7 @@ const rewrites: Record<string, TopicRewrite> = {
         columns: ["Pattern", "TSH", "Free T4 (and T3)", "Interpretation and action"],
         rows: [
           ["Overt primary hypothyroidism", "High", "FT4 low", "Hashimoto, post-ablation, drugs; start levothyroxine"],
-          ["Subclinical - mild", "4.5-9.9 mIU/L", "FT4 normal", "Repeat in 6-12 weeks with anti-TPO; treat if pregnancy, planned pregnancy, or symptoms with antibodies"],
+          ["Subclinical - mild", "4.5-9.9 mIU/L", "FT4 normal", "Repeat in 6-12 weeks with anti-TPO; consider treatment if planning pregnancy or in the first trimester (whatever the anti-TPO, ATA 2026), or for symptoms with antibodies"],
           ["Subclinical - marked", "10 mIU/L or more", "FT4 normal", "Treat - high progression and cardiovascular risk"],
           ["Central hypothyroidism", "Low or inappropriately normal", "FT4 low", "Pituitary work-up; cortisol before thyroxine; titrate on FT4"],
           ["Non-thyroidal illness", "Normal or low (rebound high in recovery)", "FT3 low, FT4 normal or low", "Do not treat; recheck 6 weeks after recovery"],
@@ -1276,7 +1276,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "Full replacement is 1.6 mcg/kg/day; start 12.5-25 mcg in the elderly or those with coronary disease.",
       "Levothyroxine on an empty stomach, 4 hours away from calcium, iron, antacids and PPIs.",
       "Two extra tablets a week the day pregnancy is confirmed delivers the 25-30% increase needed.",
-      "Treat subclinical hypothyroidism if TSH is 10 or more, in pregnancy or planned pregnancy, or with symptoms and anti-TPO - not asymptomatic over-70s with TSH under 10 (TRUST).",
+      "Treat subclinical hypothyroidism if TSH is 10 or more; if milder, consider it when planning pregnancy or in the first trimester (after a repeat test), or with symptoms and anti-TPO - not asymptomatic over-70s with TSH under 10 (TRUST).",
       "Hydrocortisone before thyroxine in myxoedema coma and in suspected adrenal or pituitary failure.",
       "A persistently high TSH on a big dose is adherence or interaction until proved otherwise.",
       "Never test thyroid function in acute illness - non-thyroidal illness and the recovery rebound mislead both ways.",
