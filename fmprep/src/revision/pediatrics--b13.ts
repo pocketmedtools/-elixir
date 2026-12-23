@@ -1,6 +1,193 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
+  "pediatrics-cerebral-palsy-child": {
+    checked: "2026-10",
+    updated: [
+      "Early diagnosis before 6 months corrected age using MRI with General Movements or HINE (Novak 2017)",
+      "AAP/AACPDM clinical report 2022: surveillance for all children, pain and transition care from 12-14 years",
+      "Indian hip surveillance guidelines: refer at a migration percentage of 30% or more",
+      "IAP Neurodevelopmental Chapter 2024: screen development at 4, 8, 12, 18 and 24 months",
+      "AACPDM 2024 dystonia guideline update: treat dystonia by individual functional goals",
+    ],
+    master: {
+      heading: "Cerebral palsy in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Permanent disorder of movement and posture, activity limitation, non-progressive insult to the developing brain, with associated disturbances"],
+        ["Burden", "India about 2.95 per 1000 children; commonest motor disability of childhood"],
+        ["Causes", "Prenatal: prematurity, infection, malformation. Perinatal: HIE, stroke, kernicterus, sepsis. Postnatal: meningitis, trauma"],
+        ["Classification", "Spastic, dyskinetic, ataxic, mixed; hemi-, di-, quadriplegia; GMFCS I-V"],
+        ["Lesion", "PVL - diplegia; MCA stroke - hemiplegia; basal ganglia - dyskinetic; diffuse - quadriplegia"],
+        ["Early signs", "Head lag and fisting after 4 months, not sitting at 9 months, hand preference before 12 months, Moro beyond 6 months"],
+        ["Tools", "General Movements to 5 months; HINE below 57 at 3 months, below 73 at 6-12 months; MRI"],
+        ["Not CP if", "Regression, normal MRI, family history, diurnal variation, absent reflexes"],
+        ["Therapy", "Early goal-directed active practice, constraint therapy, orthosis, seating, speech and feeding therapy"],
+        ["Tone drugs", "Baclofen for generalised, botulinum toxin A for focal, trihexyphenidyl for dystonia"],
+        ["Hips", "GMFCS IV-V 6-monthly at first; refer at migration percentage 30% or more"],
+        ["Associated", "Pain, intellectual disability, epilepsy, squint, deafness, aspiration, undernutrition"],
+        ["Programme", "RBSK 4 Ds, DEIC, UDID under RPwD Act 2016, National Trust, Niramaya, ADIP"],
+        ["Prevention", "Magnesium sulphate before 32 weeks, resuscitation, jaundice and sepsis care, vaccines"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Early detection of cerebral palsy",
+        steps: [
+          { label: "Risk factor or motor concern", detail: "Preterm, HIE, seizures, kernicterus, or missed milestone" },
+          { label: "Examine: tone, reflexes, asymmetry, HINE", detail: "Below 57 at 3 months; below 73 at 6-12 months" },
+          { label: "Any regression, family history, day variation?", detail: "Yes: look for a mimic", tone: "decision" },
+          { label: "Label high risk of CP; refer to DEIC now", detail: "Do not wait for MRI", tone: "good" },
+          { label: "MRI brain, hearing, vision, TSH", detail: "Normal MRI: metabolic and genetic tests" },
+          { label: "Confirm type, topography and GMFCS", detail: "Plan therapy, hips and associated conditions", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Managing spasticity step by step",
+        steps: [
+          { label: "Remove triggers", detail: "Pain, constipation, reflux, UTI, pressure sore" },
+          { label: "Active therapy, positioning, orthosis", detail: "Goal-directed practice at home" },
+          { label: "Focal: botulinum toxin A", detail: "Lower limb up to 8 U/kg (max 300 U); repeat after 12 weeks" },
+          { label: "Generalised: oral baclofen", detail: "0.3 mg/kg/day rising to 0.75-2 mg/kg/day; never stop suddenly", tone: "warn" },
+          { label: "Intrathecal baclofen or dorsal rhizotomy", detail: "Selected children at a specialised centre" },
+          { label: "Single-event multilevel surgery", detail: "Fixed deformity in school age" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Which lesion gives which type",
+        root: "Insult to the developing brain",
+        arms: [
+          { label: "Preterm, PVL", steps: ["Leg fibres nearest the ventricle", "Spastic diplegia", "Squint, good intellect"] },
+          { label: "Stroke, one side", steps: ["MCA territory", "Spastic hemiplegia", "Early hand preference, focal epilepsy"] },
+          { label: "Kernicterus or acute asphyxia", tone: "warn", steps: ["Basal ganglia", "Dyskinetic CP", "Deafness after kernicterus"] },
+          { label: "Diffuse injury", tone: "warn", steps: ["Cortex and white matter", "Spastic quadriplegia", "Epilepsy, aspiration, hip dislocation"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: [
+          "CP is a **permanent** disorder of movement and posture that limits activity.",
+          "It follows a **non-progressive** insult to the developing fetal or infant brain.",
+          "Epilepsy, cognitive, sensory and behaviour problems often accompany it.",
+          "Pooled Indian prevalence is about **2.95 per 1000** children.",
+          "The lesion is static, but **contractures worsen with growth**.",
+        ] },
+        { title: "Causes and risk factors", points: [
+          "**Prematurity** is the strongest risk factor.",
+          "Prenatal: infection, malformation, fetal stroke, twins, genetic causes.",
+          "Perinatal: asphyxia, stroke, sepsis, hypoglycaemia and **kernicterus**.",
+          "Postnatal: meningitis, encephalitis and head injury.",
+          "In India asphyxia, jaundice and infection are common and **preventable**.",
+        ] },
+        { title: "Classification that matters", points: [
+          "By tone: **spastic** (commonest), dyskinetic, ataxic, mixed.",
+          "By site: hemiplegia, diplegia, quadriplegia.",
+          "By function: **GMFCS I to V**, from free walking to full dependence.",
+          "Preterm white matter injury gives **diplegia**.",
+          "Kernicterus gives **choreoathetosis** with deafness and upgaze palsy.",
+        ] },
+        { title: "Clinical features", points: [
+          "Poor head control or **fisting after 4 months** is abnormal.",
+          "Not sitting by **9 months** needs assessment.",
+          "**Hand preference before 12 months** suggests hemiplegia.",
+          "Moro reflex beyond 6 months is abnormal.",
+          "Forward parachute should be present by 8-9 months.",
+          "Slow feeds, choking and irritability are early clues.",
+        ] },
+        { title: "Differential diagnosis", points: [
+          "**Regression** means it is not CP.",
+          "Symptoms worse by evening suggest **dopa-responsive dystonia**; try levodopa.",
+          "Family history with slow progression suggests hereditary spastic paraplegia.",
+          "Weakness with low reflexes: check **creatine kinase**.",
+          "Leg signs with bladder loss: image the **spine**.",
+        ] },
+        { title: "Investigations", points: [
+          "Diagnosis is **clinical**; tests find the cause and complications.",
+          "**HINE** below 57 at 3 months or below 73 at 6-12 months is high risk.",
+          "Absent fidgety movements at 3-5 months is ominous.",
+          "MRI is abnormal in over 80%; a **normal MRI** means think again.",
+          "Test hearing, vision, TSH and vitamin D; EEG only for seizures.",
+        ] },
+        { title: "Treatment - first line", points: [
+          "Refer to **DEIC on suspicion**; do not wait for MRI.",
+          "**Goal-directed active practice** at home works best.",
+          "Constraint-induced therapy helps hemiplegia.",
+          "Give orthosis, seating, standing frame, speech and feeding therapy.",
+          "Continue immunisation, nutrition, vitamin D and dental care.",
+        ] },
+        { title: "Treatment - next steps", points: [
+          "Remove triggers first: pain, constipation, infection.",
+          "**Baclofen** for generalised spasticity; never stop suddenly.",
+          "**Botulinum toxin A** for focal spasticity, with therapy.",
+          "Trihexyphenidyl may help dystonia.",
+          "Surgery for fixed deformity as one **multilevel** procedure.",
+        ] },
+        { title: "Complications and red flags", points: [
+          "**Hip displacement** reaches about 90% in GMFCS V.",
+          "Refer when migration percentage is **30% or more** or abduction under 30 degrees.",
+          "Respiratory disease is the leading cause of death.",
+          "Unexplained crying: think fracture, hip, tooth, reflux or constipation.",
+          "Sitting by **2 years** predicts later walking.",
+        ] },
+        { title: "Referral and follow-up", points: [
+          "**RBSK** screens birth to 18 years for the 4 Ds.",
+          "Mobile teams visit Anganwadi twice and school once a year.",
+          "Certify disability on **UDID**; benchmark is 40%.",
+          "**National Trust** gives Niramaya insurance and guardianship.",
+          "Start transition planning at 12-14 years.",
+          "Stem cell therapy is not approved outside trials.",
+        ] },
+      ],
+      tables: [
+        {
+          heading: "Drugs in cerebral palsy",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Baclofen", "0.3 mg/kg/day oral, rising to 0.75-2 mg/kg/day in divided doses", "Long term; taper off", "Sedation, weakness; withdrawal crisis"],
+            ["Diazepam", "0.01-0.3 mg/kg/day oral, divided", "Short term", "Sedation, drooling, dependence"],
+            ["OnabotulinumtoxinA", "IM, lower limb up to 8 U/kg (max 300 U)", "Repeat after 12 weeks", "Weakness, rare dysphagia"],
+            ["Trihexyphenidyl", "1-2 mg/day oral, raise by 1 mg every 3-7 days", "While goal is met", "Dry mouth, constipation, retention"],
+            ["Glycopyrrolate", "0.02 mg/kg oral three times daily, raise weekly", "For drooling", "Constipation, thick secretions"],
+          ],
+        },
+        {
+          heading: "Types of cerebral palsy",
+          columns: ["Type", "Lesion", "Cause", "Clue"],
+          rows: [
+            ["Diplegia", "PVL", "Prematurity", "Scissoring, commando crawl"],
+            ["Hemiplegia", "MCA infarct", "Perinatal stroke", "Early hand preference"],
+            ["Quadriplegia", "Diffuse", "Severe asphyxia", "Bulbar palsy, epilepsy"],
+            ["Dyskinetic", "Basal ganglia", "Kernicterus, acute asphyxia", "Movements stop in sleep"],
+            ["Ataxic", "Cerebellum", "Genetic, malformation", "Wide-based gait"],
+          ],
+        },
+        {
+          heading: "CP or a mimic",
+          columns: ["Feature", "Cerebral palsy", "Mimic"],
+          rows: [
+            ["Course", "Static, improves slowly", "Regression or fluctuation"],
+            ["Risk factor", "Usually present", "Absent"],
+            ["Family history", "Usually none", "Often positive"],
+            ["MRI", "Abnormal in over 80%", "Normal or symmetrical disease"],
+            ["Reflexes", "Brisk", "May be absent"],
+          ],
+        },
+      ],
+      remember: [
+        "**Static lesion, changing child.**",
+        "**HINE: 57 at 3 months, 73 from 6 months**, out of 78.",
+        "Preterm diplegia, stroke hemiplegia, kernicterus athetosis.",
+        "**4 Ds of RBSK**: Defects, Deficiencies, Diseases, Developmental delays.",
+        "GMFCS: I free, II limited, III stick or walker, IV powered, V pushed.",
+        "Pain 3 in 4, intellect 1 in 2, hip 1 in 3, epilepsy 1 in 4.",
+        "Migration percentage **30%** means refer.",
+      ],
+    },
+  },
 };
 
 export default revision;
