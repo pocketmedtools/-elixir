@@ -9,8 +9,9 @@ import b07 from "./b07";
 import b08 from "./b08";
 import b09 from "./b09";
 import b10 from "./b10";
+import b11 from "./b11";
 
 /** preventive master library: textbook-depth topics, written in batches. */
-const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07, ...b08, ...b09, ...b10];
+const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07, ...b08, ...b09, ...b10, ...b11];
 
 export default topics;

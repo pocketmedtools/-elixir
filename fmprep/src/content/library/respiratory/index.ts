@@ -14,8 +14,9 @@ import b12 from "./b12";
 import b13 from "./b13";
 import b14 from "./b14";
 import b15 from "./b15";
+import b16 from "./b16";
 
 /** respiratory master library: textbook-depth topics, written in batches. */
-const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07, ...b08, ...b09, ...b10, ...b11, ...b12, ...b13, ...b14, ...b15];
+const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07, ...b08, ...b09, ...b10, ...b11, ...b12, ...b13, ...b14, ...b15, ...b16];
 
 export default topics;

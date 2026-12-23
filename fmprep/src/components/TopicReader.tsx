@@ -127,7 +127,7 @@ function RevisionBlock({ revision, title }: { revision: TopicRevision; title: st
       <div className="rounded-t-2xl px-4 py-3.5 text-white" style={{ background: "linear-gradient(135deg, #14532d, #0f3460)" }}>
         <p className="text-[11px] font-bold uppercase tracking-[0.18em] opacity-85">Rapid revision</p>
         <h2 className="mt-0.5 text-[1.25em] font-bold leading-snug">{title} - the whole topic in one go</h2>
-        {revision.checked && <p className="mt-1 text-[12px] opacity-85">Checked against current guidelines: {revision.checked}</p>}
+        {revision.checked && <p className="mt-1 text-[12px] opacity-85">Last updated: {revision.checked} · confirm doses at the source before clinical use</p>}
       </div>
       <div className="rounded-b-2xl border-2 border-t-0 p-3" style={{ borderColor: "#d9c7a6", background: "var(--card)" }}>
         {revision.notes ? (

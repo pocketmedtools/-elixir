@@ -54,7 +54,7 @@ At the end run `cd /home/user/-elixir/fmprep && npx tsc -b && npm run -s verify 
   14. Prevention / counselling / national programme link (NP-NCD, NTEP etc. where relevant)
   15. **Latest guideline updates** (what changed in 2023-2026 guidelines - name the guideline and year)
   16. Exam and viva angle (classic questions, common mistakes)
-- Points: one fact each, precise numbers (cut-offs, doses, percentages), **bold** the key term (balanced `**` pairs - verify fails on an odd count). End factual points with a source tag in square brackets, e.g. `[ESC 2024]`, `[Harrison 22e]`, `[ICMR STW 2023]`, `[AHA/ACC 2025]`.
+- Points: one fact each, precise numbers (cut-offs, doses, percentages), **bold** the key term (balanced `**` pairs - verify fails on an odd count). End factual points with a tag in square brackets. Use a **named source with its year** (e.g. `[ESC 2024]`, `[ICMR STW 2023]`) only when a search in this session confirmed that this source says it. For everything written from your own knowledge use `[Standard teaching]`; never attach a guideline or textbook name from memory.
 - `tables`: **4-6 tables** with real columns. Include: a **drug table** (Drug | Dose and route | Duration/titration | Key adverse effects / contraindications), a classification/staging table, a differential-diagnosis table, and an investigations/cut-offs table where relevant. Every row must have exactly as many cells as `columns`.
 - `redFlags`: 5-8 findings that mean admit/refer now.
 - `pearls`: 6-10 examiner-rewarded one-liners (mnemonics welcome).
@@ -66,7 +66,7 @@ At the end run `cd /home/user/-elixir/fmprep && npx tsc -b && npm run -s verify 
 
 ```ts
 "<topic-id>": {
-  checked: "2026-10",
+  checked: "2026-12",
   updated: ["One line per guideline change reflected (name + year)"],
   master: { heading: "...", columns: ["Heading", "What to write"], rows: [...8-14 rows...] },
   flows: [ /* 3 diagrams: a diagnostic flow, a management ladder or flow, and a compare or branch */ ],
@@ -84,10 +84,14 @@ Revision notes section titles, in answer order, chosen from: "Definition and key
 
 ## Accuracy rules
 
+- Most guideline sites are blocked here. Use a few web searches for the facts most likely to have changed (new guideline editions, first-line drugs, Indian programme and legal changes); don't retry blocked pages; spend your effort on writing.
+- `references` lists where a reader should confirm the topic. List only documents you are sure exist, with the edition or year you are sure of.
+- If your topic disagrees with an existing topic on a dose, cut-off or legal rule, don't edit the other topic; report it.
+
 - Use the **current** guideline for every number and dose. If two sources differ, give the current one and note the difference in one point. If you are not sure of a number, leave the number out rather than guess.
 - Indian practice: drugs available in India, Jan Aushadhi/NLEM where it matters, programme names as they are now (NP-NCD, Ayushman Arogya Mandir, PM-JAY), Indian epidemiology from named surveys.
 - No placeholders, no "TBD", no lorem. Every topic complete.
 
-## Report back (your final message)
+## Report back (your final message, under 200 words)
 
-One line per topic: `<id>: N sections, N tables, 5 MCQs, 2 theory, revision (N notes sections, N flows)`; then any guideline conflicts you found; confirm `tsc` and verify results for your ids.
+One line per topic: `<id>: N sections, N tables, 5 MCQs, 2 theory, revision (N notes sections, N flows)`; conflicts with existing topics (file, what it says, what you wrote); what most needs a human check; and confirm `tsc` and verify results for your ids.
