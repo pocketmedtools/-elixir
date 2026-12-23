@@ -307,7 +307,7 @@ topics.push({
     "**3 and 72**: records for 3 years, copies in 72 hours.",
     "Generic, legible, capitals, rational - **Regulation 1.5** in four words.",
     "**6.8 binds the doctor, UCPMP 2024 binds the company** - quote both for industry questions.",
-    "Seven announcements - **'START CAR'**: Start, Type change, Address change, Resumption, Taking over a practice; Charges, Absence.",
+    "Seven announcements - **'START + CA'**: Start, Type change, Address change, Resumption, Taking over a practice, Charges, Absence.",
     "Misconduct needs **no injury**; negligence always does.",
     "The council can take away the **licence**, never award **money**.",
     "Consent does **not** legalise a promotional testimonial.",

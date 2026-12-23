@@ -221,6 +221,228 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "renal-urology-nocturia-overactive-bladder": {
+    checked: "2026-10",
+    updated: [
+      "AUA/SUFU 2024: fixed step therapy dropped; shared decision-making, dementia counselling with antimuscarinics, no routine urodynamics or cystoscopy.",
+      "EAU female LUTS 2026: vaginal oestrogen added for nocturia; desmopressin kept for nocturnal polyuria with sodium monitoring.",
+      "Vibegron: US indication for men on BPH drugs (December 2024) and NICE TA999 (September 2024); no Indian marketing approval traced.",
+      "FUTURE trial (Lancet 2025): urodynamics before invasive treatment did not improve outcome in women with refractory OAB.",
+    ],
+    master: {
+      heading: "Overactive bladder and nocturia on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["OAB", "**Urgency**, usually with frequency and nocturia, with or without leakage, no infection or other disease"],
+        ["Nocturia", "Waking to pass urine in the main sleep period; two or more a night usually bothers"],
+        ["Four boxes", "Small bladder, nocturnal polyuria, 24-hour polyuria, sleep disorder"],
+        ["Key test", "**3-day bladder diary** plus urinalysis"],
+        ["Nocturnal polyuria", "Night share over **33%** (over 65 years), over 20% (young); include first morning void"],
+        ["24-hour polyuria", "Over **40 mL/kg**: diabetes, calcium, lithium, diabetes insipidus"],
+        ["Bloods", "Glucose, creatinine, sodium, calcium"],
+        ["First line", "Bladder training 6 weeks, pelvic floor exercises, less caffeine, weight loss, treat constipation"],
+        ["OAB drugs", "Mirabegron 25-50 mg, solifenacin 5-10 mg, tolterodine ER 4 mg; review at 4-8 weeks"],
+        ["Cautions", "Antimuscarinic: retention, glaucoma, dementia. Mirabegron: BP 180/110 or more"],
+        ["Night polyuria care", "Treat heart failure and apnoea, legs up, furosemide 6 hours before bed"],
+        ["Desmopressin", "Women 25, men 50 micrograms; sodium before, week 1, 1 month; avoid over 65"],
+        ["Refractory", "Botulinum toxin 100 units, tibial nerve stimulation, sacral neuromodulation"],
+        ["Refer", "Haematuria, pain, residual over 150 mL, neurological signs, two drugs failed"],
+      ],
+    },
+    flows: [
+      {
+        kind: "branch",
+        heading: "Nocturia: what the bladder diary tells you",
+        caption: "First: drugs with timings, oedema, urinalysis, glucose, creatinine, sodium, calcium",
+        root: "3-day bladder diary",
+        arms: [
+          { label: "Small voids, normal total", tone: "decision", steps: ["OAB, BPH, stone, infection, TB", "Check residual", "Bladder training, then OAB drug", "Alpha-blocker if obstructed"] },
+          { label: "Night share over 33%", tone: "warn", steps: ["Heart failure, oedema, sleep apnoea, amlodipine", "Treat cause, legs up, less evening fluid", "Furosemide 6 hours before bed", "Desmopressin only if selected"] },
+          { label: "Over 40 mL/kg a day", tone: "warn", steps: ["Diabetes, high calcium, lithium", "Diabetes insipidus, polydipsia", "Treat the cause"] },
+          { label: "Diary normal, wakes first", tone: "neutral", steps: ["Insomnia, apnoea, pain, restless legs", "Sleep hygiene, CPAP, CBT", "No benzodiazepine in the elderly"] },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment options in overactive bladder",
+        caption: "2024 AUA/SUFU: choose with the patient; the order is not compulsory",
+        steps: [
+          { label: "Behavioural treatment for all", detail: "Bladder training 6 weeks, urge suppression, pelvic floor exercises 3 months", tone: "good" },
+          { label: "One drug", detail: "Mirabegron 25-50 mg, or solifenacin 5-10 mg, or tolterodine ER 4 mg once daily" },
+          { label: "Review at 4-8 weeks", detail: "Raise dose, change class, or combine solifenacin 5 mg with mirabegron", tone: "decision" },
+          { label: "Minimally invasive", detail: "Botulinum toxin 100 units; tibial nerve stimulation weekly for 12 weeks; sacral neuromodulation" },
+          { label: "Surgery or long-term catheter", detail: "Last resort only", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Antimuscarinic or beta-3 agonist?",
+        columns: ["Point", "Antimuscarinic", "Mirabegron"],
+        rows: [
+          ["Action", "Blocks M2 and M3", "Stimulates beta-3"],
+          ["Efficacy", "Same", "Same"],
+          ["Side effects", "Dry mouth, constipation, confusion", "BP rise, UTI, headache"],
+          ["Dementia", "Avoid", "Prefer"],
+          ["Do not give if", "Retention, narrow-angle glaucoma, myasthenia", "BP 180/110 or more, eGFR under 15"],
+          ["Check", "Bowels, cognition, residual", "BP, digoxin level"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**OAB** is urgency, usually with frequency and nocturia, with or without leakage, and no other disease.",
+            "**No urgency means no OAB.**",
+            "**Nocturia** is waking from sleep to pass urine; two or more times usually needs treatment.",
+            "OAB affects about **12% of adults** in the EPIC survey; India has no national survey.",
+            "Nocturia raises the risk of **falls by about 20%** in older people.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "OAB: idiopathic, age, obesity, menopause, constipation, prolapse, prostate obstruction.",
+            "Nocturia has **four causes**: small bladder, night polyuria, whole-day polyuria, poor sleep.",
+            "**Night polyuria**: heart failure, ankle oedema, sleep apnoea, CKD, ageing, evening fluids.",
+            "**Whole-day polyuria**: diabetes, high calcium, lithium, diabetes insipidus.",
+            "Drugs: evening diuretics, **amlodipine**, SGLT2 inhibitors, lithium, donepezil.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Storage uses **beta-3** receptors; voiding uses **M3** receptors from S2-S4.",
+            "Antimuscarinics block M3; **mirabegron** stimulates beta-3 to relax the detrusor.",
+            "**M1 block in the brain** causes confusion; oxybutynin enters the brain easily.",
+            "Lying down returns leg fluid to the blood, so the kidneys make more **urine at night**.",
+            "Ageing blunts the night rise of **vasopressin**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Ask: **can you wait** when the urge comes? Count day voids, night voids and leaks.",
+            "Ask about snoring, ankle swelling, thirst, constipation and the **time of each tablet**.",
+            "Passing small amounts after waking first suggests a **sleep problem**.",
+            "Feel for a **palpable bladder**; look for oedema, vaginal atrophy, prolapse and prostate size.",
+            "Check gait, perianal sensation and **anal tone** for nerve disease.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Haematuria with urgency** is bladder cancer until excluded.",
+            "**Sterile pyuria** over months suggests urinary tuberculosis.",
+            "Pain on filling relieved by voiding is **bladder pain syndrome**.",
+            "Constant dribbling with a palpable bladder is **overflow**, not OAB.",
+            "Do not treat **asymptomatic bacteriuria** as the cause of long-standing nocturia.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Urinalysis and a 3-day diary** for everyone.",
+            "Night urine share over **33%** after 65 years means nocturnal polyuria.",
+            "Include the **first morning void** in the night volume.",
+            "Over **40 mL/kg in 24 hours** is whole-day polyuria.",
+            "Test glucose, creatinine, **sodium** and calcium.",
+            "Residual scan if there are voiding symptoms, diabetes or nerve disease; over **150 mL** is unsafe.",
+            "**No routine urodynamics or cystoscopy** at the first visit.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Bladder training** for at least 6 weeks; aim for 3-4 hours between voids.",
+            "Pelvic floor exercises for **3 months**.",
+            "Cut caffeine and alcohol, lose weight, and treat **constipation**.",
+            "Stop fluids **2-3 hours before bed** and raise the legs in the late afternoon.",
+            "Give furosemide about **6 hours before bed**, not at night.",
+            "**Vaginal oestrogen** helps postmenopausal women with atrophy.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Mirabegron** 25 mg daily, then 50 mg; not if BP is 180/110 or more.",
+            "**Solifenacin** 5-10 mg daily; discuss dementia risk first.",
+            "Review at **4-8 weeks**; change class or combine.",
+            "**Desmopressin** is only for nocturnal polyuria with normal sodium.",
+            "Botulinum toxin **100 units**; about 6 in 100 need self-catheterisation.",
+            "Tibial nerve stimulation weekly for **12 weeks** suits those who cannot take drugs.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Elderly or dementia**: prompted voiding and mirabegron; avoid oxybutynin.",
+            "Never pair an antimuscarinic with **donepezil**.",
+            "**Men with BPH**: alpha-blocker first, then add an OAB drug if residual is under 150 mL.",
+            "**CKD**: mirabegron 25 mg if eGFR is 15-29; no desmopressin under 50.",
+            "**Pregnancy**: exclude UTI, bladder training only.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Confusion or fits on desmopressin means **low sodium**.",
+            "Retention or delirium on an antimuscarinic: **stop the drug**.",
+            "Leg weakness with bladder symptoms needs **emergency MRI**.",
+            "Refer haematuria, pain, residual over 150 mL, prolapse, or **two failed drugs**.",
+            "**2024 change**: step therapy is no longer compulsory (AUA/SUFU).",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs to know",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Mirabegron", "25-50 mg orally once daily", "Review at 4-8 weeks", "BP rise; not at 180/110 or more; 25 mg if eGFR 15-29"],
+            ["Solifenacin", "5-10 mg orally once daily", "Review at 4-8 weeks", "Dry mouth, constipation; 5 mg if CrCl under 30"],
+            ["Tolterodine ER", "4 mg orally once daily", "Review at 4-8 weeks", "Dry mouth, long QT"],
+            ["Trospium", "20 mg orally twice daily, empty stomach", "Review at 4-8 weeks", "Less confusion; once daily if CrCl under 30"],
+            ["Oxybutynin", "2.5-5 mg orally 2-3 times daily", "Lowest dose", "Avoid in frail elderly"],
+            ["Desmopressin", "Women 25, men 50 micrograms, 1 hour before bed", "Review at 3 months", "Low sodium; avoid over 65, heart failure, eGFR under 50"],
+            ["Botulinum toxin", "100 units into the detrusor", "Repeat when it wears off", "Retention 6%, UTI"],
+          ],
+        },
+        {
+          heading: "Reading the diary",
+          columns: ["Pattern", "Clue", "Cause", "Treatment"],
+          rows: [
+            ["Small bladder", "Small voids day and night", "OAB, BPH, stone, TB", "Bladder training, OAB drug"],
+            ["Night polyuria", "Night share over 33%", "Heart failure, oedema, apnoea", "Treat cause, legs up, afternoon diuretic"],
+            ["Whole-day polyuria", "Over 40 mL/kg", "Diabetes, high calcium", "Treat cause"],
+            ["Sleep disorder", "Normal volumes", "Insomnia, apnoea, pain", "Treat sleep"],
+          ],
+        },
+        {
+          heading: "Mimics of OAB",
+          columns: ["Condition", "Clue", "Test"],
+          rows: [
+            ["UTI", "Days, dysuria", "Dipstick, culture"],
+            ["Bladder cancer", "Haematuria, smoker", "Cystoscopy"],
+            ["Tuberculosis", "Sterile pyuria", "Urine CBNAAT"],
+            ["Bladder pain syndrome", "Pain on filling", "Exclusion"],
+            ["Overflow", "Palpable bladder", "Residual scan"],
+            ["Neurogenic", "Leg weakness, saddle numbness", "MRI"],
+          ],
+        },
+      ],
+      remember: [
+        "No urgency, no OAB.",
+        "The diary is the ECG of nocturia.",
+        "Rule of 3s: 3 days of diary, over 33% at night, 3 months of pelvic floor exercises.",
+        "Swollen ankles at dusk, full bladder at midnight.",
+        "Antimuscarinics: cannot see, cannot pee, cannot spit, cannot think.",
+        "Desmopressin: sodium before, week 1, month 1.",
+        "OAB is a symptom; detrusor overactivity is a tracing.",
+      ],
+    },
+  },
 };
 
 export default revision;

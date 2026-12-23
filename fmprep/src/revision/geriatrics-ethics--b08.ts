@@ -184,7 +184,7 @@ const revision: RevisionSet = {
       remember: [
         "**2002 is the law, 2023 is asleep, 2026 is for advertising.**",
         "**3 and 72**: records for 3 years, copies in 72 hours.",
-        "**START CAR**: Start, Type, Address, Resumption, Taking over; Charges, Absence.",
+        "**START + CA**: Start, Type, Address, Resumption, Taking over, Charges, Absence - the seven announcements.",
         "**6.8 binds the doctor, UCPMP binds the company.**",
         "Council takes the **licence**; court gives the **money**.",
         "Consent does **not** make a promotional testimonial legal.",

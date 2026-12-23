@@ -1,7 +1,7 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
-"psychiatry-conversion-dissociative": {
+  "psychiatry-conversion-dissociative": {
     checked: "2026-10",
     updated: [
       "AAN practice guideline on functional seizures (online December 2025, Neurology 2026): psychological therapy, and no antiseizure drugs or benzodiazepines for functional seizures alone.",
@@ -213,7 +213,7 @@ const revision: RevisionSet = {
       ],
     },
   },
-"psychiatry-child-adolescent-mental-health": {
+  "psychiatry-child-adolescent-mental-health": {
     checked: "2026-10",
     updated: [
       "Supreme Court of India (Sukdeb Saha, July 2025): 15 interim guidelines, including a counsellor where there are 100 or more students.",
@@ -425,6 +425,217 @@ const revision: RevisionSet = {
         "**4% against 2%**: the SSRI warning in one line.",
         "**Combination wins**: TADS 71%, CAMS 81%.",
         "**14416, 1098**: Tele-MANAS and Childline.",
+      ],
+    },
+  },
+  "psychiatry-autism-spectrum": {
+    checked: "2026-12",
+    updated: [
+      "Supreme Court of India (2026 INSC 96, January 2026): stem cell therapy for autism only within an approved clinical trial.",
+      "DEPwD disability norms (November 2026, from press reports): ISAA score bands from 40% at 70; under 6 years a temporary certificate.",
+      "RBSK 2.0 (MoHFW, May 2026): autism and behavioural concerns in screening from birth to 18 years.",
+      "FDA (March 2026): leucovorin only for FOLR1-related cerebral folate deficiency, not for autism.",
+      "WHO GACVS (December 2025): no causal link between vaccines and autism.",
+      "CDC (April 2025): prevalence 1 in 31 at 8 years.",
+    ],
+    master: {
+      heading: "Autism spectrum disorder in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Social communication deficit plus restricted, repetitive behaviour from early childhood"],
+        ["Burden", "World 1 in 127; India about 1 in 100 at 2-9 years; more in boys"],
+        ["Causes", "Heritability about 80%, sibling risk 20%, valproate, prematurity; not vaccines or parenting"],
+        ["Mechanism", "Synaptic genes, reduced pruning, excitation-inhibition imbalance, weak joint attention"],
+        ["Criteria", "3 of 3 social and 2 of 4 repetitive; levels 1, 2, 3 by support needed"],
+        ["Red flags", "No name response or gesture at 12 months, no word at 16, no phrase at 24, any regression"],
+        ["Screening", "M-CHAT-R/F at 16-30 months: 0-2 low, 3-7 follow-up, 8-20 refer"],
+        ["Always test", "Hearing, vision, development; microarray and fragile X"],
+        ["Tools", "INDT-ASD diagnoses, CARS-2 grades, ISAA certifies"],
+        ["Treatment", "Early parent-mediated therapy, speech and occupational therapy, special education"],
+        ["Drugs", "Risperidone or aripiprazole for irritability, melatonin for sleep"],
+        ["Avoid", "Stem cells, chelation, routine leucovorin, restrictive diets"],
+        ["Benefits", "DEIC, UDID, RPwD Act 2016, Niramaya, guardianship, exam concessions"],
+        ["Follow-up", "Every 3 months: goals, growth, sleep, seizures, parent stress, siblings"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Toddler with possible autism",
+        steps: [
+          { label: "Parental concern or red flag, or visit at 18 or 24 months" },
+          { label: "Observe play, name response and joint attention" },
+          { label: "Loss of skills or seizures?", detail: "Urgent specialist referral and EEG", tone: "warn" },
+          { label: "M-CHAT-R/F at 16-30 months", detail: "0-2 low; 3-7 follow-up interview; 8-20 refer", tone: "decision" },
+          { label: "Positive: hearing test and same-day referral", detail: "DEIC, developmental paediatrician or child psychiatrist" },
+          { label: "Start home programme and early intervention now", detail: "Do not wait for the final diagnosis", tone: "good" },
+          { label: "Confirm by DSM-5-TR with INDT-ASD or CARS-2" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Management ladder in autism",
+        steps: [
+          { label: "Explain, remove blame, home programme", detail: "Face to face play, name things, wait, take turns; cut screens", tone: "good" },
+          { label: "Parent-mediated and naturalistic behavioural therapy", detail: "Early Start Denver Model at 12-48 months" },
+          { label: "Speech, occupational therapy and special education", detail: "Picture communication does not delay speech" },
+          { label: "Treat associated problems", detail: "Sleep: melatonin 1-3 mg; ADHD, epilepsy, constipation, iron deficiency" },
+          { label: "Severe irritability after pain is excluded", detail: "Risperidone 0.25-0.5 mg/day or aripiprazole 2 mg/day by specialist", tone: "warn" },
+          { label: "Certificate, UDID, Niramaya, school support" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Autism and its look-alikes",
+        columns: ["Feature", "Autism", "Hearing loss", "Language disorder"],
+        rows: [
+          ["Eye contact", "Poor", "Good", "Good"],
+          ["Pointing to share", "Absent", "Present", "Present"],
+          ["Pretend play", "Absent or repetitive", "Normal", "Normal"],
+          ["Repetitive behaviour", "Present", "Absent", "Absent"],
+          ["Hearing test", "Usually normal", "Abnormal", "Normal"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**ASD** is social communication deficit plus **restricted, repetitive behaviour** from early childhood.",
+            "World **1 in 127**; India about **1 in 100** children aged 2-9 years.",
+            "It is over **3 times commoner in boys**; girls are missed.",
+            "About **40%** have intellectual disability in US data.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Heritability is about **80%**.",
+            "A younger sibling has a **1 in 5** risk.",
+            "Syndromes: **fragile X, tuberous sclerosis, Rett**.",
+            "Prenatal: **valproate**, rubella, older parents, prematurity.",
+            "**Vaccines and parenting do not cause it.**",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Synapse genes such as **SHANK3** alter connections.",
+            "**Reduced pruning** and early brain overgrowth occur.",
+            "**Low inhibition** explains sensory over-reaction and epilepsy.",
+            "**Joint attention fails**, so language does not build.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Needs **3 of 3 social** and **2 of 4 repetitive** features.",
+            "**Levels 1, 2, 3**: support, substantial, very substantial.",
+            "Asperger syndrome and PDD-NOS are **now inside ASD** (ICD-11 6A02).",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**12 months**: no babble, gesture or response to name.",
+            "**16 months**: no word. **24 months**: no two-word phrase.",
+            "**No pointing to share**, no pretend play by 18 months.",
+            "Lining toys, spinning wheels, hand flapping, **distress at change**.",
+            "**Any loss of skills** needs urgent referral.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**M-CHAT-R/F**: 0-2 low, 3-7 follow-up, 8-20 refer.",
+            "Items **2, 5 and 12** are scored in reverse.",
+            "**Hearing test for every child**; vision and development too.",
+            "**Microarray and fragile X** are the first genetic tests.",
+            "EEG for seizures or regression; **MRI is not routine**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Start therapy at suspicion**, not after the certificate.",
+            "**Parent-mediated play therapy**, 12-48 months: Early Start Denver Model.",
+            "**Speech therapy with pictures** does not delay speech.",
+            "Occupational therapy, special education, **inclusive school**.",
+            "No screen under 2 years; **talk, wait, take turns**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**No drug treats core autism.**",
+            "Severe irritability: **risperidone or aripiprazole**, stop at 6 weeks if no benefit.",
+            "Sleep: routine, then **melatonin 1-3 mg**.",
+            "**Stem cells outside a trial are malpractice** (Supreme Court 2026).",
+            "Avoid **chelation, restrictive diets and routine leucovorin**.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Epilepsy in about **1 in 10**; ADHD in about 28%.",
+            "Sudden aggression means **look for pain**: teeth, ears, constipation.",
+            "**Wandering and drowning** are major dangers.",
+            "Teenagers: screen for **depression, bullying and abuse**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer in parallel to **audiology, DEIC and a specialist**.",
+            "Review **every 3 months**, then 6-monthly.",
+            "**ISAA 70 or more** gives a disability certificate (40% or more).",
+            "Benefits: **UDID, Niramaya**, guardianship, exam concessions.",
+            "**Screen siblings** and care for the parents.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Medicines for associated problems",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Risperidone", "0.25 mg/day under 20 kg, 0.5 mg/day if 20 kg or more, oral", "Stop at 6 weeks if no benefit", "Weight gain, sedation, prolactin"],
+            ["Aripiprazole", "2 mg/day oral, then 5 mg, max 15 mg", "Review need every 6 months", "Akathisia, vomiting, weight gain"],
+            ["Melatonin", "1-3 mg oral before bed, max 10 mg", "Review at 3 months", "Morning drowsiness"],
+            ["Methylphenidate", "5 mg oral once or twice daily", "While benefit continues", "Appetite loss, irritability, raised BP"],
+            ["Iron", "3-6 mg/kg/day elemental, oral", "3 months", "Only if deficient; constipation"],
+          ],
+        },
+        {
+          heading: "M-CHAT-R/F action table",
+          columns: ["Score", "Risk", "Action"],
+          rows: [
+            ["0-2", "Low", "Repeat at 24 months if younger"],
+            ["3-7", "Medium", "Follow-up interview; 2 or more is positive"],
+            ["8-20", "High", "Refer at once"],
+          ],
+        },
+        {
+          heading: "Which tool for which job",
+          columns: ["Tool", "Job", "Age"],
+          rows: [
+            ["M-CHAT-R/F", "Screen", "16-30 months"],
+            ["AIIMS-modified INDT-ASD", "Diagnose", "1-14 years"],
+            ["CARS-2", "Grade severity", "2 years and above"],
+            ["ISAA", "Certify disability", "6 years and above"],
+          ],
+        },
+      ],
+      remember: [
+        "**3 of 3 and 2 of 4.**",
+        "**Hearing first.**",
+        "**0-2 watch, 3-7 ask again, 8-20 refer.**",
+        "**M-CHAT screens, INDT diagnoses, CARS grades, ISAA certifies.**",
+        "**Point to share**: the skill that is missing.",
+        "**Never wait and watch.**",
+        "**Risperidone for rage, not for autism.**",
+        "**One in five** younger siblings is affected.",
       ],
     },
   },
