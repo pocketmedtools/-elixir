@@ -1374,7 +1374,7 @@ topics.push({
       heading: "Medicines relevant to the nodule pathway",
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
-        ["Lidocaine (biopsy local anaesthesia)", "1-2% up to 3 mg/kg (4.5 mg/kg = about 300 mg max without adrenaline) subcutaneous", "Single procedure", "Toxicity: perioral numbness, seizures, arrhythmia"],
+        ["Lidocaine (biopsy local anaesthesia)", "1-2% up to 3 mg/kg plain (US label 4.5 mg/kg, max 300 mg) subcutaneous", "Single procedure", "Toxicity: perioral numbness, seizures, arrhythmia"],
         ["Midazolam (bronchoscopy sedation)", "1-2 mg IV, titrated in 0.5-1 mg steps", "Procedure only", "Respiratory depression; reverse with flumazenil"],
         ["Albendazole (hydatid, peri-operative)", "400 mg orally twice daily with fatty meal", "1-6 months around surgery", "Hepatotoxicity, neutropenia; avoid in early pregnancy"],
         ["Varenicline (smoking cessation)", "0.5 mg OD days 1-3, 0.5 mg BD days 4-7, then 1 mg BD", "12 weeks", "Nausea, vivid dreams; adjust in CKD"],

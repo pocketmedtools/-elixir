@@ -1189,7 +1189,7 @@ topics.push({
         "Common first candidates: benzodiazepines and Z-drugs, antipsychotics used for behaviour, long-term PPIs - high harm, low benefit. [Beers 2023]",
         "Further candidates: long-term NSAIDs, anticholinergics, glibenclamide and duplicated antihypertensives - each has a safer substitute. [Beers 2023]",
         "Step 5 - taper what needs tapering, and know which drugs those are. [Scott JAMA IM 2015]",
-        "Benzodiazepines cause rebound insomnia, anxiety and seizures - reduce by about **10-25% of the dose every 2-4 weeks**. [Scott JAMA IM 2015]",
+        "Benzodiazepines cause rebound insomnia, anxiety and seizures - reduce by about **5-10% of the dose every 2-4 weeks** (never above 25% every 2 weeks). [ASAM Joint BZD Guideline 2025]",
         "Beta-blockers: taper, because abrupt withdrawal brings rebound tachycardia, angina and infarction. [Scott JAMA IM 2015]",
         "Clonidine: taper, since abrupt withdrawal causes a rebound hypertensive crisis. [Scott JAMA IM 2015]",
         "Corticosteroids: taper, as a suppressed adrenal axis cannot respond for weeks to months. [Scott JAMA IM 2015]",
@@ -1305,7 +1305,7 @@ topics.push({
       heading: "Which drugs need tapering and how",
       columns: ["Drug", "Risk if stopped abruptly", "Suggested taper"],
       rows: [
-        ["Benzodiazepines and Z-drugs", "Rebound insomnia and anxiety, tremor, seizures", "Reduce by 10-25% of the dose every 2-4 weeks, slower at the end"],
+        ["Benzodiazepines and Z-drugs", "Rebound insomnia and anxiety, tremor, seizures", "Reduce by 5-10% of the dose every 2-4 weeks, slower at the end; never above 25% every 2 weeks"],
         ["Beta-blockers", "Rebound tachycardia, angina, myocardial infarction", "Halve the dose weekly over 2-3 weeks"],
         ["Clonidine", "Rebound hypertensive crisis", "Reduce gradually over 1-2 weeks, substituting another agent"],
         ["Systemic corticosteroids beyond 3 weeks", "Adrenal insufficiency", "Taper by physiological steps with sick-day rules explained"],
@@ -1584,7 +1584,7 @@ topics.push({
       ],
       answer: 2,
       explanation:
-        "First-generation antihistamines such as chlorpheniramine have no withdrawal or rebound syndrome and can simply be stopped, which is fortunate because their anticholinergic burden makes them a priority for deprescribing. Abrupt withdrawal of a beta-blocker causes rebound tachycardia, angina and infarction. Clonidine withdrawal causes a rebound hypertensive crisis. Long-term alprazolam requires a slow taper of roughly 10-25% of the dose every two to four weeks to avoid rebound insomnia, anxiety and seizures. Prednisolone at 10 mg daily for six months suppresses the hypothalamic-pituitary-adrenal axis, and stopping it abruptly risks an adrenal crisis.",
+        "First-generation antihistamines such as chlorpheniramine have no withdrawal or rebound syndrome and can simply be stopped, which is fortunate because their anticholinergic burden makes them a priority for deprescribing. Abrupt withdrawal of a beta-blocker causes rebound tachycardia, angina and infarction. Clonidine withdrawal causes a rebound hypertensive crisis. Long-term alprazolam requires a slow taper of roughly 5-10% of the dose every two to four weeks to avoid rebound insomnia, anxiety and seizures. Prednisolone at 10 mg daily for six months suppresses the hypothalamic-pituitary-adrenal axis, and stopping it abruptly risks an adrenal crisis.",
       difficulty: "hard",
     },
   ],

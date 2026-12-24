@@ -1140,7 +1140,7 @@ topics.push({
       points: [
         "Clean the wound, **remove dead tissue and foreign bodies**, and decide on Td and TIG by **wound type and vaccination history** (table): clean minor wound with fewer than 3 doses or unknown - **Td only**; tetanus-prone wound with fewer than 3 doses or unknown - **Td plus TIG**. [ACIP 2020]",
         "Fully immunised (3 or more doses): **clean minor wound - Td if last dose over 10 years ago; tetanus-prone wound - Td if last dose over 5 years ago**; TIG is not needed. [ACIP 2020]",
-        "**Prophylactic HTIG dose is 250 IU IM** (500 IU if the wound is over 24 hours old, heavily contaminated or a burn), given with a separate syringe at a **different site** from Td. [MoHFW 2023]",
+        "**Prophylactic HTIG dose is 250 IU IM** (500 IU if the wound is over 24 hours old, heavily contaminated or a burn, as per the UK Green Book), given with a separate syringe at a **different site** from Td. [UKHSA Green Book ch30]",
         "**Td has replaced TT** in India's programme since 2018 so that every tetanus booster also boosts diphtheria immunity; an unimmunised adult needs **3 doses (0, 4 weeks, 6-12 months)**. [MoHFW 2023]",
         "**Do not give routine antibiotics** for tetanus prophylaxis; they do not replace debridement and immunisation. [WHO 2024]",
         "**Suspected diphtheria at a PHC**: isolate, take a throat swab, give the first dose of antibiotic only after the swab, **notify immediately** and refer for antitoxin; never wait for culture to refer. [IDSP 2024]",

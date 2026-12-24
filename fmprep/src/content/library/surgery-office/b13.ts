@@ -733,7 +733,7 @@ topics.push({
       rows: [
         ["Lignocaine 1%", "Up to 3 mg/kg plain, 7 mg/kg with adrenaline, by infiltration or block", "Wait 3-5 min (infiltration), 5-10 min (block)", "Systemic toxicity: tinnitus, fits, arrhythmia"],
         ["Td vaccine", "0.5 mL IM deltoid", "If last dose 5 or more years ago or course incomplete", "Sore arm; previous severe allergy"],
-        ["Tetanus immunoglobulin", "250 IU IM at another site (500 IU if over 24 h old or heavily soiled)", "Single dose if under 3 or unknown doses", "Local pain, rare allergy"],
+        ["Tetanus immunoglobulin", "250 IU IM at another site (500 IU if over 24 h old, heavily contaminated or burns)", "Single dose if under 3 or unknown doses", "Local pain, rare allergy"],
         ["Amoxicillin-clavulanate", "625 mg oral three times daily", "3-5 days if high risk; longer if infected", "Diarrhoea, rash, cholestasis"],
         ["Cefalexin", "500 mg oral four times daily", "3-5 days if high risk", "Allergy; poor anaerobic cover"],
         ["Doxycycline", "100 mg oral twice daily", "With a cephalosporin in sea-water infection", "Oesophagitis, photosensitivity; avoid in pregnancy"],

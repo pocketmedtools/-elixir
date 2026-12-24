@@ -15,7 +15,7 @@ const revision: RevisionSet = {
       columns: ["Heading", "What to write"],
       rows: [
         ["Definition", "Percutaneous, mucous membrane or **non-intact skin** contact of a health worker with blood or infectious fluid; a **medical emergency**."],
-        ["Transmission risk", "HIV **0.3%** percutaneous, **0.09%** mucosal; HBV up to **30% clinical / 62% seroconversion** (HBeAg+); HCV **0.2-1.8%**."],
+        ["Transmission risk", "HIV **0.3%** percutaneous, **0.09%** mucosal; HBV up to **30% clinical / 62% seroconversion** (HBeAg+); HCV **0.2%** (older 1.8%)."],
         ["Infectious fluids", "Blood, semen, vaginal fluid, CSF, synovial, pleural, peritoneal, pericardial, amniotic; **not** urine, saliva, vomit, faeces, sweat, tears unless bloody."],
         ["Risk factors (Cardo 1997)", "**Deep injury**, visible blood on device, needle in artery or vein, terminal-AIDS source; zidovudine PEP cut risk **81%**."],
         ["First aid", "Soap and running water; let it bleed; **do not squeeze, suck or scrub**; no spirit or bleach; eyes - irrigate with water or saline."],
@@ -42,7 +42,7 @@ const revision: RevisionSet = {
           { label: "Source positive or unknown - start TLD now", detail: "Within 2 h ideally, never after 72 h; do not wait for results", tone: "warn" },
           { label: "Baseline tests of worker", detail: "HIV, HBsAg, anti-HBs, anti-HCV, creatinine, pregnancy test" },
           { label: "Source negative - stop PEP", detail: "Unless window period with high risk", tone: "good" },
-          { label: "Follow-up", detail: "72 h, 2 weeks, completion; HIV test at 3 months", tone: "good" },
+          { label: "Follow-up", detail: "72 h, 2 weeks, completion; HIV test at 3 months (NACO: 6 weeks, 3 and 6 months)", tone: "good" },
         ],
       },
       {
@@ -106,7 +106,7 @@ const revision: RevisionSet = {
             "Source: **rapid HIV test**, HBsAg and anti-HCV with consent through the ICTC.",
             "Worker baseline: HIV, HBsAg, **anti-HBs**, anti-HCV, creatinine and pregnancy test.",
             "A positive baseline HIV test means **prior infection**; refer to the ART centre.",
-            "Repeat HIV test at **3 months**; NACO also tests at 6 weeks and 6 months.",
+            "Repeat HIV test at **3 months**; NACO tests at 6 weeks, 3 and 6 months.",
             "For HCV, check **HCV RNA at 3-6 weeks**.",
           ],
         },
@@ -191,7 +191,7 @@ const revision: RevisionSet = {
           rows: [
             ["HIV", "0.3%", "TLD 28 days", "HIV at 3 months"],
             ["Hepatitis B", "Up to 30% clinical, 62% seroconversion", "HBIG plus vaccine by status", "Anti-HBs; HBsAg at 6 months"],
-            ["Hepatitis C", "0.2-1.8%", "None", "HCV RNA at 3-6 weeks"],
+            ["Hepatitis C", "0.2% (older 1.8%)", "None", "HCV RNA at 3-6 weeks"],
           ],
         },
       ],

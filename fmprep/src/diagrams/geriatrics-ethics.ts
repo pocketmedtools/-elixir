@@ -462,7 +462,7 @@ const diagrams: DiagramSet = {
         [
           "Benzodiazepines and Z-drugs",
           "Rebound insomnia and anxiety, tremor, seizures",
-          "Reduce by 10-25% of the dose every 2-4 weeks, slower at the end",
+          "Reduce by 5-10% of the dose every 2-4 weeks, slower at the end",
         ],
         ["Beta-blockers", "Rebound tachycardia, angina, myocardial infarction", "Halve the dose weekly over 2-3 weeks"],
         ["Clonidine", "Rebound hypertensive crisis", "Reduce gradually over 1-2 weeks, substituting another agent"],

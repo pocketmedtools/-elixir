@@ -3988,7 +3988,7 @@ topics.push({
         "Test the source for **HIV, hepatitis B and C with consent** wherever identifiable - a negative source stops PEP at once. [NACO 2021]",
         "A source with a documented sustained undetectable viral load makes transmission extremely unlikely - **guidance varies on omitting PEP**. [WHO 2021]",
         "Most Indian centres **still give PEP for a high-risk percutaneous injury** from a suppressed source - the viral load report is rarely current. [NACO 2021]",
-        "**Follow-up HIV testing at 6 weeks, 3 months and 6 months** from the exposure - PEP itself can delay seroconversion past the usual window. [NACO 2021]",
+        "**Follow-up HIV testing at 6 weeks, 3 months and 6 months** (WHO 2024 simplified: 3 months) from the exposure - PEP itself can delay seroconversion past the usual window. [NACO 2021]",
         "Some international guidance shortens follow-up to **4 months with a fourth-generation assay** - p24 antigen detection closes the window sooner. [WHO 2021]",
         "During follow-up: **condom use, no blood or organ donation, no pregnancy attempt** - the exposed person may seroconvert and transmit onward. [NACO 2021]",
         "A breastfeeding woman needs **individualised advice on continuing to feed** - the milk risk is weighed against the local risk of formula. [NACO 2021]",

@@ -850,7 +850,7 @@ topics.push({
           heading: "4. Stopping a patient who is already dependent",
           points: [
             "Convert the total daily dose to an equivalent dose of **diazepam or clonazepam** - a long half-life smooths inter-dose withdrawal. [NICE CG113 2020]",
-            "Reduce by about **10-25% of the dose every 2-4 weeks**, slowing near the end - the last few milligrams are the hardest. [NICE CG113 2020]",
+            "Reduce by about **5-10% of the dose every 2-4 weeks** (never above 25% every 2 weeks), slowing near the end - the last few milligrams are the hardest. [NICE CG113 2020]",
             "**Abrupt cessation risks seizures** and severe rebound - the fit can come days after the last dose and can be fatal. [NICE CG113 2020]",
             "Treat the underlying anxiety in parallel with an **SSRI and CBT** - a taper without treating the disorder simply relapses. [NICE CG113 2020]",
             "Give a **written tapering schedule** and review fortnightly - a patient who controls the pace completes the taper. [NICE CG113 2020]",
@@ -921,14 +921,14 @@ topics.push({
       stem: "A 34-year-old woman has been taking alprazolam 0.5 mg three times a day for two years for anxiety, prescribed elsewhere, and now wants to stop. What is the safest plan?",
       options: [
         "Stop alprazolam today and start escitalopram",
-        "Switch to an equivalent dose of a long-acting benzodiazepine such as clonazepam or diazepam, reduce by 10-25% every 2-4 weeks, and treat the underlying anxiety with an SSRI and CBT",
+        "Switch to an equivalent dose of a long-acting benzodiazepine such as clonazepam or diazepam, reduce by 5-10% every 2-4 weeks, and treat the underlying anxiety with an SSRI and CBT",
         "Halve the dose every three days until stopped",
         "Continue alprazolam lifelong since she is stable",
         "Add propranolol and stop alprazolam abruptly",
       ],
       answer: 1,
       explanation:
-        "Two years of thrice-daily alprazolam means physical dependence; the standard approach is conversion to a long-acting equivalent to smooth inter-dose withdrawal, then a slow taper of 10-25% every two to four weeks with the underlying disorder treated by an SSRI and CBT. Abrupt cessation of a short-acting benzodiazepine at this dose risks rebound anxiety, insomnia, autonomic instability and withdrawal seizures. Halving every three days is far too fast for the same reason. Lifelong continuation accepts the cognitive impairment, fall and accident risk and dose escalation that follow. Propranolol blunts tremor and palpitations but does not prevent benzodiazepine withdrawal seizures, so it cannot make abrupt stopping safe.",
+        "Two years of thrice-daily alprazolam means physical dependence; the standard approach is conversion to a long-acting equivalent to smooth inter-dose withdrawal, then a slow taper of 5-10% every two to four weeks (never above 25% every two weeks) with the underlying disorder treated by an SSRI and CBT. Abrupt cessation of a short-acting benzodiazepine at this dose risks rebound anxiety, insomnia, autonomic instability and withdrawal seizures. Halving every three days is far too fast for the same reason. Lifelong continuation accepts the cognitive impairment, fall and accident risk and dose escalation that follow. Propranolol blunts tremor and palpitations but does not prevent benzodiazepine withdrawal seizures, so it cannot make abrupt stopping safe.",
       difficulty: "hard",
     },
     {
@@ -2493,7 +2493,7 @@ topics.push({
         "**Sedating antihistamines such as diphenhydramine and promethazine are not recommended** - tolerance develops within days of nightly use. [AASM 2017]",
         "**Antihistamines also give anticholinergic effects, next-day sedation and delirium in the elderly** - though they are widely sold in India. [Beers 2023]",
         "**To stop a long-term hypnotic, first convert a short-acting benzodiazepine to a longer-acting one** - the longer half-life smooths withdrawal. [Beers 2023]",
-        "**Reduce by about 10-25% every 2-4 weeks with a written schedule and frequent review** - and more slowly near the end of the taper. [Beers 2023]",
+        "**Reduce by about 5-10% every 2-4 weeks (never above 25% every 2 weeks) with a written schedule and frequent review** - and more slowly near the end of the taper. [ASAM Joint BZD Guideline 2025]",
         "**Run CBT-I in parallel with the taper** - it is what makes the taper succeed; warn that rebound insomnia lasts a few nights. [AASM 2021]",
         "**Never stop a hypnotic abruptly** - withdrawal seizures are possible at high doses, which is why the taper is written down. [Beers 2023]",
       ],
@@ -2629,7 +2629,7 @@ topics.push({
           points: [
             "**Explain that alprazolam now maintains the insomnia through tolerance and inter-dose rebound** - it has become the cause, not the treatment. [Beers 2023]",
             "**Convert to an equivalent dose of longer-acting clonazepam or diazepam** - the longer half-life smooths withdrawal between doses. [Beers 2023]",
-            "**Reduce by about 10-25% every 2-4 weeks, more slowly near the end** - with a written schedule and fortnightly review. [Beers 2023]",
+            "**Reduce by about 5-10% every 2-4 weeks (never above 25% every 2 weeks), more slowly near the end** - with a written schedule and fortnightly review. [Beers 2023]",
             "**Never stop abruptly, since withdrawal seizures are possible** - the schedule is written down for exactly that reason. [Beers 2023]",
             "**Warn that rebound insomnia will last a few nights and is expected** - the unwarned patient reads it as proof he needs the drug. [Beers 2023]",
             "**Run CBT-I in parallel throughout the taper** - it is what makes the taper succeed rather than merely be attempted. [AASM 2021]",
@@ -2794,13 +2794,13 @@ topics.push({
       options: [
         "Continue nitrazepam, as she is dependent and stopping is unsafe",
         "Stop nitrazepam abruptly and start zolpidem 10 mg",
-        "Taper the nitrazepam by about 10-25% every 2-4 weeks with a written schedule while starting CBT-I, and treat any depression or nocturia",
+        "Taper the nitrazepam by about 5-10% every 2-4 weeks with a written schedule while starting CBT-I, and treat any depression or nocturia",
         "Add promethazine 25 mg at night to allow a faster nitrazepam reduction",
         "Double the nitrazepam dose to improve sleep and reduce night-time wandering",
       ],
       answer: 2,
       explanation:
-        "Long-acting benzodiazepines are on the Beers list as potentially inappropriate in older adults precisely because of falls, hip fracture, cognitive impairment and delirium, and her two falls make deprescribing urgent; the safe method is a slow taper of 10-25% every two to four weeks with a written schedule, CBT-I begun in parallel, and treatment of contributors such as depression and nocturia. Continuing it accepts the fall risk indefinitely. Abrupt cessation risks rebound insomnia, autonomic symptoms and even seizures, and substituting zolpidem 10 mg in a 72-year-old simply exchanges one falls risk for another at a dose above that recommended for the elderly. Promethazine adds anticholinergic burden and delirium risk in an older woman. Doubling the dose increases every harm.",
+        "Long-acting benzodiazepines are on the Beers list as potentially inappropriate in older adults precisely because of falls, hip fracture, cognitive impairment and delirium, and her two falls make deprescribing urgent; the safe method is a slow taper of 5-10% every two to four weeks (never above 25% every two weeks) with a written schedule, CBT-I begun in parallel, and treatment of contributors such as depression and nocturia. Continuing it accepts the fall risk indefinitely. Abrupt cessation risks rebound insomnia, autonomic symptoms and even seizures, and substituting zolpidem 10 mg in a 72-year-old simply exchanges one falls risk for another at a dose above that recommended for the elderly. Promethazine adds anticholinergic burden and delirium risk in an older woman. Doubling the dose increases every harm.",
       difficulty: "moderate",
     },
   ],

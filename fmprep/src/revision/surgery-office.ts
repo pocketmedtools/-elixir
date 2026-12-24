@@ -122,7 +122,7 @@ const revision: RevisionSet = {
             ["Amoxicillin-clavulanate", "625 mg oral TDS after food", "3-5 days for bites", "Diarrhoea, rare cholestatic jaundice"],
             ["Doxycycline plus metronidazole", "100 mg BD plus 400 mg TDS oral", "5 days (penicillin allergy)", "Not in pregnancy or under 8 years"],
             ["Td vaccine", "0.5 mL IM deltoid", "Booster by wound type", "Separate site from immunoglobulin"],
-            ["Tetanus immunoglobulin", "250 IU IM (500 IU if over 24 h)", "Single dose", "Only if under 3 or unknown doses"],
+            ["Tetanus immunoglobulin", "250 IU IM (500 IU if over 24 h, heavily contaminated or burns)", "Single dose", "Only if under 3 or unknown doses"],
             ["Anti-rabies vaccine", "IM days 0, 3, 7, 14, 28 or ID 2-2-2-0-2", "Full schedule", "Never in the gluteal region"],
             ["Rabies immunoglobulin", "hRIG 20 IU/kg or eRIG 40 IU/kg", "Once, into the wounds", "Category III only"],
             ["20% lipid emulsion", "1.5 mL/kg IV, then 0.25 mL/kg/min", "Max about 12 mL/kg", "Only for LA toxicity"],
@@ -203,7 +203,7 @@ const revision: RevisionSet = {
         rows: [
           ["Clean wound, 3 or more Td doses", "Booster if 10 years or more", "No"],
           ["Tetanus-prone, 3 or more doses", "Booster if 5 years or more", "No"],
-          ["Tetanus-prone, under 3 or unknown", "Start full Td course", "TIG 250 IU (500 IU if over 24 h)"],
+          ["Tetanus-prone, under 3 or unknown", "Start full Td course", "TIG 250 IU (500 IU if over 24 h, heavily contaminated or burns)"],
           ["Rabies category II", "ARV IM days 0, 3, 7, 14, 28 or ID 0, 3, 7, 28", "No"],
           ["Rabies category III", "ARV as above", "hRIG 20 IU/kg or eRIG 40 IU/kg into wounds"],
         ],
@@ -1418,7 +1418,7 @@ const revision: RevisionSet = {
         ["Treatment - first line", "Remove catheter early, closed drainage, bag below bladder; **tamsulosin 0.4 mg 2-3 days before TWOC**; no antibiotic for asymptomatic bacteriuria or catheter change."],
         ["Treatment - escalation", "**Symptomatic CAUTI**: change catheter if over 2 weeks, culture, then **7 days (5-7 days if fluoroquinolone) once improving** (IDSA 2025); failed catheter or false passage - urology, suprapubic."],
         ["Special groups", "Anaphylaxis doses: **adrenaline 1:1000 IM thigh 0.5 mg adult and over 12, 0.3 mg 6-12 y, 0.15 mg under 6 y**, repeat every 5 min; anticoagulated - avoid IM; malnourished NG feeding - thiamine, start 10 kcal/kg/day."],
-        ["Complications", "False passage, paraphimosis, post-obstructive diuresis (over 200 mL/h), CAUTI, encrustation; NG in airway; sciatic injury, injection abscess; needle-stick BBV (HIV 0.3%, HCV 1.8%, HBV 6-30%)."],
+        ["Complications", "False passage, paraphimosis, post-obstructive diuresis (over 200 mL/h), CAUTI, encrustation; NG in airway; sciatic injury, injection abscess; needle-stick BBV (HIV 0.3%, HCV 0.2% (older 1.8%), HBV 6-30%)."],
         ["Red flags & referral", "Pain on balloon inflation, no urine; cough, voice change or desaturation passing NG; pH over 5.5; foot drop after gluteal injection; urticaria, stridor, hypotension."],
         ["Follow-up & monitoring", "Daily review of catheter indication; NG external length before every use; PEP adherence and serology at 6 weeks, 3 and 6 months; observe 30 min after vaccines."],
         ["Prevention / programme", "Auto-disable syringes, no recapping, BMW rules (sharps white, plastics red, soiled yellow, glass blue); **PEP TLD 28 days within 2 h (max 72 h)** (NACO); HBIG plus vaccine if non-immune."],
@@ -3799,7 +3799,7 @@ const revision: RevisionSet = {
         {
           title: "Treatment - first line",
           points: [
-            "**Lignocaine max 3 mg/kg plain** (200 mg), **7 mg/kg with adrenaline** (500 mg).",
+            "**Lignocaine max 3 mg/kg plain** (200 mg; US label 4.5 mg/kg), **7 mg/kg with adrenaline** (500 mg).",
             "**Bupivacaine max 2 mg/kg** (150 mg), with or without adrenaline.",
             "Write the maximum dose in mg and mL before drawing up.",
             "**Aspirate before injecting** and every 3-5 mL; inject slowly in increments.",

@@ -383,7 +383,7 @@ const revision: RevisionSet = {
           rows: [
             ["Lignocaine 1%", "3 mg/kg plain; 7 mg/kg with adrenaline", "Single procedure", "Toxicity: tinnitus, fits, arrhythmia"],
             ["Td", "0.5 mL IM", "Single, then complete course", "Sore arm"],
-            ["TIG", "250 IU IM, other site", "Single", "500 IU if late or heavily soiled"],
+            ["TIG", "250 IU IM, other site", "Single", "500 IU if over 24 h, heavily contaminated or burns"],
             ["Amoxicillin-clavulanate", "625 mg oral three times daily", "3-5 days if high risk", "Diarrhoea, rash"],
             ["Doxycycline", "100 mg oral twice daily with a cephalosporin", "Sea-water infection", "Avoid in pregnancy"],
             ["Itraconazole", "200 mg oral daily", "3-6 months in sporotrichosis", "Hepatitis, heart failure"],

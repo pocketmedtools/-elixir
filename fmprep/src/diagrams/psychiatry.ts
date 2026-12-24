@@ -269,7 +269,7 @@ const diagrams: DiagramSet = {
           detail: "Clonazepam or diazepam, which smooths the inter-dose withdrawal of alprazolam",
         },
         {
-          label: "Reduce by 10-25 percent every 2-4 weeks",
+          label: "Reduce by 5-10 percent every 2-4 weeks",
           detail: "Slow further near the end; give a written schedule and frequent review",
         },
         {

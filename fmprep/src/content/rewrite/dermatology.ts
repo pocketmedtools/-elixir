@@ -1778,7 +1778,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Epididymo-orchitis** under 35 years or with STI risk: **ceftriaxone 500 mg IM single dose plus doxycycline 100 mg twice daily for 10 days**; over 35 or after instrumentation (enteric organisms) use **levofloxacin 500 mg once daily for 10 days**, with scrotal support and NSAID analgesia. [CDC STI 2021]",
           "**Proctitis** in MSM: **ceftriaxone plus doxycycline 100 mg twice daily for 7 days**, extended to **21 days** if LGV is suspected (bloody discharge, ulcers, HIV). [CDC STI 2021]",
           "**Doxycycline PEP** - **200 mg once within 72 hours** of condomless sex - reduces syphilis and chlamydia (possibly gonorrhoea) in MSM and transgender women; **WHO issued its first recommendation in May 2026** (may be offered within comprehensive sexual health care, prioritising people with recent or recurrent STIs, especially syphilis, with AMR monitoring); it is not yet programme policy in India. [WHO Doxy-PEP 2026]",
-          "**HIV PEP**: **tenofovir-lamivudine-dolutegravir (TLD) one tablet daily for 28 days**, started ideally within 2 hours and **no later than 72 hours**, with HIV testing at baseline, 6 weeks and 3 months. [NACO 2021]",
+          "**HIV PEP**: **tenofovir-lamivudine-dolutegravir (TLD) one tablet daily for 28 days**, started ideally within 2 hours and **no later than 72 hours**, with HIV testing at baseline, 6 weeks, 3 months and 6 months (WHO 2024: 3 months). [NACO 2021]",
         ],
       },
       {

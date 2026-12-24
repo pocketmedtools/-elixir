@@ -782,7 +782,7 @@ topics.push({
         ["Silicone gel or sheet", "Topical, 12 hours or more a day", "At least 2-3 months after wound closure", "Sweat rash, maceration; not on open wounds"],
         ["Clobetasol 0.05% or steroid tape", "Thin layer or tape on the scar only", "Up to 2-4 weeks for cream, then review", "Atrophy of nearby skin; avoid on the face"],
         ["Verapamil 2.5 mg/mL", "Into the lesion", "Every 3-4 weeks", "Pain; caution in heart block"],
-        ["Lignocaine 1%", "Ring block around the lesion; maximum 4.5 mg/kg plain", "Single use", "Toxicity if injected into a vessel"],
+        ["Lignocaine 1%", "Ring block around the lesion; maximum 3 mg/kg plain (US label 4.5 mg/kg)", "Single use", "Toxicity if injected into a vessel"],
       ],
     },
     {
@@ -1143,7 +1143,7 @@ topics.push({
       heading: "Preparation, anaesthesia and safety",
       points: [
         "**Skin preparation**: chlorhexidine or povidone-iodine; keep chlorhexidine away from the eye and ear. **Let alcohol dry fully before cautery - fire risk.** [Bolognia 5e]",
-        "**Lignocaine maximum**: **4.5 mg/kg plain** (up to 300 mg) and **7 mg/kg with adrenaline** (up to 500 mg); 1% solution holds **10 mg per mL**. [Bolognia 5e]",
+        "**Lignocaine maximum**: **3 mg/kg plain** (up to 200 mg; the US label allows 4.5 mg/kg, up to 300 mg) and **7 mg/kg with adrenaline** (up to 500 mg); 1% solution holds **10 mg per mL**. [Bolognia 5e]",
         "**Less painful injection**: fine 30G needle, slow injection, warm solution, and buffering with **1 mL of 8.4% sodium bicarbonate to 10 mL of lignocaine**. [Bolognia 5e]",
         "**Adrenaline 1:100,000 to 1:200,000** is acceptable in healthy fingers, ears and nose, but avoid it with poor digital circulation. [Bolognia 5e]",
         "**Topical lignocaine-prilocaine 5% cream** under occlusion for **60 minutes** helps for children, curettage and superficial cautery. [Rook 10e 2024]",
@@ -1293,7 +1293,7 @@ topics.push({
       heading: "Drug table",
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
-        ["Lignocaine 1% plain", "Infiltration, maximum 4.5 mg/kg (up to 300 mg)", "Works in 2-5 minutes, lasts 30-60 minutes", "Toxicity if excess or in a vessel"],
+        ["Lignocaine 1% plain", "Infiltration, maximum 3 mg/kg (up to 200 mg); US label 4.5 mg/kg (up to 300 mg)", "Works in 2-5 minutes, lasts 30-60 minutes", "Toxicity if excess or in a vessel"],
         ["Lignocaine 1% with adrenaline 1:100,000 to 1:200,000", "Infiltration, maximum 7 mg/kg (up to 500 mg)", "Wait 7-10 minutes; lasts 2-3 hours", "Palpitations; avoid with poor digital circulation"],
         ["Lignocaine-prilocaine 5% cream", "Thick layer under occlusion", "60 minutes before", "Methaemoglobinaemia in infants; pallor"],
         ["Aluminium chloride 20-35%", "Dab on dry shave wound", "Single use", "Stings; flammable if alcohol-based"],
@@ -1341,7 +1341,7 @@ topics.push({
     "**Fast freeze, slow thaw, and count from full white.**",
     "**Melanocytes die at -5 degrees C** - this is why brown skin turns pale.",
     "**Blister rule**: histology from the edge, immunofluorescence from beside it, never in formalin.",
-    "**1% lignocaine is 10 mg per mL** - 4.5 mg/kg plain, 7 mg/kg with adrenaline.",
+    "**1% lignocaine is 10 mg per mL** - 3 mg/kg plain (US label 4.5), 7 mg/kg with adrenaline.",
     "**Electrocautery is a hot wire: no current in the patient, so safest with a pacemaker.**",
     "**Do not stop aspirin or warfarin** for a punch biopsy.",
     "**Slow pulse is a faint; fast pulse with wheeze is anaphylaxis.**",
@@ -1391,11 +1391,11 @@ topics.push({
     },
     {
       id: "dermatology-dermatology-procedures-q4",
-      stem: "A 50 kg woman needs local infiltration with plain 1% lignocaine. What is the largest safe volume?",
+      stem: "A 50 kg woman needs local infiltration with plain 1% lignocaine. By the US label limit of 4.5 mg/kg, what is the largest volume?",
       options: ["About 10 mL", "About 22 mL", "About 35 mL", "About 45 mL"],
       answer: 1,
       explanation:
-        "The maximum for plain lignocaine is 4.5 mg/kg, so 50 kg allows 225 mg. A 1% solution holds 10 mg per mL, giving about 22 mL. About 35 mL (350 mg) is the limit when adrenaline is added at 7 mg/kg. About 45 mL is toxic, and 10 mL is safe but not the maximum.",
+        "The US label maximum for plain lignocaine is 4.5 mg/kg, so 50 kg allows 225 mg (the cautious 3 mg/kg limit used in Indian and UK books allows 150 mg, or 15 mL). A 1% solution holds 10 mg per mL, giving about 22 mL. About 35 mL (350 mg) is the limit when adrenaline is added at 7 mg/kg. About 45 mL is toxic, and 10 mL is safe but not the maximum.",
       difficulty: "moderate",
     },
     {

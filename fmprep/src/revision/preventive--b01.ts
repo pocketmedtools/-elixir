@@ -234,7 +234,7 @@ const revision: RevisionSet = {
       rows: [
         ["Definition", "Waste from diagnosis, treatment or immunisation of humans or animals, research, health camps"],
         ["Law", "BMW Management Rules 2016 (MoEFCC, EP Act 1986), amended 2018 and 2019; SPCB is prescribed authority"],
-        ["Hazard", "85% non-hazardous, 15% hazardous; needlestick HBV 6-30%, HCV 1.8%, HIV 0.3%"],
+        ["Hazard", "85% non-hazardous, 15% hazardous; needlestick HBV 6-30%, HCV 0.2% (older 1.8%), HIV 0.3%"],
         ["Yellow", "Anatomical, soiled, expired drugs, chemical, linen, pre-treated lab waste: incinerate"],
         ["Red", "Tubing, catheters, urine bags, syringes without needles, gloves: autoclave, shred, recycle"],
         ["White", "Sharps in translucent puncture-proof box: autoclave, shred or encapsulate"],
@@ -299,7 +299,7 @@ const revision: RevisionSet = {
         {
           title: "Causes and risk factors",
           points: [
-            "Needlestick risk: **HBV 6-30%**, HCV 1.8%, HIV 0.3%.",
+            "Needlestick risk: **HBV 6-30%**, HCV 0.2% (older 1.8%), HIV 0.3%.",
             "Burning chlorinated plastic releases **dioxins and furans**.",
             "Unsegregated waste allows **resale** of used syringes and gloves.",
             "At risk: nurses, waste handlers, **rag pickers**, community near dumps.",

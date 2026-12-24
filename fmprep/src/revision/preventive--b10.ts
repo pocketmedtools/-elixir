@@ -40,7 +40,7 @@ const revision: RevisionSet = {
           { label: "Baseline tests, source with consent", detail: "HIV, HBsAg, anti-HBs, anti-HCV, creatinine" },
           { label: "HIV: source positive or unknown?", detail: "TLD now, 28 days; best within 2 h, limit 72 h", tone: "decision" },
           { label: "HBV: immune?", detail: "Anti-HBs 10 or more: nothing. If not: HBIG + vaccine", tone: "decision" },
-          { label: "Follow-up", detail: "72 h review; HCV RNA 3-6 weeks; HIV test at 3 months", tone: "good" },
+          { label: "Follow-up", detail: "72 h review; HCV RNA 3-6 weeks; HIV test at 3 months (NACO: 6 weeks, 3 and 6 months)", tone: "good" },
         ],
       },
       {
@@ -153,7 +153,7 @@ const revision: RevisionSet = {
         {
           title: "Referral and follow-up",
           points: [
-            "Review at **72 hours**, then **HIV test at 3 months** (older plans: 6 weeks and 6 months too).",
+            "Review at **72 hours**, then **HIV test at 3 months** (NACO: 6 weeks, 3 and 6 months).",
             "**HCV RNA at 3-6 weeks**, anti-HCV at 4-6 months.",
             "Use condoms and **do not donate blood** until cleared.",
             "Fever and rash at 2-6 weeks: test for **acute HIV**.",

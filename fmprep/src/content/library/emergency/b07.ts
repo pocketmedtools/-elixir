@@ -1040,7 +1040,7 @@ topics.push({
         ["Lignocaine with adrenaline", "Up to 7 mg/kg local", "Lasts 2-4 h", "Avoid in poorly perfused digits"],
         ["Bupivacaine 0.25%", "Up to 2 mg/kg local", "Lasts 4-8 h", "Cardiotoxic; never IV"],
         ["Td vaccine", "0.5 mL IM deltoid", "By table; course 0, 4 weeks, 6 months", "Sore arm; previous anaphylaxis"],
-        ["Human tetanus immunoglobulin", "250 IU IM (500 IU if over 24 h old or heavily soiled)", "Single dose, other limb from vaccine", "Local pain; allergy rare"],
+        ["Human tetanus immunoglobulin", "250 IU IM (500 IU if over 24 h old, heavily contaminated or burns)", "Single dose, other limb from vaccine", "Local pain; allergy rare"],
         ["Amoxicillin-clavulanate", "625 mg oral three times a day", "3-5 days prophylaxis; 5-7 days if infected", "Diarrhoea, cholestasis; penicillin allergy"],
         ["Doxycycline + metronidazole", "100 mg twice + 400 mg three times a day oral", "3-5 days", "Not in pregnancy or under 8 years (doxycycline); alcohol reaction"],
         ["Cephalexin or cloxacillin", "500 mg oral four times a day", "5-7 days for wound cellulitis", "Allergy; not enough for bites"],

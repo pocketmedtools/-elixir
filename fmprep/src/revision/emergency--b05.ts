@@ -179,7 +179,7 @@ const revision: RevisionSet = {
           heading: "Drugs in scorpion sting",
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
-            ["Lignocaine 2% plain", "1-2 mL local infiltration or digital block", "Single dose, repeat once", "Toxicity above 3-4.5 mg/kg"],
+            ["Lignocaine 2% plain", "1-2 mL local infiltration or digital block", "Single dose, repeat once", "Toxicity above 3 mg/kg (US label 4.5)"],
             ["Prazosin", "30 microgram/kg (adult 500 microgram) oral or NG", "Repeat at 3 h, then 6-hourly till warm peripheries", "First-dose hypotension; not XL tablets"],
             ["Scorpion antivenom", "3 vials (30 mL) IV in saline", "Single early course", "Anaphylaxis, serum sickness"],
             ["Nitroglycerin", "5-20 microgram/min IV infusion", "Until oedema settles", "Hypotension, headache"],

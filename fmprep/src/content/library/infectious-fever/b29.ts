@@ -48,7 +48,7 @@ topics.push({
       points: [
         "**HIV risk** after a percutaneous injury from an HIV-positive source is about **0.3% (1 in 300)**; after mucous membrane exposure about **0.09%**; after non-intact skin **under 0.1%**; intact skin carries **no risk**. [CDC 2013]",
         "**Hepatitis B** is the most transmissible: **22-31% clinical hepatitis and 37-62% seroconversion** if the source is HBsAg and HBeAg positive, versus 1-6% clinical hepatitis if HBeAg negative - which is why **HBV vaccination of every health worker** matters most. [CDC 2018]",
-        "**Hepatitis C** transmission after a percutaneous exposure to an HCV RNA-positive source is about **0.2-1.8%** (older figure 1.8%, recent pooled estimates nearer 0.2%); mucosal transmission is rare. [CDC 2020]",
+        "**Hepatitis C** transmission after a percutaneous exposure to an HCV RNA-positive source is about **0.2%** (CDC 2020; older figure 1.8%); mucosal transmission is rare. [CDC 2020]",
         "**Potentially infectious fluids**: blood, **semen, vaginal secretions**, CSF, synovial, pleural, peritoneal, pericardial and **amniotic fluid**, breast milk, tissue, and any fluid **visibly mixed with blood**. [NACO 2021]",
         "**Not infectious for HIV unless visibly bloody**: urine, faeces, vomitus, saliva, sputum, nasal secretions, sweat and tears - exposure to these needs **no PEP**. [NACO 2021]",
         "**Cardo case-control study (NEJM 1997)** - factors that raised HIV transmission: **deep injury (OR about 15)**, **visible blood on the device (OR about 6)**, **needle placed directly in an artery or vein (OR about 4)**, and **source with terminal AIDS / high viral load (OR about 6)**. [Cardo 1997]",
@@ -122,7 +122,7 @@ topics.push({
         "**Source testing** (with informed consent, through the ICTC): rapid HIV test, **HBsAg** and **anti-HCV**; if HCV antibody positive, HCV RNA. Do not delay PEP while waiting. [NACO 2021]",
         "**Exposed worker baseline** (within 72 hours): **HIV test** (to exclude prior infection), **HBsAg, anti-HBs** (if vaccinated and titre unknown), **anti-HCV**, serum **creatinine**, and **pregnancy test** in women of reproductive age. [NACO 2021]",
         "A **positive baseline HIV test** means infection before this exposure - PEP is not started as such; the worker is linked to an **ART centre** for lifelong treatment. [NACO 2021]",
-        "**HIV follow-up**: repeat test at **3 months** (WHO 2024 simplified schedule); NACO and older US PHS schedules also test at **6 weeks and 6 months**, and **6 months** is kept if the worker acquired HCV from a coinfected source. [WHO 2024]",
+        "**HIV follow-up**: repeat test at **3 months** (WHO 2024 simplified schedule); NACO tests at **6 weeks, 3 months and 6 months**, and **6 months** is kept if the worker acquired HCV from a coinfected source. [WHO 2024]",
         "With a **4th-generation antigen/antibody test**, US PHS allows final testing at **4 months** instead of 6; CDC 2025 nPEP guidance uses laboratory Ag/Ab testing at **4-6 weeks and 12 weeks**. [CDC 2025]",
         "**HCV follow-up** (CDC 2020): exposed person **anti-HCV at baseline**, **HCV RNA at 3-6 weeks**, and **anti-HCV at 4-6 months** if RNA was not repeated. [CDC 2020]",
         "**HBV follow-up**: anti-HBs **1-2 months after the last vaccine dose** to confirm response (10 mIU/mL or more); HBsAg and anti-HBc at 6 months if the worker was a non-responder exposed to a positive source. [CDC 2018]",
@@ -219,7 +219,7 @@ topics.push({
       heading: "Exam and viva angle",
       points: [
         "Classic viva: **'A nurse pricks her finger with a needle used on an HIV-positive patient - what will you do?'** Answer in order: first aid, report, grade exposure, assess source, start TLD within 2 hours, HBV status, baseline tests, counsel, follow-up at 3 months. [NACO 2021]",
-        "Quote the **three numbers**: HIV **0.3%**, HCV **about 1.8% (now nearer 0.2%)**, HBV **up to 30%** (rule of 3s: 0.3, 3, 30). [CDC 2013]",
+        "Quote the **three numbers**: HIV **0.3%**, HCV **about 0.2% (older figure 1.8%)**, HBV **up to 30%** (rule of 3s: 0.3, 3, 30). [CDC 2013; CDC 2020]",
         "**Common mistakes**: squeezing the wound, scrubbing with spirit, waiting for source results before the first dose, giving a 2-drug regimen, giving PEP after 72 hours, and forgetting **hepatitis B**. [NACO 2021]",
         "Name the **Cardo 1997** risk factors - deep injury, visible blood, needle in vessel, terminal source - and the **81% reduction** with zidovudine PEP. [Cardo 1997]",
         "State why **nevirapine is never used for PEP** - severe hepatotoxicity and hypersensitivity in HIV-negative people with normal CD4 counts. [NACO 2021]",
@@ -259,7 +259,7 @@ topics.push({
         ["HIV", "About 0.3%", "About 0.09%", "TLD 28 days within 72 h"],
         ["Hepatitis B (HBeAg positive source)", "37-62% seroconversion; 22-31% clinical hepatitis", "Can transmit; survives 7 days on surfaces", "HBIG plus vaccine by vaccine status"],
         ["Hepatitis B (HBeAg negative source)", "23-37% seroconversion; 1-6% clinical hepatitis", "Can transmit", "HBIG plus vaccine by vaccine status"],
-        ["Hepatitis C", "About 0.2-1.8%", "Rare", "No PEP; HCV RNA at 3-6 weeks and DAA if infected"],
+        ["Hepatitis C", "About 0.2% (older figure 1.8%)", "Rare", "No PEP; HCV RNA at 3-6 weeks and DAA if infected"],
       ],
     },
     {
@@ -296,7 +296,7 @@ topics.push({
   ],
   pearls: [
     "PEP in one line: **wash, report, grade, TLD once daily x 28 days within 2 hours (never after 72), test at baseline and 3 months**.",
-    "**Rule of 3s** (mnemonic): HIV 0.3%, HCV 3%, HBV 30% after a needlestick from a positive source - the measured HCV figure is 1.8% or lower.",
+    "**Rule of 3s** (mnemonic): HIV 0.3%, HCV 3%, HBV 30% after a needlestick from a positive source - the current HCV figure is about 0.2% (older 1.8%).",
     "**Do not squeeze, suck or scrub** the wound - wash with soap and water and let it bleed.",
     "**Start first, test later**: never delay the first dose for source or baseline results.",
     "**Cardo 1997**: deep injury, visible blood, needle in a vessel, terminal source - and zidovudine PEP cut risk by 81%.",
@@ -437,7 +437,7 @@ topics.push({
           heading: "Baseline tests and follow-up",
           points: [
             "Baseline HIV, HBsAg, anti-HBs, anti-HCV, creatinine, pregnancy test.",
-            "Follow-up HIV test at 3 months (WHO 2024); NACO also 6 weeks and 6 months.",
+            "Follow-up HIV test at 3 months (WHO 2024); NACO: 6 weeks, 3 months and 6 months.",
             "Visits at 72 hours, 2 weeks and completion; return for symptoms of acute HIV.",
             "Condoms and no blood donation until the final test; no need to stop work.",
           ],

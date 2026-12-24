@@ -140,7 +140,7 @@ topics.push({
       points: [
         "**Consent and planning**: explain diagnosis, scar length (about **3 times the lesion plus margins**), risks (bleeding, infection, scar, recurrence, nerve injury) and the need for histology; mark lesion and margin with a skin marker **before** infiltration distorts it. [Bailey and Love 28e]",
         "**Orientation**: long axis along RSTL; on limbs, a suspected melanoma is excised **along the long axis of the limb** so a later wide local excision or lymphatic mapping is not compromised. [NICE NG14 2022]",
-        "**Anaesthesia**: 1% lignocaine with adrenaline 1:100,000-1:200,000 infiltrated around and under the ellipse; max **4.5 mg/kg (max 300 mg) plain** or **7 mg/kg (max 500 mg) with adrenaline** - the BNF caps plain lignocaine lower, at **200 mg**; wait **7-10 minutes** for vasoconstriction. [BNF 2025]",
+        "**Anaesthesia**: 1% lignocaine with adrenaline 1:100,000-1:200,000 infiltrated around and under the ellipse; max **3 mg/kg (max 200 mg) plain** or **7 mg/kg (max 500 mg) with adrenaline** - the US label allows plain lignocaine up to **4.5 mg/kg (max 300 mg)**; wait **7-10 minutes** for vasoconstriction. [BNF 2025]",
         "**Incision**: a **No. 15 blade** held perpendicular to the skin (parallel to hair follicles in the scalp and eyebrow), full thickness into fat, cutting each apex sharply; lift the specimen by one apex with a skin hook - **do not crush it with toothed forceps**. [Rook's 10e]",
         "**Haemostasis** by pressure, **bipolar cautery** (preferred near pacemakers) or ligation; meticulous haemostasis prevents haematoma, the commonest early complication. [Rook's 10e]",
         "**Closure**: undermine in the correct plane, then **buried deep dermal absorbable sutures** (polyglactin 910, 3-0/4-0 trunk, 5-0 face) followed by skin sutures - **5-0/6-0 nylon on the face, 4-0 on limbs, 3-0/4-0 on trunk and back**, or a subcuticular suture. [Bailey and Love 28e]",
@@ -266,7 +266,7 @@ topics.push({
       heading: "Drugs used around skin excision",
       columns: ["Drug", "Dose and route", "Duration / titration", "Key adverse effects / contraindications"],
       rows: [
-        ["Lignocaine 1% plain", "Infiltration; max 4.5 mg/kg (max 300 mg; BNF 200 mg)", "Onset 2-5 min; lasts 30-60 min", "LAST (perioral tingling, seizures, arrhythmia); true allergy rare"],
+        ["Lignocaine 1% plain", "Infiltration; max 3 mg/kg (max 200 mg); US label 4.5 mg/kg (max 300 mg)", "Onset 2-5 min; lasts 30-60 min", "LAST (perioral tingling, seizures, arrhythmia); true allergy rare"],
         ["Lignocaine 1% with adrenaline 1:100,000-1:200,000", "Infiltration; max 7 mg/kg (max 500 mg)", "Wait 7-10 min for vasoconstriction; lasts 2-3 h", "Caution in uncontrolled hypertension, phaeochromocytoma; safe in healthy digits"],
         ["Bupivacaine 0.25-0.5%", "Infiltration; max 2 mg/kg (max 150 mg)", "Long action 4-8 h for postoperative pain", "Cardiotoxic in overdose; never intravenous"],
         ["Sodium bicarbonate 8.4%", "1 mL to 10 mL lignocaine (buffering)", "Mix fresh before use", "Reduces sting; shortens shelf life of solution"],
@@ -392,7 +392,7 @@ topics.push({
       ],
       answer: 2,
       explanation:
-        "With adrenaline the maximum lignocaine dose is 7 mg/kg (up to 500 mg); 7 x 70 = 490 mg, and 1% solution has 10 mg/mL, so about 49 mL. Thirty millilitres (300 mg) is the ceiling for plain lignocaine at 4.5 mg/kg, 20 mL is safe but not the maximum, and 70 mL (700 mg) exceeds the limit and risks local anaesthetic systemic toxicity.",
+        "With adrenaline the maximum lignocaine dose is 7 mg/kg (up to 500 mg); 7 x 70 = 490 mg, and 1% solution has 10 mg/mL, so about 49 mL. Thirty millilitres (300 mg) is the US label ceiling for plain lignocaine (4.5 mg/kg; the cautious limit is 3 mg/kg, about 200 mg), 20 mL is safe but not the maximum, and 70 mL (700 mg) exceeds the limit and risks local anaesthetic systemic toxicity.",
       difficulty: "hard",
     },
   ],

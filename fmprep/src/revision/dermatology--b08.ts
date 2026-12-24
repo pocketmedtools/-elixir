@@ -413,7 +413,7 @@ const revision: RevisionSet = {
         ["Other tests", "Wood's lamp 365 nm, Tzanck smear, slit-skin smear, scabies scraping"],
         ["Biopsy types", "Shave for surface, punch 4 mm for rashes, incisional for deep, excisional for suspected melanoma"],
         ["Blister biopsy", "Histology from the edge; immunofluorescence from skin beside it in Michel medium"],
-        ["Anaesthesia", "Lignocaine 4.5 mg/kg plain, 7 mg/kg with adrenaline; 1% is 10 mg/mL"],
+        ["Anaesthesia", "Lignocaine 3 mg/kg plain (US label 4.5), 7 mg/kg with adrenaline; 1% is 10 mg/mL"],
         ["Cryotherapy", "-196 degrees C, fast freeze, slow thaw, 1-2 mm rim, 5-15 seconds by lesion"],
         ["Electrocautery", "Hot wire, no current in the patient; lowest setting; send tissue"],
         ["Precautions", "Pacemaker, spirit fire, smoke, cold disease, keloid, brown skin"],
@@ -440,7 +440,7 @@ const revision: RevisionSet = {
         heading: "Punch biopsy step by step",
         steps: [
           { label: "Consent, mark, photograph", detail: "Continue aspirin and warfarin" },
-          { label: "Clean and inject 1% lignocaine", detail: "Maximum 4.5 mg/kg plain; wait 7-10 minutes if adrenaline is added" },
+          { label: "Clean and inject 1% lignocaine", detail: "Maximum 3 mg/kg plain (US label 4.5); wait 7-10 minutes if adrenaline is added" },
           { label: "Stretch across tension lines, rotate into fat", detail: "4 mm punch held upright" },
           { label: "Lift without crushing, cut the base", tone: "warn" },
           { label: "Right container, label at bedside", detail: "Formalin, Michel medium or saline", tone: "decision" },
@@ -505,7 +505,7 @@ const revision: RevisionSet = {
         {
           title: "Anaesthesia and safety",
           points: [
-            "**Lignocaine**: 4.5 mg/kg plain, 7 mg/kg with adrenaline; 1% is 10 mg/mL.",
+            "**Lignocaine**: 3 mg/kg plain (US label 4.5), 7 mg/kg with adrenaline; 1% is 10 mg/mL.",
             "**Do not stop** aspirin, clopidogrel or warfarin for minor procedures.",
             "Antibiotic prophylaxis is **not routine**; reserve it for high-risk patients.",
             "Let spirit **dry before cautery** to prevent fire.",
@@ -555,7 +555,7 @@ const revision: RevisionSet = {
           heading: "Drugs",
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
-            ["Lignocaine 1% plain", "Infiltrate, up to 4.5 mg/kg", "30-60 minutes", "Toxicity in excess"],
+            ["Lignocaine 1% plain", "Infiltrate, up to 3 mg/kg (US label 4.5)", "30-60 minutes", "Toxicity in excess"],
             ["Lignocaine with adrenaline", "Infiltrate, up to 7 mg/kg", "2-3 hours", "Poor digital circulation"],
             ["Lignocaine-prilocaine cream", "Under occlusion, 60 minutes before", "Single use", "Methaemoglobinaemia in infants"],
             ["Trichloroacetic acid", "Tiny amount on lesion", "Repeat in 1-2 weeks", "Burn, scar"],

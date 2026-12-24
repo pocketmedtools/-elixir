@@ -301,7 +301,7 @@ topics.push({
       rows: [
         ["Tranexamic acid", "1 g IV over 10 min, then 1 g IV infusion", "Second gram over 8 hours; start within 3 hours of injury", "Harmful if started after 3 hours; caution in thrombosis history; seizures at high doses"],
         ["Td (tetanus-diphtheria)", "0.5 mL IM deltoid", "Single dose if last dose over 10 years (clean) or over 5 years (tetanus-prone); full course 0, 1, 6-12 months if unimmunised", "Local pain, Arthus reaction if given too often"],
-        ["Human tetanus immunoglobulin", "250 IU IM (500 IU if over 24 hours or heavy contamination)", "Single dose at a different site from Td", "Local pain; rare hypersensitivity"],
+        ["Human tetanus immunoglobulin", "250 IU IM (500 IU if over 24 h old, heavily contaminated or burns)", "Single dose at a different site from Td", "Local pain; rare hypersensitivity"],
         ["Paracetamol", "1 g orally or IV every 6 hours (15 mg/kg in children)", "Maximum 4 g/day; 3-5 days for minor injury", "Hepatotoxicity in overdose, alcohol use and malnutrition"],
         ["Ibuprofen", "400 mg orally every 8 hours with food", "3-5 days", "Avoid in active bleeding, CKD, peptic ulcer, third trimester, asthma with NSAID sensitivity"],
         ["Morphine", "0.1 mg/kg IV titrated in 1-2 mg increments every 5 minutes", "To pain relief; monitor respiration and BP", "Respiratory depression, hypotension; caution in head injury and hypovolaemia; naloxone ready"],

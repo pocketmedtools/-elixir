@@ -130,7 +130,7 @@ const revision: RevisionSet = {
           points: [
             "Ellipse **3:1 with 30-degree apices**, long axis along relaxed skin tension lines.",
             "Suspected melanoma on a limb: orient **along the limb axis**.",
-            "Lignocaine max **4.5 mg/kg plain**, **7 mg/kg with adrenaline**; wait 7-10 minutes.",
+            "Lignocaine max **3 mg/kg plain** (US label 4.5), **7 mg/kg with adrenaline**; wait 7-10 minutes.",
             "**No. 15 blade**, perpendicular incision to fat; lift with a skin hook, never crush.",
             "**Buried dermal** absorbable sutures, then nylon: 5-0/6-0 face, 3-0/4-0 trunk.",
             "Sutures out: **face 5**, scalp 7-10, trunk 10-14, **back and leg 14 days**.",
@@ -183,7 +183,7 @@ const revision: RevisionSet = {
           heading: "Drugs around skin excision",
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
-            ["Lignocaine 1% plain", "Infiltration, max 4.5 mg/kg (max 300 mg)", "30-60 min", "LAST; BNF cap 200 mg"],
+            ["Lignocaine 1% plain", "Infiltration, max 3 mg/kg (max 200 mg)", "30-60 min", "LAST; US label 4.5 mg/kg (300 mg)"],
             ["Lignocaine 1% with adrenaline", "Infiltration, max 7 mg/kg (max 500 mg)", "2-3 h; wait 7-10 min", "Caution uncontrolled hypertension; safe in healthy digits"],
             ["Bupivacaine 0.25-0.5%", "Infiltration, max 2 mg/kg (max 150 mg)", "4-8 h", "Cardiotoxic; never IV"],
             ["EMLA cream", "Thick layer under occlusion", "Apply 60-120 min before", "Methaemoglobinaemia in infants"],

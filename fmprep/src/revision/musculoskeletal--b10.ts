@@ -328,7 +328,7 @@ const revision: RevisionSet = {
           heading: "Drugs in hand injury",
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
-            ["Lidocaine 1%", "2-3 mL digital block", "Single; max 3-4.5 mg/kg", "Seizure, arrhythmia if overdosed"],
+            ["Lidocaine 1%", "2-3 mL digital block", "Single; max 3 mg/kg (US label 4.5)", "Seizure, arrhythmia if overdosed"],
             ["Td", "0.5 mL IM", "Single, complete schedule", "Sore arm"],
             ["Tetanus immunoglobulin", "250 IU IM, separate site", "Single", "Never IV"],
             ["Amoxicillin-clavulanate", "625 mg oral TDS", "3 days prevention, 5 days treatment", "Diarrhoea; penicillin allergy"],

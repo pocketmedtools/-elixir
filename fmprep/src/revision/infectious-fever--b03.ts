@@ -644,7 +644,7 @@ const revision: RevisionSet = {
       rows: [
         ["Definitions", "**PEP** - ART after exposure; **PrEP** - ART before exposure in HIV-negative people; **PPTCT/EMTCT** - package preventing vertical transmission."],
         ["Burden", "About **25 lakh PLHIV**, about 66,000-68,000 new infections a year, about 20,000 pregnant women with HIV yearly; untreated MTCT **15-45%**, under 1% on suppressive ART."],
-        ["Transmission risk", "Needlestick **0.3%**, mucosal 0.09%, receptive anal 1.4%; HBV 6-30%, HCV 1.8%."],
+        ["Transmission risk", "Needlestick **0.3%**, mucosal 0.09%, receptive anal 1.4%; HBV 6-30%, HCV about 0.2% (older 1.8%)."],
         ["PEP regimen", "Wash with soap and water, no squeezing; **TLD once daily x 28 days**, ideally within 2 hours, **not after 72 hours**; HBIG + vaccine if non-immune."],
         ["Exposure grading (NACO)", "Mild, moderate, **severe (hollow-bore, visible blood, artery/vein needle)**; PEP if source positive or unknown."],
         ["PrEP", "**TDF/FTC daily** (2-1-1 for cisgender men); **CAB-LA 600 mg IM every 8 weeks**; lenacapavir twice yearly; exclude acute HIV; HIV test every 3 months, eGFR 60 or more."],
@@ -668,7 +668,7 @@ const revision: RevisionSet = {
           { label: "Baseline tests of exposed person", detail: "HIV, HBsAg, anti-HBs, anti-HCV, creatinine, pregnancy" },
           { label: "Start TLD once daily x 28 days", detail: "Ideally within 2 hours; not after 72 hours", tone: "warn" },
           { label: "Hepatitis B cover if non-immune", detail: "HBIG 0.06 mL/kg + vaccine 0, 1, 6 months" },
-          { label: "Follow-up HIV test at 3 months", detail: "Condoms and no blood donation until negative", tone: "good" },
+          { label: "Follow-up HIV test at 3 months (NACO: 6 weeks, 3 and 6 months)", detail: "Condoms and no blood donation until negative", tone: "good" },
         ],
       },
       {
@@ -730,7 +730,7 @@ const revision: RevisionSet = {
         {
           title: "Investigations",
           points: [
-            "PEP: baseline HIV, HBV, HCV, creatinine; **repeat HIV at 3 months**.",
+            "PEP: baseline HIV, HBV, HCV, creatinine; **repeat HIV at 3 months** (NACO: 6 weeks, 3 and 6 months).",
             "PrEP: exclude **acute HIV**; HIV test every 3 months; eGFR 60 or more.",
             "Antenatal: **dual HIV/syphilis RDT** at the first visit.",
             "Infant: **DNA PCR from 6 weeks**; antibody tests only at 18 months.",

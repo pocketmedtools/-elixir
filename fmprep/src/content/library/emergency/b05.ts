@@ -132,7 +132,7 @@ topics.push({
       heading: "Management in OPD / primary care",
       points: [
         "**First aid**: reassure, wash the site, apply a **cold compress**, immobilise the limb; **no tourniquet, incision, suction or native remedies**. [Bawaskar, JAPI 2012]",
-        "**Local pain**: infiltrate **2% lignocaine (plain) 1-2 mL at the sting site** or give a digital block, keeping within about 3-4.5 mg/kg; add **paracetamol 15 mg/kg (adult 1 g) orally**. [Bawaskar, JAPI 2012]",
+        "**Local pain**: infiltrate **2% lignocaine (plain) 1-2 mL at the sting site** or give a digital block, keeping within 3 mg/kg (US label 4.5 mg/kg); add **paracetamol 15 mg/kg (adult 1 g) orally**. [Bawaskar, JAPI 2012]",
         "**Grade 1**: analgesia and **observe for at least 6 hours** (longer in a child, a trunk sting or a red scorpion) with pulse, BP and extremity checks every 30-60 minutes. [Isbister and Bawaskar, NEJM 2014]",
         "**Prazosin for any systemic sign (grade 2+)**: **30 microgram/kg orally (adult 500 microgram)**, crushed and given by mouth or nasogastric tube; repeat after **3 hours** if not improving, then **every 6 hours** until extremities are warm and dry. [Bawaskar, JAPI 2012]",
         "Use **plain (immediate-release) prazosin 1 mg tablets**, split or crushed; extended-release (XL) tablets must not be crushed and have the wrong kinetics. [NLEM 2022]",
@@ -239,7 +239,7 @@ topics.push({
       heading: "Drugs in scorpion sting",
       columns: ["Drug", "Dose and route", "Duration / titration", "Key adverse effects / contraindications"],
       rows: [
-        ["Lignocaine 2% (plain)", "1-2 mL infiltrated at sting site or digital block", "Single dose; repeat once if pain recurs, within 3-4.5 mg/kg", "Toxicity if overdosed; no adrenaline-containing solution in digits"],
+        ["Lignocaine 2% (plain)", "1-2 mL infiltrated at sting site or digital block", "Single dose; repeat once if pain recurs, within 3 mg/kg (US label 4.5)", "Toxicity if overdosed; no adrenaline-containing solution in digits"],
         ["Paracetamol", "15 mg/kg (adult 1 g) orally", "6-hourly as needed", "Hepatotoxicity above maximum daily dose"],
         ["Prazosin (immediate-release)", "30 microgram/kg (adult 500 microgram) orally or via NG tube", "Repeat at 3 h if not better, then 6-hourly until peripheries warm and dry (usually within 24 h)", "First-dose postural hypotension - keep supine; do not use XL tablets"],
         ["Scorpion antivenom (SAV, F(ab')2)", "3 vials (30 mL) IV diluted in saline (trial dose)", "Single course, as early as possible in grade 2-3", "Anaphylaxis (adrenaline ready), serum sickness at 5-14 days"],

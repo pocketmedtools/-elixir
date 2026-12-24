@@ -1527,7 +1527,7 @@ topics.push({
         "**PEP** is short-term ART taken after a potential HIV exposure to prevent infection; **PrEP** is ART taken by HIV-negative people **before** exposure; **PPTCT/EMTCT** is the package that prevents transmission from a mother living with HIV to her child. [WHO 2021]",
         "India has about **25 lakh PLHIV**, **about 66,000-68,000 new infections a year** and about 20,000 pregnant women with HIV needing PPTCT each year; prevalence is highest in **Mizoram, Nagaland and Manipur**. [NACO India HIV Estimates 2023]",
         "Without any intervention, **mother-to-child transmission is 15-45%**: about 5-10% in pregnancy, 10-20% in labour and 5-20% through breastfeeding; with suppressive ART it falls to **under 1%**. [WHO 2021]",
-        "**Occupational transmission risk** after a percutaneous injury from an HIV-positive source is about **0.3%**, after mucous membrane exposure about **0.09%** - versus about 6-30% for hepatitis B and 1.8% for hepatitis C. [CDC 2013]",
+        "**Occupational transmission risk** after a percutaneous injury from an HIV-positive source is about **0.3%**, after mucous membrane exposure about **0.09%** - versus about 6-30% for hepatitis B and about 0.2% for hepatitis C (older figure 1.8%). [CDC 2013; CDC 2020]",
         "Per-act sexual risk: **receptive anal intercourse about 1.4%**, receptive vaginal about 0.08%; sharing injecting equipment about 0.6%. [CDC 2014]",
         "**HIV-2** is concentrated in **West Africa**; in India it is uncommon, reported mainly from **western India (Maharashtra, Goa)**, often as **dual HIV-1/HIV-2 infection**. [Harrison 22e]",
         "India's goals under **NACP Phase V (2021-2026)** are the **UNAIDS 95-95-95 targets** and **elimination of vertical transmission of HIV and syphilis (EMTCT)**. [NACO 2021]",
@@ -1603,7 +1603,7 @@ topics.push({
       heading: "Investigations",
       points: [
         "**HIV diagnosis (NACO)**: adults - a **three-test strategy** with three different rapid kits; children under 18 months - **DNA PCR on dried blood spot (DBS)**. [NACO 2021]",
-        "**PEP baseline**: HIV test of exposed person (and source if possible), **HBsAg and anti-HBs**, anti-HCV, creatinine, pregnancy test; **follow-up HIV test at 3 months** (WHO 2024 simplified schedule; older NACO schedules also tested at 6 weeks and 6 months). [WHO 2024]",
+        "**PEP baseline**: HIV test of exposed person (and source if possible), **HBsAg and anti-HBs**, anti-HCV, creatinine, pregnancy test; **follow-up HIV test at 3 months** (WHO 2024 simplified schedule; NACO tests at 6 weeks, 3 months and 6 months). [WHO 2024]",
         "**PrEP baseline and follow-up**: HIV test (exclude acute HIV), **creatinine (eGFR 60 mL/min or more for TDF)**, HBsAg, STI screen and pregnancy test; repeat HIV test **every 3 months**, creatinine every 6-12 months. [WHO 2022]",
         "**Antenatal**: universal **dual HIV/syphilis rapid test** at first ANC visit, HBsAg (triple elimination); repeat HIV test in the third trimester for women at high risk. [NACO 2021]",
         "**Pregnant women on ART**: viral load at **6 months on ART** and in the **late third trimester (around 32-36 weeks)** to classify infant risk; if over 1000, adherence support and repeat. [NACO 2021]",
@@ -1980,7 +1980,7 @@ topics.push({
         {
           heading: "Follow-up",
           points: [
-            "Adherence and side-effect review; HIV test at 3 months; safe sex and no blood donation until then.",
+            "Adherence and side-effect review; HIV test at 3 months (NACO: 6 weeks, 3 and 6 months); safe sex and no blood donation until the final test.",
           ],
         },
       ],

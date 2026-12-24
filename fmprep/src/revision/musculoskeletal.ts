@@ -1755,7 +1755,7 @@ const revision: RevisionSet = {
             ["Co-amoxiclav (open fracture)", "1.2 g IV 8-hourly", "Within 1 hour, max 72 hours", "Allergy; clindamycin if penicillin-allergic"],
             ["Cefazolin (open fracture)", "2 g IV", "Within 1 hour, until debridement", "Allergy, diarrhoea"],
             ["Td vaccine", "0.5 mL IM", "Booster per wound type", "Local pain; separate site from TIG"],
-            ["Tetanus immunoglobulin", "250 IU IM (500 IU if heavy contamination)", "Single dose", "Prone wound, incomplete immunisation"],
+            ["Tetanus immunoglobulin", "250 IU IM (500 IU if over 24 h old, heavily contaminated or burns)", "Single dose", "Prone wound, incomplete immunisation"],
             ["Enoxaparin", "40 mg SC once daily", "Until lower-limb cast removed", "Bleeding; reduce if eGFR under 30"],
           ],
         },

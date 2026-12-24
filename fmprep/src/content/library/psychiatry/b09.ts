@@ -167,7 +167,7 @@ topics.push({
         "**Cannabis withdrawal** is managed with explanation (it peaks in **days 2-6 and fades over 1-2 weeks**, sleep up to a month), sleep hygiene, exercise and, for disabling insomnia, a **short course (up to 7 days) of a hypnotic** such as zolpidem 5-10 mg at night. [Kaplan and Sadock 12e]",
         "Treat **co-occurring disorders**: SSRI for depression or anxiety (see the **Depression** topic), ADHD treatment once stable, and trauma-focused therapy - untreated comorbidity is the commonest reason for relapse. [NICE NG222 2022]",
         "Agree **harm-reduction** advice for those not ready to stop: delay first use, avoid high-potency products and synthetic cannabinoids, **never drive after use (wait at least 6 hours)**, avoid mixing with alcohol, and never sniff inhalants alone or with a bag over the head. [Lower-Risk Cannabis Use Guidelines, Canada 2017]",
-        "**Benzodiazepine misuse** is managed by switching to an equivalent dose of **diazepam and tapering by about 10-25% every 2 weeks**, slower at the end; never stop abruptly after long use. [Maudsley Prescribing Guidelines 14e 2021]",
+        "**Benzodiazepine misuse** is managed by switching to an equivalent dose of **diazepam and tapering by about 5-10% every 2-4 weeks** (never above 25% every 2 weeks), slower at the end; never stop abruptly after long use. [ASAM Joint BZD Guideline 2025]",
       ],
     },
     {
@@ -265,7 +265,7 @@ topics.push({
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
         ["Lorazepam (acute cannabis panic, stimulant agitation)", "1-2 mg oral or IM; repeat after 30-60 min if needed", "Single or few doses only; usually no more than 4 mg in 24 h", "Sedation, respiratory depression with alcohol or opioids; avoid in intoxication with sedatives"],
-        ["Diazepam (stimulant toxicity; benzodiazepine taper)", "5-10 mg IV every 5-10 min for toxicity; taper from an equivalent oral dose", "Taper about 10-25% every 2 weeks, slower near the end", "Respiratory depression; long half-life accumulates in elderly and liver disease"],
+        ["Diazepam (stimulant toxicity; benzodiazepine taper)", "5-10 mg IV every 5-10 min for toxicity; taper from an equivalent oral dose", "Taper about 5-10% every 2-4 weeks (never above 25% every 2 weeks), slower near the end", "Respiratory depression; long half-life accumulates in elderly and liver disease"],
         ["Haloperidol (agitation, psychosis, cannabinoid hyperemesis)", "5 mg IM with promethazine 25-50 mg IM; CHS 0.05-0.1 mg/kg IV (about 2.5-5 mg)", "Repeat after 1 h if needed; maximum 20 mg/day", "Acute dystonia, akathisia, QTc prolongation - ECG; avoid in anticholinergic or synthetic cannabinoid delirium where possible"],
         ["Risperidone (cannabis-induced psychosis)", "1 mg oral at night, increase to 2-4 mg/day", "Continue 4-12 weeks after remission if abstinent; 1-2 years if primary psychosis", "Hyperprolactinaemia, weight gain, EPS at higher doses"],
         ["Olanzapine (cannabis-induced psychosis, agitation)", "5-10 mg oral at night; 10 mg IM for agitation", "Up to 20 mg/day; same duration as risperidone", "Weight gain, sedation, diabetes and dyslipidaemia - metabolic monitoring; no IM olanzapine within 1 h of IM benzodiazepine"],

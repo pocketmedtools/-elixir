@@ -1720,7 +1720,7 @@ topics.push({
         "The pause also confirms allergy, anticoagulants, and the diabetes and tetanus status - each changes bleeding, healing or prophylaxis. [Bailey and Love 28e 2023]",
         "Position the patient **lying down** - vasovagal syncope on a stool is a real and preventable injury. [Bailey and Love 28e 2023]",
         "**Calculate the local anaesthetic dose out loud and write it in the notes** - toxicity comes from a dose nobody added up. [Bailey and Love 28e 2023]",
-        "**Plain lignocaine 3 mg/kg, ceiling about 200 mg; with adrenaline 7 mg/kg, about 500 mg** - vasoconstriction slows uptake. [Bailey and Love 28e 2023]",
+        "**Plain lignocaine 3 mg/kg, ceiling about 200 mg (US label 4.5 mg/kg, 300 mg); with adrenaline 7 mg/kg, about 500 mg** - vasoconstriction slows uptake. [Bailey and Love 28e 2023]",
         "**1% solution is 10 mg/mL and 2% is 20 mg/mL**, so a 60 kg adult may have **18 mL of 1% plain or 42 mL of 1% with adrenaline**. [Bailey and Love 28e 2023]",
         "**Aspirate before injecting** - an intravascular bolus of lignocaine with adrenaline causes arrhythmia and fits within seconds. [Bailey and Love 28e 2023]",
         "Keep oxygen, a bag, adrenaline and **20% lipid emulsion** in the room - lipid is the antidote in anaesthetic toxicity. [Bailey and Love 28e 2023]",

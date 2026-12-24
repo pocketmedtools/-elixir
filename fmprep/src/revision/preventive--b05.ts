@@ -182,7 +182,7 @@ const revision: RevisionSet = {
           rows: [
             ["Tranexamic acid", "1 g IV over 10 min, then 1 g infusion", "Second gram over 8 hours; start within 3 hours", "Harmful after 3 hours; thrombosis caution"],
             ["Td", "0.5 mL IM deltoid", "Single booster; full course if unimmunised", "Local pain; Arthus reaction if too frequent"],
-            ["Human tetanus immunoglobulin", "250 IU IM (500 IU if late or heavily contaminated)", "Single dose, different site", "Local pain; rare allergy"],
+            ["Human tetanus immunoglobulin", "250 IU IM (500 IU if over 24 h old, heavily contaminated or burns)", "Single dose, different site", "Local pain; rare allergy"],
             ["Paracetamol", "1 g orally or IV every 6 hours", "Maximum 4 g/day; 3-5 days", "Liver toxicity in overdose or alcohol use"],
             ["Morphine", "0.1 mg/kg IV, titrated in 1-2 mg steps", "Until pain controlled", "Respiratory depression, hypotension; keep naloxone ready"],
             ["Cefazolin", "2 g IV within 1 hour (3 g if over 120 kg)", "8-hourly up to 72 hours", "Allergy: clindamycin 600 mg IV instead"],

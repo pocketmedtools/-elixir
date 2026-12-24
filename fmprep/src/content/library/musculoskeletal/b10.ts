@@ -656,7 +656,7 @@ topics.push({
       heading: "Drugs in hand injury",
       columns: ["Drug", "Dose and route", "Duration / titration", "Key adverse effects / contraindications"],
       rows: [
-        ["Lidocaine 1% (plain)", "2-3 mL digital block; maximum 3-4.5 mg/kg", "Single; lasts 1-2 hours", "Seizure and arrhythmia in overdose or IV injection"],
+        ["Lidocaine 1% (plain)", "2-3 mL digital block; maximum 3 mg/kg (US label 4.5)", "Single; lasts 1-2 hours", "Seizure and arrhythmia in overdose or IV injection"],
         ["Td vaccine", "0.5 mL IM", "One dose, complete the schedule", "Sore arm; prior severe allergy"],
         ["Tetanus immunoglobulin", "250 IU IM at a separate site", "Once, for dirty wound with incomplete vaccination", "Local pain; never IV"],
         ["Amoxicillin-clavulanate", "625 mg oral TDS; 1.2 g IV 8-hourly if admitted", "3 days prevention, 5 days treatment of bites; longer in deep infection", "Diarrhoea, cholestasis; penicillin allergy"],

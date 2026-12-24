@@ -3916,7 +3916,7 @@ topics.push({
         "**Add gentamicin for heavily contaminated wounds**, then tetanus prophylaxis and immediate referral - antibiotics do not replace debridement. [BOAST 2020]",
         "**Clean minor wound: give tetanus toxoid if the last dose was over 10 years ago** - protection wanes, and a booster restores it in days. [WHO 2018]",
         "**Tetanus-prone wound: vaccinate if the last dose was over 5 years ago** - the shorter interval reflects the higher spore load. [WHO 2018]",
-        "**Add human tetanus immunoglobulin 250-500 IU for a tetanus-prone wound** if immunisation is incomplete - the vaccine acts too slowly alone. [WHO 2018]",
+        "**Add human tetanus immunoglobulin 250 IU (500 IU if over 24 hours old, heavily contaminated or burns) for a tetanus-prone wound** if immunisation is incomplete - the vaccine acts too slowly alone. [WHO 2018]",
         "**Give the immunoglobulin at a different site with a different syringe** - mixed in one site, the antibody neutralises the toxoid. [WHO 2018]",
         "**Paracetamol 1 g PO QDS is the base analgesic** - it controls pain without suppressing the inflammatory phase of repair. [NICE CKS 2022]",
         "Add **ibuprofen 400 mg PO TDS or naproxen 250-500 mg PO BD after food** in short courses - harm from an NSAID tracks cumulative exposure. [NICE CKS 2022]",

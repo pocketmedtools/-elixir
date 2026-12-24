@@ -1,3 +1,8 @@
+> **PAUSED by the user on 2026-12-24.** Do not start or resume writers until the user says continue.
+> On resume: re-enable the schedule, review the uncommitted-to-app work saved with [skip ci]
+> (18 of 60 day-15 topics, plus half-done conflict fixes), resume the agents in
+> plan/agents-today.json, then remove this note.
+
 # Daily library job (60 topics a round, back to back)
 
 CHANGED 2026-12-22: the user asked to go faster and cover most topics now. This replaces the

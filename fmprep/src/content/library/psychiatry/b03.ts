@@ -697,7 +697,7 @@ topics.push({
         "**Serotonin syndrome**: clonus, hyperreflexia, hyperthermia, agitation after serotonergic combinations - stop drugs, benzodiazepines, **cyproheptadine**. [Harrison 22e]",
         "**Lithium toxicity** (level above 1.5 mmol/L): tremor, ataxia, vomiting, confusion, seizures - stop, IV saline, **haemodialysis** if severe. [NICE CG185 2023 update]",
         "**Metabolic syndrome** on SGAs: weight, glucose and lipids at baseline, 12 weeks and annually; metformin can limit weight gain. [NICE CG178 2014]",
-        "**Benzodiazepine dependence** after a few weeks - taper by about 10-25% every 2 weeks. [NICE CG113 2020]",
+        "**Benzodiazepine dependence** after a few weeks - taper by about 5-10% every 2-4 weeks (never above 25% every 2 weeks). [ASAM Joint BZD Guideline 2025]",
       ],
     },
     {
@@ -1646,7 +1646,7 @@ topics.push({
         "Benzodiazepines **reduce the benefit of exposure therapy** by blocking the fear-learning process. [Kaplan and Sadock 12e]",
         "Avoid in **alcohol or substance misuse, elderly (falls, cognitive impairment), sleep apnoea, COPD and pregnancy**. [Beers Criteria AGS 2023]",
         "In India, alprazolam is widely misused; prescribe as **Schedule H** with small quantities, a written stop date and a taper plan. [IPS CPG 2020]",
-        "**Withdrawal**: taper by about **10-25% every 2 weeks**; abrupt stop risks rebound panic and seizures. [NICE CG113 2020]",
+        "**Withdrawal**: taper by about **5-10% every 2-4 weeks** (never above 25% every 2 weeks); abrupt stop risks rebound panic and seizures. [ASAM Joint BZD Guideline 2025]",
         "**Sedating antihistamines and antipsychotics** should not be used for panic disorder. [NICE CG113 2020]",
       ],
     },

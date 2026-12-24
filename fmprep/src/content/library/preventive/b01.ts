@@ -527,7 +527,7 @@ topics.push({
       heading: "Sources and hazards",
       points: [
         "**Major generators**: hospitals, nursing homes, labs, blood banks, mortuaries, research centres; **minor generators**: clinics, dental and physician offices, home care, vaccination and health camps. [WHO 2014]",
-        "**Infectious hazard**: sharps carry the greatest risk - risk of infection after a contaminated needlestick is about **HBV 6-30%** (depending on HBeAg), **HCV about 1.8%** and **HIV about 0.3%**. [CDC 2023]",
+        "**Infectious hazard**: sharps carry the greatest risk - risk of infection after a contaminated needlestick is about **HBV 6-30%** (depending on HBeAg), **HCV about 0.2%** (older figure 1.8%) and **HIV about 0.3%**. [CDC 2020; CDC 2023]",
         "**Chemical and pharmaceutical hazard**: disinfectants, expired drugs, **cytotoxic (genotoxic) drugs**, mercury from broken thermometers and BP apparatus. [WHO 2014]",
         "**Environmental hazard**: poorly run incinerators emit **dioxins and furans** (from burning chlorinated plastic such as PVC) and heavy metals; open dumping contaminates groundwater. [WHO 2014]",
         "**Who is at risk**: nurses, doctors, ward attendants, **waste handlers and rag pickers**, scavengers who reuse syringes, and the community near dumps. [Park 28e]",
@@ -613,7 +613,7 @@ topics.push({
         "Use **auto-disable (AD) syringes** for immunisation and **reuse-prevention (RUP) syringes** for therapeutic injections, as recommended by WHO since 2015. [WHO 2015]",
         "Immediately after a needlestick: **wash with soap and running water**, do not squeeze or scrub, do not apply bleach; flush mucosal splashes with water or saline. [NACO PEP 2021]",
         "**Assess source and exposure**, test the source (with consent) for HIV, HBsAg and anti-HCV, and test the exposed worker at baseline. [NACO PEP 2021]",
-        "**HIV PEP**: start **within 2 hours, at most 72 hours** - **TDF 300 mg + 3TC 300 mg + DTG 50 mg once daily for 28 days**; follow-up HIV test at 6 weeks and 3 months. [NACO PEP 2021]",
+        "**HIV PEP**: start **within 2 hours, at most 72 hours** - **TDF 300 mg + 3TC 300 mg + DTG 50 mg once daily for 28 days**; follow-up HIV test at 6 weeks, 3 months and 6 months (WHO 2024: 3 months). [NACO PEP 2021]",
         "**HBV PEP**: in a vaccinated responder (anti-HBs 10 mIU/mL or more) nothing is needed; in an unvaccinated or non-responder exposed to HBsAg-positive blood give **HBIG 0.06 mL/kg IM within 24 hours** plus the vaccine series. [CDC 2023]",
         "**HCV**: no PEP; test anti-HCV/HCV RNA at baseline and follow-up, and treat early infection with DAAs. [CDC 2023]",
         "**Every needlestick must be recorded** in the accident register and reported; major accidents are reported to the prescribed authority in **Form I**. [BMW Rules 2016]",
@@ -838,7 +838,7 @@ topics.push({
       answer: [
         {
           heading: "Hazards",
-          points: ["Infection (needlestick: HBV 6-30%, HCV 1.8%, HIV 0.3%), chemical and cytotoxic hazard, environmental (dioxins), resale of used items."],
+          points: ["Infection (needlestick: HBV 6-30%, HCV about 0.2% (older 1.8%), HIV 0.3%), chemical and cytotoxic hazard, environmental (dioxins), resale of used items."],
         },
         {
           heading: "Categories and colour coding",
@@ -883,7 +883,7 @@ topics.push({
       frequency: "common",
       question: "Write a short note on management of a needlestick injury in a health-care worker and the sharps waste it comes from.",
       openingLines: [
-        "Sharps are the most hazardous component of biomedical waste; a contaminated needlestick transmits HBV (6-30%), HCV (about 1.8%) and HIV (about 0.3%).",
+        "Sharps are the most hazardous component of biomedical waste; a contaminated needlestick transmits HBV (6-30%), HCV (about 0.2%; older figure 1.8%) and HIV (about 0.3%).",
         "Under BMW Rules 2016 sharps go into a white, translucent, puncture-proof container after the needle is cut at the point of use.",
       ],
       answer: [

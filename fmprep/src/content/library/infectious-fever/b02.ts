@@ -1680,9 +1680,9 @@ topics.push({
       points: [
         "**Immediate first aid**: wash the wound with **soap and running water**, let it bleed freely, **do not squeeze, scrub or apply bleach**; irrigate splashes to eyes or mouth with water or saline. [NACO 2021]",
         "**Report** to the designated officer at once and assess the **exposure** (percutaneous, mucous membrane, non-intact skin; volume; device) and the **source** (HIV, HBV, HCV status - test with consent). [NACO 2021]",
-        "**Transmission risk** after percutaneous exposure: **HIV about 0.3%** (mucosal 0.09%), **HCV about 1.8%** (lower in recent data), and **HBV 6-30%** depending on source HBeAg. [Harrison 22e]",
+        "**Transmission risk** after percutaneous exposure: **HIV about 0.3%** (mucosal 0.09%), **HCV about 0.2%** (CDC 2020; older figure 1.8%), and **HBV 6-30%** depending on source HBeAg. [Harrison 22e]",
         "**HIV PEP**: **TLD - tenofovir 300 mg + lamivudine 300 mg + dolutegravir 50 mg once daily for 28 days**, started **as early as possible, ideally within 2 hours and not beyond 72 hours**. [NACO 2021]",
-        "**HIV testing of the exposed worker** at baseline and at follow-up (NACO advises testing at 6 weeks, 3 months and 6 months); counsel on safe sex and no blood donation until cleared. [NACO 2021]",
+        "**HIV testing of the exposed worker** at baseline and at follow-up (NACO: 6 weeks, 3 months and 6 months; WHO 2024 simplified: 3 months); counsel on safe sex and no blood donation until cleared. [NACO 2021]",
         "**HBV**: no action if previously vaccinated with **anti-HBs 10 mIU/mL or more**; if unvaccinated, give **HBIG 0.06 mL/kg** plus the first vaccine dose (within 24 hours, up to 7 days); known non-responders get HBIG twice or HBIG plus revaccination. [CDC 2013 HBV PEP]",
         "**HCV**: no PEP exists; test anti-HCV and ALT at baseline, **HCV RNA at 3 weeks or later**, and anti-HCV at 6 months; treat acute infection with direct-acting antivirals. [CDC 2020 HCV HCP]",
         "Prevent sharps injury with **no recapping, immediate disposal in puncture-proof containers at the point of use, safety-engineered devices** and **hepatitis B vaccination for all healthcare workers**. [NCDC IPC 2020]",
@@ -1796,9 +1796,9 @@ topics.push({
       heading: "Post-exposure management after a needle-stick injury",
       columns: ["Virus", "Risk (percutaneous)", "Action", "Follow-up"],
       rows: [
-        ["HIV", "About 0.3%", "TLD for 28 days, within 72 hours (ideally 2 hours) if source positive or unknown high-risk", "HIV test at baseline, 6 weeks, 3 months and 6 months (NACO)"],
+        ["HIV", "About 0.3%", "TLD for 28 days, within 72 hours (ideally 2 hours) if source positive or unknown high-risk", "HIV test at baseline, 6 weeks, 3 months and 6 months (NACO); 3 months (WHO 2024)"],
         ["Hepatitis B", "6-30% (higher if source HBeAg positive)", "Vaccinated responder: nothing; unvaccinated: HBIG + vaccine; non-responder: HBIG x 2 or HBIG + revaccination", "Anti-HBs after vaccination; HBsAg if exposed unprotected"],
-        ["Hepatitis C", "About 1.8% (lower in recent series)", "No PEP", "Anti-HCV and ALT baseline; HCV RNA at 3 weeks or later; anti-HCV at 6 months; treat with DAAs if infected"],
+        ["Hepatitis C", "About 0.2% (CDC 2020; older figure 1.8%)", "No PEP", "Anti-HCV and ALT baseline; HCV RNA at 3 weeks or later; anti-HCV at 6 months; treat with DAAs if infected"],
       ],
     },
   ],

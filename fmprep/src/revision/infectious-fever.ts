@@ -1879,7 +1879,7 @@ const revision: RevisionSet = {
             "Stop cotrimoxazole when CD4 is **over 350 twice**, 6 months apart, on ART.",
             "**TB preventive therapy**: isoniazid 300 mg with pyridoxine for 6 months, or 3HP.",
             "**PEP: TLD for 28 days**, ideally within 2 hours, never after 72 hours.",
-            "PEP follow-up HIV tests at **6 weeks, 3 months and 6 months**.",
+            "PEP follow-up HIV tests at **6 weeks, 3 months and 6 months** (WHO 2024: 3 months).",
             "**PrEP**: daily tenofovir plus emtricitabine cuts infection by **over 90%**.",
             "After starting ART, review at **2 and 4 weeks**, then monthly until stable.",
           ],

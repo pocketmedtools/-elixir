@@ -1896,7 +1896,7 @@ topics.push({
         "**Creatinine** at baseline before continuing tenofovir. [NACO 2021]",
         "**NAAT** for gonorrhoea, chlamydia and trichomonas where available; do not wait for it before treating. [CDC 2021]",
         "**X-ray, ultrasound or CT** by injury; **CT angiography of the neck** after strangulation with loss of consciousness, voice change, neurological signs or neck swelling. [WHO 2019]",
-        "**Repeat tests**: pregnancy at 3-4 weeks; syphilis at 4-6 weeks and 3 months; HIV at **6 weeks and 3 months**, with **6 months** in the NACO schedule. [NACO 2021; CDC 2025]",
+        "**Repeat tests**: pregnancy at 3-4 weeks; syphilis at 4-6 weeks and 3 months; HIV at **6 weeks, 3 months and 6 months** (NACO). [NACO 2021]",
         "WHO's simplified schedule needs only a **3-month** HIV test after PEP. [WHO 2024]",
       ],
     },

@@ -143,7 +143,7 @@ topics.push({
         "**Exposure** means a percutaneous injury, or contact of mucosa or **non-intact skin** with blood or a potentially infectious fluid. [CDC 2025]",
         "**Infectious fluids**: blood, semen, vaginal secretions, CSF, synovial, pleural, peritoneal, pericardial and amniotic fluid, and any visibly bloody fluid. [NACO 2021]",
         "**Not infectious for HIV unless bloody**: urine, stool, saliva, sputum, sweat, tears and vomit. [NACO 2021]",
-        "**Risk after a needle-stick - rule of 3**: **HBV up to 30%** (HBeAg-positive source, unvaccinated person), HCV classically about **3% (1.8% in CDC data)**, **HIV 0.3% (0.23%)**. [CDC 2025]",
+        "**Risk after a needle-stick - rule of 3**: **HBV up to 30%** (HBeAg-positive source, unvaccinated person), HCV classically about **3% (older CDC figure 1.8%, now about 0.2%)**, **HIV 0.3% (0.23%)**. [CDC 2025]",
         "**Newer HCV figure**: CDC's 2020 guidance quotes about **0.2%** per percutaneous exposure, much below the older 1.8%. [CDC 2020]",
         "**HIV risk by mucosal splash** is about **0.09%**; intact skin carries no measurable risk. [CDC 2025]",
         "**Four factors raise HIV risk**: **deep injury, visible blood on the device, needle from an artery or vein, source with advanced disease** (high viral load). [Cardo NEJM 1997]",
@@ -167,7 +167,7 @@ topics.push({
       heading: "Follow-up after exposure",
       points: [
         "**Review at 48-72 hours**: source results, side effects, adherence, counselling. [CDC 2025]",
-        "**HIV retesting**: older Indian schedules use **6 weeks, 3 months and 6 months**; WHO 2024 simplifies to testing at **3 months** after exposure. [WHO 2024]",
+        "**HIV retesting**: NACO uses **6 weeks, 3 months and 6 months**; WHO 2024 simplifies to testing at **3 months** after exposure. [NACO 2021; WHO 2024]",
         "**USPHS 2025** also shortened follow-up testing and dropped routine drug-toxicity blood tests when the baseline is normal. [USPHS 2025]",
         "**Until cleared**: use condoms and **do not donate blood**; avoid pregnancy; discuss breastfeeding individually. [NACO 2021]",
         "**Fever, rash, sore throat or nodes at 2-6 weeks** suggest acute HIV: send antigen-antibody test and viral load the same day. [Harrison 22e]",
@@ -272,7 +272,7 @@ topics.push({
         ["Vaccine", "Yes", "No", "No"],
         ["Prophylaxis after exposure", "HBIG and vaccine by immune status", "None", "TLD for 28 days"],
         ["Time limit", "Best 24 h, up to 7 days", "Not applicable", "Best 2 h, limit 72 h"],
-        ["Follow-up", "HBsAg and anti-HBc at 6 months if non-immune", "HCV RNA 3-6 weeks, anti-HCV 4-6 months", "HIV test at 3 months (older: 6 weeks, 3 and 6 months)"],
+        ["Follow-up", "HBsAg and anti-HBc at 6 months if non-immune", "HCV RNA 3-6 weeks, anti-HCV 4-6 months", "HIV test at 3 months (WHO 2024); 6 weeks, 3 and 6 months (NACO)"],
         ["If infected", "Assess for antiviral treatment", "DAA, over 95% cure", "Lifelong ART"],
       ],
     },
@@ -458,7 +458,7 @@ topics.push({
         {
           heading: "Follow-up",
           points: [
-            "Review at 72 hours; HIV test at 3 months (older schedule 6 weeks, 3 and 6 months).",
+            "Review at 72 hours; HIV test at 3 months (WHO 2024) or 6 weeks, 3 and 6 months (NACO).",
             "Condoms, no blood donation; counselling and confidentiality.",
           ],
         },

@@ -313,7 +313,7 @@ const revision: RevisionSet = {
           title: "Treatment - next steps",
           points: [
             "**Deprescribing fall-risk drugs** is the highest-yield prescription.",
-            "Taper benzodiazepines by about **25% every 2 weeks**; never stop abruptly.",
+            "Taper benzodiazepines by about **5-10% every 2-4 weeks** (max 25% every 2 weeks); never stop abruptly.",
             "Reduce antihypertensives if standing systolic BP is under 110 mmHg.",
             "Stop **glibenclamide**; relax HbA1c to under 8.0% in frailty.",
             "Persistent orthostatic hypotension: **fludrocortisone** or **midodrine** after non-drug measures.",
@@ -353,7 +353,7 @@ const revision: RevisionSet = {
             ["Alendronate", "70 mg oral once weekly", "5 years, then review", "Upright 30 min; avoid if CrCl under 35"],
             ["Zoledronic acid", "5 mg IV over 15+ minutes yearly", "3 years, then review", "Flu-like reaction; check calcium first"],
             ["Denosumab", "60 mg SC every 6 months", "Long term", "Hypocalcaemia; rebound fractures if stopped"],
-            ["Benzodiazepine taper", "Cut about 25% every 2 weeks", "Over 2-4 months", "Rebound insomnia; seizures if abrupt"],
+            ["Benzodiazepine taper", "Cut 5-10% every 2-4 weeks (max 25% every 2 weeks)", "Slow, often many months", "Rebound insomnia; seizures if abrupt"],
           ],
         },
         {
@@ -404,7 +404,7 @@ const revision: RevisionSet = {
         ["Key examination", "**Lying-standing BP at 1 and 3 min** (fall 20/10 mmHg); pulse, **aortic stenosis murmur**; gait pattern; **TUG 12 s or more**; **30-s chair stand**, **4-stage balance** (tandem 10 s); Romberg, Dix-Hallpike, vibration sense; visual acuity; feet and footwear."],
         ["Minimal investigations", "**ECG** in syncope/unexplained fall (Holter if arrhythmia suspected); Hb, glucose, Na, K, Ca, creatinine; TSH, B12, 25-OH D as indicated; **CK after long lie**; **CT head within 8 h** if on anticoagulant; hip X-ray then MRI if occult fracture; **FRAX/DXA**."],
         ["Treatment - first line", "**Strength + challenging balance exercise 3 h/week, long term** (Otago - 35% fewer falls in over-80s); **deprescribe FRIDs**; OT home hazard modification; cataract surgery; single-vision distance glasses outdoors; proper footwear; teach getting up from floor."],
-        ["Drugs", "**Benzodiazepine taper 10-25% every 2-4 weeks**; antipsychotic review 6-12 weeks; OH: **fludrocortisone 0.05-0.1 mg** (max 0.3), **midodrine 2.5 -> 10 mg TDS** (not within 4 h of lying); **vitamin D 60,000 IU weekly x 8 then 800-1000 IU daily if deficient - no annual megadose**."],
+        ["Drugs", "**Benzodiazepine taper 5-10% every 2-4 weeks**; antipsychotic review 6-12 weeks; OH: **fludrocortisone 0.05-0.1 mg** (max 0.3), **midodrine 2.5 -> 10 mg TDS** (not within 4 h of lying); **vitamin D 60,000 IU weekly x 8 then 800-1000 IU daily if deficient - no annual megadose**."],
         ["Bone protection", "**Alendronate 70 mg weekly** (empty stomach, 200 mL water, upright 30 min; avoid CrCl under 35); **zoledronic acid 5 mg IV yearly**; **denosumab 60 mg SC 6-monthly - never stop without bisphosphonate**; calcium to 1000-1200 mg/day; review after 5 years oral / 3 years IV."],
         ["Special groups", "**AF on anticoagulant - do not stop** (about 295 falls/year to outweigh benefit); dementia - stop sedatives, supervision; **Parkinson disease - backward falls**, cueing; PSP if vertical gaze palsy; diabetes - **HbA1c under 8.0%**, stop glibenclamide."],
         ["Complications", "Hip, wrist, humerus, vertebral fractures; **subdural haematoma** (delayed); **rhabdomyolysis, AKI, hyperkalaemia**, hypothermia, pressure injury, aspiration after long lie; **post-fall syndrome** (fear -> inactivity -> more falls)."],
@@ -435,7 +435,7 @@ const revision: RevisionSet = {
         steps: [
           { label: "Treat injury and the precipitant", detail: "CT head within 8 h on anticoagulant; hip surgery day of or after admission; CK after long lie" },
           { label: "Strength and balance exercise", detail: "Progressive, 3 h/week, sustained; Otago at home for the over-80s" },
-          { label: "Deprescribe fall-risk drugs", detail: "Benzodiazepines (taper 10-25% every 2-4 weeks), antipsychotics, alpha-blockers, anticholinergics" },
+          { label: "Deprescribe fall-risk drugs", detail: "Benzodiazepines (taper 5-10% every 2-4 weeks), antipsychotics, alpha-blockers, anticholinergics" },
           { label: "Fix BP, vision, feet and home", detail: "OH: fludrocortisone 0.05-0.1 mg or midodrine 2.5-10 mg TDS; cataract surgery; grab bars, night light" },
           { label: "Bone protection", detail: "Alendronate 70 mg weekly, zoledronic acid 5 mg IV yearly or denosumab 60 mg 6-monthly; vitamin D if deficient", tone: "good" },
         ],
@@ -562,7 +562,7 @@ const revision: RevisionSet = {
           heading: "Deprescribing tapers and safer substitutes",
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
-            ["Benzodiazepine taper", "Cut 10-25% of dose every 2-4 weeks", "2-6 months in total", "Rebound insomnia 1-2 weeks; seizures if abrupt"],
+            ["Benzodiazepine taper", "Cut 5-10% of dose every 2-4 weeks (max 25% every 2 weeks)", "Slow, often many months", "Rebound insomnia 1-2 weeks; seizures if abrupt"],
             ["Melatonin prolonged-release", "2 mg oral 1-2 h before bed", "Up to 13 weeks", "Mild headache, daytime drowsiness"],
             ["PPI step-down (pantoprazole)", "20 mg daily, then alternate days", "2-4 weeks per step, then on demand", "Rebound dyspepsia; famotidine 20 mg at night"],
             ["Cetirizine", "5-10 mg oral daily (5 mg if CrCl under 50)", "As needed", "Mild drowsiness"],
@@ -628,7 +628,7 @@ const revision: RevisionSet = {
         ["The deprescribing process", "**1 list everything -> 2 indication, benefit, time to benefit -> 3 identify harm (Beers/STOPP, ACB, cascades, renal) -> 4 prioritise, one drug at a time -> 5 taper drugs with withdrawal -> 6 agree, document, review 1-4 weeks.** Frame as a reversible trial."],
         ["Beers 2023 key avoid list", "First-generation antihistamines, **benzodiazepines/Z-drugs**, tricyclics, muscle relaxants, **3+ CNS-active drugs**, **aspirin for primary prevention**, **warfarin first-line (prefer apixaban over rivaroxaban)**, **sulfonylureas first/second-line (never glibenclamide)**, PPI beyond 8 weeks, digoxin over 0.125 mg, alpha-blockers for BP."],
         ["START omissions", "**Statin** in atherosclerotic disease, **ACEI/ARB + beta-blocker in HFrEF**, **anticoagulant in AF**, **bisphosphonate + vitamin D + calcium** in osteoporosis/steroids, **laxative with regular opioid**, influenza and pneumococcal vaccines."],
-        ["Tapers and swaps (doses)", "**Benzodiazepine 10-25% every 2-4 weeks** (alprazolam 0.5 = diazepam 10 mg); **PPI halve -> alternate days -> on demand**; chlorpheniramine -> **cetirizine 5-10 mg**; oxybutynin -> **mirabegron 25 mg**; glibenclamide -> **linagliptin 5 mg**; **apixaban 2.5 mg BD only if 2 of age 80+, wt 60 kg or less, Cr 1.5 or more**; pregabalin max 300/150/75 mg/day at CrCl 30-60/15-30/under 15."],
+        ["Tapers and swaps (doses)", "**Benzodiazepine 5-10% every 2-4 weeks** (alprazolam 0.5 = diazepam 10 mg); **PPI halve -> alternate days -> on demand**; chlorpheniramine -> **cetirizine 5-10 mg**; oxybutynin -> **mirabegron 25 mg**; glibenclamide -> **linagliptin 5 mg**; **apixaban 2.5 mg BD only if 2 of age 80+, wt 60 kg or less, Cr 1.5 or more**; pregabalin max 300/150/75 mg/day at CrCl 30-60/15-30/under 15."],
         ["Special groups", "**CKD** - dose by CrCl, metformin halve at eGFR 30-44, stop under 30; **dementia** - no anticholinergics, never oxybutynin + donepezil; **frailty** - **HbA1c under 8.0%** (ADA 2026), SBP 130-150 if postural drop; end of life - stop preventive drugs."],
         ["Complications", "Falls, delirium, **triple whammy AKI** (NSAID + ACEI/ARB + diuretic), hyperkalaemia, **hyponatraemia** (SSRI, thiazide), GI bleed, serotonin syndrome, QT prolongation, sulfonylurea hypoglycaemia, withdrawal syndromes."],
         ["Red flags and referral", "New confusion or fall after a drug change; **Na under 125**; **K over 6.0**; sulfonylurea hypoglycaemia (admit - recurs); bleeding on anticoagulant; digoxin or lithium toxicity; NMS-like syndrome after levodopa stopped."],

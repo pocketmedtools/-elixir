@@ -2413,7 +2413,7 @@ const topics: Topic[] = [
         heading: "Lignocaine, bupivacaine and other agents: doses",
         points: [
           "Percentage to mg: **1 per cent = 10 mg/mL and 2 per cent = 20 mg/mL**, so a 70 kg adult may receive 20 mL of plain 1 per cent lignocaine (200 mg). [BNF 2025]",
-          "**Lignocaine plain: maximum 3 mg/kg (up to 200 mg); with adrenaline 7 mg/kg (up to 500 mg)**; onset 2-5 minutes, duration 30-60 minutes plain and 1-3 hours with adrenaline. [BNF 2025]",
+          "**Lignocaine plain: maximum 3 mg/kg (up to 200 mg; US label 4.5 mg/kg, up to 300 mg); with adrenaline 7 mg/kg (up to 500 mg)**; onset 2-5 minutes, duration 30-60 minutes plain and 1-3 hours with adrenaline. [BNF 2025]",
           "**Bupivacaine: maximum 2 mg/kg (up to 150 mg)** with or without adrenaline; onset 10-20 minutes and duration 4-8 hours, longer in nerve blocks. [BNF 2025]",
           "Bupivacaine is the most **cardiotoxic** agent, binding cardiac sodium channels tightly, and is **never used for IV regional anaesthesia (Bier's block)**. [Miller's Anaesthesia 9e]",
           "**Levobupivacaine** (2 mg/kg) and **ropivacaine** (3 mg/kg, up to about 200 mg) are single-enantiomer agents with less cardiotoxicity and less motor block. [Miller's Anaesthesia 9e]",

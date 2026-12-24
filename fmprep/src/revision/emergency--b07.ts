@@ -514,7 +514,7 @@ const revision: RevisionSet = {
             ["Lignocaine plain", "Up to 3 mg/kg local", "About 1 h effect", "Seizure, arrhythmia"],
             ["Lignocaine + adrenaline", "Up to 7 mg/kg local", "2-4 h effect", "Avoid if poor finger circulation"],
             ["Td", "0.5 mL IM", "By table", "Sore arm"],
-            ["TIG", "250 IU IM (500 IU if late or very dirty)", "Once", "Different site from Td"],
+            ["TIG", "250 IU IM (500 IU if over 24 h old, heavily contaminated or burns)", "Once", "Different site from Td"],
             ["Amoxicillin-clavulanate", "625 mg oral three times a day", "3-5 days", "Penicillin allergy, diarrhoea"],
             ["Doxycycline + metronidazole", "100 mg twice + 400 mg three times a day", "3-5 days", "Not in pregnancy"],
             ["Cephalexin", "500 mg oral four times a day", "5-7 days for cellulitis", "Not enough for bites"],

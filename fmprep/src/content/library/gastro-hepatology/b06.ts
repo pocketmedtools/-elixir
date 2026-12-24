@@ -49,7 +49,7 @@ topics.push({
         "Its polyprotein yields the three drug targets: **NS3/4A protease (-previr drugs), NS5A replication complex (-asvir drugs) and NS5B RNA polymerase (-buvir drugs)**. [Harrison 22e]",
         "Error-prone replication creates a **quasispecies** that escapes antibody - there is **no vaccine**, and cure does not protect against reinfection. [Harrison 22e]",
         "In India the main route is **unsafe therapeutic injections and reuse of needles**, followed by **blood transfusion before 2002 screening, haemodialysis, injecting drug use and unsterile dental or surgical procedures**. [NVHCP Technical Guidelines 2018]",
-        "Other routes: **tattooing, shared razors, needle-stick injury (risk about 1.8% per exposure)**, sexual (low, higher in MSM with HIV) and **vertical (about 5%, double with HIV co-infection)**. [Harrison 22e]",
+        "Other routes: **tattooing, shared razors, needle-stick injury (risk about 0.2% per exposure in CDC 2020; older figure 1.8%)**, sexual (low, higher in MSM with HIV) and **vertical (about 5%, double with HIV co-infection)**. [Harrison 22e]",
         "Factors that speed fibrosis: **alcohol, age over 40 at infection, male sex, obesity/MASLD, diabetes, HIV or HBV co-infection** and genotype 3 (steatosis). [EASL HCV 2020]",
       ],
     },
