@@ -4,7 +4,7 @@
  * advice is taken from. `timed` notes carry gestational-week windows so the
  * UI can flag what applies at the entered gestational age.
  *
- * Sources are named per entry: NICE, ACOG, RCOG, WHO, ATA 2017, ADA, GINA,
+ * Sources are named per entry: NICE, ACOG, RCOG, WHO, ATA 2026, ADA, GINA,
  * ILAE, ESC 2018, EULAR, AASLD, and standard obstetric texts (Williams).
  */
 
@@ -30,23 +30,24 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
     aliases: ["thyroid", "levothyroxine", "TSH"],
     changes: [
       "Increase levothyroxine by 25–30% as soon as pregnancy is confirmed (simplest method: take 2 extra tablets per week, i.e. 9 doses/week).",
-      "Check TSH every 4 weeks until 20 weeks, then once per trimester; target TSH < 2.5 mIU/L.",
+      "Check TSH every 4 weeks until 20 weeks, then at least once near 30 weeks; target TSH 0.5–2.5 mIU/L.",
       "Timing: take on an empty stomach, 30–60 min before food; separate from iron and calcium supplements by at least 4 hours.",
       "Return to the pre-pregnancy dose immediately after delivery; recheck TSH at 6 weeks postpartum.",
     ],
-    ref: "ATA 2017 thyroid-in-pregnancy guideline",
+    ref: "ATA 2026 thyroid-in-pregnancy guideline",
   },
   {
     condition: "Hyperthyroidism (Graves)",
     aliases: ["thyrotoxicosis", "graves", "carbimazole", "PTU"],
     changes: [
-      "First trimester: use propylthiouracil (PTU) 50–150 mg every 8 h — carbimazole/methimazole is teratogenic in weeks 6–10.",
-      "After the first trimester, switch back to carbimazole/methimazole (lower hepatotoxicity than PTU); conversion ≈ PTU 100 mg : carbimazole 10 mg.",
+      "Change to propylthiouracil BEFORE conception if pregnancy is planned (ATA 2026). First trimester: PTU 50–150 mg every 8 h — carbimazole/methimazole is teratogenic in weeks 6–10.",
+      "Newly diagnosed after the first trimester: carbimazole/methimazole. Already on PTU: after 16 weeks either continue it (check LFT) or change to carbimazole — evidence does not favour one (≈ PTU 100 mg : carbimazole 10 mg).",
+      "Check free T4/TSH every 2–4 weeks in the first half. TSH-receptor antibody (TRAb) at diagnosis; if raised, repeat at 18–22 and 30–34 weeks (risk to the fetus/newborn).",
       "Use the lowest dose keeping free T4 at or just above the upper limit; requirements usually fall as pregnancy advances — many can stop by the third trimester.",
       "Never use block-and-replace in pregnancy; radioiodine is absolutely contraindicated.",
     ],
-    timed: [{ to: 13, note: "PTU preferred now (organogenesis window)." }, { from: 14, note: "Switch to carbimazole/methimazole from now if still needed." }],
-    ref: "ATA 2017 · Endocrine Society",
+    timed: [{ to: 13, note: "PTU preferred now (organogenesis window)." }, { from: 14, to: 16, note: "Newly diagnosed now: carbimazole/methimazole. Already on PTU: continue to 16 weeks." }, { from: 17, note: "On PTU: either continue with LFT checks or change to carbimazole/methimazole." }],
+    ref: "ATA 2026",
   },
   {
     condition: "Diabetes mellitus (pre-existing, type 1 or 2)",
@@ -520,7 +521,7 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
       "Statins are conventionally WITHHELD in pregnancy (the FDA removed the blanket contraindication in 2021, but routine continuation is still not advised outside familial hypercholesterolaemia — specialist decision).",
       "Stop ezetimibe and fibrates; severe hypertriglyceridaemia (pancreatitis risk) is managed with diet, omega-3 and specialist input.",
     ],
-    ref: "FDA 2021 · ESC",
+    ref: "ACC/AHA 2026 · FDA 2021",
   },
   {
     condition: "Glaucoma",
@@ -621,10 +622,13 @@ export const PREGNANCY_CONDITION_DOSING: PregDosingEntry[] = [
     condition: "Hypothyroidism (subclinical)",
     aliases: ["subclinical thyroid"],
     changes: [
-      "TPO-antibody positive with TSH above the trimester reference: start levothyroxine ~50 µg daily and titrate 4-weekly.",
-      "TPO-negative with TSH < 10: treatment is reasonable but evidence weaker — many treat in pregnancy.",
+      "TSH raised but below 6: REPEAT the test first — many are normal on retesting.",
+      "First trimester, confirmed mild rise with normal free T4: levothyroxine (~50 µg daily, titrate 4-weekly) may be considered.",
+      "First found AFTER the first trimester: do not start for a mild rise — no benefit shown.",
+      "TSH above 10, or low free T4 with TSH 6 or more: treat at any stage.",
+      "TPO antibodies no longer decide treatment (ATA 2026).",
     ],
-    ref: "ATA 2017",
+    ref: "ATA 2026",
   },
   {
     condition: "Cancer (on chemotherapy)",

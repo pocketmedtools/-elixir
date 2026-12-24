@@ -29,9 +29,9 @@ function planBByAge(ageMonths: number | null): string {
 
 export function zincDose(ageMonths: number | null): string {
   if (ageMonths != null && ageMonths < 6) {
-    return "Zinc 10 mg once daily for 14 days (under 6 months).";
+    return "Zinc 10 mg once daily for 14 days (under 6 months). WHO 2024: 5 mg daily is enough — use it if the child vomits zinc.";
   }
-  return "Zinc 20 mg once daily for 14 days (6 months and older).";
+  return "Zinc 20 mg once daily for 14 days (6 months and older). WHO 2024: 5 mg daily is enough — use it if the child vomits zinc.";
 }
 
 export function orsPlan(

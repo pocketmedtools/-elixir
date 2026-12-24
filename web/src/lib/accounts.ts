@@ -17,6 +17,11 @@ export type Profile = {
    * at the next sign-in). Device-local protection, not server auth.
    */
   passHash?: string;
+  /** 4-digit recovery PIN chosen by the user, hashed the same way. */
+  pinHash?: string;
+  /** Wrong PIN count and lock-out time; kept across restarts. */
+  pinFails?: number;
+  pinLockUntil?: number;
   createdAt: number;
 };
 
@@ -116,6 +121,13 @@ const findProfile = (phone: string) => {
   return ph ? getProfiles().find((p) => normalizePhone(p.phone) === ph) : undefined;
 };
 
+/** Why a recovery PIN is not acceptable, or null. */
+export function pinProblem(pin: string): string | null {
+  if (!/^\d{4}$/.test(pin)) return "Recovery PIN must be exactly 4 digits.";
+  if (/^(\d)\1{3}$/.test(pin) || pin === "1234" || pin === "4321") return "Choose a recovery PIN that is harder to guess.";
+  return null;
+}
+
 export type AuthResult =
   | { ok: true; profile: Profile }
   | { ok: false; error: string };
@@ -124,6 +136,7 @@ export async function signUp(
   name: string,
   phone: string,
   password: string,
+  pin: string,
 ): Promise<AuthResult> {
   const ph = normalizePhone(phone);
   // Phone number doubles as the username; a display name is optional.
@@ -132,6 +145,8 @@ export async function signUp(
     return { ok: false, error: "Enter a valid phone number (8–15 digits)." };
   if (password.length < 6)
     return { ok: false, error: "Password must be at least 6 digits or characters." };
+  const pinBad = pinProblem(pin);
+  if (pinBad) return { ok: false, error: pinBad };
   const profiles = getProfiles();
   if (findProfile(ph))
     return { ok: false, error: "This phone number already has an account — sign in instead." };
@@ -140,9 +155,10 @@ export async function signUp(
     name: n,
     phone: ph,
     passHash: await hashPassword(password),
+    pinHash: await hashPassword(pin),
     createdAt: Date.now(),
   };
-  write(PROFILES_KEY, [...profiles, profile]);
+  if (!write(PROFILES_KEY, [...profiles, profile])) return { ok: false, error: "Phone storage is full — account not created." };
   write(CURRENT_KEY, profile.id);
   emit();
   // Fire-and-forget signup notice to the maintainer (disclosed on the
@@ -210,72 +226,89 @@ export function deleteEntry(id: string) {
   emit();
 }
 
-// ---------- Forgot password: phone number + 4-digit code ----------
+// ---------- Forgot password: phone number + private recovery PIN ----------
 /**
- * Accounts live on this device, so there is no server to send an SMS from.
- * `requestPasswordReset` is the seam: today it hands the code back to the screen;
- * with an SMS provider (e.g. Firebase Phone Auth) it would text it instead.
+ * Accounts live on this device and there is no SMS server, so the proof of
+ * ownership is a 4-digit PIN the user chose — never a code shown on the screen,
+ * which anyone holding the phone could read. Without the PIN the account can
+ * only be started afresh, which erases its saved calculations.
  */
-const CODE_TTL_MS = 5 * 60000;
 const MAX_TRIES = 5;
+const LOCK_MS = 15 * 60000;
+const VERIFIED_MS = 10 * 60000;
+let verified: { id: string; until: number } | null = null;
 
-type PendingReset = { phone: string; code: string; expires: number; tries: number; verified: boolean };
-let pending: PendingReset | null = null;
+const update = (id: string, change: Partial<Profile>) =>
+  write(PROFILES_KEY, getProfiles().map((p) => (p.id === id ? { ...p, ...change } : p)));
 
-function fourDigits(): string {
-  const n = new Uint32Array(1);
-  crypto.getRandomValues(n);
-  return String(n[0] % 10000).padStart(4, "0");
+const NO_ACCOUNT = "No account with this phone number on this device.";
+
+/** Step 1: is there an account, and does it have a PIN? */
+export function recoveryStatus(phone: string): { ok: true; hasPin: boolean } | { ok: false; error: string } {
+  const p = findProfile(phone);
+  return p ? { ok: true, hasPin: !!p.pinHash } : { ok: false, error: NO_ACCOUNT };
 }
 
-export type ResetStart =
-  | { ok: true; code: string; expiresInMin: number }
-  | { ok: false; error: string };
-
-/** Step 1: phone number must belong to an account on this device. */
-export function requestPasswordReset(phone: string, now = Date.now()): ResetStart {
-  const ph = normalizePhone(phone);
-  if (!findProfile(ph))
-    return { ok: false, error: "No account with this phone number on this device." };
-  pending = { phone: ph, code: fourDigits(), expires: now + CODE_TTL_MS, tries: 0, verified: false };
-  return { ok: true, code: pending.code, expiresInMin: CODE_TTL_MS / 60000 };
-}
-
-/** Step 2: check the 4-digit code (5 tries, valid 5 minutes). */
-export function verifyResetCode(phone: string, code: string, now = Date.now()): { ok: true } | { ok: false; error: string } {
-  const ph = normalizePhone(phone);
-  if (!pending || pending.phone !== ph) return { ok: false, error: "Request a new code first." };
-  if (now > pending.expires) {
-    pending = null;
-    return { ok: false, error: "Code expired — tap Resend code." };
-  }
-  if (pending.tries >= MAX_TRIES) {
-    pending = null;
-    return { ok: false, error: "Too many wrong tries — tap Resend code." };
-  }
-  if (code.trim() !== pending.code) {
-    pending.tries++;
-    const left = MAX_TRIES - pending.tries;
-    if (left <= 0) pending = null;
-    return { ok: false, error: left > 0 ? `Wrong code — ${left} ${left === 1 ? "try" : "tries"} left.` : "Too many wrong tries — tap Resend code." };
-  }
-  pending.verified = true;
+/** Set or change the PIN of the signed-in account; needs its password. */
+export async function setRecoveryPin(password: string, pin: string): Promise<{ ok: true } | { ok: false; error: string }> {
+  const p = getCurrentProfile();
+  if (!p) return { ok: false, error: "Sign in first." };
+  const bad = pinProblem(pin);
+  if (bad) return { ok: false, error: bad };
+  if (!(await passwordMatches(p, password))) return { ok: false, error: "Wrong password." };
+  if (!update(p.id, { pinHash: await hashPassword(pin), pinFails: 0, pinLockUntil: 0 })) return { ok: false, error: "Phone storage is full — PIN not saved." };
+  emit();
   return { ok: true };
 }
 
-/** Step 3: set the new password (only after the code was verified) and sign in. */
+/** Step 2: check the PIN. 5 wrong tries lock it for 15 minutes, even after a restart. */
+export async function verifyRecoveryPin(phone: string, pin: string, now = Date.now()): Promise<{ ok: true } | { ok: false; error: string }> {
+  const p = findProfile(phone);
+  if (!p) return { ok: false, error: NO_ACCOUNT };
+  if (!p.pinHash) return { ok: false, error: "No recovery PIN was set for this account." };
+  const wait = (p.pinLockUntil ?? 0) - now;
+  if (wait > 0) return { ok: false, error: `Too many wrong tries — wait ${Math.min(15, Math.ceil(wait / 60000))} min.` };
+  // Counted before the slow check, so closing the app cannot win a free try.
+  const fails = (p.pinFails ?? 0) + 1;
+  const lock = fails >= MAX_TRIES;
+  if (!update(p.id, lock ? { pinFails: 0, pinLockUntil: now + LOCK_MS } : { pinFails: fails, pinLockUntil: 0 }))
+    return { ok: false, error: "Phone storage is full — free some space and try again." };
+  const [, rounds, salt] = p.pinHash.split("$");
+  if ((await hashPassword(pin.trim(), salt, Number(rounds))) !== p.pinHash) {
+    const left = MAX_TRIES - fails;
+    return { ok: false, error: lock ? "Too many wrong tries — wait 15 min." : `Wrong PIN — ${left} ${left === 1 ? "try" : "tries"} left.` };
+  }
+  update(p.id, { pinFails: 0, pinLockUntil: 0 });
+  verified = { id: p.id, until: now + VERIFIED_MS };
+  return { ok: true };
+}
+
+/** Step 3: new password, only after the right PIN. Signs in. */
 export async function resetPassword(phone: string, newPassword: string, now = Date.now()): Promise<AuthResult> {
-  const ph = normalizePhone(phone);
-  if (!pending || pending.phone !== ph || !pending.verified || now > pending.expires + CODE_TTL_MS)
-    return { ok: false, error: "Verify the code first." };
-  if (newPassword.length < 6)
-    return { ok: false, error: "Password must be at least 6 digits or characters." };
-  const profile = findProfile(ph);
-  if (!profile) return { ok: false, error: "No account with this phone number on this device." };
-  const updated = { ...profile, passHash: await hashPassword(newPassword) };
-  write(PROFILES_KEY, getProfiles().map((p) => (p.id === profile.id ? updated : p)));
-  write(CURRENT_KEY, profile.id);
-  pending = null;
+  const p = findProfile(phone);
+  if (!p) return { ok: false, error: NO_ACCOUNT };
+  if (!verified || verified.id !== p.id || now > verified.until) return { ok: false, error: "Enter the recovery PIN first." };
+  if (newPassword.length < 6) return { ok: false, error: "Password must be at least 6 digits or characters." };
+  if (!update(p.id, { passHash: await hashPassword(newPassword) })) return { ok: false, error: "Phone storage is full — password not changed." };
+  verified = null;
+  write(CURRENT_KEY, p.id);
   emit();
-  return { ok: true, profile: updated };
+  return { ok: true, profile: findProfile(phone)! };
+}
+
+/** PIN lost too: same number, new password and PIN, and the old saves are erased. */
+export async function startAfresh(phone: string, newPassword: string, pin: string): Promise<AuthResult> {
+  const p = findProfile(phone);
+  if (!p) return { ok: false, error: NO_ACCOUNT };
+  if (newPassword.length < 6) return { ok: false, error: "Password must be at least 6 digits or characters." };
+  const bad = pinProblem(pin);
+  if (bad) return { ok: false, error: bad };
+  const passHash = await hashPassword(newPassword), pinHash = await hashPassword(pin);
+  // Erase first: the new password must never open the old saves.
+  if (!write(ENTRIES_KEY, read<SavedEntry[]>(ENTRIES_KEY, []).filter((e) => e.profileId !== p.id)) ||
+      !update(p.id, { passHash, pinHash, pinFails: 0, pinLockUntil: 0 }))
+    return { ok: false, error: "Phone storage is full — nothing changed." };
+  write(CURRENT_KEY, p.id);
+  emit();
+  return { ok: true, profile: findProfile(phone)! };
 }

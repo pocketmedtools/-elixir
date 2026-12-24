@@ -1,7 +1,7 @@
 /**
  * ASCVD risk.
  *
- * 1. Pooled Cohort Equations (PCE) — 2013 ACC/AHA (Goff DC et al., Circulation
+ * 1. Pooled Cohort Equations (PCE) — kept only for comparison; 2013 ACC/AHA (Goff DC et al., Circulation
  *    2014;129:S49-73), the calculator on MDCalc and the AHA "ASCVD Risk
  *    Estimator Plus". 10-year risk of first hard ASCVD event (CHD death,
  *    non-fatal MI, fatal/non-fatal stroke). Ages 40–79.
@@ -206,29 +206,39 @@ export function preventRisk(i: PreventInput, years: 10 | 30): PreventResult {
   return { ok: true, risks };
 }
 
-// ---------- Interpretation (2018 ACC/AHA cholesterol guideline) ----------
+/**
+ * PREVENT-ASCVD, the number the 2026 guideline acts on. BMI has no weight in the
+ * ASCVD equations (only in heart failure), so it is not asked for.
+ */
+export function preventAscvd(i: Omit<PreventInput, "bmi">, years: 10 | 30): RiskResult {
+  const r = preventRisk({ ...i, bmi: 25 }, years);
+  return r.ok ? { ok: true, risk: r.risks.ascvd } : r;
+}
+
+// ---------- Interpretation (2026 ACC/AHA multisociety dyslipidemia guideline) ----------
 export type RiskBand = "low" | "borderline" | "intermediate" | "high";
 
-/** 10-year risk bands: <5 %, 5–7.4 %, 7.5–19.9 %, ≥20 %. */
+/** 10-year PREVENT-ASCVD bands: <3 %, 3 to <5 %, 5 to <10 %, ≥10 %. */
 export function riskBand(risk: number): RiskBand {
-  const p = risk * 100;
-  if (p < 5) return "low";
-  if (p < 7.5) return "borderline";
-  if (p < 20) return "intermediate";
+  if (risk < 0.03) return "low";
+  if (risk < 0.05) return "borderline";
+  if (risk < 0.1) return "intermediate";
   return "high";
 }
 
 export const BAND_LABEL: Record<RiskBand, string> = {
-  low: "Low risk (<5%)",
-  borderline: "Borderline risk (5–7.4%)",
-  intermediate: "Intermediate risk (7.5–19.9%)",
-  high: "High risk (≥20%)",
+  low: "Low risk (<3%)",
+  borderline: "Borderline risk (3 to <5%)",
+  intermediate: "Intermediate risk (5 to <10%)",
+  high: "High risk (≥10%)",
 };
 
 /** Percent with one decimal, as MDCalc and the AHA estimator display it. */
 export function formatPct(risk: number): string {
   const p = risk * 100;
   if (p < 0.1) return "<0.1%";
+  // Never round up across a treatment threshold (2.97% must not read "3.0%, low").
+  for (const t of [3, 5, 10]) if (p < t && p.toFixed(1) === t.toFixed(1)) return `${(t - 0.1).toFixed(1)}%`;
   return `${p.toFixed(1)}%`;
 }
 
@@ -237,21 +247,30 @@ export interface PlanInput {
   dm: boolean;
   /** LDL-C mg/dL, if known. */
   ldl: number | null;
-  /** PCE 10-year risk (0–1), if it could be calculated. */
-  pce: number | null;
+  /** 10-year PREVENT-ASCVD risk (0–1), if it could be calculated. */
+  risk: number | null;
+  /** 30-year PREVENT-ASCVD risk (0–1), ages 30–59. */
+  risk30?: number | null;
   /** Number of risk-enhancing factors ticked. */
   enhancers: number;
   /** Known clinical ASCVD (secondary prevention). */
   ascvd: boolean;
   /** Already taking a statin. */
   onStatin?: boolean;
+  /** mL/min/1.73 m², if known. */
+  egfr?: number | null;
+  hiv?: boolean;
 }
 
 export interface Plan {
   title: string;
   statin: "none" | "consider-moderate" | "moderate" | "moderate-or-high" | "high";
   points: string[];
-  /** The advice holds without a calculated 10-year risk (known ASCVD, LDL ≥190, diabetes, age >75). */
+  /** LDL-C target, when a statin is advised. */
+  goal?: string;
+  /** Condition that must be read together with the answer. */
+  note?: string;
+  /** The advice holds without a calculated 10-year risk (known ASCVD, LDL ≥190, diabetes, CKD, HIV, age >75). */
   withoutRisk?: boolean;
 }
 
@@ -263,107 +282,145 @@ export function ldlProblem(ldl: number | null, tc: number | null): string | null
   return null;
 }
 
-/** Statin decision per 2018 AHA/ACC multisociety cholesterol guideline. */
+const GOAL = {
+  g100: "LDL below 100 mg/dL (2.6 mmol/L), a fall of 30–49%",
+  g70: "LDL below 70 mg/dL (1.8 mmol/L), a fall of at least 50%",
+};
+const ADD_ON = "Goal not reached on the highest tolerated statin: add ezetimibe, then a PCSK9 antibody or bempedoic acid.";
+const LDL_MISSING = "LDL not entered: enter it. At 160 or more a statin is reasonable even at low risk; at 190 or more it is always needed.";
+
+/** Statin decision per the 2026 ACC/AHA multisociety dyslipidemia guideline. */
 export function statinPlan(p: PlanInput): Plan {
   if (p.ascvd)
     return {
       title: "Clinical ASCVD — secondary prevention (risk calculators do not apply)",
       statin: p.age <= 75 ? "high" : "moderate-or-high",
       withoutRisk: true,
+      goal: "LDL below 55 mg/dL (1.4 mmol/L) if very high risk — most patients with a past event; otherwise below 70",
       points: [
         p.age <= 75
-          ? "High-intensity statin, aiming for ≥50% LDL-C reduction."
-          : "Age >75: moderate- or high-intensity statin is reasonable after weighing benefit, adverse effects and patient preference.",
-        "Very high risk and LDL-C still ≥70 mg/dL on maximal statin: add ezetimibe; then a PCSK9 inhibitor if still ≥70.",
+          ? "High-intensity statin, aiming for at least a 50% fall in LDL-C."
+          : "Age >75: moderate- or high-intensity statin after weighing benefit, frailty, interactions and preference.",
+        ADD_ON,
       ],
     };
-  if (p.ldl != null && p.ldl >= 190 && p.age >= 20 && p.age <= 75)
+  if (p.ldl != null && p.ldl >= 190 && p.age >= 20)
     return {
       title: "Severe hypercholesterolaemia (LDL-C ≥190 mg/dL)",
-      statin: "high",
+      statin: p.age <= 75 ? "high" : "moderate-or-high",
       withoutRisk: true,
+      goal: "LDL below 100 mg/dL (2.6 mmol/L); below 70 if familial, other risk factors or coronary calcium",
       points: [
-        "High-intensity statin without needing a risk estimate.",
-        "If LDL-C stays ≥100 mg/dL, adding ezetimibe is reasonable. Screen family members (possible familial hypercholesterolaemia).",
+        "Highest tolerated statin whatever the calculated risk.",
+        "First exclude secondary causes (hypothyroidism, nephrotic syndrome, cholestasis, drugs). None found: suspect familial hypercholesterolaemia — test and screen the family.",
+        ADD_ON,
       ],
     };
+  const high = p.risk != null && p.risk >= 0.1;
   if (p.dm && p.age >= 40 && p.age <= 75)
     return {
       title: "Diabetes, age 40–75",
-      statin: p.pce != null && p.pce >= 0.2 ? "high" : "moderate-or-high",
+      statin: high ? "high" : "moderate-or-high",
       withoutRisk: true,
+      goal: high ? GOAL.g70 : "LDL below 100 mg/dL (2.6 mmol/L); below 70 with several risk factors",
       points: [
-        "Moderate-intensity statin regardless of the 10-year risk.",
-        p.pce != null && p.pce >= 0.2
-          ? "10-year risk ≥20%: high-intensity statin is reasonable; adding ezetimibe to reach ≥50% LDL-C reduction may be reasonable."
-          : "High-intensity statin is reasonable with multiple ASCVD risk factors (especially age 50–75).",
-        "Diabetes-specific enhancers: duration ≥10 y (type 2) / ≥20 y (type 1), albuminuria ≥30 mcg/mg, eGFR <60, retinopathy, neuropathy, ABI <0.9.",
-      ],
-    };
-  if (p.age < 40)
-    return {
-      title: "Age under 40 — 10-year PCE risk not applicable",
-      statin: "none",
-      points: [
-        "Emphasise lifestyle. Use the 30-year (PREVENT) estimate to discuss long-term risk.",
-        "Statin may be reasonable if LDL-C ≥160 mg/dL with a family history of premature ASCVD.",
+        "At least a moderate-intensity statin whatever the 10-year risk.",
+        high
+          ? "10-year risk ≥10%: high-intensity statin."
+          : "High-intensity statin is reasonable with several ASCVD risk factors.",
+        ADD_ON,
       ],
     };
   if (p.age > 75)
     return {
-      title: "Age over 75 — individual assessment",
+      title: "Age over 75 — individual decision",
       statin: "consider-moderate",
       withoutRisk: true,
+      note: "Over 75: only if life expectancy is at least 2½ years, after weighing frailty and other medicines.",
       points: [
-        "Clinical assessment and risk discussion before starting a statin.",
-        "With LDL-C 70–189 mg/dL a moderate-intensity statin may be reasonable; age 76–80: a CAC score of 0 can help avoid one.",
+        "Starting a moderate-intensity statin may be reasonable after a risk discussion.",
+        "Unsure: a coronary calcium (CAC) score of 0–10 supports not starting one.",
       ],
+    };
+  if (p.egfr != null && p.egfr < 15)
+    return {
+      title: "Kidney failure (eGFR below 15)",
+      statin: "consider-moderate",
+      withoutRisk: true,
+      note: "On dialysis: do not newly start a statin; continue one already taken. Decide with the nephrologist.",
+      points: ["Trials of starting a statin on dialysis showed no clear benefit."],
+    };
+  const ckd = p.egfr != null && p.egfr < 60;
+  if ((ckd || p.hiv) && p.age >= 40 && p.age <= 75 && !(p.ldl != null && p.ldl < 70 && !p.onStatin))
+    return {
+      title: ckd ? "Chronic kidney disease (eGFR below 60), age 40–75" : "HIV, age 40–75",
+      statin: high ? "high" : "moderate",
+      withoutRisk: true,
+      goal: high ? GOAL.g70 : GOAL.g100,
+      note: ckd ? "Counts as CKD only if eGFR has been below 60 for 3 months or more." : "Check the antiretrovirals: ritonavir/cobicistat raise atorvastatin and rosuvastatin levels — pitavastatin is preferred.",
+      points: ["At least a moderate-intensity statin whatever the 10-year risk.", ADD_ON],
+    };
+  if (p.dm && p.age >= 20 && p.age < 40 && !(p.risk != null && p.risk >= 0.03))
+    return {
+      title: "Diabetes, age 20–39",
+      statin: "consider-moderate",
+      withoutRisk: true,
+      goal: GOAL.g100,
+      note: "Only if diabetes has lasted ≥10 years (type 2) or ≥20 years (type 1), or there is albuminuria, eGFR <60, retinopathy, neuropathy or ABI <0.9. Otherwise lifestyle.",
+      points: ["A moderate-intensity statin can be considered when one of the features above is present."],
     };
   if (p.ldl != null && p.ldl < 70 && !p.onStatin)
     return {
       title: "LDL-C below 70 mg/dL",
       statin: "none",
-      points: ["Primary-prevention statin is generally not indicated; continue a heart-healthy lifestyle and reassess every 4–6 years."],
+      points: ["The risk thresholds apply to LDL-C 70–189 mg/dL. Continue a heart-healthy lifestyle and reassess every 4–6 years."],
     };
-  if (p.pce == null)
-    return { title: "Enter age 40–79 and the values above for a 10-year risk", statin: "none", points: [] };
+  if (p.risk == null)
+    return { title: "Enter age 30–79 and the values above for a 10-year risk", statin: "none", points: [] };
 
-  const band = riskBand(p.pce);
+  const note = p.ldl == null ? LDL_MISSING : undefined;
   const enh = p.enhancers > 0 ? ` (${p.enhancers} risk enhancer${p.enhancers === 1 ? "" : "s"} ticked)` : "";
-  switch (band) {
-    case "low":
+  const CAC = "Decision uncertain: coronary calcium (CAC) score. 0: usually defer the statin (not with diabetes, smoking or strong family history). 1–99: LDL goal <100. 100–999: goal <70. ≥1000: goal <55.";
+  switch (riskBand(p.risk)) {
+    case "low": {
+      const long = p.age <= 59 && p.risk30 != null && p.risk30 >= 0.1;
+      const ldl160 = p.age <= 59 && p.ldl != null && p.ldl >= 160;
+      if (long || ldl160)
+        return {
+          title: `Low 10-year risk, but ${ldl160 ? "LDL-C is 160–189 mg/dL" : `30-year risk is ${formatPct(p.risk30!)}`}${enh}`,
+          statin: "consider-moderate",
+          goal: "LDL fall of 30–49%",
+          note: ldl160 ? "Reason: LDL is 160 or more." : `Reason: 30-year risk is ${formatPct(p.risk30!)} (10% or more).`,
+          points: ["Ages 30–59: a moderate-intensity statin is reasonable to cut long-term cholesterol exposure (Class 2a)."],
+        };
       return {
         title: `Low risk${enh}`,
         statin: "none",
-        points: ["Emphasise lifestyle to reduce risk factors. Reassess risk every 4–6 years."],
+        note,
+        points: ["Lifestyle to reduce risk factors. Reassess every 4–6 years."],
       };
+    }
     case "borderline":
       return {
         title: `Borderline risk${enh}`,
-        statin: p.enhancers > 0 ? "consider-moderate" : "none",
+        statin: "consider-moderate",
+        goal: GOAL.g100,
+        note,
         points: [
-          p.enhancers > 0
-            ? "Risk enhancers present: discuss a moderate-intensity statin."
-            : "Lifestyle; a statin is not routinely needed. Look for risk enhancers.",
-          "If unsure, a coronary artery calcium (CAC) score can guide the decision.",
+          p.enhancers > 0 ? "Risk enhancers present: these favour starting." : "Look for risk enhancers (list below): they favour starting.",
+          CAC,
         ],
       };
     case "intermediate":
       return {
         title: `Intermediate risk${enh}`,
         statin: "moderate",
-        points: [
-          "After a risk discussion, start a moderate-intensity statin (LDL-C reduction 30–49%).",
-          p.enhancers > 0 ? "Risk enhancers favour starting a statin." : "Risk enhancers, if present, favour starting a statin.",
-          "If the decision is uncertain: CAC score — 0: reasonable to defer statin (unless diabetes, current smoking or family history of premature ASCVD), recheck in 5–10 y; 1–99: favours statin, especially age ≥55; ≥100 or ≥75th percentile: start statin.",
-        ],
+        goal: GOAL.g100,
+        note,
+        points: ["Start at least a moderate-intensity statin. Towards 10% risk, high intensity (≥50% fall) brings more benefit.", CAC],
       };
     case "high":
-      return {
-        title: `High risk${enh}`,
-        statin: "high",
-        points: ["High-intensity statin, aiming for ≥50% LDL-C reduction."],
-      };
+      return { title: `High risk${enh}`, statin: "high", goal: GOAL.g70, note, points: ["High-intensity statin.", ADD_ON] };
   }
 }
 
@@ -373,6 +430,8 @@ export interface StatinAdvice {
   answer: string;
   /** Starting dose, once daily. */
   dose: string | null;
+  /** LDL-C target, if a statin is advised. */
+  goal: string | null;
   followUp: string;
   /** Safety lines that must be seen before prescribing. */
   warnings: string[];
@@ -397,12 +456,13 @@ function rosuva(ctx: StatinContext, usual: string, max: string): string {
 
 /**
  * One clear answer from the plan: start or not, and the starting dose
- * (2018 AHA/ACC statin-intensity table; usual starting doses within it).
+ * (AHA/ACC statin-intensity table; usual starting doses within it).
  */
 export function statinAdvice(plan: Plan, ctx: StatinContext = {}): StatinAdvice {
   const recheck = "Recheck fasting lipids in 4–12 weeks, then every 3–12 months; check adherence and side effects.";
-  const warnings: string[] = [];
-  if (ctx.sex === "female" && ctx.age != null && ctx.age < 55)
+  const goal = plan.statin === "none" ? null : plan.goal ?? null;
+  const warnings: string[] = plan.note ? [plan.note] : [];
+  if ((plan.statin !== "none" || ctx.onStatin) && ctx.sex === "female" && ctx.age != null && ctx.age < 55)
     warnings.push("Could she become pregnant? Statins are stopped before conception, in pregnancy and while breastfeeding — check before prescribing.");
   const highDose = `Atorvastatin 40 mg once daily (or ${rosuva(ctx, "rosuvastatin 20 mg", "40 mg")}). Increase to atorvastatin 80 mg if LDL-C has not fallen by ≥50%.`;
   const modDose = `Atorvastatin 20 mg once daily (or ${rosuva(ctx, "rosuvastatin 10 mg", "20 mg")}).`;
@@ -414,29 +474,29 @@ export function statinAdvice(plan: Plan, ctx: StatinContext = {}): StatinAdvice 
       dose: plan.statin === "high" ? `Aim for high intensity: ${highDose}`
         : plan.statin === "moderate" || plan.statin === "moderate-or-high" ? `At least moderate intensity: ${modDose}` : null,
       followUp: "The LDL and the risk shown are already lowered by treatment. " + recheck,
-      warnings,
+      warnings, goal,
     };
 
   switch (plan.statin) {
     case "high":
-      return { decision: "start", answer: "YES — start a HIGH-intensity statin", dose: highDose, followUp: recheck, warnings };
+      return { decision: "start", answer: "YES — start a HIGH-intensity statin", dose: highDose, followUp: recheck, warnings, goal };
     case "moderate-or-high":
       return {
         decision: "start",
         answer: "YES — start a statin (moderate intensity at least)",
-        dose: `${modDose} Use atorvastatin 40 mg if multiple risk factors or age 50–75.`,
+        dose: `${modDose} Use atorvastatin 40 mg if there are several risk factors.`,
         followUp: recheck,
-        warnings,
+        warnings, goal,
       };
     case "moderate":
-      return { decision: "start", answer: "YES — start a MODERATE-intensity statin", dose: modDose, followUp: recheck, warnings };
+      return { decision: "start", answer: "YES — start a MODERATE-intensity statin", dose: modDose, followUp: recheck, warnings, goal };
     case "consider-moderate":
       return {
         decision: "consider",
         answer: "CONSIDER — discuss with the patient; statin is reasonable",
         dose: `If started: atorvastatin 10–20 mg once daily (or ${rosuva(ctx, "rosuvastatin 5–10 mg", "20 mg")}).`,
         followUp: "A CAC score can settle the decision if unsure. " + recheck,
-        warnings,
+        warnings, goal,
       };
     case "none":
       return {
@@ -444,18 +504,19 @@ export function statinAdvice(plan: Plan, ctx: StatinContext = {}): StatinAdvice 
         answer: "NO statin needed now",
         dose: null,
         followUp: "Lifestyle: diet, exercise, weight, BP, stop smoking. Reassess risk every 4–6 years.",
-        warnings: [],
+        warnings, goal,
       };
   }
 }
 
 export const RISK_ENHANCERS: { id: string; label: string }[] = [
+  { id: "hiv", label: "HIV (age 40–75: a statin is advised whatever the risk)" },
   { id: "fhx", label: "Family history of premature ASCVD (male <55 y, female <65 y)" },
   { id: "ldl160", label: "LDL-C persistently 160–189 mg/dL (or non-HDL-C 190–219)" },
   { id: "metsyn", label: "Metabolic syndrome" },
   { id: "ckd", label: "Chronic kidney disease (eGFR 15–59, not on dialysis)" },
   { id: "obstetric", label: "History of pre-eclampsia or premature menopause (<40 y)" },
-  { id: "inflam", label: "Chronic inflammatory disease (RA, psoriasis, HIV)" },
+  { id: "inflam", label: "Chronic inflammatory disease (RA, psoriasis, lupus)" },
   { id: "southAsian", label: "South Asian ancestry (Indian subcontinent)" },
   { id: "tg", label: "Triglycerides persistently ≥175 mg/dL" },
   { id: "crp", label: "hs-CRP ≥2.0 mg/L" },

@@ -5,6 +5,7 @@ import {
   formatPct,
   ldlProblem,
   pceRisk,
+  preventAscvd,
   preventRisk,
   riskBand,
   statinAdvice,
@@ -113,20 +114,27 @@ export default function AscvdTool() {
 
   const core =
     age !== "" && sex !== "" && tc != null && hdl != null && sbp !== "" && bpTx !== "" && dm !== "" && smoker !== "";
+  const base = core && statin !== "" && egfr != null
+    ? { age, sex, tc, hdl, sbp, bpTx, dm, smoker, statin, egfr } : null;
+  // The number the 2026 guideline acts on.
+  const main = base ? preventAscvd(base, 10) : null;
+  const long = base && base.age <= 59 ? preventAscvd(base, 30) : null;
+  // Extra, in "More detail" only.
+  const p10 = base && bmi != null ? preventRisk({ ...base, bmi }, 10) : null;
   const pce = core && race !== "" ? pceRisk({ age, sex, race, tc, hdl, sbp, bpTx, dm, smoker }) : null;
-  const preventReady = core && statin !== "" && egfr != null && bmi != null;
-  const p10 = preventReady ? preventRisk({ age, sex, tc, hdl, sbp, bpTx, dm, smoker, statin, egfr, bmi }, 10) : null;
-  const p30 = preventReady && age <= 59 ? preventRisk({ age, sex, tc, hdl, sbp, bpTx, dm, smoker, statin, egfr, bmi }, 30) : null;
 
   const plan =
-    age !== "" && (known || (dm !== "" && (pce != null || ldl != null)))
-      ? statinPlan({ age, dm: dm === true, ldl, pce: pce?.ok ? pce.risk : null, enhancers: enh.length, ascvd: known, onStatin: statin === true })
+    age !== "" && (known || (dm !== "" && (main != null || ldl != null || egfr != null)))
+      ? statinPlan({
+          age, dm: dm === true, ldl, risk: main?.ok ? main.risk : null, risk30: long?.ok ? long.risk : null,
+          enhancers: enh.length, ascvd: known, onStatin: statin === true, egfr, hiv: enh.includes("hiv"),
+        })
       : null;
 
   const advice = plan && age !== ""
-    ? statinAdvice(plan, { onStatin: statin === true, age, sex: sex || undefined, egfr, asian: race === "other" })
+    ? statinAdvice(plan, { onStatin: statin === true, age, sex: sex || undefined, egfr, asian: race !== "white" && race !== "black" })
     : null;
-  const band = pce?.ok ? riskBand(pce.risk) : null;
+  const band = main?.ok ? riskBand(main.risk) : null;
 
   const unitLabel = unit === "mg" ? "mg/dL" : "mmol/L";
   const toggleEnh = (id: string) => setEnh((l) => (l.includes(id) ? l.filter((x) => x !== id) : [...l, id]));
@@ -149,7 +157,7 @@ export default function AscvdTool() {
     <div className="mx-auto max-w-xl px-3 py-5">
       <h2 className="text-xl font-extrabold tracking-tight text-slate-900">ASCVD Risk</h2>
       <p className="mt-0.5 text-xs font-semibold text-slate-600">
-        10-year heart attack / stroke risk — 2013 Pooled Cohort Equations (as on MDCalc) plus the newer AHA PREVENT 2023.
+        10-year heart attack / stroke risk (AHA PREVENT) and statin advice, 2026 ACC/AHA guideline.
       </p>
 
       <section className="mt-3 rounded-xl border-2 border-slate-300 bg-white p-3">
@@ -169,12 +177,12 @@ export default function AscvdTool() {
         </div>
 
         <div className="mt-3">
-          <span className={label}>Race (Pooled Cohort Equations only)</span>
+          <span className={label}>Ancestry (for the rosuvastatin dose)</span>
           <Choice value={race || null} onChange={setRace} ariaLabel="Race"
             options={[
               { v: "white" as Race, label: "White" },
-              { v: "black" as Race, label: "African Am." },
-              { v: "other" as Race, label: "Other / Indian" },
+              { v: "black" as Race, label: "Black" },
+              { v: "other" as Race, label: "Indian / Asian / other" },
             ]} />
         </div>
 
@@ -195,7 +203,7 @@ export default function AscvdTool() {
             <input type="number" inputMode="decimal" value={hdlIn} onChange={(e) => setHdl(num(e.target.value))} className={input} aria-label={`HDL cholesterol ${unitLabel}`} />
           </label>
           <label className="block">
-            <span className={label}>LDL (optional)</span>
+            <span className={label}>LDL</span>
             <input type="number" inputMode="decimal" value={ldlIn} onChange={(e) => setLdl(num(e.target.value))} className={input} aria-label={`LDL cholesterol ${unitLabel}`} />
           </label>
         </div>
@@ -213,8 +221,7 @@ export default function AscvdTool() {
           <div><span className={label}>Already on a statin</span><Choice value={statin === "" ? null : statin} onChange={setStatin} options={YES_NO} ariaLabel="On statin" /></div>
         </div>
 
-        <p className="mt-4 text-xs font-black uppercase tracking-wide text-slate-500">Optional — only for the PREVENT second opinion</p>
-        <div className="mt-1 flex items-center justify-between">
+        <div className="mt-3 flex items-center justify-between">
           <span className={label}>Kidney function</span>
           <div className="w-48">
             <Choice value={kidney} onChange={setKidney} ariaLabel="Kidney input"
@@ -233,7 +240,8 @@ export default function AscvdTool() {
             <input type="number" inputMode="decimal" value={egfrIn} onChange={(e) => setEgfr(num(e.target.value))} className={input} />
           </label>
         )}
-        <div className="mt-2 grid grid-cols-2 gap-3">
+        <p className="mt-4 text-xs font-black uppercase tracking-wide text-slate-500">Optional — only for heart-failure risk</p>
+        <div className="mt-1 grid grid-cols-2 gap-3">
           <label className="block">
             <span className={label}>Weight (kg)</span>
             <input type="number" inputMode="decimal" value={weight} onChange={(e) => setWeight(num(e.target.value))} className={input} />
@@ -247,31 +255,31 @@ export default function AscvdTool() {
       </section>
 
       {/* ---- ONE clear answer: risk %, statin yes/no, starting dose ---- */}
-      {!known && pce == null && (
+      {!known && main == null && !plan?.withoutRisk && (
         <p className="mt-4 text-sm font-semibold text-slate-600">
-          Enter age, sex, race, cholesterol, BP and the Yes/No answers to see the risk and statin advice.
+          Enter age, sex, cholesterol, BP, creatinine and the Yes/No answers to see the risk and statin advice.
         </p>
       )}
-      {!known && pce && !pce.ok && (
+      {!known && main && !main.ok && (
         <section className="mt-4 rounded-xl border-2 border-red-300 bg-red-50 p-3 text-sm font-semibold text-red-900">
           <p className="font-black">Risk not calculated</p>
-          <ul className="mt-1 list-disc pl-5">{pce.errors.map((e) => <li key={e}>{e}</li>)}</ul>
+          <ul className="mt-1 list-disc pl-5">{main.errors.map((e) => <li key={e}>{e}</li>)}</ul>
         </section>
       )}
-      {advice && (known || pce?.ok || plan?.withoutRisk) && (
+      {advice && (known || main?.ok || plan?.withoutRisk) && (
         <section className="mt-4 overflow-hidden rounded-xl border-2 border-slate-900 bg-white" data-testid="answer">
           {known ? (
             <div className="bg-slate-900 px-4 py-3 text-white">
               <p className="text-base font-black">Already has heart disease / stroke / PAD</p>
               <p className="text-xs font-bold text-white/80">Secondary prevention — risk % not needed</p>
             </div>
-          ) : pce?.ok && band ? (
+          ) : main?.ok && band ? (
             <div className={`flex items-center justify-between gap-3 px-4 py-3 text-white ${BAND_STYLE[band]}`}>
               <div>
                 <p className="text-xs font-bold text-white/85">10-year risk of heart attack or stroke</p>
                 <p className="text-lg font-black">{BAND_SHORT[band]}</p>
               </div>
-              <p className="text-4xl font-black leading-none" data-testid="pce-risk">{formatPct(pce.risk)}</p>
+              <p className="text-4xl font-black leading-none" data-testid="risk">{formatPct(main.risk)}</p>
             </div>
           ) : null}
           <div className="px-4 py-3">
@@ -285,6 +293,9 @@ export default function AscvdTool() {
                 <p className="mt-0.5 text-base font-extrabold leading-snug text-slate-900" data-testid="statin-dose">{advice.dose}</p>
               </>
             )}
+            {advice.goal && (
+              <p className="mt-2 text-sm font-bold leading-snug text-slate-900" data-testid="ldl-goal">Target: {advice.goal}.</p>
+            )}
             {advice.warnings.map((w) => (
               <p key={w} className="mt-2 rounded-md border-2 border-red-600 bg-red-50 px-2 py-1.5 text-xs font-bold text-red-800">{w}</p>
             ))}
@@ -293,12 +304,9 @@ export default function AscvdTool() {
         </section>
       )}
 
-      {/* Borderline risk: the answer depends on risk enhancers, so ask for them right here. */}
-      {!known && band === "borderline" && dm === false && age !== "" && age <= 75 && (ldl == null || (ldl >= 70 && ldl < 190)) && enhancerBox("Any of these present? Ticking one changes the answer to CONSIDER a statin.")}
-
       {(plan || (core && !known)) && (
         <details className="mt-4 rounded-xl border-2 border-slate-300 bg-white p-3">
-          <summary className="cursor-pointer text-sm font-black text-slate-800">More detail (guideline reasoning, PREVENT 2023)</summary>
+          <summary className="cursor-pointer text-sm font-black text-slate-800">More detail (reasons, risk enhancers, 30-year risk)</summary>
           {plan && (
             <div className="mt-2" data-testid="plan">
               <p className="text-sm font-black text-slate-900">{plan.title}</p>
@@ -307,49 +315,29 @@ export default function AscvdTool() {
               </ul>
             </div>
           )}
-          {!known && pce?.ok && race === "other" && (
-            <p className="mt-2 text-xs font-semibold text-slate-700">
-              “Other / Indian” uses the White equations, which can under-estimate risk in South Asians — South Asian ancestry counts as a risk enhancer.
-            </p>
-          )}
-          {!known && core && (
-            <div className="mt-3 border-t-2 border-slate-100 pt-2" data-testid="prevent-card">
-              <p className="text-sm font-black text-slate-900">PREVENT 2023 (AHA) — second opinion, not used for the advice above</p>
-              {!preventReady ? (
-                <p className="mt-1 text-xs font-semibold text-slate-600">Needs statin use, creatinine/eGFR and weight + height.</p>
-              ) : p10 && !p10.ok ? (
-                <ul className="mt-1 list-disc pl-5 text-xs font-semibold text-red-800">{p10.errors.map((e) => <li key={e}>{e}</li>)}</ul>
-              ) : p10 && p10.ok ? (
-                <>
-                  <table className="mt-1 w-full text-sm">
-                    <thead>
-                      <tr className="text-left text-[11px] font-black uppercase tracking-wide text-slate-500">
-                        <th className="py-1">Risk of</th><th className="py-1 text-right">10-year</th><th className="py-1 text-right">30-year</th>
-                      </tr>
-                    </thead>
-                    <tbody className="font-bold text-slate-900">
-                      {([["totalCvd", "Total CVD"], ["ascvd", "ASCVD"], ["heartFailure", "Heart failure"]] as const).map(([k, name]) => (
-                        <tr key={k} className="border-t border-slate-200">
-                          <td className="py-1.5">{name}</td>
-                          <td className="py-1.5 text-right" data-testid={`prevent10-${k}`}>{formatPct(p10.risks[k])}</td>
-                          <td className="py-1.5 text-right">{p30 && p30.ok ? formatPct(p30.risks[k]) : "—"}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                  <p className="mt-1 text-[11px] font-semibold text-slate-500">30-year risk only for ages 30–59. PREVENT usually gives lower numbers than the 2013 equations.</p>
-                  {Number(sbp) >= 130 && Number(sbp) < 140 && (
-                    <p className="mt-2 rounded-md bg-sky-50 px-2 py-1.5 text-xs font-semibold text-sky-950">
-                      Stage 1 hypertension: the 2025 AHA/ACC BP guideline advises BP medicine when PREVENT 10-year total CVD risk is ≥7.5% (or with diabetes, CKD or clinical CVD) — here {formatPct(p10.risks.totalCvd)}.
-                    </p>
-                  )}
-                </>
-              ) : null}
+          {!known && main?.ok && (
+            <div className="mt-3 border-t-2 border-slate-100 pt-2 text-sm font-semibold text-slate-800" data-testid="prevent-card">
+              {long?.ok && <p>30-year heart attack / stroke risk: <b data-testid="risk30">{formatPct(long.risk)}</b></p>}
+              {p10?.ok && <p>10-year heart-failure risk: <b>{formatPct(p10.risks.heartFailure)}</b> · any cardiovascular disease: <b>{formatPct(p10.risks.totalCvd)}</b></p>}
+              {p10 && !p10.ok && <p className="text-xs text-red-800">Heart-failure risk not calculated: {p10.errors.join("; ")}</p>}
+              {p10?.ok && Number(sbp) >= 130 && Number(sbp) < 140 && (
+                <p className="mt-1 text-xs">
+                  Stage 1 hypertension: the 2025 AHA/ACC BP guideline advises BP medicine when 10-year cardiovascular risk is ≥7.5%, or with diabetes, CKD or known CVD.
+                </p>
+              )}
+              {pce?.ok && (
+                <p className="mt-1 text-xs text-slate-600">
+                  Older 2013 calculator (as on MDCalc) would give {formatPct(pce.risk)}. It overestimates risk and has different cut-offs, so it is not used here.
+                </p>
+              )}
+              {race !== "white" && race !== "black" && (
+                <p className="mt-1 text-xs text-slate-600">No equation is made for Indians; risk may be underestimated — South Asian ancestry counts as a risk enhancer.</p>
+              )}
             </div>
           )}
-          {!known && !(band === "borderline" && dm === false && age !== "" && age <= 75 && (ldl == null || (ldl >= 70 && ldl < 190))) && <div className="mt-3">{enhancerBox("Risk enhancers (favour a statin at borderline/intermediate risk).")}</div>}
+          {!known && enhancerBox("Favour a statin at borderline or intermediate risk. HIV changes the answer.")}
           <p className="mt-3 text-[11px] leading-snug text-slate-500">
-            Risk: 2013 ACC/AHA Pooled Cohort Equations (same as MDCalc). Advice: 2018 AHA/ACC multisociety cholesterol guideline (a 2026 update based on PREVENT exists and uses lower thresholds — check it for borderline decisions). PREVENT: Khan SS et al., Circulation 2024.
+            Advice: 2026 ACC/AHA multisociety dyslipidemia guideline (Circulation 2026, CIR.0000000000001423). Risk: PREVENT base model, Khan SS et al., Circulation 2024. Enhancer thresholds: ACC/AHA.
           </p>
         </details>
       )}
@@ -357,12 +345,12 @@ export default function AscvdTool() {
       <SaveButton
         tool="ASCVD Risk"
         build={() => {
-          if (known && plan && advice) return { title: `ASCVD known — ${advice.answer}`, detail: `${advice.dose ?? ""} ${advice.followUp}` };
-          if (!pce?.ok) return null;
-          const prev = p10?.ok ? ` · PREVENT 10-y total CVD ${formatPct(p10.risks.totalCvd)}, ASCVD ${formatPct(p10.risks.ascvd)}, HF ${formatPct(p10.risks.heartFailure)}` : "";
+          if (!plan || !advice || !(known || main?.ok || plan.withoutRisk)) return null;
+          const head = known ? "ASCVD known" : main?.ok && band ? `ASCVD 10-y ${formatPct(main.risk)} ${BAND_SHORT[band]}` : plan.title;
+          const inputs = known ? "" : `${age} y ${sex} · TC ${tcIn} HDL ${hdlIn} LDL ${ldlIn === "" ? "—" : ldlIn} ${unitLabel} · SBP ${sbp}${bpTx ? " treated" : ""}${dm ? " · diabetes" : ""}${smoker ? " · smoker" : ""}${egfr != null ? ` · eGFR ${egfr}` : ""} · `;
           return {
-            title: `ASCVD 10-y ${formatPct(pce.risk)} ${BAND_SHORT[riskBand(pce.risk)]} — ${advice ? advice.answer : ""}`,
-            detail: `${age} y ${sex} · TC ${tcIn} HDL ${hdlIn} ${unitLabel} · SBP ${sbp}${bpTx ? " treated" : ""}${dm ? " · diabetes" : ""}${smoker ? " · smoker" : ""}${advice?.dose ? ` · ${advice.dose}` : ""}${prev}`,
+            title: `${head} — ${advice.answer}`,
+            detail: `${inputs}${advice.dose ? `${advice.dose} ` : ""}${advice.goal ? `Target: ${advice.goal}. ` : ""}${advice.warnings.join(" ")} (2026 ACC/AHA)`,
           };
         }}
       />
