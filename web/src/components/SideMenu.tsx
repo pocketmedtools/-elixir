@@ -2,13 +2,15 @@ import { useState, useSyncExternalStore } from "react";
 import {
   getCurrentProfile,
   getVersion,
-  requestPasswordReset,
+  recoveryStatus,
   resetPassword,
+  setRecoveryPin,
   signIn,
   signOut,
   signUp,
+  startAfresh,
   subscribe,
-  verifyResetCode,
+  verifyRecoveryPin,
 } from "../lib/accounts";
 import { APK_URL, isWebsite } from "../lib/platform";
 import ToolIcon, { TOOL_TEXT } from "./ToolIcon";
@@ -71,6 +73,7 @@ export default function SideMenu({
   const [mode, setMode] = useState<"signin" | "signup" | "forgot">("signin");
   const [phone, setPhone] = useState("");
   const [password, setPassword] = useState("");
+  const [pin, setPin] = useState("");
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
@@ -81,7 +84,7 @@ export default function SideMenu({
     setErr(null);
     const result =
       mode === "signup"
-        ? await signUp("", phone, password)
+        ? await signUp("", phone, password, pin)
         : await signIn(phone, password);
     setBusy(false);
     if (!result.ok) {
@@ -90,6 +93,7 @@ export default function SideMenu({
     }
     setPhone("");
     setPassword("");
+    setPin("");
     setMode("signin");
   };
 
@@ -158,6 +162,7 @@ export default function SideMenu({
               {profile.name !== profile.phone && (
                 <p className="text-xs text-slate-600">{profile.name}</p>
               )}
+              <RecoveryPin key={profile.id} hasPin={!!profile.pinHash} />
               <button
                 type="button"
                 onClick={signOut}
@@ -204,6 +209,12 @@ export default function SideMenu({
                 inputMode="numeric"
                 className={inputCls}
               />
+              {mode === "signup" && (
+                <>
+                  <PinInput value={pin} onChange={setPin} label="Recovery PIN (4 digits)" />
+                  <p className="mt-1 text-[11px] font-semibold leading-snug text-slate-600">Remember this PIN: it is the only way to reset a forgotten password.</p>
+                </>
+              )}
               {err && <p className="mt-1 text-xs text-red-700">{err}</p>}
               {mode === "signin" && (
                 <button
@@ -233,83 +244,127 @@ export default function SideMenu({
   );
 }
 
-/** Forgot password: phone number → 4-digit code → new password. */
+function PinInput({ value, onChange, label }: { value: string; onChange: (v: string) => void; label: string }) {
+  return (
+    <input value={value} onChange={(e) => onChange(e.target.value.replace(/\D/g, "").slice(0, 4))}
+      placeholder={label} aria-label={label} type="password" inputMode="numeric" autoComplete="off" maxLength={4} className={inputCls} />
+  );
+}
+
+/** Signed in: set or change the recovery PIN. Older accounts have none yet. */
+function RecoveryPin({ hasPin }: { hasPin: boolean }) {
+  const [open, setOpen] = useState(false);
+  const [pw, setPw] = useState("");
+  const [pin, setPin] = useState("");
+  const [err, setErr] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const save = async () => {
+    setBusy(true);
+    const r = await setRecoveryPin(pw, pin);
+    setBusy(false);
+    if (!r.ok) { setErr(r.error); return; }
+    setOpen(false); setPw(""); setPin(""); setErr(null);
+  };
+  if (!open)
+    return (
+      <button type="button" onClick={() => setOpen(true)}
+        className={hasPin ? "mt-2 block text-xs font-semibold text-sky-800 underline" : "mt-2 block w-full rounded-lg border-2 border-amber-500 bg-amber-50 px-3 py-2 text-left text-xs font-bold text-amber-950"}>
+        {hasPin ? "Change recovery PIN" : "Set a recovery PIN now — without it a forgotten password cannot be reset"}
+      </button>
+    );
+  return (
+    <div className="mt-2">
+      <input value={pw} onChange={(e) => setPw(e.target.value)} placeholder="Your password" aria-label="Your password" type="password" className={inputCls} />
+      <PinInput value={pin} onChange={setPin} label="New recovery PIN (4 digits)" />
+      {err && <p className="mt-1 text-xs text-red-700">{err}</p>}
+      <button type="button" onClick={save} disabled={busy} className={primaryCls}>Save PIN</button>
+    </div>
+  );
+}
+
+/** Forgot password: phone number → recovery PIN → new password. */
 function ForgotPassword({ initialPhone, onDone }: { initialPhone: string; onDone: () => void }) {
-  const [step, setStep] = useState<"phone" | "code" | "newpass">("phone");
+  const [step, setStep] = useState<"phone" | "pin" | "newpass" | "afresh">("phone");
   const [phone, setPhone] = useState(initialPhone);
-  const [code, setCode] = useState("");
-  const [shown, setShown] = useState<string | null>(null);
+  const [hasPin, setHasPin] = useState(true);
+  const [pin, setPin] = useState("");
   const [pw, setPw] = useState("");
   const [pw2, setPw2] = useState("");
+  const [agree, setAgree] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
-  const send = () => {
-    setErr(null);
-    setCode("");
-    const r = requestPasswordReset(phone);
+  const go = (to: typeof step) => { setErr(null); setPin(""); setStep(to); };
+  const next = () => {
+    const r = recoveryStatus(phone);
     if (!r.ok) { setErr(r.error); return; }
-    setShown(r.code);
-    setStep("code");
+    setHasPin(r.hasPin);
+    go(r.hasPin ? "pin" : "afresh");
   };
-  const check = () => {
-    const r = verifyResetCode(phone, code);
+  const check = async () => {
+    setBusy(true);
+    const r = await verifyRecoveryPin(phone, pin);
+    setBusy(false);
     if (!r.ok) { setErr(r.error); return; }
-    setErr(null);
-    setStep("newpass");
+    go("newpass");
   };
   const save = async () => {
     if (pw !== pw2) { setErr("The two passwords don't match."); return; }
     setBusy(true);
-    const r = await resetPassword(phone, pw);
+    const r = step === "afresh" ? await startAfresh(phone, pw, pin) : await resetPassword(phone, pw);
     setBusy(false);
     if (!r.ok) { setErr(r.error); return; }
     onDone();
   };
+  const passwords = (
+    <>
+      <input value={pw} onChange={(e) => setPw(e.target.value)} placeholder="New password (min 6)" type="password" inputMode="numeric" className={inputCls} />
+      <input value={pw2} onChange={(e) => setPw2(e.target.value)} placeholder="Repeat new password" type="password" inputMode="numeric" className={inputCls} />
+    </>
+  );
 
   return (
     <div>
       <p className="text-sm font-black text-slate-900">Reset password</p>
-      <p className="mt-0.5 text-[11px] font-semibold text-slate-500">
-        Step {step === "phone" ? 1 : step === "code" ? 2 : 3} of 3 —{" "}
-        {step === "phone" ? "your phone number" : step === "code" ? "enter the 4-digit code" : "choose a new password"}
-      </p>
 
       {step === "phone" && (
         <>
-          <input value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="Registered phone number"
-            inputMode="tel" className={inputCls} />
+          <input value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="Registered phone number" inputMode="tel" className={inputCls} />
           {err && <p className="mt-1 text-xs text-red-700">{err}</p>}
-          <button type="button" onClick={send} className={primaryCls}>Send code</button>
+          <button type="button" onClick={next} className={primaryCls}>Next</button>
         </>
       )}
 
-      {step === "code" && (
+      {step === "pin" && (
         <>
-          {shown && (
-            <div className="mt-2 rounded-lg border-2 border-sky-200 bg-sky-50 px-3 py-2">
-              <p className="text-[11px] font-bold text-sky-900">Your code for {phone}</p>
-              <p className="text-2xl font-black tracking-[0.4em] text-sky-950" data-testid="reset-code">{shown}</p>
-              <p className="text-[10px] leading-snug text-sky-900">Valid 5 minutes. Accounts are kept on this phone only, so the code is shown here.</p>
-            </div>
-          )}
-          <input value={code} onChange={(e) => setCode(e.target.value.replace(/\D/g, "").slice(0, 4))}
-            placeholder="• • • •" inputMode="numeric" autoComplete="one-time-code" maxLength={4} aria-label="4-digit code"
-            className={`${inputCls} text-center text-xl font-black tracking-[0.5em]`} />
+          <PinInput value={pin} onChange={setPin} label="Your 4-digit recovery PIN" />
           {err && <p className="mt-1 text-xs text-red-700">{err}</p>}
-          <button type="button" onClick={check} disabled={code.length !== 4} className={primaryCls}>Verify code</button>
-          <button type="button" onClick={send} className="mt-1.5 text-xs font-bold text-sky-800 underline">Resend code</button>
+          <button type="button" onClick={check} disabled={busy || pin.length !== 4} className={primaryCls}>Check PIN</button>
+          <button type="button" onClick={() => go("afresh")} className="mt-1.5 block text-xs font-bold text-sky-800 underline">Forgot the PIN too?</button>
         </>
       )}
 
       {step === "newpass" && (
         <>
-          <input value={pw} onChange={(e) => setPw(e.target.value)} placeholder="New password (min 6)" type="password"
-            inputMode="numeric" className={inputCls} />
-          <input value={pw2} onChange={(e) => setPw2(e.target.value)} placeholder="Repeat new password" type="password"
-            inputMode="numeric" className={inputCls} />
+          {passwords}
           {err && <p className="mt-1 text-xs text-red-700">{err}</p>}
           <button type="button" onClick={save} disabled={busy} className={primaryCls}>Save & sign in</button>
+        </>
+      )}
+
+      {step === "afresh" && (
+        <>
+          <p className="mt-2 rounded-lg border-2 border-red-600 bg-red-50 p-2 text-xs font-bold text-red-800">
+            {hasPin ? "" : "This account has no recovery PIN. "}You can start afresh with this number, but its saved calculations will be ERASED. Notes are not affected.
+          </p>
+          {passwords}
+          <PinInput value={pin} onChange={setPin} label="New recovery PIN (4 digits)" />
+          <label className="mt-2 flex items-start gap-2 text-xs font-bold text-slate-900">
+            <input type="checkbox" checked={agree} onChange={(e) => setAgree(e.target.checked)} className="mt-0.5 h-4 w-4 shrink-0" />
+            Erase this account's saved calculations
+          </label>
+          {err && <p className="mt-1 text-xs text-red-700">{err}</p>}
+          <button type="button" onClick={save} disabled={busy || !agree} className={primaryCls}>Erase and start afresh</button>
         </>
       )}
 

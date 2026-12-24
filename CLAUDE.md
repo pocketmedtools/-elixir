@@ -33,7 +33,7 @@ No server: everything runs and is stored on the device (localStorage / IndexedDB
 
 ## Tools (src/components → src/lib maths)
 Paediatric dose, Growth (WHO/IAP), BP centiles, Newborn weight loss, HOL, Bilirubin (AAP
-2022), BMI, ASCVD risk (2013 PCE as on MDCalc + PREVENT 2023 base model; coefficients
+2022), BMI, ASCVD risk (PREVENT 2023 base model drives the 2026 ACC/AHA statin advice; 2013 PCE shown only for comparison; coefficients
 generated from the preventr package into `lib/preventCoefficients.ts`), Creatinine clearance, eGFR adult (CKD-EPI 2021 creatinine ± cystatin C, KDIGO 2024 G/A heat map, referral), Polypharmacy regimen analyser, Insulin, OB wheel (EDD =
 LMP+280+(cycle−28), Naegele also shown), ANC Scan (INTERGROWTH-21st biometry, Hadlock EFW,
 UA/MCA/UtA/DV Dopplers, Delphi FGR, scan schedule), Modified Bishop (NICE ≤6/>6),
@@ -72,8 +72,8 @@ video/voice, IndexedDB), Saved calculations, Report an issue.
 
 ## Accounts and reports
 - Accounts are device-local (`lib/accounts.ts`): phone + SHA-256 password hash.
-  Forgot password = phone → 4-digit code (shown on screen; no SMS server) → new password.
-  Real SMS would need a provider (e.g. Firebase Phone Auth) wired into `requestPasswordReset`.
+  Forgot password = phone → the user's own 4-digit recovery PIN (hashed, 5 tries then a 15-min lock) → new password.
+  No PIN: the account can only be started afresh, which erases its saves. Never show a code on screen.
 - Sign-ups and issue reports go to the owner's inbox via FormSubmit (needs one-time
   activation email click on the inbox side).
 

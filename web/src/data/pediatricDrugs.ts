@@ -629,7 +629,7 @@ export const pediatricDrugsDB: PediatricDrug[] = [
     id: "zinc_po",
     name: "Zinc (Sulfate / Acetate / Gluconate)",
     category: "Supplement / Diarrhea",
-    recommendedDose: "Diarrhea: <6 mo 10 mg/day × 14 d; ≥6 mo 20 mg/day × 14 d (WHO/IAP).",
+    recommendedDose: "Diarrhoea: <6 mo 10 mg/day × 14 d; ≥6 mo 20 mg/day × 14 d (India national programme / IAP). WHO 2024 suggests 5 mg/day at any age — less vomiting, same effect.",
     defaultDoseMgPerKg: 0,
     maxDosePerDayMg: 20,
     frequencyOptions: ["OD"],

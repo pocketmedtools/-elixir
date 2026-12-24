@@ -44,7 +44,7 @@ import { IG_BIOMETRY_TABLES } from "./data/igBiometryTables";
 import { BISHOP_ITEMS, bishopTotal, bishopPlan } from "../src/lib/bishopMath";
 import { evaluate } from "../src/lib/calcMath";
 import { egfrCreatinine, egfrCreatinineCystatin, aStage, kdigoRisk, kidneyPlan, gStage, UMOL_PER_MGDL, MGG_PER_MGMMOL } from "../src/lib/egfrMath";
-import { pceRisk, pceSum, pceOptimalRisk, preventRisk, riskBand, statinPlan, statinAdvice, ldlProblem, MMOL_TO_MGDL, type PceInput, type PreventInput } from "../src/lib/ascvdMath";
+import { pceRisk, pceSum, pceOptimalRisk, preventRisk, preventAscvd, formatPct, riskBand, statinPlan, statinAdvice, ldlProblem, MMOL_TO_MGDL, type PceInput, type PreventInput } from "../src/lib/ascvdMath";
 import { PREVENT_10YR, PREVENT_30YR } from "../src/lib/preventCoefficients";
 import { isoFromParts } from "../src/components/DateDMY";
 import { cdAdd, cdPause, cdRemaining, cdStart, cdTick, newCountdown, newStopwatch, swElapsed, swLap, swPause, swStart,
@@ -923,30 +923,39 @@ tool("ASCVD — PCE 2013 + PREVENT 2023 (published examples, independent oracle,
   // Optimal risk = same person with TC 170, HDL 50, SBP 110 untreated, no smoking/diabetes.
   const opt = pceOptimalRisk(60, "male", "white"), opt2 = pceRisk({ ...okP, tc: 170, hdl: 50, sbp: 110 });
   check(opt.ok && opt2.ok && opt.risk === opt2.risk, () => "PCE optimal risk");
-  // Bands (2018): <5 low, 5–7.4 borderline, 7.5–19.9 intermediate, ≥20 high.
-  for (const [r, b] of [[0.0499, "low"], [0.05, "borderline"], [0.0749, "borderline"], [0.075, "intermediate"], [0.1999, "intermediate"], [0.2, "high"]] as const)
+  // Bands (2026, PREVENT-ASCVD): <3 low, 3–<5 borderline, 5–<10 intermediate, ≥10 high.
+  for (const [r, b] of [[0.0299, "low"], [0.03, "borderline"], [0.0499, "borderline"], [0.05, "intermediate"], [0.0999, "intermediate"], [0.1, "high"]] as const)
     check(riskBand(r) === b, () => `band ${r}`);
+  for (const [r, t] of [[0.02996, "2.9%"], [0.03, "3.0%"], [0.0997, "9.9%"], [0.1, "10.0%"], [0.0004, "<0.1%"]] as const) check(formatPct(r) === t, () => `shown ${formatPct(r)}, want ${t}`);
+  // The ASCVD equations carry no BMI weight, so leaving it out cannot change the number.
+  for (const t of [PREVENT_10YR, PREVENT_30YR]) for (const sx of ["female", "male"] as const)
+    check(!t[sx].ascvd.bmiLow && !t[sx].ascvd.bmiHigh && !t[sx].ascvd.ageBmi, () => "BMI weight in ASCVD equation");
+  for (let n = 0; n < 1000; n++) {
+    const v = { age: Math.round(uni(30, 79)), sex: pick(["female", "male"] as const), tc: uni(130, 320), hdl: uni(20, 100), sbp: uni(90, 180), bpTx: rnd() < 0.5, dm: rnd() < 0.5, smoker: rnd() < 0.5, statin: rnd() < 0.5, egfr: uni(15, 140) };
+    const x = preventAscvd(v, 10);
+    check(x.ok && Math.abs(x.risk - oraclePrevent({ ...v, bmi: 38 }, 10, "ascvd")) < 1e-12, () => `preventAscvd ${JSON.stringify(v)}`);
+  }
   check(Math.abs(5.18 * MMOL_TO_MGDL - 200.3) < 0.1, () => "mmol→mg/dL");
-  // Guideline decision rules.
-  const plan = (o: Partial<Parameters<typeof statinPlan>[0]>) => statinPlan({ age: 55, dm: false, ldl: 130, pce: 0.1, enhancers: 0, ascvd: false, ...o });
-  check(plan({ ascvd: true }).statin === "high", () => "secondary prevention high");
-  check(plan({ ldl: 190 }).statin === "high" && plan({ ldl: 189 }).statin === "moderate", () => "LDL 190 → high");
-  check(plan({ dm: true, pce: 0.1 }).statin === "moderate-or-high" && plan({ dm: true, pce: 0.25 }).statin === "high", () => "diabetes 40–75");
-  check(plan({ pce: 0.03 }).statin === "none" && plan({ pce: 0.06 }).statin === "none" && plan({ pce: 0.06, enhancers: 1 }).statin === "consider-moderate", () => "low/borderline");
-  check(plan({ pce: 0.1 }).statin === "moderate" && plan({ pce: 0.2 }).statin === "high", () => "intermediate/high");
-  check(plan({ ldl: 60 }).statin === "none" && plan({ age: 35 }).statin === "none", () => "LDL<70 / age<40");
-  // One clear answer + starting dose for every plan.
+  // 2026 decision rules.
+  const plan = (o: Partial<Parameters<typeof statinPlan>[0]>) => statinPlan({ age: 55, dm: false, ldl: 130, risk: 0.06, enhancers: 0, ascvd: false, ...o });
   const adv = (o: Partial<Parameters<typeof statinPlan>[0]>) => statinAdvice(plan(o));
-  check(adv({ pce: 0.28 }).decision === "start" && /^Atorvastatin 40 mg/.test(adv({ pce: 0.28 }).dose ?? ""), () => "high risk → start atorvastatin 40");
-  check(adv({ pce: 0.1 }).decision === "start" && /^Atorvastatin 20 mg/.test(adv({ pce: 0.1 }).dose ?? ""), () => "intermediate → start atorvastatin 20");
-  check(adv({ pce: 0.06 }).decision === "no" && adv({ pce: 0.06 }).dose === null, () => "borderline no enhancer → no");
-  check(adv({ pce: 0.06, enhancers: 2 }).decision === "consider" && !!adv({ pce: 0.06, enhancers: 2 }).dose, () => "borderline + enhancer → consider");
-  check(adv({ pce: 0.03 }).decision === "no", () => "low → no");
-  check(adv({ ascvd: true }).decision === "start" && /^Atorvastatin 40/.test(adv({ ascvd: true }).dose ?? ""), () => "secondary → atorvastatin 40");
-  check(adv({ dm: true, pce: 0.05 }).decision === "start", () => "diabetes → start");
-  check(adv({ ldl: 200 }).decision === "start" && /40 mg/.test(adv({ ldl: 200 }).dose ?? ""), () => "LDL ≥190 → high");
+  const RULES: [string, Partial<Parameters<typeof statinPlan>[0]>, string][] = [
+    ["ASCVD", { ascvd: true }, "high"], ["ASCVD 80 y", { ascvd: true, age: 80 }, "moderate-or-high"],
+    ["LDL 190", { ldl: 190 }, "high"], ["LDL 190 at 22 y, no score", { ldl: 190, age: 22, risk: null }, "high"], ["LDL 189", { ldl: 189 }, "moderate"],
+    ["DM", { dm: true, risk: 0.02 }, "moderate-or-high"], ["DM ≥10%", { dm: true, risk: 0.1 }, "high"],
+    ["DM 30 y low", { dm: true, age: 30, risk: 0.01 }, "consider-moderate"], ["DM 35 y 6%", { dm: true, age: 35, risk: 0.06 }, "moderate"],
+    ["low", { risk: 0.029 }, "none"], ["low, LDL 160", { risk: 0.02, ldl: 160 }, "consider-moderate"], ["low, 30-y 10%", { risk: 0.02, risk30: 0.1 }, "consider-moderate"],
+    ["low, 30-y 9.9%, LDL 159", { risk: 0.02, risk30: 0.099, ldl: 159 }, "none"], ["low at 62 y, LDL 170", { age: 62, risk: 0.029, ldl: 170 }, "none"],
+    ["borderline", { risk: 0.03 }, "consider-moderate"], ["intermediate", { risk: 0.05 }, "moderate"], ["high", { risk: 0.1 }, "high"],
+    ["CKD", { risk: 0.01, egfr: 59 }, "moderate"], ["no CKD", { risk: 0.01, egfr: 60 }, "none"], ["CKD high", { risk: 0.2, egfr: 40 }, "high"], ["HIV", { risk: 0.01, hiv: true }, "moderate"],
+    ["kidney failure", { risk: null, egfr: 9 }, "consider-moderate"], ["LDL 60", { ldl: 60 }, "none"], ["80 y", { age: 80, risk: null }, "consider-moderate"],
+  ];
+  for (const [name, o, want] of RULES) check(plan(o).statin === want, () => `2026 rule ${name}: ${plan(o).statin}, want ${want}`);
+  check(/below 70/.test(plan({ risk: 0.12 }).goal!) && /below 100/.test(plan({ risk: 0.06 }).goal!) && /below 55/.test(plan({ ascvd: true }).goal!), () => "LDL goals 70 / 100 / 55");
+  check(/^Atorvastatin 40 mg/.test(adv({ risk: 0.28 }).dose!) && /^Atorvastatin 20 mg/.test(adv({ risk: 0.06 }).dose!) && adv({ risk: 0.01 }).dose === null, () => "starting doses");
+  check(/LDL not entered/.test(adv({ risk: 0.01, ldl: null }).warnings.join()) && /do not newly start/i.test(adv({ risk: null, egfr: 9 }).warnings.join()), () => "missing LDL and dialysis are said out loud");
   for (let n = 0; n < 3000; n++) {
-    const o = { age: Math.round(uni(20, 90)), dm: rnd() < 0.3, ldl: rnd() < 0.3 ? null : Math.round(uni(40, 260)), pce: rnd() < 0.1 ? null : rnd() * 0.5, enhancers: Math.floor(rnd() * 3), ascvd: rnd() < 0.1 };
+    const o = { age: Math.round(uni(20, 90)), dm: rnd() < 0.3, ldl: rnd() < 0.3 ? null : Math.round(uni(40, 260)), risk: rnd() < 0.1 ? null : rnd() * 0.3, risk30: rnd() * 0.4, egfr: rnd() < 0.3 ? null : uni(5, 120), hiv: rnd() < 0.1, enhancers: Math.floor(rnd() * 3), ascvd: rnd() < 0.1 };
     const pl = statinPlan(o), a = statinAdvice(pl);
     const want = pl.statin === "none" ? "no" : pl.statin === "consider-moderate" ? "consider" : "start";
     check(a.decision === want && (a.decision === "no") === (a.dose === null) && a.answer.length > 0, () => `advice ${JSON.stringify(o)}`);
@@ -1147,9 +1156,9 @@ tool("Adult safety rules — insulin, statins, CrCl limits, calculator percent",
   check(correctionDose(5000, 40) === null, () => "impossible glucose gives no correction dose");
   // Statins.
   type P = Parameters<typeof statinPlan>[0];
-  const plan = (o: Partial<P>) => statinPlan({ age: 60, dm: false, ldl: 130, pce: 0.1, enhancers: 0, ascvd: false, ...o });
+  const plan = (o: Partial<P>) => statinPlan({ age: 60, dm: false, ldl: 130, risk: 0.06, enhancers: 0, ascvd: false, ...o });
   for (let n = 0; n < 3000; n++) {
-    const o = { age: Math.round(uni(20, 95)), dm: rnd() < 0.4, ldl: rnd() < 0.3 ? null : Math.round(uni(20, 300)), pce: rnd() < 0.2 ? null : rnd() * 0.8, enhancers: Math.floor(rnd() * 3), ascvd: rnd() < 0.2 };
+    const o = { age: Math.round(uni(20, 95)), dm: rnd() < 0.4, ldl: rnd() < 0.3 ? null : Math.round(uni(20, 300)), risk: rnd() < 0.2 ? null : rnd() * 0.5, enhancers: Math.floor(rnd() * 3), ascvd: rnd() < 0.2 };
     const on = statinAdvice(statinPlan({ ...o, onStatin: true }), { onStatin: true, age: o.age });
     check(on.decision === "continue" && !/^NO|stop the/i.test(on.answer), () => `on a statin must never read as "no statin": ${JSON.stringify(o)}`);
     const off = statinAdvice(statinPlan(o), { age: o.age, sex: "female", asian: true, egfr: 20 });
@@ -1158,8 +1167,8 @@ tool("Adult safety rules — insulin, statins, CrCl limits, calculator percent",
     check(!/rosuvastatin (10|20|40) mg/.test(off.dose ?? ""), () => `rosuvastatin above 5 mg start at eGFR 20: ${off.dose}`);
   }
   check(plan({ age: 82, ascvd: true }).statin === "moderate-or-high" && plan({ age: 60, ascvd: true }).statin === "high", () => "over 75 with ASCVD");
-  check(plan({ ldl: 250, pce: null }).withoutRisk === true, () => "LDL ≥190 answered without a risk score");
-  check(/start 5 mg/.test(statinAdvice(plan({ pce: 0.3 }), { asian: true }).dose!), () => "Asian rosuvastatin start");
+  check(plan({ ldl: 250, risk: null }).withoutRisk === true, () => "LDL ≥190 answered without a risk score");
+  check(/start 5 mg/.test(statinAdvice(plan({ risk: 0.3 }), { asian: true }).dose!), () => "Asian rosuvastatin start");
   check(ldlProblem(3, 200) !== null && ldlProblem(220, 200) !== null && ldlProblem(130, 200) === null && ldlProblem(null, 200) === null, () => "LDL sanity");
   // Cockcroft–Gault limits.
   const cg = (o: object) => estimateCrCl({ sex: "Male", ageYears: 60, weightKg: 70, heightCm: null, creatinine: 1, unit: "mg/dL", ...o });
@@ -1218,6 +1227,12 @@ tool("Regimen checker — serious pairs, pregnancy, kidney unknown, badge agrees
   const start = (cond: string, id: string) => analyzeRegimen({ ...adult, conditions: [cond] }, rx(id)).startAlerts.map((x) => x.ruleDescription).join();
   check(!/oral anticoag/.test(start("Atrial Fibrillation", "edoxaban")) && !/statin/.test(start("CAD", "pravastatin")) && !/bisphosph/.test(start("Osteoporosis", "risedronate")) && !/ACE inhibitor \(or/.test(start("Heart Failure", "valsartan")), () => "START criteria on treated patients");
   check(/capped at the adult/.test(analyzeRegimen({ ...adult, ageYears: 16, weightKg: 95 }, rx("paracetamol")).pediatricDoses[0].calculatedDoseLabel), () => "teen dose capped");
+});
+
+tool("Pregnancy ratings — every drug rated, key drugs fixed", (check) => {
+  for (const d of drugsDB) check(!!pregnancyEntry(d), () => `${d.id} has no pregnancy rating`);
+  const want: Record<string, string> = { adrenaline: "safe", "n-acetylcysteine-antidote": "safe", "budesonide-formoterol": "safe", ivabradine: "avoid", "minoxidil-oral": "avoid", evolocumab: "avoid", terlipressin: "avoid", liothyronine: "avoid", diethylcarbamazine: "avoid", cilostazol: "avoid", roflumilast: "avoid", caspofungin: "avoid", tizanidine: "avoid", "timolol-eye": "caution", pyridostigmine: "caution" };
+  for (const [id, r] of Object.entries(want)) check(pregnancyEntry(getDrugById(id)!)?.risk === r, () => `${id} should be ${r}`);
 });
 
 // ---------- report ----------

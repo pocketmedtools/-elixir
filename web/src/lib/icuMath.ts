@@ -12,6 +12,7 @@
 // ---------------- Sources ----------------
 
 export const ICU_SOURCES = {
+  SSC2026: { label: "Surviving Sepsis Campaign adult guidelines 2026 (Crit Care Med 2026;54:725-812)", url: "https://www.sccm.org/survivingsepsiscampaign/guidelines/adult-patients" },
   SSC2021: { label: "Surviving Sepsis Campaign adult guidelines 2021 (Evans et al, Crit Care Med 2021)", url: "https://doi.org/10.1097/CCM.0000000000005337" },
   SSCPEDS2020: { label: "Surviving Sepsis Campaign paediatric guidelines 2020 (Weiss et al, Pediatr Crit Care Med 2020)", url: "https://doi.org/10.1097/PCC.0000000000002198" },
   PADIS2018: { label: "SCCM PADIS guideline 2018 (Devlin et al, Crit Care Med 2018)", url: "https://doi.org/10.1097/CCM.0000000000003299" },
@@ -65,25 +66,25 @@ export const INFUSIONS: Infusion[] = [
     amount: 4, amountUnit: "mg", volume: 50, diluent: "5% dextrose or 0.9% NaCl",
     adult: { min: 0.05, max: 1, unit: "mcg/kg/min", start: "0.05–0.1 mcg/kg/min" },
     child: { min: 0.05, max: 1, unit: "mcg/kg/min", start: "0.05–0.1 mcg/kg/min" },
-    titration: "Titrate by 0.02–0.05 mcg/kg/min every 5–10 min to MAP ≥ 65 mmHg (adults) or age-appropriate perfusion targets (children). First-line vasopressor in septic shock. Add vasopressin when noradrenaline reaches 0.25–0.5 mcg/kg/min rather than escalating further.",
+    titration: "Titrate by 0.02–0.05 mcg/kg/min every 5–10 min to MAP 65 mmHg (adults; 60–65 is enough from age 65, SSC 2026) or age-appropriate perfusion targets (children). First-line vasopressor in septic shock. Add vasopressin when noradrenaline reaches 0.25–0.5 mcg/kg/min rather than escalating further.",
     cautions: [
       "Doses are for noradrenaline BASE. Some ampoules state the bitartrate/tartrate salt (2 mg salt ≈ 1 mg base) — check the label before making the syringe.",
-      "May be started through a well-functioning peripheral cannula in a large proximal vein rather than delaying (SSC 2021); move to a central line early.",
+      "May be started through a well-functioning peripheral cannula in a large proximal vein rather than delaying (SSC 2026); move to a central line early.",
       "Extravasation: stop, aspirate, infiltrate phentolamine 5–10 mg in 10 mL 0.9% NaCl.",
     ],
-    sources: ["SSC2021", "SSCPEDS2020"],
+    sources: ["SSC2026", "SSC2021", "SSCPEDS2020"],
   },
   {
     id: "adrenaline", name: "Adrenaline (epinephrine)", group: "Vasopressor",
     amount: 4, amountUnit: "mg", volume: 50, diluent: "5% dextrose or 0.9% NaCl",
     adult: { min: 0.01, max: 1, unit: "mcg/kg/min", start: "0.02–0.05 mcg/kg/min" },
     child: { min: 0.05, max: 1, unit: "mcg/kg/min", start: "0.05–0.1 mcg/kg/min" },
-    titration: "Adults: add to noradrenaline when MAP stays low, or use with cardiac dysfunction (SSC 2021). Children: adrenaline or noradrenaline first-line for septic shock (SSC 2020). Anaphylactic shock refractory to IM doses: infusion.",
+    titration: "Adults: add when MAP stays low on noradrenaline + vasopressin; with cardiac dysfunction either noradrenaline or adrenaline first (SSC 2026). Children: adrenaline or noradrenaline first-line for septic shock (SSC 2020). Anaphylactic shock refractory to IM doses: infusion.",
     cautions: [
       "β2 effect raises lactate and glucose — a rising lactate on adrenaline is not always worsening perfusion.",
       "Tachyarrhythmias and myocardial ischaemia at higher doses.",
     ],
-    sources: ["SSC2021", "SSCPEDS2020"],
+    sources: ["SSC2026", "SSC2021", "SSCPEDS2020"],
   },
   {
     id: "vasopressin", name: "Vasopressin", group: "Vasopressor",
@@ -91,18 +92,18 @@ export const INFUSIONS: Infusion[] = [
     adult: { min: 0.01, max: 0.04, unit: "U/min", start: "0.03 U/min (fixed)" },
     child: { min: 0.3, max: 2, unit: "mU/kg/min", start: "0.3–0.5 mU/kg/min" },
     childNote: "Children: weight-based and specialist (PICU) use only; limited evidence in paediatric septic shock (SSC 2020 makes no recommendation for routine use).",
-    titration: "Adults: add to noradrenaline at 0.25–0.5 mcg/kg/min (SSC 2021). Usually run at a fixed 0.03 U/min — not titrated like a catecholamine. When weaning, reduce noradrenaline first.",
+    titration: "Adults: second-line, added when noradrenaline is rising — usually at 0.25–0.5 mcg/kg/min (SSC 2026; dose range from SSC 2021). Usually run at a fixed 0.03 U/min — not titrated like a catecholamine. When weaning, reduce noradrenaline first.",
     cautions: ["Above 0.04 U/min: digital, mesenteric and myocardial ischaemia.", "Hyponatraemia with prolonged use."],
-    sources: ["SSC2021", "SSCPEDS2020"],
+    sources: ["SSC2026", "SSC2021", "SSCPEDS2020"],
   },
   {
     id: "dopamine", name: "Dopamine", group: "Vasopressor",
     amount: 200, amountUnit: "mg", volume: 50, diluent: "5% dextrose or 0.9% NaCl",
     adult: { min: 5, max: 20, unit: "mcg/kg/min", start: "5 mcg/kg/min" },
     child: { min: 5, max: 20, unit: "mcg/kg/min", start: "5–10 mcg/kg/min" },
-    titration: "Noradrenaline is recommended over dopamine in septic shock (SSC 2021, strong). Reserve dopamine for selected patients (e.g. bradycardia with low arrhythmia risk). Children: adrenaline or noradrenaline preferred over dopamine (SSC 2020).",
+    titration: "Noradrenaline is recommended over dopamine in septic shock (SSC 2026). Reserve dopamine for selected patients (e.g. bradycardia with low arrhythmia risk). Children: adrenaline or noradrenaline preferred over dopamine (SSC 2020).",
     cautions: ["Low-dose 'renal' dopamine does not protect the kidney — not recommended.", "More tachyarrhythmias than noradrenaline."],
-    sources: ["SSC2021", "SSCPEDS2020"],
+    sources: ["SSC2026", "SSC2021", "SSCPEDS2020"],
   },
   {
     id: "dobutamine", name: "Dobutamine", group: "Inotrope",
@@ -111,7 +112,7 @@ export const INFUSIONS: Infusion[] = [
     child: { min: 2, max: 20, unit: "mcg/kg/min", start: "5 mcg/kg/min" },
     titration: "Septic shock with cardiac dysfunction and persistent hypoperfusion despite adequate MAP and volume: add dobutamine or switch to adrenaline (SSC 2021). Low-output acute heart failure / cardiogenic shock (ESC 2021: 2–20 mcg/kg/min).",
     cautions: ["Vasodilates — may drop BP; pair with a vasopressor if MAP is low.", "Tachycardia and arrhythmias."],
-    sources: ["SSC2021", "ESCHF2021"],
+    sources: ["SSC2026", "SSC2021", "ESCHF2021"],
   },
   {
     id: "milrinone", name: "Milrinone", group: "Inotrope",

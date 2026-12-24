@@ -25,11 +25,12 @@ const L = await import("../src/lib/liveUpdate");
 const FORMS = ["9876543210", "98765 43210", "98765-43210", "+919876543210", "+91 98765 43210", "09876543210", "919876543210", " 9876543210 "];
 for (const f of FORMS) check(A.normalizePhone(f) === "9876543210", `normalizePhone(${f}) = ${A.normalizePhone(f)}`);
 check(A.normalizePhone("+1 202 555 0143") === "+12025550143", "foreign number keeps its country code");
-for (const b of ["", "123", "98765abcde", "phone", "12345678901234567"]) check(!(await A.signUp("", b, "secret1")).ok, `sign-up refuses "${b}"`);
-check(!(await A.signUp("", "9876543210", "12345")).ok, "short password refused");
-check((await A.signUp("", "+91 98765 43210", "secret1")).ok, "sign-up");
+for (const b of ["", "123", "98765abcde", "phone", "12345678901234567"]) check(!(await A.signUp("", b, "secret1", "2580")).ok, `sign-up refuses "${b}"`);
+check(!(await A.signUp("", "9876543210", "12345", "2580")).ok, "short password refused");
+for (const b of ["", "123", "12345", "abcd", "1111", "1234"]) check(!(await A.signUp("", "9876543210", "secret1", b)).ok, `PIN refused: "${b}"`);
+check((await A.signUp("", "+91 98765 43210", "secret1", "2580")).ok, "sign-up");
 for (const f of FORMS) {
-  check(!(await A.signUp("", f, "secret1")).ok, `duplicate refused for ${f}`);
+  check(!(await A.signUp("", f, "secret1", "2580")).ok, `duplicate refused for ${f}`);
   check((await A.signIn(f, "secret1")).ok, `sign-in as ${f}`);
   check(!(await A.signIn(f, "wrong12")).ok, `wrong password as ${f}`);
 }
@@ -47,25 +48,31 @@ check((await A.signIn("9811122233", "oldpass")).ok, "older account signs in");
 check(JSON.parse(mem.get("POCKETMED_PROFILES")!).find((p: { id: string }) => p.id === "old").passHash.startsWith("pbkdf2$"), "older account upgraded");
 check((await A.signIn("+919811122233", "oldpass")).ok, "upgraded account signs in again");
 
-// ---- password reset ----
-check(!A.requestPasswordReset("9000000000").ok, "reset: unknown number");
-check(!(await A.resetPassword("9876543210", "newpass1")).ok, "reset: not without a code");
-let r = A.requestPasswordReset("+91 9876543210", 0);
-check(r.ok && /^\d{4}$/.test(r.code), "reset: 4-digit code");
-if (r.ok) {
-  const wrong = r.code === "0000" ? "1111" : "0000";
-  check(!(await A.resetPassword("9876543210", "newpass1", 0)).ok, "reset: code must be verified first");
-  for (let i = 0; i < 5; i++) check(!A.verifyResetCode("9876543210", wrong, 0).ok, "reset: wrong code");
-  check(!A.verifyResetCode("9876543210", r.code, 0).ok, "reset: locked after 5 wrong tries");
-}
-r = A.requestPasswordReset("9876543210", 0);
-if (r.ok) check(!A.verifyResetCode("9876543210", r.code, 5 * 60000 + 1).ok, "reset: code expires");
-r = A.requestPasswordReset("98765 43210", 0);
-if (r.ok) {
-  check(A.verifyResetCode("9876543210", r.code, 0).ok, "reset: right code, other spelling");
-  check((await A.resetPassword("+919876543210", "newpass1", 0)).ok, "reset: new password set");
-  check(!(await A.resetPassword("9876543210", "again123", 0)).ok, "reset: code works once");
-}
+// ---- password reset: private PIN, never shown ----
+check(!mem.get("POCKETMED_PROFILES")!.includes("2580"), "PIN stored only as a hash");
+check(!A.recoveryStatus("9000000000").ok, "reset: unknown number");
+check(JSON.stringify(A.recoveryStatus("+91 9876543210")) === '{"ok":true,"hasPin":true}', "reset: PIN known, nothing leaked");
+check(!(await A.resetPassword("9876543210", "newpass1", 0)).ok, "reset: not without the PIN");
+for (let i = 0; i < 5; i++) check(!(await A.verifyRecoveryPin("9876543210", "9999", 1)).ok, "reset: wrong PIN");
+check(!(await A.verifyRecoveryPin("9876543210", "2580", 1)).ok, "reset: locked after 5 wrong tries");
+check(!(await A.verifyRecoveryPin("9876543210", "2580", 15 * 60000)).ok, "reset: still locked at 15 min");
+check((await A.verifyRecoveryPin("98765 43210", "2580", 15 * 60000 + 2)).ok, "reset: right PIN after the lock");
+check(!(await A.resetPassword("9811122233", "newpass1", 15 * 60000 + 3)).ok, "reset: PIN of one account does not open another");
+check(!(await A.resetPassword("9876543210", "newpass1", 26 * 60000)).ok, "reset: PIN check expires");
+check((await A.verifyRecoveryPin("9876543210", "2580", 0)).ok && (await A.resetPassword("+919876543210", "newpass1", 0)).ok, "reset: new password set");
+check(!(await A.resetPassword("9876543210", "again123", 0)).ok, "reset: works once");
+// Older account without a PIN
+const st = A.recoveryStatus("9811122233");
+check(st.ok && !st.hasPin && !(await A.verifyRecoveryPin("9811122233", "2580")).ok, "older account: no PIN yet");
+await A.signIn("9811122233", "oldpass");
+check(!(await A.setRecoveryPin("wrongpw", "2468")).ok && (await A.setRecoveryPin("oldpass", "2468")).ok, "PIN set only with the password");
+// Starting afresh erases that account's saves, nobody else's
+A.saveCalculation("t", "old-user", "x");
+await A.signIn("9876543210", "newpass1"); A.saveCalculation("t", "other-user", "x");
+check((await A.startAfresh("9811122233", "brandnew", "1357")).ok && A.getEntries().length === 0, "afresh: old saves erased");
+check(!(await A.signIn("9811122233", "oldpass")).ok, "afresh: old password gone");
+await A.signIn("9876543210", "newpass1");
+check(A.getEntries().some((e) => e.title === "other-user"), "afresh: other account untouched");
 check(!(await A.signIn("9876543210", "secret1")).ok && (await A.signIn("9876543210", "newpass1")).ok, "reset: only the new password works");
 
 // ---- a full phone is reported, never shown as saved ----
