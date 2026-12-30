@@ -24,7 +24,7 @@ const revision: RevisionSet = {
         ["Motility test", "HRM Chicago 4.0: IRP above 15 mmHg, DCI above 8000, DL under 4.5 s; TBE, FLIP"],
         ["OPD treatment", "Dilatation plus PPI for stricture; fluconazole for Candida; iron for Plummer-Vinson; speech therapy"],
         ["Emergency", "Bolus with drooling: endoscopy within 6 h; stroke nil by mouth until screened; PEG if feeding over 4 weeks"],
-        ["Referral", "Any dysphagia: endoscopy within 2 weeks (NICE NG12); same day for obstruction, perforation, aspiration"],
+        ["Referral", "Any dysphagia: suspected cancer referral, endoscopy within 2 weeks (NICE NG12 2025); same day for obstruction, perforation, aspiration"],
         ["Prevention", "Tobacco and alcohol cessation, avoid very hot drinks, pill hygiene, safe storage of acids"],
       ],
     },
@@ -150,7 +150,7 @@ const revision: RevisionSet = {
         {
           title: "Referral and follow-up",
           points: [
-            "**Any dysphagia**: endoscopy within 2 weeks (NICE NG12).",
+            "**Any dysphagia**: suspected cancer referral, endoscopy within 2 weeks (NICE NG12 2025).",
             "Same day: complete obstruction, perforation, aspiration, unable to drink.",
             "Refer neurology for bulbar signs; ENT for hoarseness or neck mass.",
             "Review 2-4 weeks after dilatation; record weight and diet texture.",

@@ -38,7 +38,7 @@ topics.push({
       points: [
         "**Antidepressants** are a pharmacological group used for depression and, equally often in primary care, for **anxiety disorders, OCD, PTSD, neuropathic pain, migraine prophylaxis, IBS and insomnia** - the name describes the first indication, not the only one. [Stahl 5e]",
         "About **280 million people** live with depression worldwide, and depression is a leading cause of disability; most antidepressants are prescribed in primary care, not by psychiatrists. [WHO 2023]",
-        "In India the **National Mental Health Survey** found current depression in **2.7%**, lifetime in **5.3%**, common mental disorders in about **10%**, and a **treatment gap above 85%** for depression. [NMHS 2015-16]",
+        "In India the **National Mental Health Survey** found current depression in **2.7%**, lifetime in **5.3%**, common mental disorders in about **10%**, and a **treatment gap of about 79%** for depression. [NMHS 2015-16]",
         "The largest network meta-analysis (**Cipriani 2018, 522 trials, 21 drugs**) found **every antidepressant better than placebo** in adult major depression, with odds ratios from about 1.4 to 2.1. [Lancet 2018]",
         "Absolute benefit is modest: the **number needed to treat is about 6-8** for response over placebo, and the advantage is larger in **moderate to severe** than in mild depression. [Harrison 22e]",
         "In **STAR*D**, about **one-third remitted with the first SSRI**, and cumulative remission reached about **two-thirds after up to four treatment steps** - the basis for the 'optimise, switch, augment' ladder. [Am J Psychiatry 2006]",

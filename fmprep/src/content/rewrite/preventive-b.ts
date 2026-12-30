@@ -1130,7 +1130,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**IFA** prevents and treats anaemia: **60 mg elemental iron + 500 mcg folic acid daily for 180 days** from the 2nd trimester and 180 days postpartum; take **between meals, not with tea, milk or calcium**; constipation and black stools are expected. [MoHFW AMB 2018]",
           "**Folic acid 400 mcg daily** from preconception to 12 weeks prevents neural tube defects. [MoHFW 2018]",
           "**Calcium carbonate 500 mg twice daily** from 14 weeks to 6 months postpartum halves the risk of pre-eclampsia in low-calcium diets - take **2 hours apart from iron**. [MoHFW 2014]",
-          "**Low-dose aspirin 75-150 mg at night** from 12 to 36 weeks for women at high risk of pre-eclampsia (previous pre-eclampsia, chronic hypertension, diabetes, renal disease, twins). [FOGSI 2023]",
+          "**Low-dose aspirin 75-150 mg at night** from 12 to 36 weeks for women at high risk of pre-eclampsia (previous pre-eclampsia, chronic hypertension, diabetes, renal disease; twins with one more moderate risk factor, or twins alone in USPSTF). [FOGSI 2023]",
           "**Oxytocin 10 IU IM** within 1 minute of birth (AMTSL) contracts the uterus via oxytocin receptors; for PPH **20-40 IU in 1 L saline infusion**; store **2-8 C**. [WHO 2023]",
           "**Misoprostol 600 mcg orally** after birth prevents PPH where oxytocin is unavailable (home births, given by ANM/ASHA); side effects shivering and fever. [MoHFW 2013]",
           "**Tranexamic acid 1 g IV over 10 minutes** within **3 hours** of birth in PPH, repeat 1 g if bleeding continues after 30 minutes - antifibrinolytic. [WHO 2017]",

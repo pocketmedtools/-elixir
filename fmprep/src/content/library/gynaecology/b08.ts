@@ -210,7 +210,7 @@ topics.push({
       points: [
         "**Counsel on vulval hygiene**: water only, no douching, no talc or antiseptics, cotton underwear, change pads often, avoid tight synthetic clothing. [BASHH 2014]",
         "**LS counselling**: it is **chronic, not infectious, not sexually transmitted and not a cancer**, but needs lifelong care; explain the steroid is safe for vulval skin when used as directed. [BAD 2018 patient information]",
-        "**HPV vaccination** prevents HPV-related vulval HSIL and cancer; India's quadrivalent **Cervavac** (2023) and the planned national programme for girls aged **9-14 years** support this - see the Cervical cancer screening topic. [MoHFW 2024; WHO HPV Position Paper 2022]",
+        "**HPV vaccination** prevents HPV-related vulval HSIL and cancer; India's quadrivalent **Cervavac** (2023) and the national single-dose campaign for **girls aged 14** (from 28 February 2026) support this - see the Cervical cancer screening topic. [MoHFW 2026; WHO HPV Position Paper 2022]",
         "**Smoking cessation** reduces HSIL persistence and recurrence; refer to the **National Tobacco Control Programme** quit line (1800-11-2356). [European VIN Consensus 2022; NTCP]",
         "**Diabetes screening** at Ayushman Arogya Mandir under **NP-NCD** for women with recurrent candidiasis; good glycaemic control prevents recurrence. [MoHFW NP-NCD Operational Guidelines 2023]",
         "**RTI/STI services**: Suraksha clinics (designated STI/RTI clinics) provide syndromic kits and partner management where an STI is the cause of itch. [NACO 2014]",

@@ -214,7 +214,7 @@ topics.push({
         "Counsel: **do not pick, shave over or bite warts**; keep feet dry; wear footwear in communal showers and **cover plantar warts when swimming**. [BAD 2014]",
         "For MC: **avoid scratching and squeezing**, keep lesions covered for contact sports, and do not share towels, clothes or bath water. [NICE CKS]",
         "**HPV vaccination prevents anogenital warts** (quadrivalent and 9-valent vaccines contain types 6 and 11) and cervical cancer; bivalent vaccine does not protect against warts. [WHO HPV position paper 2022]",
-        "**India**: the indigenous quadrivalent **Cervavac (Serum Institute)** was approved in 2022; **NTAGI recommended introducing HPV vaccine** into the Universal Immunisation Programme, and the **Interim Union Budget 2024** announced vaccination of girls aged 9-14 years. [MoHFW 2024]",
+        "**India**: the indigenous quadrivalent **Cervavac (Serum Institute)** was approved in 2022; **NTAGI recommended introducing HPV vaccine** into the Universal Immunisation Programme, and the national campaign was launched on **28 February 2026** as a **single free dose of quadrivalent vaccine for girls aged 14**. [MoHFW 2026]",
       ],
     },
     {
@@ -224,7 +224,7 @@ topics.push({
         "**January 2024 - US FDA approved berdazimer sodium 10.3% gel** (Zelsuvmi), a **nitric oxide-releasing** agent, as the first home-applied treatment for molluscum in patients **aged 1 year and over**, once daily for up to 12 weeks. [FDA 2024]",
         "Neither cantharidin nor berdazimer is marketed in India yet; Indian practice still relies on **watchful waiting, curettage, KOH and cryotherapy**. [IADVL 5e 2022]",
         "**WHO HPV vaccine position paper (December 2022)** moved to a **single-dose option**, widely adopted from 2023 onward, which makes school-based campaigns cheaper and simpler. [WHO HPV position paper 2022]",
-        "**India 2024**: the Interim Budget announced HPV vaccination of girls aged 9-14 years; rollout is being phased through the UIP. [MoHFW 2024]",
+        "**India 2026**: the national HPV campaign was launched on **28 February 2026** as a **single free dose of quadrivalent vaccine for girls aged 14**. [MoHFW 2026]",
         "**CDC STI Treatment Guidelines 2021** remain the main international reference: **podophyllin resin was removed** from recommended regimens, and imiquimod 3.75% and 5% are listed as patient-applied options. [CDC STI 2021]",
         "The **BAD 2014 cutaneous wart guideline** remains current: SA and cryotherapy are the only strength-A treatments, and doing nothing is a valid option. [BAD 2014]",
       ],

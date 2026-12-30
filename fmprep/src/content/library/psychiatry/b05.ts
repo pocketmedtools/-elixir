@@ -78,7 +78,7 @@ topics.push({
         "**Adequate trial = 4-6 weeks at a therapeutic dose** with confirmed adherence; most response appears in the first 2 weeks, and **no improvement at all by 2 weeks** predicts non-response. [Maudsley 15e 2024]",
         "**Treatment-resistant schizophrenia** is failure of **two different antipsychotics, each for at least 6 weeks at a dose of at least 600 mg chlorpromazine equivalents with adherence over 80%** - then offer **clozapine**. [TRRIP consensus 2017]",
         "**Chlorpromazine equivalents** (approximate): chlorpromazine 100 mg = haloperidol 2 mg = risperidone 1.5-2 mg = olanzapine 5 mg = quetiapine 100-150 mg = aripiprazole 7.5 mg. [Maudsley 15e 2024]",
-        "**Duration**: after a first episode continue for **at least 1-2 years after remission**; after multiple relapses **2-5 years or indefinitely**; stopping raises the 1-year relapse risk from about **25% to about 65%**. [APA 2020; Leucht, Lancet 2012]",
+        "**Duration**: after a first episode continue for **1-2 years after remission** (WHO mhGAP: at least 12 months from remission); after multiple relapses **2-5 years or indefinitely**; stopping raises the 1-year relapse risk from about **25% to about 65%**. [APA 2020; Leucht, Lancet 2012]",
         "**Stopping** is done slowly over months (hyperbolic taper) because abrupt withdrawal causes rebound psychosis, cholinergic rebound (from clozapine, olanzapine) and withdrawal dyskinesia. [Maudsley 15e 2024]",
       ],
     },

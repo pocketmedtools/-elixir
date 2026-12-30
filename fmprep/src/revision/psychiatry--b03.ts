@@ -572,8 +572,8 @@ const revision: RevisionSet = {
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
             ["Fluoxetine", "20 mg oral OD, up to 40-60 mg", "9-12 months after remission", "Activation; review adolescents weekly"],
-            ["Haloperidol", "1.5-3 mg/day oral; 5 mg IM for agitation", "12 months or more after first episode", "EPS, dystonia, NMS"],
-            ["Risperidone", "1-6 mg/day oral", "12 months or more after first episode", "Prolactin rise, weight gain"],
+            ["Haloperidol", "1.5-3 mg/day oral; 5 mg IM for agitation", "1-2 years after first episode (WHO: at least 12 months)", "EPS, dystonia, NMS"],
+            ["Risperidone", "1-6 mg/day oral", "1-2 years after first episode (WHO: at least 12 months)", "Prolactin rise, weight gain"],
             ["Lithium", "Level 0.6-1.0 mmol/L", "Long term with level monitoring", "Toxicity, hypothyroid, renal"],
             ["Sodium valproate", "500 mg-2 g/day oral", "Long term", "Teratogenic; avoid in women of childbearing age"],
             ["Diazepam", "5-10 mg oral up to 4 times daily", "Alcohol withdrawal, taper 5-7 days", "Sedation, respiratory depression"],

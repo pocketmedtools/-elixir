@@ -166,7 +166,7 @@ topics.push({
         "**Postpartum haemorrhage**: oxytocin infusion, tranexamic acid 1 g, bladder catheter, uterine massage, **non-pneumatic anti-shock garment** and balloon tamponade during travel. [WHO 2025]",
         "**Eclampsia**: loading magnesium sulphate, left lateral position, BP control, and an escort able to deliver a baby. [FOGSI]",
         "**Amputated part**: wrap in saline gauze, seal in a plastic bag, place the bag **on ice, never directly in ice**. [ATLS 10e]",
-        "**Snakebite**: start ASV and give neostigmine-atropine if neuroparalytic before leaving, and carry a bag-mask. [MoHFW NAPSE 2024]",
+        "**Snakebite**: start ASV and give neostigmine-atropine if neuroparalytic (not in confirmed krait bite) before leaving, and carry a bag-mask. [MoHFW NAPSE 2024]",
       ],
     },
     {

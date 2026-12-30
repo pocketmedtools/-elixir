@@ -776,7 +776,7 @@ topics.push({
       columns: ["Drug class", "Mechanism of falls", "Action"],
       rows: [
         ["Benzodiazepines and Z-drugs", "Sedation, delayed reaction time, ataxia, next-day hangover", "Taper and withdraw; substitute sleep hygiene and CBT for insomnia"],
-        ["Antipsychotics", "Sedation, parkinsonism, orthostatic hypotension", "Avoid for behavioural symptoms of dementia; if used, lowest dose, shortest time, review every 12 weeks"],
+        ["Antipsychotics", "Sedation, parkinsonism, orthostatic hypotension", "Avoid for behavioural symptoms of dementia; if used, lowest dose, shortest time, review at least every 6 weeks"],
         ["Tricyclic antidepressants and SSRIs", "Orthostatic hypotension, hyponatraemia, sedation", "Avoid tricyclics; if an SSRI is needed check sodium at 2-4 weeks"],
         ["Alpha-blockers (prazosin, tamsulosin, doxazosin)", "First-dose and postural hypotension", "Substitute; if needed for prostatism give at night and warn about rising"],
         ["Loop and thiazide diuretics", "Volume depletion, hyponatraemia, urgency and nocturia", "Review indication, take in the morning, check sodium and standing blood pressure"],
@@ -3023,7 +3023,7 @@ topics.push({
             "Check the pulse before donepezil - and explain the modest benefit honestly. [NICE NG97 2018]",
             "Add **memantine** later in moderate to severe disease - it blocks NMDA receptors, so it can be combined with donepezil. [NICE NG97 2018]",
             "Reserve **risperidone at the lowest dose** for severe distress or risk of harm - and only after non-drug measures fail. [NICE NG97 2018]",
-            "Review the antipsychotic at 12 weeks and attempt withdrawal - the behaviour usually settles while the risk does not. [NICE NG97 2018]",
+            "Review the antipsychotic at least every 6 weeks and attempt withdrawal - the behaviour usually settles while the risk does not. [NICE NG97 2018]",
             "**Never use an antipsychotic where Lewy body dementia is suspected** - neuroleptic sensitivity can be fatal. [DLB Consortium 2017]",
             "Treat vascular risk, pain, constipation, nutrition, continence and falls - and **deprescribe anticholinergics and sedatives**. [Beers 2023]",
           ],

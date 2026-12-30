@@ -2791,7 +2791,7 @@ topics.push({
         "Leprosy type 1 reaction (acute neuritis) is a **neurological emergency** - function lost during the reaction becomes permanent. [WHO Leprosy 2018]",
         "A nerve becomes painful, tender and enlarged with new sensory or motor loss - swelling within a tight fibrous sheath strangles the nerve. [WHO Leprosy 2018]",
         "**Continue multidrug therapy** and add steroid - do not stop the antibacterials. [WHO Leprosy 2018]",
-        "Add **prednisolone 40 mg daily, tapered over 12-24 weeks**, with nerve splinting - the steroid relieves the intraneural swelling. [WHO Leprosy 2018]",
+        "Add **prednisolone 40 mg daily, tapered over about 20 weeks** (older NLEP course 12 weeks), with nerve splinting - the steroid relieves the intraneural swelling. [TENLEP 2017]",
         "**A nerve untreated for more than 6 months will not recover** - so a type 1 reaction is treated on suspicion, not after confirmation. [WHO Leprosy 2018]",
         "A diabetic foot ulcer with cellulitis, purulence or probe-to-bone needs same-day admission - probe-to-bone means osteomyelitis. [IWGDF 2023]",
         "So does crepitus or systemic sepsis - crepitus means gas-forming infection, which spreads along fascial planes in hours. [IWGDF 2023]",

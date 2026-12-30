@@ -1630,7 +1630,7 @@ const revision: RevisionSet = {
           points: [
             "GSM: **local vaginal oestrogen**, no progestogen needed, continue indefinitely.",
             "Non-hormonal: venlafaxine, escitalopram, gabapentin, clonidine.",
-            "**Fezolinetant 45 mg** daily (NK3 antagonist); check LFT monthly for 3 months.",
+            "**Fezolinetant 45 mg** daily (NK3 antagonist); check LFT at baseline, months 1, 2, 3, 6 and 9.",
             "Elinzanetant (NK1/NK3) was FDA-approved in October 2025; not yet in India.",
             "On tamoxifen, avoid **paroxetine**; use venlafaxine or escitalopram.",
             "Osteoporosis: **alendronate 70 mg weekly**; zoledronic acid or denosumab as alternatives.",
@@ -1663,11 +1663,11 @@ const revision: RevisionSet = {
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
             ["Transdermal oestradiol", "Patch 25-50 microgram/24 h twice weekly, or gel 0.75-1.5 mg daily", "Review yearly", "Skin irritation; no VTE excess"],
-            ["Oestradiol valerate", "1-2 mg oral daily (POI 2-4 mg)", "Review yearly; POI until 51", "VTE, gallstones, stroke over 60"],
+            ["Oestradiol valerate", "1-2 mg oral daily (POI at least 2 mg)", "Review yearly; POI until 51", "VTE, gallstones, stroke over 60"],
             ["Micronised progesterone", "100 mg nightly, or 200 mg nightly 12-14 days a month", "With oestrogen if uterus present", "Drowsiness; take at bedtime"],
             ["Tibolone", "2.5 mg oral daily", "Over 12 months postmenopause", "Stroke over 60, breast cancer recurrence"],
             ["Vaginal estriol or oestradiol", "Estriol 0.5 mg or E2 10 microgram vaginally", "Daily 2 weeks, then twice weekly", "Minimal systemic effect; no progestogen"],
-            ["Fezolinetant", "45 mg oral daily", "Long term", "Rare liver injury; LFT monthly for 3 months"],
+            ["Fezolinetant", "45 mg oral daily", "Long term", "Rare liver injury; LFT at baseline, months 1, 2, 3, 6 and 9"],
             ["Venlafaxine", "37.5-75 mg oral daily", "Effect within 2 weeks; taper to stop", "Nausea, BP rise; safe with tamoxifen"],
             ["Gabapentin", "300 mg at night, up to 900 mg", "Long term", "Dizziness, drowsiness"],
             ["Alendronate", "70 mg oral weekly, fasting, upright 30 min", "Review after 5 years", "Oesophagitis, rare ONJ"],
@@ -1756,7 +1756,7 @@ const revision: RevisionSet = {
         columns: ["Option", "Dose", "Key caution"],
         rows: [
           ["Transdermal oestradiol (+ progestogen if uterus)", "Patch 25-50 microgram twice weekly or gel 0.75-1.5 mg daily", "Most effective; contraindications as listed"],
-          ["Fezolinetant (NK3)", "45 mg once daily", "LFT baseline and monthly for 3 months"],
+          ["Fezolinetant (NK3)", "45 mg once daily", "LFT at baseline, months 1, 2, 3, 6 and 9"],
           ["Elinzanetant (NK1/NK3)", "120 mg once daily at bedtime (FDA 2025)", "Somnolence, headache; liver enzymes; not marketed in India"],
           ["Venlafaxine / escitalopram", "37.5-75 mg / 10-20 mg daily", "Safe with tamoxifen; avoid paroxetine with tamoxifen"],
           ["Gabapentin", "300 mg at night, up to 900 mg", "Dizziness, drowsiness; good for night sweats"],

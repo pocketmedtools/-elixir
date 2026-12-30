@@ -429,10 +429,10 @@ const revision: RevisionSet = {
         ["Organism", "Obligate intracellular, uncultivable, **doubling 12-14 days**, likes 27-30 C; spread by nasal droplets from untreated MB."],
         ["Pathophysiology", "**PGL-1 binds laminin-alpha2** of Schwann cells; Th1 gives TT, Th2 gives LL; type 1 = **type IV**, type 2 = **type III, TNF-alpha**."],
         ["Diagnosis", "**Three cardinal signs**: anaesthetic patch, thickened nerve with loss, AFB on slit-skin smear - any one."],
-        ["Classification", "Ridley-Jopling TT-BT-BB-BL-LL; **PB** 1-5 lesions, 0-1 nerve, smear negative; **MB** 6+ lesions, 2+ nerves or smear positive."],
+        ["Classification", "Ridley-Jopling TT-BT-BB-BL-LL; **PB** 1-5 lesions, no nerve, smear negative; **MB** 6+ lesions, any nerve involvement or smear positive."],
         ["Investigations", "Slit-skin smear (**BI 0-6+**, MI); biopsy (Fite stain); lepromin prognostic only; G6PD before dapsone."],
         ["MDT", "**Rifampicin 600 + clofazimine 300 monthly**; clofazimine 50 + dapsone 100 daily; **PB 6, MB 12 months**."],
-        ["Type 1 reaction", "Borderline; old lesions inflamed, oedema, **neuritis**; prednisolone **40 mg taper over 12-20 weeks**."],
+        ["Type 1 reaction", "Borderline; old lesions inflamed, oedema, **neuritis**; prednisolone **40 mg taper over about 20 weeks** (older NLEP 12)."],
         ["Type 2 reaction (ENL)", "BL/LL; tender nodules, fever, iritis, orchitis; prednisolone, **clofazimine 100 mg TDS**, **thalidomide 400 mg/day** (never in pregnancy)."],
         ["Neuritis", "Monthly VMT/ST; steroids for loss within 6 months; splint; decompress nerve abscess."],
         ["Drug toxicity", "Dapsone: haemolysis, methaemoglobinaemia, DHS; clofazimine: pigmentation; thalidomide: phocomelia, DVT."],
@@ -448,7 +448,7 @@ const revision: RevisionSet = {
         steps: [
           { label: "Hypopigmented or red patch, numbness, painless injury", detail: "Examine whole skin in daylight" },
           { label: "Look for any cardinal sign", detail: "Anaesthetic patch; thick nerve with loss; AFB on smear", tone: "decision" },
-          { label: "Classify PB or MB", detail: "PB 1-5 lesions, 0-1 nerve, smear negative; else MB" },
+          { label: "Classify PB or MB", detail: "PB 1-5 lesions, no nerve, smear negative; else MB" },
           { label: "Baseline VMT/ST, disability grade, G6PD", detail: "Exclude TB if steroids likely" },
           { label: "Start MDT", detail: "PB 6 months, MB 12 months; continue through reactions", tone: "good" },
           { label: "Examine all household contacts", detail: "Give SDR-PEP rifampicin 600 mg once after excluding leprosy and TB" },
@@ -504,8 +504,8 @@ const revision: RevisionSet = {
           title: "Classification that matters",
           points: [
             "**Ridley-Jopling**: TT, BT, BB, BL, LL, and indeterminate.",
-            "**PB**: 1-5 lesions, 0-1 nerve, smear negative.",
-            "**MB**: 6 or more lesions, 2 or more nerves, or smear positive.",
+            "**PB**: 1-5 lesions, no nerve, smear negative (older NLEP: up to one nerve).",
+            "**MB**: 6 or more lesions, any nerve involvement, or smear positive.",
             "**Disability grade 2** means visible deformity or vision under 6/60.",
           ],
         },
@@ -540,7 +540,7 @@ const revision: RevisionSet = {
         {
           title: "Treatment - next steps",
           points: [
-            "Severe type 1 or neuritis: **prednisolone 40 mg**, tapered over 12-20 weeks.",
+            "Severe type 1 or neuritis: **prednisolone 40 mg**, tapered over about 20 weeks (older NLEP 12).",
             "Severe ENL: prednisolone **1 mg/kg** with rapid taper.",
             "Steroid-sparing ENL: **clofazimine 100 mg three times daily** up to 12 weeks.",
             "Chronic ENL: **thalidomide**, never in pregnancy.",

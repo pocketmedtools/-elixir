@@ -212,7 +212,7 @@ topics.push({
       points: [
         "**Harrison 22e (2025)** keeps the quality-based definition (obligatory investigations rather than days in hospital) and places **FDG PET-CT** as the next step when CRP/ESR is raised and stage 1 is negative. [Harrison 22e]",
         "**EULAR/PReS 2024 Still disease recommendations** treat **systemic JIA and AOSD as one disease (Still disease)**, advise early **IL-1 or IL-6 blockade** to spare steroids, aim for steroid-free remission by 6 months, and screen for MAS. [EULAR/PReS 2024]",
-        "**ACR/EULAR 2022 GCA classification criteria** (age 50 or more as entry, then weighted clinical, imaging and biopsy items) and **EULAR 2023 large-vessel vasculitis recommendations** favour **ultrasound of temporal and axillary arteries** as the first test. [ACR/EULAR 2022]",
+        "**ACR/EULAR 2022 GCA classification criteria** (age 50 or more as entry, then weighted clinical, imaging and biopsy items) and **EULAR 2023 large-vessel vasculitis imaging recommendations** favour **ultrasound of temporal and axillary arteries** as the first test. [ACR/EULAR 2022]",
         "**ESC 2023 endocarditis guideline** adopts updated Duke criteria with **FDG PET-CT and cardiac CT as major imaging criteria** - relevant to culture-negative endocarditis presenting as PUO. [ESC 2023]",
         "**WHO TB diagnosis guidelines (2024 consolidated update)** endorse molecular WHO-recommended rapid diagnostics (Xpert Ultra, Truenat) as initial tests on extrapulmonary samples, and targeted NGS for resistance - adopted by **NTEP**. [WHO TB 2024]",
         "**India's kala-azar programme** has kept every endemic block below **1 case per 10,000** since 2023, so a PUO with splenomegaly outside the old belt is now less likely to be VL - but rK39 is still sent in Bihar, Jharkhand, West Bengal and UP. [NCVBDC 2024]",
@@ -507,7 +507,7 @@ topics.push({
     "Harrison's Principles of Internal Medicine, 22nd edition, 2025 - Fever of Unknown Origin chapter",
     "Durack DT, Street AC. Fever of unknown origin - re-examined and redefined. Curr Clin Top Infect Dis, 1991",
     "Fautrel B et al. EULAR/PReS recommendations for the diagnosis and management of Still's disease, Ann Rheum Dis, 2024",
-    "ACR/EULAR 2022 classification criteria for giant cell arteritis; EULAR 2023 recommendations for large-vessel vasculitis",
+    "ACR/EULAR 2022 classification criteria for giant cell arteritis; EULAR 2023 imaging recommendations for large-vessel vasculitis",
     "ESC 2023 Guidelines for the management of endocarditis",
     "WHO consolidated guidelines on tuberculosis, Module 3: Diagnosis, 2024 update; NTEP Training Modules, MoHFW",
     "ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes, 2nd edition, 2022",

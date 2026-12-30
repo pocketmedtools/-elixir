@@ -1,6 +1,205 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
+"pediatrics-childhood-hypertension": {
+    checked: "2026-12",
+    updated: [
+      "AAP 2017 remains the working definition: fixed cut-offs from 13 years; percentiles below that",
+      "ESC consensus 2022: use the modified AAP tables up to 16 years",
+      "HyperChildNET-EAP 2023: first goal below the 95th percentile; below the 75th in chronic kidney disease",
+    ],
+    master: {
+      heading: "Hypertension in children: the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "BP at or above 95th percentile for age, sex and height on 3 visits; 130/80 or more from 13 years"],
+        ["Stages", "Elevated 90th-95th; stage 1 95th to +12 mmHg; stage 2 95th + 12 mmHg or more (140/90 from 13 years)"],
+        ["Measurement", "Rest 3-5 min, right arm, heart level, bladder width 40% and length 80-100% of arm; confirm by auscultation"],
+        ["Screening", "Yearly from 3 years; every visit if obese, renal disease, diabetes or repaired coarctation"],
+        ["Causes", "Young child: renal parenchymal, renovascular, coarctation. Adolescent: primary, drugs, glomerular disease"],
+        ["Signs", "Femoral pulses, arm-leg BP, bruit, cafe-au-lait spots, flank mass, fundus, growth"],
+        ["Tests", "Urine, creatinine, electrolytes, lipids, renal ultrasound; echo before drugs; ABPM for stage 1"],
+        ["Lifestyle", "DASH-type diet, less salt, 60 min activity daily, weight control, sleep"],
+        ["Drugs", "Enalapril 0.08 mg/kg/day, or amlodipine 2.5 mg daily from 6 years; raise every 2-4 weeks"],
+        ["Target", "Below 90th percentile; below 130/80 from 13 years"],
+        ["Emergency", "No more than 25% of planned fall in 8 hours; labetalol or nicardipine IV; furosemide in nephritis"],
+        ["Refer", "Stage 2, under 6 years, secondary cause, organ damage"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Child with a high BP reading",
+        steps: [
+          { label: "Repeat with correct cuff by auscultation", detail: "Right arm, average of repeat readings", tone: "neutral" },
+          { label: "Symptoms or over 30 mmHg above 95th percentile?", detail: "Yes: emergency care the same day", tone: "warn" },
+          { label: "Plot for age, sex and height", detail: "Elevated, stage 1 or stage 2", tone: "decision" },
+          { label: "Confirm on three visits", detail: "Stage 1: 1-2 weeks, then 3 months; add ABPM", tone: "neutral" },
+          { label: "Look for a cause", detail: "Femorals, bruit, urine, creatinine, renal ultrasound", tone: "neutral" },
+          { label: "Treat and follow", detail: "Target below 90th percentile, or 130/80 from 13 years", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment ladder",
+        steps: [
+          { label: "Lifestyle", detail: "Less salt, daily 60 min activity, weight control", tone: "good" },
+          { label: "One drug, low dose", detail: "ACE inhibitor, ARB, amlodipine or thiazide", tone: "neutral" },
+          { label: "Raise dose every 2-4 weeks", detail: "Check creatinine and potassium on ACE inhibitor", tone: "neutral" },
+          { label: "Add a second class", detail: "Often a thiazide; refer", tone: "decision" },
+          { label: "Emergency IV treatment", detail: "Labetalol or nicardipine; controlled fall", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Causes by age",
+        root: "Confirmed hypertension",
+        arms: [
+          { label: "Newborn", tone: "warn", steps: ["Renal artery thrombosis after umbilical catheter", "Coarctation", "Renal malformation"] },
+          { label: "Under 6 years", tone: "warn", steps: ["Renal parenchymal disease", "Renal artery stenosis", "Coarctation", "Wilms tumour"] },
+          { label: "6-12 years", tone: "decision", steps: ["Renal disease", "Takayasu arteritis", "Primary with obesity"] },
+          { label: "Adolescent", tone: "neutral", steps: ["Primary hypertension", "Glomerular disease", "Drugs and endocrine causes"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["BP at or above the **95th percentile** for age, sex and height on **three visits**.", "From **13 years** use fixed values: 130/80 is stage 1, 140/90 is stage 2.", "About **7%** of Indian school children read high; about 4% stay high.", "Obesity raises the figure to about **29%** in Indian studies.", "White-coat: high only in clinic. **Masked**: high only outside clinic."] },
+        { title: "Causes and risk factors", points: ["Under 6 years think **renal parenchymal disease** first.", "Other early causes: renal artery stenosis, **coarctation**, Wilms tumour.", "Newborn after umbilical catheter: **renal artery thrombosis**.", "**Takayasu arteritis** is an important renovascular cause in India.", "Adolescents: **primary hypertension** with obesity and family history.", "Drugs: steroids, decongestants, stimulants, contraceptives, NSAIDs."] },
+        { title: "Classification that matters", points: ["**Elevated**: 90th to under 95th percentile.", "**Stage 1**: 95th percentile up to 12 mmHg above it.", "**Stage 2**: 95th percentile + 12 mmHg or more.", "Europe uses percentiles up to **16 years**, then 140/90."] },
+        { title: "Clinical features", points: ["Most children have **no symptoms**; BP must be measured.", "Severe: headache, vomiting, blurred vision, **seizures**, facial palsy.", "Infants: poor feeding, irritability, **heart failure**.", "Ask for urinary infections, oedema, haematuria, drugs, snoring and family history."] },
+        { title: "Examination", points: ["Rest 3-5 minutes; **right arm** at heart level.", "Bladder width at least **40%** of arm circumference, length 80-100%.", "A **small cuff** gives a falsely high reading.", "Feel **femoral pulses** and compare arm with leg BP.", "Listen for bruit; look for cafe-au-lait spots, striae and flank mass."] },
+        { title: "Investigations", points: ["All: **urine, creatinine, electrolytes, lipids** and renal ultrasound.", "**ABPM** when stage 1 persists on three visits.", "**Echocardiography** when drug treatment is considered.", "Bruit or low potassium: **Doppler, CT or MR angiography**.", "Past urinary infections: **DMSA scan** for scars."] },
+        { title: "Treatment - first line", points: ["Less salt, more fruit and vegetables, **60 minutes** of activity daily.", "Give a drug if BP stays high, or at once in **CKD, diabetes, symptoms**.", "**Enalapril** 0.08 mg/kg/day, or amlodipine 2.5 mg daily from 6 years.", "Raise the dose every **2-4 weeks**.", "Target: below **90th percentile**, or 130/80 from 13 years."] },
+        { title: "Inpatient / emergency care", points: ["Emergency means high BP **with organ damage**.", "Lower by no more than **25% of the planned fall in 8 hours**.", "**Labetalol** 0.2-1 mg/kg IV, or nicardipine 0.5-4 mcg/kg/min.", "In acute nephritis add **furosemide** 1-2 mg/kg IV.", "Never give **sublingual nifedipine**."] },
+        { title: "Special groups", points: ["CKD: **ACE inhibitor or ARB**; check potassium at 1-2 weeks.", "Adolescent girls: ACE inhibitors and ARBs **harm the fetus**.", "Phaeochromocytoma: **alpha-blocker before beta-blocker**.", "Repaired coarctation needs **lifelong** BP checks."] },
+        { title: "Referral and follow-up", points: ["Refer **stage 2**, age under 6 years, organ damage or secondary cause.", "Review every **4-6 weeks** while adjusting drugs.", "Then every 3-4 months; childhood BP **tracks into adult life**."] },
+      ],
+      tables: [
+        { heading: "Drugs", columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"], rows: [
+          ["Enalapril", "0.08 mg/kg/day oral, up to 5 mg to start", "Long term; raise every 2-4 weeks", "Cough, high potassium; not in pregnancy or bilateral renal artery stenosis"],
+          ["Losartan (6 years up)", "0.7 mg/kg oral once daily, up to 50 mg", "Long term; maximum 100 mg/day", "High potassium; not in pregnancy"],
+          ["Amlodipine", "1-5 years 0.1 mg/kg; 6 years up 2.5 mg once daily", "Long term; maximum 10 mg/day in older children", "Ankle swelling, headache, gum overgrowth"],
+          ["Labetalol", "0.2-1 mg/kg IV bolus (maximum 40 mg), then 0.25-3 mg/kg/hour", "Until oral drugs start", "Avoid in asthma, heart failure, heart block"],
+          ["Furosemide", "1-2 mg/kg IV", "While volume-overloaded", "Low potassium, dehydration"],
+        ] },
+        { heading: "Clue, cause and test", columns: ["Clue", "Think of", "Test"], rows: [
+          ["Past urinary infections", "Reflux nephropathy", "DMSA scan"],
+          ["Cola urine and oedema", "Acute glomerulonephritis", "Red cell casts, low C3"],
+          ["Weak femoral pulses", "Coarctation", "Echocardiography"],
+          ["Bruit, unequal pulses", "Takayasu arteritis, renal artery stenosis", "Angiography"],
+          ["Attacks of sweating and headache", "Phaeochromocytoma", "Metanephrines"],
+        ] },
+        { heading: "Primary or secondary", columns: ["Feature", "Primary", "Secondary"], rows: [
+          ["Age", "Over 6 years", "Often under 6 years"],
+          ["BP", "Stage 1, systolic", "Stage 2, diastolic or night-time"],
+          ["Build", "Overweight", "Thin or poor growth"],
+          ["Urine", "Normal", "Often abnormal"],
+        ] },
+      ],
+      remember: ["**Three visits, right arm, right cuff, right chart.**", "**Small cuff, big reading.**", "Younger child, higher BP: **secondary** cause.", "Always feel the **femorals**.", "Stage 2 is **95th + 12**.", "Creatinine jumps on ACE inhibitor: think **bilateral renal artery stenosis**.", "Nephritis with high BP: **furosemide**."],
+    },
+  },
+"pediatrics-mumps-pertussis-diphtheria": {
+    checked: "2026-12",
+    updated: [
+      "WHO 2024 diphtheria guideline: macrolide preferred to penicillin; antitoxin dose by severity; no routine sensitivity test",
+      "PAHO 2025: macrolide-resistant pertussis spreading; co-trimoxazole is the alternative from 2 months",
+    ],
+    master: {
+      heading: "Pertussis and diphtheria: the whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Organisms", "Bordetella pertussis (gram-negative); Corynebacterium diphtheriae (gram-positive, toxin from phage gene)"],
+        ["Incubation", "Pertussis 7-10 days; diphtheria 2-5 days"],
+        ["Pertussis stages", "Catarrhal 1-2 weeks, paroxysmal 2-6 weeks, convalescent weeks to months"],
+        ["Infant pertussis", "Apnoea and cyanosis without whoop; lymphocytosis; admit"],
+        ["Diphtheria signs", "Grey adherent membrane that bleeds, bull neck, stridor, low fever, toxic child"],
+        ["Late toxin effects", "Heart 1-2 weeks, palate 2-3 weeks, limbs 3-8 weeks"],
+        ["Tests", "Pertussis: nasopharyngeal PCR. Diphtheria: culture with Elek test, daily ECG"],
+        ["Pertussis drug", "Azithromycin 10 mg/kg/day for 5 days under 6 months; 10 then 5 mg/kg from 6 months"],
+        ["Antitoxin", "20,000 IU early throat; 40,000 IU extensive; 80,000-100,000 IU late, severe or bull neck"],
+        ["Diphtheria antibiotic", "Azithromycin 10-12 mg/kg/day or erythromycin 40-50 mg/kg/day for 14 days"],
+        ["Pertussis contacts", "Household and high-risk: azithromycin within 21 days"],
+        ["Diphtheria contacts", "Swab, watch 7 days, benzathine penicillin once or macrolide 7 days, booster"],
+        ["Prevention", "Pentavalent 6, 10, 14 weeks; DPT 16-24 months and 5-6 years; Td 10 and 16 years; Tdap in pregnancy (IAP)"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Throat membrane in an under-vaccinated child",
+        steps: [
+          { label: "Suspect diphtheria and isolate", detail: "Droplet precautions; notify", tone: "warn" },
+          { label: "Airway safe?", detail: "Stridor: call anaesthesia and ENT now", tone: "decision" },
+          { label: "Swab nose and throat", detail: "Do not strip the membrane or wait for results", tone: "neutral" },
+          { label: "Give antitoxin", detail: "20,000 to 100,000 IU by severity; adrenaline ready", tone: "warn" },
+          { label: "Start macrolide", detail: "14 days in total", tone: "neutral" },
+          { label: "Watch heart and nerves", detail: "Daily ECG; palate and limbs for 6-8 weeks", tone: "decision" },
+          { label: "Vaccinate in convalescence; treat contacts", tone: "good" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Infant or child with paroxysmal cough",
+        steps: [
+          { label: "Paroxysms, vomiting, whoop or apnoea", detail: "Well between spells; ask about coughing adults", tone: "neutral" },
+          { label: "Under 6 months, apnoea, cyanosis or poor feeding?", detail: "Yes: admit and monitor", tone: "warn" },
+          { label: "Swab for PCR and blood count", detail: "WBC over 30,000/mm3 predicts severe disease", tone: "neutral" },
+          { label: "Azithromycin for 5 days", detail: "Warn about projectile vomiting in young infants", tone: "good" },
+          { label: "Protect contacts", detail: "Same drug within 21 days; update vaccines", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Pertussis or diphtheria",
+        columns: ["Feature", "Pertussis", "Diphtheria"],
+        rows: [
+          ["Key sign", "Cough spells, whoop", "Grey membrane"],
+          ["Blood", "Lymphocytosis", "Neutrophilia"],
+          ["Treatment", "Azithromycin 5 days", "Antitoxin plus macrolide 14 days"],
+          ["Killer", "Apnoea, pneumonia", "Airway block, myocarditis"],
+          ["Contact watch", "21 days", "7 days"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["**Pertussis**: Bordetella pertussis infection of ciliated airway lining.", "**Diphtheria**: Corynebacterium diphtheriae infection with a toxin that harms heart and nerves.", "Incubation: pertussis **7-10 days**, diphtheria **2-5 days**.", "India recorded **1,989** diphtheria cases in 2022.", "Both are **notifiable** and prevented by DPT."] },
+        { title: "Pathophysiology", points: ["Pertussis toxin keeps lymphocytes in blood, so there is **lymphocytosis**.", "Tracheal cytotoxin kills cilia, so mucus is cleared only by **cough**.", "Diphtheria toxin stops **elongation factor 2** and protein synthesis.", "Dead cells and fibrin form the **pseudomembrane**.", "Antitoxin works only on toxin **outside cells**, so give it early."] },
+        { title: "Clinical features", points: ["Pertussis stages: **catarrhal, paroxysmal, convalescent**.", "Spells of cough, whoop and vomiting; **well between spells**.", "Young infants have **apnoea**, often without a whoop.", "Diphtheria: sore throat, low fever, **grey membrane**, toxic child.", "**Bull neck** and bleeding mean malignant disease.", "Laryngeal diphtheria gives hoarseness and **stridor**."] },
+        { title: "Differential diagnosis", points: ["Streptococcal exudate stays on the tonsil and **wipes off**.", "Mononucleosis: generalised nodes, spleen and atypical lymphocytes.", "Pertussis-like cough: adenovirus, RSV, mycoplasma, **chlamydia**, foreign body.", "Late neuropathy can look like **Guillain-Barre syndrome**."] },
+        { title: "Investigations", points: ["Pertussis: **nasopharyngeal PCR** within 3 weeks of cough.", "White count over **30,000/mm3** in an infant is a danger sign.", "Diphtheria: swab under the membrane edge; Albert stain and tellurite culture.", "**Elek test** or tox PCR proves toxin.", "Do a **daily ECG** in diphtheria."] },
+        { title: "Treatment - first line", points: ["Pertussis: **azithromycin** for 5 days.", "Start within 3 weeks of cough, or 6 weeks in infants.", "Diphtheria: **antitoxin at once** on suspicion, with adrenaline ready.", "No routine sensitivity test before antitoxin (WHO 2024).", "Add a **macrolide for 14 days**; it is preferred to penicillin."] },
+        { title: "Inpatient / emergency care", points: ["Admit infants with pertussis under **3 months**, or any apnoea.", "Give oxygen, small feeds, gentle suction and monitoring.", "Diphtheria: secure the **airway early**; bed rest 2-3 weeks.", "Isolate until **two cultures** 24 hours apart are negative.", "Tube feed if the **palate** is weak."] },
+        { title: "Special groups", points: ["Pertussis contacts: treat household and **high-risk** people within 21 days.", "High risk: infants under 12 months, third trimester, lung disease.", "Diphtheria contacts: swab, check daily for **7 days**, give antibiotic.", "Benzathine penicillin **600,000 IU** under 30 kg; 1.2 million IU above.", "Give booster if the last dose was over **5 years** ago."] },
+        { title: "Complications and red flags", points: ["Pertussis: pneumonia, apnoea, seizures, **pulmonary hypertension**.", "Diphtheria heart: **1-2 weeks**; palate: 2-3 weeks; limbs: 3-8 weeks.", "Stridor with membrane means **airway emergency**.", "Refer every suspected diphtheria case; follow for 6-8 weeks."] },
+        { title: "Latest updates", points: ["**WHO 2024** is the first WHO treatment guideline for diphtheria.", "**Macrolide-resistant pertussis** is spreading (PAHO 2025).", "Use **co-trimoxazole** for resistance, from 2 months of age.", "IAP advises **Tdap in every pregnancy**."] },
+      ],
+      tables: [
+        { heading: "Drugs", columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"], rows: [
+          ["Azithromycin (pertussis)", "Under 6 months 10 mg/kg/day oral; later 10 mg/kg day 1, then 5 mg/kg", "5 days", "Pyloric stenosis in infants, long QT"],
+          ["Erythromycin", "40-50 mg/kg/day oral in 4 doses", "14 days", "Vomiting, pyloric stenosis"],
+          ["Co-trimoxazole", "Trimethoprim 4 mg/kg twice daily oral", "14 days", "Not under 2 months; rash"],
+          ["Diphtheria antitoxin", "20,000-100,000 IU, IM or IV infusion", "Single dose", "Anaphylaxis, serum sickness"],
+          ["Azithromycin (diphtheria)", "10-12 mg/kg once daily", "14 days", "Long QT"],
+          ["Benzathine penicillin (contact)", "600,000 IU IM under 30 kg; 1.2 million IU above", "Once", "Anaphylaxis; never IV"],
+        ] },
+        { heading: "Throat membrane: what is it?", columns: ["Condition", "Look", "Clue"], rows: [
+          ["Diphtheria", "Grey, crosses to palate", "Bleeds when removed"],
+          ["Streptococcal", "Yellow spots on tonsil", "High fever, wipes off"],
+          ["Mononucleosis", "Creamy tonsils", "Spleen, atypical lymphocytes"],
+          ["Candidiasis", "White curds", "Little fever, low immunity"],
+        ] },
+        { heading: "Contacts", columns: ["Step", "Pertussis", "Diphtheria"], rows: [
+          ["Antibiotic", "Azithromycin 5 days", "Benzathine penicillin once or macrolide 7 days"],
+          ["Watch", "21 days", "7 days"],
+          ["Vaccine", "Complete DPT", "Complete schedule or booster"],
+        ] },
+      ],
+      remember: ["Infants with pertussis **stop breathing rather than whoop**.", "Bacterial infection with **lymphocytosis**: pertussis.", "**Antitoxin first, culture later.**", "Membrane is **grey, spreading, stuck and bleeding**.", "**Heart, palate, limbs**: weeks 1-2, 2-3, 3-8.", "Treat the **family**, not only the child.", "Diphtheria does not give immunity: **vaccinate later**."],
+    },
+  },
 };
 
 export default revision;

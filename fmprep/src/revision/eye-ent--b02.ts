@@ -183,7 +183,7 @@ const revision: RevisionSet = {
             ["Aspirin", "75-150 mg oral daily", "Long term after CRAO", "GI bleeding"],
             ["Atorvastatin", "40-80 mg oral at night", "Long term", "Myalgia, raised enzymes"],
             ["Methylprednisolone", "500-1000 mg IV daily", "3 days (GCA, optic neuritis)", "High sugar, BP, psychosis"],
-            ["Prednisolone (GCA)", "40-60 mg oral daily", "Taper to 5 mg or less by 1 year", "Diabetes, osteoporosis"],
+            ["Prednisolone (GCA)", "40-60 mg oral daily", "15-20 mg by 2-3 months; stop in 12-18 months", "Diabetes, osteoporosis"],
             ["Tocilizumab", "162 mg SC weekly", "52 weeks", "Infection; CRP falsely normal"],
             ["Anti-VEGF (ranibizumab, aflibercept, bevacizumab)", "0.5 / 2 / 1.25 mg intravitreal", "Monthly until stable", "Endophthalmitis, IOP rise"],
           ],

@@ -123,7 +123,7 @@ const revision: RevisionSet = {
             "**Pregnancy test** before X-ray or CT in women of reproductive age.",
             "**Ultrasound first**, contrast CT second.",
             "CBC, CRP, liver and renal function, urine and chest X-ray.",
-            "**CA-125 of 35 IU/mL or more** needs a pelvic ultrasound.",
+            "**CA-125 at or above the age cut-off** (35 IU/mL at 40-49, lower from 50) needs a pelvic ultrasound.",
             "Take core biopsy after imaging; **never needle a hydatid or aneurysm**.",
             "Send ileocaecal tissue for histology **and CBNAAT**.",
           ],

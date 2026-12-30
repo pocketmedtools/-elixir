@@ -1090,7 +1090,7 @@ topics.push({
         "**TB notification** reached about **25-26 lakh cases a year in 2023-2024**, the highest ever, with about a third from the private sector. [NTEP 2024]",
         "**Malaria**: cases and deaths fell by about **80% between 2015 and 2023**, and India **exited the WHO High Burden High Impact group in 2024**; residual transmission is concentrated in tribal and forest districts of Odisha, Chhattisgarh, Jharkhand, Meghalaya and Mizoram. [WHO World Malaria Report 2024]",
         "**HIV**: adult prevalence is about **0.2%**, with about **25 lakh people living with HIV** and about 66,000 new infections a year (India HIV Estimates 2023); prevalence is highest in the North-East (Mizoram, Nagaland, Manipur). [NACO 2024]",
-        "**Hepatitis**: an estimated **4 crore people live with chronic hepatitis B and 60 lakh to 1.2 crore with hepatitis C** in India; hepatitis A and E remain the commonest causes of acute viral hepatitis. [NVHCP 2024]",
+        "**Hepatitis**: an estimated **3 crore people live with chronic hepatitis B and 60 lakh to 1.2 crore with hepatitis C** in India; hepatitis A and E remain the commonest causes of acute viral hepatitis. [NVHCP 2024; WHO 2024]",
         "**Kala-azar**: India reached the elimination target of **under 1 case per 10,000 population in every block in 2023** and sustained it in 2024; cases are now confined to a few districts of Bihar, Jharkhand, West Bengal and Uttar Pradesh. [NCVBDC 2024]",
         "**Lymphatic filariasis**: about **340 districts** were endemic; mass drug administration is ongoing in the remaining high-burden districts of Bihar, Jharkhand, Uttar Pradesh, Odisha and others. [NCVBDC 2024]",
       ],

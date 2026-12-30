@@ -1004,7 +1004,7 @@ const diagrams: DiagramSet = {
         [
           "Agitation and aggression in dementia",
           "Non-drug measures first; if essential, risperidone 0.25-0.5 mg or quetiapine 12.5-25 mg",
-          "Antipsychotics increase stroke and death in dementia; review every 6-12 weeks and stop when possible",
+          "Antipsychotics increase stroke and death in dementia; review at least every 6 weeks and stop when possible",
         ],
         [
           "Vascular dementia",

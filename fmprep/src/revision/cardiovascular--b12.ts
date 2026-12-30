@@ -6,7 +6,7 @@ const revision: RevisionSet = {
     updated: [
       "ACR/EULAR 2022: new TAK classification criteria - age 60 or less, imaging mandatory, score 5 or more.",
       "ACR/EULAR 2022: GCA criteria - age 50 or more, score 6 or more, halo sign scores like a positive biopsy.",
-      "EULAR 2022 LVV update (2024): non-glucocorticoid agent for all TAK; prednisolone 5 mg or less after 1 year; interventions in remission.",
+      "EULAR LVV 2018 update (published 2020; replaced by EULAR 2025): non-glucocorticoid agent for all TAK; prednisolone after 1 year 10 mg or less in TAK, 5 mg or less in GCA; interventions in remission.",
       "EULAR 2023 imaging in LVV: MRI first in suspected TAK; temporal plus axillary ultrasound first in GCA.",
       "ACR/VF 2021: TNF inhibitors preferred over tocilizumab for refractory TAK; serial non-invasive imaging.",
       "SELECT-GCA (NEJM 2025): upadacitinib 15 mg approved for giant cell arteritis.",

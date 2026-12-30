@@ -1020,7 +1020,7 @@ const revision: RevisionSet = {
             "Tramadol only as short-term rescue; avoid long-term strong opioids.",
             "B12 deficiency with neuropathy: **hydroxocobalamin 1 mg IM** on alternate days, then every 2 months.",
             "Leprosy: **WHO MDT** for 6 months (PB) or 12 months (MB).",
-            "Leprosy neuritis: **prednisolone 40 mg** tapered over 12 weeks.",
+            "Leprosy neuritis: **prednisolone 40 mg** tapered over about 20 weeks (older NLEP 12).",
             "Carpal tunnel: night splint, steroid injection, then surgical release.",
           ],
         },
@@ -1488,7 +1488,7 @@ const revision: RevisionSet = {
             "In pregnancy, **check BP and urine protein**; Bell palsy is linked with pre-eclampsia.",
             "Diabetes: give the steroid with closer glucose monitoring.",
             "Children: refer; prednisolone 1 mg/kg/day is commonly used.",
-            "Leprosy facial palsy: MDT plus prednisolone 40 mg tapered over 12 weeks.",
+            "Leprosy facial palsy: MDT plus prednisolone 40 mg tapered over about 20 weeks (older NLEP 12).",
           ],
         },
         {

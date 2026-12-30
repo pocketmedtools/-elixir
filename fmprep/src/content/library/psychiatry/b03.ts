@@ -645,7 +645,7 @@ topics.push({
         "**Others**: methylphenidate for ADHD, donepezil 5-10 mg for Alzheimer dementia, naltrexone 50 mg or acamprosate for alcohol dependence, buprenorphine or methadone for opioid dependence. [Maudsley Prescribing Guidelines 15e]",
         "**Rule**: start low and go slow (especially elderly), one drug at a time, adequate dose and duration before switching, and avoid polypharmacy. [Maudsley Prescribing Guidelines 15e]",
         "**Long-acting injectables** (fluphenazine decanoate 12.5-25 mg every 2-4 weeks, haloperidol decanoate, paliperidone palmitate) for poor adherence in schizophrenia. [IPS CPG 2023]",
-        "**Duration**: antidepressant 6-9 months after remission for a first episode, 2 years or more for recurrent; antipsychotic 1-2 years after a first psychotic episode. [NICE NG222 2022]",
+        "**Duration**: antidepressant 6-9 months after remission for a first episode, 2 years or more for recurrent; antipsychotic 1-2 years after a first psychotic episode (WHO: at least 12 months). [NICE NG222 2022]",
       ],
     },
     {
@@ -1286,8 +1286,8 @@ topics.push({
       rows: [
         ["Fluoxetine", "20 mg oral OD, up to 40-60 mg", "9-12 months after remission (mhGAP)", "Activation, nausea; weekly review in adolescents"],
         ["Amitriptyline", "25 mg at night, up to 100-150 mg", "As above; avoid in suicide risk", "Anticholinergic, cardiotoxic, lethal in overdose"],
-        ["Haloperidol", "1.5-3 mg/day, up to 20 mg; 5 mg IM for agitation", "At least 12 months after first episode", "EPS, dystonia, NMS"],
-        ["Risperidone", "1-2 mg/day, up to 6 mg", "At least 12 months after first episode", "Prolactin rise, weight gain"],
+        ["Haloperidol", "1.5-3 mg/day, up to 20 mg; 5 mg IM for agitation", "1-2 years after first episode (at least 12 months, WHO)", "EPS, dystonia, NMS"],
+        ["Risperidone", "1-2 mg/day, up to 6 mg", "1-2 years after first episode (at least 12 months, WHO)", "Prolactin rise, weight gain"],
         ["Lithium", "Titrate to level 0.6-1.0 mmol/L", "Long term; only where levels can be monitored", "Toxicity, hypothyroidism, renal impairment"],
         ["Sodium valproate", "500 mg/day, up to 1-2 g/day", "Long term", "Teratogenic; avoid in women of childbearing potential"],
         ["Diazepam", "5-10 mg oral, up to 4 times daily in alcohol withdrawal", "Taper over 5-7 days", "Sedation, respiratory depression"],

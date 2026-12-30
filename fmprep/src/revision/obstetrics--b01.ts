@@ -15,7 +15,7 @@ const revision: RevisionSet = {
       columns: ["Heading", "What to write"],
       rows: [
         ["Definition", "Vertical transmission in pregnancy, labour or breastfeeding; WHO triple elimination of HIV, syphilis and HBV"],
-        ["Burden", "HIV MTCT 15-45% untreated, under 1% with ART; India about 25 lakh PLHIV, about 20,000 HIV-positive deliveries a year; HBsAg 2-4% in India"],
+        ["Burden", "HIV MTCT 15-45% untreated, under 1% with ART; India about 25 lakh PLHIV, about 20,000 HIV-positive deliveries a year; HBsAg about 0.95% in India (older texts 2-4%)"],
         ["Programme", "PPTCT 2002, Option B+ 2014, NACP V (2021-26) EVTHS; NVHCP 2018 free HBIG; four prongs of EMTCT"],
         ["Screening", "Universal opt-out HIV, syphilis and HBsAg at first ANC visit; dual HIV/syphilis RDT; ICTC confirmation by Strategy III"],
         ["HIV in mother", "Same-day lifelong TLD in any trimester; CPT if CD4 under 350; TPT; viral load at 34-36 weeks"],
@@ -79,7 +79,7 @@ const revision: RevisionSet = {
             "**EMTCT** means eliminating vertical transmission of HIV, syphilis and hepatitis B: the WHO **triple elimination**.",
             "Untreated **HIV** transmission is 15-45%; with ART and suppressed viral load it is **under 1%**.",
             "India has about **25 lakh** people with HIV and about 20,000 HIV-positive deliveries each year.",
-            "**HBsAg** prevalence in India is 2-4%; 90% of babies infected at birth become **chronic carriers**.",
+            "**HBsAg** prevalence in India is about 0.95% (older texts 2-4%); 90% of babies infected at birth become **chronic carriers**.",
             "**NACP Phase V** (2021-26) targets elimination of vertical HIV and syphilis transmission; **NVHCP** covers hepatitis B.",
           ],
         },

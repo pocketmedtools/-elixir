@@ -551,7 +551,7 @@ topics.push({
         "**Six groups**: tobacco, alcohol and drugs; sexual risk; violence and unintentional injury; self-harm; unhealthy diet; inactivity with excess screen time. [Standard teaching]",
         "**School survey, 10 Indian cities (5920 students, mean age 14.7 years)**: **15.1%** had ever used a substance, **10.3%** in the past year and **7.2%** in the past month; mean age at starting was **12.9 years**. [Natl Med J India 2025]",
         "**Inhalants start earliest**, at a mean of **11.3 years** in the same survey; use was higher in boys and in higher classes. [Natl Med J India 2025]",
-        "**Tobacco**: **8.4%** of Indian students aged 13-15 years used it in some form; some fact-sheet summaries quote 8.5%. [GYTS-4 2019, quoted by the Ministry of Education]",
+        "**Tobacco**: **8.5%** of Indian students aged 13-15 years currently used it in some form (a Ministry of Education release quotes 8.4%). [GYTS-4 2019]",
         "**Teenage pregnancy and early marriage**: NFHS-5 found 6.8% of girls aged 15-19 had begun childbearing and 23.3% of women aged 20-24 had married before 18. [Standard teaching]",
         "**Road injury and suicide** are among the leading causes of death in older adolescents, which is why safety and mood are asked at every visit. [Standard teaching]",
         "For normal adolescence, RKSK structure and nutrition see the Adolescent Health topic; this topic covers **finding and managing risk**. [Standard teaching]",

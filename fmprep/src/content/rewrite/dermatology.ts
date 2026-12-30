@@ -1243,14 +1243,14 @@ const rewrites: Record<string, TopicRewrite> = {
   },
   "dermatology-leprosy-nlep": {
     oneLiner:
-      "Leprosy is a chronic granulomatous infection of **skin and peripheral nerves** by **Mycobacterium leprae**, diagnosed under NLEP by **any one of three cardinal signs** (anaesthetic hypopigmented or erythematous patch, thickened nerve with sensory or motor loss, positive slit-skin smear), classified as **paucibacillary (1-5 lesions, up to 1 nerve, smear negative) or multibacillary**, and treated free with **fixed-duration three-drug MDT - rifampicin 600 mg and clofazimine 300 mg monthly supervised plus clofazimine 50 mg and dapsone 100 mg daily - for 6 months (PB) or 12 months (MB)**, with lepra reactions treated by prednisolone while MDT continues and contacts given single-dose rifampicin.",
+      "Leprosy is a chronic granulomatous infection of **skin and peripheral nerves** by **Mycobacterium leprae**, diagnosed under NLEP by **any one of three cardinal signs** (anaesthetic hypopigmented or erythematous patch, thickened nerve with sensory or motor loss, positive slit-skin smear), classified as **paucibacillary (1-5 lesions, no nerve involvement, smear negative) or multibacillary**, and treated free with **fixed-duration three-drug MDT - rifampicin 600 mg and clofazimine 300 mg monthly supervised plus clofazimine 50 mg and dapsone 100 mg daily - for 6 months (PB) or 12 months (MB)**, with lepra reactions treated by prednisolone while MDT continues and contacts given single-dose rifampicin.",
     sections: [
       {
         heading: "Definition and the classification that matters",
         points: [
           "**Leprosy (Hansen disease)** is a chronic infection by **Mycobacterium leprae** (and M. lepromatosis) of skin, peripheral nerves, nasal mucosa and eyes, whose disability comes from **nerve damage**, and which is **curable with MDT**. [IADVL 5e 2022]",
           "**Diagnosis (NLEP) needs any ONE cardinal sign**: (1) a **definite hypopigmented or erythematous skin patch with definite loss of sensation**, (2) a **thickened or enlarged peripheral nerve with loss of sensation and/or weakness** of muscles it supplies, (3) **acid-fast bacilli in a slit-skin smear**. [NLEP 2023]",
-          "**Treatment classification (NLEP/WHO operational)**: **PB - 1-5 skin lesions, no or only one nerve trunk involved, smear negative**; **MB - 6 or more lesions, or more than one nerve trunk, or a positive smear at any site** (table below). A positive smear always means MB. [NLEP 2023]",
+          "**Treatment classification (WHO operational)**: **PB - 1-5 skin lesions, no nerve involvement, smear negative**; **MB - 6 or more lesions, or any nerve involvement, or a positive smear at any site** (table below); older NLEP books allowed one nerve in PB. A positive smear always means MB. [WHO 2018]",
           "The **Ridley-Jopling spectrum** - **TT, BT, BB, BL, LL** plus indeterminate and pure neuritic - reflects cell-mediated immunity: strong at the tuberculoid pole (few lesions, no bacilli), absent at the lepromatous pole (many lesions, many bacilli); **borderline forms are unstable and get reactions**. [IADVL 5e 2022]",
           "**WHO disability grading** for each eye, hand and foot: **Grade 0 - no problem; Grade 1 - loss of protective sensation without visible damage (eye grade 1 not used); Grade 2 - visible deformity or damage** (claw, ulcer, foot drop, lagophthalmos, vision under 6/60) - the **Grade 2 rate among new cases** measures late detection. [WHO 2018]",
           "India reports **over half of the world's new cases** (about 1 lakh a year); elimination as a public health problem (**prevalence under 1 per 10,000**) was reached nationally in 2005, and the **National Strategic Plan 2023-2027** aims to **interrupt transmission by 2027**, ahead of the SDG target of 2030. [NLEP 2023]",
@@ -1349,7 +1349,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Rifampicin-resistant or intolerant cases** (referral level): **clofazimine 50 mg + ofloxacin 400 mg (or levofloxacin 500 mg) + minocycline 100 mg daily for 6 months**, then clofazimine plus one of the others for 18 months. [WHO 2018]",
           "**SDR-PEP**: **rifampicin 600 mg once for adults (15 years and above)**, **450 mg for 10-14 years**, **300 mg for 6-9 years**, and **10-15 mg/kg for 2-5 years**, after excluding leprosy, TB, pregnancy and liver disease. [NLEP 2023]",
           "**Mild reaction** (no neuritis, no ulceration, no eye involvement): continue MDT, **rest and analgesics (paracetamol or aspirin 600 mg 4-6 hourly after food)**. [NLEP 2023]",
-          "**Severe type 1 reaction or any neuritis (new nerve pain, tenderness, or loss of function within 6 months)**: **prednisolone 40 mg daily (up to 1 mg/kg) tapered over 12 weeks - for example 40 mg for 2 weeks, 30 mg for 2 weeks, 20 mg for 2 weeks, 15 mg for 2 weeks, 10 mg for 2 weeks and 5 mg for 2 weeks** - with rest and splinting of the limb. [NLEP 2023]",
+          "**Severe type 1 reaction or any neuritis (new nerve pain, tenderness, or loss of function within 6 months)**: **prednisolone 40 mg daily (up to 1 mg/kg) tapered over about 20 weeks**; the older NLEP course is 12 weeks (40, 30, 20, 15, 10 and 5 mg, 2 weeks each) - with rest and splinting of the limb. [TENLEP 2017; NLEP 2023]",
           "**Take prednisolone** as a **single morning dose after breakfast**, with **albendazole 400 mg once beforehand** (Strongyloides hyperinfection) and an antacid if dyspeptic; never stop suddenly; **MB patients, pure neuritic disease and older reactions may need 20-24 weeks**. [NLEP 2023]",
           "**Steroid side effects to watch**: hyperglycaemia, hypertension, peptic ulcer, TB reactivation, osteoporosis, cataract, mood change and weight gain - check glucose and BP at each monthly visit. [NLEP 2023]",
           "**Severe type 2 reaction (ENL)**: **prednisolone 40-60 mg (1 mg/kg) daily** tapered over **12-20 weeks or longer**; for recurrent or chronic ENL add **clofazimine 100 mg three times daily for up to 3 months, then taper (total course up to 12 months)** to spare steroid. [NLEP 2023]",
@@ -1377,7 +1377,7 @@ const rewrites: Record<string, TopicRewrite> = {
           ["Rifampicin", "Inhibits bacterial DNA-dependent RNA polymerase; rapidly bactericidal", "Adult 600 mg once monthly supervised; child 10-14 y 450 mg; under 10 y 10 mg/kg; 6 (PB) or 12 (MB) months", "Orange urine and tears, hepatitis, flu-like syndrome, thrombocytopenia; enzyme induction", "Empty stomach, supervised; warn about contraceptive failure; raise steroid dose"],
           ["Clofazimine", "Binds mycobacterial DNA; weakly bactericidal, anti-inflammatory", "Adult 300 mg monthly + 50 mg daily; child 10-14 y 150 mg monthly + 50 mg alternate days; ENL 100 mg three times daily up to 3 months then taper", "Red-brown to black pigmentation, dry skin, crystal enteropathy at high dose", "With food or milk; warn pigmentation fades 6-12 months after stopping"],
           ["Dapsone", "Folate synthesis inhibitor; bacteriostatic", "Adult 100 mg daily; child 10-14 y 50 mg; under 10 y 2 mg/kg daily", "Haemolysis (G6PD), methaemoglobinaemia, agranulocytosis, dapsone hypersensitivity syndrome", "Same time daily; stop at once for fever, rash, jaundice in first 6 weeks"],
-          ["Prednisolone", "Suppresses cell-mediated and immune-complex inflammation in nerve", "Type 1 or neuritis: 40 mg daily tapered over 12 weeks; ENL: 40-60 mg tapered over 12-20 weeks", "Hyperglycaemia, hypertension, peptic ulcer, TB reactivation, osteoporosis", "Single morning dose after food; albendazole 400 mg first; never stop suddenly"],
+          ["Prednisolone", "Suppresses cell-mediated and immune-complex inflammation in nerve", "Type 1 or neuritis: 40 mg daily tapered over about 20 weeks (older NLEP 12); ENL: 40-60 mg tapered over 12-20 weeks", "Hyperglycaemia, hypertension, peptic ulcer, TB reactivation, osteoporosis", "Single morning dose after food; albendazole 400 mg first; never stop suddenly"],
           ["Thalidomide", "Reduces TNF-alpha and neutrophil activity", "ENL: 100-400 mg nightly, taper to 50-100 mg; referral level", "Phocomelia, sedation, constipation, neuropathy, thrombosis", "At night; never in women who could become pregnant"],
           ["Rifampicin SDR-PEP", "Kills subclinical infection in contacts", "Single dose: 600 mg adult, 450 mg 10-14 y, 300 mg 6-9 y, 10-15 mg/kg 2-5 y", "Orange urine, rare hepatitis", "After excluding leprosy, TB, pregnancy and liver disease"],
         ],
@@ -1386,16 +1386,16 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "NLEP classification of leprosy (PB versus MB) and MDT regimen",
         columns: ["Group", "Criteria", "Adult MDT (monthly supervised plus daily)", "Duration and completion"],
         rows: [
-          ["Paucibacillary (PB)", "1-5 skin lesions, no or one nerve trunk, smear negative", "Rifampicin 600 mg + clofazimine 300 mg monthly; clofazimine 50 mg + dapsone 100 mg daily", "6 months - 6 packs within 9 months"],
-          ["Multibacillary (MB)", "6 or more lesions, or more than one nerve trunk, or smear positive", "Rifampicin 600 mg + clofazimine 300 mg monthly; clofazimine 50 mg + dapsone 100 mg daily", "12 months - 12 packs within 18 months"],
-          ["Pure neuritic", "Nerve involvement without skin lesion", "PB regimen if one nerve, MB if more than one", "As PB or MB"],
+          ["Paucibacillary (PB)", "1-5 skin lesions, no nerve involvement, smear negative", "Rifampicin 600 mg + clofazimine 300 mg monthly; clofazimine 50 mg + dapsone 100 mg daily", "6 months - 6 packs within 9 months"],
+          ["Multibacillary (MB)", "6 or more lesions, or any nerve involvement, or smear positive", "Rifampicin 600 mg + clofazimine 300 mg monthly; clofazimine 50 mg + dapsone 100 mg daily", "12 months - 12 packs within 18 months"],
+          ["Pure neuritic", "Nerve involvement without skin lesion", "MB regimen (WHO); older NLEP: PB if one nerve", "As MB"],
         ],
       },
       {
         heading: "Types of lepra reaction - classification",
         columns: ["Type", "Mechanism and patients", "Clinical features", "Treatment"],
         rows: [
-          ["Type 1 (reversal)", "Type IV, rise in cell-mediated immunity; BT, BB, BL; often first 6 months", "Old patches red, swollen, tender; acute neuritis and new palsy; little fever", "Prednisolone 40 mg tapered over 12 weeks, splint, continue MDT"],
+          ["Type 1 (reversal)", "Type IV, rise in cell-mediated immunity; BT, BB, BL; often first 6 months", "Old patches red, swollen, tender; acute neuritis and new palsy; little fever", "Prednisolone 40 mg tapered over about 20 weeks (older NLEP 12), splint, continue MDT"],
           ["Type 2 (ENL)", "Type III immune complex, high TNF; BL, LL; often after 6 months, recurrent", "Crops of tender nodules, fever, neuritis, iritis, orchitis, arthritis, nephritis", "Prednisolone 40-60 mg over 12-20 weeks, clofazimine 300 mg/day; thalidomide at referral level"],
           ["Lucio phenomenon", "Necrotising vasculitis in diffuse lepromatous leprosy", "Painful angular haemorrhagic infarcts and ulcers", "Full MDT, systemic steroid, wound care; refer"],
         ],
@@ -1417,7 +1417,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "Temperature sensation is lost first, then touch, then pain - test with eyes closed.",
       "India now gives three-drug MDT (rifampicin, clofazimine, dapsone) to both PB (6 months) and MB (12 months).",
       "Never stop MDT for a reaction, pregnancy or lactation.",
-      "Type 1 reaction: prednisolone 40 mg tapered over 12 weeks; ENL: steroid plus clofazimine, thalidomide only at referral level and never in women who could conceive.",
+      "Type 1 reaction: prednisolone 40 mg tapered over about 20 weeks (older NLEP course 12); ENL: steroid plus clofazimine, thalidomide only at referral level and never in women who could conceive.",
       "The patient is non-infectious within days of rifampicin - no isolation, no stopping school or work.",
       "VMT and ST at every visit catch silent neuritis - a third of nerve damage is painless.",
       "Contacts aged 2 years and above get single-dose rifampicin after excluding leprosy and TB.",

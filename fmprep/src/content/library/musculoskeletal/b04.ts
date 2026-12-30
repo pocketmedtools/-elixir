@@ -119,7 +119,7 @@ topics.push({
       points: [
         "The key OPD question is **inflammatory arthritis or non-inflammatory pain**: stiffness duration, swelling, systemic features and **ESR/CRP** answer it in most patients. [EULAR 2022]",
         "**Rheumatoid arthritis**: symmetrical small-joint **synovitis**, morning stiffness over 1 hour, raised CRP, positive **anti-CCP**; fibromyalgia has no synovitis and normal CRP. [ACR/EULAR 2010]",
-        "**Polymyalgia rheumatica**: age over 50, girdle stiffness, **ESR over 40 mm/h**, rapid response to **prednisolone 12.5-25 mg/day**; fibromyalgia does not respond to steroids. [EULAR/ACR 2015]",
+        "**Polymyalgia rheumatica**: age over 50, girdle stiffness, **ESR over 40 mm/h**, rapid response to **prednisolone 15-25 mg/day** (2015 range 12.5-25 mg); fibromyalgia does not respond to steroids. [EULAR 2025]",
         "**Hypothyroidism** and **statin myopathy** cause myalgia with raised **CK**; correction or drug withdrawal relieves pain. [Harrison 22e]",
         "**Osteomalacia**: bone pain, proximal weakness, **raised ALP**, low phosphate and **25(OH)D under 12 ng/mL**. [Global Consensus Rickets 2016]",
         "**Spondyloarthritis**: inflammatory back pain under 45 years, enthesitis, uveitis, **HLA-B27**; often misdiagnosed as fibromyalgia in young men. [ASAS-EULAR 2022]",
@@ -384,7 +384,7 @@ topics.push({
       ],
       answer: 2,
       explanation:
-        "Age over 50, girdle pain with prolonged morning stiffness, preserved power and a high ESR is polymyalgia rheumatica, which responds dramatically to prednisolone 12.5-25 mg daily. Fibromyalgia has normal inflammatory markers, statin myopathy causes weakness with raised CK rather than high ESR, and adhesive capsulitis does not involve the hips or raise the ESR.",
+        "Age over 50, girdle pain with prolonged morning stiffness, preserved power and a high ESR is polymyalgia rheumatica, which responds dramatically to prednisolone 15-25 mg daily. Fibromyalgia has normal inflammatory markers, statin myopathy causes weakness with raised CK rather than high ESR, and adhesive capsulitis does not involve the hips or raise the ESR.",
       difficulty: "easy",
     },
     {

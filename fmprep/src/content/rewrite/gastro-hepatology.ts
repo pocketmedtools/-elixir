@@ -933,7 +933,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Hepatitis D** is a defective RNA virus that needs **HBsAg as its coat**: co-infection with acute B usually clears, but **superinfection of a chronic carrier** causes severe hepatitis and rapid cirrhosis. [Harrison 22e]",
           "**Chronic hepatitis B** is staged by the **EASL phase nomenclature** - HBeAg-positive chronic infection (old immune-tolerant), HBeAg-positive chronic hepatitis, HBeAg-negative chronic infection (old inactive carrier), HBeAg-negative chronic hepatitis, and HBsAg-negative (occult) phase - using HBeAg, HBV DNA and ALT together. [EASL HBV 2025]",
           "**Acute liver failure** is **coagulopathy (INR 1.5 or more) plus any encephalopathy** within 26 weeks in a person without prior liver disease; in India **hepatitis E and A** are its leading causes after drugs such as anti-tubercular therapy. [Harrison 22e]",
-          "India has **intermediate hepatitis B endemicity (HBsAg about 1-2%, 3-4 crore people)** and **anti-HCV about 0.5-1%** (0.6-1.2 crore), with HCV clustered in **Punjab, Haryana, Himachal and the north-east**. [NVHCP 2018]",
+          "India has **HBsAg about 0.95% (NVHCP serosurvey; older texts 2-4%), about 3 crore people** and **anti-HCV about 0.5-1%** (0.6-1.2 crore), with HCV clustered in **Punjab, Haryana, Himachal and the north-east**. [NVHCP 2018; NVHCP 2021]",
         ],
       },
       {

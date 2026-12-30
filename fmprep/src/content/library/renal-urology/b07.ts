@@ -104,7 +104,7 @@ topics.push({
       heading: "Differential diagnosis",
       points: [
         "**Asymptomatic bacteriuria with fever from another source** (pneumonia, line sepsis, cellulitis) - the commonest misdiagnosis; positive catheter culture is expected and does not prove the source. [IDSA ASB 2019]",
-        "**Catheter blockage** with bladder spasm and bypassing, without infection - relieved by flushing or changing the catheter. [NICE NG139 2023]",
+        "**Catheter blockage** with bladder spasm and bypassing, without infection - relieved by changing the catheter. [EAUN 2024]",
         "**Bladder spasm** from the balloon or catheter irritation - painful, may cause leakage; treated with an **antimuscarinic** (oxybutynin 2.5-5 mg) and a smaller catheter, not antibiotics. [Campbell-Walsh 12e]",
         "**Haematuria after traumatic insertion or change**, false passage, or balloon inflated in the urethra - pain at insertion and blood at the meatus. [Campbell-Walsh 12e]",
         "**Drug fever, C. difficile infection, venous thromboembolism, transfusion reactions** in inpatients. [Harrison 22e]",
@@ -155,7 +155,7 @@ topics.push({
         "**Prefer alternatives** to a long-term urethral catheter: **clean intermittent self-catheterisation (CISC)** 4-6 times a day keeping each drainage under about 500 mL, **external (condom) catheter** in men without retention, or a **suprapubic catheter** (less urethral trauma, easier sexual function). [EAU 2025]",
         "**Closed drainage**: keep the bag **below bladder level** and off the floor, empty when **two-thirds full** into a clean separate container, connect a **night bag** to the leg bag without breaking the system, and change bags per manufacturer (leg bags typically every **5-7 days**). [NICE NG139 2023]",
         "**Catheter change interval** follows the manufacturer and the patient's **blockage pattern** - typically every **4 weeks for PTFE-coated latex** and **up to 12 weeks for silicone or hydrogel-coated** catheters; change earlier if blocking (time changes just before the expected blockage). [NICE NG139 2023]",
-        "**Blocked catheter**: check kinks and constipation, then try a **bladder washout or catheter maintenance solution** (citric acid solutions dissolve struvite) and change if not resolved; recurrent blockers need **culture, ultrasound for stones** and cystoscopy. [Campbell-Walsh 12e]",
+        "**Blocked catheter**: check kinks and constipation, then **change the catheter**; one gentle saline flush is reasonable for clot, mucus or debris, and routine washouts are not proven to prevent blockage; recurrent blockers need **culture, ultrasound for stones** and cystoscopy. [EAUN 2024]",
         "**Routine bladder irrigation with saline or antiseptics is not recommended** to prevent infection - it breaches closed drainage. [CDC HICPAC 2019]",
         "**Bypassing** (leak around the catheter) usually means **blockage, constipation or bladder spasm** - not a catheter too small; treat the cause and consider an antimuscarinic rather than upsizing. [NICE NG139 2023]",
         "**Catheter valves** instead of free drainage maintain bladder capacity in patients with adequate bladder sensation and cognition; release every **3-4 hours**. [NICE NG139 2023]",

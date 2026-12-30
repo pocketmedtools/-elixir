@@ -126,7 +126,7 @@ topics.push({
         "**Transvaginal ultrasound (TVS)** is the first-line imaging test; add transabdominal for large masses; report size, locularity, solid components, papillae, wall, ascites and **colour Doppler score (1-4)**. [ACR O-RADS US v2022]",
         "**Typical benign appearances**: haemorrhagic cyst (**reticular pattern, retracting clot**), endometrioma (**ground-glass, homogeneous low-level echoes**), dermoid (**hyperechoic Rokitansky nodule, dot-dash lines, acoustic shadowing - tip-of-iceberg sign**), hydrosalpinx (tubular, incomplete septa). [ACR O-RADS US v2022]",
         "**Torsion on ultrasound**: enlarged oedematous ovary (often over 4-5 cm), **peripherally displaced follicles (string of pearls)**, free fluid, a mass as the lead point and the **whirlpool sign** of the twisted pedicle; **Doppler flow is preserved in a substantial minority**. [ACOG CO 783 2019]",
-        "**CA-125**: cut-off **35 U/mL**; useful in **postmenopausal** women and for RMI; in premenopausal women it is non-specific and should be ordered only with suspicious ultrasound features. [RCOG GTG 62]",
+        "**CA-125**: laboratory cut-off **35 U/mL** (NICE 2026 uses lower age cut-offs from 50 years in symptomatic women); useful in **postmenopausal** women and for RMI; in premenopausal women it is non-specific and should be ordered only with suspicious ultrasound features. [RCOG GTG 62; NICE NG12 2026]",
         "**Germ cell markers in women under 40 with a complex mass**: **AFP** (yolk sac), **beta-hCG** (choriocarcinoma, dysgerminoma), **LDH** (dysgerminoma); inhibin B for granulosa cell tumour. [RCOG GTG 62]",
         "**Haemoperitoneum work-up**: Hb, blood group and cross-match, coagulation profile; **FAST/TVS** for free fluid in Morison's pouch. [Williams Gynecology 4e]",
         "**MRI pelvis** (O-RADS MRI) for indeterminate masses on ultrasound; **CT abdomen-pelvis** for staging when malignancy is suspected; HE4 and ROMA are optional adjuncts. [ESGO-ISUOG-IOTA-ESGE 2021]",
@@ -277,7 +277,7 @@ topics.push({
       rows: [
         ["Urine / serum hCG", "Positive", "Ectopic or intrauterine pregnancy with corpus luteum", "Do before any imaging"],
         ["TVS - simple cyst size (premenopausal)", "Under 5 cm / 5-7 cm / over 7 cm", "No follow-up / yearly scan / MRI or surgery", "RCOG GTG 62"],
-        ["CA-125", "Over 35 U/mL", "Raises suspicion, mainly postmenopausal", "False positive: endometriosis, PID, fibroids, pregnancy, menses"],
+        ["CA-125", "Over 35 U/mL (NICE 2026: lower from 50 years)", "Raises suspicion, mainly postmenopausal", "False positive: endometriosis, PID, fibroids, pregnancy, menses"],
         ["RMI (U x M x CA-125)", "Over 200 (RCOG) or 250 or more (NICE)", "Refer to gynae-oncology", "Less accurate than expert ultrasound"],
         ["O-RADS US", "2 under 1%, 3 1-10%, 4 10-50%, 5 50% or more", "Category 4-5: gynae-oncology involvement", "Needs trained sonologist"],
         ["AFP, beta-hCG, LDH", "Raised", "Germ cell tumour in girls and women under 40", "Order with a complex or solid mass"],

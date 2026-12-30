@@ -2206,7 +2206,7 @@ const revision: RevisionSet = {
             ["Methylprednisolone acetate", "CTS 40 mg; elbow or heel 20-40 mg", "Max 3 a year per site", "Skin atrophy, flare, high sugars"],
             ["Triamcinolone acetonide", "10-20 mg into sheath", "Trigger finger, de Quervain", "More fat atrophy, depigmentation"],
             ["Lignocaine 1%", "0.5-2 mL mixed with steroid", "Per injection", "Aspirate first; transient numbness"],
-            ["Prednisolone (leprosy neuritis)", "40 mg daily, taper every 2 weeks", "12 weeks", "Screen TB, diabetes, Strongyloides"],
+            ["Prednisolone (leprosy neuritis)", "40 mg daily, tapered", "About 20 weeks (older NLEP 12)", "Screen TB, diabetes, Strongyloides"],
           ],
         },
         {
@@ -2261,7 +2261,7 @@ const revision: RevisionSet = {
         ["Treatment - escalation (surgery)", "**Carpal tunnel release** (over 90% success) for wasting, constant numbness, severe NCS; **A1 pulley release** after 2 failed injections; first compartment release; ganglion - reassure, aspirate, excise."],
         ["Special groups", "**Pregnancy** - CTS and de Quervain settle after delivery, splints and paracetamol; **diabetics** - check sugars 2-5 days after injection, lower injection success; paediatric trigger thumb - release at 2-3 years."],
         ["Complications", "Tendon rupture, fat atrophy and depigmentation after steroid, recurrence (tennis elbow worse at 6-12 months after steroid), permanent thenar wasting."],
-        ["Red flags & referral", "**Septic tenosynovitis (Kanavel signs)**, tendon rupture, thenar wasting, **hard fixed lump or over 5 cm**, thickened nerves with anaesthetic patches (leprosy - **prednisolone 40 mg tapered over 12 weeks + MDT**)."],
+        ["Red flags & referral", "**Septic tenosynovitis (Kanavel signs)**, tendon rupture, thenar wasting, **hard fixed lump or over 5 cm**, thickened nerves with anaesthetic patches (leprosy - **prednisolone 40 mg tapered over about 20 weeks + MDT**)."],
         ["Follow-up & monitoring", "Review **6-12 weeks**; if no progress by 3-6 months reconsider diagnosis and move up the ladder."],
         ["Latest guideline change", "No change in this pass: **AAOS CTS CPG 2024**, NICE CKS 2023, JOSPT heel pain 2023 and NLEP roadmap 2023-2027 remain current."],
         ["Exam one-liners", "Tendinopathy is degenerative - **load it, do not rest it**; Durkan is the most sensitive CTS test; **always feel the ulnar nerve in India**; steroid helps tennis elbow short term but worsens 1-year outcome."],

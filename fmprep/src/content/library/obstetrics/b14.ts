@@ -583,7 +583,7 @@ topics.push({
         "**Diet**: about 300 kcal a day extra for each fetus, protein at each meal, and small frequent meals. [Standard teaching]",
         "**Weight gain** for a woman of normal BMI: about **17-25 kg** over the pregnancy. [Standard teaching]",
         "**Iron 60 mg with folic acid 500 microgram** orally once daily, twice daily if Hb is under 11 g/dL; **calcium 500 mg elemental twice daily**. [Standard teaching]",
-        "**Low-dose aspirin 150 mg orally at bedtime from 12 to 36 weeks** with another pre-eclampsia risk factor (first pregnancy, age 40 or more, BMI 35 or more, long gap, family history); some guidelines accept twins alone. [Standard teaching]",
+        "**Low-dose aspirin 150 mg orally at bedtime from 12 to 36 weeks** with another pre-eclampsia risk factor (first pregnancy, age 40 or more, BMI 35 or more, long gap, family history); USPSTF accepts twins alone. [NICE NG133; USPSTF 2021]",
         "**Do not use to prevent preterm birth**: bed rest, routine progesterone, routine cerclage, pessary or preventive tocolytics. [Standard teaching]",
         "**Teach warning signs**: tightenings, leaking, bleeding, headache, sudden swelling of the belly, fewer movements. [Standard teaching]",
         "**Plan early** (by 28 weeks): place, date and mode of birth, transport, blood donor, money (JSY, JSSK) and help at home. [Standard teaching]",

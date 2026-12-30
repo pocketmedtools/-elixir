@@ -228,7 +228,7 @@ const revision: RevisionSet = {
       "ATA 2017 (previous): local trimester range or first-trimester TSH upper limit about 4.0 replaced fixed 2.5/3.0; treated by TPO status",
       "ATA 2016 hyperthyroidism: PTU to 16 weeks, then PTU or methimazole; switch not mandatory",
       "ESHRE 2022 and T4LIFE 2022: no levothyroxine for euthyroid TPO-positive recurrent miscarriage",
-      "MoHFW 2014 universal TSH screening in India versus ATA targeted case finding and ACOG 2020",
+      "MoHFW 2014 targets at-risk women and FOGSI/ITS test all, versus ATA targeted case finding and ACOG 2020",
     ],
     master: {
       heading: "Thyroid disease in pregnancy on one page",
@@ -246,7 +246,7 @@ const revision: RevisionSet = {
         ["Contraindicated", "Radioiodine, block-and-replace, methimazole in weeks 6-10"],
         ["Postpartum thyroiditis", "Thyrotoxic 1-6 months, hypothyroid 4-8 months; propranolol; TSH yearly"],
         ["Lactation", "Methimazole up to 20 mg/day, PTU up to 450 mg/day, levothyroxine safe"],
-        ["Screening", "ATA 2026 targeted; ACOG not universal; MoHFW 2014 universal TSH at first visit"],
+        ["Screening", "ATA 2026 targeted; ACOG not universal; MoHFW 2014 at-risk women; FOGSI/ITS all at first visit"],
       ],
     },
     flows: [
@@ -254,7 +254,7 @@ const revision: RevisionSet = {
         kind: "flow",
         heading: "TSH at the first antenatal visit",
         steps: [
-          { label: "TSH at booking or pregnancy confirmation", detail: "Universal in India (MoHFW 2014)" },
+          { label: "TSH at booking or pregnancy confirmation", detail: "All women (FOGSI/ITS); at-risk women (MoHFW 2014)" },
           { label: "TSH above the trimester range (or about 4.0)", tone: "decision", detail: "Add free T4; TPO antibody shows the cause. MoHFW 2014 acts from 2.5" },
           { label: "Low free T4 or TSH over 10", tone: "warn", detail: "Treat now: levothyroxine 1.6-2 microgram/kg/day if overt, about 1.6 if TSH over 10 with normal free T4" },
           { label: "Normal free T4, TSH raised but under 10", tone: "decision", detail: "Repeat first. Up to the first trimester: may be considered. Later: do not start (ATA 2026)" },
@@ -398,7 +398,7 @@ const revision: RevisionSet = {
             "**ATA 2017** (previous) treated by TPO status; **RCOG 2025** still gives it weight.",
             "**Normal TSH with TPO antibodies**: no levothyroxine, even after miscarriage (ATA 2026, RCOG 2025, ESHRE 2022).",
             "**ACOG 2020** advises no universal screening.",
-            "**MoHFW 2014** advises universal TSH screening in India.",
+            "**MoHFW 2014** targets at-risk women; FOGSI/ITS advise TSH for all.",
           ],
         },
       ],

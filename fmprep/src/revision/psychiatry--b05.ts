@@ -106,7 +106,7 @@ const revision: RevisionSet = {
             "Choose by **side-effect profile** with the patient; use one drug at the lowest effective dose.",
             "First-episode patients need about **half the usual dose**.",
             "Judge response after **4-6 weeks** at a therapeutic dose with confirmed adherence.",
-            "Continue **1-2 years** after a first episode; longer after repeated relapses.",
+            "Continue **1-2 years** after a first episode (WHO: at least 12 months); longer after repeated relapses.",
             "Stop slowly over months; sudden stopping causes **rebound psychosis**.",
           ],
         },

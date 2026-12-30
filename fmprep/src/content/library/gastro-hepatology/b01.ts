@@ -199,7 +199,7 @@ topics.push({
     {
       heading: "Referral, follow-up, prevention and programme links",
       points: [
-        "**Urgent (within 2 weeks) endoscopy**: any dysphagia, or age 55 and over with weight loss plus upper abdominal pain, reflux or dyspepsia. [NICE NG12 2015]",
+        "**Suspected cancer referral** (NICE, May 2025; earlier an urgent direct-access 2-week endoscopy): any dysphagia, or age 55 and over with weight loss plus upper abdominal pain, reflux or dyspepsia. [NICE NG12 2025]",
         "**Same-day referral**: complete obstruction or drooling, odynophagia preventing fluid intake, haematemesis, suspected perforation, aspiration pneumonia. [ESGE foreign body 2016]",
         "**Refer to neurology** for new oropharyngeal dysphagia with neurological signs, and to **ENT** for hoarseness, neck mass or suspected Zenker. [Harrison 22e]",
         "**Refer for HRM** only when endoscopy and biopsies are normal and dysphagia persists. [Chicago 4.0 2021]",
@@ -1652,7 +1652,7 @@ topics.push({
     {
       heading: "Referral, follow-up, prevention and programme links",
       points: [
-        "**Urgent (2-week) endoscopy**: any dysphagia, or age 55 and above with weight loss and dyspepsia or reflux. [NICE NG12 2015]",
+        "**Suspected cancer referral for endoscopy** (NICE, May 2025; earlier an urgent direct-access 2-week endoscopy): any dysphagia, or age 55 and above with weight loss and upper abdominal pain, dyspepsia or reflux. [NICE NG12 2025]",
         "**Barrett with any dysplasia** or a visible lesion: refer to an **expert Barrett centre** for EET. [ACG Barrett 2022]",
         "**All oesophageal cancer** goes to a **multidisciplinary tumour board** (surgeon, medical and radiation oncologist, gastroenterologist, radiologist, dietician). [NCCN Oesophageal 2025]",
         "**After curative treatment**: clinical review every 3-6 months for 2 years, then 6-12 monthly to 5 years; imaging as symptoms dictate; endoscopy after endoscopic or definitive CRT treatment. [NCCN Oesophageal 2025]",

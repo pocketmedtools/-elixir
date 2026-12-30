@@ -1159,7 +1159,7 @@ topics.push({
       points: [
         "**Emergency (same day)**: thunderclap, papilloedema with headache, focal deficit, reduced GCS, fever with meningism, suspected GCA with visual symptoms, suspected CVT, acute angle closure. [NICE CG150 2021]",
         "**Urgent (within 2 weeks)**: progressive headache with subtle cognitive or personality change, new headache in cancer or immunosuppression, suspected IIH without visual threat. [NICE NG127 2019]",
-        "**GCA follow-up**: taper prednisolone to about **15-20 mg by 2-3 months** and **5 mg by 1 year**; monitor ESR/CRP, glucose, BP, bone (**calcium, vitamin D, bisphosphonate**) and add **tocilizumab** for relapse or high steroid risk. [EULAR 2018/ACR 2021]",
+        "**GCA follow-up**: taper prednisolone to about **15-20 mg by 2-3 months**, aiming to stop at **12-18 months** (EULAR 2025; the 2018 version aimed for 5 mg or less by 1 year); monitor ESR/CRP, glucose, BP, bone (**calcium, vitamin D, bisphosphonate**) and add **tocilizumab** for relapse or high steroid risk. [EULAR 2025; ACR 2021]",
         "**IIH**: weight loss of **5-10%**, acetazolamide, visual field monitoring every few months by ophthalmology. [IIH UK consensus 2018]",
         "**Safety-netting**: document red flags asked and absent; give written advice to return with any new feature. [NICE CG150 2021]",
       ],
@@ -1266,7 +1266,7 @@ topics.push({
       heading: "Drugs used in secondary headache",
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
-        ["**Prednisolone** (GCA)", "40-60 mg orally once daily", "Taper to 15-20 mg by 2-3 months, 5 mg by 1 year", "Hyperglycaemia, osteoporosis (give calcium, vitamin D, bisphosphonate), infection"],
+        ["**Prednisolone** (GCA)", "40-60 mg orally once daily", "Taper to 15-20 mg by 2-3 months; aim to stop in 12-18 months", "Hyperglycaemia, osteoporosis (give calcium, vitamin D, bisphosphonate), infection"],
         ["**Methylprednisolone** (GCA with vision loss)", "500-1000 mg IV daily", "3 days then oral prednisolone", "Hyperglycaemia, psychosis, fluid retention"],
         ["**Tocilizumab** (GCA)", "162 mg SC weekly", "With steroid taper, about 12 months", "Infection, neutropenia, raised lipids, masks CRP"],
         ["**Nimodipine** (SAH)", "60 mg orally every 4 hours", "21 days", "Hypotension; reduce to 30 mg 2-hourly if BP falls"],

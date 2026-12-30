@@ -428,7 +428,7 @@ const revision: RevisionSet = {
       "ACIP October 2024: pneumococcal vaccination from age 50; PCV21 added beside PCV20 and PCV15 plus PPSV23.",
       "ACIP 2024-2025: single RSV dose at 75+, 60-74 at risk, extended in 2025 to 50-59 at risk.",
       "WHO/ACIP 2024: switch to trivalent influenza vaccine (B/Yamagata removed).",
-      "WHO 2022 HPV position paper: single-dose option for 9-20 years; India national HPV roll-out announced 2024 (Cervavac).",
+      "WHO 2022 HPV position paper: single-dose option for 9-20 years; India national single-dose HPV campaign for girls aged 14 from 28 February 2026.",
       "ACIP 2022: universal hepatitis B for adults 19-59; RZV for immunocompromised adults 19+.",
     ],
     master: {
@@ -436,7 +436,7 @@ const revision: RevisionSet = {
       columns: ["Heading", "What to write"],
       rows: [
         ["Definition", "Planned vaccination of people **19+** by age, risk condition, occupation, pregnancy and travel, complementing UIP."],
-        ["Burden", "Influenza 290,000-650,000 deaths/year; cervical cancer **1.24 lakh cases/year in India**; HBsAg 2-4%; zoster 1 in 3; adult coverage in India in single digits."],
+        ["Burden", "Influenza 290,000-650,000 deaths/year; cervical cancer **1.24 lakh cases/year in India**; HBsAg about 0.95% (older texts 2-4%); zoster 1 in 3; adult coverage in India in single digits."],
         ["Immunology", "Live vs inactivated; **polysaccharide = no memory**, conjugate = T-cell memory and herd effect; **AS01B** adjuvant beats immunosenescence."],
         ["Td/Tdap", "Tdap once then Td every 10 years; 3-dose primary if unvaccinated; Tdap 27-36 weeks each pregnancy; UIP Td since 2018."],
         ["Influenza", "Yearly; trivalent from 2024; pre-monsoon Southern Hemisphere vaccine in most of India; high-dose/adjuvanted at 65+."],

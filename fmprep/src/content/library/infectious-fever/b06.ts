@@ -1024,7 +1024,7 @@ topics.push({
         "**Adult immunisation** is the planned use of vaccines in people aged **19 years and over** to prevent infections whose risk rises with age, chronic disease, pregnancy, occupation or travel - complementing the childhood **Universal Immunization Programme (UIP)**. [API 2022]",
         "Vaccine-preventable diseases still cause a large adult burden: **influenza** causes about **290,000-650,000 respiratory deaths** a year globally, mostly in the elderly and chronically ill. [WHO 2023]",
         "India carries about **1.24 lakh new cervical cancer cases and 77,000 deaths each year** (GLOBOCAN 2020) - almost all caused by **HPV 16 and 18**, which vaccination prevents. [GLOBOCAN 2020]",
-        "India has **intermediate hepatitis B endemicity (HBsAg about 2-4%, roughly 4 crore carriers)**; adults born before UIP added hepatitis B (2002-2011) are largely unvaccinated. [NVHCP 2018]",
+        "India has **HBsAg about 0.95% (NVHCP serosurvey; older texts 2-4%), roughly 3 crore carriers**; adults born before UIP added hepatitis B (2002-2011) are largely unvaccinated. [NVHCP 2021; WHO 2024]",
         "**Herpes zoster** affects about **1 in 3 people** in their lifetime, with incidence rising sharply after 50; **post-herpetic neuralgia** occurs in 10-18%. [Harrison 22e]",
         "**Adult vaccine coverage in India is very low** - influenza and pneumococcal uptake among the elderly and people with diabetes is in the low single digits in Indian surveys such as LASI; India has **no national adult programme** apart from Td in pregnancy, TT/Td for injuries and a few outbreak campaigns. [LASI 2020]",
         "**Missed opportunities** are the main barrier: most unvaccinated adults saw a doctor in the past year; physician recommendation is the strongest predictor of uptake. [API 2022]",
@@ -1177,7 +1177,7 @@ topics.push({
         "Refer **post-transplant, chemotherapy and HIV with low CD4** to the specialist for timed vaccination (often restarting schedules after stem-cell transplant). [IDSA 2013]",
         "Refer suspected **serious AEFI** (anaphylaxis, GBS, encephalopathy) for investigation and reporting. [MoHFW 2023]",
         "**UIP (2024)** gives adults only **Td in pregnancy and for injuries**; **adult BCG** vaccination of high-risk adults has been piloted in selected states under the TB elimination effort. [MoHFW 2024]",
-        "**HPV vaccination** for girls 9-14 years was announced for national roll-out in the **Interim Budget 2024**, using the indigenous **Cervavac** vaccine. [MoHFW 2024]",
+        "**HPV vaccination**: the national campaign was launched on **28 February 2026** as a **single free dose of quadrivalent vaccine for girls aged 14**. [MoHFW 2026]",
         "**Hepatitis B vaccination** of high-risk adults and HCWs is part of the **National Viral Hepatitis Control Programme (NVHCP)**. [NVHCP 2018]",
         "Opportunistic vaccination in **NP-NCD clinics and Ayushman Arogya Mandirs** - for every person with diabetes, CKD or COPD - is the most practical route in Indian primary care. [API 2022]",
         "Build trust: address **vaccine hesitancy** with a clear recommendation, side-effect counselling and documentation. [WHO 2023]",
@@ -1375,7 +1375,7 @@ topics.push({
         {
           heading: "Burden and rationale",
           points: [
-            "Influenza 290,000-650,000 deaths/year globally; cervical cancer 1.24 lakh cases/year in India; HBsAg 2-4%; zoster 1 in 3 lifetime.",
+            "Influenza 290,000-650,000 deaths/year globally; cervical cancer 1.24 lakh cases/year in India; HBsAg about 0.95% (older texts 2-4%); zoster 1 in 3 lifetime.",
             "Immunosenescence and comorbidity increase severity; adult coverage in India is in single digits.",
           ],
         },
@@ -1411,7 +1411,7 @@ topics.push({
         {
           heading: "Programme and practice",
           points: [
-            "UIP Td; HPV national roll-out (Cervavac); NVHCP hepatitis B for HCWs; opportunistic vaccination at NP-NCD clinics; AEFI reporting; U-WIN records.",
+            "UIP Td; HPV national campaign (single dose, girls aged 14, 2026); NVHCP hepatitis B for HCWs; opportunistic vaccination at NP-NCD clinics; AEFI reporting; U-WIN records.",
           ],
         },
       ],
@@ -1474,7 +1474,7 @@ topics.push({
     "Kobayashi M et al. Use of 21-valent pneumococcal conjugate vaccine among US adults: ACIP recommendations, MMWR 2024 (age lowered to 50, October 2024)",
     "WHO. Human papillomavirus vaccines: WHO position paper, December 2022",
     "API Textbook of Medicine, 12th edition, 2022 - Adult immunisation (Association of Physicians of India)",
-    "MoHFW. Universal Immunization Programme - Td replacement of TT (2018) and National HPV vaccination announcement, 2024",
+    "MoHFW. Universal Immunization Programme - Td replacement of TT (2018) and National HPV vaccination campaign, 2026",
     "Rubin LG et al. 2013 IDSA Clinical Practice Guideline for Vaccination of the Immunocompromised Host",
   ],
 });

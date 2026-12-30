@@ -565,10 +565,10 @@ topics.push({
       points: [
         "The **CAUTION** mnemonic for the public: **C**hange in bowel or bladder habit, **A** sore that does not heal, **U**nusual bleeding or discharge, **T**hickening or lump, **I**ndigestion or difficulty swallowing, **O**bvious change in a wart or mole, **N**agging cough or hoarseness. [American Cancer Society]",
         "**Lung**: chest X-ray within 2 weeks if **40 or over with 2 or more unexplained symptoms** (cough, fatigue, breathlessness, chest pain, weight loss, appetite loss) or **1 symptom if ever smoked**; refer directly if **40 or over with unexplained haemoptysis**. [NICE NG12 2025]",
-        "**Upper GI**: urgent direct-access endoscopy for **dysphagia at any age**, or age **55 or over with weight loss plus** upper abdominal pain, reflux or dyspepsia. [NICE NG12 2025]",
+        "**Upper GI**: suspected cancer referral (since May 2025; earlier urgent direct-access endoscopy) for **dysphagia at any age**, or age **55 or over with weight loss plus** upper abdominal pain, reflux or dyspepsia. [NICE NG12 2025]",
         "**Colorectal**: offer **FIT** to adults with symptoms such as change in bowel habit, abdominal pain, weight loss, iron-deficiency anaemia or rectal bleeding; refer on the suspected cancer pathway if **FIT is 10 micrograms Hb/g faeces or more**, or with a rectal or anal mass or anal ulceration. [NICE DG56 2023]",
         "**Breast**: refer if **30 or over with an unexplained breast lump**, or **50 or over with discharge, retraction or other concerning change of one nipple only**; skin changes suggesting cancer or an axillary lump in a woman 30 or over also qualify. [NICE NG12 2025]",
-        "**Gynaecological**: **postmenopausal bleeding at 55 or over** (pelvic ultrasound and referral), a cervix that looks malignant on speculum, and in women with **persistent bloating, early satiety, pelvic pain or urinary urgency** (especially 50 or over) measure **CA-125**; if 35 IU/mL or more, arrange pelvic and abdominal ultrasound. [NICE NG12 2025]",
+        "**Gynaecological**: **postmenopausal bleeding at 55 or over** (pelvic ultrasound and referral), a cervix that looks malignant on speculum, and in women with **persistent bloating, early satiety, pelvic pain or urinary urgency** (especially 50 or over) measure **CA-125**; if at or above the age cut-off (35 IU/mL at 40-49, 31 at 50-59, 24 at 60-69, 25 at 70-79, 31 at 80 and over), arrange pelvic and abdominal ultrasound. [NICE NG12 2026]",
         "**Urological**: refer if **45 or over with unexplained visible haematuria** without UTI (or persisting after treatment), **60 or over with non-visible haematuria plus dysuria or raised WBC**, a raised age-specific PSA or hard nodular prostate, or a **painless testicular swelling**. [NICE NG12 2025]",
         "**Head and neck**: **unexplained ulcer of the oral cavity over 3 weeks**, a persistent **red or red-and-white patch**, a **neck lump at 45 or over**, or **persistent unexplained hoarseness at 45 or over**. [NICE NG12 2025]",
         "**Haematological and other**: **60 or over with persistent bone pain (especially back) or unexplained fracture** suggests myeloma; **jaundice at 40 or over** suggests pancreatic or biliary cancer; **progressive subacute loss of CNS function** needs MRI within 2 weeks. [NICE NG12 2025]",
@@ -667,7 +667,7 @@ topics.push({
       points: [
         "**NP-NCD** (National Programme for Prevention and Control of Non-Communicable Diseases, renamed from NPCDCS in 2023) runs **population-based screening for everyone 30 years or older** at Ayushman Arogya Mandirs. [NP-NCD Operational Guidelines 2023]",
         "PBS covers **oral cancer (oral visual examination) every 5 years**, **breast cancer (clinical breast examination) every 5 years** for women 30-65, and **cervical cancer (VIA) every 5 years** for women 30-65. [NP-NCD Operational Guidelines 2023]",
-        "**HPV vaccination** prevents most cervical cancers; India's indigenous quadrivalent vaccine **Cervavac** is licensed, and HPV vaccination of girls aged 9-14 is being introduced in the national programme. [MoHFW 2024]",
+        "**HPV vaccination** prevents most cervical cancers; India's indigenous quadrivalent vaccine **Cervavac** is licensed, and the national campaign gives a single free dose to girls aged 14 from 28 February 2026. [MoHFW 2026]",
         "**Hepatitis B vaccination** in the UIP (birth dose within 24 hours) prevents HBV-related hepatocellular carcinoma. [UIP 2024]",
         "**Tobacco control**: COTPA 2003, pictorial warnings covering 85% of packs, and the ban on gutka - tobacco cessation is the single most effective cancer prevention measure. [NTCP 2023]",
         "Promote **healthy weight, physical activity, limiting alcohol and a diet rich in fibre** - a third of cancers are preventable by lifestyle. [WHO 2024]",
@@ -690,7 +690,7 @@ topics.push({
       points: [
         "Classic question: 'Early warning signs of cancer and the role of the family physician' - write CAUTION, NICE site-specific criteria, NP-NCD screening, safety-netting and referral. [NICE NG12 2025]",
         "Know the **PPV threshold of 3%** and why it was chosen (balance between missed cancers and over-referral). [NICE NG12 2025]",
-        "Know the **FIT cut-off of 10 micrograms Hb/g** and the **CA-125 cut-off of 35 IU/mL**. [NICE DG56 2023]",
+        "Know the **FIT cut-off of 10 micrograms Hb/g** and the **CA-125 age cut-offs (35 IU/mL at 40-49, 31 at 50-59, 24 at 60-69)**. [NICE DG56 2023; NICE NG12 2026]",
         "Common mistake: treating iron deficiency anaemia in a 60-year-old man with iron alone without GI evaluation. [BSG 2021]",
         "Common mistake: confusing **screening** (asymptomatic) with **early diagnosis** (symptomatic) - both are needed. [WHO Guide to Cancer Early Diagnosis 2017]",
         "Viva: which oral lesion has the highest malignant potential? Answer - **erythroplakia**. [Harrison 22e]",
@@ -706,7 +706,7 @@ topics.push({
         ["Oesophagus / stomach", "Dysphagia any age; 55 or over with weight loss plus dyspepsia, reflux or upper abdominal pain", "Urgent direct-access endoscopy"],
         ["Colorectal", "Change in bowel habit, abdominal pain, weight loss, IDA, rectal bleeding", "FIT; refer if 10 micrograms Hb/g or more, or rectal/anal mass"],
         ["Breast", "30 or over with unexplained lump; 50 or over with one-sided nipple change", "Suspected cancer referral (triple assessment)"],
-        ["Ovary", "Persistent bloating, early satiety, pelvic pain, urgency (especially 50 or over)", "CA-125; if 35 IU/mL or more, ultrasound"],
+        ["Ovary", "Persistent bloating, early satiety, pelvic pain, urgency (especially 50 or over)", "CA-125; if at or above the age cut-off, ultrasound"],
         ["Endometrium", "Postmenopausal bleeding at 55 or over", "Suspected cancer referral, transvaginal ultrasound"],
         ["Bladder / kidney", "45 or over with unexplained visible haematuria", "Suspected cancer referral"],
         ["Head and neck", "Oral ulcer over 3 weeks; red or red-white patch; 45 or over with neck lump or hoarseness", "Suspected cancer referral"],
@@ -752,7 +752,7 @@ topics.push({
       columns: ["Test", "Cut-off", "Meaning"],
       rows: [
         ["FIT", "10 micrograms Hb/g faeces or more", "Refer on colorectal suspected cancer pathway"],
-        ["CA-125", "35 IU/mL or more", "Arrange pelvic and abdominal ultrasound"],
+        ["CA-125", "35 IU/mL at 40-49, 31 at 50-59, 24 at 60-69", "Arrange pelvic and abdominal ultrasound"],
         ["Platelet count", "Over 400 x 10^9/L unexplained", "Consider lung, colorectal, gastric, endometrial cancer"],
         ["Weighted 7-point checklist", "3 or more", "Refer pigmented skin lesion"],
         ["NICE PPV threshold", "3% or more", "Investigate or refer"],
@@ -772,7 +772,7 @@ topics.push({
   pearls: [
     "NICE acts at a **PPV of 3%** - most referrals will be negative and that is accepted.",
     "**CAUTION**: Change in habit, A sore, Unusual bleeding, Thickening, Indigestion, Obvious mole change, Nagging cough.",
-    "**FIT 10 micrograms Hb/g** and **CA-125 35 IU/mL** are the two primary-care gateway numbers.",
+    "**FIT 10 micrograms Hb/g** and **CA-125 by age (35 IU/mL at 40-49, lower from 50)** are the two primary-care gateway numbers.",
     "**Erythroplakia** has a higher malignant potential than leukoplakia.",
     "**Three visits, same symptom** - investigate or refer, do not prescribe again.",
     "**Safety-net**: what to watch for, when to come back, how - and document it.",

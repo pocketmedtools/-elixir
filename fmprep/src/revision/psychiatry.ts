@@ -11,7 +11,7 @@ const revision: RevisionSet = {
             "One of the five must be **depressed mood or anhedonia** (loss of interest or pleasure).",
             "It must cause distress or loss of function and not be due to a substance or illness.",
             "There must **never have been mania or hypomania**; if there has, it is bipolar disorder.",
-            "In India, depression affects **2.7% now**, with a treatment gap above 85%.",
+            "In India, depression affects **2.7% now**, with a treatment gap of about 79%.",
             "Most patients present to the GP with **bodily complaints**, not with sadness.",
           ],
         },
@@ -172,7 +172,7 @@ const revision: RevisionSet = {
       rows: [
         ["Definition", "**5 of 9 symptoms for at least 2 weeks**, one being **depressed mood or anhedonia**, with distress or impairment, not due to a substance or medical illness, and **never mania or hypomania** (else bipolar). [DSM-5-TR]"],
         ["Relevant classification", "Severity **mild, moderate, severe, severe with psychotic features** (ICD-11); NICE 2022: **less severe (PHQ-9 under 16) vs more severe (16 or more)**; specifiers - melancholic, psychotic, anxious distress, **peripartum onset**, seasonal; **dysthymia 2 years**; prolonged grief beyond 12 months."],
-        ["Aetiology & risk factors", "Heritability **35-40%**, childhood adversity, recent loss or humiliation, chronic illness (diabetes, stroke, cancer), postpartum, alcohol, drugs (**steroids, isotretinoin, interferon, levetiracetam, reserpine**), hypothyroidism, B12 deficiency; India **2.7% current, treatment gap over 85%**."],
+        ["Aetiology & risk factors", "Heritability **35-40%**, childhood adversity, recent loss or humiliation, chronic illness (diabetes, stroke, cancer), postpartum, alcohol, drugs (**steroids, isotretinoin, interferon, levetiracetam, reserpine**), hypothyroidism, B12 deficiency; India **2.7% current, treatment gap about 79%**."],
         ["Pathophysiology", "Stress -> **CRH-cortisol overdrive** -> low **BDNF**, hippocampal loss + low **5-HT/NA/DA** + inflammation (IL-6, kynurenine) -> amygdala over-, DLPFC under-activity -> mood, anhedonia, sleep change; **5-HT1A autoreceptor desensitisation explains the 2-4 week lag**."],
         ["Key history", "**PHQ-2 (3 or more) -> PHQ-9**; nine symptoms in the patient's idiom, duration, **function**; **graded suicide questions**; **screen for mania** before any antidepressant; psychotic features; past episodes and response; alcohol; drugs that interact (**tramadol, triptans, linezolid**); postpartum thoughts of harming baby."],
         ["Key examination", "MSE: poor eye contact, **psychomotor retardation**, low monotonous speech, restricted affect, hopelessness, guilt, **mood-congruent or nihilistic (Cotard) delusions**; 'I don't know' answers (pseudodementia); **self-harm scars, ligature marks**, thyroid, BMI, neurological screen if onset after 60."],
@@ -1422,7 +1422,7 @@ const revision: RevisionSet = {
             "Clozapine needs a **CBC weekly for 18 weeks**, then fortnightly to 1 year, then monthly.",
             "Stop clozapine if neutrophils fall **below 1.5 x 10^9/L**.",
             "Use **depot injections** for relapse due to non-adherence.",
-            "Continue **1-2 years after a first episode**, and long term after two or more.",
+            "Continue **1-2 years after a first episode** (WHO: at least 12 months), and long term after two or more.",
           ],
         },
         {
@@ -1674,7 +1674,7 @@ const revision: RevisionSet = {
           points: [
             "Reassess cognition **4-8 weeks after delirium**; it often unmasks dementia.",
             "Review dementia **every 6 months**: cognition, function, pulse, falls and carer strain.",
-            "Review antipsychotics every **6-12 weeks** and taper to stop.",
+            "Review antipsychotics **at least every 6 weeks** and taper to stop.",
             "Refer young-onset (under 65), rapidly progressive, Lewy body or frontotemporal dementia, and NPH.",
             "Support the carer through **ARDSI**, respite and RPwD disability certification.",
           ],

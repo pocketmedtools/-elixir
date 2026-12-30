@@ -1500,7 +1500,7 @@ topics.push({
       points: [
         "**Chronic HBV infection** = **HBsAg positive for more than 6 months**; it is not a single disease but a dynamic interaction between virus and host immunity. [EASL 2017]",
         "WHO estimates **254 million people** were living with chronic HBV in 2022, with about **1.1 million deaths** a year, mostly from cirrhosis and HCC. [WHO Global Hepatitis Report 2024]",
-        "India has **intermediate endemicity (HBsAg 2-4%)**, with about **2.9 crore people** living with HBV - one of the largest national burdens; prevalence is higher in some tribal and north-eastern populations. [WHO Global Hepatitis Report 2024]",
+        "India has **HBsAg about 0.95% (NVHCP serosurvey; older texts 2-4%)**, with about **2.9 crore people** living with HBV - one of the largest national burdens; prevalence is higher in some tribal and north-eastern populations. [NVHCP 2021; WHO Global Hepatitis Report 2024]",
         "**Age at infection decides chronicity**: about **90% after perinatal infection**, 20-30% at age 1-5 years, and **under 5% in adults**. [Harrison 22e]",
         "**Mother-to-child (perinatal) transmission** is the main route in India, followed by unsafe injections, transfusion, dialysis, household and sexual contact. [NVHCP 2018]",
         "Only a minority of infected Indians are **diagnosed**, and fewer are on treatment - the main gap in the WHO 2030 elimination target. [WHO Global Hepatitis Report 2024]",

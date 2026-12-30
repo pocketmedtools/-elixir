@@ -1042,8 +1042,8 @@ topics.push({
       heading: "Classification",
       points: [
         "**Ridley-Jopling** (immunological): **TT, BT, BB, BL, LL**, plus **indeterminate**; borderline forms are immunologically unstable and prone to type 1 reactions. [Harrison 22e]",
-        "**WHO/NLEP operational**: **PB** = 1-5 skin lesions, no nerve or only one nerve involved, **slit-skin smear negative**; **MB** = 6 or more lesions, or more than one nerve involved, or **smear positive regardless of lesion count**. [NLEP 2023; WHO 2018]",
-        "**Pure neuritic leprosy**: nerve involvement without skin lesions - common in India (about 5-10% of cases); classified and treated as MB if more than one nerve is involved. [NLEP 2023]",
+        "**WHO operational**: **PB** = 1-5 skin lesions, no nerve involved (older NLEP books allowed one nerve in PB), **slit-skin smear negative**; **MB** = 6 or more lesions, or any nerve involved, or **smear positive regardless of lesion count**. [NLEP 2023; WHO 2018]",
+        "**Pure neuritic leprosy**: nerve involvement without skin lesions - common in India (about 5-10% of cases); classified and treated as MB under the WHO definition (older NLEP rule: only if more than one nerve). [WHO 2018]",
         "**Histoid leprosy**: a variant of LL with shiny dome-shaped nodules on normal skin, very high bacterial load, often linked to dapsone monotherapy resistance. [IAL Textbook of Leprosy 2016]",
         "**Bacteriological index (BI)**: Ridley logarithmic scale **0 to 6+** (6+ = over 1000 bacilli per oil-immersion field); **morphological index (MI)** = percentage of solidly staining (viable) bacilli. [Harrison 22e]",
         "**WHO disability grading**: **grade 0** no impairment; **grade 1** loss of sensation without visible damage; **grade 2** visible deformity (claw hand, foot drop, ulcers, lagophthalmos, visual acuity under 6/60). [WHO 2018]",
@@ -1114,7 +1114,7 @@ topics.push({
       points: [
         "**Continue MDT** throughout any reaction; reactions are immune events, not treatment failure. [NLEP 2023]",
         "**Mild type 1 reaction** (skin only, no neuritis): **NSAIDs or aspirin** and rest; review closely. [NLEP 2023]",
-        "**Severe type 1 reaction or neuritis** (nerve pain, tenderness or new loss of function within 6 months): **prednisolone 40 mg/day (up to 1 mg/kg)** tapered over **12 weeks** - 40, 30, 20, 15, 10, 5 mg, each for 2 weeks; MB and nerve damage may need **20 weeks or longer**. [NLEP 2023; WHO 2018]",
+        "**Severe type 1 reaction or neuritis** (nerve pain, tenderness or new loss of function within 6 months): **prednisolone 40 mg/day (up to 1 mg/kg)** tapered over **about 20 weeks**; the older NLEP course is **12 weeks** - 40, 30, 20, 15, 10, 5 mg, each for 2 weeks. [TENLEP 2017; NLEP 2023]",
         "**Mild ENL**: NSAIDs; **severe ENL** (neuritis, iritis, orchitis, ulcerating nodules, high fever): **prednisolone 40-60 mg/day (1 mg/kg)** with rapid taper over about 12 weeks. [WHO 2018]",
         "**Clofazimine for ENL**: **100 mg three times daily (300 mg/day) for up to 12 weeks**, then tapered - steroid-sparing; total high-dose use should not exceed 12 months. [WHO 2018]",
         "**Thalidomide for chronic or recurrent ENL**: **100 mg four times daily (400 mg/day)**, reduced to **50-100 mg/day** maintenance; it is **absolutely contraindicated in pregnancy (phocomelia)** - two methods of contraception and negative pregnancy tests; causes sedation, constipation, neuropathy and DVT. [Harrison 22e]",
@@ -1272,7 +1272,7 @@ topics.push({
       ],
       answer: 2,
       explanation:
-        "Involvement of more than one nerve makes this multibacillary even though there are only 3 lesions and the smear is negative, so he needs rifampicin, clofazimine and dapsone for 12 months. Classifying by lesion count alone gives the wrong PB label. The 2-drug PB regimen has been replaced by 3-drug MDT, and 24 months is an obsolete MB duration.",
+        "Nerve involvement (here two nerves) makes this multibacillary even though there are only 3 lesions and the smear is negative, so he needs rifampicin, clofazimine and dapsone for 12 months. Classifying by lesion count alone gives the wrong PB label. The 2-drug PB regimen has been replaced by 3-drug MDT, and 24 months is an obsolete MB duration.",
       difficulty: "moderate",
     },
     {
@@ -1286,7 +1286,7 @@ topics.push({
       ],
       answer: 1,
       explanation:
-        "Inflamed old lesions with neuritis in a borderline patient is a severe type 1 (reversal) reaction; MDT continues and prednisolone 40 mg/day tapered over 12 weeks or longer is given to save the nerve. Thalidomide works only in ENL and is teratogenic. NSAIDs alone suit only mild reactions without neuritis, and a reaction is not treatment failure needing a new course.",
+        "Inflamed old lesions with neuritis in a borderline patient is a severe type 1 (reversal) reaction; MDT continues and prednisolone 40 mg/day tapered over about 20 weeks (older NLEP course 12 weeks) is given to save the nerve. Thalidomide works only in ENL and is teratogenic. NSAIDs alone suit only mild reactions without neuritis, and a reaction is not treatment failure needing a new course.",
       difficulty: "easy",
     },
     {
@@ -1351,7 +1351,7 @@ topics.push({
           heading: "Classification",
           points: [
             "Ridley-Jopling: TT, BT, BB, BL, LL, indeterminate - spectrum of cell-mediated immunity.",
-            "NLEP/WHO: PB (1-5 lesions, 0-1 nerve, smear negative) and MB (6+ lesions, 2+ nerves, or smear positive).",
+            "WHO: PB (1-5 lesions, no nerve, smear negative) and MB (6+ lesions, any nerve involvement, or smear positive); older NLEP books allow one nerve in PB.",
             "WHO disability grades 0, 1, 2.",
           ],
         },
@@ -1360,7 +1360,7 @@ topics.push({
           points: [
             "Type IV hypersensitivity in borderline leprosy; first year of MDT, postpartum.",
             "Old lesions red, swollen, tender; new lesions; oedema of hands and feet; acute neuritis.",
-            "Mild: NSAIDs; severe or neuritis: prednisolone 40 mg/day tapered over 12-20 weeks.",
+            "Mild: NSAIDs; severe or neuritis: prednisolone 40 mg/day tapered over about 20 weeks (older NLEP course 12 weeks).",
           ],
         },
         {

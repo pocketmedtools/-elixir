@@ -122,7 +122,7 @@ topics.push({
         "**Baseline blood**: CBC (anaemia, leucocytosis), ESR or CRP, liver and kidney function, glucose, albumin, **hepatitis B, hepatitis C and HIV** where relevant. [Harrison 22e]",
         "**Urine microscopy** for haematuria and infection; **stool occult blood or FIT** and ferritin where bowel cancer is possible. [Bailey and Love 28e]",
         "**Chest X-ray** for tuberculosis, metastases, effusion and a raised diaphragm; **erect abdominal film** only for suspected obstruction or perforation. [Bailey and Love 28e]",
-        "**CA-125 of 35 IU/mL or more** in a woman with suggestive symptoms leads to pelvic ultrasound; the level can be normal in early cancer and raised in endometriosis or tuberculosis. [NICE CG122]",
+        "**CA-125 at or above the age cut-off** (35 IU/mL at 40-49, 31 at 50-59, 24 at 60-69) in a woman with suggestive symptoms leads to pelvic ultrasound; the level can be normal in early cancer and raised in endometriosis or tuberculosis. [NICE NG12 2026]",
         "**Alpha-fetoprotein, CEA and CA 19-9 are not screening tests**; use them after imaging, to support a diagnosis or follow treatment. [Harrison 22e]",
       ],
     },
@@ -271,7 +271,7 @@ topics.push({
       rows: [
         ["Aortic diameter", "30 mm or more", "AAA", "Surveillance and risk factor control"],
         ["Aortic diameter", "55 mm (men), 50 mm (women)", "Repair threshold", "Vascular referral"],
-        ["CA-125", "35 IU/mL or more", "Possible ovarian cancer", "Pelvic ultrasound"],
+        ["CA-125", "35 IU/mL at 40-49; lower from 50", "Possible ovarian cancer", "Pelvic ultrasound"],
         ["Risk of malignancy index", "250 or more", "High risk ovarian mass", "Gynaecological cancer team"],
         ["FIT", "10 microgram Hb/g or more", "Possible colorectal cancer", "Urgent colonoscopy"],
         ["Spleen length on ultrasound", "Over about 12-13 cm", "Splenomegaly", "See the Splenomegaly topic"],

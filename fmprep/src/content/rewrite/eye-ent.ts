@@ -1068,7 +1068,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Sudden hearing loss**: first exclude wax, effusion and perforation by otoscopy and use the **Weber test** (lateralises to the good ear in SSNHL); if sensorineural, start **oral prednisolone within 72 hours**, arrange **audiometry within days and MRI of the internal auditory meatus**, and refer to ENT the same week. [AAO-HNS 2019]",
           "**Sudden loss with vertigo, headache, facial weakness or other neurology** - consider **AICA stroke, cerebellar infarct or haemorrhage**; image urgently and manage as a stroke. [Scott-Brown 8e]",
           "**Hearing loss after head injury** with blood or CSF in the canal, facial palsy or Battle sign - temporal bone fracture; no syringing or drops, sterile dressing, CT and neurosurgical and ENT referral. [Scott-Brown 8e]",
-          "**Acoustic trauma** (blast, gunfire, firecracker): otoscopy for traumatic perforation (keep dry, most heal in 6-8 weeks), audiometry, and oral steroids as for SSNHL if sensorineural. [Scott-Brown 8e]",
+          "**Acoustic trauma** (blast, gunfire, firecracker): otoscopy for traumatic perforation (keep dry, about 80% close within 3 months), audiometry, and oral steroids as for SSNHL if sensorineural. [Scott-Brown 8e]",
         ],
       },
       {

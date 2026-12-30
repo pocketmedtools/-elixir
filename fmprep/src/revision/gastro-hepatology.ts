@@ -849,7 +849,7 @@ const revision: RevisionSet = {
       rows: [
         ["Definition", "Hepatocellular inflammation by hepatotropic viruses A-E; **chronic = HBsAg or HCV RNA positive beyond 6 months**; ALF = **INR 1.5+ plus encephalopathy**."],
         ["Relevant classification", "**Enteric A, E (never chronic) vs parenteral B, C, D (chronic)**; chronic HBV phases (EASL 2025) - HBeAg+/- chronic infection vs chronic hepatitis, occult; incubation A 15-50, E 15-60, B 45-180, C 15-150 days."],
-        ["Aetiology & risk factors", "A, E - contaminated water, monsoon outbreaks; B - **perinatal (90% chronic)**, sexual, unsafe injections, dialysis; C - unsafe injections, transfusion (Punjab, Haryana); D - superinfection of HBsAg carrier; HBsAg India **1-2%**."],
+        ["Aetiology & risk factors", "A, E - contaminated water, monsoon outbreaks; B - **perinatal (90% chronic)**, sexual, unsafe injections, dialysis; C - unsafe injections, transfusion (Punjab, Haryana); D - superinfection of HBsAg carrier; HBsAg India **about 0.95%** (older texts 2-4%)."],
         ["Pathophysiology", "**CD8 T-cell killing** of infected hepatocytes -> necrosis -> conjugated bilirubin reflux; HBV **cccDNA in nucleus** (NA suppress, rarely cure); HCV cytoplasmic, no reservoir -> **DAA cure**; HEV pregnancy -> ALF."],
         ["Key history", "Prodrome, dark urine, water source and clusters, injections, transfusion, tattoos, sex, family HBV/HCC, pregnancy, herbal drugs, alcohol, **planned immunosuppression (rituximab, chemo)**, danger symptoms."],
         ["Key examination", "Icterus, hydration, **capillary glucose**, tender liver, **shrinking liver span**, asterixis, fetor, bleeding, CLD stigmata (acute-on-chronic), extrahepatic signs (purpura, PCT)."],

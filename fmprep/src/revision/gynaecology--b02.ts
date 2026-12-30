@@ -21,7 +21,7 @@ const revision: RevisionSet = {
         ["Pathophysiology of torsion", "Twist on IP and utero-ovarian ligaments; **veins occlude first** - oedema - then arterial infarction; dual supply means **Doppler flow may persist**; right side commoner (sigmoid on left)."],
         ["History", "**LMP and UPT first**; torsion - sudden severe unilateral pain with vomiting; rupture - mid-luteal, after intercourse, shoulder-tip pain, syncope; cancer - bloating, early satiety, urinary frequency over 12 times a month at 50+."],
         ["Examination", "Vitals (shock = haemoperitoneum), mass separate from uterus, CMT; malignancy - fixed, solid, bilateral, ascites, omental cake, POD nodules."],
-        ["Investigations", "**UPT**, TVS with Doppler, Hb and cross-match; CA-125 (35 U/mL) mainly postmenopausal; AFP, hCG, LDH under 40 with complex mass; MRI for indeterminate."],
+        ["Investigations", "**UPT**, TVS with Doppler, Hb and cross-match; CA-125 (35 U/mL; NICE lower from 50 years) mainly postmenopausal; AFP, hCG, LDH under 40 with complex mass; MRI for indeterminate."],
         ["Ultrasound hallmarks", "Haemorrhagic - **reticular pattern, retracting clot**; endometrioma - **ground glass**; dermoid - **Rokitansky nodule, tip-of-iceberg**; torsion - **enlarged ovary, peripheral follicles, whirlpool sign**."],
         ["Risk scores", "**RMI = U x M x CA-125**, refer over 200 (RCOG) or 250 (NICE); **IOTA** B and M features; **O-RADS 4-5** to gynae-oncology."],
         ["OPD management", "Premenopausal simple cyst **under 5 cm** - no follow-up; **5-7 cm** yearly scan; **over 7 cm** MRI or surgery; haemorrhagic - rescan 6-12 weeks; COCs do not shrink cysts; never aspirate blindly."],

@@ -6,7 +6,7 @@ const revision: RevisionSet = {
     updated: [
       "Harrison 22e (2025): quality-based PUO definition using obligatory investigations; FDG PET-CT next when CRP/ESR raised.",
       "EULAR/PReS 2024: systemic JIA and AOSD treated as one Still disease; early IL-1/IL-6 blockade, MAS screening.",
-      "ACR/EULAR 2022 GCA classification criteria and EULAR 2023 large-vessel vasculitis advice: ultrasound first.",
+      "ACR/EULAR 2022 GCA classification criteria and EULAR 2023 large-vessel vasculitis imaging advice: ultrasound first.",
       "ESC 2023 endocarditis: FDG PET-CT and cardiac CT added as major imaging criteria (culture-negative endocarditis as PUO).",
       "WHO TB diagnosis 2024 update: molecular rapid tests (Xpert Ultra, Truenat) as initial test on extrapulmonary samples.",
     ],

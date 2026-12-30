@@ -129,7 +129,7 @@ const revision: RevisionSet = {
           title: "Investigations",
           points: [
             "**Minimal panel**: CBC, ferritin, CRP, tTG-IgA with total IgA, TSH, glucose.",
-            "**CA-125** in women 50 or older; if 35 U/mL or more, pelvic ultrasound.",
+            "**CA-125** in women 50 or older; if at or above the age cut-off (31 IU/mL at 50-59), pelvic ultrasound.",
             "**Glucose breath test**: hydrogen rise 20 ppm within 90 minutes means SIBO.",
             "**Methane** 10 ppm or more at any time means IMO.",
             "**Faecal elastase** under 200 microgram/g suggests pancreatic insufficiency.",

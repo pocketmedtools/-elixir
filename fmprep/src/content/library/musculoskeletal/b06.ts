@@ -302,7 +302,7 @@ topics.push({
       columns: ["Band (prednisolone-equivalent)", "Typical use", "Monitoring and prophylaxis"],
       rows: [
         ["Low: up to 7.5 mg/day", "RA bridging, PMR maintenance", "BP, glucose, bone protection if 3 months or longer; steroid card if over 4 weeks at 5 mg or more"],
-        ["Medium: 7.5-30 mg/day", "PMR start (12.5-25 mg), SLE flares", "As above plus TB and Strongyloides risk; consider PJP prophylaxis if combined with other immunosuppressant"],
+        ["Medium: 7.5-30 mg/day", "PMR start (15-25 mg), SLE flares", "As above plus TB and Strongyloides risk; consider PJP prophylaxis if combined with other immunosuppressant"],
         ["High: 30-100 mg/day", "GCA (40-60 mg), lupus nephritis, vasculitis", "Latent TB screen, HBV, PJP prophylaxis, PPI if other GI risk, glucose daily in diabetics"],
         ["Very high and pulse: over 100 mg (250-1000 mg IV)", "Organ-threatening vasculitis, CNS lupus", "Inpatient; BP, glucose, potassium, arrhythmia watch"],
       ],

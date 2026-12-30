@@ -17,7 +17,7 @@ const revision: RevisionSet = {
       columns: ["Heading", "What to write"],
       rows: [
         ["Definition", "Drugs raising synaptic 5-HT/NA/DA by reuptake block, receptor block or MAO inhibition; used for depression, anxiety, OCD, PTSD, pain"],
-        ["Burden", "India NMHS 2015-16: depression 2.7% current, treatment gap over 85%; all antidepressants beat placebo (Cipriani 2018), NNT 6-8"],
+        ["Burden", "India NMHS 2015-16: depression 2.7% current, treatment gap about 79%; all antidepressants beat placebo (Cipriani 2018), NNT 6-8"],
         ["Classification", "SSRI, SNRI, NaSSA (mirtazapine), NDRI (bupropion), SARI (trazodone), multimodal (vortioxetine), melatonergic (agomelatine), TCA, MAOI"],
         ["Mechanism and lag", "5-HT1A autoreceptor desensitisation and BDNF rise over 2-4 weeks; side effects from day one"],
         ["Choice", "By side effects, comorbidity, interactions, overdose safety, past response, cost; sertraline or escitalopram first"],
@@ -80,7 +80,7 @@ const revision: RevisionSet = {
             "They treat depression, **anxiety disorders, OCD, PTSD**, neuropathic pain and migraine prophylaxis.",
             "All antidepressants beat placebo; **NNT is about 6-8**, larger benefit in more severe depression.",
             "About **one-third remit** on the first SSRI; two-thirds after up to four steps (STAR*D).",
-            "In India, depression affects **2.7%** with a treatment gap above 85% (NMHS 2015-16).",
+            "In India, depression affects **2.7%** with a treatment gap of about 79% (NMHS 2015-16).",
           ],
         },
         {

@@ -272,7 +272,7 @@ const revision: RevisionSet = {
             "Risk behaviours are harmful actions at **10-19 years**; they **cluster together**.",
             "**15.1%** of surveyed Indian students had ever used a substance (2025 report).",
             "Mean starting age was **12.9 years**; inhalants began at 11.3 years.",
-            "Tobacco use at 13-15 years was about **8.4%** (GYTS-4).",
+            "Tobacco use at 13-15 years was about **8.5%** (GYTS-4).",
           ],
         },
         {

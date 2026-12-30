@@ -7,7 +7,7 @@ const revision: RevisionSet = {
       "US FDA 2023: cantharidin 0.7% topical solution approved for molluscum, age 2 years and over.",
       "US FDA 2024: berdazimer sodium 10.3% gel approved as home treatment for molluscum, age 1 year and over.",
       "WHO HPV vaccine position paper 2022: single-dose schedule option for girls 9-14 years.",
-      "India Interim Budget 2024: HPV vaccination announced for girls aged 9-14 years (Cervavac, quadrivalent).",
+      "India 2026: national single-dose quadrivalent HPV campaign for girls aged 14, from 28 February 2026.",
       "CDC STI Treatment Guidelines 2021: podophyllin resin removed from recommended genital wart regimens.",
       "BAD 2014 cutaneous wart guideline still current: salicylic acid and cryotherapy are the strength-A options.",
     ],
@@ -28,7 +28,7 @@ const revision: RevisionSet = {
         ["Molluscum", "Reassure; curettage, cryotherapy, KOH 10%, cantharidin; not imiquimod in children"],
         ["Genital warts", "Imiquimod 5%, podophyllotoxin 0.5%; cryotherapy, TCA 80-90%, excision; screen STIs; treat partner"],
         ["Special groups", "Children: wait or SA, think abuse in genital warts; pregnancy: TCA, cryo, no podophyllin; HIV: ART"],
-        ["Prevention and updates", "HPV vaccine (quadrivalent, 9-valent); India 2024 girls 9-14; FDA cantharidin 2023, berdazimer 2024"],
+        ["Prevention and updates", "HPV vaccine (quadrivalent, 9-valent); India 2026 single dose for girls aged 14; FDA cantharidin 2023, berdazimer 2024"],
       ],
     },
     flows: [
@@ -174,7 +174,7 @@ const revision: RevisionSet = {
           points: [
             "Refer warts failing **3-4 months of cryotherapy**, or facial and periungual warts.",
             "Refer **eyelid molluscum** with red eye to ophthalmology.",
-            "**HPV vaccine** (quadrivalent or 9-valent) prevents genital warts; India announced girls 9-14 in 2024.",
+            "**HPV vaccine** (quadrivalent or 9-valent) prevents genital warts; India gives girls aged 14 a single dose from February 2026.",
             "FDA approved **cantharidin 0.7%** (2023) and **berdazimer gel** (2024) for molluscum.",
             "CDC 2021 **dropped podophyllin resin** from recommended genital wart treatments.",
           ],

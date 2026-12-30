@@ -14,7 +14,7 @@ const revision: RevisionSet = {
       columns: ["Heading", "What to write"],
       rows: [
         ["Definition", "LFTs = **injury markers (ALT, AST), cholestasis markers (ALP, GGT)** and **true function (albumin, INR, bilirubin)**; ACG 2017 ALT ULN **33 IU/L men, 25 IU/L women**."],
-        ["Epidemiology", "Abnormal in 10-20% of primary-care tests; in India commonest cause **MASLD (about 38% of adults)**, then alcohol, HBV (2-4%), HCV (0.5-1%)."],
+        ["Epidemiology", "Abnormal in 10-20% of primary-care tests; in India commonest cause **MASLD (about 38% of adults)**, then alcohol, HBV (about 0.95%; older texts 2-4%), HCV (0.5-1%)."],
         ["Physiology", "ALT liver-specific (half-life 47 h); AST also muscle/RBC (17 h); ALP induced by bile acids; albumin half-life 3 weeks; **factor VII 6 hours, so INR is earliest**."],
         ["Pattern", "**R = (ALT/ULN)/(ALP/ULN)**: 5 or more hepatocellular, 2 or less cholestatic, 2-5 mixed."],
         ["Magnitude (ACG)", "Borderline under 2x, mild 2-5x, moderate 5-15x, severe over 15x, massive over 10,000 IU/L."],
@@ -652,7 +652,7 @@ const revision: RevisionSet = {
       columns: ["Heading", "What to write"],
       rows: [
         ["Definition", "**HBsAg positive for over 6 months**; immune-mediated injury; cccDNA makes cure rare."],
-        ["Epidemiology", "WHO 2024: **254 million** globally; **India about 2.9 crore, HBsAg 2-4%**; perinatal route dominant."],
+        ["Epidemiology", "WHO 2024: **254 million** globally; **India about 2.9 crore, HBsAg about 0.95%** (older texts 2-4%); perinatal route dominant."],
         ["Chronicity", "**90% perinatal**, 20-30% at 1-5 years, **under 5% adults**."],
         ["Phases", "HBeAg+ infection (DNA over 10^7, ALT normal); HBeAg+ hepatitis; **HBeAg- infection (DNA under 2000)**; **HBeAg- hepatitis (DNA over 2000, ALT up)**; HBsAg-negative phase."],
         ["Serology", "IgM anti-HBc = acute; HBsAg + IgG anti-HBc = chronic; anti-HBc + anti-HBs = resolved; anti-HBs alone = vaccinated."],
@@ -714,7 +714,7 @@ const revision: RevisionSet = {
           title: "Definition and key facts",
           points: [
             "**Chronic HBV** means HBsAg positive for over 6 months.",
-            "About **2.9 crore Indians** live with HBV; prevalence is 2-4%.",
+            "About **2.9 crore Indians** live with HBV; HBsAg is about 0.95% (older texts 2-4%).",
             "Infection at birth becomes chronic in **90%**; in adults under 5%.",
             "**cccDNA** in the nucleus is why therapy is usually lifelong.",
             "HBV causes **HCC even without cirrhosis**.",

@@ -1221,7 +1221,7 @@ topics.push({
         "**Spinal cord compression** (sensory level, weakness, sphincter change): urgent MRI whole spine; in known cancer **dexamethasone 16 mg/day** and same-day oncology or spinal surgery referral. [NICE NG234 2023]",
         "**Acute hemisensory loss**: stroke protocol - CT brain, thrombolysis within **4.5 hours** if eligible; do not label it peripheral. [AHA/ASA 2019]",
         "**Mononeuritis multiplex** from suspected vasculitis: urgent ESR, CRP, ANCA, hepatitis serology, NCS and nerve biopsy; high-dose steroids under specialist care. [Harrison 22e]",
-        "**Leprosy type 1 reaction with neuritis**: **prednisolone 40 mg/day** (about 1 mg/kg) tapered over **12-20 weeks** with continued MDT; refer to the NLEP centre. [WHO 2018; NLEP]",
+        "**Leprosy type 1 reaction with neuritis**: **prednisolone 40 mg/day** (about 1 mg/kg) tapered over **about 20 weeks** (older NLEP course 12 weeks) with continued MDT; refer to the NLEP centre. [TENLEP 2017; NLEP]",
         "**Acute symptomatic hypocalcaemia**: **10 mL of 10% calcium gluconate IV over 10 minutes** with cardiac monitoring. [Harrison 22e]",
       ],
     },

@@ -1537,7 +1537,7 @@ topics.push({
     {
       heading: "Investigations",
       points: [
-        "**Primary care ovarian pathway (NICE)**: if symptoms suggest ovarian cancer, measure **serum CA-125**; if **35 IU/mL or more**, arrange **ultrasound of abdomen and pelvis**; refer urgently if ultrasound suggests cancer. [NICE CG122 2011, updated 2023]",
+        "**Primary care ovarian pathway (NICE)**: if symptoms suggest ovarian cancer, measure **serum CA-125**; if **at or above the age cut-off (35 IU/mL at 40-49, 31 at 50-59, 24 at 60-69, 25 at 70-79, 31 at 80 and over)**, arrange **ultrasound of abdomen and pelvis**; under 40 go straight to ultrasound; refer urgently if ultrasound suggests cancer. [NICE NG12 2026]",
         "**Refer urgently without waiting for tests** if examination shows **ascites or a pelvic or abdominal mass** (not obviously fibroids). [NICE NG12 2015, updated 2023]",
         "**Ultrasound risk stratification**: **IOTA Simple Rules or ADNEX model**, or **O-RADS US** (category 4-5 means intermediate or high risk) in specialist settings; the **RMI (U x M x CA-125)** with a cut-off of **200** is still widely used in India. [RCOG Green-top 34 2016; ACR O-RADS 2022]",
         "**CA-125 false positives**: menstruation, pregnancy, endometriosis, PID, fibroids, **tuberculosis**, cirrhosis, heart failure and any peritoneal or pleural inflammation - interpret with age and imaging. [Harrison 22e]",
@@ -1609,7 +1609,7 @@ topics.push({
     {
       heading: "Referral, follow-up and monitoring",
       points: [
-        "**Urgent referral (suspected cancer pathway)**: ascites, pelvic or abdominal mass, CA-125 35 IU/mL or more with suspicious ultrasound, PMB with thick endometrium or abnormal biopsy, and any **O-RADS 4-5 or RMI over 200** mass. [NICE NG12 2015, updated 2023; RCOG Green-top 34 2016]",
+        "**Urgent referral (suspected cancer pathway)**: ascites, pelvic or abdominal mass, CA-125 at or above the age cut-off with suspicious ultrasound, PMB with thick endometrium or abnormal biopsy, and any **O-RADS 4-5 or RMI over 200** mass. [NICE NG12 2026; RCOG Green-top 34 2016]",
         "**Genetic referral**: all women with **epithelial ovarian cancer**, endometrial cancer with **MMR deficiency** (not explained by MLH1 promoter methylation), and families meeting BRCA or Lynch criteria. [NCCN Genetic/Familial 2025]",
         "**Ovarian cancer follow-up**: every **3-4 months for 2 years**, then **every 6 months to 5 years**; symptoms, examination and CA-125 if initially raised; imaging when clinically indicated. [ESMO-ESGO Ovarian 2024]",
         "Treating a **rising CA-125 alone** before symptoms gives **no survival benefit** (MRC OV05/EORTC 55955) - discuss the timing of retreatment with the woman. [Rustin Lancet 2010]",
@@ -1637,7 +1637,7 @@ topics.push({
         "**ESMO-ESGO 2024 ovarian cancer consensus** reaffirms surgery in high-volume centres, universal BRCA testing and PARP maintenance by BRCA/HRD status. [ESMO-ESGO Ovarian 2024]",
         "**UKCTOCS final analysis (2021)** settled that screening does not save lives. [Menon Lancet 2021]",
         "Exam: **Enumerate common cancers in Indian women and the early symptoms of ovarian cancer** - write **BEAP**: **B**loating, **E**arly satiety, **A**bdominal or pelvic pain, **P**assing urine frequently. [Exam pattern]",
-        "Viva: **CA-125 cut-off in primary care (35 IU/mL)**, the **RMI formula and cut-off (200)**, the **tubal origin of HGSC**, and why **endometrial cancer has a better prognosis** (early bleeding). [Exam pattern]",
+        "Viva: **CA-125 age cut-offs in primary care (35 at 40-49, 31 at 50-59, 24 at 60-69)**, the **RMI formula and cut-off (200)**, the **tubal origin of HGSC**, and why **endometrial cancer has a better prognosis** (early bleeding). [Exam pattern]",
         "Common mistakes: labelling new bloating in a 55-year-old as IBS, and forgetting **abdominal TB** as a CA-125-raising mimic in India. [Exam pattern]",
       ],
     },
@@ -1673,7 +1673,7 @@ topics.push({
       heading: "Tumour markers and imaging scores",
       columns: ["Test", "Use", "Cut-off or interpretation", "Pitfall"],
       rows: [
-        ["CA-125", "Symptomatic women, follow-up", "35 IU/mL or more: arrange ultrasound", "Raised in TB, endometriosis, PID, cirrhosis, menses"],
+        ["CA-125", "Symptomatic women, follow-up", "At or above the age cut-off (35 at 40-49, 31 at 50-59, 24 at 60-69): arrange ultrasound", "Raised in TB, endometriosis, PID, cirrhosis, menses"],
         ["RMI (U x M x CA-125)", "Triage adnexal mass", "200 or more: refer to gynae-oncology", "U = 0, 1 or 3; M = 3 postmenopausal"],
         ["O-RADS US", "Ultrasound risk category", "4-5: intermediate or high risk, oncology", "Needs trained sonographer"],
         ["HE4 / ROMA", "Adds specificity to CA-125", "ROMA thresholds differ pre and post menopause", "Raised in renal impairment"],
@@ -1710,7 +1710,7 @@ topics.push({
   redFlags: [
     "Ascites or a pelvic or abdominal mass (not obviously fibroids)",
     "Persistent bloating, early satiety, pelvic pain or urinary frequency in a woman over 50, especially more than 12 times a month",
-    "CA-125 35 IU/mL or more with a complex adnexal mass on ultrasound",
+    "CA-125 at or above the age cut-off with a complex adnexal mass on ultrasound",
     "Postmenopausal bleeding with endometrial thickness over 4 mm",
     "Omental cake, Virchow node or Sister Mary Joseph nodule",
     "Fever 38 degrees C or more in a woman on chemotherapy (febrile neutropenia)",
@@ -1720,7 +1720,7 @@ topics.push({
     "Ovarian cancer whispers: **BEAP** - Bloating, Early satiety, Abdominal pain, Passing urine often - think of it when symptoms occur **more than 12 times a month**.",
     "**New IBS after 50 is ovarian cancer until CA-125 says otherwise.**",
     "Most HGSC starts in the **fimbria (STIC)** - hence opportunistic **salpingectomy**.",
-    "**CA-125 35** in primary care, **RMI 200** for referral.",
+    "**CA-125 by age (35, 31, 24, 25, 31 from the 40s)** in primary care, **RMI 200** for referral.",
     "In India, **abdominal TB** mimics ovarian cancer: ascites, mass and high CA-125.",
     "Endometrial cancer bleeds early - **PMB gives it a good prognosis**.",
     "Test **BRCA** in every non-mucinous epithelial ovarian cancer and **MMR** in every endometrial cancer.",
@@ -1731,14 +1731,14 @@ topics.push({
       id: "gynaecology-gynaecological-cancers-q1",
       stem: "A 56-year-old woman reports bloating and early satiety almost every day for 2 months. Abdominal and pelvic examination are unremarkable. According to NICE, what is the most appropriate first investigation in primary care?",
       options: [
-        "Serum CA-125, with ultrasound if 35 IU/mL or more",
+        "Serum CA-125, with ultrasound if at or above the age cut-off",
         "Upper GI endoscopy",
         "CT abdomen and pelvis",
         "Reassurance and treatment for irritable bowel syndrome",
       ],
       answer: 0,
       explanation:
-        "Persistent bloating and early satiety in a woman over 50 are classic ovarian cancer symptoms; NICE advises serum CA-125 first and ultrasound of abdomen and pelvis if it is 35 IU/mL or more. Endoscopy addresses the wrong organ, CT is a staging rather than triage test, and new IBS-type symptoms after 50 should not be labelled IBS without excluding ovarian cancer.",
+        "Persistent bloating and early satiety in a woman over 50 are classic ovarian cancer symptoms; NICE advises serum CA-125 first and ultrasound of abdomen and pelvis if it is at or above the age cut-off (31 IU/mL at 50-59). Endoscopy addresses the wrong organ, CT is a staging rather than triage test, and new IBS-type symptoms after 50 should not be labelled IBS without excluding ovarian cancer.",
       difficulty: "moderate",
     },
     {
@@ -1823,7 +1823,7 @@ topics.push({
         {
           heading: "Ovarian cancer: primary care pathway",
           points: [
-            "Ascites or mass: urgent referral. Otherwise CA-125; if 35 IU/mL or more, ultrasound; refer if suspicious (RMI 200 or more, O-RADS 4-5).",
+            "Ascites or mass: urgent referral. Otherwise CA-125; if at or above the age cut-off, ultrasound; refer if suspicious (RMI 200 or more, O-RADS 4-5).",
             "Exclude abdominal TB; do not aspirate cysts; germ cell markers under 40.",
           ],
         },

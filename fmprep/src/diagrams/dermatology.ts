@@ -1167,7 +1167,7 @@ const diagrams: DiagramSet = {
           steps: [
             "Indeterminate - the earliest unclassified form, an ill-defined hypopigmented macule",
             "Pure neuritic - nerve thickening with sensory or motor deficit and no skin lesion, common in India",
-            "Pure neuritic is treated as multibacillary if more than one nerve trunk is involved",
+            "Pure neuritic is treated as multibacillary (WHO: any nerve involvement)",
           ],
         },
       ],

@@ -114,7 +114,7 @@ topics.push({
         "**Coeliac disease**: bloating, diarrhoea or constipation, iron deficiency, weight loss; **tTG-IgA** positive - must be excluded in every chronic bloater. [ACG Coeliac 2023]",
         "**SIBO**: bloating with diarrhoea, steatorrhoea, B12 deficiency (folate may be high) in a patient with a risk factor; positive glucose breath test or jejunal aspirate over 1000 CFU/mL. [ACG SIBO 2020]",
         "**Pancreatic exocrine insufficiency**: steatorrhoea, weight loss, diabetes, chronic pancreatitis or pancreatic surgery; **faecal elastase under 200 microgram/g**. [UEG PEI 2021]",
-        "**Ovarian cancer**: persistent bloating, early satiety, pelvic pain in women over 50; **CA-125 35 U/mL or more** then pelvic ultrasound. [NICE NG12]",
+        "**Ovarian cancer**: persistent bloating, early satiety, pelvic pain in women over 50; **CA-125 at or above the age cut-off** (31 IU/mL at 50-59, 24 at 60-69) then pelvic ultrasound. [NICE NG12 2026]",
         "**Ascites, intestinal obstruction, pseudo-obstruction and toxic megacolon**: distension is constant or progressive, with dullness, vomiting, absolute constipation or systemic toxicity. [Harrison 22e]",
         "**Gastroparesis**: nausea, vomiting of food eaten hours earlier, early satiety, especially in long-standing diabetes. [ACG Gastroparesis 2022]",
       ],
@@ -123,7 +123,7 @@ topics.push({
       heading: "Investigations",
       points: [
         "**Minimal panel** if no alarm features: **CBC, ferritin, CRP, tTG-IgA with total IgA, TSH, fasting glucose or HbA1c**; add **faecal calprotectin** if diarrhoea predominates (under 50 microgram/g makes IBD unlikely). [AGA CPU 2023]",
-        "**CA-125** in women **50 years or older** with persistent bloating; if **35 U/mL or more**, arrange **ultrasound abdomen and pelvis**. [NICE NG12]",
+        "**CA-125** in women **50 years or older** with persistent bloating; if at or above the **age cut-off** (31 IU/mL at 50-59, 24 at 60-69, 25 at 70-79, 31 at 80 and over), arrange **ultrasound abdomen and pelvis**. [NICE NG12 2026]",
         "**Ultrasound abdomen** for suspected ascites, masses, gallbladder or pancreatic pathology; **plain abdominal X-ray** during an acute severe episode excludes obstruction and shows faecal loading. [Harrison 22e]",
         "**Stool microscopy for Giardia cysts or Giardia antigen** in endemic areas or after travel, before labelling bloating functional in India. [Harrison 22e]",
         "**Glucose hydrogen-methane breath test** (75 g glucose): positive for SIBO if **H2 rises 20 ppm or more above baseline within 90 min**; **methane 10 ppm or more** at any time = IMO; stop antibiotics 4 weeks and avoid prokinetics/laxatives 1 week before. [North American Consensus 2017]",
@@ -270,7 +270,7 @@ topics.push({
         ["IMO", "Constipation with bloating", "Methane 10 ppm or more", "Rifaximin plus neomycin 14 days"],
         ["Coeliac disease", "Iron deficiency, weight loss, family history", "tTG-IgA with total IgA; duodenal biopsy", "Strict gluten-free diet"],
         ["PEI", "Steatorrhoea, chronic pancreatitis, diabetes", "Faecal elastase under 200 microgram/g", "Pancreatic enzyme replacement"],
-        ["Ovarian cancer", "Woman over 50, persistent bloating, early satiety", "CA-125 35 U/mL or more, pelvic USG", "Urgent gynaecology-oncology referral"],
+        ["Ovarian cancer", "Woman over 50, persistent bloating, early satiety", "CA-125 at or above the age cut-off, pelvic USG", "Urgent gynaecology-oncology referral"],
         ["Constipation / dyssynergia", "Straining, incomplete evacuation, hard stools", "DRE push test, anorectal manometry", "PEG, biofeedback"],
       ],
     },
@@ -280,7 +280,7 @@ topics.push({
       rows: [
         ["tTG-IgA with total IgA", "Every chronic bloater", "Above lab upper limit; over 10x ULN highly specific", "False negative on gluten-free diet or IgA deficiency"],
         ["Faecal calprotectin", "Bloating with diarrhoea", "Under 50 microgram/g makes IBD unlikely", "Raised by NSAIDs, infection"],
-        ["CA-125", "Woman 50 or older with persistent bloating", "35 U/mL or more - pelvic USG", "Raised in endometriosis, ascites, cirrhosis"],
+        ["CA-125", "Woman 50 or older with persistent bloating", "At or above the age cut-off (31 IU/mL at 50-59) - pelvic USG", "Raised in endometriosis, ascites, cirrhosis"],
         ["Glucose breath test (75 g)", "Suspected SIBO", "H2 rise 20 ppm or more above baseline within 90 min", "Misses distal SIBO; recent antibiotics give false negative"],
         ["Methane measurement", "Constipation with bloating", "CH4 10 ppm or more at any time = IMO", "Needs combined H2-CH4 analyser"],
         ["Lactose breath test (25 g)", "Suspected lactose intolerance", "H2 rise 20 ppm with symptoms", "Malabsorption without symptoms needs no treatment"],
@@ -329,7 +329,7 @@ topics.push({
       ],
       answer: 0,
       explanation:
-        "Persistent bloating (12 or more times a month) in a woman aged 50 or older is a recognised presentation of ovarian cancer, and NICE NG12 advises CA-125 with pelvic ultrasound if 35 U/mL or more. Dietary change, breath testing or empirical rifaximin would delay diagnosis of a possible malignancy and are used only after alarm features are addressed.",
+        "Persistent bloating (12 or more times a month) in a woman aged 50 or older is a recognised presentation of ovarian cancer, and NICE NG12 advises CA-125 with pelvic ultrasound if it is at or above the age cut-off (31 IU/mL at 50-59). Dietary change, breath testing or empirical rifaximin would delay diagnosis of a possible malignancy and are used only after alarm features are addressed.",
       difficulty: "moderate",
     },
     {

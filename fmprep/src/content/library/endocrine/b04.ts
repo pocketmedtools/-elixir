@@ -162,7 +162,7 @@ topics.push({
         "**Elderly**: the TSH distribution shifts upward - the **97.5th centile is about 7.5 mIU/L over 80 years** - so mild TSH rises are often physiological. [NHANES III; ETA 2013]",
         "**Pregnancy**: hCG stimulates the TSH receptor, so TSH falls in the **first trimester**; use **trimester-specific local ranges**; if unavailable, take about **4.0 mIU/L** as the upper limit in the first trimester. [ATA 2017]",
         "In pregnancy **TBG doubles** under oestrogen, so total T4 rises about **1.5 times**; FT4 immunoassays read falsely low late in pregnancy - **total T4 with a 1.5x adjusted range** is an acceptable alternative. [ATA 2017]",
-        "**India**: MoHFW recommends **universal TSH screening at the first antenatal visit** because of the high prevalence; detail is in the Thyroid disease in pregnancy topic. [MoHFW 2014 national guideline]",
+        "**India**: **MoHFW 2014 targets at-risk women**, while **FOGSI and the Indian Thyroid Society advise TSH for all** at the first antenatal visit because of the high prevalence; detail is in the Thyroid disease in pregnancy topic. [MoHFW 2014 national guideline]",
         "**Newborns and children**: TSH surges to about **60-80 mIU/L** in the first hours after birth, so heel-prick screening is done **after 48-72 hours**; paediatric ranges are higher than adult ones. [ISPAE 2018]",
         "**CKD and nephrotic syndrome**: low T3 is common; nephrotic urinary loss of TBG and thyroxine raises levothyroxine needs; TSH remains the guide. [Williams 15e]",
         "**Obesity** is associated with a mildly raised TSH that falls with weight loss; do not start levothyroxine for weight loss. [ETA 2013]",

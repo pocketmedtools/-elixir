@@ -1344,7 +1344,7 @@ const topics: Topic[] = [
         heading: "HPV and other adolescent vaccines",
         points: [
           "UIP gives **Td at 10 years and 16 years**; IAP prefers **Tdap at 10-12 years** followed by Td every 10 years. [MoHFW UIP 2023; IAP ACVIP 2024]",
-          "**HPV vaccine** prevents cervical cancer - India's indigenous quadrivalent **Cervavac** is approved and HPV has been announced for **girls 9-14 years** in a phased national rollout. [MoHFW 2024]",
+          "**HPV vaccine** prevents cervical cancer - India's indigenous quadrivalent **Cervavac** is approved, and the national HPV campaign was launched on **28 February 2026** as a **single free dose of quadrivalent vaccine for girls aged 14**. [MoHFW 2026]",
           "HPV schedule: **2 doses 6 months apart at 9-14 years** and 3 doses from 15 years (IAP); **WHO endorses a single dose** for girls 9-20 years. [IAP ACVIP 2024; WHO 2022]",
           "Catch-up for missed childhood vaccines: **MMR, varicella (2 doses), hepatitis B, hepatitis A and typhoid conjugate vaccine**. [IAP ACVIP 2024]",
           "Offer **annual influenza vaccine** to adolescents with asthma, diabetes, heart or kidney disease. [IAP ACVIP 2024]",

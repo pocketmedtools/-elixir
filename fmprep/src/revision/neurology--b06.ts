@@ -552,7 +552,7 @@ const revision: RevisionSet = {
           title: "Referral and follow-up",
           points: [
             "**Same day**: thunderclap, papilloedema, deficit, meningism, GCA with visual symptoms.",
-            "**GCA taper**: 15-20 mg by 3 months, 5 mg by one year.",
+            "**GCA taper**: 15-20 mg by 2-3 months; aim to stop at 12-18 months.",
             "**IIH**: weight loss 5-10%, acetazolamide, regular visual fields.",
           ],
         },

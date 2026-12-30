@@ -123,7 +123,7 @@ topics.push({
         "**Thyroid eye disease**: restrictive ophthalmopathy with **lid retraction, proptosis**; it co-exists with MG in some patients, so lid retraction does not exclude MG. [Harrison 22e]",
         "**Chronic progressive external ophthalmoplegia (mitochondrial)** and **oculopharyngeal muscular dystrophy**: slowly progressive, **symmetrical, non-fluctuating** ptosis and ophthalmoplegia, often without diplopia. [Harrison 22e]",
         "**Motor neurone disease (bulbar onset)**: dysarthria and dysphagia but with **tongue wasting, fasciculations and upper motor neurone signs**, no ocular involvement. [Harrison 22e]",
-        "**Organophosphate poisoning and snake bite (elapid neurotoxicity)**: ptosis and bulbar weakness after exposure; in India **krait and cobra bites** classically present with ptosis and respond partly to neostigmine. [Harrison 22e]",
+        "**Organophosphate poisoning and snake bite (elapid neurotoxicity)**: ptosis and bulbar weakness after exposure; in India **krait and cobra bites** classically present with ptosis; cobra responds to neostigmine, krait does not. [Harrison 22e]",
         "**Brainstem stroke**: sudden, non-fluctuating, with long-tract or sensory signs; **functional weakness and aponeurotic (senile) ptosis** lack true fatigability. [Harrison 22e]",
       ],
     },

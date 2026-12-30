@@ -140,7 +140,7 @@ topics.push({
         "The obese, snoring, hypertensive man with morning headache needs a **STOP-BANG** score and a sleep study - 3 or more is high risk [Harrison 21e]",
         "**Depression, anxiety and somatisation together outnumber every organic cause** - roughly 1 in 3 of all fatigue presentations [NMHS 2015-16]",
         "NMHS found a current prevalence of depressive disorders of **2.7%** - and a lifetime prevalence of 5.25% [NMHS 2015-16]",
-        "The treatment gap for depression is above **80%** - so most of these patients have never been offered treatment [NMHS 2015-16]",
+        "The treatment gap for depression is about **79%** - so most of these patients have never been offered treatment [NMHS 2015-16]",
         "Depression in the clinic presents almost always bodily - **tiredness, body ache, burning feet, palpitations** - 4 bodily complaints, not sadness [NMHS 2015-16]",
         "Also consider **chronic kidney disease, chronic liver disease, heart failure and HIV** - all 4 are found on the first-line panel [Harrison 21e]",
         "Consider **coeliac disease** in an underweight patient with diarrhoea - anti-tTG sensitivity is above 90% on a gluten-containing diet [BMJ Best Practice 2024]",

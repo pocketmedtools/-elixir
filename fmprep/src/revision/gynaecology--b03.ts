@@ -630,7 +630,7 @@ const revision: RevisionSet = {
         ["Ovarian type", "90% epithelial; HGSC most common, from tubal fimbria (STIC)"],
         ["Ovarian risks", "BRCA1/2, Lynch, age, nulliparity, endometriosis; COC protective"],
         ["Ovarian symptoms", "Bloating, early satiety, pelvic pain, urinary frequency; over 12 times a month"],
-        ["Ovarian pathway", "Ascites or mass: urgent; else CA-125 35 or more then ultrasound"],
+        ["Ovarian pathway", "Ascites or mass: urgent; else CA-125 at or above the age cut-off then ultrasound"],
         ["Risk scores", "RMI 200 or more; O-RADS 4-5; IOTA"],
         ["Indian mimic", "Abdominal TB: ascites, mass, raised CA-125, high ADA"],
         ["Ovarian treatment", "Cytoreduction plus carboplatin-paclitaxel; PARP maintenance"],
@@ -650,7 +650,7 @@ const revision: RevisionSet = {
           { label: "Persistent bloating, satiety, pain, frequency", detail: "Especially over 50, more than 12 times a month" },
           { label: "Ascites or pelvic/abdominal mass?", detail: "Yes: urgent gynae-oncology referral", tone: "warn" },
           { label: "Serum CA-125", detail: "Interpret with TB, endometriosis, menses", tone: "decision" },
-          { label: "CA-125 35 IU/mL or more", detail: "Ultrasound abdomen and pelvis" },
+          { label: "CA-125 at or above the age cut-off", detail: "Ultrasound abdomen and pelvis" },
           { label: "Suspicious ultrasound (RMI 200+, O-RADS 4-5)", detail: "Urgent referral; CT, BRCA testing", tone: "warn" },
           { label: "Normal tests, persisting symptoms", detail: "Reassess; consider other causes", tone: "good" },
         ],
@@ -722,7 +722,7 @@ const revision: RevisionSet = {
         {
           title: "Investigations",
           points: [
-            "**CA-125 35 IU/mL** or more: arrange ultrasound.",
+            "**CA-125** at or above the age cut-off (35 at 40-49, 31 at 50-59, 24 at 60-69): arrange ultrasound.",
             "Refer if **RMI 200** or more or O-RADS 4-5.",
             "Under 40: add **AFP, hCG, LDH** and inhibin.",
             "CA-125 is raised in **TB**, endometriosis, PID and cirrhosis.",
@@ -794,7 +794,7 @@ const revision: RevisionSet = {
           heading: "Tumour markers",
           columns: ["Marker", "Tumour", "Note"],
           rows: [
-            ["CA-125", "Epithelial ovarian", "35 IU/mL cut-off; many false positives"],
+            ["CA-125", "Epithelial ovarian", "Age cut-offs (35 at 40-49, lower from 50); many false positives"],
             ["AFP", "Yolk sac tumour", "Young women"],
             ["Beta-hCG", "Choriocarcinoma", "Exclude pregnancy"],
             ["LDH", "Dysgerminoma", "Young women"],
@@ -816,7 +816,7 @@ const revision: RevisionSet = {
       remember: [
         "**BEAP**: Bloating, Early satiety, Abdominal pain, Passing urine often.",
         "New IBS after **50** means CA-125.",
-        "**CA-125 35** in primary care; **RMI 200** to refer.",
+        "**CA-125 by age (35, 31, 24, 25, 31)** in primary care; **RMI 200** to refer.",
         "Abdominal **TB** mimics ovarian cancer in India.",
         "HGSC starts in the **fimbria**.",
         "Endometrial cancer bleeds early, so it is often curable.",

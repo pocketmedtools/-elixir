@@ -1241,8 +1241,8 @@ topics.push({
         "**Vitamin A 2 lakh IU every 6 months from 16 months to 5 years** - six-monthly, because one dose stores about that much. [UIP Handbook 2023]",
         "That is **9 doses in all** counting the first at 9 months - and the ninth is where coverage usually fails. [UIP Handbook 2023]",
         "**Single-dose quadrivalent HPV vaccine for girls aged 14 was launched nationwide on 28 February 2026**, but it protects future cohorts only, so cervical cancer control in adult women still rests on VIA or HPV screening. [MoHFW 2026]",
-        "HPV is recommended by the IAP and introduced in some states - which is why a private-practice schedule differs from the UIP. [IAP ACVIP 2023]",
-        "Say exactly that in an answer on HPV - do not claim it is in the UIP.",
+        "HPV is recommended by the IAP for girls 9-15 years, while the national campaign (from 28 February 2026) gives a single free dose to girls aged 14 - which is why a private-practice schedule differs. [IAP ACVIP; MoHFW 2026]",
+        "Say exactly that in an answer on HPV - describe it as a national campaign alongside the UIP.",
       ],
     },
     {

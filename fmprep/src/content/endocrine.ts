@@ -2094,7 +2094,7 @@ topics.push({
     {
       heading: "Pregnancy and the newborn",
       points: [
-        "**Screen every pregnant woman with a TSH at the first antenatal visit** - FOGSI and the ITS prefer universal screening to case-finding at Indian prevalence. [ICMR 2018]",
+        "**Screen every pregnant woman with a TSH at the first antenatal visit** - FOGSI and the ITS prefer universal screening at Indian prevalence, while MoHFW 2014 targets at-risk women. [ICMR 2018]",
         "**Without local ranges, take a TSH upper limit of about 4.0 mIU/L in pregnancy** - hCG lowers TSH early; the older 2.5 and 3.0 mIU/L limits over-diagnose. [ATA 2017]",
         "**Indian studies place the first-trimester upper limit nearer 3.0-4.0 mIU/L** - use assay and population specific ranges before labelling a woman hypothyroid. [ICMR 2018]",
         "**Treat overt hypothyroidism in pregnancy the same day it is found** - maternal thyroxine supplies the foetal brain until the foetal thyroid works. [ATA 2014]",
@@ -2233,7 +2233,7 @@ topics.push({
         {
           heading: "5. Pregnancy",
           points: [
-            "**Screen all pregnant women with a TSH at the first antenatal visit**, as recommended by FOGSI and the Indian Thyroid Society. [ICMR 2018]",
+            "**Screen all pregnant women with a TSH at the first antenatal visit**, as recommended by FOGSI and the Indian Thyroid Society (MoHFW 2014 targets at-risk women). [ICMR 2018]",
             "Use the **laboratory's trimester-specific TSH range** - without one, about **0.1-4.0 mIU/L in the first trimester**; the old fixed 2.5 and 3.0 targets are dropped - hCG suppresses TSH early. [ATA 2026]",
             "Treat overt hypothyroidism (TSH 6 or more with low FT4) at once; **confirm a mild abnormality within about 3 weeks** before deciding on 25-50 mcg - anti-TPO status alone no longer decides treatment. [ATA 2026]",
             "**Increase the pre-pregnancy dose by 25-30% once pregnancy is confirmed** - practically, two extra tablets per week. [ATA 2014]",

@@ -215,7 +215,7 @@ const revision: RevisionSet = {
             ["Thyroid eye disease", "Proptosis and lid retraction"],
             ["CPEO / oculopharyngeal dystrophy", "Slow, symmetrical, non-fluctuating"],
             ["Bulbar motor neurone disease", "Tongue wasting and fasciculation"],
-            ["Elapid snake bite", "Ptosis after bite; partial neostigmine response"],
+            ["Elapid snake bite", "Ptosis after bite; cobra responds to neostigmine, krait does not"],
           ],
         },
       ],

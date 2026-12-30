@@ -2921,10 +2921,10 @@ topics.push({
         "**Borderline forms are immunologically unstable** - these are the patients who present with type 1 reactions and sudden palsy. [IADVL Textbook 5e]",
         "**BB shows the classical annular punched-out or Swiss-cheese lesion** - an inner and an outer margin, as immunity sits at neither pole. [IADVL 5e]",
         "**The WHO operational classification, not Ridley-Jopling, determines treatment** - it needs only lesion count and smear, so any clinic can apply it. [NLEP 2023]",
-        "**Paucibacillary: 1 to 5 lesions, not more than one nerve trunk, negative smear** - a low bacillary load clears in six months (now with the same three drugs as MB). [NLEP 2025]",
-        "**Multibacillary: more than 5 lesions, or more than one nerve trunk, or a positive smear** - a heavy load needs three drugs for twelve months. [NLEP 2023]",
+        "**Paucibacillary: 1 to 5 lesions, no nerve involvement, negative smear** (older NLEP books allowed one nerve in PB) - a low bacillary load clears in six months (now with the same three drugs as MB). [WHO 2018; NLEP 2025]",
+        "**Multibacillary: more than 5 lesions, or any nerve involvement, or a positive smear** - a heavy load needs three drugs for twelve months. [WHO 2018]",
         "**A positive smear makes the patient multibacillary regardless of lesion count** - the commonest examination trap. [NLEP 2023]",
-        "**Pure neuritic leprosy is treated as multibacillary if more than one nerve trunk is involved** - the rule follows nerve count, not skin. [NLEP 2023]",
+        "**Pure neuritic leprosy is treated as multibacillary** under the WHO definition, as any nerve involvement counts (older NLEP rule: only if more than one nerve trunk). [WHO 2018]",
         "Where the diagnosis is doubtful use **nerve conduction study or fine needle aspiration of the nerve** - pure neuritic disease has no patch to biopsy. [IADVL 5e]",
         "**Pityriasis versicolor: fine branny scale, Wood's lamp fluorescence and a positive KOH mount** - sensation is normal. [IADVL Textbook 5e]",
         "**Pityriasis alba: scaly pale patches on the cheeks of an atopic child** - sensation is preserved. [IADVL Textbook 5e]",
@@ -3111,8 +3111,8 @@ topics.push({
             "**Lepromatous pole: numerous symmetrical ill-defined shiny lesions with leonine facies and madarosis** - absent immunity lets bacilli spread. [IADVL 5e]",
             "Also **glove-and-stocking anaesthesia, a strongly positive smear and a negative lepromin** - the negative lepromin marks the absent immunity. [IADVL 5e]",
             "Lepromatous histology shows **foamy Virchow cells with a grenz zone** - macrophages loaded with bacilli they are unable to kill. [IADVL 5e]",
-            "**WHO paucibacillary: 1 to 5 lesions, not more than one nerve trunk, negative smear** - a low load, so six months of treatment suffices. [NLEP 2023]",
-            "**WHO multibacillary: more than 5 lesions, or more than one nerve trunk, or a positive smear** - a heavy load needs twelve months. [NLEP 2023]",
+            "**WHO paucibacillary: 1 to 5 lesions, no nerve involvement, negative smear** (older NLEP books allowed one nerve in PB) - a low load, so six months of treatment suffices. [WHO 2018]",
+            "**WHO multibacillary: more than 5 lesions, or any nerve involvement, or a positive smear** - a heavy load needs twelve months. [WHO 2018]",
           ],
         },
         {
@@ -3138,7 +3138,7 @@ topics.push({
             "**Type 2 reaction, erythema nodosum leprosum: a type III immune complex reaction in BL and LL** - so it strikes vessels and organs. [IADVL 5e]",
             "It gives **crops of tender nodules with fever, arthralgia, iritis, orchitis, dactylitis and nephritis** - complexes deposit in any organ. [IADVL 5e]",
             "**Mild reactions need only rest and analgesics**, with MDT continued - stopping MDT prolongs the antigen load that drives the reaction. [NLEP 2023]",
-            "**Prednisolone 40 to 60 mg daily tapered over about 12 weeks in type 1**, longer in type 2 - a fast taper is followed by rebound neuritis. [NLEP 2023]",
+            "**Prednisolone 40 to 60 mg daily tapered over about 20 weeks in type 1 with neuritis** (older NLEP course 12 weeks) - a fast taper is followed by rebound neuritis. [TENLEP 2017; NLEP 2023]",
             "**Steroids are indicated whenever there is neuritis, ulceration or eye involvement** - each of these becomes permanent within weeks. [NLEP 2023]",
             "**Clofazimine 100 mg three times daily spares steroid in recurrent ENL**, as repeated long steroid courses cause their own harm. [NLEP 2023]",
             "**Thalidomide for severe recurrent ENL** - contraindicated in women of child-bearing potential. [WHO 2018]",
@@ -3253,7 +3253,7 @@ topics.push({
       ],
       answer: 1,
       explanation:
-        "Acute inflammation of pre-existing lesions with new motor weakness and nerve tenderness in a borderline patient is a type 1 reversal reaction with neuritis, and it requires oral prednisolone at about 1 mg per kilogram tapered over roughly 12 weeks, with splinting of the limb, while multidrug therapy is continued unchanged. Stopping multidrug therapy is always wrong in a reaction and risks relapse and further transmission. Analgesia alone is adequate only for a mild reaction without nerve involvement, and here there is a new palsy that will become permanent without steroids. Thalidomide is for severe recurrent type 2 reaction and is contraindicated in a woman of child-bearing potential. Reclassification and high-dose daily clofazimine do not treat acute neuritis.",
+        "Acute inflammation of pre-existing lesions with new motor weakness and nerve tenderness in a borderline patient is a type 1 reversal reaction with neuritis, and it requires oral prednisolone at about 1 mg per kilogram tapered over about 20 weeks (older NLEP course 12 weeks), with splinting of the limb, while multidrug therapy is continued unchanged. Stopping multidrug therapy is always wrong in a reaction and risks relapse and further transmission. Analgesia alone is adequate only for a mild reaction without nerve involvement, and here there is a new palsy that will become permanent without steroids. Thalidomide is for severe recurrent type 2 reaction and is contraindicated in a woman of child-bearing potential. Reclassification and high-dose daily clofazimine do not treat acute neuritis.",
       difficulty: "moderate",
     },
     {
@@ -4016,9 +4016,9 @@ const cases: ClinicalCase[] = [
       {
         heading: "NLEP classification: paucibacillary versus multibacillary",
         points: [
-          "NLEP and WHO classify for treatment on skin lesion count and nerve involvement: paucibacillary (PB) disease has one to five skin lesions, involvement of not more than one nerve trunk and a negative slit-skin smear where done.",
-          "Multibacillary (MB) disease has six or more skin lesions, or more than one nerve trunk involved, or a positive slit-skin smear at any site irrespective of lesion count.",
-          "Any doubt about the count, a positive smear, or pure neuritic disease with more than one nerve puts the patient into the MB group, because undertreating MB disease as PB risks relapse and drug resistance.",
+          "WHO classifies for treatment on skin lesion count and nerve involvement: paucibacillary (PB) disease has one to five skin lesions, no nerve involvement (older NLEP books allowed one nerve in PB) and a negative slit-skin smear where done.",
+          "Multibacillary (MB) disease has six or more skin lesions, or any nerve involvement, or a positive slit-skin smear at any site irrespective of lesion count.",
+          "Any doubt about the count, a positive smear, or pure neuritic disease puts the patient into the MB group, because undertreating MB disease as PB risks relapse and drug resistance.",
           "The Ridley-Jopling spectrum (TT, BT, BB, BL, LL) describes immunity and histology and is used in teaching and research, but the programme decision is only PB or MB.",
         ],
       },
@@ -4038,7 +4038,7 @@ const cases: ClinicalCase[] = [
           "Type 1 (reversal) reaction is a delayed hypersensitivity upgrading in borderline disease, before, during or after MDT: existing patches become red, swollen and tender, new lesions appear, and nerves become painful and swollen with rapid loss of function; it is the main cause of new deformity.",
           "Type 2 reaction, erythema nodosum leprosum (ENL), is an immune-complex reaction in BL and LL disease: crops of tender red nodules on the face, arms and thighs with fever, malaise, neuritis, iritis, orchitis, arthritis and lymphadenitis, often recurring for years.",
           "Mild reactions without nerve involvement are treated with rest, analgesics and continuation of MDT; a reaction is severe when there is nerve pain or tenderness, new sensory or motor loss, lesions over a nerve trunk, eye involvement, ulceration, or fever with systemic symptoms.",
-          "Severe type 1 reaction and neuritis: prednisolone 40 to 60 mg daily (about 1 mg/kg) tapered by 5 to 10 mg every two weeks over 12 weeks for PB and 20 to 24 weeks for MB per NLEP, with splinting of the affected limb and continued MDT.",
+          "Severe type 1 reaction and neuritis: prednisolone 40 to 60 mg daily (about 1 mg/kg) tapered by 5 to 10 mg every two weeks over about 20 weeks (older NLEP course: 12 weeks for PB, 20 to 24 weeks for MB), with splinting of the affected limb and continued MDT.",
           "Severe ENL: prednisolone in the same dose, adding clofazimine 100 mg three times daily for up to 12 weeks then tapering as a steroid-sparing agent in recurrent or chronic ENL; thalidomide 100 mg three to four times daily is highly effective in men and post-menopausal women but is never given to women of child-bearing potential.",
         ],
       },
@@ -4061,7 +4061,7 @@ const cases: ClinicalCase[] = [
       },
     ],
     summaryStatement:
-      "Leprosy is diagnosed on any one of three cardinal signs, classified for treatment as PB (one to five lesions, one nerve, smear negative) or MB (six or more lesions, more than one nerve, or smear positive), treated with free rifampicin-dapsone-clofazimine blister packs for 6 or 12 months, watched for type 1 and type 2 reactions that are treated promptly with prednisolone, and graded for disability at diagnosis and release from treatment.",
+      "Leprosy is diagnosed on any one of three cardinal signs, classified for treatment as PB (one to five lesions, no nerve, smear negative) or MB (six or more lesions, any nerve involvement, or smear positive), treated with free rifampicin-dapsone-clofazimine blister packs for 6 or 12 months, watched for type 1 and type 2 reactions that are treated promptly with prednisolone, and graded for disability at diagnosis and release from treatment.",
     differential: [
       {
         diagnosis: "Pityriasis versicolor for a hypopigmented patch",
@@ -4125,7 +4125,7 @@ const cases: ClinicalCase[] = [
         heading: "Managing reactions",
         points: [
           "Continue MDT throughout a reaction; never stop it because of a reaction.",
-          "Severe type 1 reaction or neuritis: prednisolone 40 to 60 mg daily tapered over 12 weeks (PB) to 20 to 24 weeks (MB), with rest and splinting of the limb, analgesics, and review of nerve function every two weeks.",
+          "Severe type 1 reaction or neuritis: prednisolone 40 to 60 mg daily tapered over about 20 weeks (older NLEP: 12 weeks in PB, 20 to 24 weeks in MB), with rest and splinting of the limb, analgesics, and review of nerve function every two weeks.",
           "Severe ENL: prednisolone in the same manner, adding clofazimine 100 mg three times daily then tapering, or thalidomide 100 mg three to four times daily in eligible men and post-menopausal women; treat iritis with topical steroid and atropine urgently.",
           "Refer to a district hospital or dermatologist for recurrent or steroid-dependent reactions, eye involvement, or nerve function loss not improving after four weeks of steroids.",
         ],
@@ -4146,7 +4146,7 @@ const cases: ClinicalCase[] = [
       },
       {
         q: "How does NLEP classify leprosy for treatment?",
-        a: "PB: one to five lesions, not more than one nerve trunk, smear negative. MB: six or more lesions, or more than one nerve trunk, or a positive smear regardless of lesion count; when in doubt treat as MB.",
+        a: "PB: one to five lesions, no nerve involvement, smear negative (older NLEP books allowed one nerve in PB). MB: six or more lesions, or any nerve involvement, or a positive smear regardless of lesion count; when in doubt treat as MB.",
       },
       {
         q: "What is in the adult MB blister pack and for how long?",
@@ -4158,7 +4158,7 @@ const cases: ClinicalCase[] = [
       },
       {
         q: "What is a severe reaction and how is it treated?",
-        a: "Nerve pain or new nerve function loss, lesions over a nerve trunk, ulceration, eye involvement or systemic symptoms; treated with prednisolone about 1 mg/kg tapered over 12 weeks in PB and 20 to 24 weeks in MB, with MDT continued, adding clofazimine or thalidomide for recurrent ENL.",
+        a: "Nerve pain or new nerve function loss, lesions over a nerve trunk, ulceration, eye involvement or systemic symptoms; treated with prednisolone about 1 mg/kg tapered over about 20 weeks (older NLEP: 12 weeks in PB, 20 to 24 weeks in MB), with MDT continued, adding clofazimine or thalidomide for recurrent ENL.",
       },
       {
         q: "Define WHO grade 2 disability.",

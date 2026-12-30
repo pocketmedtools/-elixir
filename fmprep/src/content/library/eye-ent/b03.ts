@@ -213,7 +213,7 @@ topics.push({
         "**National Tobacco Control Programme**: tobacco cessation centres, the **national quitline 1800-11-2356**, and **mCessation** (missed call to 011-22901701) give free counselling. [NTCP Guidelines]",
         "**Counselling messages**: stop tobacco and areca in all forms (sweetened supari and pan masala are **not safe**), limit alcohol, eat fruit and vegetables, keep dentures fitting, and **self-examine the mouth monthly** in a mirror. [WHO 2020]",
         "**Oral hygiene** - brush twice daily with fluoride toothpaste, clean the tongue, see a dentist yearly - prevents most halitosis and periodontal disease; the **National Oral Health Programme** provides dental care at district level. [MoHFW NOHP]",
-        "**HPV vaccination** protects mainly against **oropharyngeal** cancer, not oral cavity cancer driven by tobacco; India introduced HPV vaccine for girls 9-14 years under UIP from 2024-25. [MoHFW 2024]",
+        "**HPV vaccination** protects mainly against **oropharyngeal** cancer, not oral cavity cancer driven by tobacco; India launched a national single-dose campaign for girls aged 14 on 28 February 2026. [MoHFW 2026]",
       ],
     },
     {

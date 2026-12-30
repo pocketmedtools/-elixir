@@ -613,7 +613,7 @@ topics.push({
     {
       heading: "Investigations",
       points: [
-        "**TSH at the first antenatal visit** (ideally before 9 weeks or at pregnancy confirmation); add **free T4** if TSH is abnormal. [MoHFW 2014]",
+        "**TSH at the first antenatal visit** (ideally before 9 weeks or at pregnancy confirmation); add **free T4** if TSH is abnormal; MoHFW 2014 targets at-risk women; FOGSI and the Indian Thyroid Society advise all. [MoHFW 2014; ITS]",
         "**TPO antibody** shows the cause and warns of postpartum thyroiditis, but **no longer decides treatment** of subclinical hypothyroidism (ATA 2026); under ATA 2017 it did, and was tested when TSH was above 2.5 mIU/L. [ATA 2026; ATA 2017]",
         "**TRAb** at diagnosis of thyrotoxicosis to separate Graves from GTT; in Graves (current or treated by RAI/surgery) repeat at **18-22 weeks**, and again at **30-34 weeks** if still raised or the mother is on antithyroid drugs. [ATA 2017]",
         "A **TRAb over 3 times the upper limit** predicts fetal or neonatal thyrotoxicosis and needs serial fetal ultrasound and neonatal thyroid testing. [ATA 2017]",
@@ -685,7 +685,7 @@ topics.push({
       points: [
         "**ATA 2026** recommends **targeted, not universal, TSH testing** in women with risk factors (list above); ATA 2017 took the same line, finding evidence insufficient for universal screening. Targeted testing misses 30-80% of affected women. [ATA 2026; ATA 2017]",
         "**ACOG 2020** does not recommend universal screening and does not recommend treating subclinical hypothyroidism in pregnancy. [ACOG PB 223, 2020]",
-        "**MoHFW 2014 national guideline** recommends **universal TSH screening of all pregnant women at the first antenatal visit** in India because of the high prevalence; the **Indian Thyroid Society** and FOGSI support this. [MoHFW 2014]",
+        "**MoHFW 2014 national guideline** targets **TSH screening at at-risk pregnant women**; the **Indian Thyroid Society** and FOGSI advise **TSH for all pregnant women at the first antenatal visit** in India because of the high prevalence. [MoHFW 2014; ITS]",
         "Pre-conception: check TSH in women on levothyroxine and aim for **TSH under 2.5** before conceiving; counsel the **two-extra-tablets** rule. [ATA 2017]",
         "**Iodine**: use iodised salt and, where intake is inadequate, **150 microgram iodide daily** in prenatal supplements from pre-conception through lactation; avoid excess over 500 microgram/day. [ATA 2017]",
         "Programme link: TSH testing within **PMSMA antenatal check-ups** and the **Free Diagnostics Service Initiative**; newborn TSH screening under **RBSK**. [MoHFW]",
@@ -701,7 +701,7 @@ topics.push({
         "**ESHRE 2022 recurrent pregnancy loss guideline** does not recommend levothyroxine for **euthyroid TPO-positive** women; **T4LIFE (2022)** confirmed no benefit on live birth. [ESHRE 2022]",
         "**ACOG Practice Bulletin 223 (2020)** does not treat subclinical disease in pregnancy, which is more conservative than ATA, RCOG and MoHFW - name the conflict in the exam. [ACOG PB 223, 2020]",
         "**ATA 2016 hyperthyroidism guideline**: PTU to 16 weeks, then PTU or methimazole; switching is no longer mandatory. [ATA 2016 hyperthyroidism]",
-        "Indian practice continues to follow **MoHFW 2014 universal screening**, with the **Indian Thyroid Society** emphasising Indian trimester-specific ranges. [MoHFW 2014]",
+        "Indian practice largely follows the **FOGSI and Indian Thyroid Society advice to test all women** (MoHFW 2014 targets at-risk women), with the **Indian Thyroid Society** emphasising Indian trimester-specific ranges. [MoHFW 2014]",
       ],
     },
     {
@@ -712,7 +712,7 @@ topics.push({
         "Common mistake: using **carbimazole in the first trimester** (embryopathy) or **block-and-replace** in pregnancy. [ATA 2017]",
         "Common mistake: forgetting **TRAb in a woman previously treated with RAI or surgery** for Graves - the fetus can still be thyrotoxic. [ATA 2017]",
         "Remember the **'9 tablets a week' rule** and the **4-weekly TSH** until mid-pregnancy. [ATA 2017]",
-        "Know the **conflict**: ATA 2026 targeted case finding, ACOG no universal screening, **MoHFW universal screening** in India. [MoHFW 2014]",
+        "Know the **conflict**: ATA 2026 targeted case finding, ACOG no universal screening, **MoHFW 2014 at-risk women, FOGSI/ITS all women** in India. [MoHFW 2014; ITS]",
         "Common mistake: treating mild subclinical hypothyroidism **because TPO is positive** - that was the ATA 2017 answer; give the ATA 2026 answer first, then name the older one. [ATA 2026]",
       ],
     },
@@ -764,7 +764,7 @@ topics.push({
         ["ATA 2017 (previous)", "Decided by TSH and TPO status", "Decides treatment", "Targeted"],
         ["RCOG 2025", "Can be considered, more so in the first trimester or if TPO positive", "Favours treatment in mild disease; no treatment if TSH is normal", "Targeted"],
         ["ACOG 2020", "Not treated", "Routine testing not advised", "Not universal"],
-        ["MoHFW 2014 (India)", "TSH target under 2.5 first trimester, under 3 later", "Targets are set on TSH", "Universal at first antenatal visit"],
+        ["MoHFW 2014 (India)", "TSH target under 2.5 first trimester, under 3 later", "Targets are set on TSH", "At-risk women; FOGSI/ITS advise all"],
       ],
     },
     {
@@ -784,7 +784,7 @@ topics.push({
       heading: "Monitoring schedule",
       columns: ["Situation", "Test", "When"],
       rows: [
-        ["All pregnant women (India)", "TSH", "First antenatal visit (MoHFW 2014)"],
+        ["Pregnant women (India)", "TSH", "First antenatal visit: at-risk women (MoHFW 2014), all women (FOGSI/ITS)"],
         ["On levothyroxine", "TSH", "Every 4 weeks to 16-20 weeks, once at 26-32 weeks, 6 weeks postpartum"],
         ["Graves on drugs", "Free or total T4 and TSH", "Every 2-4 weeks initially, then 4-6 weeks"],
         ["Graves, current or past", "TRAb", "First trimester, 18-22 weeks, 30-34 weeks if raised"],
@@ -811,7 +811,7 @@ topics.push({
     "**TRAb crosses the placenta** - measure it even if Graves was treated by RAI or surgery.",
     "Keep free T4 at the **upper limit of normal** on ATD - the fetus is more sensitive than the mother.",
     "**Every postpartum depression needs a TSH.**",
-    "India: **MoHFW 2014 universal TSH screening** versus ATA targeted case finding.",
+    "India: **FOGSI/ITS test all women**, MoHFW 2014 and ATA target at-risk women.",
     "**ATA 2026: timing, not TPO** - over 10 treat; mild and early, repeat and consider; mild and late, leave.",
   ],
   mcqs: [
@@ -898,7 +898,7 @@ topics.push({
         "Describe the physiological changes in thyroid function during pregnancy. Discuss the diagnosis and management of hypothyroidism and hyperthyroidism in pregnancy. Add a note on screening in India.",
       openingLines: [
         "Pregnancy raises TBG, lowers TSH in the first trimester through hCG and increases iodine and hormone needs by about 50%, so thyroid status is judged against trimester-specific ranges.",
-        "In India about 13% of first-trimester women are hypothyroid, which is why MoHFW 2014 recommends universal TSH screening.",
+        "In India about 13% of first-trimester women are hypothyroid, which is why FOGSI and the Indian Thyroid Society advise TSH for all, while MoHFW 2014 targets at-risk women.",
       ],
       answer: [
         {
@@ -948,7 +948,7 @@ topics.push({
           heading: "Screening in India",
           points: [
             "ATA 2026 (and 2017): targeted case finding; ACOG 2020: no universal screening.",
-            "**MoHFW 2014: universal TSH at first antenatal visit**, supported by Indian Thyroid Society.",
+            "**MoHFW 2014: TSH for at-risk women**; FOGSI and Indian Thyroid Society: all women at the first antenatal visit.",
           ],
         },
       ],

@@ -1641,7 +1641,7 @@ const rewrites: Record<string, TopicRewrite> = {
   },
   "emergency-snake-bite-envenomation": {
     oneLiner:
-      "Snakebite in India is envenoming by the **big four - spectacled cobra and common krait (neurotoxic), Russell's viper and saw-scaled viper (haemotoxic)** - managed by **Do it RIGHT first aid (no tourniquet)**, observation for 24 hours with the **20-minute whole blood clotting test (20WBCT)**, and **polyvalent ASV 8-10 vials IV over 1 hour (same dose in children, no skin test)** given only for signs of envenoming, repeated 6-hourly until blood clots (haemotoxic) or once after 1-2 hours (neurotoxic, maximum 20 vials), with **atropine-neostigmine** and bag or mechanical ventilation for paralysis - as set by the MoHFW protocol and NAPSE 2024.",
+      "Snakebite in India is envenoming by the **big four - spectacled cobra and common krait (neurotoxic), Russell's viper and saw-scaled viper (haemotoxic)** - managed by **Do it RIGHT first aid (no tourniquet)**, observation for 24 hours with the **20-minute whole blood clotting test (20WBCT)**, and **polyvalent ASV 8-10 vials IV over 1 hour (same dose in children, no skin test)** given only for signs of envenoming, repeated 6-hourly until blood clots (haemotoxic) or once after 1-2 hours (neurotoxic, maximum 20 vials), with **atropine-neostigmine** (cobra or unknown snake, not confirmed krait) and bag or mechanical ventilation for paralysis - as set by the MoHFW protocol and NAPSE 2024.",
     sections: [
       {
         heading: "Definition and the classification that matters",
@@ -1743,7 +1743,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Early ASV reaction** (urticaria, itching, wheeze, hypotension): (1) **stop the infusion**; (2) **adrenaline 0.5 mg IM of 1:1000** (child **0.01 mg/kg**, max 0.5 mg), repeat after 5-10 minutes if needed; (3) **hydrocortisone 100-200 mg IV** (child 2-4 mg/kg); (4) **chlorpheniramine 10 mg IV** (child 0.2 mg/kg); (5) **restart ASV slowly** once settled - the indication remains. [MoHFW STG Snakebite 2017]",
           "**Pyrogenic reaction** (fever, rigors, often hypotension): paracetamol 15 mg/kg, tepid sponging, IV fluids; **serum sickness (5-24 days)**: chlorpheniramine 4 mg 6-hourly plus **prednisolone 5 mg 6-hourly (child 0.7 mg/kg/day) for 5-7 days**. [WHO SEARO 2016]",
           "**Neostigmine trial - mechanism**: anticholinesterase raises synaptic acetylcholine to outcompete post-synaptic (cobra) toxin; **atropine** blocks its muscarinic effects (bradycardia, bronchorrhoea, colic). [Harrison 22e]",
-          "**Neostigmine dose**: **atropine 0.6 mg IV then neostigmine 1.5 mg IV** (child atropine 0.05 mg/kg, **neostigmine 0.04 mg/kg**, then 0.01 mg/kg); if ptosis, eye movements or single breath count improve within 1 hour, give **neostigmine 0.5 mg with atropine every 30 minutes for 5 doses**, then taper at 1, 2, 6 and 12 hours. [MoHFW STG Snakebite 2017]",
+          "**Neostigmine dose** (cobra or unknown snake; not in confirmed krait bite): **atropine 0.6 mg IV then neostigmine 1.5 mg IV** (child atropine 0.05 mg/kg, **neostigmine 0.04 mg/kg**, then 0.01 mg/kg); if ptosis, eye movements or single breath count improve within 1 hour, give **neostigmine 0.5 mg with atropine every 30 minutes for 5 doses**, then taper at 1, 2, 6 and 12 hours. [MoHFW STG Snakebite 2017]",
           "**Stop neostigmine** if no response after the trial (typical of krait) - it only adds secretions and bradycardia; watch for **cholinergic excess** and give atropine 0.6 mg. [MoHFW STG Snakebite 2017]",
           "**Hypotension**: **normal saline 20 mL/kg** boluses (child 10-20 mL/kg) with reassessment, blood for bleeding, then **noradrenaline 0.05-0.5 microgram/kg/min** or dopamine if fluid-unresponsive. [MoHFW STG Snakebite 2017]",
           "**Blood products**: FFP 10-15 mL/kg, cryoprecipitate and platelets **only after ASV and only for serious active bleeding**; **heparin, vitamin K alone and tranexamic acid have no role** in VICC. [WHO SEARO 2016]",
@@ -1835,7 +1835,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "No skin test for ASV; keep adrenaline 0.5 mg IM drawn up.",
       "20WBCT needs a new, clean, dry glass tube; repeat 6 hours after each ASV dose.",
       "Neurotoxic 1-2 hour rule: second 10 vials only if no improvement; beyond 20 vials, ventilate.",
-      "Neostigmine works for cobra (post-synaptic), rarely for krait (pre-synaptic).",
+      "Neostigmine works for cobra (post-synaptic); not for confirmed krait bite (pre-synaptic).",
       "Never fasciotomy while blood is incoagulable.",
       "The paralysed victim with fixed pupils may be fully conscious - never brain dead.",
       "Prazosin, not atropine, for Indian red scorpion sting; NAPSE 2024 targets halving deaths by 2030 and snakebite is notifiable.",
