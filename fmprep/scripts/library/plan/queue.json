@@ -3840,270 +3840,6 @@
   "pyq": 0
  },
  {
-  "subject": "symptom-approach",
-  "id": "night-sweats",
-  "title": "Excessive Sweating and Night Sweats",
-  "frequency": "less-common",
-  "scope": "TB, lymphoma, menopause, hyperthyroidism",
-  "pyq": 0
- },
- {
-  "subject": "neurology",
-  "id": "cerebral-palsy-adult",
-  "title": "Cerebral Palsy and Neurodevelopmental Disability Across Life",
-  "frequency": "less-common",
-  "scope": "Types, spasticity, comorbidities, rehabilitation",
-  "pyq": 0
- },
- {
-  "subject": "renal-urology",
-  "id": "ckd-conservative-care",
-  "title": "Conservative Kidney Management and Renal Palliative Care",
-  "frequency": "less-common",
-  "scope": "Symptom control, decision making in elderly",
-  "pyq": 0
- },
- {
-  "subject": "musculoskeletal",
-  "id": "sports-overuse",
-  "title": "Overuse Injuries in Runners and Athletes",
-  "frequency": "less-common",
-  "scope": "Shin splints, stress fractures, ITB syndrome",
-  "pyq": 0
- },
- {
-  "subject": "obstetrics",
-  "id": "maternal-death-review",
-  "title": "Maternal Death Review and Surveillance",
-  "frequency": "less-common",
-  "scope": "MDSR, process",
-  "pyq": 0
- },
- {
-  "subject": "pediatrics",
-  "id": "pica-lead",
-  "title": "Pica and Lead Exposure",
-  "frequency": "less-common",
-  "scope": "Iron, lead screening",
-  "pyq": 0
- },
- {
-  "subject": "emergency",
-  "id": "anaphylaxis-food-allergy",
-  "title": "Severe Allergic Reactions in Children",
-  "frequency": "less-common",
-  "scope": "Food allergy, adrenaline auto-injector",
-  "pyq": 0
- },
- {
-  "subject": "neurology",
-  "id": "neurology-driving-fitness",
-  "title": "Fitness to Drive and Work in Neurological Disease",
-  "frequency": "less-common",
-  "scope": "Epilepsy, stroke, syncope; Indian MV rules and certification",
-  "pyq": 0
- },
- {
-  "subject": "psychiatry",
-  "id": "stress-burnout-doctors",
-  "title": "Stress and Burnout in Health Professionals",
-  "frequency": "less-common",
-  "scope": "Recognition, self-care, workplace measures",
-  "pyq": 0
- },
- {
-  "subject": "musculoskeletal",
-  "id": "backache-pregnancy",
-  "title": "Musculoskeletal Pain in Pregnancy",
-  "frequency": "less-common",
-  "scope": "Pelvic girdle pain, CTS, safe analgesia",
-  "pyq": 0
- },
- {
-  "subject": "dermatology",
-  "id": "erythroderma",
-  "title": "Erythroderma",
-  "frequency": "less-common",
-  "scope": "Causes, admission",
-  "pyq": 0
- },
- {
-  "subject": "emergency",
-  "id": "heat-stroke-community",
-  "title": "Heat Action Plans and Community Heat Illness Prevention",
-  "frequency": "less-common",
-  "scope": "Heat waves, cooling centres",
-  "pyq": 0
- },
- {
-  "subject": "renal-urology",
-  "id": "hyperuricaemia-kidney",
-  "title": "Uric Acid, Gout and the Kidney",
-  "frequency": "less-common",
-  "scope": "Urate nephropathy, stones, asymptomatic hyperuricaemia",
-  "pyq": 0
- },
- {
-  "subject": "psychiatry",
-  "id": "catatonia",
-  "title": "Catatonia",
-  "frequency": "less-common",
-  "scope": "Recognition, lorazepam challenge, causes",
-  "pyq": 0
- },
- {
-  "subject": "eye-ent",
-  "id": "optic-neuritis-papilloedema",
-  "title": "Optic Disc Swelling: Optic Neuritis and Papilloedema",
-  "frequency": "less-common",
-  "scope": "Differentiation, causes",
-  "pyq": 0
- },
- {
-  "subject": "surgery-office",
-  "id": "cyst-abscess-neck",
-  "title": "Thyroglossal Cyst and Branchial Cyst",
-  "frequency": "less-common",
-  "scope": "Clinical features, referral",
-  "pyq": 0
- },
- {
-  "subject": "gynaecology",
-  "id": "vaginismus",
-  "title": "Vaginismus and Non-Consummation",
-  "frequency": "less-common",
-  "scope": "Counselling, referral",
-  "pyq": 0
- },
- {
-  "subject": "neurology",
-  "id": "transient-global-amnesia",
-  "title": "Transient Loss of Memory and Altered Behaviour Episodes",
-  "frequency": "less-common",
-  "scope": "TGA, complex partial seizures, dissociative episodes",
-  "pyq": 0
- },
- {
-  "subject": "psychiatry",
-  "id": "domestic-violence-mental-health",
-  "title": "Mental Health Consequences of Domestic Violence",
-  "frequency": "less-common",
-  "scope": "Screening, support, referral",
-  "pyq": 0
- },
- {
-  "subject": "dermatology",
-  "id": "cosmetology-basics",
-  "title": "Cosmetic Concerns in Primary Care",
-  "frequency": "less-common",
-  "scope": "Chemical peels, safe cosmetics",
-  "pyq": 0
- },
- {
-  "subject": "psychiatry",
-  "id": "somatisation-culture",
-  "title": "Culture-Bound and Somatic Presentations in Indian Practice",
-  "frequency": "less-common",
-  "scope": "Somatic idioms of distress, approach",
-  "pyq": 0
- },
- {
-  "subject": "dermatology",
-  "id": "larva-migrans-tropical-skin",
-  "title": "Cutaneous Larva Migrans and Tropical Skin Infections",
-  "frequency": "less-common",
-  "scope": "Diagnosis, ivermectin/albendazole",
-  "pyq": 0
- },
- {
-  "subject": "neurology",
-  "id": "cluster-headache",
-  "title": "Cluster Headache and Trigeminal Autonomic Cephalalgias",
-  "frequency": "less-common",
-  "scope": "Diagnosis, oxygen, triptans, verapamil",
-  "pyq": 0
- },
- {
-  "subject": "renal-urology",
-  "id": "hypertension-renal",
-  "title": "Renovascular and Renal Parenchymal Hypertension",
-  "frequency": "less-common",
-  "scope": "Clues, imaging, ACEi caution",
-  "pyq": 0
- },
- {
-  "subject": "eye-ent",
-  "id": "vernal-keratoconjunctivitis",
-  "title": "Vernal Keratoconjunctivitis",
-  "frequency": "less-common",
-  "scope": "Children, steroid hazards",
-  "pyq": 0
- },
- {
-  "subject": "neurology",
-  "id": "facial-palsy-differentials",
-  "title": "Facial Weakness Beyond Bell's Palsy",
-  "frequency": "less-common",
-  "scope": "UMN vs LMN, Ramsay Hunt, stroke, Lyme, leprosy",
-  "pyq": 0
- },
- {
-  "subject": "pediatrics",
-  "id": "childhood-hiv",
-  "title": "HIV in Children",
-  "frequency": "less-common",
-  "scope": "EID, ART, cotrimoxazole",
-  "pyq": 0
- },
- {
-  "subject": "dermatology",
-  "id": "pompholyx-dyshidrosis",
-  "title": "Pompholyx and Dyshidrotic Eczema",
-  "frequency": "less-common",
-  "scope": "Treatment",
-  "pyq": 0
- },
- {
-  "subject": "pediatrics",
-  "id": "sleep-problems-children",
-  "title": "Sleep Problems in Children",
-  "frequency": "less-common",
-  "scope": "Night terrors, OSA, sleep hygiene",
-  "pyq": 0
- },
- {
-  "subject": "infectious-fever",
-  "id": "pkdl",
-  "title": "Post-Kala-Azar Dermal Leishmaniasis",
-  "frequency": "uncommon",
-  "scope": "Diagnosis, treatment",
-  "pyq": 0
- },
- {
-  "subject": "cardiovascular",
-  "id": "cardio-oncology",
-  "title": "Cardiac Effects of Cancer Therapy",
-  "frequency": "uncommon",
-  "scope": "Anthracycline, monitoring",
-  "pyq": 0
- },
- {
-  "subject": "infectious-fever",
-  "id": "cryptococcosis-histoplasmosis",
-  "title": "Cryptococcal and Histoplasma Infections",
-  "frequency": "uncommon",
-  "scope": "HIV, diagnosis",
-  "pyq": 0
- },
- {
-  "subject": "geriatrics-ethics",
-  "id": "elderly-driving",
-  "title": "Older Drivers and Functional Fitness",
-  "frequency": "uncommon",
-  "scope": "Assessment, advice",
-  "pyq": 0
- },
- {
   "subject": "gynaecology",
   "id": "contraception-counselling-choice",
   "title": "Choosing a Contraceptive: A Structured Counselling Visit",
@@ -8424,6 +8160,206 @@
   "pyq": 0
  },
  {
+  "subject": "symptom-approach",
+  "id": "night-sweats",
+  "title": "Excessive Sweating and Night Sweats",
+  "frequency": "less-common",
+  "scope": "TB, lymphoma, menopause, hyperthyroidism",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "ckd-conservative-care",
+  "title": "Conservative Kidney Management and Renal Palliative Care",
+  "frequency": "less-common",
+  "scope": "Symptom control, decision making in elderly",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "sports-overuse",
+  "title": "Overuse Injuries in Runners and Athletes",
+  "frequency": "less-common",
+  "scope": "Shin splints, stress fractures, ITB syndrome",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "maternal-death-review",
+  "title": "Maternal Death Review and Surveillance",
+  "frequency": "less-common",
+  "scope": "MDSR, process",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "pica-lead",
+  "title": "Pica and Lead Exposure",
+  "frequency": "less-common",
+  "scope": "Iron, lead screening",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "anaphylaxis-food-allergy",
+  "title": "Severe Allergic Reactions in Children",
+  "frequency": "less-common",
+  "scope": "Food allergy, adrenaline auto-injector",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "neurology-driving-fitness",
+  "title": "Fitness to Drive and Work in Neurological Disease",
+  "frequency": "less-common",
+  "scope": "Epilepsy, stroke, syncope; Indian MV rules and certification",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "stress-burnout-doctors",
+  "title": "Stress and Burnout in Health Professionals",
+  "frequency": "less-common",
+  "scope": "Recognition, self-care, workplace measures",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "backache-pregnancy",
+  "title": "Musculoskeletal Pain in Pregnancy",
+  "frequency": "less-common",
+  "scope": "Pelvic girdle pain, CTS, safe analgesia",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "erythroderma",
+  "title": "Erythroderma",
+  "frequency": "less-common",
+  "scope": "Causes, admission",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "hyperuricaemia-kidney",
+  "title": "Uric Acid, Gout and the Kidney",
+  "frequency": "less-common",
+  "scope": "Urate nephropathy, stones, asymptomatic hyperuricaemia",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "catatonia",
+  "title": "Catatonia",
+  "frequency": "less-common",
+  "scope": "Recognition, lorazepam challenge, causes",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "optic-neuritis-papilloedema",
+  "title": "Optic Disc Swelling: Optic Neuritis and Papilloedema",
+  "frequency": "less-common",
+  "scope": "Differentiation, causes",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "cyst-abscess-neck",
+  "title": "Thyroglossal Cyst and Branchial Cyst",
+  "frequency": "less-common",
+  "scope": "Clinical features, referral",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "vaginismus",
+  "title": "Vaginismus and Non-Consummation",
+  "frequency": "less-common",
+  "scope": "Counselling, referral",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "transient-global-amnesia",
+  "title": "Transient Loss of Memory and Altered Behaviour Episodes",
+  "frequency": "less-common",
+  "scope": "TGA, complex partial seizures, dissociative episodes",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "domestic-violence-mental-health",
+  "title": "Mental Health Consequences of Domestic Violence",
+  "frequency": "less-common",
+  "scope": "Screening, support, referral",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "cosmetology-basics",
+  "title": "Cosmetic Concerns in Primary Care",
+  "frequency": "less-common",
+  "scope": "Chemical peels, safe cosmetics",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "somatisation-culture",
+  "title": "Culture-Bound and Somatic Presentations in Indian Practice",
+  "frequency": "less-common",
+  "scope": "Somatic idioms of distress, approach",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "larva-migrans-tropical-skin",
+  "title": "Cutaneous Larva Migrans and Tropical Skin Infections",
+  "frequency": "less-common",
+  "scope": "Diagnosis, ivermectin/albendazole",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "cluster-headache",
+  "title": "Cluster Headache and Trigeminal Autonomic Cephalalgias",
+  "frequency": "less-common",
+  "scope": "Diagnosis, oxygen, triptans, verapamil",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "hypertension-renal",
+  "title": "Renovascular and Renal Parenchymal Hypertension",
+  "frequency": "less-common",
+  "scope": "Clues, imaging, ACEi caution",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "vernal-keratoconjunctivitis",
+  "title": "Vernal Keratoconjunctivitis",
+  "frequency": "less-common",
+  "scope": "Children, steroid hazards",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "childhood-hiv",
+  "title": "HIV in Children",
+  "frequency": "less-common",
+  "scope": "EID, ART, cotrimoxazole",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "sleep-problems-children",
+  "title": "Sleep Problems in Children",
+  "frequency": "less-common",
+  "scope": "Night terrors, OSA, sleep hygiene",
+  "pyq": 0
+ },
+ {
   "subject": "geriatrics-ethics",
   "id": "sexual-health-elderly",
   "title": "Sexual Health in Later Life",
@@ -8869,6 +8805,30 @@
   "title": "Mass-Gathering Medicine: Melas, Yatras and Marathons",
   "frequency": "less-common",
   "scope": "Risk assessment, first-aid posts, stampede, surveillance, heat plans; leave triage categories to mass casualty",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "cardio-oncology",
+  "title": "Cardiac Effects of Cancer Therapy",
+  "frequency": "uncommon",
+  "scope": "Anthracycline, monitoring",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "cryptococcosis-histoplasmosis",
+  "title": "Cryptococcal and Histoplasma Infections",
+  "frequency": "uncommon",
+  "scope": "HIV, diagnosis",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "elderly-driving",
+  "title": "Older Drivers and Functional Fitness",
+  "frequency": "uncommon",
+  "scope": "Assessment, advice",
   "pyq": 0
  },
  {

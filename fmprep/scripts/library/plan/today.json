@@ -1,454 +1,440 @@
 [
  {
-  "subject": "geriatrics-ethics",
-  "batch": "b09",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b09.md",
-  "topics": [
-   {
-    "id": "geriatrics-ethics-loneliness-elderly",
-    "title": "Social Isolation and Loneliness in the Elderly",
-    "pyq": 0
-   },
-   {
-    "id": "geriatrics-ethics-senior-citizen-schemes",
-    "title": "Government Schemes for Senior Citizens",
-    "pyq": 0
-   },
-   {
-    "id": "geriatrics-ethics-dementia-capacity-legal",
-    "title": "Guardianship and Legal Issues in Dementia",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "fm-principles",
-  "batch": "b10",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-fm-principles-b10.md",
-  "topics": [
-   {
-    "id": "fm-principles-communication-cultural",
-    "title": "Cultural Competence and Communication in Diverse Settings",
-    "pyq": 0
-   },
-   {
-    "id": "fm-principles-teaching-learning-fm",
-    "title": "Teaching and Learning in Family Medicine",
-    "pyq": 0
-   },
-   {
-    "id": "fm-principles-complementary-medicine",
-    "title": "AYUSH and Complementary Medicine: Integrative Practice",
-    "pyq": 0
-   },
-   {
-    "id": "fm-principles-health-insurance",
-    "title": "Health Financing and Insurance for Patients",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "respiratory",
-  "batch": "b17",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-respiratory-b17.md",
-  "topics": [
-   {
-    "id": "respiratory-pneumoconiosis-compensation",
-    "title": "Silicosis and Pneumoconiosis Compensation",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "infectious-fever",
-  "batch": "b33",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-infectious-fever-b33.md",
-  "topics": [
-   {
-    "id": "infectious-fever-outbreak-prone-infections",
-    "title": "Nipah, Mpox and Outbreak-Prone Infections in India",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "renal-urology",
-  "batch": "b15",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b15.md",
-  "topics": [
-   {
-    "id": "renal-urology-renal-bladder-cancer",
-    "title": "Renal and Bladder Cancers",
-    "pyq": 0
-   },
-   {
-    "id": "renal-urology-neurogenic-bladder",
-    "title": "Neurogenic Bladder and Clean Intermittent Catheterisation",
-    "pyq": 0
-   },
-   {
-    "id": "renal-urology-testicular-lumps-cancer",
-    "title": "Testicular Lumps and Testicular Cancer",
-    "pyq": 0
-   },
-   {
-    "id": "renal-urology-kidney-disease-pregnancy",
-    "title": "Kidney Disease in Pregnancy",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "renal-urology",
+  "subject": "gynaecology",
   "batch": "b16",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b16.md",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b16.md",
   "topics": [
    {
-    "id": "renal-urology-renal-tb",
-    "title": "Genitourinary Tuberculosis",
+    "id": "gynaecology-contraception-counselling-choice",
+    "title": "Choosing a Contraceptive: A Structured Counselling Visit",
+    "pyq": 0
+   },
+   {
+    "id": "gynaecology-contraception-medical-conditions",
+    "title": "Contraception in Women with Medical Disease",
+    "pyq": 0
+   },
+   {
+    "id": "gynaecology-injectable-implant-contraception",
+    "title": "DMPA Injections and Contraceptive Implants",
+    "pyq": 0
+   },
+   {
+    "id": "gynaecology-missed-pill-problems",
+    "title": "Pill Problems: Missed Pills, Breakthrough Bleeding and Interactions",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "musculoskeletal",
+  "batch": "b15",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b15.md",
+  "topics": [
+   {
+    "id": "musculoskeletal-lumbar-canal-stenosis",
+    "title": "Lumbar Canal Stenosis",
+    "pyq": 0
+   },
+   {
+    "id": "musculoskeletal-systemic-lupus",
+    "title": "Systemic Lupus Erythematosus in Primary Care",
+    "pyq": 0
+   },
+   {
+    "id": "musculoskeletal-ankylosing-spondylitis",
+    "title": "Axial Spondyloarthritis",
+    "pyq": 0
+   },
+   {
+    "id": "musculoskeletal-acute-monoarthritis",
+    "title": "The Acutely Hot Swollen Joint",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "pediatrics",
-  "batch": "b18",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b18.md",
+  "batch": "b19",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-pediatrics-b19.md",
   "topics": [
    {
-    "id": "pediatrics-childhood-hypertension",
-    "title": "Hypertension in Children",
+    "id": "pediatrics-newborn-examination",
+    "title": "Head-to-Toe Newborn Examination and Discharge Check",
     "pyq": 0
    },
    {
-    "id": "pediatrics-mumps-pertussis-diphtheria",
-    "title": "Pertussis and Diphtheria",
+    "id": "pediatrics-paediatric-pneumonia",
+    "title": "Pneumonia in Children",
     "pyq": 0
    },
    {
-    "id": "pediatrics-neonatal-hypoglycaemia",
-    "title": "Neonatal Hypoglycaemia and Infant of Diabetic Mother",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "surgery-office",
-  "batch": "b15",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b15.md",
-  "topics": [
-   {
-    "id": "surgery-office-stoma-care",
-    "title": "Stoma Care",
+    "id": "pediatrics-febrile-infant-under-3-months",
+    "title": "Fever in Infants Under Three Months",
     "pyq": 0
    },
    {
-    "id": "surgery-office-day-care-surgery",
-    "title": "Day-Care Surgery Selection and Discharge",
-    "pyq": 0
-   },
-   {
-    "id": "surgery-office-thyroid-surgery-followup",
-    "title": "Follow-up After Thyroid and Neck Surgery",
-    "pyq": 0
-   },
-   {
-    "id": "surgery-office-cancer-surgery-followup",
-    "title": "Cancer Survivorship After Surgery",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "neurology",
-  "batch": "b14",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b14.md",
-  "topics": [
-   {
-    "id": "neurology-multiple-sclerosis-nmo",
-    "title": "Multiple Sclerosis and Neuromyelitis Optica",
-    "pyq": 0
-   },
-   {
-    "id": "neurology-motor-neuron-disease",
-    "title": "Motor Neuron Disease",
-    "pyq": 0
-   },
-   {
-    "id": "neurology-myopathy",
-    "title": "Myopathies and Muscular Dystrophies",
-    "pyq": 0
-   },
-   {
-    "id": "neurology-brain-tumours",
-    "title": "Brain Tumours and Raised Intracranial Pressure",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "neurology",
-  "batch": "b15",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b15.md",
-  "topics": [
-   {
-    "id": "neurology-idiopathic-intracranial-hypertension",
-    "title": "Idiopathic Intracranial Hypertension",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "musculoskeletal",
-  "batch": "b13",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b13.md",
-  "topics": [
-   {
-    "id": "musculoskeletal-joint-hypermobility",
-    "title": "Joint Hypermobility",
-    "pyq": 0
-   },
-   {
-    "id": "musculoskeletal-bone-tumours",
-    "title": "Bone Tumours and Metastatic Bone Disease",
-    "pyq": 0
-   },
-   {
-    "id": "musculoskeletal-sacroiliitis-coccydynia",
-    "title": "Coccydynia and Sacroiliac Pain",
-    "pyq": 0
-   },
-   {
-    "id": "musculoskeletal-dupuytren-hand-deformities",
-    "title": "Dupuytren's Contracture and Hand Deformities",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "musculoskeletal",
-  "batch": "b14",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-musculoskeletal-b14.md",
-  "topics": [
-   {
-    "id": "musculoskeletal-paget-osteomalacia",
-    "title": "Osteomalacia and Paget's Disease",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "dermatology",
-  "batch": "b10",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b10.md",
-  "topics": [
-   {
-    "id": "dermatology-bullous-disorders",
-    "title": "Vesiculobullous Disorders: Pemphigus and Pemphigoid",
-    "pyq": 0
-   },
-   {
-    "id": "dermatology-skin-cancers",
-    "title": "Skin Cancers and Suspicious Lesions",
-    "pyq": 0
-   },
-   {
-    "id": "dermatology-hyperhidrosis",
-    "title": "Hyperhidrosis and Bromhidrosis",
-    "pyq": 0
-   },
-   {
-    "id": "dermatology-cutaneous-tb",
-    "title": "Cutaneous Tuberculosis and Atypical Mycobacteria",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "dermatology",
-  "batch": "b11",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b11.md",
-  "topics": [
-   {
-    "id": "dermatology-cutaneous-vasculitis-purpura",
-    "title": "Cutaneous Vasculitis and Purpura",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "preventive",
-  "batch": "b12",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-preventive-b12.md",
-  "topics": [
-   {
-    "id": "preventive-tb-mukt-bharat-community",
-    "title": "TB Elimination: Community Engagement and Ni-kshay",
-    "pyq": 0
-   },
-   {
-    "id": "preventive-hepatitis-programme",
-    "title": "National Viral Hepatitis Control Programme",
-    "pyq": 0
-   },
-   {
-    "id": "preventive-rabies-programme",
-    "title": "National Rabies Control Programme",
-    "pyq": 0
-   },
-   {
-    "id": "preventive-health-economics",
-    "title": "Health Economics and Cost-Effectiveness",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "gynaecology",
-  "batch": "b14",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b14.md",
-  "topics": [
-   {
-    "id": "gynaecology-genital-tb",
-    "title": "Female Genital Tuberculosis",
-    "pyq": 0
-   },
-   {
-    "id": "gynaecology-precocious-delayed-puberty-girls",
-    "title": "Puberty Problems in Girls",
-    "pyq": 0
-   },
-   {
-    "id": "gynaecology-gynae-cancer-endometrium",
-    "title": "Endometrial Hyperplasia and Cancer",
-    "pyq": 0
-   },
-   {
-    "id": "gynaecology-transgender-health",
-    "title": "Gender-Diverse and Transgender Health",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "gynaecology",
-  "batch": "b15",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gynaecology-b15.md",
-  "topics": [
-   {
-    "id": "gynaecology-urogenital-fistula",
-    "title": "Obstetric Fistula",
-    "pyq": 0
-   },
-   {
-    "id": "gynaecology-post-hysterectomy-care",
-    "title": "Care After Hysterectomy and Gynaecological Surgery",
-    "pyq": 0
-   }
-  ]
- },
- {
-  "subject": "psychiatry",
-  "batch": "b15",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b15.md",
-  "topics": [
-   {
-    "id": "psychiatry-intellectual-disability",
-    "title": "Intellectual Disability",
-    "pyq": 0
-   },
-   {
-    "id": "psychiatry-gambling-internet-addiction",
-    "title": "Behavioural Addictions: Internet, Gaming and Gambling",
+    "id": "pediatrics-growth-chart-interpretation",
+    "title": "Plotting and Reading Growth Charts",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "obstetrics",
-  "batch": "b15",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b15.md",
+  "batch": "b16",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-obstetrics-b16.md",
   "topics": [
    {
-    "id": "obstetrics-stillbirth-iufd",
-    "title": "Intrauterine Fetal Death and Stillbirth",
+    "id": "obstetrics-antihypertensives-pregnancy",
+    "title": "Antihypertensive Drugs in Pregnancy and Postpartum",
     "pyq": 0
    },
    {
-    "id": "obstetrics-epilepsy-pregnancy",
-    "title": "Epilepsy in Pregnancy",
+    "id": "obstetrics-preeclampsia-prevention-screening",
+    "title": "Preventing Pre-eclampsia: Risk Screening, Aspirin and Calcium",
     "pyq": 0
    },
    {
-    "id": "obstetrics-vte-pregnancy",
-    "title": "Venous Thromboembolism in Pregnancy and Puerperium",
+    "id": "obstetrics-gdm-diet-insulin",
+    "title": "Treating Gestational Diabetes: Meal Plan, Metformin and Insulin",
     "pyq": 0
    },
    {
-    "id": "obstetrics-respectful-maternity-care",
-    "title": "Respectful Maternity Care and Birth Companion",
+    "id": "obstetrics-pregestational-diabetes",
+    "title": "Pregnancy in Women with Existing Diabetes",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "endocrine",
+  "batch": "b17",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-endocrine-b17.md",
+  "topics": [
+   {
+    "id": "endocrine-metformin-practice",
+    "title": "Metformin in Practice",
+    "pyq": 0
+   },
+   {
+    "id": "endocrine-sulfonylureas-pioglitazone-dpp4",
+    "title": "Sulfonylureas, Pioglitazone, Gliptins and Glitazars in Indian Practice",
+    "pyq": 0
+   },
+   {
+    "id": "endocrine-sglt2-safety",
+    "title": "SGLT2 Inhibitors in Diabetes: Starting Safely",
+    "pyq": 0
+   },
+   {
+    "id": "endocrine-insulin-technique-storage",
+    "title": "Insulin Injection Technique, Storage and Devices",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "eye-ent",
-  "batch": "b18",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b18.md",
+  "batch": "b19",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-eye-ent-b19.md",
   "topics": [
    {
-    "id": "eye-ent-facial-nerve-palsy-ent",
-    "title": "Facial Nerve Palsy: ENT Causes",
+    "id": "eye-ent-acute-angle-closure",
+    "title": "Acute Angle-Closure Glaucoma",
     "pyq": 0
    },
    {
-    "id": "eye-ent-deep-neck-infections",
-    "title": "Deep Neck Space Infections and Ludwig's Angina",
+    "id": "eye-ent-bppv-epley",
+    "title": "Benign Paroxysmal Positional Vertigo and Repositioning",
     "pyq": 0
    },
    {
-    "id": "eye-ent-temporomandibular-disorders",
-    "title": "Temporomandibular Joint Disorders",
+    "id": "eye-ent-cataract-surgery-care",
+    "title": "Cataract Surgery: Timing, Lens Choice and After-Care",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "symptom-approach",
-  "batch": "b10",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-symptom-approach-b10.md",
+  "batch": "b11",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-symptom-approach-b11.md",
   "topics": [
    {
-    "id": "symptom-approach-hiccups",
-    "title": "Hiccups",
+    "id": "symptom-approach-cbc-peripheral-smear",
+    "title": "Reading the Complete Blood Count and Peripheral Smear",
     "pyq": 0
    },
    {
-    "id": "symptom-approach-dry-mouth-taste",
-    "title": "Dry Mouth and Taste Disturbance",
+    "id": "symptom-approach-thrombocytopenia-itp",
+    "title": "Low Platelet Count and Immune Thrombocytopenia in Adults",
     "pyq": 0
    },
    {
-    "id": "symptom-approach-oropharyngeal-dysphagia-elderly",
-    "title": "Swallowing Difficulty in the Elderly",
+    "id": "symptom-approach-oral-iron-therapy",
+    "title": "Oral Iron Therapy: Choosing, Dosing and Treatment Failure",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "cardiovascular",
+  "batch": "b17",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-cardiovascular-b17.md",
+  "topics": [
+   {
+    "id": "cardiovascular-bp-measurement-home-ambulatory",
+    "title": "Home, Ambulatory and Office BP Measurement",
+    "pyq": 0
+   },
+   {
+    "id": "cardiovascular-raas-inhibitors-practice",
+    "title": "ACE Inhibitors, ARBs and ARNI in Practice",
+    "pyq": 0
+   },
+   {
+    "id": "cardiovascular-beta-blockers-practice",
+    "title": "Beta-Blockers in Practice",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "surgery-office",
+  "batch": "b16",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-surgery-office-b16.md",
+  "topics": [
+   {
+    "id": "surgery-office-haemorrhoids",
+    "title": "Haemorrhoids: Office and Surgical Treatment",
+    "pyq": 0
+   },
+   {
+    "id": "surgery-office-anal-fissure",
+    "title": "Anal Fissure",
+    "pyq": 0
+   },
+   {
+    "id": "surgery-office-inguinal-hernia",
+    "title": "Inguinal and Femoral Hernia: Repair Choice and After-Care",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "renal-urology",
+  "batch": "b17",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-renal-urology-b17.md",
+  "topics": [
+   {
+    "id": "renal-urology-ckd-diet",
+    "title": "Diet in Chronic Kidney Disease: Indian Plates",
+    "pyq": 0
+   },
+   {
+    "id": "renal-urology-ckd-drug-protection",
+    "title": "Slowing CKD: SGLT2 Inhibitors, RAAS Blockade and Finerenone",
+    "pyq": 0
+   },
+   {
+    "id": "renal-urology-egfr-acr-interpretation",
+    "title": "Interpreting Creatinine, eGFR, Cystatin C and Urine ACR",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "fm-principles",
+  "batch": "b11",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-fm-principles-b11.md",
+  "topics": [
+   {
+    "id": "fm-principles-multimorbidity",
+    "title": "Caring for the Patient with Multimorbidity",
+    "pyq": 0
+   },
+   {
+    "id": "fm-principles-shared-decision-making",
+    "title": "Shared Decision-Making and Explaining Risk",
+    "pyq": 0
+   },
+   {
+    "id": "fm-principles-quaternary-prevention",
+    "title": "Quaternary Prevention, Overdiagnosis and Overtreatment",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "infectious-fever",
+  "batch": "b34",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-infectious-fever-b34.md",
+  "topics": [
+   {
+    "id": "infectious-fever-monsoon-fever-test-timing",
+    "title": "Monsoon Fever Clinic: Ordering Tests by Day of Illness",
+    "pyq": 0
+   },
+   {
+    "id": "infectious-fever-severe-malaria",
+    "title": "Severe and Complicated Malaria",
+    "pyq": 0
+   },
+   {
+    "id": "infectious-fever-vivax-radical-cure",
+    "title": "Vivax Relapse and Radical Cure",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "preventive",
+  "batch": "b13",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-preventive-b13.md",
+  "topics": [
+   {
+    "id": "preventive-screening-schedule-adult",
+    "title": "Periodic Health Examination: What to Check at Each Age",
+    "pyq": 0
+   },
+   {
+    "id": "preventive-vaccines-chronic-disease-immunocompromised",
+    "title": "Vaccination in Chronic Disease and Immunosuppression",
+    "pyq": 0
+   },
+   {
+    "id": "preventive-physical-activity-guidelines",
+    "title": "Physical Activity: Guidelines and Prescription for Prevention",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "batch": "b10",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-geriatrics-ethics-b10.md",
+  "topics": [
+   {
+    "id": "geriatrics-ethics-physiology-ageing-atypical",
+    "title": "Normal Ageing and Atypical Presentation of Illness",
+    "pyq": 0
+   },
+   {
+    "id": "geriatrics-ethics-hypertension-very-old",
+    "title": "Treating Hypertension After 80",
+    "pyq": 0
+   },
+   {
+    "id": "geriatrics-ethics-diabetes-frail-elderly",
+    "title": "Diabetes in the Frail Older Adult",
     "pyq": 0
    }
   ]
  },
  {
   "subject": "emergency",
-  "batch": "b10",
-  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b10.md",
+  "batch": "b11",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-emergency-b11.md",
   "topics": [
    {
-    "id": "emergency-bee-wasp-stings",
-    "title": "Bites and Stings: Bees, Wasps and Centipedes",
+    "id": "emergency-poisoning-general-approach",
+    "title": "The Unknown Poisoning: Toxidromes and General Approach",
     "pyq": 0
    },
    {
-    "id": "emergency-methanol-toxic-alcohol",
-    "title": "Methanol and Toxic Alcohol Poisoning",
+    "id": "emergency-organophosphate-carbamate",
+    "title": "Organophosphate and Carbamate Poisoning",
+    "pyq": 0
+   },
+   {
+    "id": "emergency-antivenom-in-practice",
+    "title": "Giving Antivenom: Dose, Reactions and Repeat Decisions",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "psychiatry",
+  "batch": "b16",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-psychiatry-b16.md",
+  "topics": [
+   {
+    "id": "psychiatry-generalised-anxiety",
+    "title": "Generalised Anxiety Disorder",
+    "pyq": 0
+   },
+   {
+    "id": "psychiatry-treatment-resistant-depression",
+    "title": "Depression Not Getting Better",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "respiratory",
+  "batch": "b18",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-respiratory-b18.md",
+  "topics": [
+   {
+    "id": "respiratory-tb-diagnostic-tests",
+    "title": "TB Diagnostics: Smear, CBNAAT, Truenat, LPA and Culture",
+    "pyq": 0
+   },
+   {
+    "id": "respiratory-first-line-att-drugs",
+    "title": "First-Line Anti-TB Drugs: Pharmacology, Dosing and Side Effects",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "gastro-hepatology",
+  "batch": "b16",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-gastro-hepatology-b16.md",
+  "topics": [
+   {
+    "id": "gastro-hepatology-gerd-refractory",
+    "title": "GERD: PPI Trial, Refractory Symptoms and Extra-Oesophageal Reflux",
+    "pyq": 0
+   },
+   {
+    "id": "gastro-hepatology-chronic-constipation",
+    "title": "Chronic Constipation in Adults: Subtypes and Stepwise Treatment",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "neurology",
+  "batch": "b16",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-neurology-b16.md",
+  "topics": [
+   {
+    "id": "neurology-migraine-women",
+    "title": "Migraine in Women: Menstrual, Pregnancy and Contraception Issues",
+    "pyq": 0
+   },
+   {
+    "id": "neurology-first-seizure-adult",
+    "title": "The First Unprovoked Seizure in an Adult",
+    "pyq": 0
+   }
+  ]
+ },
+ {
+  "subject": "dermatology",
+  "batch": "b12",
+  "prompt": "/tmp/claude-0/s/999946136434/scratchpad/lib-dermatology-b12.md",
+  "topics": [
+   {
+    "id": "dermatology-cellulitis-mimics-stasis",
+    "title": "Stasis Dermatitis and the Red Leg That Is Not Cellulitis",
+    "pyq": 0
+   },
+   {
+    "id": "dermatology-antihistamines-practice",
+    "title": "Antihistamines in Practice",
     "pyq": 0
    }
   ]

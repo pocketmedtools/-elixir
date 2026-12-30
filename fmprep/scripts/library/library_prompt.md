@@ -84,6 +84,8 @@ Revision notes section titles, in answer order, chosen from: "Definition and key
 
 ## Accuracy rules
 
+- Before writing each topic, grep src/content for its main terms. If an existing topic already covers most of your scope, don't repeat it: go deeper on what it lacks (named clinical question, drugs, special groups, cases) and say in your report that it overlaps. Hard limit 16 sections.
+
 - Most guideline sites are blocked here. Use a few web searches for the facts most likely to have changed (new guideline editions, first-line drugs, Indian programme and legal changes); don't retry blocked pages; spend your effort on writing.
 - `references` lists where a reader should confirm the topic. List only documents you are sure exist, with the edition or year you are sure of.
 - If your topic disagrees with an existing topic on a dose, cut-off or legal rule, don't edit the other topic; report it.
