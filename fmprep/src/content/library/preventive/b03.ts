@@ -137,7 +137,7 @@ topics.push({
         "India's **HDI is 0.685, rank 130 of 193 countries** (HDR 2025, data year 2023) - in the medium human development group. [UNDP HDR 2025]",
         "**Gender Inequality Index** uses **MMR, adolescent birth rate**, share of parliamentary seats, secondary education and labour-force participation; the **Gender Development Index** is the female-to-male HDI ratio. [UNDP HDR 2025]",
         "The **Multidimensional Poverty Index** covers health, education and living standard; NITI Aayog's national MPI (12 indicators, adding maternal health and bank account) showed poverty falling from **29.17% (2013-14) to 11.28% (2022-23)**. [NITI Aayog 2024]",
-        "**Health policy indicator** for India: government health expenditure about **1.84% of GDP** and **out-of-pocket expenditure about 39% of total health expenditure** (NHA 2021-22), against the NHP 2017 target of 2.5% of GDP. [NHA 2021-22] [NHP 2017]",
+        "**Health policy indicator** for India: government health expenditure about **1.43% of GDP** and **out-of-pocket expenditure 42.7% of total health expenditure** (NHA 2023-24), against the NHP 2017 target of 2.5% of GDP. [NHA 2023-24] [NHP 2017]",
       ],
     },
     {

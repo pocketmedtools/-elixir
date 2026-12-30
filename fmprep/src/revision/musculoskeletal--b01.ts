@@ -401,7 +401,7 @@ const revision: RevisionSet = {
             ["Enoxaparin", "40 mg SC once daily (20 mg if CrCl under 30)", "28-35 days", "Bleeding; time with spinal"],
             ["Zoledronic acid", "5 mg IV over 15 min or more", "Yearly, 3 years", "Hypocalcaemia; avoid if eGFR under 35"],
             ["Denosumab", "60 mg SC 6-monthly", "Long-term", "Rebound fractures if stopped"],
-            ["Cholecalciferol", "60,000 IU weekly x 8, then 800-2000 IU daily", "Long-term", "Hypercalcaemia if excessive"],
+            ["Cholecalciferol", "60,000 IU weekly x 8, then 1000-2000 IU daily", "Long-term", "Hypercalcaemia if excessive"],
           ],
         },
         {

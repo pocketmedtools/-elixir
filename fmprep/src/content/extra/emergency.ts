@@ -280,7 +280,7 @@ const topics: Topic[] = [
         id: "emergency-head-injury-q4",
         stem: "In a head-injured patient with an expanding haematoma awaiting transfer, which measure is NOT recommended?",
         options: [
-          "Mannitol 0.5-1 g/kg IV over 15-20 minutes for signs of herniation",
+          "Mannitol 0.25-1 g/kg IV over 15-20 minutes for signs of herniation",
           "Head elevation to 30 degrees with the neck neutral",
           "Methylprednisolone to reduce cerebral oedema",
           "Maintaining systolic blood pressure at or above 100-110 mmHg",

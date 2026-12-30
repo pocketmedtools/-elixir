@@ -669,7 +669,7 @@ topics.push({
         "**Never reuse needles** - reuse blunts the tip and is linked to lipohypertrophy; dispose in a sharps container or rigid bottle. [FITTER 2024]",
         "**Storage**: unopened at **2-8 degrees C** (never frozen); in-use pen at room temperature below 30 degrees C for **28 days** (glargine, human), **42 days** (detemir), **56 days** (degludec). [Product labels]",
         "In hot climates without refrigeration, use an **earthen pot (matka) or clay cooler** and keep insulin away from sunlight and car dashboards. [RSSDI-ESI 2022]",
-        "**Syringes** must match concentration (U-40 vs U-100) - a mismatch gives a 2.5-fold dosing error; U-40 vials remain in some Indian markets. [RSSDI-ESI 2022]",
+        "**Syringes** must match concentration (U-40 vs U-100) - a mismatch gives a 2.5-fold dosing error; U-40 vials are common in India, and U-100 vials are also sold. [RSSDI-ESI 2022]",
       ],
     },
     {
@@ -810,7 +810,7 @@ topics.push({
     "**No meal, no bolus** - prandial insulin follows food.",
     "**4 mm, 90 degrees, 10 seconds, never reuse, rotate** - the FITTER five.",
     "Moving out of a lipohypertrophy lump? **Cut the dose 10-20%**.",
-    "**U-40 vial with U-100 syringe = 2.5-fold error**.",
+    "**U-100 vial with U-40 syringe = 2.5 times the dose; U-40 vial with U-100 syringe = only 40%**.",
     "Prandial insulin started? **Stop the sulfonylurea**.",
   ],
   mcqs: [

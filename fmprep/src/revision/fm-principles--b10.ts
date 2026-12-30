@@ -338,7 +338,7 @@ const revision: RevisionSet = {
 "fm-principles-health-insurance": {
     checked: "2026-12",
     updated: [
-      "National Health Accounts 2022-23 (May 2026): out-of-pocket share 43.4%, government share 43.7%",
+      "National Health Accounts 2023-24 (November 2026): out-of-pocket share 42.7%, government share 43.5%",
       "PM-JAY 2026: all 36 states and union territories; 13.25 crore admissions by 31 August 2026",
       "IRDAI 2024: 36-month maximum wait, 60-month moratorium, 1-hour cashless decision",
       "GST removed from individual health premiums from 22 September 2025",
@@ -350,7 +350,7 @@ const revision: RevisionSet = {
       columns: ["Heading", "What to write"],
       rows: [
         ["Functions", "Raise, pool, purchase"],
-        ["Burden", "Out-of-pocket 43.4% of health spending (2022-23)"],
+        ["Burden", "Out-of-pocket 42.7% of health spending (2023-24)"],
         ["Catastrophic", "Above 10% of consumption or 40% of capacity to pay"],
         ["PM-JAY", "Rs 5 lakh per family per year; listed inpatient care; portable; no OPD"],
         ["Seniors", "All aged 70 or more; Vay Vandana card; age is the only test"],
@@ -401,7 +401,7 @@ const revision: RevisionSet = {
     ],
     notes: {
       sections: [
-        { title: "Definition and key facts", points: ["Financing means **raise, pool, purchase**.", "**Out-of-pocket** share: 43.4% in 2022-23, from 64.2% in 2013-14.", "**Universal health coverage**: needed care without financial hardship.", "Mean hospital bill 2025: **Rs 31,484 rural, Rs 38,688 urban**."] },
+        { title: "Definition and key facts", points: ["Financing means **raise, pool, purchase**.", "**Out-of-pocket** share: 42.7% in 2023-24, from 64.2% in 2013-14.", "**Universal health coverage**: needed care without financial hardship.", "Mean hospital bill 2025: **Rs 31,484 rural, Rs 38,688 urban**."] },
         { title: "Causes and risk factors", points: ["**Catastrophic**: above 10% of consumption or 40% of capacity to pay.", "High risk: **cancer, dialysis, heart disease, injury**.", "**Missing middle**: not poor enough, not insured.", "OPD **medicines** are rarely insured."] },
         { title: "Pathophysiology", points: ["**Adverse selection**: the sick buy first.", "**Moral hazard**: insured people use more.", "**Supplier-induced demand** is highest with fee-for-service.", "A large mixed **pool** keeps premiums stable."] },
         { title: "Classification that matters", points: ["**Tax-funded**: public facilities and programmes.", "**Government insurance**: PM-JAY and State schemes.", "**Social insurance**: ESI. **Employer**: CGHS and ECHS.", "**Private**: indemnity pays the bill; fixed-benefit pays a lump sum."] },

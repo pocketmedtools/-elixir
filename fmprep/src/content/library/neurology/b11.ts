@@ -156,7 +156,7 @@ topics.push({
         "**Risk**: young, thin, female, previous PDPH, large cutting needle; **atraumatic needles cut headache from about 11% to 4%**. [Nath Lancet 2018]",
         "**Prevention**: small atraumatic needle and stylet replaced. **Bed rest and extra fluids do not prevent it** - mobilise at once. [Cochrane 2016]",
         "**Treatment**: paracetamol, NSAID, oral fluids and oral caffeine for the first 24-48 hours; **epidural blood patch** if severe or persistent. [Multisociety PDPH 2023]",
-        "**Herniation**: falling GCS, pupil change, Cushing response - stop, **mannitol 1 g/kg or hypertonic saline**, airway, neurosurgery. [Harrison 22e]",
+        "**Herniation**: falling GCS, pupil change, Cushing response - stop, **mannitol 0.25-1 g/kg or hypertonic saline**, airway, neurosurgery. [Harrison 22e]",
         "**Spinal epidural haematoma**: new back pain with leg weakness, numbness or retention - **emergency MRI**, decompress within 8-12 hours. [ASRA 2025]",
         "**Others**: back pain (up to a third), transient root pain, **sixth nerve palsy** from low pressure, iatrogenic meningitis (rare; wear a mask), subdural haematoma, epidermoid from a needle without stylet. [Harrison 22e]",
       ],
@@ -599,7 +599,7 @@ topics.push({
       heading: "Inpatient care and hydrocephalus",
       points: [
         "**Admit every suspected case**. Chart GCS, pupils, sodium, urine output, temperature and vision. [ICMR STW 2022]",
-        "**Raised pressure**: head up 30 degrees, avoid hypotonic fluid, **mannitol 0.5-1 g/kg or 3% saline** for acute worsening. [Harrison 22e]",
+        "**Raised pressure**: head up 30 degrees, avoid hypotonic fluid, **mannitol 0.25-1 g/kg or 3% saline** for acute worsening. [Harrison 22e]",
         "**Communicating hydrocephalus, alert patient**: **acetazolamide with furosemide** and close repeat imaging, or serial lumbar punctures. [INDEX-TB 2016]",
         "**Obstructive hydrocephalus or falling GCS**: urgent **external ventricular drain, ventriculoperitoneal shunt or endoscopic third ventriculostomy**. Refer early, since Vellore grade IV does poorly even with a shunt. [Palur 1991]",
         "**Low sodium**: **SIADH** (normal volume) needs fluid restriction with care; **cerebral salt wasting** (dry, high urine output) needs **saline and salt, sometimes fludrocortisone**. Never dehydrate a TBM patient - it promotes infarcts. [Harrison 22e]",

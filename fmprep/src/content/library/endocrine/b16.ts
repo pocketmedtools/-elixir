@@ -161,7 +161,7 @@ topics.push({
       points: [
         "**Treat the cause first**: lowest steroid dose, correct thyroid excess, gluten-free diet, parathyroid surgery, stop alcohol, change enzyme-inducing drugs where possible. [Standard teaching]",
         "**Calcium 1000-1200 mg per day in total**, mostly from food: milk, curd, ragi, sesame, green leaves, small fish; supplement only the shortfall. [Standard teaching]",
-        "**Vitamin D**: for deficiency give **cholecalciferol 60,000 IU weekly for 8 weeks**, then 60,000 IU monthly or 800-2000 IU daily; aim above 20-30 ng/mL. [Standard teaching]",
+        "**Vitamin D**: for deficiency give **cholecalciferol 60,000 IU weekly for 8 weeks**, then 60,000 IU monthly or 1000-2000 IU daily; aim above 20-30 ng/mL. [Standard teaching]",
         "**Protein about 1-1.2 g/kg per day** in older men unless advanced CKD limits it. [Standard teaching]",
         "**Exercise**: weight-bearing 30 minutes on most days, resistance training twice a week and balance training such as tai chi; avoid loaded spinal flexion after vertebral fracture. [Standard teaching]",
         "**Stop tobacco** and keep alcohol to nil or under 2 units daily. [Standard teaching]",

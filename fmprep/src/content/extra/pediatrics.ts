@@ -922,7 +922,7 @@ const topics: Topic[] = [
           "**Specific learning disability:** dyslexia (reading), dysgraphia (writing) and dyscalculia (mathematics) in a child of normal intelligence, persisting 6 months despite targeted help. [DSM-5-TR 2022]",
           "SLD affects **about 5-15 per cent of school children**; assessment uses the **NIMHANS SLD battery**, and boards allow extra time, a scribe and exemption from a third language. [IAP 2024]",
           "**Intellectual disability:** deficits in intellectual function (IQ under about 70) and **adaptive function**, with onset in the developmental period; severity is graded by adaptive function. [DSM-5-TR 2022]",
-          "**Borderline intellectual functioning (IQ 71-84)** is not a disability but explains many children who struggle despite effort - they need remedial support, not punishment. [Nelson 22e]",
+          "**Borderline intellectual functioning (IQ 71-84)** is not a disorder in DSM-5-TR or ICD-11, but it is reported to carry a **25%** figure in the revised disability norms notified on 18 November 2026 (press reports; confirm in the Gazette). It explains many children who struggle despite effort - they need remedial support, not punishment. [Standard teaching]",
         ],
       },
       {

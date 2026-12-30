@@ -920,7 +920,7 @@ topics.push({
       question: "Write short notes on Ayushman Bharat, including both of its components and their service delivery.",
       openingLines: [
         "Ayushman Bharat, launched in 2018, is India's attempt at universal health coverage and has two mutually reinforcing components - comprehensive primary care through Health and Wellness Centres, renamed Ayushman Arogya Mandir in November 2023, and financial protection for secondary and tertiary care through PM-JAY.",
-        "The first component addresses the continuum of care at the community level; the second addresses catastrophic out-of-pocket expenditure, which still accounts for 43.4% of total health expenditure (National Health Accounts 2022-23, up from 39.4% in 2021-22).",
+        "The first component addresses the continuum of care at the community level; the second addresses catastrophic out-of-pocket expenditure, which still accounts for 42.7% of total health expenditure (National Health Accounts 2023-24; 43.4% in 2022-23, 39.4% in 2021-22).",
       ],
       answer: [
         {
@@ -5723,8 +5723,8 @@ topics.push({
         "**The NHM share is 60:40 centre to state, and 90:10 for north-eastern and Himalayan states** - the poorer states pay less. [Park 28e]",
         "**National Health Accounts track where the money finally comes from** - which is how out-of-pocket burden is measured at all. [NHA 2022]",
         "**Out-of-pocket spending fell from 62.6 per cent in 2014-15 to 47.1 per cent in 2019-20** - the main measure of financial protection. [NHA 2022]",
-        "It has fallen further to **about 39 per cent in the latest estimates** - still far above the level that prevents impoverishment. [NHA 2022]",
-        "**Government health expenditure remains near 1.8 per cent of GDP against the 2.5 per cent target** - the gap explains the rest. [NHA 2022]",
+        "It touched 39.4 per cent in 2021-22, rose to 43.4 per cent in 2022-23 and was **42.7 per cent in 2023-24** - still far above the level that prevents impoverishment. [NHA 2023-24]",
+        "**Government health expenditure was 1.43 per cent of GDP in 2023-24 against the 2.5 per cent target** - the gap explains the rest. [NHA 2023-24]",
       ],
     },
     {

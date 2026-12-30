@@ -18,7 +18,7 @@ const revision: RevisionSet = {
       columns: ["Heading", "What to write"],
       rows: [
         ["Definition", "Planning, organising, staffing, financing and quality control of a practice - safe, accessible, continuing, legal and viable care"],
-        ["Indian context", "Private sector gives about two-thirds to three-quarters of outpatient care (NSS 75th round); OOPE about 40% (NHA 2021-22)"],
+        ["Indian context", "Private sector gives about two-thirds to three-quarters of outpatient care (NSS 75th round); OOPE 42.7% (NHA 2023-24)"],
         ["Planning", "Community diagnosis, location with access and ramp, zoning, business plan, break-even = fixed costs / (fee - variable cost)"],
         ["Practice models", "Solo, partnership (deed, 1932 Act), LLP/company, polyclinic, trust/NGO, corporate/PPP, public PHC/AAM"],
         ["Doctor's registration", "State Medical Council and NMR ID (2024); registration number on prescriptions; IMC 2002 code (NMC 2023 in abeyance)"],
@@ -82,7 +82,7 @@ const revision: RevisionSet = {
           points: [
             "**Practice management**: planning, staffing, financing and quality control so care is safe, continuing, legal and viable.",
             "The **private sector** gives about two-thirds to three-quarters of outpatient care in India (NSS 75th round).",
-            "Out-of-pocket spending is about **40%** of health expenditure, so cost per episode matters clinically.",
+            "Out-of-pocket spending is **42.7%** of health expenditure (2023-24), so cost per episode matters clinically.",
             "The family physician is a **manager of resources** - McWhinney's ninth principle.",
             "Records, audit, ABDM and telemedicine are covered in their own topics.",
           ],

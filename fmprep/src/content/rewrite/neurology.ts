@@ -1673,7 +1673,7 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "Treatment - general measures",
         points: [
           "**Airway, breathing, circulation**, oxygen, IV access, fluids for shock (meningococcal sepsis), and **correct hypoglycaemia**; nurse **head up 30 degrees**. [NICE NG240 2024]",
-          "Treat **seizures** with benzodiazepines and levetiracetam or phenytoin; treat **raised ICP** with head elevation, normothermia and **mannitol 0.5-1 g/kg** in bacterial meningitis (not in cryptococcal, where serial LPs are used). [Harrison 22e]",
+          "Treat **seizures** with benzodiazepines and levetiracetam or phenytoin; treat **raised ICP** with head elevation, normothermia and **mannitol 0.25-1 g/kg** in bacterial meningitis (not in cryptococcal, where serial LPs are used). [Harrison 22e]",
           "**Droplet isolation** for suspected meningococcal disease for the **first 24 hours** of antibiotics. [NICE NG240 2024]",
           "**Notify** bacterial meningitis, TB (Nikshay), JE and AES to the district surveillance unit (IDSP); **screen household TB contacts** and offer TB preventive treatment. [NTEP 2022]",
           "**Prevention**: **UIP vaccines** - **BCG** (prevents TBM and miliary TB in children), **pentavalent (Hib), PCV at 6 weeks, 14 weeks and 9 months**, **JE vaccine at 9 months and 16-24 months** in endemic districts; **meningococcal ACWY** for Hajj and Umrah. [MoHFW UIP 2024]",

@@ -278,7 +278,7 @@ topics.push({
         ["Tetanus-diphtheria (Td)", "0.5 mL IM", "Single booster for tetanus-prone wound if over 10 years since last (5 years for dirty wound)", "Local pain; add tetanus immunoglobulin 250 IU IM if never immunised"],
         ["TLD (tenofovir 300 + lamivudine 300 + dolutegravir 50 mg)", "1 tablet orally once daily", "28 days, start within 72 hours of sexual exposure", "Check creatinine (tenofovir); dolutegravir interacts with polyvalent antacids and iron"],
         ["Oral rehydration / normal saline", "ORS by mouth or 0.9% saline IV guided by volume status", "Until urea, sodium and intake normalise", "Watch for fluid overload in heart failure; correct sodium slowly"],
-        ["Cholecalciferol", "60,000 IU orally weekly", "8 weeks, then 800-2000 IU daily", "Hypercalcaemia if overused; check calcium in renal disease"],
+        ["Cholecalciferol", "60,000 IU orally weekly", "8 weeks, then 1000-2000 IU daily", "Hypercalcaemia if overused; check calcium in renal disease"],
         ["Sertraline (for depression in the victim)", "25 mg orally once daily", "Increase to 50 mg after 1-2 weeks; continue 6-12 months after remission", "Hyponatraemia (check sodium at 2-4 weeks), GI bleed with NSAIDs, falls"],
         ["Haloperidol / benzodiazepines (misuse as chemical restraint)", "Not to be used for carer convenience", "Stop or taper benzodiazepines over weeks", "Falls, delirium, aspiration, stroke and death in dementia (antipsychotics)"],
       ],

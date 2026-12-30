@@ -45,7 +45,7 @@ topics.push({
         "**India**: community studies report **self-medication in roughly a third to over half of adults**, commonly with analgesics, antipyretics, cough and cold FDCs, antacids and **antibiotics**, often obtained from chemists without a prescription. [Indian systematic reviews 2019-2023]",
         "India is one of the **largest consumers of antibiotics** in the world, with **Watch-group** antibiotics such as azithromycin and cefixime prominent in private-sector sales and many antibiotic **FDCs unapproved by CDSCO** (Koya, Lancet Reg Health SE Asia 2022). [Koya 2022]",
         "**Antimicrobial resistance**: in 2021 bacterial AMR was directly responsible for about **1.14 million deaths** and associated with **4.71 million deaths** worldwide, with attributable deaths projected to reach **1.91 million a year by 2050** (GRAM, Lancet 2024). [GRAM Lancet 2024]",
-        "**Out-of-pocket spending** is still about 40% of total health expenditure in India, and **medicines are its largest single component**, so irrational prescribing is also a cause of **catastrophic health expenditure**. [NHA 2021-22]",
+        "**Out-of-pocket spending** is still 42.7% of total health expenditure in India (National Health Accounts 2023-24), and **medicines are its largest single component**, so irrational prescribing is also a cause of **catastrophic health expenditure**. [NHA 2021-22]",
       ],
     },
     {

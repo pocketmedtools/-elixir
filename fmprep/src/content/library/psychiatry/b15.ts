@@ -76,7 +76,7 @@ topics.push({
         "**Severe (IQ 20-34)**: few words, needs daily help, may learn routine self-care. [Standard teaching]",
         "**Profound (IQ under 20)**: dependent for all care, often with epilepsy, immobility and sensory loss. [Standard teaching]",
         "**ICD-11 bands**: mild is about 2-3 SD, moderate 3-4 SD, severe and profound 4 or more SD below the mean; severe and profound are separated by adaptive behaviour alone. [Standard teaching]",
-        "**Borderline intellectual functioning (IQ about 70-84)** is not a disorder in DSM-5-TR or ICD-11, but it now carries a 25% figure in Indian disability assessment. [DEPwD guidelines November 2026, press report]"
+        "**Borderline intellectual functioning (IQ about 70-84)** is not a disorder in DSM-5-TR or ICD-11, but it is reported to carry a **25%** figure in the revised disability norms notified on 18 November 2026 (press reports; confirm in the Gazette). [DEPwD guidelines November 2026, press report]"
       ]
     },
     {

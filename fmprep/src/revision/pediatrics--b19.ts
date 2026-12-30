@@ -1,7 +1,7 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
-"pediatrics-newborn-examination": {
+  "pediatrics-newborn-examination": {
     checked: "2026-12",
     updated: [
       "AAP 2025: oximetry pass needs 95% or more in both right hand and foot; one repeat, not two.",
@@ -101,6 +101,307 @@ const revision: RevisionSet = {
         },
       ],
       remember: ["**Barlow = Back out; Ortolani = On again.**", "**95-95-3** is the oximetry pass.", "Most missed: **femorals, palate, anus, spine, red reflex**.", "Caput **Crosses**; cephalhaematoma is **Confined**.", "**1-3-6** for hearing.", "Clunk matters; click usually does not."],
+    },
+  },
+  "pediatrics-paediatric-pneumonia": {
+    checked: "2026-12",
+    updated: [
+      "WHO 2024: indrawing pneumonia at home, amoxicillin 40 mg/kg twice daily for 5 days; fast breathing only, 3 days in low-HIV areas.",
+      "NICE NG250 (September 2025): 3-day course for non-severe pneumonia, 3 months to 11 years (UK practice).",
+      "SAANS 2025 guidance note: goal under 3 pneumonia deaths per 1000 live births.",
+      "ICMR workflow 2022: early thoracoscopy or fibrinolytics for empyema.",
+    ],
+    master: {
+      heading: "Master revision table - Pneumonia in children",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Cough or difficult breathing plus **fast breathing and/or chest indrawing**."],
+        ["Burden", "India under-five mortality **29 per 1000** (SRS 2023); pneumonia is a leading cause."],
+        ["Causes", "RSV and other viruses; **pneumococcus**; S. aureus; Mycoplasma from 5 years; Gram-negatives under 2 months."],
+        ["Fast breathing", "**60** under 2 months, **50** at 2-11 months, **40** at 12-59 months, for a full minute."],
+        ["Severe", "General danger sign, stridor when calm, **saturation under 90%**."],
+        ["Tests", "None for home cases except oximetry; X-ray and culture in hospital; **ultrasound** for fluid."],
+        ["Home treatment", "**Amoxicillin 40 mg/kg/dose twice daily, 5 days**; review day 3."],
+        ["DT dose", "250 mg tablets twice daily: **1** (4 to under 10 kg), **2** (10 to under 14 kg), **3** (14-19 kg)."],
+        ["Hospital", "Oxygen, **ampicillin plus gentamicin**; ceftriaxone second line; cloxacillin for staphylococcus."],
+        ["Empyema", "Fever over 72 hours, stony dull; drain with fibrinolytic or **VATS**; antibiotics 2-4 weeks."],
+        ["Special groups", "SAM, HIV and under 2 months: treat as **severe**; HIV infant add cotrimoxazole."],
+        ["Prevention", "PCV, Hib, measles-rubella, breastfeeding, clean air, **SAANS**."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Child 2-59 months with cough",
+        steps: [
+          { label: "Check danger signs, stridor and saturation", tone: "decision" },
+          { label: "Any danger sign, stridor or under 90%", tone: "warn", detail: "Severe: oxygen, first antibiotic dose, refer" },
+          { label: "Wheeze?", tone: "decision", detail: "Salbutamol up to 3 times, then count again" },
+          { label: "Fast breathing or indrawing", detail: "Amoxicillin 40 mg/kg twice daily; 5 days" },
+          { label: "Neither sign", tone: "good", detail: "Cough or cold: no antibiotic" },
+          { label: "Review on day 3", tone: "decision", detail: "No better: look for hypoxia, effusion, TB" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment ladder",
+        steps: [
+          { label: "Home", tone: "good", detail: "Amoxicillin DT, paracetamol, feeds, day 3 review" },
+          { label: "Ward", detail: "Oxygen 1-2 L/min, ampicillin plus gentamicin" },
+          { label: "Failure at 48-72 hours", tone: "decision", detail: "X-ray, ultrasound; ceftriaxone, or cloxacillin if staphylococcal" },
+          { label: "CPAP or high-flow oxygen", tone: "warn", detail: "Bubble CPAP 5-6 cm water, trained staff" },
+          { label: "Intensive care", tone: "warn", detail: "Ventilation, shock care, chest drain" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Pleural fluid in a child with pneumonia",
+        root: "Fever beyond 48-72 hours: chest ultrasound",
+        arms: [
+          { label: "Small, child comfortable", tone: "good", steps: ["Continue antibiotics", "Repeat ultrasound"] },
+          { label: "Moderate or large, free fluid", tone: "decision", steps: ["Tap: pH, glucose, culture, NAAT", "Small-bore chest drain"] },
+          { label: "Septa or pus", tone: "warn", steps: ["Drain plus fibrinolytic, or VATS", "Antibiotics 2-4 weeks", "Decortication if lung trapped"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["Cough or difficult breathing with **fast breathing or indrawing** is pneumonia.", "Pneumonia is a leading cause of death under five years.", "India's under-five mortality is **29 per 1000** (SRS 2023).", "Under 2 months, use the **young infant** pathway."] },
+        { title: "Causes and risk factors", points: ["**Viruses**, mainly RSV, cause most cases under 2 years.", "**Pneumococcus** is the commonest bacterium after the newborn period.", "**S. aureus** follows boils, measles or influenza.", "**Mycoplasma** matters from 5 years.", "Risks: malnutrition, smoke, no breastfeeding, missed vaccines, crowding."] },
+        { title: "Pathophysiology", points: ["Pus in alveoli causes a **shunt**, so oxygen falls early.", "Stiff lungs cause **fast, shallow breathing**.", "Soft ribs are pulled in, causing **indrawing**.", "**Grunting** keeps alveoli open and means severe disease.", "A slowing rate in a drowsy child is **exhaustion**."] },
+        { title: "Classification that matters", points: ["Fast breathing limits are **60, 50 and 40** per minute.", "**Pneumonia**: fast breathing and/or indrawing.", "**Severe**: danger sign, stridor when calm, or saturation under 90%.", "Danger signs: cannot drink, vomits everything, convulsions, lethargy."] },
+        { title: "Clinical features", points: ["Count for a **full minute** in a calm child.", "Use an **oximeter** in every case; cyanosis is late.", "Lower lobe disease can cause **abdominal pain**.", "Stony dullness means **effusion**.", "Large liver and murmur suggest **heart failure**.", "Deep breathing with a clear chest means **acidosis**."] },
+        { title: "Investigations", points: ["Home cases need **no X-ray or blood test**.", "X-ray for severe disease, treatment failure or recurrent illness.", "**Ultrasound** is best for pleural fluid.", "Drain if pus, **pH under 7.2** or glucose under 40 mg/dL.", "Test for **TB** if cough lasts over 2 weeks."] },
+        { title: "Treatment - first line", points: ["**Amoxicillin 40 mg/kg** twice daily for 5 days.", "Fast breathing only: **3 days** in low-HIV areas (WHO 2024).", "Give the first dose in the clinic.", "Wheeze: try **salbutamol** before an antibiotic.", "No cough syrup and no steroid.", "Review on **day 3**."] },
+        { title: "Inpatient / emergency care", points: ["Oxygen if saturation is **under 90%**.", "**Ampicillin plus gentamicin** for at least 5 days.", "Second line: **ceftriaxone 80 mg/kg** daily.", "Staphylococcus: **cloxacillin plus gentamicin**; vancomycin for MRSA.", "Feed early and **limit IV fluid** because of SIADH.", "Use **CPAP** if oxygen alone fails."] },
+        { title: "Complications and red flags", points: ["Fever beyond **72 hours** suggests empyema.", "Empyema: drain with fibrinolytic, or **VATS**.", "Pneumatoceles usually clear without puncture.", "Severe malnutrition or HIV makes any pneumonia **severe**.", "HIV infant: add **cotrimoxazole** for Pneumocystis."] },
+        { title: "Latest updates", points: ["**WHO 2024** supports home amoxicillin for indrawing.", "**NICE 2025** uses 3 days for non-severe cases; India mostly uses 5.", "**Nirsevimab** is licensed in India but is not in the UIP."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs for childhood pneumonia",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Amoxicillin DT", "40 mg/kg/dose oral twice daily", "5 days (3 if fast breathing only)", "Rash, diarrhoea"],
+            ["Ampicillin", "50 mg/kg IV 6-hourly", "At least 5 days", "Allergy"],
+            ["Gentamicin", "7.5 mg/kg IV/IM once daily", "5 days", "Kidney and ear toxicity"],
+            ["Ceftriaxone", "80 mg/kg IV once daily", "5-7 days or more", "Biliary sludge"],
+            ["Cloxacillin", "50 mg/kg IV 6-hourly", "2-4 weeks", "Phlebitis"],
+            ["Azithromycin", "10 mg/kg then 5 mg/kg oral", "5 days", "Long QT, vomiting"],
+          ],
+        },
+        {
+          heading: "Classification and place of care",
+          columns: ["Class", "Signs", "Action"],
+          rows: [["Severe pneumonia", "Danger sign, stridor, under 90%", "Oxygen, injections, hospital"], ["Pneumonia", "Fast breathing or indrawing", "Amoxicillin at home"], ["No pneumonia", "Cough or cold", "Home care only"]],
+        },
+        {
+          heading: "Viral or bacterial",
+          columns: ["Feature", "Viral", "Bacterial"],
+          rows: [["Onset", "After a cold", "Abrupt"], ["Signs", "Diffuse, wheeze", "Focal, dull"], ["X-ray", "Perihilar", "Lobar, effusion"], ["Look", "Less toxic", "Toxic, high fever"]],
+        },
+      ],
+      remember: ["**60-50-40** by age.", "**Indrawing goes home; hypoxia goes in.**", "Tablets **1-2-3** by weight band.", "Pneumatocele and pus point to **S. aureus**.", "Fever at 72 hours: **ultrasound first**.", "Count for **60 seconds**, never 15."],
+    },
+  },
+  "pediatrics-febrile-infant-under-3-months": {
+    checked: "2026-12",
+    updated: [
+      "PECARN rule (JAMA, December 2025): sensitivity 94.2% at 28 days or younger, no meningitis missed; supports shared decisions on lumbar puncture.",
+      "AAP 2021: three age bands (8-21, 22-28, 29-60 days) with inflammatory markers.",
+      "NICE NG143: reviewed April 2025; section on identifying serious illness unchanged.",
+    ],
+    master: {
+      heading: "Master revision table - Fever under three months",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "**38 degrees C or more** at 0-90 days; under 35.5 also matters under 2 months."],
+        ["Risk", "About **10%** have serious bacterial infection; **UTI** is commonest."],
+        ["Germs", "**E. coli**, group B streptococcus, Klebsiella, S. aureus; herpes at 5-21 days."],
+        ["First look", "**Ill-looking overrides every rule**: antibiotics within 1 hour."],
+        ["Tests for all", "Catheter urine, blood culture, neutrophils, CRP and/or procalcitonin, glucose."],
+        ["Markers", "Over 38.5 degrees C, procalcitonin **over 0.5**, CRP **over 20**, neutrophils **over 4000**."],
+        ["Step-by-Step", "Look, **age 21 days**, urine, procalcitonin, then CRP or neutrophils over 10,000."],
+        ["Lumbar puncture", "**0-21 days: all**; 22-28: if markers abnormal; 29-60: consider if abnormal."],
+        ["0-28 days", "Ampicillin plus gentamicin or cefotaxime; admit."],
+        ["29-90 days", "Ceftriaxone 50 mg/kg if high risk; oral cefixime for UTI in a well baby."],
+        ["Home", "Over 28 days, term, well, normal tests, reliable family, **review in 24 hours**."],
+        ["Stop", "At **24-36 hours** if cultures are sterile and the baby is well."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Step-by-Step approach (up to 90 days)",
+        steps: [
+          { label: "Ill-looking?", tone: "warn", detail: "Yes: high risk, treat now" },
+          { label: "Age 21 days or less?", tone: "warn", detail: "Yes: high risk, full tests and admit" },
+          { label: "White cells in urine?", tone: "decision", detail: "Yes: UTI pathway" },
+          { label: "Procalcitonin 0.5 ng/mL or more?", tone: "warn", detail: "Yes: high risk for invasive infection" },
+          { label: "CRP over 20 or neutrophils over 10,000?", tone: "decision", detail: "Yes: intermediate, observe" },
+          { label: "All negative: low risk", tone: "good", detail: "No tap, no antibiotic, review in 24 hours" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Well-looking infant: plan by age",
+        root: "Temperature 38 degrees C or more, looks well",
+        arms: [
+          { label: "0-21 days", tone: "warn", steps: ["Urine, blood, lumbar puncture", "IV antibiotics", "Admit all"] },
+          { label: "22-28 days", tone: "decision", steps: ["Urine, blood, markers", "Abnormal: tap, treat, admit", "Normal: tap optional, usually admit"] },
+          { label: "29-60 days", tone: "good", steps: ["Urine, blood, markers", "Abnormal: treat, consider tap", "Normal: home, review in 24 hours"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Step-by-Step versus PECARN",
+        columns: ["Feature", "Step-by-Step", "PECARN"],
+        rows: [
+          ["Age", "Up to 90 days", "Up to 60 days"],
+          ["Uses appearance", "First step", "Applied to babies who are not critically ill"],
+          ["Procalcitonin", "0.5 ng/mL", "0.5 ng/mL"],
+          ["Neutrophils", "10,000", "4000"],
+          ["Sensitivity", "92.0%", "94.2% at 28 days or younger"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["Fever is **38 degrees C or more**, even if measured only at home.", "About **1 in 10** has a serious bacterial infection.", "**UTI** is commonest; meningitis is rare but deadly.", "Risk is highest in the **first 28 days**."] },
+        { title: "Causes and risk factors", points: ["**E. coli** leads; then group B streptococcus and Klebsiella.", "**Herpes simplex** appears at 5-21 days.", "Preterm birth, NICU stay and maternal fever raise the risk.", "Viruses are common but do not exclude **UTI**."] },
+        { title: "Pathophysiology", points: ["Poor neutrophil and complement function lets germs spread.", "Maternal **IgG** falls over the first months.", "Bacteria cross easily into the **CSF**.", "**Procalcitonin** rises earlier than CRP."] },
+        { title: "Classification that matters", points: ["Age bands: **0-21, 22-28 and 29-60 days**.", "Step-by-Step: **look, age, urine, procalcitonin, CRP and neutrophils**.", "PECARN low risk: urine negative, neutrophils **4000 or less**, procalcitonin **0.5 or less**.", "Rules do not apply to preterm or ill-looking babies."] },
+        { title: "Clinical features", points: ["Ask age in **days**, gestation, feeding, birth history and vaccines.", "Ill look: limp, weak cry, **mottled**, grunting.", "Examine cord, ears, skin, fontanelle and **every joint**.", "Neck stiffness is usually **absent** in meningitis."] },
+        { title: "Investigations", points: ["Urine by **catheter** or suprapubic tap for culture.", "A bag sample can only **rule out** UTI.", "Blood culture, neutrophils, CRP and **procalcitonin**.", "Lumbar puncture for **all at 0-21 days**.", "X-ray only with chest signs."] },
+        { title: "Treatment - first line", points: ["Ill baby: antibiotic within **1 hour**.", "0-28 days: **ampicillin plus gentamicin** or cefotaxime.", "29-90 days: **ceftriaxone 50 mg/kg** daily.", "Suspected herpes: **aciclovir 20 mg/kg** 8-hourly.", "Stop at **24-36 hours** if cultures are sterile."] },
+        { title: "Special groups", points: ["Well baby over 28 days with UTI only: **oral cefixime**.", "Vaccine fever: well, within 24 hours; still check **urine**.", "Bronchiolitis: still check **urine**.", "Avoid ceftriaxone with newborn **jaundice** or IV calcium.", "No dexamethasone under **6 weeks**."] },
+        { title: "Referral and follow-up", points: ["Clinic or PHC: refer **every** febrile infant under 60 days the same day.", "Give first **ampicillin and gentamicin** IM before transfer.", "Keep warm, feed and check glucose.", "Home only if low risk, with review in **24 hours**.", "After meningitis, test **hearing** in 4-6 weeks."] },
+        { title: "Latest updates", points: ["**PECARN 2025**: works at 28 days or younger, and no meningitis was missed.", "**AAP 2021** still advises lumbar puncture for all at 8-21 days."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Ampicillin", "50 mg/kg IV 8-hourly after day 7; higher in meningitis", "Until cultures clear", "Rash"],
+            ["Gentamicin", "4-5 mg/kg IV/IM once daily", "Short course", "Kidney and ear toxicity"],
+            ["Cefotaxime", "50 mg/kg IV 8-hourly", "By culture", "Selects resistance"],
+            ["Ceftriaxone", "50 mg/kg IV/IM daily (29 days and over)", "By culture", "Not with jaundice or IV calcium"],
+            ["Aciclovir", "20 mg/kg IV 8-hourly", "14-21 days", "Kidney injury; hydrate"],
+            ["Cefixime", "8 mg/kg/day oral", "7-10 days for UTI", "Not for a sick baby"],
+          ],
+        },
+        {
+          heading: "Cut-offs",
+          columns: ["Marker", "Abnormal"],
+          rows: [["Temperature", "Over 38.5 degrees C raises risk"], ["Procalcitonin", "Over 0.5 ng/mL"], ["CRP", "Over 20 mg/L"], ["Neutrophils", "Over 4000/mm3"], ["Catheter urine culture", "10,000 CFU/mL or more with pyuria"]],
+        },
+        {
+          heading: "Plan by age",
+          columns: ["Age", "Lumbar puncture", "Antibiotic", "Place"],
+          rows: [["0-21 days", "All", "All", "Hospital"], ["22-28 days", "If markers abnormal; else optional", "If abnormal", "Usually hospital"], ["29-60 days", "Consider if abnormal", "If abnormal or UTI", "Home if low risk"]],
+        },
+      ],
+      remember: ["**Three weeks: tap all.**", "**Look, Age, Urine, Procalcitonin, CRP.**", "**Bag rules out, never rules in.**", "A cold does not cancel the **urine test**.", "Early fever: a normal **CRP** may mislead.", "**Ill look beats every score.**"],
+    },
+  },
+  "pediatrics-growth-chart-interpretation": {
+    checked: "2026-12",
+    updated: [
+      "NFHS-6 (2023-24, released May 2026): stunting 29.3%, wasting 19.0%, severe wasting 5.2%, underweight 31.8%.",
+      "IAP 2015 charts remain in use for 5-18 years, and WHO 2006 standards under 5 years; no newer IAP set found.",
+    ],
+    master: {
+      heading: "Master revision table - Growth charts",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Purpose", "Measure, plot, **act**; the trend matters more than one dot."],
+        ["Charts", "**WHO 2006** under 5; **IAP 2015** at 5-18; Fenton for preterm."],
+        ["Measuring", "**Length lying under 2 years**, height standing later; difference 0.7 cm."],
+        ["Age", "Exact age; **correct for prematurity to 24 months**."],
+        ["Z-score", "(Value - median) / SD; **-2 SD is about the 3rd centile**."],
+        ["Under five", "**Stunting** height-for-age, **wasting** weight-for-height, both below -2 SD; severe below -3."],
+        ["IAP BMI", "**23 line overweight, 27 line obesity** (adult equivalents)."],
+        ["Velocity", "**25, 12, 8, then 5-6 cm** a year; under 4-5 before puberty is abnormal."],
+        ["Crossing lines", "Allowed up to 2 years if it settles; **two major lines later** needs a cause."],
+        ["Target height", "(Father + mother **+13 boy, -13 girl**) / 2, plus or minus 8.5 cm."],
+        ["Patterns", "Weight first: food or gut. Height first: **hormone**. Head up: **hydrocephalus**."],
+        ["Refer", "Below -3 SD, low velocity, disproportion, abnormal puberty, severe wasting."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "How to plot and read a chart",
+        steps: [
+          { label: "Measure correctly", detail: "Length under 2 years, height after; repeat twice" },
+          { label: "Work out the exact age", detail: "Subtract weeks early, until 24 months" },
+          { label: "Choose the chart by sex and age", detail: "WHO 2006 under 5; IAP 2015 at 5-18" },
+          { label: "Position: below -2 or above +2 SD?", tone: "decision" },
+          { label: "Direction: crossing lines or slow velocity?", tone: "decision", detail: "Under 4-5 cm a year before puberty is abnormal" },
+          { label: "Compare weight, height, head and parents", tone: "decision", detail: "Boys +13, girls -13, divide by 2" },
+          { label: "Explain, agree one action and a date", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Short child: read weight and velocity",
+        root: "Height below the 3rd centile or -2 SD",
+        arms: [
+          { label: "Normal velocity", tone: "good", steps: ["Short parents, bone age equal: familial", "Late puberty in family, bone age behind: constitutional delay"] },
+          { label: "Slow, and thin", tone: "decision", steps: ["Undernutrition", "Coeliac, TB, kidney or heart disease", "Diet review and basic tests"] },
+          { label: "Slow, and plump", tone: "warn", steps: ["TSH, free T4, bone age", "Growth hormone work-up", "Cushing syndrome or steroid use"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Stunting, wasting and underweight",
+        columns: ["Feature", "Stunting", "Wasting", "Underweight"],
+        rows: [
+          ["Measure", "Height-for-age", "Weight-for-height", "Weight-for-age"],
+          ["Cut-off", "Below -2 SD", "Below -2 SD", "Below -2 SD"],
+          ["Meaning", "Long-standing", "Recent", "Either or both"],
+          ["NFHS-6", "29.3%", "19.0%", "31.8%"],
+          ["Action", "First 1000 days", "MUAC, oedema, urgent feeding", "Measure height too"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["Growth monitoring means measure, plot and **act**.", "A **standard** shows how children should grow; a **reference** shows how they did.", "**NFHS-6**: stunting 29.3%, wasting 19.0%, underweight 31.8%.", "Trend matters more than **one dot**."] },
+        { title: "Classification that matters", points: ["**WHO 2006** from birth to 5 years.", "**IAP 2015** from 5 to 18 years.", "**Stunting**: height-for-age below -2 SD.", "**Wasting**: weight-for-height below -2 SD.", "Below **-3 SD** is severe.", "IAP BMI lines: **23** overweight, **27** obesity."] },
+        { title: "Examination", points: ["Measure **length lying** under 2 years, height standing after.", "Length is about **0.7 cm** more than height.", "Head: largest of **three** readings.", "**MUAC under 11.5 cm** is severe wasting.", "Check both feet for **oedema**."] },
+        { title: "Pathophysiology", points: ["Z-score is the distance from the **median in SDs**.", "**-2 SD** is close to the 3rd centile.", "Babies move to their **genetic line** by about 2 years.", "In undernutrition weight falls first, then height, and **head last**."] },
+        { title: "Clinical features", points: ["Length gain: **25, 12, 8, then 5-6 cm** a year.", "Birth weight **doubles by 5 months** and triples by 1 year.", "Head grows **12 cm** in the first year.", "Velocity needs **6-12 months** between readings.", "Under **4-5 cm a year** before puberty is abnormal."] },
+        { title: "Differential diagnosis", points: ["Short and plump: think **hormone disease**.", "Short and thin: think **food, gut or chronic illness**.", "Normal velocity, short parents: **familial**.", "Normal velocity, bone age behind: **constitutional delay**.", "Head crossing upward: **hydrocephalus**."] },
+        { title: "Investigations", points: ["Repeat the **measurement** first.", "Blood count, ESR, creatinine, calcium, ALP, **TSH, free T4**.", "Coeliac antibodies and urine test.", "**Bone age** by left hand X-ray.", "**Karyotype** in a short girl without a cause."] },
+        { title: "Special groups", points: ["Preterm: use **corrected age** until 24 months.", "Preterm before term: use **Fenton** or INTERGROWTH-21st.", "Down and Turner syndromes have **special charts**.", "At puberty, read height with **Tanner stage**."] },
+        { title: "Referral and follow-up", points: ["Target height: add **13 for boys**, subtract for girls, divide by 2.", "Target range is about **8.5 cm** each side.", "Refer height below **-3 SD** or low velocity.", "Severe wasting or oedema: start **SAM care** today.", "Review school children every **6-12 months**."] },
+        { title: "Latest updates", points: ["**NFHS-6** shows less stunting but little change in wasting.", "No newer IAP charts than **2015** were found."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs once a problem is found",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Vitamin D3", "400 IU oral daily", "Birth to 1 year", "High calcium in overdose"],
+            ["Iron syrup", "20 mg elemental oral twice weekly", "6-59 months", "Delay in severe malnutrition"],
+            ["Albendazole", "200 mg (1-2 years), 400 mg after", "Every 6 months", "Not under 1 year"],
+            ["Levothyroxine", "4-6 microgram/kg oral daily at 1-5 years", "By TSH", "Only if confirmed"],
+          ],
+        },
+        {
+          heading: "Z-score and centile",
+          columns: ["Z-score", "Centile", "Meaning"],
+          rows: [["0", "50", "Median"], ["-1", "16", "Normal"], ["-1.88", "3", "IAP cut-off line"], ["-2", "2.3", "WHO cut-off"], ["-3", "0.1", "Severe"], ["+2", "97.7", "High"]],
+        },
+        {
+          heading: "Pattern and cause",
+          columns: ["Pattern", "Likely cause", "First step"],
+          rows: [["Weight falls first", "Undernutrition, gut disease", "Diet and basic tests"], ["Height falls, weight kept", "Hormone disease", "TSH, bone age"], ["Low and parallel", "Family or delay", "Review 6-monthly"], ["Head crosses up", "Hydrocephalus", "Cranial ultrasound"]],
+        },
+      ],
+      remember: ["**One dot is a photo; three dots are a film.**", "**Wasting kills; stunting stays.**", "**Short and fat: hormone. Short and thin: food.**", "Boys **+13**, girls **-13**, halve it.", "**25, 12, 8, 5-6** cm a year.", "Correct for prematurity until **2 years**.", "**23 and 27** lines for Indian children."],
     },
   },
 };

@@ -2237,7 +2237,7 @@ topics.push({
       heading: "Follow-up schedules - breast, colorectal and oral cancer",
       points: [
         "**Breast**: follow-up is now **risk-based**, with low-, intermediate- and high-intensity groups by stage, receptor type, treatment response, germline status and time from diagnosis. [ASCO 2026]",
-        "**Breast, low intensity**: visits every **6-12 months for at least 5 years**; high intensity every **3-6 months for up to 10 years**. [ASCO 2026]",
+        "**Breast visits**: about every **6-12 months for 5-10 years** in most women (summaries differ on whether this is the low or the intermediate group); high intensity every **3-6 months for up to 10 years**. [ASCO 2026]",
         "**Breast mammography after conservation**: yearly for the first **3 years**; selected low-risk women aged 50 or more may then have it every **1-2 years**. [ASCO 2026]",
         "**Many centres still use the older simple schedule**: 3-6 monthly for 3 years, 6-12 monthly in years 4-5, then yearly, with yearly mammogram. [Standard teaching]",
         "**Colorectal stage II-III**: visit and **CEA every 3-6 months for 2 years, then every 6 months to 5 years**, with CT chest, abdomen and pelvis every 6-12 months for up to 5 years. [NCCN, versions 2022-2023]",

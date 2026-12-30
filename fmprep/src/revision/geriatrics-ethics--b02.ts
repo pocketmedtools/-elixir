@@ -180,7 +180,7 @@ const revision: RevisionSet = {
           rows: [
             ["Td vaccine", "0.5 mL IM", "Single booster if over 10 years (5 for dirty wound)", "Local pain; add TIG 250 IU if never immunised"],
             ["TLD (TDF 300 + 3TC 300 + DTG 50 mg)", "1 tablet orally once daily", "28 days, start within 72 h", "Renal check; separate from antacids and iron"],
-            ["Cholecalciferol", "60,000 IU orally weekly", "8 weeks, then 800-2000 IU daily", "Hypercalcaemia if overused"],
+            ["Cholecalciferol", "60,000 IU orally weekly", "8 weeks, then 1000-2000 IU daily", "Hypercalcaemia if overused"],
             ["Sertraline", "25 mg orally daily, then 50 mg", "6-12 months after remission", "Hyponatraemia, bleeding, falls"],
             ["Sedatives as chemical restraint", "Avoid", "Taper benzodiazepines over weeks", "Falls, delirium, death in dementia"],
           ],

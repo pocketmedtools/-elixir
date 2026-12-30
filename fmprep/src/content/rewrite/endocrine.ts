@@ -995,7 +995,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**HHS insulin**: give fluids first; start fixed-rate insulin **0.05 units/kg/hour** only when glucose stops falling with fluid alone (at once if beta-hydroxybutyrate is over 1.0 mmol/L), aiming for a fall of **50-75 mg/dL per hour** and osmolality **3-8 mOsm/kg per hour**. [JBDS 2022]",
           "**Transition to subcutaneous insulin**: give **basal insulin 1-2 hours before stopping the infusion**; early co-administration of basal insulin (0.15-0.3 units/kg) during the infusion reduces rebound hyperglycaemia. [ADA/EASD 2024]",
           "**Discharge regimen**: insulin-naive patients start basal-bolus at **0.5-0.6 units/kg/day** (half basal, half prandial), lower (0.3 units/kg) in the elderly or CKD; restart previous doses if control was acceptable. [ADA/EASD 2024]",
-          "**Cerebral oedema**: **mannitol 0.5-1 g/kg IV over 15 minutes** or **3% saline 2.5-5 mL/kg**, head elevation and reduced fluid rate. [ISPAD 2022]",
+          "**Cerebral oedema**: **mannitol 0.5-1 g/kg IV over 15 minutes** (the range usually quoted for diabetic ketoacidosis; the general raised-pressure range is 0.25-1 g/kg) or **3% saline 2.5-5 mL/kg**, head elevation and reduced fluid rate. [ISPAD 2022]",
           "**Mucormycosis**: **liposomal amphotericin B 5 mg/kg/day** (10 mg/kg with CNS involvement) plus urgent surgical debridement and correction of acidosis; step down to **posaconazole or isavuconazole**. [ICMR 2021]",
           "**Children**: **10-20 mL/kg isotonic crystalloid over 20-30 minutes** (20 mL/kg as fast as possible and repeated if shocked), then deficit over **24-48 hours**; insulin **0.05-0.1 units/kg/hour** started **1 hour after fluids**, no bolus. [ISPAD 2022]",
         ],

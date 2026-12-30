@@ -7427,7 +7427,7 @@ const cases: ClinicalCase[] = [
       {
         heading: "The family physician's continuing role",
         points: [
-          "Follow-up is a clinical review every 3-6 months for 3 years, then every 6-12 months to 5 years and yearly thereafter, with **annual mammography** of the conserved and the contralateral breast; routine tumour markers and scans in the asymptomatic patient are not recommended.",
+          "Follow-up is risk-based (ASCO 2026): review about every 6-12 months in most women and every 3-6 months if high risk (older schedule: 3-6 monthly for 3 years, 6-12 monthly to 5 years, then yearly), with **annual mammography** at first of the conserved and the contralateral breast; routine tumour markers and scans in the asymptomatic patient are not recommended.",
           "Watch for the effects of **tamoxifen** - hot flushes, vaginal discharge, venous thromboembolism, and endometrial carcinoma, so that any postmenopausal or irregular bleeding is investigated - and for the cardiotoxicity of trastuzumab.",
           "Teach **lymphoedema prevention** after axillary surgery: no blood pressure cuff, venepuncture or cannula in that arm, skin care, prompt treatment of cellulitis, and early referral for compression if the arm swells.",
           "Provide psychological support, screen for depression, and advise on breast awareness and screening for her sisters and daughters; refer for **genetic counselling** if there is breast cancer under 40, bilateral disease, male breast cancer, ovarian cancer or two or more affected relatives.",

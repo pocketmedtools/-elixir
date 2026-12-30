@@ -24,7 +24,7 @@ const revision: RevisionSet = {
         ["Biochemistry", "Vit D deficiency: Ca low/N, PO4 low, **ALP high, PTH high**, 25D low; XLH: **PO4 low, PTH normal**, FGF23 high; Paget: **isolated ALP high**."],
         ["Imaging", "Rickets: **cupping, fraying, splaying**; osteomalacia: **Looser zones**; Paget: blade-of-grass, cotton-wool skull, ivory vertebra, bone scan."],
         ["Treatment - rickets", "**2000 IU daily x 12 weeks** or stoss 50,000-300,000 IU by age, plus **calcium 500 mg/day**; IAP: 60,000 IU weekly x 6 weeks; maintenance 400-600 IU."],
-        ["Treatment - adult", "**60,000 IU weekly x 8 weeks**, then 1500-2000 IU/day or 60,000 IU monthly, plus calcium 1000-1200 mg/day."],
+        ["Treatment - adult", "**60,000 IU weekly x 8 weeks**, then 1000-2000 IU/day or 60,000 IU monthly, plus calcium 1000-1200 mg/day."],
         ["Treatment - special", "XLH: **phosphate + calcitriol** or burosumab; TIO: resect tumour; CKD/VDDR 1A: **calcitriol/alfacalcidol**; Paget: **zoledronic acid 5 mg IV once**."],
         ["Monitoring", "Ca, PO4, ALP at 4 weeks; X-ray and 25(OH)D at 3 months; Paget ALP 3-6 months after infusion, retreat for pain relapse."],
         ["Exam traps", "Never diagnose deficiency with 1,25(OH)2D; low ALP rickets = hypophosphatasia; **60,000 IU is weekly, not daily**."],
@@ -51,7 +51,7 @@ const revision: RevisionSet = {
         steps: [
           { label: "Prevent: 400 IU daily for every infant", detail: "600 IU/day children and adults (ICMR-NIN 2020)", tone: "good" },
           { label: "Treat rickets: 2000 IU daily for 12 weeks", detail: "Or stoss 50,000 / 150,000 / 300,000 IU by age; calcium 500 mg/day" },
-          { label: "Treat adult osteomalacia: 60,000 IU weekly x 8", detail: "Then 1500-2000 IU daily; calcium 1000-1200 mg/day" },
+          { label: "Treat adult osteomalacia: 60,000 IU weekly x 8", detail: "Then 1000-2000 IU daily; calcium 1000-1200 mg/day" },
           { label: "Malabsorption or anticonvulsants", detail: "2-3 times dose or calcifediol 50 mcg weekly", tone: "decision" },
           { label: "CKD 4-5 or VDDR 1A", detail: "Calcitriol 0.25-1 mcg/day or alfacalcidol" },
           { label: "No healing at 3 months", detail: "Refer: hypophosphataemic or inherited rickets", tone: "warn" },
@@ -126,7 +126,7 @@ const revision: RevisionSet = {
           points: [
             "Rickets: **2000 IU daily for 12 weeks** or a single stoss dose, with calcium 500 mg/day.",
             "IAP option: **60,000 IU weekly for 6 weeks** in children over 1 year.",
-            "Adult: **60,000 IU weekly for 8 weeks**, then 1500-2000 IU daily, plus calcium 1000-1200 mg.",
+            "Adult: **60,000 IU weekly for 8 weeks**, then 1000-2000 IU daily, plus calcium 1000-1200 mg.",
             "Paget: **zoledronic acid 5 mg IV once**, after vitamin D repletion.",
           ],
         },

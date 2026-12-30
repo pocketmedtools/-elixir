@@ -782,7 +782,7 @@ topics.push({
         "**Breathing**: oxygen to **SpO2 94-98%**, PEEP for pulmonary oedema, normal PaCO2 (**35-45 mmHg**). [Standard teaching]",
         "**Circulation**: avoid hypotension; keep **systolic BP at least 100-110 mmHg** or MAP above 65 mmHg with fluid and noradrenaline. [Standard teaching]",
         "**Brain**: head-up 30 degrees once the spine allows, glucose 140-180 mg/dL, treat seizures, **prevent fever (37.5 degrees C or below)**. [Standard teaching]",
-        "**Raised intracranial pressure signs**: 3% saline 250 mL or mannitol 0.5-1 g/kg while urgent CT and neurosurgical advice are arranged. [Standard teaching]",
+        "**Raised intracranial pressure signs**: 3% saline 250 mL or mannitol 0.25-1 g/kg while urgent CT and neurosurgical advice are arranged. [Standard teaching]",
         "**Protocol care helps**: in a Tamil Nadu before-and-after study, early intubation, BP control and temperature management was followed by a fall in mortality from **37% to 5%**; it was small and not randomised. [Tamil Nadu protocol study]",
         "**Steroids** are often given but have **no proven benefit** for hypoxic brain injury; a short course for laryngeal oedema is an ENT decision. [Indian near-hanging cohort 2023]",
       ],

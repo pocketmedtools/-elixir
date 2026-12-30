@@ -86,7 +86,7 @@ const diagrams: DiagramSet = {
         {
           label: "Postmenopausal bleeding is a separate pathway",
           detail:
-            "Carcinoma until proved otherwise: endometrial thickness 4 mm or less makes it very unlikely, over 4 mm mandates sampling",
+            "Carcinoma until proved otherwise: TVS plus biopsy for most; may wait only if single bleed, fully seen lining 4 mm or less, low risk",
           tone: "warn",
         },
       ],

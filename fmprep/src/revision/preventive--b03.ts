@@ -91,7 +91,7 @@ const revision: RevisionSet = {
             "Park lists **12 groups**, from mortality and morbidity to health policy and quality of life.",
             "**Utilisation rates** include full immunisation, ANC, contraceptive prevalence and bed occupancy.",
             "**Nutrition indicators**: under-five anthropometry, height at school entry, low birth weight proportion.",
-            "**Health policy indicator**: share of GDP spent on health; India about 1.84% (NHA 2021-22).",
+            "**Health policy indicator**: share of GDP spent on health; India government spending about 1.43% (NHA 2023-24).",
           ],
         },
         {

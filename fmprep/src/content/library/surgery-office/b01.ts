@@ -713,8 +713,9 @@ topics.push({
     {
       heading: "Survivorship care by the family physician - follow-up and monitoring",
       points: [
-        "**History and examination every 3-6 months for the first 3 years, every 6-12 months for years 4-5, then annually**, looking for local recurrence, a new primary and symptoms of metastasis. [ACS/ASCO 2016]",
-        "**Annual mammography** of the remaining and opposite breast, the first one **6-12 months after radiotherapy**; no mammography of a reconstructed breast. [ACS/ASCO 2016]",
+        "**Current schedule (ASCO 2026)**: **risk-based** visits - about every **6-12 months for 5-10 years** in most women and every **3-6 months for up to 10 years** in the high-intensity group, looking for local recurrence, a new primary and symptoms of metastasis. [ASCO 2026]",
+        "**Older schedule, still used in many centres**: every 3-6 months for 3 years, every 6-12 months in years 4-5, then yearly. [ACS/ASCO 2016]",
+        "**Annual mammography** of the remaining and opposite breast, the first one **6-12 months after radiotherapy**; no mammography of a reconstructed breast. After 3 years of yearly films, selected low-risk women aged 50 or more may have it every **1-2 years** (ASCO 2026). [ACS/ASCO 2016]",
         "**Do not order** routine CBC, LFTs, tumour markers, chest X-ray, bone scans, CT or PET in an **asymptomatic** survivor - they do not improve survival. [ACS/ASCO 2016]",
         "Teach the **recurrence symptoms**: a new lump, persistent bone pain, breathlessness or cough, abdominal pain or jaundice, persistent headache - investigate promptly when present. [ACS/ASCO 2016]",
         "**Adherence to endocrine therapy** for 5-10 years is the single biggest survival lever - up to half stop early because of side effects; ask at every visit. [ACS/ASCO 2016]",
@@ -855,7 +856,7 @@ topics.push({
     "**Paget's of nipple starts on the nipple, eczema starts on the areola** and is bilateral.",
     "**Core biopsy beats FNAC** - it gives invasion, grade and ER/PR/HER2.",
     "**No staging scans in asymptomatic stage I-II**; CT plus bone scan or PET-CT from stage III.",
-    "Follow-up: **3-6 monthly for 3 years, 6-12 monthly to 5, then yearly; annual mammogram; no tumour markers**.",
+    "Follow-up is **risk-based (ASCO 2026)**: 6-12 monthly in most, 3-6 monthly if high risk; **yearly mammogram at first; no tumour markers**. Older schedule: 3-6 monthly for 3 years.",
     "**NPI = 0.2 x size (cm) + grade + nodal stage**.",
     "On tamoxifen, **avoid paroxetine and fluoxetine**; on an AI, **check DEXA**.",
     "**Fever on chemo = febrile neutropenia** - antibiotics within 1 hour.",
@@ -900,7 +901,7 @@ topics.push({
       ],
       answer: 1,
       explanation:
-        "ACS/ASCO survivorship guidance recommends clinical review every 3-6 months in the first 3 years and annual mammography; an aromatase inhibitor causes bone loss, so DEXA every 1-2 years is needed. Tumour markers, bone scans and CT in a well survivor do not improve survival, and endometrial scanning relates to tamoxifen, not letrozole, and is not routine even then.",
+        "Clinical review with annual mammography is right at 2 years: the older ACS/ASCO schedule is 3-6 monthly for 3 years, while ASCO 2026 sets the interval by risk (3-6 or 6-12 monthly); an aromatase inhibitor causes bone loss, so DEXA every 1-2 years is needed. Tumour markers, bone scans and CT in a well survivor do not improve survival, and endometrial scanning relates to tamoxifen, not letrozole, and is not routine even then.",
       difficulty: "moderate",
     },
     {
@@ -980,7 +981,7 @@ topics.push({
         {
           heading: "Role of the family physician in follow-up",
           points: [
-            "Review every 3-6 months for 3 years, 6-12 months to 5 years, then yearly; annual mammography.",
+            "Risk-based review (ASCO 2026): 6-12 monthly in most, 3-6 monthly if high risk; older schedule 3-6 monthly for 3 years, 6-12 monthly to 5, then yearly. Annual mammography at first.",
             "No routine tumour markers or scans; investigate recurrence symptoms promptly.",
             "Endocrine adherence 5-10 years; tamoxifen - bleeding, VTE; AI - DEXA, calcium, vitamin D.",
             "Cardiac risk control, lymphoedema care, hot flush management without paroxetine, contraception, psychosocial support, family genetic counselling.",
@@ -1061,6 +1062,7 @@ topics.push({
     },
   ],
   references: [
+    "ASCO Guideline Update: Breast Cancer Follow-Up and Surveillance After Primary Treatment. J Clin Oncol 2026;44(30):2953-2971",
     "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
     "Bailey and Love's Short Practice of Surgery, 28th edition, 2023",
     "NCCN Clinical Practice Guidelines in Oncology: Breast Cancer, version 2025; Breast Cancer Risk Reduction, 2025",

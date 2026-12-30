@@ -151,7 +151,7 @@ topics.push({
         "**Minimum monitoring**: continuous ECG and SpO2, non-invasive or arterial BP, respiratory rate, temperature, and **continuous waveform capnography** in every intubated patient. [FICM/ICS 2019]",
         "Record observations at least **every 15 minutes**, every 5 minutes if unstable. [FICM/ICS 2019]",
         "**Sedation and paralysis** for the ventilated: ketamine or midazolam with fentanyl by pump; propofol only if BP is good; have a pressor drawn up. [FICM/ICS 2019]",
-        "**Head injury**: head-up 30 degrees, SpO2 over 94%, normocapnia, treat seizures; for herniation give **mannitol 0.5-1 g/kg** or hypertonic saline. [BTF 2016]",
+        "**Head injury**: head-up 30 degrees, SpO2 over 94%, normocapnia, treat seizures; for herniation give **mannitol 0.25-1 g/kg** or hypertonic saline. [BTF 2016]",
         "**Haemorrhage**: pressure, tourniquet with time marked, pelvic binder, **tranexamic acid 1 g IV within 3 hours**, blood if available, tolerate a systolic BP of 80-90 mmHg only if there is no head injury. [European trauma guideline 2023]",
         "**Handover on arrival** is face to face and silent-listening for one minute, using **ATMIST** (trauma) or **SBAR** (medical); responsibility passes only after this. [FICM/ICS 2019]",
         "**Speed**: sirens and high speed save few minutes and raise crash risk; a stabilised patient usually needs a **smooth**, not a fast, journey. [FICM/ICS 2019]",

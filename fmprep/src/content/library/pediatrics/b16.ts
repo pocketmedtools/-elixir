@@ -76,7 +76,7 @@ topics.push({
         "**Severity (DSM-5-TR)**: **mild** - copes with accommodation; **moderate** - needs periods of intensive teaching; **severe** - needs intensive individual teaching for most school years. [Standard teaching]",
         "**ICD-11 term**: **developmental learning disorder (6A03)**, with impairment in reading, written expression, mathematics or other specified skill. [Standard teaching]",
         "**IQ rule differs**: DSM-5-TR only excludes intellectual disability (IQ about 70 or below), but Indian certification needs an **IQ of 85 or above**. [DEPwD Gazette, November 2026, as reported by PTI]",
-        "A child with **IQ 71-84 (borderline intellectual functioning, 'slow learner')** therefore needs school support but does **not qualify** for an Indian SLD certificate. [Standard teaching]",
+        "A child with **IQ 71-84 (borderline intellectual functioning, 'slow learner')** therefore needs school support but does **not qualify** for an Indian SLD certificate; under intellectual disability it is reported to carry a **25%** figure in the revised disability norms notified on 18 November 2026 (press reports; confirm in the Gazette). [Standard teaching]",
         "**Non-verbal learning disability and dyspraxia** (developmental coordination disorder) are described alongside, but are not DSM-5-TR subtypes of SLD. [Standard teaching]",
       ],
     },

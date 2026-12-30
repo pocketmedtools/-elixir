@@ -1173,7 +1173,7 @@ topics.push({
         "**Three functions of health financing**: revenue **raising**, **pooling** of funds and strategic **purchasing** of services. [Standard teaching]",
         "**Universal health coverage** means everyone gets needed, good-quality services **without financial hardship**; its three axes are people, services and share of cost covered. [Standard teaching]",
         "India's total health expenditure in 2022-23 was about **Rs 8.81 lakh crore, or 3.37% of GDP**. [NHA estimates 2022-23]",
-        "**Out-of-pocket expenditure (OOPE) was 43.4%** of total health expenditure in 2022-23, down from 64.2% in 2013-14 but above the 39.4% of 2021-22. [NHA estimates 2022-23]",
+        "**Out-of-pocket expenditure (OOPE) was 42.7%** of total health expenditure in 2023-24 (43.4% in 2022-23), down from 64.2% in 2013-14 but above the 39.4% of 2021-22. [NHA estimates 2023-24]",
         "**Government share was 43.7%**, above the household out-of-pocket share for the first time. [NHA estimates 2022-23]",
         "Average out-of-pocket cost per hospital stay (excluding childbirth) was **Rs 31,484 rural and Rs 38,688 urban** in 2025; the median was Rs 11,285. [NSS 80th round 2025]",
         "Government-financed insurance covered **45.5% of rural and 31.8% of urban** people in 2025, up from 12.9% and 8.9% in 2017-18. [NSS 80th round 2025]",
@@ -1344,7 +1344,7 @@ topics.push({
     {
       heading: "Latest updates",
       points: [
-        "**National Health Accounts 2022-23** (released 27 May 2026): OOPE 43.4%, government share 43.7%. [NHA estimates 2022-23]",
+        "**National Health Accounts 2023-24** (November 2026): OOPE 42.7%, government share 43.5%; in 2022-23 they were 43.4% and 43.7%. [NHA estimates 2023-24]",
         "**NSS 80th round (2025)**: large rise in insured people, but high hospital bills continue. [NSS 80th round 2025]",
         "**GST on individual health premiums removed** from 22 September 2025. [Finance Ministry 2025]",
         "**Insurance law amendment 2025** ('Sabka Bima Sabki Raksha'): foreign ownership up to **100%**; most provisions in force from 5 February 2026. [Insurance Amendment Act 2025]",
@@ -1498,7 +1498,7 @@ topics.push({
       question: "What is out-of-pocket health expenditure? Describe the financial protection schemes available to patients in India and the role of the family physician in preventing medical impoverishment.",
       openingLines: [
         "Out-of-pocket expenditure is the direct payment made by a household at the time of using health care, not reimbursed by any insurer or government.",
-        "It was 43.4% of India's total health expenditure in 2022-23, against 64.2% in 2013-14 (National Health Accounts).",
+        "It was 42.7% of India's total health expenditure in 2023-24 (43.4% in 2022-23), against 64.2% in 2013-14 (National Health Accounts).",
       ],
       answer: [
         { heading: "Terms", points: ["Catastrophic: above 10% of consumption or 40% of capacity to pay.", "Three functions: raise, pool, purchase. UHC cube."] },

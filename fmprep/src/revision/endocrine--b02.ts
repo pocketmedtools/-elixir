@@ -410,7 +410,7 @@ revision["endocrine-insulin-intensification"] = {
       "Premix: **morning by evening, evening by morning** sugar.",
       "**No meal, no bolus.**",
       "**FITTER five**: 4 mm, 90 degrees, 10 seconds, rotate, never reuse.",
-      "**U-40 vial in U-100 syringe** = 2.5-fold error.",
+      "**U-100 vial, U-40 syringe** = 2.5 times the dose; the reverse gives only 40%.",
       "Prandial insulin in, **sulfonylurea out**.",
     ],
   },

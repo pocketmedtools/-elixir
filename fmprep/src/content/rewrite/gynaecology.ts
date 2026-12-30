@@ -78,7 +78,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Transvaginal ultrasound** is first-line imaging when the uterus is enlarged, a mass or pelvic pathology is suspected, or medical treatment fails; it shows fibroids (with FIGO type), adenomyosis, polyps and **endometrial thickness**. [NICE NG88 2021]",
           "**Hysteroscopy (outpatient)** is preferred over ultrasound when the history suggests a **submucosal fibroid, polyp or endometrial pathology**, and allows see-and-treat removal; saline sonohysterography is the alternative. [NICE NG88 2021]",
           "**Endometrial biopsy (Pipelle)** is mandatory at **45 years or over** with AUB, and under 45 with persistent AUB plus **unopposed-oestrogen risk (obesity, PCOS, chronic anovulation)**, failed medical treatment or Lynch syndrome. [FIGO 2018]",
-          "**Postmenopausal bleeding**: an endometrial thickness of **4 mm or less** on TVS has a negative predictive value for cancer of about 99%; over 4 mm, or recurrent bleeding, needs tissue. [NICE NG12 2025]",
+          "**Postmenopausal bleeding**: **TVS plus biopsy for most women**; biopsy may wait only after a single bleed with a fully seen lining of 4 mm or less and no strong cancer risk factor. Many protocols still use the 4 mm cut-off alone. [ACOG 2026]",
           "**Do not order routinely**: hormone panels (FSH, LH, oestradiol, progesterone) for regular HMB, MRI as first-line, or **D and C as a diagnostic tool** - it misses focal lesions and is not a treatment. [NICE NG88 2021]"
         ]
       },
@@ -341,7 +341,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "Menorrhagia, metrorrhagia and dysfunctional uterine bleeding are obsolete; use HMB, intermenstrual bleeding and AUB-O.",
       "Urine pregnancy test first in every reproductive-age woman with abnormal bleeding.",
       "Endometrial biopsy at 45 or over whatever the scan shows; under 45 it is unopposed oestrogen (obesity, PCOS, anovulation) that triggers sampling.",
-      "Postmenopausal endometrium of 4 mm or less has a very high negative predictive value; over 4 mm needs tissue.",
+      "Postmenopausal bleeding: TVS plus biopsy for most women; biopsy may wait only after a single bleed with a fully seen lining of 4 mm or less and no strong cancer risk factor (ACOG 2026).",
       "The LNG-IUS is first-line medical treatment for HMB and the closest rival to hysterectomy in satisfaction.",
       "Norethisterone for ovulatory HMB runs day 5 to day 26; the luteal-only regimen is the classic wrong answer.",
       "Tranexamic acid and mefenamic acid are the choices for the woman trying to conceive - they act only during menses.",
@@ -2369,7 +2369,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Baseline panel**: Hb, fasting glucose or HbA1c, lipids, **TSH**, serum calcium and vitamin D where deficiency is likely - for cardiovascular risk and mimics. [IMS 2020]",
           "**POI work-up**: karyotype, **FMR1 premutation**, thyroid and adrenal antibodies, and DXA. [NICE NG23 2024]",
           "**DXA** at spine and hip for women with risk factors, early menopause or a high **FRAX** score; osteoporosis is a **T score of -2.5 or below**. [IMS 2020]",
-          "**Transvaginal ultrasound** for postmenopausal bleeding: endometrial thickness **over 4 mm** needs sampling (hysteroscopy or pipelle). [NICE NG12 2023]",
+          "**Transvaginal ultrasound plus endometrial biopsy** for most women with postmenopausal bleeding; biopsy may wait only after a single bleed with a fully seen lining of 4 mm or less and no strong cancer risk factor. [ACOG 2026]",
           "**Mammography** according to national screening age and risk, not as a routine precondition for MHT in a woman with a normal breast examination. [IMS 2020]",
           "**Do not order** oestradiol, LH, progesterone or AMH to diagnose menopause over 45, or routine thrombophilia screens before MHT. [NICE NG23 2024]",
         ],

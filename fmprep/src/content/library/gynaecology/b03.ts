@@ -6,7 +6,7 @@ topics.push({
   id: "gynaecology-postmenopausal-bleeding",
   title: "Postmenopausal Bleeding",
   oneLiner:
-    "**Postmenopausal bleeding (PMB)** is any vaginal bleeding occurring **12 months or more after the last menstrual period**; it is **endometrial cancer until proved otherwise** (found in about **9%** of women with PMB, and in India **cervical cancer** must be excluded at the same visit), so every woman needs a **speculum examination**, a **transvaginal ultrasound (endometrial thickness cut-off 4 mm)** and an **endometrial biopsy or hysteroscopy** if the endometrium is thickened, not seen clearly, or bleeding recurs.",
+    "**Postmenopausal bleeding (PMB)** is any vaginal bleeding occurring **12 months or more after the last menstrual period**; it is **endometrial cancer until proved otherwise** (found in about **9%** of women with PMB, and in India **cervical cancer** must be excluded at the same visit), so every woman needs a **speculum examination**, a **transvaginal ultrasound** and, in most cases, an **endometrial biopsy** (ACOG 2026); biopsy may wait only after a **single bleed with a fully seen lining of 4 mm or less and no strong cancer risk factor**.",
   frequency: "less-common",
   keywords: [
     "PMB",
@@ -123,9 +123,10 @@ topics.push({
       heading: "Investigations",
       points: [
         "**First line at every level**: speculum, **urine pregnancy test only if menopause is uncertain**, haemoglobin, blood sugar, urine dipstick, and **cervical cytology or HPV/VIA only if due** - a smear is not a test for a visible lesion. [NICE NG12 2015, updated 2023]",
-        "**Transvaginal ultrasound (TVS)** is the first-line triage test: **ET 4 mm or less** (double-layer thickness) in a woman off HRT with a single bleed has a negative predictive value for cancer above **99%**. [ACOG CO 734 2018; RCOG/BGS 2016]",
-        "**Cut-off conflict**: ACOG and the RCOG/BGS use **4 mm or less**, while the older Society of Radiologists in Ultrasound consensus used **5 mm or less**; for women on **sequential HRT** many UK units use **5 mm**. [ACOG CO 734 2018; SRU 2001]",
-        "**Biopsy or hysteroscopy is needed if** ET is **over 4 mm**, the endometrium is **not visualised clearly** (fibroids, axial uterus, obesity), there is **focal thickening or fluid**, or bleeding is **persistent or recurrent** despite a thin endometrium. [ACOG CO 734 2018]",
+        "**Transvaginal ultrasound (TVS)** is the first test: **ET 4 mm or less** (double-layer thickness) after a single bleed off HRT has traditionally been given a negative predictive value above **99%**, but thin linings do miss some cancers. [ACOG CO 734 2018; RCOG/BGS 2016]",
+        "**Current ACOG advice (April 2026)**: do **both TVS and endometrial biopsy** in most women; biopsy may wait only after a single bleed with a fully seen lining of 4 mm or less and no strong cancer risk factor. [ACOG 2026]",
+        "**Cut-off conflict**: many older and current protocols use TVS alone with **4 mm or less** to defer biopsy, while the older Society of Radiologists in Ultrasound consensus used **5 mm or less**; for women on **sequential HRT** many UK units use **5 mm**. [ACOG CO 734 2018; SRU 2001]",
+        "**Tissue is always needed, whatever the protocol, if** ET is **over 4 mm**, the endometrium is **not visualised clearly** (fibroids, axial uterus, obesity), there is **focal thickening or fluid**, or bleeding is **persistent or recurrent** despite a thin endometrium. [ACOG CO 734 2018]",
         "**Office endometrial biopsy (Pipelle)** has a sensitivity of about **99% for endometrial cancer in postmenopausal women** when adequate, but samples only part of the cavity and fails or is inadequate in up to a third because of stenosis. [Dijkhuizen Cancer 2000]",
         "**Hysteroscopy with directed biopsy** (outpatient, mini-hysteroscope) is the reference standard for **focal lesions such as polyps**; **dilatation and curettage alone misses focal lesions** and is not first line. [RCOG/BSGE 2011; ACOG CO 734 2018]",
         "**Saline infusion sonohysterography** distinguishes a focal polyp from diffuse thickening when TVS is equivocal. [ACOG CO 734 2018]",
@@ -210,7 +211,7 @@ topics.push({
         "**FIGO 2023 endometrial cancer staging** incorporates histological type, LVSI and **molecular classification** (POLEmut, MMRd, NSMP, p53abn), replacing FIGO 2009. [FIGO 2023]",
         "**ESGO/ESTRO/ESP 2025** endometrial carcinoma guideline recommends **molecular classification for all endometrial cancers** and MMR testing for Lynch screening. [ESGO/ESTRO/ESP 2025]",
         "**BMS/RCOG/FSRH 2024 joint guidance on unscheduled bleeding on HRT** defines when bleeding needs referral and when regimen adjustment is enough. [BMS/RCOG/FSRH 2024]",
-        "**ACOG Committee Opinion 734** (2018, reaffirmed) keeps **ET 4 mm or less** as the threshold to defer biopsy in a first episode of PMB. [ACOG CO 734 2018]",
+        "**ACOG, April 2026**: TVS **plus** biopsy for most women with PMB; the 4 mm rule alone (Committee Opinion 734, 2018) is no longer enough, and biopsy may wait only after a single bleed with a fully seen lining of 4 mm or less and no strong cancer risk factor. [ACOG 2026]",
         "**NICE NG23 menopause** was updated in **2024**, reaffirming progestogen protection of the endometrium with systemic oestrogen. [NICE NG23 2024]",
         "**WHO Classification of Female Genital Tumours, 5th edition** (2020) retains the **two-tier hyperplasia** system. [WHO Female Genital Tumours 5e 2020]",
       ],
@@ -218,7 +219,7 @@ topics.push({
     {
       heading: "Exam and viva angle",
       points: [
-        "Classic question: **Causes and management of postmenopausal bleeding** - write causes by site, then the triage algorithm with the **4 mm** cut-off. [Exam pattern]",
+        "Classic question: **Causes and management of postmenopausal bleeding** - write causes by site, then speculum, TVS and biopsy, stating when biopsy may wait (**single bleed, 4 mm or less, low risk**). [Exam pattern]",
         "**Most common cause** is atrophy; **most important cause** to exclude is endometrial cancer; **most common cancer causing PMB in India** may be cervical. [Exam pattern]",
         "Common mistake: ordering a **Pap smear for a visible cervical lesion** instead of a punch biopsy. [Exam pattern]",
         "Common mistake: **reassuring recurrent bleeding** because the first TVS showed a thin endometrium. [Exam pattern]",
@@ -247,9 +248,9 @@ topics.push({
       columns: ["Test", "When", "Cut-off or finding", "Action"],
       rows: [
         ["Speculum examination", "Every woman, first visit", "Visible cervical or vaginal lesion", "Punch biopsy, urgent referral"],
-        ["Transvaginal ultrasound", "First-line triage", "ET 4 mm or less, well seen, single episode", "Low risk; treat atrophy, review if recurs"],
-        ["Transvaginal ultrasound", "First-line triage", "ET over 4 mm, focal lesion, fluid, poorly seen", "Endometrial biopsy or hysteroscopy"],
-        ["Pipelle endometrial biopsy", "ET over 4 mm or high risk", "Adequate sample, benign", "Hysteroscopy if bleeding persists"],
+        ["Transvaginal ultrasound", "First visit, with biopsy in most women", "ET 4 mm or less, fully seen, single episode, no strong risk factor", "Biopsy may wait; treat atrophy, review if recurs"],
+        ["Transvaginal ultrasound", "First visit, with biopsy in most women", "ET over 4 mm, focal lesion, fluid, poorly seen", "Endometrial biopsy or hysteroscopy"],
+        ["Pipelle endometrial biopsy", "Most women with PMB; always if ET over 4 mm or high risk", "Adequate sample, benign", "Hysteroscopy if bleeding persists"],
         ["Outpatient hysteroscopy", "Focal lesion, failed or inadequate Pipelle, recurrent bleed, tamoxifen", "Polyp, focal cancer", "Directed biopsy or polypectomy"],
         ["Saline sonohysterography", "Equivocal TVS", "Focal versus diffuse thickening", "Hysteroscopy for focal"],
         ["MRI pelvis", "Confirmed cancer", "Myometrial depth, cervical stroma", "Plan surgery at oncology centre"],
@@ -290,7 +291,7 @@ topics.push({
   ],
   pearls: [
     "PMB is **endometrial cancer until proved otherwise** - but in India look at the **cervix first**.",
-    "**4 mm or less** on TVS gives a negative predictive value above 99% for a first bleed off HRT.",
+    "**TVS plus biopsy for most**; biopsy may wait only after one bleed, a fully seen lining of **4 mm or less** and no strong risk factor (ACOG 2026).",
     "**Recurrent bleeding beats a thin endometrium** - go to hysteroscopy.",
     "**D and C is blind**; hysteroscopy-directed biopsy is the reference standard for focal lesions.",
     "**Tamoxifen** fools the ultrasound (subepithelial cysts); go straight to hysteroscopy for symptoms.",
@@ -301,7 +302,7 @@ topics.push({
   mcqs: [
     {
       id: "gynaecology-postmenopausal-bleeding-q1",
-      stem: "A 58-year-old woman, menopausal for 7 years and not on HRT, has a single episode of spotting. Speculum examination is normal. Transvaginal ultrasound shows a uniform, well-visualised endometrium of 3 mm. What is the most appropriate next step?",
+      stem: "A 58-year-old woman, menopausal for 7 years and not on HRT, has a single episode of spotting. She has no risk factors for endometrial cancer. Speculum examination is normal. Transvaginal ultrasound shows a uniform, well-visualised endometrium of 3 mm. What is the most appropriate next step?",
       options: [
         "Reassure, treat any atrophy, and advise her to return if bleeding recurs",
         "Dilatation and curettage under anaesthesia",
@@ -310,7 +311,7 @@ topics.push({
       ],
       answer: 0,
       explanation:
-        "A well-seen endometrium of 4 mm or less in a first episode of PMB off HRT has a negative predictive value above 99% for cancer, so expectant management with a safety-net is correct. D and C is blind and misses focal lesions; routine biopsy at 3 mm is unnecessary; CA-125 and MRI are staging tools after a cancer diagnosis, not triage tests.",
+        "ACOG (2026) advises ultrasound plus biopsy for most women, but biopsy may wait after a single bleed when the lining is fully seen at 4 mm or less and there is no strong cancer risk factor, as here; she must return if it recurs. D and C is blind and misses focal lesions; biopsy regardless of thickness and risk is not required in this narrow group; CA-125 and MRI are staging tools after a cancer diagnosis, not triage tests.",
       difficulty: "moderate",
     },
     {
@@ -403,7 +404,7 @@ topics.push({
         {
           heading: "Investigations",
           points: [
-            "Hb, sugar, urine dipstick; **TVS: ET 4 mm or less** low risk; over 4 mm, poorly seen or recurrent - biopsy.",
+            "Hb, sugar, urine dipstick; **TVS plus biopsy for most women**; biopsy may wait only after a single bleed, fully seen ET of 4 mm or less and no strong risk factor.",
             "**Pipelle biopsy** (sensitivity about 99% if adequate), **hysteroscopy-directed biopsy** for focal lesions; D and C alone is not adequate.",
           ],
         },
@@ -423,7 +424,7 @@ topics.push({
           ],
         },
       ],
-      mustDraw: ["Flow chart: PMB, speculum, TVS 4 mm cut-off, biopsy or hysteroscopy, management by histology"],
+      mustDraw: ["Flow chart: PMB, speculum, TVS and biopsy (may wait if single bleed, 4 mm or less, low risk), hysteroscopy, management by histology"],
       markSplit: [
         { part: "Definition and causes", marks: 3 },
         { part: "Evaluation with flow chart", marks: 4 },
@@ -475,6 +476,7 @@ topics.push({
   references: [
     "Harrison's Principles of Internal Medicine, 22nd edition, 2025 - Gynecologic Malignancies",
     "Berek and Novak's Gynecology, 16th edition, 2019",
+    "ACOG Clinical Practice Update on evaluation of postmenopausal bleeding, April 2026",
     "ACOG Committee Opinion No. 734: The Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Women With Postmenopausal Bleeding, 2018 (reaffirmed)",
     "RCOG/BSGE Green-top Guideline No. 67: Management of Endometrial Hyperplasia, 2016",
     "BMS, RCOG and FSRH joint guidance: Management of unscheduled bleeding on hormone replacement therapy, 2024",
@@ -1837,7 +1839,7 @@ topics.push({
         {
           heading: "Endometrial cancer: pathway",
           points: [
-            "Speculum, TVS (4 mm cut-off), Pipelle or hysteroscopic biopsy; urgent referral if PMB at 55 or over.",
+            "Speculum, TVS plus Pipelle or hysteroscopic biopsy; urgent referral if PMB at 55 or over.",
             "Gynae-oncology: hysterectomy, BSO, sentinel nodes; FIGO 2023 staging with molecular class.",
           ],
         },

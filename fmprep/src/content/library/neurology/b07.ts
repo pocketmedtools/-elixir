@@ -703,7 +703,7 @@ topics.push({
         "**Antiplatelet-associated ICH**: **platelet transfusion is harmful** in patients not undergoing surgery (PATCH trial); desmopressin 0.4 mcg/kg may be considered. **Tranexamic acid** reduced early expansion but did not improve function in TICH-2 and is not routine. [AHA/ASA 2022; TICH-2 2018]",
         "**Surgery**: **cerebellar ICH over 15 mL (about 3 cm), brainstem compression or hydrocephalus - urgent surgical evacuation**; supratentorial lobar ICH 30-80 mL within 24 hours: **minimally invasive evacuation** (ENRICH 2024); **EVD** for hydrocephalus. [AHA/ASA 2022; ENRICH 2024]",
         "**General care**: **intermittent pneumatic compression from admission**; **prophylactic LMWH or UFH after 24-48 hours** once haematoma stable; **no prophylactic antiseizure drug**; **no corticosteroids**; dysphagia screen before oral intake; avoid hyperthermia and hyperglycaemia. [AHA/ASA 2022]",
-        "**Raised ICP**: head up 30 degrees, normocapnia, **mannitol 20% 0.5-1 g/kg** or **hypertonic saline** as a temporising measure; brief hyperventilation only as a bridge to surgery. [AHA/ASA 2022]",
+        "**Raised ICP**: head up 30 degrees, normocapnia, **mannitol 20% 0.25-1 g/kg** or **hypertonic saline** as a temporising measure; brief hyperventilation only as a bridge to surgery. [AHA/ASA 2022]",
       ],
     },
     {
@@ -1005,7 +1005,7 @@ topics.push({
             "Stroke unit; ABC; head up 30 degrees; glucose 6.1-10 mmol/L; temperature 37.5 C or less.",
             "**SBP target 140 (130-150)** within 1 hour with IV labetalol or nicardipine; avoid under 130.",
             "IPC from admission; prophylactic LMWH after 24-48 h; no steroids; no prophylactic antiseizure drugs.",
-            "Raised ICP: mannitol 0.5-1 g/kg or hypertonic saline as a bridge.",
+            "Raised ICP: mannitol 0.25-1 g/kg or hypertonic saline as a bridge.",
           ],
         },
         {

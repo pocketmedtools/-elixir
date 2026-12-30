@@ -730,7 +730,7 @@ topics.push({
         "**Fracture liaison service (FLS)**: identify, investigate and treat every patient over 50 with a fragility fracture; review at **4 months and 12 months**. [IOF Capture the Fracture]",
         "**Zoledronic acid 5 mg IV yearly** started after hip fracture repair reduced new clinical fractures by about **35%** and mortality by about **28%** (HORIZON-RFT); give **at least 2 weeks after surgery** with vitamin D replete. [HORIZON-RFT 2007]",
         "**Alternatives**: alendronate 70 mg weekly if the patient can sit upright and swallow; **denosumab 60 mg SC 6-monthly** if eGFR is low (monitor calcium); **teriparatide 20 micrograms SC daily for up to 24 months** for very high risk. [NOGG 2022]",
-        "**Vitamin D and calcium**: correct deficiency (e.g. **cholecalciferol 60,000 IU weekly for 8 weeks** then maintenance 800-2000 IU daily) before IV bisphosphonate to avoid hypocalcaemia. [NOGG 2022]",
+        "**Vitamin D and calcium**: correct deficiency (e.g. **cholecalciferol 60,000 IU weekly for 8 weeks** then maintenance 1000-2000 IU daily) before IV bisphosphonate to avoid hypocalcaemia. [NOGG 2022]",
         "**Falls prevention**: multifactorial assessment, **strength and balance exercise**, home hazard modification by OT, vision, footwear, **deprescribing sedatives and antihypertensives causing postural hypotension**. [World Falls Guidelines 2022]",
         "**Hip protectors** reduce hip fractures in **care-home residents** when worn. [Cochrane]",
         "**GP follow-up**: wound check, anticoagulant course completion, pain, mobility goals, mood, constipation, drug adherence and DXA if needed for treatment monitoring. [NICE CG124 2023]",
@@ -775,7 +775,7 @@ topics.push({
         ["Alendronate", "70 mg orally once weekly, fasting, upright 30 min", "5 years then review", "Oesophagitis; not if cannot sit upright or eGFR under 35"],
         ["Denosumab", "60 mg SC every 6 months", "Long-term; never stop abruptly", "Hypocalcaemia (CKD); rebound vertebral fractures on stopping; ONJ rare"],
         ["Teriparatide", "20 micrograms SC daily", "Up to 24 months, then anti-resorptive", "Hypercalcaemia, dizziness; avoid in Paget's, prior radiation, bone metastases"],
-        ["Cholecalciferol", "60,000 IU orally weekly for 8 weeks if deficient, then 800-2000 IU daily", "Long-term", "Hypercalcaemia with excessive doses"],
+        ["Cholecalciferol", "60,000 IU orally weekly for 8 weeks if deficient, then 1000-2000 IU daily", "Long-term", "Hypercalcaemia with excessive doses"],
       ],
     },
     {

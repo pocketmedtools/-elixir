@@ -55,7 +55,7 @@ topics.push({
         "**India, hypertension**: a meta-analysis of 40 studies and 18,808 patients found pooled non-adherence of **48%** (95% CI 39-56%), with very wide variation between studies. [Curr Hypertens Rev 2025]",
         "In the same analysis non-adherence was higher in **rural areas (57%)** and in community samples (51%), and was linked with **younger age**. [Curr Hypertens Rev 2025]",
         "**Time pattern**: in electronically monitored trials, about **half** of patients started on an antihypertensive had stopped it within **one year**, and about 10% of doses were missed on any day. [Vrijens BMJ 2008]",
-        "**Cost matters in India**: out-of-pocket payment is still about **39%** of total health expenditure, and medicines are a large share of OPD spending. [NHA 2021-22]",
+        "**Cost matters in India**: out-of-pocket payment is still **42.7%** of total health expenditure, and medicines are a large share of OPD spending. [NHA 2023-24]",
         "Good adherence is associated with roughly **half the mortality** of poor adherence (odds ratio 0.56), seen even with placebo - the **healthy adherer effect**. [Simpson BMJ 2006]",
       ],
     },

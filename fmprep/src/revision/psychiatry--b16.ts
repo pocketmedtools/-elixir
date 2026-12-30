@@ -410,6 +410,407 @@ const revision: RevisionSet = {
         "Every positive GAD-7 earns a **PHQ-9 and a suicide question**."
       ]
     }
+  },
+  "psychiatry-treatment-resistant-depression": {
+    checked: "2026-12",
+    updated: [
+      "Indian Psychiatric Society depression guideline, 2026: difficult-to-treat depression framework",
+      "CANMAT 2023 update (published 2024): aripiprazole as a first-line adjunct after two failed trials",
+      "FDA, January 2025: esketamine approved without an oral antidepressant",
+      "LQD trial, Lancet Psychiatry 2025: quetiapine better than lithium over 12 months"
+    ],
+    master: {
+      heading: "Depression not getting better on one page",
+      columns: [
+        "Heading",
+        "What to write"
+      ],
+      rows: [
+        [
+          "Definition",
+          "Failure of two or more antidepressants, each adequate in dose, duration and adherence"
+        ],
+        [
+          "Adequate trial",
+          "At least 4 weeks at a therapeutic dose; many definitions use 6-8 weeks"
+        ],
+        [
+          "First thought",
+          "Pseudo-resistance: Diagnosis, Dose, Duration, Drug-taking, Drivers"
+        ],
+        [
+          "Bipolar check",
+          "High energy with little sleep for 4 days or more; onset under 25; family history; switch on antidepressant"
+        ],
+        [
+          "Tests",
+          "CBC, TSH, B12, glucose, sodium, renal and liver tests; ECG if indicated"
+        ],
+        [
+          "Step 1",
+          "Raise dose, add CBT, exercise, treat sleep and alcohol"
+        ],
+        [
+          "Step 2",
+          "No response: switch to another SSRI, SNRI or mirtazapine"
+        ],
+        [
+          "Step 3",
+          "Partial response: aripiprazole 2-10 mg, quetiapine XR 150-300 mg, or lithium 0.6-1.0 mmol/L"
+        ],
+        [
+          "STAR*D",
+          "About 37, 31, 14, 13% by step; 67% total is disputed (35% in 2023 reanalysis)"
+        ],
+        [
+          "ECT",
+          "Suicidal, psychotic, catatonic, not eating; 6-12 modified sessions"
+        ],
+        [
+          "Esketamine",
+          "56-84 mg nasal, supervised, 2 hours observation; check Indian availability"
+        ],
+        [
+          "Continue",
+          "6-9 months after remission; 2 years or more if recurrent or resistant"
+        ],
+        [
+          "Refer now",
+          "Suicidal intent, psychosis, mania, stupor"
+        ]
+      ]
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "No better at 4-6 weeks: what to do",
+        steps: [
+          {
+            label: "Repeat PHQ-9 and ask about suicide",
+            detail: "Compare with the first score"
+          },
+          {
+            label: "Any emergency sign?",
+            detail: "Intent, psychosis, mania, stupor, not eating: refer today",
+            tone: "warn"
+          },
+          {
+            label: "Run the 5 D check",
+            detail: "Diagnosis, Dose, Duration, Drug-taking, Drivers",
+            tone: "decision"
+          },
+          {
+            label: "Ask patient and relative about mania",
+            detail: "Positive: stop antidepressant alone, refer",
+            tone: "warn"
+          },
+          {
+            label: "Examine and test",
+            detail: "TSH, CBC, B12, glucose, sodium, drug interactions"
+          },
+          {
+            label: "Optimise dose and add therapy",
+            detail: "Review in 2-4 weeks",
+            tone: "good"
+          },
+          {
+            label: "Still poor?",
+            detail: "No response: switch. Partial: augment",
+            tone: "decision"
+          }
+        ]
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment ladder for resistant depression",
+        steps: [
+          {
+            label: "Correct pseudo-resistance",
+            detail: "5 D check, treat alcohol, sleep and pain"
+          },
+          {
+            label: "Optimise",
+            detail: "Escitalopram 20 mg, sertraline 100-200 mg, plus CBT"
+          },
+          {
+            label: "Switch",
+            detail: "Another SSRI, venlafaxine XR 75-225 mg, or mirtazapine 15-45 mg"
+          },
+          {
+            label: "Augment",
+            detail: "Aripiprazole 2-10 mg, quetiapine XR 150-300 mg, lithium 0.6-1.0 mmol/L",
+            tone: "decision"
+          },
+          {
+            label: "Neuromodulation or esketamine",
+            detail: "rTMS 4-6 weeks; esketamine 56-84 mg supervised"
+          },
+          {
+            label: "Modified ECT",
+            detail: "Go straight here if life is at risk",
+            tone: "warn"
+          }
+        ]
+      },
+      {
+        kind: "branch",
+        heading: "Where the PHQ-9 leads next",
+        root: "PHQ-9 after an adequate trial",
+        arms: [
+          {
+            label: "Fall under 25%",
+            tone: "warn",
+            steps: [
+              "No response",
+              "Recheck the 5 D's",
+              "Switch drug or class"
+            ]
+          },
+          {
+            label: "Fall 25-49%",
+            tone: "decision",
+            steps: [
+              "Partial response",
+              "Raise dose, add therapy",
+              "Then augment"
+            ]
+          },
+          {
+            label: "Fall 50% or more, score 5 or above",
+            tone: "neutral",
+            steps: [
+              "Response",
+              "Treat residual sleep, pain, anxiety",
+              "Keep going to remission"
+            ]
+          },
+          {
+            label: "Score under 5",
+            tone: "good",
+            steps: [
+              "Remission",
+              "Continue 6-9 months",
+              "2 years or more if recurrent"
+            ]
+          }
+        ]
+      }
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "TRD is failure of **two antidepressants**, each adequate and actually taken.",
+            "An adequate trial is **4 weeks or more at a therapeutic dose**.",
+            "**Response** is a 50% fall; **remission** is PHQ-9 under 5.",
+            "**Pseudo-resistance** is commoner than true resistance in family practice.",
+            "**Difficult-to-treat depression** is the newer, kinder term."
+          ]
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Remember the 5 D's: **Diagnosis, Dose, Duration, Drug-taking, Drivers**.",
+            "Drivers include **alcohol, violence, debt, pain and insomnia**.",
+            "Check **thyroid disease, anaemia, B12 deficiency and sleep apnoea**.",
+            "**Rifampicin, carbamazepine and phenytoin** lower antidepressant levels.",
+            "**Steroids, interferon and levetiracetam** can cause low mood."
+          ]
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Fall under 25% is **no response**; 25-49% is **partial response**.",
+            "**Thase-Rush** stages I to V count failed classes, ending with ECT.",
+            "**Maudsley** score is 3-15: severity, duration and failed treatments.",
+            "Always note **psychotic, mixed or melancholic** features."
+          ]
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Draw a **timeline** of each drug, dose, weeks and reason stopped.",
+            "Ask patient and relative about **mania or hypomania**.",
+            "Onset **before 25**, family history and postpartum psychosis suggest bipolar disorder.",
+            "Elation or agitation **on an antidepressant** is a strong warning.",
+            "Look for **delusions**, slowed movement, tremor, goitre and self-harm scars."
+          ]
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Repeat the **PHQ-9** at every visit.",
+            "Send **CBC, TSH, B12, glucose, sodium, renal and liver tests**.",
+            "Low **sodium** on an SSRI mimics worsening depression.",
+            "Before antipsychotics: **weight, BP, glucose and lipids**.",
+            "Before lithium: **eGFR, TSH and calcium**."
+          ]
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Correct the 5 D's** before calling it resistant.",
+            "Raise to **escitalopram 20 mg or sertraline 100-200 mg** if tolerated.",
+            "**Add CBT** or interpersonal therapy, exercise and sleep care.",
+            "Act by **4-6 weeks**; do not drift for months."
+          ]
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**No response: switch.** Partial response: **augment**.",
+            "Wait **4-7 days** after fluoxetine; leave **2 weeks** around an MAOI.",
+            "Add **aripiprazole 2-10 mg**; watch for akathisia.",
+            "Or **quetiapine XR 150-300 mg**; watch weight and glucose.",
+            "Or **lithium 0.6-1.0 mmol/L**; it also lowers suicide risk.",
+            "Stop any add-on that has not helped by **4-6 weeks**."
+          ]
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Admit** for suicidal intent, psychosis, stupor or refusal of food.",
+            "**Modified ECT**: 6-12 sessions, 2-3 a week, fastest for life-threatening illness.",
+            "ECT without **anaesthesia and relaxant** is prohibited in India.",
+            "**Esketamine** needs supervision and 2 hours of observation.",
+            "**rTMS** runs daily for 4-6 weeks and spares memory."
+          ]
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**Refer now**: suicidal intent, psychosis, mania or stupor.",
+            "**Refer soon**: two failed trials or suspected bipolar disorder.",
+            "Review every **2-4 weeks** while treatment is changing.",
+            "Continue what worked for **6-9 months**, or 2 years if recurrent."
+          ]
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**IPS 2026** has a new Indian depression guideline.",
+            "**LQD 2025**: quetiapine did better than lithium over 12 months.",
+            "**OPTIMUM**: adding aripiprazole or bupropion gave about 28-29% remission in older adults.",
+            "**FDA 2025** approved esketamine without an oral antidepressant.",
+            "STAR*D total remission of **67% is disputed**; a reanalysis found 35%."
+          ]
+        }
+      ],
+      tables: [
+        {
+          heading: "Drugs after a failed antidepressant",
+          columns: [
+            "Drug",
+            "Dose and route",
+            "Duration",
+            "Key side effects / cautions"
+          ],
+          rows: [
+            [
+              "Venlafaxine XR",
+              "75-225 mg orally daily",
+              "Judge at 4-6 weeks",
+              "Raised BP, withdrawal"
+            ],
+            [
+              "Mirtazapine",
+              "15-45 mg orally at night",
+              "Judge at 4-6 weeks",
+              "Sedation, weight gain"
+            ],
+            [
+              "Aripiprazole add-on",
+              "2-5 mg, up to 10-15 mg orally daily",
+              "Review at 4-6 weeks",
+              "Akathisia"
+            ],
+            [
+              "Quetiapine XR add-on",
+              "150-300 mg orally at night",
+              "Review at 4-6 weeks",
+              "Weight, diabetes, sedation"
+            ],
+            [
+              "Lithium add-on",
+              "300-400 mg orally at night, by level",
+              "Level 0.6-1.0 mmol/L",
+              "Kidney, thyroid, toxicity with NSAIDs"
+            ],
+            [
+              "Esketamine nasal",
+              "56-84 mg supervised",
+              "Twice weekly for 4 weeks, then less",
+              "BP rise, dissociation"
+            ]
+          ]
+        },
+        {
+          heading: "Unipolar or bipolar?",
+          columns: [
+            "Feature",
+            "Unipolar",
+            "Bipolar"
+          ],
+          rows: [
+            [
+              "Onset",
+              "After 25",
+              "Before 25"
+            ],
+            [
+              "Episodes",
+              "Fewer, longer",
+              "Many, short"
+            ],
+            [
+              "Sleep",
+              "Insomnia",
+              "Oversleeping"
+            ],
+            [
+              "On antidepressant",
+              "Slow benefit",
+              "Elation or agitation"
+            ]
+          ]
+        },
+        {
+          heading: "Switch or augment?",
+          columns: [
+            "Point",
+            "Switch",
+            "Augment"
+          ],
+          rows: [
+            [
+              "Response",
+              "None",
+              "Partial"
+            ],
+            [
+              "Tolerance",
+              "Poor",
+              "Good"
+            ],
+            [
+              "Drawback",
+              "Withdrawal, delay",
+              "More side effects"
+            ]
+          ]
+        }
+      ],
+      remember: [
+        "**5 D's**: Diagnosis, Dose, Duration, Drug-taking, Drivers.",
+        "**Two adequate trials** make TRD.",
+        "**None: switch. Some: augment.**",
+        "STAR*D steps: **37, 31, 14, 13**.",
+        "Failed antidepressant means **ask about mania again**.",
+        "**Delusions** need an antipsychotic or ECT as well.",
+        "Amitriptyline **10 mg** is not an antidepressant trial."
+      ]
+    }
   }
 };
 

@@ -506,7 +506,7 @@ const topics: Topic[] = [
         heading: "Challenges of primary care and suggested reforms",
         points: [
           "**Human resources:** vacant specialist and MO posts, rural reluctance, and absenteeism - Rural Health Statistics show chronic shortfall of CHC specialists. [RHS 2022-23]",
-          "**Low public spending:** government health expenditure has long been under 2% of GDP, so out-of-pocket spending was **43.4% of total health expenditure in 2022-23** (record low 39.4% in 2021-22). [NHA 2026]",
+          "**Low public spending:** government health expenditure has long been under 2% of GDP, so out-of-pocket spending was **42.7% of total health expenditure in 2023-24** (43.4% in 2022-23; record low 39.4% in 2021-22). [NHA 2026]",
           "**Private sector dominance** of outpatient care and weak regulation (Clinical Establishments Act adopted by only some states) fragment continuity. [NHP 2017]",
           "**Fragmentation of vertical programmes** - each disease programme has separate staff, registers and supply chains, duplicating effort at the SHC. [NHP 2017]",
           "**Gatekeeping is absent** - patients self-refer to tertiary hospitals, overcrowding them while PHCs are underused. [NHP 2017]",
@@ -670,7 +670,7 @@ const topics: Topic[] = [
             heading: "Challenges",
             points: [
               "Human resource vacancies especially CHC specialists; absenteeism.",
-              "Low public spend; OOPE 43.4% of THE (NHA 2022-23).",
+              "Low public spend; OOPE 42.7% of THE (NHA 2023-24).",
               "Vertical programme fragmentation; no gatekeeping; private sector unregulated.",
               "Weak referral and return referral; data systems not linked.",
             ],
@@ -865,7 +865,7 @@ const topics: Topic[] = [
           "**Criticism 4:** SECC 2011 data are dated, so some eligible poor are excluded and awareness of entitlement is low among beneficiaries. [NHA 2024]",
           "**Criticism 5:** AAMs depend on the availability of CHOs and supply chains; vacancies and stock-outs reduce the promised range of services. [RHS 2022-23]",
           "**Indicators for monitoring:** number of functional AAMs, NCD screening coverage of the 30+ population, footfall, teleconsultations, wellness sessions, PM-JAY cards created, admissions authorised and claim settlement time. [MoHFW 2024]",
-          "Outcome indicators are **out-of-pocket expenditure as a share of THE** and catastrophic health expenditure - OOPE fell from 64.2% (2013-14) to **39.4% in 2021-22, then rose to 43.4% in 2022-23**. [NHA 2026]",
+          "Outcome indicators are **out-of-pocket expenditure as a share of THE** and catastrophic health expenditure - OOPE fell from 64.2% (2013-14) to **39.4% in 2021-22, then rose to 43.4% in 2022-23 and was 42.7% in 2023-24**. [NHA 2026]",
         ],
       },
       {

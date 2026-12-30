@@ -234,7 +234,7 @@ const revision: RevisionSet = {
         ["Metastatic work-up", "None routine in asymptomatic I-II; stage III: CT CAP plus bone scan or PET-CT; symptom-directed tests"],
         ["Treatment outline", "MDT: BCS plus RT or mastectomy, SLNB; chemo; trastuzumab 1 year; tamoxifen or AI 5-10 years"],
         ["Chemo counselling", "Plan, alopecia, nausea, neuropathy; febrile neutropenia emergency; fertility, contraception, inactivated vaccines"],
-        ["Survivorship", "Review 3-6 monthly to 3 years, 6-12 monthly to 5, then yearly; annual mammogram; no markers or routine scans"],
+        ["Survivorship", "Risk-based (ASCO 2026): 6-12 monthly in most, 3-6 monthly if high risk; older schedule 3-6 monthly to 3 years; yearly mammogram at first; no markers or routine scans"],
         ["Drug monitoring", "Tamoxifen: bleeding, VTE, no paroxetine; AI: DEXA 1-2 yearly; trastuzumab: LVEF 3-monthly"],
         ["Prevention", "NP-NCD CBE 5-yearly from 30; BRCA: MRI, risk-reducing surgery; tamoxifen, raloxifene or AI for high risk"],
       ],
@@ -271,7 +271,7 @@ const revision: RevisionSet = {
         heading: "Survivorship care by the family physician",
         root: "Breast cancer survivor after primary treatment",
         arms: [
-          { label: "Surveillance", tone: "neutral", steps: ["Review 3-6 monthly to 3 years, 6-12 monthly to 5, then yearly", "Annual mammogram", "No markers or routine scans"] },
+          { label: "Surveillance", tone: "neutral", steps: ["Risk-based review: 6-12 monthly in most, 3-6 monthly if high risk", "Annual mammogram at first", "No markers or routine scans"] },
           { label: "Drug monitoring", tone: "decision", steps: ["Tamoxifen: bleeding, VTE, avoid paroxetine", "AI: DEXA every 1-2 years, calcium, vitamin D", "Endocrine adherence 5-10 years"] },
           { label: "Late effects", tone: "warn", steps: ["Cardiac: BP, lipids, glucose, echo if high risk", "Lymphoedema: compression, exercise", "Hot flushes: venlafaxine or gabapentin"] },
           { label: "Whole person", tone: "good", steps: ["Depression, fear of recurrence, body image", "Non-hormonal contraception, fertility", "Genetic counselling for family"] },
@@ -358,7 +358,8 @@ const revision: RevisionSet = {
         {
           title: "Referral and follow-up",
           points: [
-            "Review **3-6 monthly for 3 years**, 6-12 monthly to 5 years, then yearly.",
+            "**Risk-based review (ASCO 2026)**: 6-12 monthly in most, 3-6 monthly if high risk.",
+            "Older schedule: 3-6 monthly for 3 years, 6-12 monthly to 5, then yearly.",
             "**Annual mammography**; no routine tumour markers, CT or bone scans when well.",
             "Tamoxifen: ask about **vaginal bleeding** and VTE; avoid paroxetine and fluoxetine.",
             "Aromatase inhibitor: **DEXA every 1-2 years**, calcium and vitamin D.",
@@ -419,7 +420,7 @@ const revision: RevisionSet = {
         "**Dimpling = Cooper's; peau d'orange = lymphatics; retraction = duct fibrosis**.",
         "**Core biopsy beats FNAC**: grade and receptors before treatment.",
         "**No scans in well stage I-II**; CT plus bone scan or PET-CT from stage III.",
-        "Follow-up **3-6, 6-12, then yearly**, plus annual mammogram; no tumour markers.",
+        "Follow-up is **risk-based**, plus yearly mammogram at first; no tumour markers.",
         "Tamoxifen: **no paroxetine**; AI: **DEXA**.",
         "**Fever on chemo** = febrile neutropenia; antibiotics within 1 hour.",
         "NP-NCD: **CBE every 5 years from 30**.",

@@ -107,7 +107,7 @@ const topics: Topic[] = [
       {
         heading: "Social security and health cover",
         points: [
-          "**IGNOAPS** (Indira Gandhi National Old Age Pension Scheme, under NSAP) pays **Rs 200 per month for BPL persons aged 60-79 and Rs 500 from age 80**, topped up by states. [MoRD NSAP 2024]",
+          "**IGNOAPS** (Indira Gandhi National Old Age Pension Scheme, under NSAP; renamed **Pradhan Mantri Vridhavastha Pension Yojana** by the Union Cabinet in October 2026) pays **Rs 200 per month for BPL persons aged 60-79 and Rs 500 from age 80**, topped up by states. [MoRD NSAP 2024]",
           "**Pradhan Mantri Vaya Vandana Yojana** was an LIC pension scheme for those 60+; it closed to new subscribers on **31 March 2023**. [Park 28e]",
           "**PM-JAY for all aged 70+ (October 2024)** covers every senior citizen aged 70 and above irrespective of income, with the **Ayushman Vay Vandana card** and up to **Rs 5 lakh per year**. [NHA 2024]",
           "Seniors already in an eligible PM-JAY family get an **additional Rs 5 lakh top-up** for themselves. [NHA 2024]",
@@ -160,7 +160,7 @@ const topics: Topic[] = [
         rows: [
           ["MWPSC Act 2007", "Maintenance up to Rs 10,000/month; tribunal decides in 90 days; abandonment punishable"],
           ["NPHCE 2010", "Geriatric care from HWC to Regional Geriatric Centres and National Centres of Ageing"],
-          ["IGNOAPS", "Rs 200/month (60-79), Rs 500/month (80+) for BPL"],
+          ["IGNOAPS (new name PM Vridhavastha Pension Yojana)", "Rs 200/month (60-79), Rs 500/month (80+) for BPL"],
           ["PM-JAY 70+ (2024)", "Rs 5 lakh cover for every person aged 70+, Ayushman Vay Vandana card"],
           ["Rashtriya Vayoshri Yojana", "Free assistive devices for low-income seniors"],
           ["Elderline 14567", "National toll-free helpline"],
@@ -236,7 +236,7 @@ const topics: Topic[] = [
         options: ["Rs 200 per month", "Rs 500 per month", "Rs 1000 per month", "Rs 3000 per month"],
         answer: 1,
         explanation:
-          "IGNOAPS pays Rs 500 per month from age 80, and Rs 200 per month between 60 and 79; states add their own top-ups. Rs 1000 and Rs 3000 are not the central IGNOAPS rates.",
+          "IGNOAPS (renamed Pradhan Mantri Vridhavastha Pension Yojana in October 2026) pays Rs 500 per month from age 80, and Rs 200 per month between 60 and 79; states add their own top-ups. Rs 1000 and Rs 3000 are not the central IGNOAPS rates.",
         difficulty: "moderate",
       },
     ],

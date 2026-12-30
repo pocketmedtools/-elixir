@@ -182,19 +182,10 @@ const topics: Topic[] = [
         ]
       },
       {
-        heading: "Complications and prognosis",
+        heading: "Prognosis, follow-up and referral",
         points: [
-          "GAD is usually **chronic, waxing and waning with stress**; full remission without treatment is uncommon. [Standard teaching]",
-          "Untreated GAD often leads to **major depression**, and the pair doubles disability and suicide risk compared with either alone. [Standard teaching]",
-          "Other harm: alcohol and sedative dependence, absenteeism, marital strain, over-investigation and poorer control of diabetes and heart disease. [Standard teaching]",
-          "**Relapse is common after early stopping**, so plan the treatment length and the taper together. [Standard teaching]",
-          "**Poor outlook**: long duration, comorbid depression or personality disorder, alcohol use, continuing violence or debt, and poor adherence. [Standard teaching]",
-          "**Good outlook**: recent onset, a clear stressor that resolves, family support and completed CBT. [Standard teaching]"
-        ]
-      },
-      {
-        heading: "Referral, follow-up and monitoring",
-        points: [
+          "GAD is usually **chronic, waxing and waning with stress**; untreated it often leads to **major depression**, alcohol or sedative dependence and over-investigation. [Standard teaching]",
+          "**Poor outlook**: long duration, comorbid depression, alcohol use, continuing violence or debt, and stopping treatment early. **Good outlook**: recent onset, family support and completed CBT. [Standard teaching]",
           "**Review at 1-2 weeks** for side effects and suicidality (weekly for the first month in people under 30), at 4 weeks for response, then monthly to 3 months. [Standard teaching]",
           "Repeat **GAD-7 and PHQ-9** at each main review and record one **functional goal**, such as travelling alone or returning to work. [Standard teaching]",
           "**Before calling it drug failure**, check diagnosis, adherence, dose, duration, caffeine, alcohol, thyroid and ongoing stress. [Standard teaching]",
@@ -725,6 +716,722 @@ const topics: Topic[] = [
       "Indian Psychiatric Society Clinical Practice Guidelines for the Management of Generalised Anxiety Disorder and Panic Disorder, 2017",
       "ICMR Standard Treatment Workflow: Anxiety Disorders",
       "National Mental Health Survey of India, 2015-16, NIMHANS"
+    ]
+  },
+  {
+    id: "psychiatry-treatment-resistant-depression",
+    title: "Depression Not Getting Better",
+    oneLiner: "**Treatment-resistant depression** is usually defined as major depression that has not responded to **at least two different antidepressants, each given at an adequate dose, for an adequate time and actually taken**; the family physician first excludes **false resistance** (wrong diagnosis, bipolar disorder, low dose, short trial, missed tablets, alcohol, medical illness), then **optimises, switches or augments**, and refers early for ECT, rTMS or esketamine when illness is severe.",
+    frequency: "core",
+    keywords: [
+      "treatment-resistant depression",
+      "TRD",
+      "difficult-to-treat depression",
+      "pseudo-resistance",
+      "STAR*D",
+      "augmentation",
+      "switching antidepressants",
+      "aripiprazole",
+      "quetiapine",
+      "lithium",
+      "ECT",
+      "rTMS",
+      "esketamine",
+      "ketamine",
+      "bipolar depression",
+      "MDQ",
+      "Maudsley staging",
+      "adequate trial"
+    ],
+    sections: [
+      {
+        heading: "Definition and epidemiology",
+        points: [
+          "**Treatment-resistant depression (TRD)**: failure to respond to **two or more antidepressants** in the current episode, each at an adequate dose and duration with good adherence. [Standard teaching]",
+          "**Adequate trial**: a therapeutic dose taken reliably for **at least 4 weeks**; many research definitions ask for **6-8 weeks**, and older people need longer. [Standard teaching]",
+          "**Response** is a fall of 50% or more in the score; **remission** is PHQ-9 **under 5**; **partial response** is a 25-49% fall. The goal is remission, not just feeling better. [Standard teaching]",
+          "**Pseudo-resistance** means the treatment was never adequate or the diagnosis was wrong. It is **commoner in primary care than true resistance** and must be excluded first. [Standard teaching]",
+          "**Difficult-to-treat depression** is the newer, less discouraging term; it shifts the aim from cure at any cost to best symptom control and function. The 2026 Indian guideline uses this frame beside the older criteria. [IPS CPG 2026]",
+          "Depression affects about **1 in 20** Indians now, so even a modest failure rate means many patients in every practice. [NMHS 2015-16]"
+        ]
+      },
+      {
+        heading: "Causes and mechanisms of non-response - the \"5 D\" check",
+        points: [
+          "**Diagnosis**: bipolar depression, grief, adjustment disorder, alcohol dependence, personality disorder, early dementia or primary psychosis. [Standard teaching]",
+          "**Dose**: still on the starting dose, for example escitalopram 5 mg or amitriptyline 10-25 mg, which treats pain or sleep but not depression. [Standard teaching]",
+          "**Duration**: changed at 2 weeks, or stopped when slightly better. [Standard teaching]",
+          "**Drug-taking**: missed tablets because of cost, stigma, sexual side effects, fear of addiction or family pressure. Ask without blame: \"How many tablets did you miss last week?\" [Standard teaching]",
+          "**Drivers**: continuing violence, debt, bereavement, isolation, pain, poor sleep, alcohol, cannabis or tobacco use. [Standard teaching]",
+          "**Medical causes**: hypothyroidism, anaemia, vitamin B12 deficiency, sleep apnoea, diabetes, stroke, Parkinson disease, Cushing syndrome, HIV and cancer. [Standard teaching]",
+          "**Medicine causes**: corticosteroids, interferon, isotretinoin, levetiracetam and topiramate. **Rifampicin, carbamazepine and phenytoin** lower the level of many antidepressants through enzyme induction, which matters in a patient on TB treatment. [Standard teaching]",
+          "**Why drugs take time**: SSRIs block the serotonin transporter within hours, but mood lifts after **2-4 weeks** as 5-HT1A autoreceptors desensitise. Usual doses already occupy about **80% of transporters**, so very high doses add more side effects than benefit. [Standard teaching]",
+          "**Why change mechanism**: fatigue, slowed thinking and anhedonia depend more on **noradrenaline and dopamine**, the logic for an SNRI, bupropion or aripiprazole (a D2/D3 and 5-HT1A partial agonist). [Standard teaching]",
+          "**Why some treatments are fast**: ketamine and esketamine block **NMDA receptors** and trigger a glutamate burst with new synapses within hours to days; ECT releases monoamines and raises neurotrophic factors. [Standard teaching]"
+        ]
+      },
+      {
+        heading: "Classification and staging",
+        points: [
+          "Simplest working classes: **no response** (under 25% fall), **partial response** (25-49%), **response without remission** (50% or more, PHQ-9 still 5 or more), and **remission**. [Standard teaching]",
+          "**Thase and Rush staging** counts failed classes: Stage I one adequate trial, Stage II two classes, Stage III plus a tricyclic, Stage IV plus an MAOI, Stage V plus bilateral ECT. [Standard teaching]",
+          "**Maudsley Staging Method** scores duration, severity and number of failed treatments, total **3-15**: mild 3-6, moderate 7-10, severe 11-15. [Standard teaching]",
+          "The number of failed trials predicts outcome: **each failed step lowers the chance that the next one works**. [Standard teaching]",
+          "Always record separately whether there are **psychotic features, melancholia, anxious distress, mixed features or suicidality**, since these change treatment. [Standard teaching]"
+        ]
+      },
+      {
+        heading: "Clinical features - the history that finds the reason",
+        points: [
+          "**Make a treatment timeline**: every drug, maximum dose, weeks taken, benefit, side effects and why it stopped. Ask for old strips and prescriptions. [Standard teaching]",
+          "**Measure**: repeat the PHQ-9 and compare with the first score; \"no better\" may hide a real 40% improvement. [Standard teaching]",
+          "**Which symptoms remain?** Poor sleep, pain, fatigue, anxiety, anhedonia or poor concentration each point to a different next step. [Standard teaching]",
+          "**Bipolar check**: ask the patient **and a relative** about 4 or more days of high energy, little need for sleep, fast talk, overspending or risky behaviour. [Standard teaching]",
+          "**Clues to bipolar depression**: onset before 25, many short episodes, family history of bipolar disorder, postpartum psychosis, oversleeping and overeating, psychosis, and **agitation or mood elevation on an antidepressant**. [Standard teaching]",
+          "The **Mood Disorder Questionnaire** is positive with **7 or more of 13** items that occurred together and caused at least moderate problems; it screens and does not diagnose. [Standard teaching]",
+          "Ask about **alcohol, cannabis, opioids, sedatives, domestic violence, trauma and childhood abuse** in private. [Standard teaching]",
+          "Ask about **suicide at every visit**; long illness, hopelessness and repeated failed treatment raise risk. [Standard teaching]"
+        ]
+      },
+      {
+        heading: "Examination findings",
+        points: [
+          "**Mental state**: retardation, agitation, tearfulness, hopelessness, **delusions of guilt, poverty or illness**, and voices. Unrecognised psychosis is a classic reason for failure. [Standard teaching]",
+          "**Mixed features**: irritability, racing thoughts and pressured speech during depression suggest bipolar disorder. [Standard teaching]",
+          "**Cognition**: a short test (such as the MMSE or MoCA) in anyone over 60 or with memory complaints. [Standard teaching]",
+          "**Medical signs**: goitre, slow-relaxing reflexes, pallor, glossitis, neuropathy, tremor or rigidity, striae and a thick neck with obesity (sleep apnoea). [Standard teaching]",
+          "**Alcohol signs**: tremor, spider naevi, jaundice and enlarged liver. [Standard teaching]",
+          "**Baseline before augmentation**: weight, waist, BP, pulse, and any tremor, stiffness or restlessness. [Standard teaching]",
+          "Look for **self-harm scars, bruises suggesting abuse, and weight loss or dehydration**. [Standard teaching]"
+        ]
+      },
+      {
+        heading: "Differential diagnosis",
+        points: [
+          "**Bipolar depression**: past hypomania or mania. Antidepressants alone can fail, cause a switch or speed up cycling; use a mood stabiliser or quetiapine through psychiatry. [Standard teaching]",
+          "**Psychotic depression**: mood-congruent delusions. It needs an **antidepressant plus antipsychotic, or ECT**. [Standard teaching]",
+          "**Persistent depressive disorder**: 2 years or more of lower-grade symptoms; combine drug and long-term psychological treatment. [Standard teaching]",
+          "**Alcohol-induced depression**: often lifts after **3-4 weeks** of abstinence, but treat at once if severe or if it came before the drinking. [Standard teaching]",
+          "**PTSD, OCD, prolonged grief and borderline personality disorder** look like resistant depression and need their own therapy. [Standard teaching]",
+          "**Dementia, Parkinson disease and frontal lesions** cause apathy: loss of drive without sadness or guilt. [Standard teaching]",
+          "**Hypothyroidism and obstructive sleep apnoea** give fatigue, slowing and poor concentration. [Standard teaching]",
+          "**SSRI emotional blunting** (\"I feel nothing\") may be mistaken for persisting depression; reduce the dose or switch. [Standard teaching]"
+        ]
+      },
+      {
+        heading: "Investigations",
+        points: [
+          "**PHQ-9 at every visit**; no blood test proves resistance. [Standard teaching]",
+          "**First-line blood tests**: CBC, TSH, glucose or HbA1c, vitamin B12, creatinine, electrolytes and liver tests; HIV and syphilis tests by risk. [Standard teaching]",
+          "**Serum sodium** if tired, confused or over 65: SSRI-induced hyponatraemia mimics worsening depression. [Standard teaching]",
+          "**ECG** before lithium in older or cardiac patients, before a tricyclic, with citalopram or escitalopram plus an antipsychotic, and as part of ECT work-up. [Standard teaching]",
+          "**Before quetiapine, aripiprazole or olanzapine**: weight, waist, BP, fasting glucose or HbA1c, and lipids; repeat at about 3 months, then yearly. [Standard teaching]",
+          "**Before lithium**: eGFR, electrolytes, TSH, calcium, ECG if indicated, and a pregnancy test when relevant. [Standard teaching]",
+          "**Brain imaging** only for focal signs, seizures, new headache, atypical late onset or rapid cognitive decline; **sleep study** if STOP-BANG suggests apnoea. [Standard teaching]",
+          "**Pharmacogenetic tests** are not needed routinely. [Standard teaching]"
+        ]
+      },
+      {
+        heading: "Management in OPD - step 1, review and optimise",
+        points: [
+          "If there is no or limited response after **4-6 weeks**, ask with the patient **why**: social or personal stress, other illness, and missed treatment. [NICE NG222 2022]",
+          "Under about **20-25% improvement by 3-4 weeks** predicts later failure, so act then rather than waiting 3 months. [Standard teaching]",
+          "**Raise the dose** if tolerated and there is some response: escitalopram 10 to 20 mg, sertraline 50 to 100-200 mg, venlafaxine XR 75 to 150-225 mg, mirtazapine 15 to 30-45 mg. [Standard teaching]",
+          "**Higher doses may not work better**, so set one review date and do not keep climbing. [NICE NG222 2022]",
+          "**Add psychological treatment** such as CBT or interpersonal therapy; adding it is a proper step, not an afterthought. [NICE NG222 2022]",
+          "**Behavioural activation, supervised exercise, sleep treatment and alcohol reduction** are part of every step. [Standard teaching]",
+          "The Indian workflow refers to secondary care after **no improvement in 4-6 weeks** on first-line medicine. [ICMR STW, uploaded 2024]",
+          "Do **not** add a benzodiazepine, a second SSRI or a tonic in place of a proper review. [Standard teaching]"
+        ]
+      },
+      {
+        heading: "Management in OPD - step 2, switch",
+        points: [
+          "**Switch when** there is no response or the drug is not tolerated; **augment when** there is partial response and good tolerance. [Standard teaching]",
+          "**Second drug**: another SSRI is reasonable after one failure; after two SSRI failures choose a **different class** (venlafaxine, duloxetine, mirtazapine, bupropion or vortioxetine). [Standard teaching]",
+          "**SSRI to SSRI or SNRI** (not from fluoxetine): usually a direct change next day, starting low if the first dose was high; **to mirtazapine**: cross-taper over 1-2 weeks. [Standard teaching]",
+          "**From fluoxetine**: stop, wait **4-7 days**, then start the new drug low because of its long half-life. [Standard teaching]",
+          "**MAOI rule**: 2 weeks' gap in either direction, and **5 weeks after fluoxetine**. **Linezolid** is also a weak MAOI: avoid with serotonergic drugs in drug-resistant TB unless there is specialist monitoring. [Standard teaching]",
+          "**Match drug to residual symptoms**: mirtazapine for insomnia and weight loss, duloxetine for pain, bupropion for fatigue, sexual dysfunction or smoking (never with epilepsy, bulimia or sudden alcohol withdrawal). [Standard teaching]",
+          "During a switch, watch for **serotonin syndrome** (clonus, sweating, agitation, fever) and **withdrawal symptoms** (dizziness, electric-shock feelings). [Standard teaching]"
+        ]
+      },
+      {
+        heading: "Management - step 3, augment (psychiatrist-led or shared care)",
+        points: [
+          "**Aripiprazole 2-5 mg each morning, up to 10-15 mg** has good evidence and little weight gain; the main problem is **akathisia**, which can look like anxiety and raise suicide risk. [Standard teaching]",
+          "Commentary on CANMAT 2023 places **aripiprazole as a first-line adjunct** after two failed trials, and **lithium second line**. [CANMAT 2023]",
+          "**Quetiapine XR 50 mg at night, rising to 150-300 mg** helps anxiety and insomnia but causes sedation, weight gain and diabetes. [Standard teaching]",
+          "In the UK LQD trial (212 patients, open label), **quetiapine reduced symptoms more than lithium over 12 months**. [Lancet Psychiatry 2025]",
+          "**Lithium**: start 300-400 mg at night, take a **12-hour level** after 5-7 days, aim for **0.6-1.0 mmol/L** (lower end in the elderly); it also lowers suicide risk. See the Mood Stabiliser Monitoring topic. [Standard teaching]",
+          "**Mirtazapine 15-30 mg or bupropion 150-300 mg added to an SSRI** is a common combination; evidence for routine mirtazapine add-on in primary care is weak. [Standard teaching]",
+          "**Liothyronine (T3) 25-50 micrograms** is a specialist option; avoid in heart disease and osteoporosis. [Standard teaching]",
+          "In **ASCERTAIN-TRD**, adding aripiprazole beat switching to venlafaxine XR or duloxetine on the depression score at 8 weeks. [ASCERTAIN-TRD 2024]",
+          "Review any add-on at **4-6 weeks** and **stop it if it has not helped**; do not leave patients on three or four half-useful drugs. [Standard teaching]"
+        ]
+      },
+      {
+        heading: "STAR*D and the trials examiners ask",
+        points: [
+          "**STAR*D** (USA, 2006) treated about 4,000 outpatients in **four steps**, starting with citalopram, and allowed switching or augmenting after each failure. [Standard teaching]",
+          "Reported remission: about **37% at step 1, 31% at step 2, 14% at step 3 and 13% at step 4**; the quoted cumulative figure was **67%**. [Standard teaching]",
+          "A **2023 reanalysis** using the planned Hamilton score put cumulative remission at **35%**, or 41% with an added measure; the original authors dispute its method. [BMJ Open 2023]",
+          "**Safe exam line**: two trials capture most of the drug benefit, returns fall sharply after that, and relapse is more frequent after later steps. [Standard teaching]",
+          "No switch drug was clearly superior at step 2, so choose by **side effects, comorbidity, cost and preference**. [Standard teaching]",
+          "**OPTIMUM** (age 60 or more): remission **28.9%** with added aripiprazole, **28.2%** with added bupropion and **19.3%** with a switch to bupropion. [OPTIMUM, NEJM 2023]",
+          "In OPTIMUM, injurious falls were numerically most frequent with **added bupropion**, a caution in older people. [OPTIMUM, NEJM 2023]"
+        ]
+      },
+      {
+        heading: "Management in IPD and specialist care - ECT, rTMS and esketamine",
+        points: [
+          "**Admit** for suicidal plan or intent, refusal of food and fluids, stupor or catatonia, psychotic depression, mania, or no safe carer. [Standard teaching]",
+          "**ECT indications**: life-threatening depression, catatonia, psychotic depression, past good response, or failure of several treatments. Usual course **6-12 sessions, 2-3 times a week**. [Standard teaching]",
+          "**ECT has no absolute contraindication**; raised intracranial pressure, recent myocardial infarction or stroke, unstable aneurysm and phaeochromocytoma are high risk. Main harms: headache, confusion and memory gaps. [Standard teaching]",
+          "**Law**: ECT **without muscle relaxant and anaesthesia is prohibited**; in minors it is allowed only with guardian's informed consent and **Mental Health Review Board** permission; it is not allowed as section 94 emergency treatment. [Mental Healthcare Act 2017]",
+          "**rTMS**: daily sessions for 4-6 weeks, no anaesthesia, little memory effect. Avoid with metal implants or devices near the coil, and use caution in epilepsy. [Standard teaching]",
+          "**Esketamine nasal spray**: usually **56 mg on day 1, then 56 or 84 mg twice weekly for 4 weeks**, then weekly, then every 1-2 weeks. Given under supervision with **2 hours of observation** for BP rise, sedation and dissociation. [Standard teaching]",
+          "The FDA approved esketamine **alone**, without an oral antidepressant, in January 2025. A search in December 2026 did not find confirmation of Indian approval, so check locally before promising it. [FDA 2025]",
+          "**IV ketamine 0.5 mg/kg over 40 minutes** is off-label, for monitored psychiatric settings only. Avoid in uncontrolled hypertension, aneurysm, psychosis and ketamine misuse. [Standard teaching]",
+          "After ECT, ketamine or rTMS, **relapse is common without continuation treatment**, such as an antidepressant with lithium. [Standard teaching]"
+        ]
+      },
+      {
+        heading: "Special situations",
+        points: [
+          "**Elderly**: allow longer trials, start low, check sodium and falls, and look for vascular disease and dementia; ECT is effective and often well tolerated. [Standard teaching]",
+          "**Pregnancy**: maximise sertraline or the drug that worked before; avoid valproate and paroxetine starts; severe illness needs perinatal psychiatry, and ECT is possible. [Standard teaching]",
+          "**Adolescents**: review diagnosis, family conflict, bullying and abuse; combine CBT with fluoxetine under a specialist; watch closely for suicidality. [Standard teaching]",
+          "**Diabetes and obesity**: prefer aripiprazole or bupropion over quetiapine, olanzapine or mirtazapine. [Standard teaching]",
+          "**Heart disease**: sertraline or mirtazapine; avoid tricyclics; be careful with venlafaxine in uncontrolled hypertension. [Standard teaching]",
+          "**Epilepsy**: SSRIs are preferred; avoid bupropion and clomipramine. **CKD**: avoid lithium if possible, and reduce venlafaxine and mirtazapine. [Standard teaching]",
+          "**TB treatment**: rifampicin can lower antidepressant levels, and isoniazid, cycloserine and linezolid can affect mood or interact; review with the TB team. [Standard teaching]",
+          "**Limited resources**: generic fluoxetine, amitriptyline, lithium and ECT are cheap and effective; use DMHP psychiatrists, eSanjeevani and **Tele-MANAS 14416**. [Standard teaching]"
+        ]
+      },
+      {
+        heading: "Prognosis, follow-up and referral",
+        points: [
+          "Many patients improve with stepwise care, but **relapse is higher** when residual symptoms remain, so chase remission. TRD carries more disability, medical illness and suicide than responsive depression. [Standard teaching]",
+          "**Review every 2-4 weeks** while changing treatment, and within **1 week** if suicidal, under 25-30, or just switched; repeat PHQ-9, adherence, alcohol, side effects and suicide question. [Standard teaching]",
+          "**Refer now**: suicidal intent, psychosis, mania or mixed state, catatonia, not eating or drinking, severe postpartum illness. [Standard teaching]",
+          "**Refer soon**: two adequate failed trials, suspected bipolar disorder, need for lithium or antipsychotic, pregnancy with poor control, complex comorbidity or diagnostic doubt. [Standard teaching]",
+          "**Referral letter**: diagnosis, PHQ-9 trend, timeline of drugs with doses and weeks, side effects, risk, medical problems, tests and what the patient wants. [Standard teaching]",
+          "After remission continue the **effective combination** for at least **6-9 months**, and **2 years or more** when episodes are recurrent, severe or resistant. [Standard teaching]",
+          "Aripiprazole or quetiapine: weight, glucose and lipids; lithium: level, eGFR, TSH and calcium **every 6 months** once stable. [Standard teaching]"
+        ]
+      },
+      {
+        heading: "Latest guideline updates",
+        points: [
+          "**Indian Psychiatric Society 2026**: a new depression guideline covers stepped care, psychotherapy, suicide risk and treatment-resistant depression, with the **difficult-to-treat** idea. [IPS CPG 2026]",
+          "**CANMAT 2023 update** (published 2024): recommendations by line of treatment, with a section on difficult-to-treat depression and neuromodulation. [CANMAT 2023]",
+          "**NICE NG222**: checked on 30 January 2026 and left unchanged, so the further-line steps still stand. [NICE NG222 2022]",
+          "**Esketamine monotherapy**: FDA approval January 2025; in the supporting trial remission was **22.5% versus 7.6%** with placebo. A generic was approved in the USA in December 2026. [FDA 2025; FDA 2026]",
+          "**LQD trial 2025**: quetiapine did better than lithium over a year, though 39% stopped quetiapine within 12 months. [Lancet Psychiatry 2025]"
+        ]
+      },
+      {
+        heading: "Exam and viva angle",
+        points: [
+          "**\"Define TRD\"**: two adequate trials, current episode, adherence confirmed. Lose the word \"adequate\" and you lose the mark. [Standard teaching]",
+          "**\"She is no better at 6 weeks: what do you do?\"** Recheck diagnosis, dose, duration, drug-taking and drivers; screen for bipolar disorder; ask about suicide; then optimise. [Standard teaching]",
+          "**\"Switch or augment?\"** No response or not tolerated: switch. Partial response and well tolerated: augment. [Standard teaching]",
+          "**\"What did STAR*D show?\"** Falling returns with each step, and the 67% figure is disputed. [Standard teaching]",
+          "**\"When is ECT first choice?\"** When speed saves life: suicidality, stupor, refusal of food, psychotic depression. [Standard teaching]",
+          "**Common mistakes**: calling 10 mg amitriptyline an adequate trial, missing alcohol or mania, adding drugs without stopping failed ones, and forgetting psychological treatment. [Standard teaching]"
+        ]
+      }
+    ],
+    tables: [
+      {
+        heading: "Drugs and physical treatments after a failed antidepressant",
+        columns: [
+          "Drug",
+          "Dose and route",
+          "Duration/titration",
+          "Key adverse effects / contraindications"
+        ],
+        rows: [
+          [
+            "Venlafaxine XR (switch)",
+            "37.5-75 mg orally daily; usual 150 mg; up to 225 mg",
+            "Raise every 1-2 weeks; judge at 4-6 weeks",
+            "Raised BP, sweating, withdrawal, toxic in overdose"
+          ],
+          [
+            "Mirtazapine (switch or add)",
+            "15 mg orally at night, up to 45 mg",
+            "Raise after 1-2 weeks",
+            "Sedation, weight gain, rare neutropenia"
+          ],
+          [
+            "Bupropion XL (switch or add)",
+            "150 mg orally each morning, up to 300 mg",
+            "Raise after 1 week or more",
+            "Insomnia, seizures; not in epilepsy, bulimia or alcohol withdrawal"
+          ],
+          [
+            "Aripiprazole (add)",
+            "2-5 mg orally each morning, up to 10-15 mg",
+            "Raise every 1-2 weeks; review at 4-6 weeks",
+            "Akathisia, restlessness, nausea; impulse-control problems"
+          ],
+          [
+            "Quetiapine XR (add)",
+            "50 mg orally at night, then 150-300 mg",
+            "Over about 1 week",
+            "Sedation, weight gain, diabetes, postural fall, long QT"
+          ],
+          [
+            "Lithium carbonate (add)",
+            "300-400 mg orally at night, adjusted by level",
+            "12-hour level 0.6-1.0 mmol/L; every 3-6 months when stable",
+            "Tremor, hypothyroidism, renal harm, toxicity with NSAIDs, thiazides, ACE inhibitors"
+          ],
+          [
+            "Olanzapine with fluoxetine",
+            "5-10 mg with 20-40 mg orally daily",
+            "Specialist; review at 6-8 weeks",
+            "Marked weight gain and diabetes"
+          ],
+          [
+            "Esketamine nasal",
+            "56 or 84 mg, supervised",
+            "Twice weekly for 4 weeks, then less often",
+            "Dissociation, sedation, raised BP; not with aneurysm or past brain bleed"
+          ],
+          [
+            "Modified ECT",
+            "Under anaesthesia with muscle relaxant",
+            "2-3 a week, 6-12 sessions",
+            "Headache, confusion, memory loss"
+          ]
+        ]
+      },
+      {
+        heading: "Is this a true drug failure? The 5 D checklist",
+        columns: [
+          "Check",
+          "Ask or look for",
+          "Fix"
+        ],
+        rows: [
+          [
+            "Diagnosis",
+            "Mania, psychosis, grief, dementia, personality, medical illness",
+            "Correct the diagnosis first"
+          ],
+          [
+            "Dose",
+            "Therapeutic dose reached?",
+            "Raise to usual effective dose"
+          ],
+          [
+            "Duration",
+            "At least 4 weeks at that dose?",
+            "Wait, then rescore"
+          ],
+          [
+            "Drug-taking",
+            "Missed doses, cost, side effects, beliefs",
+            "Generic drug, once-daily dose, family support"
+          ],
+          [
+            "Drivers",
+            "Alcohol, violence, debt, pain, insomnia, interacting drugs",
+            "Treat the driver with the depression"
+          ]
+        ]
+      },
+      {
+        heading: "Unipolar or bipolar depression?",
+        columns: [
+          "Feature",
+          "Favours unipolar",
+          "Favours bipolar"
+        ],
+        rows: [
+          [
+            "Age at onset",
+            "After 25",
+            "Before 25"
+          ],
+          [
+            "Episodes",
+            "Fewer, longer",
+            "Many, shorter, abrupt start"
+          ],
+          [
+            "Sleep and appetite",
+            "Insomnia, poor appetite",
+            "Oversleeping, overeating"
+          ],
+          [
+            "Family history",
+            "Depression",
+            "Bipolar disorder, suicide"
+          ],
+          [
+            "Response to antidepressant",
+            "Gradual benefit",
+            "Agitation, elation, quick loss of effect"
+          ],
+          [
+            "Psychosis or postpartum onset",
+            "Less often",
+            "More often"
+          ],
+          [
+            "Next step",
+            "Optimise, switch, augment",
+            "Refer; mood stabiliser or quetiapine, not antidepressant alone"
+          ]
+        ]
+      },
+      {
+        heading: "Maudsley Staging Method (total 3-15)",
+        columns: [
+          "Item",
+          "Low score",
+          "High score"
+        ],
+        rows: [
+          [
+            "Duration of episode",
+            "12 months or less: 1",
+            "13-24 months: 2; over 24 months: 3"
+          ],
+          [
+            "Severity",
+            "Subsyndromal 1, mild 2, moderate 3",
+            "Severe 4, severe with psychosis 5"
+          ],
+          [
+            "Antidepressants failed",
+            "1-2 drugs: 1; 3-4 drugs: 2",
+            "5-6: 3; 7-10: 4; over 10: 5"
+          ],
+          [
+            "Augmentation used",
+            "No: 0",
+            "Yes: 1"
+          ],
+          [
+            "ECT used",
+            "No: 0",
+            "Yes: 1"
+          ],
+          [
+            "Interpretation",
+            "3-6 mild",
+            "7-10 moderate; 11-15 severe"
+          ]
+        ]
+      },
+      {
+        heading: "Switch or augment?",
+        columns: [
+          "Question",
+          "Switch",
+          "Augment"
+        ],
+        rows: [
+          [
+            "Response so far",
+            "None or under 25%",
+            "Partial, 25-49%"
+          ],
+          [
+            "Tolerance",
+            "Poor",
+            "Good"
+          ],
+          [
+            "Number of failures",
+            "First or second",
+            "Usually two or more"
+          ],
+          [
+            "Advantage",
+            "One drug, fewer side effects",
+            "Keeps the gain, may act sooner"
+          ],
+          [
+            "Drawback",
+            "Withdrawal, delay, loss of partial benefit",
+            "More side effects, interactions and monitoring"
+          ]
+        ]
+      }
+    ],
+    redFlags: [
+      "**Suicidal plan, intent or recent attempt**.",
+      "**Delusions, hallucinations or command voices**.",
+      "**Mania, mixed state or marked agitation** after starting or changing an antidepressant.",
+      "**Stupor, mutism, or refusing food and fluids**.",
+      "**Thoughts of harming a baby**, or severe postpartum illness.",
+      "**Clonus, fever, rigidity or confusion**: serotonin syndrome or neuroleptic malignant syndrome.",
+      "**Vomiting, coarse tremor, ataxia or drowsiness on lithium**: toxicity; stop it and send for an urgent level."
+    ],
+    pearls: [
+      "Before saying resistant, run the **5 D's: Diagnosis, Dose, Duration, Drug-taking, Drivers**.",
+      "TRD means **two different drugs, both adequate**.",
+      "**Every depressed patient who fails treatment gets a mania question**, answered by a relative too.",
+      "**No response: switch. Partial response: augment.**",
+      "STAR*D remission by step: about **37, 31, 14 and 13 per cent**.",
+      "**Akathisia on aripiprazole** is mistaken for worsening depression; lower the dose, do not add sedatives.",
+      "**Psychotic depression** fails on an antidepressant alone.",
+      "ECT works fastest where life is at risk, and in India it must be **modified** (anaesthesia plus relaxant)."
+    ],
+    theory: [
+      {
+        id: "psychiatry-treatment-resistant-depression-t1",
+        paper: "I",
+        kind: "long",
+        marks: 10,
+        minutes: 18,
+        frequency: "core",
+        question: "A 42-year-old man remains depressed (PHQ-9 of 17) after 4 months of treatment with two antidepressants. Discuss your approach to depression that is not getting better, including when you would refer.",
+        openingLines: [
+          "Treatment-resistant depression is failure of at least two different antidepressants, each at adequate dose, for adequate duration, with confirmed adherence, in the current episode.",
+          "Most apparent resistance in family practice is pseudo-resistance, so I would review before I prescribe."
+        ],
+        answer: [
+          {
+            heading: "Assess safety and severity",
+            points: [
+              "Suicide question, psychosis, food and fluid intake, PHQ-9 trend and function."
+            ]
+          },
+          {
+            heading: "The 5 D check",
+            points: [
+              "Diagnosis: bipolar disorder, psychosis, grief, dementia, substance use, medical illness.",
+              "Dose, duration of at least 4 weeks, and drug-taking.",
+              "Drivers: alcohol, violence, debt, pain, poor sleep and interacting drugs such as rifampicin."
+            ]
+          },
+          {
+            heading: "Examination and tests",
+            points: [
+              "Mental state, thyroid, neurological and alcohol signs, weight and BP.",
+              "CBC, TSH, B12, glucose, sodium, renal and liver tests; ECG when indicated."
+            ]
+          },
+          {
+            heading: "Step 1 - optimise",
+            points: [
+              "Raise to an effective dose, add CBT or interpersonal therapy, activity, exercise and sleep care."
+            ]
+          },
+          {
+            heading: "Step 2 - switch or augment",
+            points: [
+              "No response: switch class, such as venlafaxine XR or mirtazapine, with the correct cross-taper.",
+              "Partial response: aripiprazole 2-10 mg, quetiapine XR 150-300 mg or lithium at 0.6-1.0 mmol/L, with monitoring.",
+              "STAR*D: remission falls from about 37% at step 1 to 13% at step 4."
+            ]
+          },
+          {
+            heading: "Step 3 - specialist treatment",
+            points: [
+              "Modified ECT for life-threatening, psychotic or catatonic depression; rTMS; ketamine or esketamine."
+            ]
+          },
+          {
+            heading: "Referral and follow-up",
+            points: [
+              "Immediate: suicide intent, psychosis, mania, stupor. Soon: two failed trials or suspected bipolar disorder.",
+              "Review every 2-4 weeks; continue the effective treatment 6-9 months, or 2 years or more if recurrent."
+            ]
+          }
+        ],
+        mustDraw: [
+          "Ladder: review, optimise, switch, augment, ECT or esketamine",
+          "Table of the 5 D checklist"
+        ],
+        markSplit: [
+          {
+            part: "Definition",
+            marks: 1
+          },
+          {
+            part: "Risk and 5 D assessment",
+            marks: 3
+          },
+          {
+            part: "Tests",
+            marks: 1
+          },
+          {
+            part: "Optimise, switch and augment",
+            marks: 3
+          },
+          {
+            part: "ECT and specialist options",
+            marks: 1
+          },
+          {
+            part: "Referral and follow-up",
+            marks: 1
+          }
+        ],
+        keywords: [
+          "adequate trial",
+          "pseudo-resistance",
+          "bipolar check",
+          "STAR*D",
+          "augmentation",
+          "aripiprazole",
+          "lithium",
+          "modified ECT"
+        ]
+      },
+      {
+        id: "psychiatry-treatment-resistant-depression-t2",
+        paper: "I",
+        kind: "differentiate",
+        marks: 5,
+        minutes: 9,
+        frequency: "core",
+        question: "Differentiate between switching and augmentation in depression that has not responded, and name two augmenting drugs with doses and monitoring.",
+        openingLines: [
+          "Switching replaces an ineffective or poorly tolerated antidepressant; augmentation adds a second treatment to keep and extend a partial response.",
+          "Both follow a check of diagnosis, dose, duration, adherence and bipolar history."
+        ],
+        answer: [
+          {
+            heading: "When to switch",
+            points: [
+              "No response or poor tolerance; usually after the first or second failure.",
+              "Direct change or cross-taper; wait 4-7 days after fluoxetine; 2 weeks for an MAOI."
+            ]
+          },
+          {
+            heading: "When to augment",
+            points: [
+              "Partial response with good tolerance, often after two trials, under psychiatric guidance."
+            ]
+          },
+          {
+            heading: "Advantages and drawbacks",
+            points: [
+              "Switching gives one drug, but risks withdrawal and loss of partial benefit.",
+              "Augmentation keeps the gain, but adds side effects, interactions and monitoring."
+            ]
+          },
+          {
+            heading: "Two augmenting drugs",
+            points: [
+              "Aripiprazole 2-5 mg, up to 10-15 mg: akathisia, weight, glucose and lipids.",
+              "Lithium to a 12-hour level of 0.6-1.0 mmol/L: level, eGFR, TSH and calcium."
+            ]
+          }
+        ],
+        mustDraw: [
+          "Two-column comparison table of switching and augmentation"
+        ],
+        markSplit: [
+          {
+            part: "Indications for each",
+            marks: 2
+          },
+          {
+            part: "Method and drawbacks",
+            marks: 1
+          },
+          {
+            part: "Two drugs with doses and monitoring",
+            marks: 2
+          }
+        ],
+        keywords: [
+          "switch",
+          "augment",
+          "partial response",
+          "cross-taper",
+          "aripiprazole",
+          "lithium level"
+        ]
+      }
+    ],
+    mcqs: [
+      {
+        id: "psychiatry-treatment-resistant-depression-q1",
+        stem: "Which statement best defines treatment-resistant depression?",
+        options: [
+          "No improvement after 2 weeks of an SSRI",
+          "Depression with a PHQ-9 of 20 or more",
+          "Failure of at least two antidepressants, each at adequate dose and duration with good adherence",
+          "Any depression lasting more than 2 years"
+        ],
+        answer: 2,
+        explanation: "The usual definition needs two adequate trials that were actually taken. Two weeks is too short to judge an SSRI, a high PHQ-9 shows severity and not resistance, and depression lasting over 2 years may be persistent depressive disorder that was never properly treated.",
+        difficulty: "easy"
+      },
+      {
+        id: "psychiatry-treatment-resistant-depression-q2",
+        stem: "A 24-year-old woman with four short depressive episodes becomes sleepless, talkative and overspends 10 days after her second SSRI. What is the best next step?",
+        options: [
+          "Stop the antidepressant and refer urgently for suspected bipolar disorder",
+          "Double the SSRI dose",
+          "Add bupropion",
+          "Add clonazepam and continue the SSRI for 3 months"
+        ],
+        answer: 0,
+        explanation: "Early onset, repeated short episodes and elation on an antidepressant point to bipolar disorder, so the antidepressant is stopped and psychiatry involved. More antidepressant or added bupropion can worsen mania, and clonazepam alone only masks it while the cause continues.",
+        difficulty: "moderate"
+      },
+      {
+        id: "psychiatry-treatment-resistant-depression-q3",
+        stem: "A 45-year-old man has taken sertraline 50 mg for 6 weeks. His PHQ-9 fell from 20 to 13 and he tolerates it well. He takes every tablet, does not drink, and has never had mania. What is the most suitable next step in family practice?",
+        options: [
+          "Stop sertraline and refer for ECT",
+          "Declare treatment resistance and start lithium",
+          "Change to amitriptyline 10 mg",
+          "Raise sertraline and add psychological treatment, then review in 2-4 weeks"
+        ],
+        answer: 3,
+        explanation: "He has a partial response at a low therapeutic dose, so optimising the dose and adding therapy comes first. He has not failed two adequate trials, ECT is for severe or life-threatening illness, and amitriptyline 10 mg is below an antidepressant dose.",
+        difficulty: "moderate"
+      },
+      {
+        id: "psychiatry-treatment-resistant-depression-q4",
+        stem: "In the OPTIMUM trial of adults aged 60 or more with treatment-resistant depression, which finding was reported?",
+        options: [
+          "Switching to bupropion gave the highest remission rate",
+          "Added aripiprazole or bupropion each gave about 28-29% remission, against about 19% with a switch to bupropion",
+          "Lithium was superior to ketamine",
+          "No patient had an injurious fall"
+        ],
+        answer: 1,
+        explanation: "Remission was 28.9% with added aripiprazole, 28.2% with added bupropion and 19.3% after switching to bupropion. Switching was therefore the lowest, falls did occur and were numerically most frequent with added bupropion, and the trial did not compare lithium with ketamine.",
+        difficulty: "hard"
+      },
+      {
+        id: "psychiatry-treatment-resistant-depression-q5",
+        stem: "A 58-year-old woman with severe depression believes her intestines have rotted, has not eaten for 4 days and is nearly mute. Two antidepressants have failed. What is the best treatment?",
+        options: [
+          "A third SSRI with review in 6 weeks",
+          "Admission and modified ECT",
+          "Outpatient CBT alone",
+          "Unmodified ECT in the emergency room"
+        ],
+        answer: 1,
+        explanation: "Psychotic depression with refusal of food and near stupor is life-threatening, and modified ECT gives the fastest reliable response. Another SSRI is too slow, she cannot engage in CBT, and ECT without anaesthesia and muscle relaxant is prohibited under the Mental Healthcare Act 2017.",
+        difficulty: "moderate"
+      }
+    ],
+    references: [
+      "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+      "Indian Psychiatric Society Clinical Practice Guidelines for Assessment and Management of Depression, Indian Journal of Psychiatry, 2026",
+      "CANMAT 2023 Update on Clinical Guidelines for Management of Major Depressive Disorder in Adults, Canadian Journal of Psychiatry, 2024",
+      "NICE NG222: Depression in adults - treatment and management, 2022",
+      "Rush AJ et al. STAR*D report, American Journal of Psychiatry, 2006; and Pigott HE et al. reanalysis, BMJ Open, 2023",
+      "Lenze EJ et al. OPTIMUM trial, New England Journal of Medicine, 2023",
+      "Mental Healthcare Act 2017, sections 94 and 95, Government of India",
+      "ICMR Standard Treatment Workflow: Depression"
     ]
   }
 ];
