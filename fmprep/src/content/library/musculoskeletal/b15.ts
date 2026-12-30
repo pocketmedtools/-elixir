@@ -1268,7 +1268,7 @@ topics.push({
         "**IL-23 inhibitors are strongly discouraged** for axial disease. [ACR/SAA/SPARTAN 2026]",
         "**Screen before treatment**: CBC, LFT, creatinine, HBsAg and total anti-HBc, anti-HCV, HIV, chest X-ray and IGRA or tuberculin test; ask about demyelination, heart failure and cancer. [Standard teaching]",
         "**Latent TB**: give preventive treatment under NTEP and start the biologic after at least **1 month**. **Active TB**: treat fully first, except by specialist decision. [Standard teaching]",
-        "**Assess at about 12 weeks**: ASDAS should fall by **1.1 or more**. If not, first check diagnosis, fibromyalgia and adherence, then switch. [ASAS-EULAR 2022]",
+        "**Assess at about 12 weeks**: ASDAS should fall by **1.1 or more**. If not, first check diagnosis, fibromyalgia and adherence, then switch. [Standard teaching]",
         "**In sustained remission, taper; do not stop abruptly**, because flares are common. [ASAS-EULAR 2022; ACR/SAA/SPARTAN 2026]",
         "**During fever or serious infection**: hold the biologic or JAK inhibitor, investigate including TB, and call the specialist. Avoid live vaccines. [Standard teaching]",
       ],

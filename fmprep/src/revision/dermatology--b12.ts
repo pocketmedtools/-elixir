@@ -413,6 +413,423 @@ const revision: RevisionSet = {
         "Bed rest cures the redness and the **antibiotic takes the credit**."
       ]
     }
+  },
+  "dermatology-antihistamines-practice": {
+    checked: "2026-12",
+    updated: [
+      "International urticaria guideline, 2026: same drug up to fourfold, never above",
+      "AAAAI/ACAAI, December 2026: second-generation drugs preferred",
+      "FDA, May 2025: severe itch after stopping long-term cetirizine or levocetirizine",
+      "India, 2025 and August 2026: chlorpheniramine-phenylephrine not under 4 years, wider label warning"
+    ],
+    master: {
+      heading: "Antihistamines on one page",
+      columns: [
+        "Heading",
+        "What to write"
+      ],
+      rows: [
+        [
+          "Mechanism",
+          "Inverse agonists that hold the H1 receptor in its inactive form"
+        ],
+        [
+          "Sedating",
+          "Chlorpheniramine, pheniramine, promethazine, hydroxyzine, diphenhydramine"
+        ],
+        [
+          "Newer",
+          "Cetirizine, levocetirizine, fexofenadine, loratadine, bilastine"
+        ],
+        [
+          "Use",
+          "Urticaria, allergic rhinitis and conjunctivitis, insect bites"
+        ],
+        [
+          "Not useful",
+          "Eczema alone, scabies, colds, bradykinin angioedema"
+        ],
+        [
+          "Adult dose",
+          "Cetirizine 10, levocetirizine 5, fexofenadine 180, loratadine 10, bilastine 20 mg daily"
+        ],
+        [
+          "Updosing",
+          "Same drug up to 4 times in chronic urticaria, then omalizumab"
+        ],
+        [
+          "Pregnancy",
+          "Loratadine or cetirizine, standard dose"
+        ],
+        [
+          "Children",
+          "Cetirizine 2.5 mg twice daily at 2-6 years; no promethazine under 2"
+        ],
+        [
+          "Elderly",
+          "Avoid first generation (Beers 2023)"
+        ],
+        [
+          "Driving",
+          "Fexofenadine or bilastine; no sedating drug"
+        ],
+        [
+          "CKD",
+          "Cetirizine 5 mg daily at eGFR 30-59; alternate days at 15-29; avoid below 15"
+        ],
+        [
+          "Topical",
+          "Causes contact allergy; absorption can poison children"
+        ],
+        [
+          "Emergency",
+          "Adrenaline IM first, never an antihistamine alone"
+        ]
+      ]
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "An itchy or swollen patient: is it an antihistamine?",
+        steps: [
+          {
+            label: "Airway, breathing or BP problem?",
+            detail: "IM adrenaline 0.5 mg at once",
+            tone: "warn"
+          },
+          {
+            label: "Are there wheals?",
+            detail: "Each clears within 24 hours without a mark",
+            tone: "decision"
+          },
+          {
+            label: "Swelling without wheals?",
+            detail: "Think ACE inhibitor or hereditary angioedema",
+            tone: "warn"
+          },
+          {
+            label: "No wheals",
+            detail: "Look for scabies, eczema, tinea, liver or kidney disease"
+          },
+          {
+            label: "Wheals or allergic rhinitis",
+            detail: "Choose a second-generation drug",
+            tone: "good"
+          },
+          {
+            label: "Check the person",
+            detail: "Age, pregnancy, eGFR, driving, prostate, QT",
+            tone: "decision"
+          },
+          {
+            label: "Review at 2-4 weeks",
+            detail: "Stop, continue or updose in urticaria"
+          }
+        ]
+      },
+      {
+        kind: "ladder",
+        heading: "Chronic urticaria ladder",
+        steps: [
+          {
+            label: "Standard dose every day",
+            detail: "Cetirizine 10 mg or fexofenadine 180 mg for 2-4 weeks"
+          },
+          {
+            label: "Same drug, up to four times",
+            detail: "Cetirizine up to 40 mg/day; off-label",
+            tone: "decision"
+          },
+          {
+            label: "Refer for add-on",
+            detail: "Omalizumab 300 mg under the skin every 4 weeks"
+          },
+          {
+            label: "Other specialist options",
+            detail: "Dupilumab, remibrutinib or ciclosporin"
+          },
+          {
+            label: "Step down",
+            detail: "After about 3 months of full control",
+            tone: "good"
+          }
+        ]
+      },
+      {
+        kind: "compare",
+        heading: "Sedating or newer antihistamine",
+        columns: [
+          "Feature",
+          "First generation",
+          "Second generation"
+        ],
+        rows: [
+          [
+            "Brain entry",
+            "High",
+            "Low"
+          ],
+          [
+            "Driving",
+            "Unsafe",
+            "Fexofenadine and bilastine safest"
+          ],
+          [
+            "Dry mouth and retention",
+            "Common",
+            "Rare"
+          ],
+          [
+            "Elderly",
+            "Avoid",
+            "Preferred"
+          ],
+          [
+            "Updosing",
+            "Never",
+            "Up to four times in urticaria"
+          ],
+          [
+            "Example",
+            "Chlorpheniramine",
+            "Cetirizine"
+          ]
+        ]
+      }
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "H1 antihistamines are **inverse agonists**, so regular use works best.",
+            "They help **urticaria, allergic rhinitis and insect bites**.",
+            "They do little for **eczema, scabies, dry skin or colds**.",
+            "They never replace **adrenaline** in anaphylaxis.",
+            "They fail in **bradykinin angioedema**."
+          ]
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**First generation** drugs enter the brain and block muscarinic receptors.",
+            "Examples are **chlorpheniramine, promethazine, hydroxyzine and diphenhydramine**.",
+            "**Second generation** drugs stay mostly out of the brain.",
+            "**Fexofenadine and bilastine** sedate least; cetirizine sedates some people.",
+            "**Terfenadine and astemizole** were withdrawn for torsades."
+          ]
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Wheals** clear within 24 hours without a mark.",
+            "**Night itch in the family** means scabies.",
+            "**Swelling without wheals** means ACE inhibitor or hereditary angioedema.",
+            "**Itch without rash** needs liver, kidney, thyroid and blood tests.",
+            "**Itch days after stopping cetirizine** may be withdrawal."
+          ]
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Most patients need **no tests**.",
+            "Check **eGFR** in older people before cetirizine.",
+            "Do an **ECG** before hydroxyzine if there is heart disease.",
+            "Stop oral drugs about **7 days** before skin-prick tests.",
+            "Use **UAS7** or the Urticaria Control Test to judge control."
+          ]
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Cetirizine 10 mg, fexofenadine 180 mg or loratadine 10 mg** once daily.",
+            "**Fexofenadine**: take with water, not fruit juice.",
+            "**Bilastine 20 mg**: take on an empty stomach.",
+            "Blocked nose needs an **intranasal steroid**.",
+            "Never use **two antihistamines together**."
+          ]
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Chronic urticaria: take the drug **daily for 2-4 weeks** first.",
+            "Then raise the **same drug up to four times**.",
+            "Tell the patient that this is **off-label**.",
+            "Next, refer for **omalizumab 300 mg every 4 weeks**.",
+            "**Step down** slowly after about 3 months of control."
+          ]
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Anaphylaxis**: adrenaline 0.5 mg IM into the outer thigh.",
+            "**Chlorpheniramine 10 mg slow IV** is only for later skin symptoms.",
+            "**Promethazine** leaking from a vein can cause gangrene.",
+            "Overdose is **hot, dry, confused, wide pupils and seizures**.",
+            "Give **sodium bicarbonate** for a wide QRS."
+          ]
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy and breastfeeding**: loratadine or cetirizine at standard dose.",
+            "**Children**: cetirizine 2.5 mg twice daily at 2-6 years.",
+            "**No promethazine under 2**; no chlorpheniramine-phenylephrine under 4.",
+            "**Elderly**: avoid all first-generation drugs.",
+            "**Drivers**: fexofenadine or bilastine.",
+            "**CKD**: cetirizine 5 mg daily at eGFR 30-59; avoid below 15."
+          ]
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Sedating drugs cause **falls, delirium, retention and accidents**.",
+            "**Topical antihistamines** cause contact and photo-contact allergy.",
+            "**Diphenhydramine lotion** over large areas can poison a child.",
+            "**Hydroxyzine** prolongs the QT interval.",
+            "Wheeze, hoarseness or low BP means **anaphylaxis**."
+          ]
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**Urticaria guideline 2026** keeps the fourfold limit.",
+            "**Dupilumab and remibrutinib** join omalizumab as add-on options.",
+            "**FDA 2025** warned of severe itch after stopping cetirizine or levocetirizine.",
+            "**India 2026** widened the under-4 warning for chlorpheniramine-phenylephrine.",
+            "**Beers 2023** says avoid first-generation drugs in older adults."
+          ]
+        }
+      ],
+      tables: [
+        {
+          heading: "Common antihistamines",
+          columns: [
+            "Drug",
+            "Dose and route",
+            "Duration",
+            "Key side effects / cautions"
+          ],
+          rows: [
+            [
+              "Cetirizine",
+              "10 mg orally once daily",
+              "1-2 weeks acute; longer if chronic",
+              "Mild drowsiness; reduce in CKD"
+            ],
+            [
+              "Levocetirizine",
+              "5 mg orally at night",
+              "As above",
+              "As cetirizine"
+            ],
+            [
+              "Fexofenadine",
+              "120-180 mg orally once daily",
+              "As above",
+              "No fruit juice or antacid"
+            ],
+            [
+              "Loratadine",
+              "10 mg orally once daily",
+              "As above",
+              "Reduce in severe liver disease"
+            ],
+            [
+              "Bilastine",
+              "20 mg orally once daily",
+              "As above",
+              "Empty stomach"
+            ],
+            [
+              "Chlorpheniramine",
+              "4 mg orally every 4-6 h; 10 mg slow IV",
+              "Short term",
+              "Sedation, retention, elderly"
+            ]
+          ]
+        },
+        {
+          heading: "Best choice by patient",
+          columns: [
+            "Patient",
+            "Prefer",
+            "Avoid"
+          ],
+          rows: [
+            [
+              "Driver",
+              "Fexofenadine, bilastine",
+              "Sedating drugs"
+            ],
+            [
+              "Elderly",
+              "Fexofenadine, loratadine",
+              "Hydroxyzine, chlorpheniramine"
+            ],
+            [
+              "Pregnant",
+              "Loratadine, cetirizine",
+              "Hydroxyzine"
+            ],
+            [
+              "Child under 2",
+              "Treat the cause",
+              "Promethazine"
+            ],
+            [
+              "Long QT",
+              "Fexofenadine, loratadine",
+              "Hydroxyzine"
+            ]
+          ]
+        },
+        {
+          heading: "Does histamine drive it?",
+          columns: [
+            "Condition",
+            "Histamine?",
+            "Treat with"
+          ],
+          rows: [
+            [
+              "Urticaria",
+              "Yes",
+              "Second-generation drug"
+            ],
+            [
+              "Anaphylaxis",
+              "Mixed",
+              "Adrenaline"
+            ],
+            [
+              "ACE inhibitor swelling",
+              "No",
+              "Airway care, stop drug"
+            ],
+            [
+              "Eczema",
+              "Mostly no",
+              "Emollient, topical steroid"
+            ],
+            [
+              "Scabies",
+              "No",
+              "Permethrin"
+            ]
+          ]
+        }
+      ],
+      remember: [
+        "**One drug, four times, no more.**",
+        "**2 and 4**: no promethazine under 2, no chlorpheniramine-phenylephrine under 4.",
+        "**Fexo with water; bilastine without food.**",
+        "**Beers says no** to first-generation drugs in the elderly.",
+        "**Adrenaline first** in anaphylaxis.",
+        "**No wheals, no histamine**: think bradykinin.",
+        "**Never on the skin**: topical antihistamines sensitise."
+      ]
+    }
   }
 };
 

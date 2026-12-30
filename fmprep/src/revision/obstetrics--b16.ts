@@ -321,6 +321,118 @@ const revision: RevisionSet = {
       ],
     },
   },
+"obstetrics-pregestational-diabetes": {
+    checked: "2026-12",
+    updated: [
+      "Endocrine Society/ESE 2025: ask pregnancy intent at every visit; stop GLP-1 drugs before conception; do not routinely add metformin to insulin; risk-based early birth",
+      "WHO 2025: use insulin and/or metformin; BP under 130/80 if kidney function is impaired",
+      "ADA 2027 (December 2026): continue a glucose sensor in pregnancy; automated insulin systems for type 1",
+      "Insulin detemir supply expected to end around December 2026",
+    ],
+    master: {
+      heading: "Existing diabetes and pregnancy: the whole answer",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Type 1, type 2 or other diabetes present before pregnancy"],
+        ["Key risk", "High glucose in weeks 3-8 causes birth defects and miscarriage"],
+        ["HbA1c", "Aim under 6.5%; advise against pregnancy above 10%"],
+        ["Folic acid", "5 mg daily, 3 months before to 12 weeks"],
+        ["Switch", "ACE inhibitor, ARB, statin, SGLT2 inhibitor, GLP-1 drug, sulfonylurea"],
+        ["Screen", "Retina, BP, creatinine, urine ACR, TSH"],
+        ["Targets", "Fasting under 95, 1-hour under 140, 2-hour under 120 mg/dL"],
+        ["Insulin", "0.7-1.0 units/kg/day; less at 8-16 weeks, more after 16"],
+        ["Aspirin", "150 mg at night from 12 weeks"],
+        ["Fetus", "Anomaly scan 18-20, echo 20-24, growth from 28 weeks"],
+        ["DKA", "May occur under 200 mg/dL; saline, insulin 0.1 units/kg/h, potassium"],
+        ["Birth", "Before 39 weeks; earlier with vascular disease or poor control"],
+        ["Labour", "Glucose 70-126 mg/dL; never stop basal insulin in type 1"],
+        ["After birth", "Cut insulin to below pre-pregnancy dose; contraception; NP-NCD"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Preconception clinic",
+        steps: [
+          { label: "Pregnancy wanted in the next year?", detail: "No: reliable contraception", tone: "decision" },
+          { label: "HbA1c", detail: "Over 10%: strongly advise delay; aim under 6.5%", tone: "warn" },
+          { label: "Switch medicines", detail: "Insulin or metformin; labetalol or nifedipine" },
+          { label: "Folic acid 5 mg", detail: "From 3 months before to 12 weeks" },
+          { label: "Retina, kidney, BP, TSH", detail: "Treat the retina before lowering glucose fast" },
+          { label: "Stop contraception", detail: "Test early; first visit within days", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Insulin need through pregnancy",
+        steps: [
+          { label: "Before pregnancy", detail: "Baseline dose" },
+          { label: "8-16 weeks: falls", detail: "Severe lows peak; cut 10-20%", tone: "warn" },
+          { label: "16-36 weeks: rises", detail: "May double; 0.9-1.0 units/kg/day" },
+          { label: "Late unexplained fall", detail: "Think placental failure; same-day fetal check", tone: "warn" },
+          { label: "After the placenta: crash", detail: "Pre-pregnancy dose less about 25%", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Existing diabetes v GDM",
+        columns: ["Point", "Existing diabetes", "GDM"],
+        rows: [
+          ["Birth defects", "Raised", "Not raised"],
+          ["Folic acid", "5 mg", "400 microgram"],
+          ["Aspirin", "Yes", "Not for GDM alone"],
+          ["Retina check", "Yes", "No"],
+          ["Birth", "Before 39 weeks", "From 39 weeks if controlled"],
+          ["After birth", "Continue less insulin", "Stop drugs, OGTT"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["Diabetes known **before pregnancy**: type 1, type 2, MODY or secondary.", "**Overt diabetes**: early fasting 126 or HbA1c 6.5% or more.", "ICMR-INDIAB: **11.4%** of Indian adults have diabetes."] },
+        { title: "Pathophysiology", points: ["High glucose in **weeks 3-8** causes heart, spine and kidney defects.", "**Caudal regression** is the most specific defect; heart defects are commonest.", "Insulin need **falls at 8-16 weeks**, then may double.", "Vascular disease gives a **small baby**; high glucose gives a large one."] },
+        { title: "Classification that matters", points: ["**White class**: A is GDM; B, C, D go by onset and duration.", "**F** kidney, **R** retina, **H** heart, **T** transplant.", "Today, write the type and whether **vascular disease** is present."] },
+        { title: "Clinical features", points: ["Ask **pregnancy plans** at every diabetes visit.", "Ask past **DKA, severe lows**, eye laser and current drugs.", "**Vomiting** is DKA until ketones are checked.", "Examine BP, **retina**, feet and injection sites."] },
+        { title: "Investigations", points: ["HbA1c each trimester; **under 6.5%** before, under 6% later if safe.", "**Retina** before or in the first trimester, then each trimester if diseased.", "**Anomaly scan 18-20 weeks**, fetal echo 20-24 weeks.", "Growth scans every 4 weeks from **28 weeks**."] },
+        { title: "Treatment - first line", points: ["**Folic acid 5 mg** from 3 months before to 12 weeks.", "**Insulin** 0.7-1.0 units/kg/day, half basal, half with meals.", "**Metformin** is allowed in type 2 diabetes.", "**Aspirin 150 mg** at night from 12 weeks.", "Stop **ACE inhibitor, ARB, statin, SGLT2 and GLP-1 drugs**."] },
+        { title: "Inpatient / emergency care", points: ["**DKA** can occur with glucose under 200 mg/dL.", "Give saline, insulin **0.1 units/kg/hour**, early dextrose and potassium.", "Stabilise the **mother first**; the CTG often recovers.", "Labour glucose **70-126 mg/dL**, checked hourly.", "Never stop **basal insulin** in type 1."] },
+        { title: "Complications and red flags", points: ["Birth defects **3.8 times** the usual rate in a UK registry.", "Pre-eclampsia, stillbirth, worse retina, kidney loss.", "Unexplained **fall in insulin need** late: check the fetus today."] },
+        { title: "Referral and follow-up", points: ["Refer at the **positive test** to a combined clinic.", "Birth **before 39 weeks**, earlier with complications.", "After birth use **about 25% less** than the pre-pregnancy dose.", "Feed the baby within an hour; check its **glucose**."] },
+        { title: "Latest updates", points: ["**2025 guideline**: stop GLP-1 drugs before conception; no routine metformin with insulin.", "**Semaglutide** 2 months and tirzepatide 1 month before conception.", "**Sensor target** in type 1: over 70% between 63 and 140 mg/dL."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Insulin", "0.7-1.0 units/kg/day SC", "Whole pregnancy", "Hypoglycaemia at 8-16 weeks"],
+            ["Metformin", "500 mg BD to 2 g/day oral", "Type 2, throughout", "Not with ketosis or small baby"],
+            ["Folic acid", "5 mg oral daily", "3 months before to 12 weeks", "Check B12 if at risk"],
+            ["Aspirin", "150 mg oral at night", "12 to 36 weeks", "Acidity, allergy"],
+            ["Glucagon", "1 mg IM", "Severe low", "Teach the family"],
+          ],
+        },
+        {
+          heading: "HbA1c advice",
+          columns: ["HbA1c", "Advice"],
+          rows: [["Under 6.5%", "Good time to conceive"], ["6.5-10%", "Contraception while improving"], ["Over 10%", "Strongly advise against pregnancy"]],
+        },
+        {
+          heading: "Sick woman: what is it?",
+          columns: ["Condition", "Glucose", "Clue"],
+          rows: [["DKA", "Any, even under 200", "Ketones, pH under 7.3"], ["Hyperemesis", "Low or normal", "pH near normal"], ["Hypoglycaemia", "Under 70", "Sweating, confusion"]],
+        },
+      ],
+      remember: [
+        "6.5 to go, 10 says no.",
+        "Early glucose makes the defect; late glucose makes the size.",
+        "Insulin: down, up, crash.",
+        "5 mg folic acid, not 400 microgram.",
+        "Eyes before a fast glucose fall.",
+        "White letters: F filter (kidney), R retina, H heart, T transplant.",
+      ],
+    },
+  },
 };
 
 export default revision;
