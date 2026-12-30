@@ -880,7 +880,7 @@ const revision: RevisionSet = {
         ["Treatment - first line", "Cuff: **12-week progressive loading programme**, paracetamol, **ibuprofen 400 mg TDS / naproxen 250-500 mg BD 1-2 weeks**; frozen: pain relief and gentle stretching within pain."],
         ["Devices / procedures (injections)", "Frozen shoulder (freezing phase): **IA triamcinolone or methylprednisolone 40 mg + 4-5 mL 1% lignocaine** (posterior approach); cuff: subacromial 40 mg to enable exercise; **max 3/year, 6 weeks apart**."],
         ["Treatment - escalation", "**Hydrodilatation** (20-40 mL saline + steroid) at 3-6 months; suprascapular nerve block; **MUA or capsular release** after 6-9 months; cuff surgery if no progress at 3-6 months."],
-        ["Special groups", "**Diabetics** - frozen shoulder more frequent, bilateral, resistant; check glucose 3-7 days after injection; **PMR - prednisolone 15 mg** (12.5-25), slow taper over 1-2 years with bone protection."],
+        ["Special groups", "**Diabetics** - frozen shoulder more frequent, bilateral, resistant; check glucose 3-7 days after injection; **PMR - prednisolone 15 mg** (15-25), slow taper over 1-2 years with bone protection."],
         ["Complications", "Persistent stiffness, cuff tear progression and arthropathy, post-injection flare, hyperglycaemia, MUA fracture in osteoporotic bone."],
         ["Red flags & referral", "**Acute traumatic cuff tear under 60 - refer within 2 weeks**; unreduced dislocation, hot shoulder with fever, Pancoast or malignancy, neurological deficit, **PMR with GCA symptoms - prednisolone 40-60 mg now**."],
         ["Follow-up & monitoring", "Review **4-6 weeks**; measure **passive ER in degrees** and function (comb hair, bra tuck, reach shelf)."],

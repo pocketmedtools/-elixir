@@ -94,7 +94,7 @@ const revision: RevisionSet = {
         { title: "Treatment - first line", points: [
           "**No drug for a number**: no antibiotic, steroid or anti-TB trial.",
           "**Repeat** ESR in 4-6 weeks if the patient is well.",
-          "**Polymyalgia**: prednisolone 12.5-25 mg daily.",
+          "**Polymyalgia**: prednisolone 15-25 mg daily.",
           "**Giant cell arteritis**: prednisolone 40-60 mg today.",
           "**Explain, record and give a date** for review.",
         ] },
@@ -120,7 +120,7 @@ const revision: RevisionSet = {
       ],
       tables: [
         { heading: "Drugs", columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"], rows: [
-          ["Prednisolone (polymyalgia)", "12.5-25 mg oral daily", "Taper over about 12 months", "Glucose, bone loss, infection"],
+          ["Prednisolone (polymyalgia)", "15-25 mg oral daily", "Taper over about 12 months", "Glucose, bone loss, infection"],
           ["Prednisolone (GCA)", "40-60 mg oral daily", "Slow taper after control", "Bone protection needed"],
           ["Ferrous sulfate", "200 mg oral daily or alternate days", "3 months after Hb corrects", "Constipation"],
           ["Calcium gluconate 10%", "30 mL IV over about 10 minutes", "Repeat by ECG", "Extravasation"],

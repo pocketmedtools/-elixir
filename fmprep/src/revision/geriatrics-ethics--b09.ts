@@ -1,7 +1,7 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
-"geriatrics-ethics-loneliness-elderly": {
+  "geriatrics-ethics-loneliness-elderly": {
     checked: "2026-12",
     updated: [
       "World Health Assembly resolution WHA78.9 on social connection (May 2025)",
@@ -173,7 +173,7 @@ const revision: RevisionSet = {
       ],
     },
   },
-"geriatrics-ethics-senior-citizen-schemes": {
+  "geriatrics-ethics-senior-citizen-schemes": {
     checked: "2026-12",
     updated: [
       "PM-JAY opened to all aged 70 and over, irrespective of income (October 2024)",
@@ -343,6 +343,183 @@ const revision: RevisionSet = {
         "Section 23 saves the house; Section 24 punishes abandonment.",
         "Elderline 14567; PM-JAY 14555.",
         "Rs 200 is the central share, not the whole pension.",
+      ],
+    },
+  },
+  "geriatrics-ethics-dementia-capacity-legal": {
+    checked: "2026-12",
+    updated: [
+      "Advance medical directive needs only two witnesses and a notary or gazetted officer (Common Cause, January 2023)",
+      "Supreme Court applied a welfare approach to an adult with cognitive impairment (Sharmila Velamur, 2025)",
+      "Supreme Court allowed withdrawal of tube feeding in the Harish Rana case (March 2026)",
+      "Delhi High Court: District Courts can grant total support under RPwD Section 14 without framed rules (Ravi Gupta, December 2026)",
+    ],
+    master: {
+      heading: "Capacity and guardianship in dementia: the whole answer",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Key idea", "Capacity is presumed, decision-specific and time-specific"],
+        ["Burden", "Dementia in 7.4% of Indians 60+, about 8.8 million (LASI-DAD)"],
+        ["Four abilities", "Understand, appreciate, reason, express a choice"],
+        ["Tools", "MacCAT-T; MMSE supports but does not decide"],
+        ["Exclude", "Delirium, depression, deafness, aphasia, drugs, undue influence"],
+        ["Plan early", "Will, nominations, MHCA directive, advance medical directive"],
+        ["Power of attorney", "Ends with unsoundness of mind (Contract Act, Section 201); no lasting PoA in India"],
+        ["Guardianship", "RPwD Section 14, or High Court under Article 226"],
+        ["Not applicable", "Guardians and Wards Act (minors); National Trust Act (dementia alone not covered)"],
+        ["Will", "Sound mind; act, property, claimants, no delusion; two witnesses"],
+        ["Emergency", "Treat in good faith; directive, known wishes, then best interests"],
+        ["Certificate", "Examine alone the same day; write exact words"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Can this person make this decision?",
+        steps: [
+          { label: "Name the decision", detail: "Surgery, sale, will, account" },
+          { label: "Correct what you can", detail: "Hearing aid, language, delirium, sedatives" },
+          { label: "Test alone: four abilities", detail: "Understand, appreciate, reason, express", tone: "decision" },
+          { label: "All present: the person decides", detail: "Even if the choice seems unwise", tone: "good" },
+          { label: "Doubtful: support and retest", detail: "Second opinion if stakes are high", tone: "decision" },
+          { label: "Absent: lawful substitute", detail: "Directive, known wishes, best interests, guardian", tone: "warn" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Legal planning by stage",
+        steps: [
+          { label: "At diagnosis", detail: "Open the talk; ask who should be involved" },
+          { label: "Mild stage", detail: "Will, nominations, advance directives, PoA for convenience", tone: "good" },
+          { label: "Moderate stage", detail: "Test each decision; supported decisions; seek legal advice", tone: "decision" },
+          { label: "Severe stage", detail: "Guardian through RPwD Section 14 or High Court", tone: "warn" },
+          { label: "End of life", detail: "Advance medical directive and medical boards" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Power of attorney versus guardianship",
+        columns: ["Feature", "Power of attorney", "Guardianship"],
+        rows: [
+          ["Made by", "The person", "Court or authority"],
+          ["Capacity needed", "Yes, at signing", "Granted because support is needed"],
+          ["Scope", "Acts named in the deed", "Powers named in the order"],
+          ["When mind is lost", "Ends", "Continues as ordered"],
+          ["Supervision", "By the person", "By court or authority"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: [
+          "**Capacity** is a clinical finding; **competence** is a legal status.",
+          "Capacity is **presumed**, decision-specific and time-specific.",
+          "Dementia affects **7.4%** of Indians aged 60 and over.",
+          "An **unwise choice** is not proof of incapacity.",
+          "Next of kin are **not automatic guardians** of an adult.",
+        ] },
+        { title: "Pathophysiology", points: [
+          "**Memory loss** stops facts being held long enough to weigh.",
+          "**Frontal loss** impairs reasoning even when memory seems fair.",
+          "**Anosognosia** makes the person deny the illness.",
+          "**Lewy body dementia** and delirium cause marked fluctuation.",
+        ] },
+        { title: "Clinical features", points: [
+          "**Understand**: repeats the facts in own words.",
+          "**Appreciate**: accepts that the facts apply to them.",
+          "**Reason**: gives a reason that fits their values.",
+          "**Express**: gives a stable choice.",
+          "See the person **alone** and write exact words.",
+        ] },
+        { title: "Differential diagnosis", points: [
+          "**Delirium**: hours to days, inattentive; treat and defer.",
+          "**Depression**: hopeless refusal; treat and retest.",
+          "**Aphasia or deafness**: use cards, aids and an interpreter.",
+          "**Undue influence**: answers change when a relative enters.",
+        ] },
+        { title: "Investigations", points: [
+          "**MacCAT-T** is the most studied capacity interview.",
+          "**MMSE** grades cognition; it does not decide capacity.",
+          "Check glucose, sodium, TSH, B12 and **sedating drugs**.",
+          "Brain imaging does **not prove incapacity**.",
+        ] },
+        { title: "Treatment - first line", points: [
+          "Plan **early**, while capacity is present.",
+          "**Will**: sound mind and two witnesses; registration optional.",
+          "**MHCA 2017**: advance directive (Section 5), nominated representative (Section 14).",
+          "**Advance medical directive**: two witnesses plus notary or gazetted officer.",
+          "**Power of attorney** ends when the mind is lost; India has no lasting type.",
+        ] },
+        { title: "Treatment - next steps", points: [
+          "**RPwD Section 14**: limited guardianship for a specific decision and period.",
+          "**Total support** is possible when need is continuous.",
+          "**High Court, Article 226**: fills the gap for advanced dementia.",
+          "Courts often ask for a **medical board** and property details.",
+          "**Guardians and Wards Act** is only for minors.",
+        ] },
+        { title: "Inpatient / emergency care", points: [
+          "Give **life-saving treatment in good faith** when consent is impossible.",
+          "Order of decision: **valid directive, known wishes, best interests**.",
+          "Psychiatric admission without capacity uses **supported admission**.",
+          "Restraint and covert drugs are **last resorts** with written review.",
+        ] },
+        { title: "Complications and red flags", points: [
+          "**Sudden confusion** is delirium until proved otherwise.",
+          "Suspect abuse if a relative **blocks a private interview**.",
+          "A recent **sale deed or will change** in moderate dementia needs review.",
+          "Call **Elderline 14567**, legal aid or police when unsafe.",
+        ] },
+        { title: "Latest updates", points: [
+          "**2025**: Supreme Court used a welfare approach in Sharmila Velamur.",
+          "**March 2026**: Harish Rana case allowed withdrawal of tube feeding.",
+          "**December 2026**: Delhi High Court allowed total support without framed rules.",
+          "There is still **no central adult guardianship law**.",
+        ] },
+      ],
+      tables: [
+        {
+          heading: "Drugs in dementia that raise consent issues",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Donepezil", "5 mg oral at night, then 10 mg", "Raise after 4-6 weeks; review benefit", "Bradycardia, syncope, GI upset"],
+            ["Memantine", "5 mg oral daily, up to 20 mg", "Raise by 5 mg weekly", "Dizziness; reduce in severe renal impairment"],
+            ["Risperidone", "0.25 mg oral twice daily", "Review by 6 weeks; try to stop", "Stroke, death; avoid in Lewy body dementia"],
+            ["Haloperidol", "0.25-0.5 mg oral or IM, single dose", "Shortest time", "QT prolongation, stiffness"],
+            ["Benzodiazepine", "Avoid", "None", "Delirium, falls, lost capacity"],
+          ],
+        },
+        {
+          heading: "Which law does what?",
+          columns: ["Law", "Use in dementia"],
+          rows: [
+            ["Contract Act, Section 201", "PoA ends with unsoundness of mind"],
+            ["RPwD Act, Section 14", "Limited guardianship or total support"],
+            ["MHCA 2017", "Mental healthcare decisions only"],
+            ["Article 226", "High Court guardianship"],
+            ["Succession Act, Section 59", "Sound mind needed for a will"],
+            ["Guardians and Wards Act", "Minors only"],
+          ],
+        },
+        {
+          heading: "Why can the person not decide today?",
+          columns: ["Cause", "Clue", "Action"],
+          rows: [
+            ["Dementia", "Slow decline", "Test this decision"],
+            ["Delirium", "Sudden, inattentive", "Treat and defer"],
+            ["Depression", "Hopeless", "Treat and retest"],
+            ["Aphasia", "Words lost, behaviour sensible", "Cards, therapist"],
+            ["Undue influence", "Relative dominates", "Interview alone"],
+          ],
+        },
+      ],
+      remember: [
+        "U-ARE: Understand, Appreciate, Reason, Express.",
+        "Dementia is a diagnosis; incapacity is about one decision on one day.",
+        "The Indian PoA dies with the mind.",
+        "MHCA is for the mind, not the money.",
+        "Wards are minors; dementia needs Section 14 or Article 226.",
+        "Will test: act, assets, claimants, no delusion.",
+        "Exact words in the notes win in court.",
       ],
     },
   },

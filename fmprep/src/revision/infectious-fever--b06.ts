@@ -495,7 +495,7 @@ const revision: RevisionSet = {
           points: [
             "**Adult immunisation** protects people 19+ by age, illness, pregnancy, job and travel.",
             "India has about **1.24 lakh cervical cancer cases** a year, almost all from HPV.",
-            "Hepatitis B carriage in India is about **2-4%**.",
+            "Hepatitis B carriage in India is about **0.95%** (older texts 2-4%).",
             "Adult vaccine coverage in India is very low; the doctor's advice drives uptake.",
           ],
         },

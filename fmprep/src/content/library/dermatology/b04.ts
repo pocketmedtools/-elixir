@@ -474,7 +474,7 @@ topics.push({
         {
           heading: "Prevention and referral",
           points: [
-            "HPV vaccine (quadrivalent or 9-valent) prevents genital warts; India 2024 announced vaccination of girls 9-14 years.",
+            "HPV vaccine (quadrivalent or 9-valent) prevents genital warts; India gives girls aged 14 a single dose from 28 February 2026.",
             "Refer after 3-4 months of failed cryotherapy, facial or periungual warts, or any suspicious lesion.",
           ],
         },

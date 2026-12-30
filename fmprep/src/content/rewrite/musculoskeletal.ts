@@ -783,7 +783,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Hydrodilatation** (image-guided injection of **20-40 mL saline with steroid and local anaesthetic** to distend and rupture the contracted capsule) for frozen shoulder not progressing at 3-6 months. [BESS/BOA 2020]",
           "**Suprascapular nerve block** (bupivacaine 0.5% 10 mL with or without steroid, at the suprascapular notch) for intractable frozen-shoulder pain - the nerve carries most capsular sensation. [BESS/BOA 2020]",
           "**Calcific tendinopathy**: NSAID and subacromial steroid for the acute resorptive phase; **ultrasound-guided barbotage (needling and lavage)** or shockwave therapy for persistent symptoms. [Apley 10e]",
-          "**PMR (if bilateral girdle pain, over 50, raised ESR)**: **prednisolone 15 mg once daily in the morning** (range 12.5-25 mg) - a dramatic response within a week supports the diagnosis; taper slowly over 1-2 years with **bone protection (calcium, vitamin D, bisphosphonate)**; jaw claudication or visual loss means GCA - 40-60 mg urgently. [BSR 2024]",
+          "**PMR (if bilateral girdle pain, over 50, raised ESR)**: **prednisolone 15 mg once daily in the morning** (range 15-25 mg) - a dramatic response within a week supports the diagnosis; taper slowly over 1-2 years with **bone protection (calcium, vitamin D, bisphosphonate)**; jaw claudication or visual loss means GCA - 40-60 mg urgently. [BSR 2024]",
         ],
       },
       {

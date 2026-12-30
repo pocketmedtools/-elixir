@@ -429,6 +429,222 @@ const revision: RevisionSet = {
       ],
     },
   },
+"eye-ent-temporomandibular-disorders": {
+    checked: "2026-12",
+    updated: [
+      "BMJ 2023: strong support for CBT, supervised exercise, mobilisation and usual care in chronic TMD pain",
+      "BMJ 2023: strong advice against irreversible splints, discectomy and NSAID with opioid",
+      "RCS England FDS 2024 (version 1.1, August 2025): supported self-management first, early referral of red flags",
+      "INfORM/IADR 2025: biopsychosocial cause; diagnosis by validated history and examination",
+    ],
+    master: {
+      heading: "TMJ disorders in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Pain or dysfunction of the **jaw joint and chewing muscles**; chronic from 3 months"],
+        ["How common", "About **34%** worldwide in a 2024 meta-analysis, including mild signs"],
+        ["Risks", "Bruxism, gum, areca, trauma, stress, poor sleep, arthritis"],
+        ["Types", "Muscle pain, disc displacement, degenerative disease, dislocation, ankylosis"],
+        ["Symptoms", "Pain in front of the ear on chewing, clicking, locking, ear pain with normal ear"],
+        ["Mouth opening", "**Normal 35-55 mm; below 35 mm is restricted**"],
+        ["Closed lock", "Click disappears, sudden limited opening, chin moves to painful side"],
+        ["Do not miss", "Giant cell arteritis, angina, cancer, tetanus, submucous fibrosis"],
+        ["Tests", "None if typical; OPG teeth, MRI disc, CT bone, ESR over 50"],
+        ["First line", "Education, soft food, heat, exercises, **ibuprofen 400 mg three times daily 7-14 days**"],
+        ["Chronic", "**CBT, supervised exercise, manual therapy**"],
+        ["Avoid", "Irreversible splints, discectomy, opioids, tooth grinding"],
+        ["Dislocation", "Padded thumbs: **down, back, up**"],
+        ["Refer", "Red flags now; locking or no gain by 6-12 weeks"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Pain in front of the ear",
+        steps: [
+          { label: "Any red flag?", detail: "Over 50 with claudication, exertional pain, fever, numbness, node", tone: "warn" },
+          { label: "Examine ear, teeth, mouth and parotid", detail: "Treat the cause found", tone: "decision" },
+          { label: "Does jaw use bring on the usual pain?", detail: "Feel joint, masseter and temporalis", tone: "decision" },
+          { label: "Measure opening", detail: "Below 35 mm: closed lock, fibrosis, infection or cancer" },
+          { label: "Clinical TMD: no scan needed", detail: "Start self-care, review 2-6 weeks", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment ladder",
+        steps: [
+          { label: "Educate and self-care", detail: "Soft food, heat, no gum or areca, lips together and teeth apart" },
+          { label: "Jaw exercises and short NSAID course", detail: "Ibuprofen 400 mg three times daily, 7-14 days" },
+          { label: "CBT and supervised physiotherapy", detail: "Mobilisation, trigger point therapy, posture", tone: "good" },
+          { label: "Specialist review at 6-12 weeks", detail: "Removable splint only in selected bruxism" },
+          { label: "Surgery only for structural disease", detail: "Ankylosis, tumour, end-stage joint", tone: "warn" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Reducing a TMJ dislocation",
+        steps: [
+          { label: "Trauma?", detail: "X-ray first for condylar fracture", tone: "decision" },
+          { label: "Sit low, support head, give analgesia", detail: "Monitored light sedation if needed" },
+          { label: "Padded thumbs on lower molars", detail: "Protect your thumbs", tone: "warn" },
+          { label: "Press down, then back, then chin up", detail: "One side at a time if needed" },
+          { label: "Soft food 1-2 weeks, support yawns", detail: "Refer if it fails or recurs", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "With or without reduction",
+        columns: ["Feature", "With reduction", "Without reduction"],
+        rows: [
+          ["Click", "Present", "Lost"],
+          ["Opening", "Normal", "Below 35 mm"],
+          ["Chin path", "Deviates, then corrects", "Deflects to painful side"],
+          ["Action", "Reassure", "Physiotherapy, refer early"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**TMD** is a group of disorders of the jaw joint and chewing muscles.",
+            "Chronic means pain for **3 months or more**.",
+            "It affects mostly women aged 20-40 years who seek care.",
+            "It is a common cause of **ear pain with a normal ear**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "The cause is **biopsychosocial**, not one dental fault.",
+            "Clenching, **bruxism**, gum and areca chewing.",
+            "Trauma, long dental work, arthritis.",
+            "Stress, depression and poor sleep predict chronic pain.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "The condyle rotates first, then slides forward.",
+            "A disc that slips and jumps back gives a **click**.",
+            "A disc stuck in front gives a **closed lock**.",
+            "The **auriculotemporal nerve** explains referred ear pain.",
+            "Central sensitisation keeps muscle pain going.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Dull ache in front of the ear, worse on **chewing**.",
+            "Click: disc. Crepitus: **degenerative disease**.",
+            "Normal opening is **35-55 mm**, about three fingers.",
+            "Closed lock: click lost, opening limited, chin moves to that side.",
+            "Dislocation: mouth fixed open with a hollow in front of the tragus.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Giant cell arteritis**: over 50, jaw claudication; steroid the same day.",
+            "Angina: jaw pain on exertion.",
+            "**Oral submucous fibrosis**: areca user with fibrous bands.",
+            "Trigeminal neuralgia: electric shocks lasting seconds.",
+            "Tetanus, dental abscess and cancer also cause trismus.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Typical TMD needs **no imaging**.",
+            "OPG for teeth or fracture; **MRI** for the disc; CT for bone.",
+            "ESR and CRP if over 50 with jaw claudication.",
+            "Use PHQ-9 and GAD-7 in chronic pain.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Explain, reassure and advise **soft food**.",
+            "Heat, self-massage and jaw exercises.",
+            "**Ibuprofen 400 mg three times daily** for 7-14 days.",
+            "Cyclobenzaprine 5-10 mg at night, only 1-2 weeks.",
+            "A **painless click** needs no treatment.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Chronic pain: **CBT**, supervised exercise and manual therapy.",
+            "Amitriptyline 10-25 mg at night if sleep is poor; evidence is limited.",
+            "BMJ 2023 is conditionally against **reversible splints** and botulinum toxin.",
+            "Strongly against irreversible splints, discectomy and **NSAID with opioid**.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Dislocation: X-ray first if there was trauma.",
+            "Padded thumbs on the lower molars: **down, back, up**.",
+            "Syringe technique needs no sedation.",
+            "Then soft food for 1-2 weeks and support the chin when yawning.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review at **2-6 weeks** with pain score and opening in mm.",
+            "Refer locking, opening below 35 mm, or no gain by **6-12 weeks**.",
+            "Refer urgently for numbness, nodes, fever or progressive trismus.",
+            "Child with restricted opening: think **ankylosis** after chin injury.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Ibuprofen", "400 mg orally three times daily", "7-14 days", "Ulcer, CKD, heart failure, pregnancy from 20 weeks"],
+            ["Naproxen", "250-500 mg orally twice daily", "7-14 days", "As ibuprofen"],
+            ["Diclofenac gel 1%", "3-4 times daily on the skin", "2-4 weeks", "Rash"],
+            ["Cyclobenzaprine", "5-10 mg orally at night", "Up to 1-2 weeks", "Sleepiness; avoid in heart block"],
+            ["Amitriptyline", "10-25 mg orally at night", "Review at 6-8 weeks", "Dry mouth, retention, falls"],
+          ],
+        },
+        {
+          heading: "Types of TMJ disorder",
+          columns: ["Type", "Clue", "First step"],
+          rows: [
+            ["Muscle pain", "Tender masseter, no joint sound", "Self-care, exercise"],
+            ["Disc with reduction", "Click, normal opening", "Reassure"],
+            ["Disc without reduction", "Click lost, below 35 mm", "Physiotherapy, refer"],
+            ["Degenerative", "Crepitus", "NSAID, exercise"],
+            ["Dislocation", "Mouth fixed open", "Reduce"],
+            ["Ankylosis", "Slow painless restriction", "CT, surgery"],
+          ],
+        },
+        {
+          heading: "BMJ 2023 in short",
+          columns: ["Advice", "Treatment"],
+          rows: [
+            ["Strong for", "CBT, supervised exercise, mobilisation, trigger point therapy, usual care"],
+            ["Conditional against", "Reversible splints, arthrocentesis, botulinum toxin, gabapentin"],
+            ["Strong against", "Irreversible splints, discectomy, NSAID with opioid"],
+          ],
+        },
+      ],
+      remember: [
+        "Lips together, teeth apart.",
+        "Down, back, up for dislocation.",
+        "Three fingers should fit.",
+        "Click alone: reassure. Click gone and locked: refer.",
+        "Jaw pain over 50: ESR and temporal arteries.",
+        "Trismus in India: look for submucous fibrosis.",
+        "Talk, train and touch before splints and needles.",
+      ],
+    },
+  },
 };
 
 export default revision;

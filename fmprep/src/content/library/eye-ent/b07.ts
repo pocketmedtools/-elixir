@@ -221,7 +221,7 @@ topics.push({
         "**Nicotine replacement therapy** (gum 2-4 mg, patch 7-21 mg/day) is on the NLEM; **varenicline** and **bupropion** for heavy smokers. [NLEM 2022; WHO 2023]",
         "**COTPA 2003** bans smoking in public places and sale to minors; the family physician should document tobacco use at every visit. [COTPA 2003]",
         "**Vocal hygiene education** for teachers and other voice professionals - microphone use, hydration, rest periods - prevents nodules and muscle tension dysphonia. [AAO-HNSF Dysphonia CPG 2018]",
-        "**HPV vaccination** (quadrivalent covers types 6 and 11) reduces genital warts and so **juvenile papillomatosis**; India's indigenous quadrivalent **Cervavac** is available, and HPV vaccination of girls aged **9-14** was announced in the Union Budget 2024. [MoHFW 2024]",
+        "**HPV vaccination** (quadrivalent covers types 6 and 11) reduces genital warts and so **juvenile papillomatosis**; India's indigenous quadrivalent **Cervavac** is available, and the national campaign gives **girls aged 14** a single dose from 28 February 2026. [MoHFW 2026]",
         "Under **NP-NCD**, oral cavity screening at **Ayushman Arogya Mandir** for adults **30 and over** is the opportunity to ask about persistent hoarseness and refer for laryngoscopy. [NP-NCD Operational Guidelines 2023]",
         "**Occupational prevention**: dust control and protective equipment for workers exposed to **asbestos, wood dust and acid mists**. [IARC Monographs]",
       ],

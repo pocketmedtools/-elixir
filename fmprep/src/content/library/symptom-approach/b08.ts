@@ -164,7 +164,7 @@ topics.push({
         "**Use 'REPEAT'**: Review the request, Error in the sample, Patient symptoms, Examine, Age and drugs, Trend and timed retest.",
         "**Give no drug for a raised ESR or CRP alone**. No antibiotic, no steroid, no anti-TB trial. [Choosing Wisely]",
         "**Antibiotics by CRP**: a point-of-care CRP can help avoid antibiotics in a chest infection, but only when the examination leaves doubt. [NICE NG250]",
-        "**If polymyalgia rheumatica fits** (over 50, shoulder and hip stiffness, raised markers): **prednisolone 12.5-25 mg once daily**, usually 15 mg, with response within days and a slow taper over about a year. [EULAR/ACR 2015]",
+        "**If polymyalgia rheumatica fits** (over 50, shoulder and hip stiffness, raised markers): **prednisolone 15-25 mg once daily**, usually 15 mg, with response within days and a slow taper over about a year. [EULAR 2025]",
         "**If giant cell arteritis fits**: **prednisolone 40-60 mg at once**; with visual loss IV methylprednisolone 500-1,000 mg daily for 3 days. Do not wait for biopsy. [BSR 2020]",
         "**Confirmed iron deficiency**: ferrous sulfate 200 mg (about 60 mg iron) once daily or on alternate days, **and find the cause of blood loss**. [BSG 2021]",
         "**Statin with raised enzymes**: continue if ALT is under 3 times or CK under 4 times the limit and there are no symptoms. Stop and check urgently if muscle pain comes with CK over 10 times. [ESC/EAS]",
@@ -270,7 +270,7 @@ topics.push({
       heading: "Drugs used once the cause is known",
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
-        ["Prednisolone (polymyalgia)", "12.5-25 mg oral once daily, usually 15 mg", "Taper over about 12 months", "Glucose, BP, bone loss; exclude infection"],
+        ["Prednisolone (polymyalgia)", "15-25 mg oral once daily, usually 15 mg", "Taper over about 12 months", "Glucose, BP, bone loss; exclude infection"],
         ["Prednisolone (giant cell arteritis)", "40-60 mg oral once daily at once", "Until controlled, then slow taper", "As above; add bone protection"],
         ["Ferrous sulfate", "200 mg oral once daily or alternate days", "3 months after Hb corrects", "Constipation, black stool"],
         ["Ivermectin (Strongyloides)", "200 micrograms/kg oral once daily", "1-2 days", "Avoid with heavy Loa loa; pregnancy caution"],

@@ -39,7 +39,7 @@ topics.push({
         "Laboratory reference ranges are usually set at **mean plus 2 SD of a local population**, so about **2.5% of healthy people** fall outside the range on any single test, and a panel of 6 tests flags many normal people. [Harrison 22e]",
         "Abnormal liver tests are found in **10-20% of adults** tested in primary care, and most are **mild (under 3 times ULN)**. [BSG 2018]",
         "In India the commonest cause of a mildly raised ALT is **MASLD**, with a pooled adult prevalence of about **38%** in an Indian meta-analysis; alcohol and hepatitis B follow. [Shalimar 2022 meta-analysis]",
-        "**Hepatitis B surface antigen** is positive in about **2-4% of the Indian population** and anti-HCV in about **0.5-1%**, so viral serology is part of every first-line screen in India. [NVHCP 2018]",
+        "**Hepatitis B surface antigen** is positive in about **0.95% of Indians** (NVHCP serosurvey; older texts 2-4%) and anti-HCV in about **0.5-1%**, so viral serology is part of every first-line screen in India. [NVHCP 2018]",
         "A persistently abnormal ALT, even mildly, predicts **higher all-cause and liver-related mortality**, which is why the modern guidelines say investigate rather than repeat indefinitely. [ACG 2017]",
       ],
     },

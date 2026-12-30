@@ -787,6 +787,776 @@ const revision: RevisionSet = {
       ]
     }
   },
+  "obstetrics-vte-pregnancy": {
+    checked: "2026-12",
+    updated: [
+      "ESC 2025: LMWH first choice; YEARS with adapted D-dimer to reduce CT; catheter treatment for severe PE.",
+      "RCOG September 2026 statement: Green-top 37a amended risk tool and doses; new edition due 2027.",
+      "Highlow 2022: fixed low-dose LMWH is enough after previous VTE."
+    ],
+    master: {
+      heading: "VTE in pregnancy on one page",
+      columns: [
+        "Heading",
+        "What to write"
+      ],
+      rows: [
+        [
+          "Burden",
+          "About 1 in 1,000; 4-5 times in pregnancy, about 20 times after birth"
+        ],
+        [
+          "Mechanism",
+          "Virchow: clotting factors up, stasis, vessel injury"
+        ],
+        [
+          "Pattern",
+          "Left leg in 85-90%, iliofemoral"
+        ],
+        [
+          "Score times",
+          "Booking, admission, labour, after birth"
+        ],
+        [
+          "Score action",
+          "4: first trimester; 3: from 28 weeks; postnatal 2: 10 days"
+        ],
+        [
+          "Prophylaxis",
+          "Enoxaparin 40 mg SC daily at 50-90 kg"
+        ],
+        [
+          "Suspected VTE",
+          "Start treatment-dose LMWH, then scan"
+        ],
+        [
+          "DVT test",
+          "Compression duplex; repeat day 3 and 7"
+        ],
+        [
+          "PE test",
+          "X-ray, leg scan, YEARS, then CTPA or perfusion scan"
+        ],
+        [
+          "Treatment",
+          "Enoxaparin 1 mg/kg SC 12-hourly"
+        ],
+        [
+          "Duration",
+          "At least 6 weeks after birth and 3 months in total"
+        ],
+        [
+          "Shock",
+          "UFH, alteplase, senior team"
+        ],
+        [
+          "Block timing",
+          "12 h after prevention dose, 24 h after treatment dose"
+        ],
+        [
+          "After birth",
+          "LMWH or warfarin; no DOAC, no oestrogen pill"
+        ]
+      ]
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Suspected pulmonary embolism in pregnancy",
+        steps: [
+          {
+            label: "Oxygen, pulse, BP, SpO2",
+            detail: "Start treatment-dose LMWH if suspicion is real"
+          },
+          {
+            label: "Systolic BP below 90?",
+            detail: "Bedside echo, UFH, alteplase",
+            tone: "warn"
+          },
+          {
+            label: "Leg signs?",
+            detail: "Duplex first; positive means treat",
+            tone: "decision"
+          },
+          {
+            label: "ECG and chest X-ray",
+            detail: "Look for another cause"
+          },
+          {
+            label: "YEARS items and D-dimer",
+            detail: "DVT signs, haemoptysis, PE most likely",
+            tone: "decision"
+          },
+          {
+            label: "None and below 1000, or any and below 500 ng/mL",
+            detail: "PE excluded, stop LMWH",
+            tone: "good"
+          },
+          {
+            label: "Above the cut-off",
+            detail: "CTPA, or perfusion scan if X-ray is normal"
+          },
+          {
+            label: "PE confirmed",
+            detail: "LMWH to 6 weeks after birth, at least 3 months",
+            tone: "warn"
+          }
+        ]
+      },
+      {
+        kind: "ladder",
+        heading: "Prevention by risk",
+        steps: [
+          {
+            label: "Every woman",
+            detail: "Fluids, walking, no needless bed rest"
+          },
+          {
+            label: "Admission or illness",
+            detail: "Re-score; LMWH while immobile"
+          },
+          {
+            label: "Antenatal score 3",
+            detail: "LMWH from 28 weeks",
+            tone: "decision"
+          },
+          {
+            label: "Antenatal score 4 or more",
+            detail: "LMWH from first trimester",
+            tone: "warn"
+          },
+          {
+            label: "Postnatal score 2 or more",
+            detail: "LMWH at least 10 days",
+            tone: "decision"
+          },
+          {
+            label: "Previous VTE or high-risk thrombophilia",
+            detail: "LMWH for 6 weeks after birth",
+            tone: "warn"
+          }
+        ]
+      },
+      {
+        kind: "branch",
+        heading: "Anticoagulant by stage",
+        root: "Which drug?",
+        arms: [
+          {
+            label: "Pregnancy",
+            tone: "good",
+            steps: [
+              "LMWH first choice",
+              "UFH if shocked, eGFR below 30 or birth is near",
+              "No warfarin or DOAC"
+            ]
+          },
+          {
+            label: "Around birth",
+            tone: "decision",
+            steps: [
+              "Stop 24 h before if treatment dose",
+              "Stop 12 h before if prevention dose",
+              "Restart after 6-12 h if no bleeding"
+            ]
+          },
+          {
+            label: "Breastfeeding",
+            tone: "good",
+            steps: [
+              "LMWH or warfarin, INR 2-3",
+              "No DOAC"
+            ]
+          }
+        ]
+      }
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "VTE means **DVT or PE**, from conception to 6 weeks after birth.",
+            "It affects about **1 in 1,000** pregnancies, in India too.",
+            "Risk is **4-5 times** higher in pregnancy and about 20 times after birth.",
+            "Most women who die had a risk factor that was missed."
+          ]
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Previous VTE** is the strongest risk factor.",
+            "Then **antiphospholipid syndrome**, antithrombin deficiency and major medical illness.",
+            "Common ones: age over 35, **BMI 30 or more**, parity 3 or more, smoking.",
+            "Birth factors: **caesarean in labour**, PPH over 1 litre, infection.",
+            "Early ones: hyperemesis, dehydration and IVF."
+          ]
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Clotting**: fibrinogen and factor VIII rise, protein S falls.",
+            "**Stasis**: the uterus presses pelvic veins and the vena cava.",
+            "**Injury**: pelvic veins are damaged at birth.",
+            "The **left leg** is affected in 85-90%.",
+            "Clots are often iliofemoral, so the calf may look normal."
+          ]
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Score at **booking, admission, labour and after birth**.",
+            "**4 points or more**: LMWH from the first trimester.",
+            "**3 points**: LMWH from 28 weeks.",
+            "**2 points after birth**: at least 10 days.",
+            "Previous VTE: continue **6 weeks** after birth."
+          ]
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "DVT: **one painful swollen leg**, usually left, 2 cm or more larger.",
+            "Pelvic clot: groin, buttock or back pain with whole-leg swelling.",
+            "PE: **sudden breathlessness**, pleuritic pain, fast pulse, SpO2 below 95%.",
+            "Normal pregnancy breathlessness is gradual and mild.",
+            "Postpartum headache with a fit: **cerebral venous thrombosis**."
+          ]
+        },
+        {
+          title: "Investigations",
+          points: [
+            "DVT: **compression duplex**; repeat on day 3 and 7 if still suspected.",
+            "PE: chest X-ray, ECG and leg scan first.",
+            "**YEARS**: safe without CT below 1000 with no item, or below 500 with any.",
+            "Then **CTPA or perfusion scan**; the fetal dose is very small.",
+            "Never use the ordinary D-dimer cut-off.",
+            "Do not test for thrombophilia in the acute stage."
+          ]
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Start LMWH **before** the scan if suspicion is real.",
+            "**Enoxaparin 1 mg/kg SC 12-hourly**.",
+            "Continue **at least 6 weeks after birth** and 3 months in all.",
+            "Prevention: **40 mg SC daily** for 50-90 kg.",
+            "No warfarin or DOAC in pregnancy."
+          ]
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Shock from PE: oxygen, **IV heparin and alteplase**.",
+            "Pregnancy is not a reason to withhold thrombolysis in collapse.",
+            "Stop treatment dose **24 hours** before planned birth.",
+            "Spinal: **12 hours** after a prevention dose, 24 after a treatment dose.",
+            "Next dose at least **4 hours** after catheter removal."
+          ]
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer the same day, after a first LMWH dose if safe.",
+            "**LMWH and warfarin** are safe in breastfeeding.",
+            "**No oestrogen** pill, patch or ring afterwards.",
+            "Breathless at 3 months: look for chronic pulmonary hypertension.",
+            "Next pregnancy: LMWH from the positive test in most women."
+          ]
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ESC 2025** backs YEARS and early LMWH.",
+            "**RCOG 2026** amended its risk tool and doses; new edition due in 2027.",
+            "**Highlow 2022**: low-dose LMWH is enough for prevention."
+          ]
+        }
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: [
+            "Drug",
+            "Dose and route",
+            "Duration",
+            "Key side effects / cautions"
+          ],
+          rows: [
+            [
+              "Enoxaparin (prevention)",
+              "40 mg SC daily at 50-90 kg",
+              "10 days or 6 weeks after birth",
+              "Bleeding; lower dose in renal failure"
+            ],
+            [
+              "Enoxaparin (treatment)",
+              "1 mg/kg SC 12-hourly",
+              "6 weeks after birth, minimum 3 months",
+              "Stop 24 h before birth"
+            ],
+            [
+              "Unfractionated heparin",
+              "80 units/kg IV, then 18 units/kg/h",
+              "Until stable",
+              "Low platelets; protamine reverses"
+            ],
+            [
+              "Warfarin",
+              "3-5 mg oral, INR 2-3",
+              "From about day 5 after birth",
+              "Never for VTE in pregnancy"
+            ],
+            [
+              "Alteplase",
+              "10 mg IV, then 90 mg over 2 h",
+              "Once",
+              "Major bleeding"
+            ]
+          ]
+        },
+        {
+          heading: "Swollen leg: what is it?",
+          columns: [
+            "Clue",
+            "Think of"
+          ],
+          rows: [
+            [
+              "One leg, painful, left",
+              "DVT"
+            ],
+            [
+              "Both ankles, evening, painless",
+              "Normal oedema"
+            ],
+            [
+              "Face and hands, high BP",
+              "Pre-eclampsia"
+            ],
+            [
+              "Fever, hot red edge",
+              "Cellulitis"
+            ],
+            [
+              "Tender cord",
+              "Superficial phlebitis"
+            ]
+          ]
+        },
+        {
+          heading: "Timing rules",
+          columns: [
+            "Situation",
+            "Wait"
+          ],
+          rows: [
+            [
+              "Spinal after prevention dose",
+              "12 hours"
+            ],
+            [
+              "Spinal after treatment dose",
+              "24 hours"
+            ],
+            [
+              "LMWH after catheter removal",
+              "4 hours"
+            ],
+            [
+              "Warfarin after birth",
+              "About 5 days"
+            ]
+          ]
+        }
+      ],
+      remember: [
+        "**Left, iliofemoral, puerperium**: three words for pregnancy VTE.",
+        "**4-3-2**: first trimester, 28 weeks, after birth.",
+        "**1000 or 500**: YEARS cut-offs.",
+        "**12-24-4**: block and heparin hours.",
+        "Treat first, scan next.",
+        "Aspirin is not a substitute for LMWH.",
+        "Warfarin is for the breast, not the womb."
+      ]
+    }
+  },
+  "obstetrics-respectful-maternity-care": {
+    checked: "2026-12",
+    updated: [
+      "WHO Compendium on respectful maternal and newborn care (August 2025): first global implementation guide."
+    ],
+    master: {
+      heading: "Respectful maternity care on one page",
+      columns: [
+        "Heading",
+        "What to write"
+      ],
+      rows: [
+        [
+          "Definition",
+          "Dignity, privacy, confidentiality, no harm, informed choice, continuous support"
+        ],
+        [
+          "Burden",
+          "About 40% abused in a WHO four-country study; Indian studies 21-100%"
+        ],
+        [
+          "Seven categories",
+          "Physical, consent, confidentiality, dignity, discrimination, abandonment, detention"
+        ],
+        [
+          "Causes",
+          "System, provider and social"
+        ],
+        [
+          "Physiology",
+          "Fear raises adrenaline and weakens contractions; support favours oxytocin"
+        ],
+        [
+          "Companion",
+          "Person she chooses; non-clinical; India since 2016"
+        ],
+        [
+          "Evidence",
+          "Caesarean RR 0.75; vaginal birth RR 1.08; labour 0.69 h shorter"
+        ],
+        [
+          "Labour room",
+          "Greet, consent, cover, position, fluids, pain relief"
+        ],
+        [
+          "Never",
+          "Fundal pressure, routine episiotomy, shouting, detention"
+        ],
+        [
+          "Emergency",
+          "One person talks; brief consent; debrief in 24-48 h"
+        ],
+        [
+          "India",
+          "LaQshya, SUMAN, JSSK, Dakshata, midwifery initiative"
+        ],
+        [
+          "Audit",
+          "Exit interview, companion rate, PDSA cycle"
+        ]
+      ]
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Consent for a vaginal examination",
+        steps: [
+          {
+            label: "Greet and introduce",
+            detail: "Use her name"
+          },
+          {
+            label: "Explain why",
+            detail: "\"I want to see how labour is going\""
+          },
+          {
+            label: "Ask permission",
+            detail: "Say she can stop you at any time",
+            tone: "decision"
+          },
+          {
+            label: "She says no",
+            detail: "Respect it, ask why, offer later",
+            tone: "warn"
+          },
+          {
+            label: "She agrees",
+            detail: "Curtain, companion, cover, clean gloves"
+          },
+          {
+            label: "Examine once, gently",
+            detail: "Pause during a contraction"
+          },
+          {
+            label: "Cover and explain the finding",
+            detail: "Record it and thank her",
+            tone: "good"
+          }
+        ]
+      },
+      {
+        kind: "cycle",
+        heading: "PDSA cycle to raise the companion rate",
+        steps: [
+          {
+            label: "Plan",
+            detail: "Baseline rate and reasons for refusal"
+          },
+          {
+            label: "Do",
+            detail: "Curtains, badge, one-page rule sheet"
+          },
+          {
+            label: "Study",
+            detail: "Weekly rate and exit interviews",
+            tone: "decision"
+          },
+          {
+            label: "Act",
+            detail: "Keep what works, spread to all shifts",
+            tone: "good"
+          }
+        ]
+      },
+      {
+        kind: "compare",
+        heading: "Companion: do and do not",
+        columns: [
+          "Area",
+          "Does",
+          "Does not"
+        ],
+        rows: [
+          [
+            "Support",
+            "Encourages, holds hand, massages",
+            "Scolds or frightens"
+          ],
+          [
+            "Movement",
+            "Helps her walk and change position",
+            "Forces her to lie flat"
+          ],
+          [
+            "Care",
+            "Offers fluids, calls staff",
+            "Gives drugs or changes the drip"
+          ],
+          [
+            "Birth",
+            "Stays at her head or side",
+            "Presses on the abdomen"
+          ],
+          [
+            "Others",
+            "Respects privacy",
+            "Films or handles other women"
+          ]
+        ]
+      }
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "RMC keeps **dignity, privacy and confidentiality**.",
+            "It gives **freedom from harm**, informed choice and continuous support.",
+            "It is a right and a **quality standard**, not a favour.",
+            "About **40%** of women in a WHO four-country study faced abuse.",
+            "Indian studies vary from about 21% to 100%."
+          ]
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**System**: crowding, few staff, no curtains, no complaint route.",
+            "**Provider**: hierarchy, burnout and learned habit.",
+            "**Society**: gender, caste, poverty and stigma.",
+            "At higher risk: adolescents, unmarried, HIV-positive, disabled or migrant women."
+          ]
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Fear raises **adrenaline**, which weakens contractions and cuts uterine blood flow.",
+            "Calm and privacy help **oxytocin** and endorphins.",
+            "Upright and side positions avoid pressing on the vena cava.",
+            "A traumatic birth can cause **PTSD**, depression and avoidance of care."
+          ]
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Bowser and Hill give **seven categories**.",
+            "They are physical abuse, no consent, no confidentiality and no dignity.",
+            "The others are **discrimination, abandonment and detention**.",
+            "Bohren's 2015 list adds sexual abuse, poor rapport and **system failures**.",
+            "Overuse of procedures is also mistreatment."
+          ]
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Greet, introduce, explain, ask, cover.**",
+            "Vaginal examination about every **4 hours**, with consent each time.",
+            "Let her choose position, walk, drink and eat lightly if low risk.",
+            "Offer **pain relief** early; always numb before stitching.",
+            "**No fundal pressure** and no routine episiotomy.",
+            "Baby skin-to-skin, first feed within **1 hour**."
+          ]
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "A **birth companion** is the person the woman chooses.",
+            "India has allowed companions in public facilities since **2016**.",
+            "She supports, massages, gives fluids and calls for help.",
+            "She does **no clinical work**.",
+            "Benefits: **caesarean down by a quarter**, labour about 40 minutes shorter.",
+            "Prepare the companion in the third trimester."
+          ]
+        },
+        {
+          title: "Special groups",
+          points: [
+            "HIV: standard precautions for all, and **no disclosure**.",
+            "Adolescents: privacy, no moral comments, know POCSO duties.",
+            "Disability: speak to **her**, not the attendant.",
+            "Violence survivors: ask permission at every step.",
+            "Stillbirth: a bed away from newborns."
+          ]
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "One person talks to her while others work.",
+            "**Brief verbal consent** is valid in an emergency.",
+            "If she cannot consent, act in her best interests and record it.",
+            "**Debrief** within 24-48 hours and again at 6 weeks."
+          ]
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**LaQshya**: private space, companion, certification at 70% score.",
+            "**SUMAN**: assured dignified care, zero denial.",
+            "**JSSK**: free care, so no detention for bills.",
+            "Audit with **exit interviews** and the companion rate.",
+            "If you see abuse: stop it, comfort her, record and report."
+          ]
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**WHO Compendium, August 2025** gives steps for putting RMC into practice.",
+            "It now covers **newborn** care as well.",
+            "Mother and baby stay together unless there is a medical need."
+          ]
+        }
+      ],
+      tables: [
+        {
+          heading: "Drugs for pain relief",
+          columns: [
+            "Drug",
+            "Dose and route",
+            "Duration",
+            "Key side effects / cautions"
+          ],
+          rows: [
+            [
+              "Epidural",
+              "Low-dose bupivacaine with fentanyl",
+              "Through labour",
+              "Hypotension; avoid in clotting disorder"
+            ],
+            [
+              "Fentanyl",
+              "50-100 microgram IV",
+              "Hourly if needed",
+              "Breathing depression"
+            ],
+            [
+              "Pethidine",
+              "50-100 mg IM",
+              "4-6 hourly",
+              "Newborn depression; avoid in epilepsy"
+            ],
+            [
+              "Lignocaine 1%",
+              "10-20 mL local",
+              "Before cut or repair",
+              "Maximum 3 mg/kg; aspirate first"
+            ],
+            [
+              "Ibuprofen",
+              "400 mg oral 8-hourly",
+              "3-5 days after birth",
+              "Ulcer, kidney disease"
+            ]
+          ]
+        },
+        {
+          heading: "Seven categories",
+          columns: [
+            "Category",
+            "Example"
+          ],
+          rows: [
+            [
+              "Physical abuse",
+              "Slapping"
+            ],
+            [
+              "Non-consented care",
+              "Episiotomy without asking"
+            ],
+            [
+              "Non-confidential care",
+              "HIV status called out"
+            ],
+            [
+              "Non-dignified care",
+              "Shouting"
+            ],
+            [
+              "Discrimination",
+              "Delay because of caste"
+            ],
+            [
+              "Abandonment",
+              "Left alone in second stage"
+            ],
+            [
+              "Detention",
+              "Held for bills"
+            ]
+          ]
+        },
+        {
+          heading: "Evidence for support in labour",
+          columns: [
+            "Outcome",
+            "Result"
+          ],
+          rows: [
+            [
+              "Caesarean",
+              "Relative risk 0.75"
+            ],
+            [
+              "Spontaneous vaginal birth",
+              "Relative risk 1.08"
+            ],
+            [
+              "Labour",
+              "0.69 hours shorter"
+            ],
+            [
+              "Harm",
+              "None found"
+            ]
+          ]
+        }
+      ],
+      remember: [
+        "**Dignity, privacy, choice, safety, support.**",
+        "The best companion is **her choice**.",
+        "Greet, explain, ask, cover, examine, explain again.",
+        "Consent includes the right to **say no**.",
+        "Companion: **0.75** for caesarean.",
+        "Fix the **system and the behaviour**.",
+        "Shouting is not a method of delivery."
+      ]
+    }
+  },
 };
 
 export default revision;

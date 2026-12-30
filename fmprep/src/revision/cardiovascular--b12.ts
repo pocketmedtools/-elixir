@@ -25,7 +25,7 @@ const revision: RevisionSet = {
         ["Clinical features", "Fever, PUO, arm claudication, syncope (subclavian steal), visual blur, angina, AR, haemoptysis, abdominal angina, carotidynia."],
         ["Examination", "Absent pulses, **four-limb BP** (inter-arm 20+), reversed coarctation, bruits (carotid, subclavian, renal), AR murmur, Uyama retinopathy."],
         ["Investigations", "CBC, ESR/CRP (may be normal), creatinine, echo; Doppler (macaroni sign), **MRA first** (EULAR 2023), CTA, PET-CT; TB and HBV screen."],
-        ["Treatment - TAK", "**Prednisolone 40-60 mg** then taper (15-20 mg by 3 months, 5 mg or less by 1 year) **plus methotrexate 15-25 mg weekly**; refractory: tocilizumab or TNF inhibitor."],
+        ["Treatment - TAK", "**Prednisolone 40-60 mg** then taper (15-20 mg by 3 months, 10 mg or less by 1 year) **plus methotrexate 15-25 mg weekly**; refractory: tocilizumab or TNF inhibitor."],
         ["Treatment - supportive", "BP control (care with ACEi in bilateral RAS); aspirin only for critical cranial or coronary disease; **revascularise in remission**."],
         ["Raynaud", "White-blue-red; primary benign; secondary: ulcers, abnormal capillaries, ANA; warmth, no smoking, **nifedipine/amlodipine**, sildenafil, iloprost, bosentan."],
         ["Buerger", "Young male smoker, distal, veins and arms; corkscrew collaterals; **stop all tobacco**; iloprost, sympathectomy, conservative amputation."],
@@ -53,7 +53,7 @@ const revision: RevisionSet = {
         heading: "Takayasu treatment ladder (EULAR 2022)",
         steps: [
           { label: "Step 1: prednisolone plus methotrexate", detail: "Prednisolone 40-60 mg/day; MTX 15-25 mg weekly plus folic acid 5 mg weekly" },
-          { label: "Step 2: taper the steroid", detail: "15-20 mg/day by 2-3 months; 5 mg or less after 1 year" },
+          { label: "Step 2: taper the steroid", detail: "15-20 mg/day by 2-3 months; 10 mg or less after 1 year (5 mg in GCA)" },
           { label: "Step 3: switch csDMARD if MTX fails or not tolerated", detail: "Azathioprine 2 mg/kg, MMF 2-3 g/day, leflunomide 20 mg" },
           { label: "Step 4: relapsing or refractory - add a biologic", detail: "Tocilizumab 8 mg/kg IV 4-weekly or TNF inhibitor; screen TB first", tone: "warn" },
           { label: "Step 5: revascularise in stable remission", detail: "Renal angioplasty or bypass; urgent only for critical ischaemia or dissection", tone: "good" },
@@ -181,7 +181,7 @@ const revision: RevisionSet = {
           title: "Latest updates",
           points: [
             "**ACR/EULAR 2022**: TAK age limit raised to 60; imaging is mandatory.",
-            "**EULAR 2022**: steroid-sparing drug for all TAK; prednisolone 5 mg or less after 1 year.",
+            "**EULAR 2018**: steroid-sparing drug for all TAK; prednisolone 10 mg or less after 1 year.",
             "**EULAR 2023 imaging**: MRI first for TAK; temporal and axillary ultrasound for GCA.",
             "**SELECT-GCA 2025**: upadacitinib approved for giant cell arteritis.",
             "**ESC 2024 CCS**: ANOCA/INOCA and acetylcholine testing; CCB first line for VSA.",
@@ -193,7 +193,7 @@ const revision: RevisionSet = {
           heading: "Drugs to know",
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
-            ["Prednisolone", "40-60 mg oral once daily", "Taper to 15-20 mg by 3 months, 5 mg or less by 1 year", "Diabetes, osteoporosis, infection; never stop abruptly"],
+            ["Prednisolone", "40-60 mg oral once daily", "Taper to 15-20 mg by 3 months, 10 mg or less by 1 year (5 mg in GCA)", "Diabetes, osteoporosis, infection; never stop abruptly"],
             ["Methotrexate", "15-25 mg oral/SC once weekly plus folic acid 5 mg weekly", "1-2 years or longer", "Cytopenia, liver toxicity; teratogenic"],
             ["Tocilizumab", "8 mg/kg IV 4-weekly or 162 mg SC weekly", "Refractory TAK", "Infection, neutropenia; CRP falsely normal"],
             ["Nifedipine retard", "10-20 mg oral twice daily", "Winter or long term", "Headache, flushing, ankle oedema"],

@@ -1059,7 +1059,7 @@ const revision: RevisionSet = {
             ["Hydroxocobalamin", "1 mg IM alternate days, then every 2 months", "Lifelong if pernicious anaemia", "Never give folate alone"],
             ["Pyridoxine", "10 mg daily with isoniazid; 50-100 mg for neuropathy", "With anti-TB treatment", "Neuropathy itself above 200 mg/day"],
             ["Leprosy MDT", "Rifampicin 600 mg + clofazimine 300 mg monthly; dapsone 100 mg + clofazimine 50 mg daily", "6 months PB, 12 months MB", "Red urine, skin darkening, dapsone haemolysis"],
-            ["Prednisolone (leprosy neuritis)", "40 mg daily, taper 5 mg every 2 weeks", "12 weeks", "Hyperglycaemia; continue MDT"],
+            ["Prednisolone (leprosy neuritis)", "40 mg daily, tapered", "About 20 weeks (older NLEP 12)", "Hyperglycaemia; continue MDT"],
             ["IVIG (GBS)", "0.4 g/kg/day IV", "5 days, within 2 weeks of onset", "Headache, thrombosis, renal failure"],
           ],
         },

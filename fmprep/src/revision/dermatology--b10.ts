@@ -798,6 +798,770 @@ const revision: RevisionSet = {
       ]
     }
   },
+  "dermatology-hyperhidrosis": {
+    checked: "2026-12",
+    updated: [
+      "NICE TA1175 (July 2026): glycopyrronium bromide cream is an option after aluminium salts and oral antimuscarinics",
+      "FDA 2024: sofpironium 12.45% gel for primary axillary hyperhidrosis from 9 years"
+    ],
+    master: {
+      heading: "Hyperhidrosis and bromhidrosis in one table",
+      columns: [
+        "Heading",
+        "What to write"
+      ],
+      rows: [
+        [
+          "Definition",
+          "Sweating beyond the need for temperature control"
+        ],
+        [
+          "Types",
+          "Primary focal; secondary, usually generalised"
+        ],
+        [
+          "Primary criteria",
+          "6 months or more plus 2 or more features: symmetry, onset before 25, dry sleep, family history, weekly, impairment"
+        ],
+        [
+          "Secondary causes",
+          "TB, lymphoma, thyroid, hypoglycaemia, phaeochromocytoma, menopause, drugs"
+        ],
+        [
+          "Severity",
+          "HDSS 1-4; 3 and 4 severe"
+        ],
+        [
+          "Tests",
+          "None if typical; otherwise CBC, ESR, glucose, TSH, HIV, chest X-ray"
+        ],
+        [
+          "First line",
+          "Aluminium chloride 20% at night on dry skin"
+        ],
+        [
+          "Palms and soles",
+          "Iontophoresis 15-20 mA, 20-30 minutes, 3 times weekly"
+        ],
+        [
+          "Axilla",
+          "Topical anticholinergic; botulinum toxin 50 units each side"
+        ],
+        [
+          "Oral",
+          "Oxybutynin 2.5 mg up to 5 mg twice daily; glycopyrrolate 1-2 mg twice daily"
+        ],
+        [
+          "Surgery",
+          "Sympathectomy last; compensatory sweating in 50-80%"
+        ],
+        [
+          "Bromhidrosis",
+          "Hygiene, dry skin, aluminium chloride, clindamycin 1%"
+        ]
+      ]
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Excess sweating: diagnostic flow",
+        steps: [
+          {
+            label: "Acute cold sweat or ill patient?",
+            detail: "Glucose, ECG, vital signs now",
+            tone: "warn"
+          },
+          {
+            label: "Focal or generalised?",
+            detail: "One-sided: look for nerve or chest lesion",
+            tone: "decision"
+          },
+          {
+            label: "Does it stop in sleep?",
+            detail: "Yes favours primary; night sweats need tests",
+            tone: "decision"
+          },
+          {
+            label: "Check primary criteria",
+            detail: "6 months or more plus 2 or more features"
+          },
+          {
+            label: "Tests only if atypical",
+            detail: "CBC, ESR, glucose, TSH, HIV, chest X-ray, TB test"
+          },
+          {
+            label: "Score HDSS and start treatment",
+            detail: "Review in 4 weeks",
+            tone: "good"
+          }
+        ]
+      },
+      {
+        kind: "ladder",
+        heading: "Palmar hyperhidrosis: treatment ladder",
+        steps: [
+          {
+            label: "Explain and reduce triggers",
+            detail: "Clothing, caffeine, stress"
+          },
+          {
+            label: "Aluminium chloride 20%",
+            detail: "Nightly on dry skin, then weekly"
+          },
+          {
+            label: "Tap-water iontophoresis",
+            detail: "15-20 mA, 20-30 minutes, 3 times a week"
+          },
+          {
+            label: "Botulinum toxin or oral anticholinergic",
+            detail: "About 100 units per palm; oxybutynin from 2.5 mg daily"
+          },
+          {
+            label: "Thoracic sympathectomy",
+            detail: "Last resort: compensatory sweating 50-80%",
+            tone: "warn"
+          }
+        ]
+      },
+      {
+        kind: "branch",
+        heading: "Bromhidrosis: find the source",
+        root: "Persistent offensive odour",
+        arms: [
+          {
+            label: "Axilla",
+            steps: [
+              "Apocrine odour or trichomycosis",
+              "Wash, trim hair, aluminium chloride"
+            ]
+          },
+          {
+            label: "Feet",
+            steps: [
+              "Look for pits and scaling, do KOH",
+              "Clindamycin 1%, dry socks and shoes"
+            ]
+          },
+          {
+            label: "No source found",
+            tone: "decision",
+            steps: [
+              "Mouth, nose, urine, vagina, metabolic cause",
+              "Only patient smells it: mental health assessment"
+            ]
+          }
+        ]
+      }
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Hyperhidrosis** is sweating beyond the need for cooling.",
+            "**Primary** is focal and symmetrical; **secondary** is usually generalised.",
+            "**Bromhidrosis** is odour from bacterial breakdown of sweat.",
+            "Patients rarely volunteer it, so ask."
+          ]
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Primary disease often runs in families.",
+            "Infection: **TB**, malaria, endocarditis, HIV.",
+            "Endocrine: thyroid, hypoglycaemia, phaeochromocytoma, menopause.",
+            "Drugs: **SSRIs**, opioids, insulin, cholinesterase inhibitors.",
+            "Lymphoma causes drenching night sweats."
+          ]
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Eccrine glands use sympathetic nerves that release **acetylcholine**.",
+            "Primary disease has normal glands and an over-active central drive.",
+            "Aluminium salts **plug the sweat duct**.",
+            "Botulinum toxin blocks acetylcholine release for months."
+          ]
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Primary needs **6 months** of focal sweating plus two supporting features.",
+            "Supporting features: symmetry, impairment, weekly episodes, onset before 25, family history, dry sleep.",
+            "**HDSS 3-4** is severe."
+          ]
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Wet palms since school with **dry nights** is primary.",
+            "Night sweats need a search for TB and lymphoma.",
+            "One-sided sweating suggests a nerve or chest lesion.",
+            "**Pitted keratolysis** shows small pits and strong foot odour."
+          ]
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Typical primary disease needs **no tests**.",
+            "Otherwise do CBC, ESR, glucose, TSH, HIV and chest X-ray.",
+            "**Starch-iodine test** turns blue-black and maps the area.",
+            "Metanephrines are for spells with hypertension."
+          ]
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Aluminium chloride 20%** at night on dry skin; wash off in the morning.",
+            "Use nightly until dry, then once or twice a week.",
+            "Do not use after shaving; treat irritation with hydrocortisone 1%.",
+            "For odour: wash, dry, trim hair, change clothes; **clindamycin 1%** if needed."
+          ]
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Palms and soles: **iontophoresis** 15-20 mA, 20-30 minutes, three times a week.",
+            "Axilla: **botulinum toxin 50 units** each side.",
+            "Oral **oxybutynin** from 2.5 mg daily or **glycopyrrolate** 1 mg twice daily.",
+            "Avoid oral drugs in glaucoma and urinary retention.",
+            "**Sympathectomy** is last; compensatory sweating is common."
+          ]
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: topical aluminium only; no iontophoresis or toxin.",
+            "**Elderly**: avoid oral anticholinergics because of confusion and retention.",
+            "**Pacemaker**: no iontophoresis.",
+            "In hot weather, anticholinergics raise the risk of **heat stroke**."
+          ]
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review HDSS **4 weeks** after each step.",
+            "Refer if HDSS stays 3-4 after correct topical use.",
+            "Sweating with chest pain, confusion or small pupils is an emergency.",
+            "Screen for low mood and social anxiety."
+          ]
+        }
+      ],
+      tables: [
+        {
+          heading: "Drug table",
+          columns: [
+            "Drug",
+            "Dose and route",
+            "Duration",
+            "Key side effects / cautions"
+          ],
+          rows: [
+            [
+              "Aluminium chloride 20%",
+              "Topical at night, dry skin",
+              "Until dry, then 1-2 times weekly",
+              "Stinging, dermatitis"
+            ],
+            [
+              "Oxybutynin",
+              "2.5 mg daily up to 5 mg twice daily oral",
+              "Review at 4 weeks",
+              "Dry mouth, confusion, retention"
+            ],
+            [
+              "Glycopyrrolate",
+              "1-2 mg twice daily oral",
+              "Review at 4 weeks",
+              "Dry mouth; caution in CKD"
+            ],
+            [
+              "Botulinum toxin A",
+              "50 units per axilla, about 100 per palm",
+              "Repeat after 4-9 months",
+              "Pain, hand weakness"
+            ],
+            [
+              "Clindamycin 1%",
+              "Topical twice daily",
+              "2-4 weeks",
+              "Irritation"
+            ]
+          ]
+        },
+        {
+          heading: "Primary versus secondary",
+          columns: [
+            "Feature",
+            "Primary",
+            "Secondary"
+          ],
+          rows: [
+            [
+              "Onset",
+              "Before 25 years",
+              "Any age"
+            ],
+            [
+              "Pattern",
+              "Focal, symmetrical",
+              "Generalised or one-sided"
+            ],
+            [
+              "Sleep",
+              "Stops",
+              "Often continues"
+            ],
+            [
+              "Symptoms",
+              "None",
+              "Fever, weight loss, palpitations"
+            ],
+            [
+              "Tests",
+              "None",
+              "Look for cause"
+            ]
+          ]
+        },
+        {
+          heading: "Treatment by site",
+          columns: [
+            "Site",
+            "First",
+            "Next"
+          ],
+          rows: [
+            [
+              "Axilla",
+              "Aluminium chloride",
+              "Topical anticholinergic, botulinum toxin"
+            ],
+            [
+              "Palm",
+              "Aluminium chloride",
+              "Iontophoresis, then toxin"
+            ],
+            [
+              "Sole",
+              "Aluminium chloride, foot care",
+              "Iontophoresis"
+            ],
+            [
+              "Many sites",
+              "General measures",
+              "Oral anticholinergic"
+            ]
+          ]
+        }
+      ],
+      remember: [
+        "Primary sweating sleeps when the patient sleeps.",
+        "Night, dry skin, wash in the morning: aluminium chloride.",
+        "Water and current for hands and feet; toxin for axilla.",
+        "Sympathetic nerve, cholinergic transmitter.",
+        "Night sweats in India: test for TB.",
+        "Sweating diabetic: check glucose first."
+      ]
+    }
+  },
+  "dermatology-cutaneous-tb": {
+    checked: "2026-12",
+    updated: [
+      "ICMR STW 2022: biopsy with or without culture plus chest X-ray; treat as pulmonary TB under NTEP",
+      "2025 Indian study: CBNAAT on skin has low sensitivity, so a negative test does not exclude TB",
+      "Ni-kshay Poshan Yojana is Rs 1,000 a month from November 2024",
+      "WHO: oral rifampicin plus clarithromycin for 8 weeks for Buruli ulcer"
+    ],
+    master: {
+      heading: "Cutaneous TB and NTM in one table",
+      columns: [
+        "Heading",
+        "What to write"
+      ],
+      rows: [
+        [
+          "Definition",
+          "Skin infection or immune reaction due to M. tuberculosis complex"
+        ],
+        [
+          "Burden",
+          "About 0.5-2% of extrapulmonary TB"
+        ],
+        [
+          "Routes",
+          "Inoculation, direct spread, blood spread"
+        ],
+        [
+          "Common Indian forms",
+          "Lupus vulgaris and scrofuloderma"
+        ],
+        [
+          "Lupus vulgaris",
+          "Apple-jelly plaque, advances one side, scars other; SCC risk"
+        ],
+        [
+          "Scrofuloderma",
+          "Undermined bluish ulcer over node or bone"
+        ],
+        [
+          "Warty TB",
+          "Single warty plaque on hand, foot or buttock"
+        ],
+        [
+          "Tuberculids",
+          "Lichen scrofulosorum, papulonecrotic, erythema induratum"
+        ],
+        [
+          "Tests",
+          "Edge biopsy: histology, AFB, NAAT, culture; chest X-ray; HIV"
+        ],
+        [
+          "Treatment",
+          "2HRZE + 4HRE daily by weight band"
+        ],
+        [
+          "Programme",
+          "Ni-kshay notification, Rs 1,000 a month, contacts"
+        ],
+        [
+          "M. marinum",
+          "Clarithromycin plus ethambutol, 3-4 months"
+        ],
+        [
+          "Rapid growers",
+          "Port-site abscess; combination by susceptibility plus surgery"
+        ],
+        [
+          "Buruli",
+          "Rifampicin plus clarithromycin, 8 weeks"
+        ]
+      ]
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Chronic plaque, wart, ulcer or sinus: work-up",
+        steps: [
+          {
+            label: "Over 6 weeks and no response to usual drugs?",
+            detail: "Think TB, NTM, deep fungus, leprosy, SCC",
+            tone: "decision"
+          },
+          {
+            label: "Examine edge, nodes, nerves and chest",
+            detail: "Diascopy; test sensation"
+          },
+          {
+            label: "Biopsy the active edge",
+            detail: "Formalin for histology; saline for NAAT and cultures"
+          },
+          {
+            label: "Chest X-ray, HIV, glucose, tuberculin test",
+            detail: "Sputum NAAT if cough"
+          },
+          {
+            label: "Negative AFB or NAAT does not exclude TB",
+            tone: "warn"
+          },
+          {
+            label: "Start 2HRZE/4HRE and notify",
+            detail: "Review response at 4-6 weeks",
+            tone: "good"
+          }
+        ]
+      },
+      {
+        kind: "flow",
+        heading: "Skin TB: treatment and review",
+        steps: [
+          {
+            label: "Baseline",
+            detail: "Weight, liver tests, creatinine, vision, HIV"
+          },
+          {
+            label: "2 months HRZE daily",
+            detail: "FDC by weight band; pyridoxine if at risk"
+          },
+          {
+            label: "Better at 4-6 weeks?",
+            detail: "Compare photographs",
+            tone: "decision"
+          },
+          {
+            label: "Yes: 4 months HRE",
+            detail: "Monthly review",
+            tone: "good"
+          },
+          {
+            label: "No by 8 weeks: new tissue",
+            detail: "Check adherence, resistance, NTM, SCC",
+            tone: "warn"
+          }
+        ]
+      },
+      {
+        kind: "branch",
+        heading: "Non-tuberculous mycobacteria by exposure",
+        root: "Chronic nodules or abscess, routine culture sterile",
+        arms: [
+          {
+            label: "Fish tank or swimming",
+            steps: [
+              "M. marinum",
+              "Clarithromycin plus ethambutol"
+            ]
+          },
+          {
+            label: "Surgery, injection or cosmetic work",
+            tone: "warn",
+            steps: [
+              "M. abscessus, fortuitum or chelonae",
+              "Combination by susceptibility plus surgery"
+            ]
+          },
+          {
+            label: "Painless ulcer after wetland travel",
+            steps: [
+              "M. ulcerans (Buruli)",
+              "Rifampicin plus clarithromycin 8 weeks"
+            ]
+          }
+        ]
+      }
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Cutaneous TB** is skin disease due to the M. tuberculosis complex.",
+            "It forms about **0.5-2%** of extrapulmonary TB.",
+            "**Lupus vulgaris** and **scrofuloderma** lead Indian series.",
+            "**NTM** come from water and soil, not from another patient."
+          ]
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Routes: inoculation, direct spread and blood spread.",
+            "Risks: HIV, diabetes, malnutrition, steroids, TNF inhibitors.",
+            "Butchers, farm and mortuary workers get **warty TB**.",
+            "NTM follow fish tanks, surgery, injections and cosmetic procedures."
+          ]
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "High immunity gives **few bacilli**; low immunity gives many.",
+            "Caseating node breaks through skin to form **scrofuloderma**.",
+            "**Tuberculids** are hypersensitivity reactions to a hidden focus.",
+            "M. marinum and M. ulcerans prefer cool skin."
+          ]
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Lupus vulgaris**: soft brown plaque, active edge one side, scar on the other.",
+            "**Diascopy** shows apple-jelly nodules.",
+            "**Scrofuloderma**: sinus with undermined bluish edge and puckered scars.",
+            "**Warty TB**: single plaque on hand, foot or buttock.",
+            "**Erythema induratum**: calf nodules that ulcerate.",
+            "**Fish-tank granuloma**: nodules in a line up the arm."
+          ]
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "Lupus vulgaris: sarcoid, leprosy, leishmaniasis, discoid lupus, SCC.",
+            "Scrofuloderma: actinomycosis, NTM, malignant node, hidradenitis.",
+            "Warty TB: chromoblastomycosis, viral wart, verrucous carcinoma.",
+            "Hard everted growth in an old plaque is **SCC**."
+          ]
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Biopsy the active edge**; do not send a swab.",
+            "Use formalin for histology and **saline for culture and NAAT**.",
+            "Negative AFB or CBNAAT does **not** exclude skin TB.",
+            "**Chest X-ray** and HIV test for every patient.",
+            "Ask for culture at **30 degrees C** if NTM is possible."
+          ]
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**2HRZE + 4HRE** daily by weight band under NTEP.",
+            "Add pyridoxine 10-25 mg daily for patients at risk of neuropathy.",
+            "Notify on **Ni-kshay**; nutrition support is Rs 1,000 a month.",
+            "Do not incise a cold abscess; aspirate through healthy skin.",
+            "Expect improvement in **4-6 weeks**."
+          ]
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "No response by 8 weeks: repeat biopsy, culture and resistance test.",
+            "**M. marinum**: clarithromycin 500 mg twice daily plus ethambutol, 3-4 months.",
+            "**M. abscessus**: amikacin-based combination plus surgery.",
+            "**Buruli ulcer**: rifampicin plus clarithromycin for 8 weeks."
+          ]
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: HRZE is safe; avoid aminoglycosides.",
+            "**CKD below 30 mL/min**: pyrazinamide and ethambutol three times a week.",
+            "**HIV**: start ART within 2 weeks unless meningitis is present.",
+            "Children: find the adult source."
+          ]
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Long-standing lupus vulgaris can turn into **SCC**.",
+            "Stop HRZ if ALT exceeds **3 times normal with symptoms**, or 5 times without.",
+            "Blurred vision on ethambutol: stop it and refer.",
+            "Miliary rash, meningism or leg weakness needs admission."
+          ]
+        }
+      ],
+      tables: [
+        {
+          heading: "Drug table",
+          columns: [
+            "Drug",
+            "Dose and route",
+            "Duration",
+            "Key side effects / cautions"
+          ],
+          rows: [
+            [
+              "Isoniazid",
+              "5 mg/kg daily oral",
+              "6 months",
+              "Neuropathy, hepatitis"
+            ],
+            [
+              "Rifampicin",
+              "10 mg/kg daily oral",
+              "6 months",
+              "Hepatitis, interactions"
+            ],
+            [
+              "Pyrazinamide",
+              "25 mg/kg daily oral",
+              "2 months",
+              "Hepatitis, gout"
+            ],
+            [
+              "Ethambutol",
+              "15 mg/kg daily oral",
+              "6 months",
+              "Optic neuritis"
+            ],
+            [
+              "Clarithromycin",
+              "500 mg twice daily oral",
+              "3-4 months (M. marinum)",
+              "QT prolongation"
+            ],
+            [
+              "Amikacin",
+              "10-15 mg/kg daily IV",
+              "Initial weeks (M. abscessus)",
+              "Deafness, kidney injury"
+            ]
+          ]
+        },
+        {
+          heading: "Forms of skin TB",
+          columns: [
+            "Form",
+            "Look",
+            "Bacilli"
+          ],
+          rows: [
+            [
+              "Chancre",
+              "Painless ulcer with node",
+              "Many"
+            ],
+            [
+              "Verrucosa cutis",
+              "Warty plaque",
+              "Few"
+            ],
+            [
+              "Lupus vulgaris",
+              "Apple-jelly plaque with scar",
+              "Few"
+            ],
+            [
+              "Scrofuloderma",
+              "Undermined sinus",
+              "Many"
+            ],
+            [
+              "Orificial",
+              "Painful mucosal ulcer",
+              "Many"
+            ],
+            [
+              "Tuberculids",
+              "Papules or calf nodules",
+              "None grown"
+            ]
+          ]
+        },
+        {
+          heading: "Look-alikes",
+          columns: [
+            "Disease",
+            "Clue",
+            "Test"
+          ],
+          rows: [
+            [
+              "Sporotrichosis",
+              "Linear nodules, gardener",
+              "Fungal culture"
+            ],
+            [
+              "Chromoblastomycosis",
+              "Black dots on warty plaque",
+              "KOH"
+            ],
+            [
+              "Leprosy",
+              "Loss of sensation, thick nerve",
+              "Smear, biopsy"
+            ],
+            [
+              "Leishmaniasis",
+              "Crusted ulcer, Rajasthan",
+              "LD bodies"
+            ],
+            [
+              "SCC",
+              "Everted hard edge",
+              "Biopsy"
+            ]
+          ]
+        }
+      ],
+      remember: [
+        "Advances one side, scars the other: lupus vulgaris.",
+        "Undermined edge: tuberculosis.",
+        "Formalin kills culture; keep tissue in saline.",
+        "Calf and ulcer: Bazin. Shin and no ulcer: erythema nodosum.",
+        "Fish tank plus line of nodules: M. marinum.",
+        "Late port-site nodules, sterile pus: rapid growers.",
+        "Skin TB: chest X-ray, HIV test, Ni-kshay ID."
+      ]
+    }
+  },
 };
 
 export default revision;

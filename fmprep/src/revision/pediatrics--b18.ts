@@ -200,6 +200,106 @@ const revision: RevisionSet = {
       remember: ["Infants with pertussis **stop breathing rather than whoop**.", "Bacterial infection with **lymphocytosis**: pertussis.", "**Antitoxin first, culture later.**", "Membrane is **grey, spreading, stuck and bleeding**.", "**Heart, palate, limbs**: weeks 1-2, 2-3, 3-8.", "Treat the **family**, not only the child.", "Diphtheria does not give immunity: **vaccinate later**."],
     },
   },
+"pediatrics-neonatal-hypoglycaemia": {
+    checked: "2026-12",
+    updated: [
+      "ICMR STW 2022: act below 45 mg/dL; screen at 2, 6, 12, 24, 48 and 72 hours",
+      "IAP STG 2022 uses different cut-offs: under 40 mg/dL with symptoms",
+      "BAPM 2024: term-baby framework revised; under 1.0 mmol/L at any time needs intervention",
+    ],
+    master: {
+      heading: "Neonatal hypoglycaemia and infant of diabetic mother in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Blood glucose below 45 mg/dL: the level at which to act"],
+        ["At risk", "Preterm, small or large for dates, infant of diabetic mother, sepsis, cold, asphyxia, polycythaemia"],
+        ["Mechanism", "Low stores, high insulin or high use; mother's glucose crosses but insulin does not"],
+        ["Screening", "2, 6, 12, 24, 48, 72 hours; every 6-8 hours on IV fluids"],
+        ["Signs", "Jittery, lethargic, poor feeding, apnoea, seizures; often none"],
+        ["20-44, no symptoms", "Warm, supervised feed, with or without 40% gel; recheck in 30-60 min"],
+        ["Under 20 or symptoms", "10% dextrose 2 mL/kg IV, then 6 mg/kg/min; raise by 2 up to 12"],
+        ["Rate formula", "% dextrose x mL/kg/day / 144"],
+        ["Refractory", "Over 12 mg/kg/min for 24 hours or over 7 days; critical sample"],
+        ["Diabetic mother: early", "Birth injury, hypoglycaemia at 1-3 hours, respiratory distress, polycythaemia"],
+        ["Diabetic mother: later", "Hypocalcaemia at 24-72 hours, jaundice, septal hypertrophy, small left colon"],
+        ["Anomalies", "Cardiac commonest; caudal regression most specific"],
+        ["Follow-up", "Development, vision, hearing to 18 months; mother 75 g glucose test at 6 weeks"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Glucose below 45 mg/dL",
+        steps: [
+          { label: "Glucometer reading below 45 mg/dL", detail: "Send laboratory sample; do not wait", tone: "warn" },
+          { label: "Symptoms, or below 20 mg/dL?", tone: "decision" },
+          { label: "No: supervised feed", detail: "Warmth, breast milk, with or without gel; recheck 30-60 min", tone: "good" },
+          { label: "Yes: 10% dextrose 2 mL/kg IV", detail: "Then infusion at 6 mg/kg/min", tone: "warn" },
+          { label: "Recheck in 30 minutes", detail: "Raise by 2 mg/kg/min up to 12", tone: "neutral" },
+          { label: "Stable for 24 hours: wean", detail: "Reduce by 2 mg/kg/min every 6 hours; build feeds", tone: "good" },
+          { label: "Over 12 mg/kg/min or 7 days", detail: "Critical sample and refer", tone: "warn" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment ladder",
+        steps: [
+          { label: "Warmth and early feed", detail: "Within 1 hour of birth", tone: "good" },
+          { label: "40% dextrose gel plus feed", detail: "200 mg/kg inside the cheek", tone: "neutral" },
+          { label: "IV dextrose", detail: "2 mL/kg bolus if symptomatic, then 6-12 mg/kg/min", tone: "warn" },
+          { label: "Hydrocortisone or glucagon", detail: "Hydrocortisone 5 mg/kg/day, after cortisol sample", tone: "decision" },
+          { label: "Diazoxide, octreotide, surgery", detail: "Proven hyperinsulinism; specialist centre", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Infant of a diabetic mother: what to look for",
+        root: "Fetal hyperinsulinism",
+        arms: [
+          { label: "Birth", tone: "warn", steps: ["Shoulder dystocia", "Erb palsy", "Asphyxia"] },
+          { label: "Metabolic", tone: "warn", steps: ["Low glucose at 1-3 hours", "Low calcium at 24-72 hours"] },
+          { label: "Blood and lung", tone: "neutral", steps: ["Polycythaemia", "Jaundice", "Respiratory distress"] },
+          { label: "Structure", tone: "decision", steps: ["Septal hypertrophy", "VSD, transposition", "Caudal regression", "Small left colon"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["Act when blood glucose is **below 45 mg/dL** (ICMR).", "Most low readings have **no symptoms**, so screen babies at risk.", "Symptomatic or long episodes can cause **brain injury**.", "**Persistent** means a glucose infusion is needed for over 7 days."] },
+        { title: "Causes and risk factors", points: ["**Low stores**: preterm and small-for-dates babies.", "**High insulin**: infant of diabetic mother, large for dates.", "**High use**: sepsis, cold, asphyxia, polycythaemia.", "**Mother's drugs**: beta-blockers, sulphonylureas.", "**Hormones**: hypopituitarism, adrenal failure."] },
+        { title: "Pathophysiology", points: ["Glucose falls to its lowest at **1-2 hours** after birth.", "Mother's glucose crosses the placenta; her **insulin does not**.", "So the fetus makes extra insulin (**Pedersen hypothesis**).", "Insulin also blocks **ketones**, the brain's spare fuel.", "It causes a **large baby, late surfactant and polycythaemia**."] },
+        { title: "Clinical features", points: ["Jittery, sweating, pale, poor feeding, weak cry.", "Severe: **apnoea, cyanosis, seizures, coma**.", "Jitteriness **stops on holding** the limb; a seizure does not.", "Diabetic mother's baby: large, plethoric; look for **Erb palsy** and fracture.", "Low calcium comes later, at **24-72 hours**."] },
+        { title: "Investigations", points: ["Screen at **2, 6, 12, 24, 48 and 72 hours**.", "On IV fluids check every **6-8 hours**.", "Confirm in the laboratory but **treat first**.", "Refractory: **critical sample** for insulin, cortisol, growth hormone, ketones, fatty acids.", "Detectable insulin with **low ketones** means hyperinsulinism."] },
+        { title: "Treatment - first line", points: ["No symptoms and 20-44 mg/dL: **supervised feed**, warmth, recheck in 30-60 minutes.", "**40% dextrose gel** 200 mg/kg is an option where available.", "Symptoms or below 20 mg/dL: **10% dextrose 2 mL/kg IV**.", "Follow at once with **6 mg/kg/min** infusion.", "Never give 25% or 50% dextrose."] },
+        { title: "Treatment - next steps", points: ["Recheck in 30 minutes; raise by **2 mg/kg/min** up to 12.", "Peripheral vein limit is **12.5%** dextrose.", "Wean after **24 hours** stable; never stop suddenly.", "Refractory: hydrocortisone; **diazoxide** for proven hyperinsulinism."] },
+        { title: "Special groups", points: ["Diabetic mother's baby: feed in 1 hour, **stay with mother** if well.", "Low calcium with symptoms: 10% calcium gluconate **2 mL/kg IV slowly**, on monitor.", "Haematocrit over **65%** with symptoms: partial exchange.", "Thick septum: beta-blocker; **avoid digoxin**.", "**Caudal regression** is the most specific anomaly."] },
+        { title: "Referral and follow-up", points: ["Refer if symptomatic, below 20 mg/dL, or two feeds fail.", "Give the **bolus before transfer**; keep skin to skin.", "Discharge after **two normal pre-feed** readings.", "Check development, vision and hearing up to **18 months**.", "Mother: **75 g glucose test** at 6 weeks."] },
+        { title: "Latest updates", points: ["**ICMR 2022**: act below 45 mg/dL.", "**IAP 2022**: below 40 mg/dL with symptoms.", "**BAPM 2024**: below 18 mg/dL at any time needs action."] },
+      ],
+      tables: [
+        { heading: "Drugs", columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"], rows: [
+          ["10% dextrose", "2 mL/kg IV slowly", "Once, then infusion", "Rebound low glucose without infusion"],
+          ["Dextrose infusion", "6 mg/kg/min, maximum 12", "Wean after 24 hours stable", "Leakage injury, fluid overload"],
+          ["40% dextrose gel", "0.5 mL/kg inside the cheek", "Then feed", "Not if unconscious or fitting"],
+          ["Hydrocortisone", "5 mg/kg/day in 2 doses", "Few days", "Take cortisol first; infection"],
+          ["Diazoxide", "5-15 mg/kg/day oral in 2-3 doses", "Specialist, long term", "Fluid retention, pulmonary hypertension"],
+        ] },
+        { heading: "Diabetic mother's baby by time", columns: ["Time", "Problem", "Check"], rows: [
+          ["Birth", "Asphyxia, Erb palsy", "Arms, clavicles"],
+          ["1-3 hours", "Low glucose", "Glucometer from 2 hours"],
+          ["First day", "Breathing trouble, polycythaemia", "SpO2, haematocrit"],
+          ["1-3 days", "Low calcium, jaundice", "Calcium, bilirubin"],
+        ] },
+        { heading: "Critical sample", columns: ["Pattern", "Means"], rows: [
+          ["Insulin present, ketones low, fatty acids low", "Hyperinsulinism"],
+          ["Ketones low, fatty acids high", "Fat oxidation defect"],
+          ["Ketones high, cortisol or growth hormone low", "Hypopituitarism"],
+          ["Lactate high, large liver", "Glycogen storage disease"],
+        ] },
+      ],
+      remember: ["**45 - 2 - 6 - 12**: act, bolus, infusion, refractory.", "Glucose crosses the placenta; **insulin does not**.", "Bolus needs an **infusion** after it.", "Low glucose in **hours**, low calcium in **days**.", "Low glucose with low ketones: **too much insulin**.", "Rate = **% x mL/kg/day / 144**.", "Hold the limb: **jitters stop, seizures do not**."],
+    },
+  },
 };
 
 export default revision;

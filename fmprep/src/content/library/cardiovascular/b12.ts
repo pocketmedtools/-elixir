@@ -268,7 +268,7 @@ topics.push({
       heading: "Drugs in Takayasu arteritis, Raynaud, Buerger disease and vasospastic angina",
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
-        ["Prednisolone", "40-60 mg (0.5-1 mg/kg) oral once daily in the morning", "Induction about 4 weeks; taper to 15-20 mg by 2-3 months and 5 mg or less by 1 year", "Hyperglycaemia, osteoporosis, infection, cataract, adrenal suppression; never stop abruptly"],
+        ["Prednisolone", "40-60 mg (0.5-1 mg/kg) oral once daily in the morning", "Induction about 4 weeks; taper to 15-20 mg by 2-3 months and 10 mg or less by 1 year in TAK (5 mg in GCA)", "Hyperglycaemia, osteoporosis, infection, cataract, adrenal suppression; never stop abruptly"],
         ["Methylprednisolone", "500-1000 mg IV once daily", "3 days for organ-threatening TAK or GCA with visual loss", "Hyperglycaemia, hypertension, psychosis, arrhythmia with rapid infusion"],
         ["Methotrexate", "10-15 mg once weekly oral/SC, up to 20-25 mg; folic acid 5 mg weekly", "Increase 2.5-5 mg every 2-4 weeks; continue 1-2 years or more in remission", "Cytopenia, hepatotoxicity, pneumonitis, mouth ulcers; teratogenic; avoid if eGFR under 30"],
         ["Azathioprine", "2 mg/kg/day oral (start 50 mg)", "Long-term maintenance", "Marrow suppression (TPMT deficiency), hepatitis, pancreatitis; allopurinol interaction"],
@@ -417,7 +417,7 @@ topics.push({
       ],
       answer: 0,
       explanation:
-        "EULAR 2022 recommends high-dose glucocorticoid (40-60 mg/day prednisolone equivalent) combined with a non-glucocorticoid agent such as methotrexate for every patient with active TAK, and elective vascular procedures only in stable remission because angioplasty or stenting of an inflamed artery restenoses early. Antitubercular therapy does not treat TAK without proven TB, and aspirin with a statin does nothing for the vasculitis.",
+        "EULAR 2018 recommends high-dose glucocorticoid (40-60 mg/day prednisolone equivalent) combined with a non-glucocorticoid agent such as methotrexate for every patient with active TAK, and elective vascular procedures only in stable remission because angioplasty or stenting of an inflamed artery restenoses early. Antitubercular therapy does not treat TAK without proven TB, and aspirin with a statin does nothing for the vasculitis.",
       difficulty: "moderate",
     },
     {
@@ -511,7 +511,7 @@ topics.push({
         {
           heading: "Management",
           points: [
-            "Prednisolone 40-60 mg/day, taper to 15-20 mg by 2-3 months and 5 mg or less by 1 year.",
+            "Prednisolone 40-60 mg/day, taper to 15-20 mg by 2-3 months and 10 mg or less by 1 year.",
             "Methotrexate 15-25 mg weekly with folic acid from the start; azathioprine, MMF or leflunomide as alternatives.",
             "Refractory: tocilizumab 8 mg/kg IV 4-weekly or TNF inhibitor (infliximab, adalimumab).",
             "BP control (care with ACE inhibitors in bilateral RAS); aspirin only for critical cranial or coronary disease.",

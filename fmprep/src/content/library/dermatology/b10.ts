@@ -1483,4 +1483,1417 @@ topics.push({
   ]
 });
 
+topics.push({
+  id: "dermatology-hyperhidrosis",
+  title: "Hyperhidrosis and Bromhidrosis",
+  oneLiner: "**Hyperhidrosis** is sweating beyond what is needed to control body temperature; the **primary** form is focal, symmetrical, starts before 25 years and **stops during sleep**, while **secondary** sweating is usually generalised, often **nocturnal** and points to a disease or drug. **Bromhidrosis** is offensive body odour from bacterial breakdown of sweat. Treatment starts with **topical aluminium chloride 20% at night**, then **iontophoresis** for palms and soles, botulinum toxin or oral anticholinergics.",
+  frequency: "less-common",
+  keywords: [
+    "excessive sweating",
+    "palmar hyperhidrosis",
+    "axillary hyperhidrosis",
+    "plantar hyperhidrosis",
+    "night sweats",
+    "aluminium chloride hexahydrate",
+    "iontophoresis",
+    "botulinum toxin",
+    "glycopyrronium",
+    "glycopyrrolate",
+    "sofpironium",
+    "oxybutynin",
+    "propantheline",
+    "sympathectomy",
+    "compensatory sweating",
+    "HDSS",
+    "starch iodine test",
+    "bromhidrosis",
+    "body odour",
+    "pitted keratolysis"
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Hyperhidrosis**: sweating in excess of the need for heat loss. In practice it means sweating that **interferes with daily life**; no laboratory cut-off is needed. [Standard teaching]",
+        "**Primary (idiopathic) focal hyperhidrosis** affects axillae, palms, soles or the face and scalp in an otherwise healthy person. [Standard teaching]",
+        "**Secondary hyperhidrosis** is due to a disease, drug or nerve lesion and is usually generalised, although nerve lesions give focal or one-sided sweating. [Standard teaching]",
+        "**Bromhidrosis** is chronic, offensive body odour; **chromhidrosis** is coloured sweat; **anhidrosis** is absence of sweat and carries a risk of heat stroke. [Standard teaching]",
+        "**Indian clinic data**: 17.9% (149 of 832) of dermatology outpatients in one study had hyperhidrosis and about 74% of them had the primary type. This is a clinic figure, not a community prevalence. [Indian outpatient study]",
+        "Primary disease affects both sexes equally; palmoplantar sweating starts in childhood and axillary sweating after puberty. [Standard teaching]",
+        "**Under-reported**: only 10.2% of the same outpatients volunteered the complaint, so ask directly when you see wet hands or stained clothes. [Indian outpatient study]"
+      ]
+    },
+    {
+      heading: "Aetiology and risk factors",
+      points: [
+        "**Primary**: family history in up to half or more of patients, probably autosomal dominant with variable penetrance. Heat, emotion and spicy food are triggers, not causes. [Standard teaching]",
+        "**Endocrine and metabolic**: hyperthyroidism, **hypoglycaemia**, phaeochromocytoma, acromegaly, menopause, obesity, pregnancy. [Standard teaching]",
+        "**Infection**: **tuberculosis**, malaria, brucellosis, infective endocarditis, HIV and abscess. [Standard teaching]",
+        "**Malignancy**: lymphoma (drenching night sweats), carcinoid, leukaemia. [Standard teaching]",
+        "**Drugs**: SSRIs and SNRIs, tricyclics, opioids, insulin and sulfonylureas (through hypoglycaemia), cholinesterase inhibitors, antipyretics, steroids and tamoxifen; also **alcohol or opioid withdrawal**. [Standard teaching]",
+        "**Neurological**: diabetic gustatory sweating, **Frey syndrome** after parotid surgery, stroke, Parkinson disease, spinal cord injury with autonomic dysreflexia. [Standard teaching]",
+        "**Acute cold sweat** signals danger: myocardial infarction, shock, hypoglycaemia, **organophosphate poisoning**. [Standard teaching]",
+        "**Bromhidrosis**: poor drying, obesity, tight synthetic clothes, closed shoes, diabetes, intertrigo, erythrasma and trichomycosis; foods such as garlic, onion and alcohol add to it. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Pathophysiology",
+      points: [
+        "**Eccrine glands** (2-4 million, densest on palms, soles and forehead, also in axillae) make watery sweat for cooling; they are present from birth. [Standard teaching]",
+        "Eccrine glands are supplied by **sympathetic fibres that release acetylcholine** acting on **M3 muscarinic receptors** - the reason anticholinergics and botulinum toxin work and beta agonists do not. [Standard teaching]",
+        "**Apocrine glands** (axilla, groin, areola) open into hair follicles, start at puberty and make a small amount of oily, odourless secretion. [Standard teaching]",
+        "**In primary disease the glands are normal in number and structure**. The fault is an over-reactive central (hypothalamic and cortical) sympathetic drive to emotion. [Standard teaching]",
+        "Emotional sweating of palms and soles disappears in **sleep**, when cortical drive falls; disease-driven sweating does not. [Standard teaching]",
+        "**Aluminium salts** precipitate with sweat protein and form a **plug in the sweat duct**; the gland behind it reduces output, but the effect is lost as skin renews. [Standard teaching]",
+        "**Botulinum toxin A** cleaves SNAP-25 and blocks acetylcholine release until nerve endings recover, usually 4-9 months in the axilla. [Standard teaching]",
+        "**Odour**: Corynebacterium and Staphylococcus species convert apocrine secretion to volatile acids and thioalcohols; on soles, bacteria degrade wet keratin and leucine to **isovaleric acid**, the cheesy smell. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Classification and severity",
+      points: [
+        "**By extent**: focal, regional or generalised. **By cause**: primary or secondary. State both. [Standard teaching]",
+        "**Primary focal criteria**: visible excess focal sweating for **at least 6 months** without cause, plus **2 or more** of: bilateral and symmetrical, impairs daily activity, at least one episode a week, onset before 25 years, family history, stops in sleep. [Standard teaching]",
+        "**Hyperhidrosis Disease Severity Scale (HDSS)**: 1 never noticeable; 2 tolerable, sometimes interferes; 3 barely tolerable, frequently interferes; 4 intolerable, always interferes. [Standard teaching]",
+        "**HDSS 1-2 is mild to moderate; HDSS 3-4 is severe**. A fall of 1 point is about a 50% reduction in sweat, and 2 points about 80%. [Standard teaching]",
+        "**Gravimetry** (weighing filter paper after 5 minutes) is a research tool; axillary sweat above 50 mg in 5 minutes is a common trial entry level. [Standard teaching]",
+        "**Bromhidrosis** is divided into **apocrine** (axillary, after puberty) and **eccrine** (plantar or intertriginous, any age). [Standard teaching]",
+        "**Quality of life**: use the Dermatology Life Quality Index if severity and appearance do not match. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Clinical features - history",
+      points: [
+        "Ask **where, when, since when, how often and what sets it off**. Wet palms since school with dry nights is primary. [Standard teaching]",
+        "**Ask about sleep**: waking with soaked clothes or sheets is a different problem and needs a search for TB, lymphoma, endocrine disease, menopause and drugs. [Standard teaching]",
+        "**Function**: smudged exam papers, slipping tools, wet phone and biometric failure, avoided handshakes, several shirt changes a day. [Standard teaching]",
+        "**Occupational risk**: electricians, drivers, metal and glass workers and data-entry staff may be unsafe or lose work. [Standard teaching]",
+        "**Red-flag symptoms**: fever, weight loss, cough, palpitations, headache spells, heat intolerance, lumps, and sweating relieved by sugar. [Standard teaching]",
+        "**Drug and substance history**, with dates in relation to the sweating; include herbal products and alcohol. [Standard teaching]",
+        "**Odour**: ask who notices it. If only the patient smells it, consider **olfactory reference disorder**; a fishy smell since childhood suggests trimethylaminuria. [Standard teaching]",
+        "**Mood**: ask about social anxiety and depression, which may follow the sweating or make it worse. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Examination findings",
+      points: [
+        "**Look and touch**: beads of sweat on palms, soles and axillae, maceration, stained clothes. A dry patient in a cool room does not exclude the disease. [Standard teaching]",
+        "**Symmetry**: one-sided or patchy sweating suggests a nerve, spinal or chest lesion - examine for **Horner syndrome** and a Pancoast tumour. [Standard teaching]",
+        "**General**: temperature, pulse, blood pressure (including postural), weight, tremor, goitre, eye signs, lymph nodes, spleen, chest and heart murmur. [Standard teaching]",
+        "**Skin complications**: tinea pedis, intertrigo, warts, contact dermatitis from antiperspirant or footwear. [Standard teaching]",
+        "**Pitted keratolysis**: small punched-out pits on weight-bearing soles with strong odour, in people wearing closed shoes or boots. [Standard teaching]",
+        "**Axilla with odour**: yellow or black nodules on hair shafts are **trichomycosis axillaris**; coral-red Wood's lamp fluorescence of a brown patch is **erythrasma**. [Standard teaching]",
+        "**Minor starch-iodine test**: paint iodine, dry, dust starch; sweat turns it **blue-black** and maps the area for botulinum toxin. Avoid in iodine allergy. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Primary versus secondary** is the main decision: age at onset, symmetry, sleep and systemic symptoms separate them. [Standard teaching]",
+        "**Anxiety or panic disorder**: episodes with palpitations, fear and breathlessness; the two often coexist. [Standard teaching]",
+        "**Menopausal flushes**: sudden heat of face and chest for 1-5 minutes, then sweating, often at night, with menstrual change. [Standard teaching]",
+        "**Phaeochromocytoma**: triad of episodic headache, palpitations and sweating, with hypertension. [Standard teaching]",
+        "**Hypoglycaemia**: sweating, tremor and hunger in a person on insulin or sulfonylurea; check a glucose at once. [Standard teaching]",
+        "**Hyperthyroidism**: constant warmth and moist skin with weight loss, tremor and tachycardia. [Standard teaching]",
+        "**Gustatory sweating** over the cheek after parotid surgery is Frey syndrome; both sides of the face in long-standing diabetes means autonomic neuropathy. [Standard teaching]",
+        "**Odour without excess sweat**: erythrasma, hidradenitis, vaginitis, incontinence, dental disease, nasal foreign body in a child, or metabolic disease. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "**Typical primary focal hyperhidrosis needs no laboratory test**. Record the criteria, HDSS and impact. [Standard teaching]",
+        "**If generalised, nocturnal, late-onset or one-sided**: CBC, ESR or CRP, **glucose or HbA1c, TSH**, creatinine, liver tests, HIV test and **chest X-ray**. [Standard teaching]",
+        "**Night sweats with cough or weight loss**: sputum NAAT (CBNAAT or Truenat) for TB under NTEP. [Standard teaching]",
+        "**Fever**: malaria test, blood cultures if endocarditis or enteric fever is possible, and Brucella serology with animal contact. [Standard teaching]",
+        "**Paroxysmal with hypertension**: plasma free or 24-hour urinary fractionated **metanephrines**. [Standard teaching]",
+        "**Lymph nodes or splenomegaly**: node biopsy (excision or core), not repeated antibiotics. [Standard teaching]",
+        "**Skin tests**: KOH mount for scaling feet or folds, Wood's lamp for erythrasma, starch-iodine for mapping. [Standard teaching]",
+        "**Follow-up measure**: repeat HDSS after 4 weeks of each treatment; laboratory monitoring is not needed for topical drugs. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Management in OPD and primary care",
+      points: [
+        "**Explain**: a real, common over-activity of sweat nerves; not dirt, not weakness and not an infection. [Standard teaching]",
+        "**General measures**: loose cotton or moisture-wicking clothes, spare socks, leather or open footwear, absorbent insoles, less caffeine, alcohol and spicy food if they trigger it. [Standard teaching]",
+        "**Antiperspirant is not deodorant**: antiperspirant blocks sweat, deodorant only masks smell or lowers bacteria. [Standard teaching]",
+        "**First line - aluminium chloride hexahydrate 20%** (10-15% if sensitive skin; up to 30% on soles): apply at **night to completely dry, unbroken skin**, wash off in the morning. [Standard teaching]",
+        "**Schedule**: nightly until control, usually 1-2 weeks, then once or twice weekly. Do not apply within 24-48 hours of shaving or just after a bath. [Standard teaching]",
+        "**Irritation** comes from hydrochloric acid formed with moisture: dry with a cool hair dryer, reduce frequency, and use hydrocortisone 1% cream for a few mornings. [Standard teaching]",
+        "**Review at 4 weeks**. Failure means correct use for a month without benefit, so check technique before moving up. [Standard teaching]",
+        "**Bromhidrosis**: wash twice daily with antibacterial soap or **benzoyl peroxide 5% wash**, dry well, trim axillary hair, change clothes daily, and add aluminium chloride at night. [Standard teaching]",
+        "**Pitted keratolysis or persistent odour**: **clindamycin 1% twice daily for 2-4 weeks**, with foot drying and sock changes; erythrasma responds to topical clindamycin or fusidic acid. [Standard teaching]",
+        "**Topical anticholinergics** where available: glycopyrronium or sofpironium for the axilla. Wash hands after use; contact with the eye dilates the pupil. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Treatment - next steps and specialist care",
+      points: [
+        "**Tap-water iontophoresis** is the next step for **palms and soles**: hands or feet in shallow trays of tap water, about **15-20 mA for 20-30 minutes, 3 times a week**, until dry. [Standard teaching]",
+        "Response is usually seen after 6-10 sessions, then a session every 1-4 weeks maintains it. A review reports benefit in about 81% of palmar patients. [Published review]",
+        "**Iontophoresis contraindications**: pregnancy, **pacemaker or defibrillator**, metal implant in the current path, epilepsy, broken skin. Cover cuts with paraffin and remove rings. [Standard teaching]",
+        "**Botulinum toxin A for the axilla**: **50 units per axilla** intradermally in 10-15 points 1-2 cm apart; reviews give a range of 50-100 units. [Cosmoderma review 2022]",
+        "**Palmar botulinum toxin**: about **100 units per palm** with nerve block or ice; warn of temporary weakness of pinch. An Indian trial found 80% improvement versus 47% with iontophoresis plus aluminium chloride. [Indian palmar trial]",
+        "**Oral oxybutynin**: start **2.5 mg once daily**, raise over 2-3 weeks to 5 mg twice daily if tolerated. Off-label, useful for multiple sites. [Standard teaching]",
+        "**Oral glycopyrrolate**: start **1 mg twice daily**, raise to 2 mg twice daily if needed; it enters the brain less than oxybutynin. [Standard teaching]",
+        "**Anticholinergic contraindications**: angle-closure glaucoma, urinary retention or large prostate, myasthenia gravis, severe ulcerative colitis, gut obstruction. **Warn about heat stroke** in summer. [Standard teaching]",
+        "**Situational sweating**: propranolol 10-20 mg an hour before an event if anxiety leads; avoid in asthma. [Standard teaching]",
+        "**Procedures**: microwave thermolysis or local gland removal for the axilla; **endoscopic thoracic sympathectomy** only for severe palmar disease after all else fails. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Inpatient and emergency care",
+      points: [
+        "**Acute drenching sweat is a sign, not a diagnosis**: check pulse, BP, temperature, saturation, **glucose and ECG** at once. [Standard teaching]",
+        "**Hypoglycaemia** (below 70 mg/dL with symptoms): 15 g oral glucose if awake, or 25 g IV dextrose if drowsy, and recheck after 15 minutes. [Standard teaching]",
+        "**Cold sweat with chest pain or epigastric pain**: treat as acute coronary syndrome until ECG and troponin exclude it. [Standard teaching]",
+        "**Sweating, salivation, small pupils and wheeze**: organophosphate poisoning; decontaminate and give **atropine**, doubling every 5 minutes until the chest is clear. [Standard teaching]",
+        "**Sweating, agitation, clonus and fever on an SSRI, tramadol or linezolid**: serotonin syndrome; stop the drug and give benzodiazepine. [Standard teaching]",
+        "**Sweating above the lesion, severe hypertension and headache in a spinal-injury patient**: autonomic dysreflexia; sit upright and empty the bladder first. [Standard teaching]",
+        "**Heat illness in a patient on anticholinergics**: hot, dry, confused. Stop the drug and cool rapidly. [Standard teaching]",
+        "**Admit** for the underlying disease; primary hyperhidrosis itself never needs admission. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Children and adolescents**: palmoplantar disease begins at school age; use aluminium chloride 10-20% and iontophoresis first, and tell the school. [Standard teaching]",
+        "**Pregnancy and breastfeeding**: general measures and topical aluminium salts; avoid iontophoresis, botulinum toxin and oral anticholinergics. [Standard teaching]",
+        "**Elderly**: oral anticholinergics cause confusion, falls, constipation and retention, and long use is linked to dementia. Prefer topical treatment. [Standard teaching]",
+        "**Diabetes**: look for hypoglycaemia, gustatory sweating and dry neuropathic feet; wet macerated webs in a neuropathic foot need urgent care of tinea and fissures. [Standard teaching]",
+        "**Chronic kidney disease**: avoid or reduce glycopyrrolate, which is cleared by the kidney. [Standard teaching]",
+        "**Contact lens users and glaucoma patients**: extra care with topical anticholinergics. [Standard teaching]",
+        "**Indian summer**: advise fluids, shade and stopping oral anticholinergics during heat waves, above all in outdoor workers. [Standard teaching]",
+        "**Low-cost practice**: aluminium chloride lotion, cotton socks and clothing advice help most mild cases; a dermatology department machine can serve for iontophoresis. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Skin**: maceration, tinea, candidiasis, bacterial infection, pitted keratolysis, warts and eczema are all more common in wet skin. [Standard teaching]",
+        "**Psychosocial**: embarrassment, social avoidance, anxiety, depression, and trouble with work and marriage. [Standard teaching]",
+        "**Course**: primary disease persists for decades and may ease after middle age; treatment controls it but rarely cures it. [Standard teaching]",
+        "**Aluminium salts**: irritation and stained clothes. Evidence does **not** show that antiperspirants cause breast cancer or Alzheimer disease. [Standard teaching]",
+        "**Botulinum toxin**: pain, bruising, temporary hand weakness; repeat injections are needed, and cost is the main barrier in India. [Standard teaching]",
+        "**Sympathectomy**: **compensatory sweating of trunk and thighs in about 50-80%**, which can be worse than the original problem and is often permanent. [Published review]",
+        "**Other surgical risks**: Horner syndrome, pneumothorax, gustatory sweating and bradycardia. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Referral, follow-up and prevention",
+      points: [
+        "**Refer to dermatology** if HDSS stays 3-4 after 4 weeks of correctly used aluminium chloride, or if the diagnosis is uncertain. [Standard teaching]",
+        "**Refer to physician or endocrinologist** for generalised, nocturnal, late-onset or paroxysmal sweating, or systemic features. [Standard teaching]",
+        "**Refer to thoracic surgery** only after topical, iontophoresis, botulinum toxin and oral drugs, with written consent on compensatory sweating. [Standard teaching]",
+        "**Follow-up**: 4 weeks after each new treatment, then every 3-6 months. Ask HDSS, side effects, mood and work. [Standard teaching]",
+        "**On oral anticholinergics**: ask at every visit about dry mouth, constipation, urine flow, vision and heat tolerance. [Standard teaching]",
+        "**Foot care for prevention**: dry between toes, change socks twice daily, alternate two pairs of shoes, treat tinea early. [Standard teaching]",
+        "**Occupational advice**: absorbent grip powder, cotton liners under rubber gloves, and a letter to the employer where safety is affected. [Standard teaching]",
+        "**Programme link**: night sweats with cough for 2 weeks or weight loss should lead to TB testing under NTEP at an Ayushman Arogya Mandir. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Latest guideline updates",
+      points: [
+        "**NICE TA1175 (July 2026)**: **glycopyrronium bromide cream** is an option for severe primary axillary hyperhidrosis in adults when lifestyle measures, aluminium antiperspirants and oral antimuscarinics have failed or are unsuitable. [NICE TA1175 2026]",
+        "**Order of care in the same NICE document**: lifestyle and aluminium salts first, then usually an oral antimuscarinic. [NICE TA1175 2026]",
+        "**Sofpironium 12.45% gel** was approved by the US FDA in **2024** for primary axillary hyperhidrosis from the age of 9 years. [JDD review 2026]",
+        "**Glycopyrronium tosylate cloth** has had the same US indication, from 9 years, since 2018. [JDD review 2026]",
+        "**International Hyperhidrosis Society 2024 axillary algorithm** includes topical anticholinergics among home treatments and microwave thermolysis later. [IHhS 2024]",
+        "**In India**, aluminium chloride, iontophoresis, botulinum toxin and off-label oral anticholinergics remain the practical ladder; check local availability of the newer topicals. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "**Classic short note**: 'Management of palmar hyperhidrosis' - criteria, HDSS, exclude secondary causes, aluminium chloride, iontophoresis, toxin, oral drug, surgery. [Standard teaching]",
+        "**Classic question**: 'Approach to night sweats' - TB, lymphoma, endocarditis, HIV, hyperthyroidism, menopause, drugs, hypoglycaemia. [Standard teaching]",
+        "**Common mistake**: ordering thyroid tests and scans for a teenager with classic palmar sweating and dry nights. [Standard teaching]",
+        "**Common mistake**: advising aluminium chloride in the morning on moist skin, which gives burning and no benefit. [Standard teaching]",
+        "**Viva**: why does an anticholinergic work on a sympathetic gland? Because eccrine sympathetic fibres release acetylcholine. [Standard teaching]",
+        "**Viva**: most common unwanted effect of sympathectomy? Compensatory sweating. [Standard teaching]",
+        "**Viva**: organism of pitted keratolysis? Kytococcus sedentarius and Corynebacterium species. [Standard teaching]"
+      ]
+    }
+  ],
+  tables: [
+    {
+      heading: "Primary versus secondary hyperhidrosis",
+      columns: [
+        "Feature",
+        "Primary focal",
+        "Secondary"
+      ],
+      rows: [
+        [
+          "Onset",
+          "Before 25 years",
+          "Any age, often later"
+        ],
+        [
+          "Site",
+          "Axilla, palm, sole, face; symmetrical",
+          "Usually generalised; one-sided if nerve lesion"
+        ],
+        [
+          "Sleep",
+          "Stops",
+          "May continue or be worst at night"
+        ],
+        [
+          "Family history",
+          "Common",
+          "Usually absent"
+        ],
+        [
+          "Systemic symptoms",
+          "None",
+          "Fever, weight loss, palpitations, flushing"
+        ],
+        [
+          "Tests",
+          "None if typical",
+          "CBC, ESR, glucose, TSH, HIV, chest X-ray"
+        ],
+        [
+          "Treatment",
+          "Local ladder",
+          "Treat cause or change drug"
+        ]
+      ]
+    },
+    {
+      heading: "Hyperhidrosis Disease Severity Scale",
+      columns: [
+        "Score",
+        "Patient says",
+        "Meaning",
+        "Plan"
+      ],
+      rows: [
+        [
+          "1",
+          "Never noticeable, never interferes",
+          "Mild",
+          "Advice"
+        ],
+        [
+          "2",
+          "Tolerable, sometimes interferes",
+          "Moderate",
+          "Aluminium chloride"
+        ],
+        [
+          "3",
+          "Barely tolerable, frequently interferes",
+          "Severe",
+          "Aluminium chloride, then early step-up"
+        ],
+        [
+          "4",
+          "Intolerable, always interferes",
+          "Severe",
+          "As for 3, with early referral"
+        ]
+      ]
+    },
+    {
+      heading: "Best treatment by site",
+      columns: [
+        "Site",
+        "First",
+        "Next",
+        "Later"
+      ],
+      rows: [
+        [
+          "Axilla",
+          "Aluminium chloride 20%",
+          "Topical anticholinergic or botulinum toxin 50 units each side",
+          "Oral drug, microwave thermolysis, local surgery"
+        ],
+        [
+          "Palms",
+          "Aluminium chloride 20%",
+          "Iontophoresis",
+          "Botulinum toxin 100 units each, oral drug, sympathectomy"
+        ],
+        [
+          "Soles",
+          "Aluminium chloride 20-30%, foot care",
+          "Iontophoresis",
+          "Oral drug or botulinum toxin"
+        ],
+        [
+          "Face and scalp",
+          "Careful low-strength aluminium chloride",
+          "Oral anticholinergic",
+          "Botulinum toxin by specialist"
+        ],
+        [
+          "Many sites",
+          "General measures",
+          "Oral oxybutynin or glycopyrrolate",
+          "Combined treatment"
+        ]
+      ]
+    },
+    {
+      heading: "Drug table",
+      columns: [
+        "Drug",
+        "Dose and route",
+        "Duration/titration",
+        "Key adverse effects / contraindications"
+      ],
+      rows: [
+        [
+          "Aluminium chloride hexahydrate 20%",
+          "Topical at night on dry skin",
+          "Nightly until dry, then 1-2 times a week",
+          "Stinging, dermatitis; not on broken or just-shaved skin"
+        ],
+        [
+          "Glycopyrronium bromide 1% cream",
+          "Topical to axilla, as per label",
+          "Regular, then less often",
+          "Dry mouth, blurred vision; keep off eyes"
+        ],
+        [
+          "Sofpironium 12.45% gel",
+          "Topical to axilla at bedtime",
+          "Daily",
+          "Dry mouth, local irritation, blurred vision"
+        ],
+        [
+          "Oxybutynin",
+          "2.5 mg oral daily, up to 5 mg twice daily",
+          "Raise over 2-3 weeks",
+          "Dry mouth, constipation, confusion; avoid in glaucoma, retention"
+        ],
+        [
+          "Glycopyrrolate",
+          "1-2 mg oral twice daily",
+          "Start 1 mg twice daily",
+          "Dry mouth, retention; caution in kidney disease"
+        ],
+        [
+          "Botulinum toxin A",
+          "50 units per axilla; about 100 units per palm, intradermal",
+          "Repeat after 4-9 months",
+          "Pain, hand weakness; avoid in myasthenia, pregnancy"
+        ],
+        [
+          "Propranolol",
+          "10-20 mg oral before event",
+          "Occasional",
+          "Avoid in asthma, bradycardia"
+        ],
+        [
+          "Clindamycin 1%",
+          "Topical twice daily",
+          "2-4 weeks for pitted keratolysis or odour",
+          "Irritation; resistance with long use"
+        ]
+      ]
+    },
+    {
+      heading: "Bromhidrosis: cause and treatment",
+      columns: [
+        "Clue",
+        "Likely cause",
+        "Treatment"
+      ],
+      rows: [
+        [
+          "Axillary odour after puberty",
+          "Apocrine bromhidrosis",
+          "Antibacterial wash, hair trimming, aluminium chloride"
+        ],
+        [
+          "Pits on wet soles",
+          "Pitted keratolysis",
+          "Clindamycin 1%, dry feet, change socks"
+        ],
+        [
+          "Brown patch, coral-red fluorescence",
+          "Erythrasma",
+          "Topical clindamycin or fusidic acid"
+        ],
+        [
+          "Nodules on axillary hair",
+          "Trichomycosis axillaris",
+          "Shave hair, benzoyl peroxide wash"
+        ],
+        [
+          "Fishy smell from childhood",
+          "Trimethylaminuria",
+          "Refer; reduce fish, eggs and offal"
+        ],
+        [
+          "Only the patient smells it",
+          "Olfactory reference disorder",
+          "Mental health assessment"
+        ]
+      ]
+    }
+  ],
+  redFlags: [
+    "Drenching night sweats with fever, weight loss or lymph nodes",
+    "Sudden cold sweat with chest pain, breathlessness or collapse",
+    "Sweating with tremor or confusion in a diabetic: check glucose now",
+    "Sweating with salivation, small pupils and wheeze: organophosphate poisoning",
+    "Spells of headache, palpitations and sweating with high blood pressure",
+    "New one-sided sweating, or sweating with Horner syndrome",
+    "Sweating, fever, rigidity or clonus in a patient on serotonergic or antipsychotic drugs",
+    "Hot, dry, confused patient on an anticholinergic: heat stroke"
+  ],
+  pearls: [
+    "Primary sweating sleeps when the patient sleeps.",
+    "Six months, symmetrical, before 25 and dry at night: diagnose without tests.",
+    "Aluminium chloride: at night, on dry skin, washed off in the morning.",
+    "Hands and feet: water and current. Axilla: toxin.",
+    "Eccrine glands are sympathetic but cholinergic.",
+    "Fresh sweat is odourless; bacteria make the smell.",
+    "Compensatory sweating is the price of sympathectomy; put it in the consent form.",
+    "In India, night sweats mean TB until tested.",
+    "A sweating diabetic needs a glucometer before a history."
+  ],
+  mcqs: [
+    {
+      id: "dermatology-hyperhidrosis-q1",
+      stem: "A 19-year-old student has had wet palms and soles since childhood, dry nights and an affected mother. Examination is otherwise normal. What is the most appropriate next step?",
+      options: [
+        "Thyroid function, metanephrines and chest CT",
+        "Aluminium chloride 20% at night with advice",
+        "Endoscopic thoracic sympathectomy",
+        "Long-term propranolol 80 mg daily"
+      ],
+      answer: 1,
+      explanation: "Long-standing symmetrical focal sweating with early onset, family history and dry nights meets the criteria for primary hyperhidrosis, so topical aluminium chloride is first line without tests. Sympathectomy is a last resort, and regular propranolol has no established role here.",
+      difficulty: "easy"
+    },
+    {
+      id: "dermatology-hyperhidrosis-q2",
+      stem: "Which instruction makes aluminium chloride most effective and least irritating?",
+      options: [
+        "Apply in the morning straight after a bath",
+        "Apply hourly during sweating",
+        "Apply at once after shaving",
+        "Apply at night to fully dry skin and wash off in the morning"
+      ],
+      answer: 3,
+      explanation: "Sweat output is lowest at night, which lets the duct plug form, and dry skin limits formation of hydrochloric acid. Damp or freshly shaved skin burns, and use during active sweating washes the salt away.",
+      difficulty: "easy"
+    },
+    {
+      id: "dermatology-hyperhidrosis-q3",
+      stem: "Tap-water iontophoresis is contraindicated in a patient with",
+      options: [
+        "A cardiac pacemaker",
+        "Controlled hypertension",
+        "Tinea versicolor of the trunk",
+        "Iron deficiency anaemia"
+      ],
+      answer: 0,
+      explanation: "Electrical current may interfere with an implanted cardiac device, so a pacemaker is a contraindication, as are pregnancy and metal in the current path. Hypertension, a trunk yeast infection and anaemia do not prevent treatment of the hands.",
+      difficulty: "moderate"
+    },
+    {
+      id: "dermatology-hyperhidrosis-q4",
+      stem: "Why do antimuscarinic drugs reduce eccrine sweating although the glands have sympathetic innervation?",
+      options: [
+        "Eccrine glands are driven by the vagus nerve",
+        "The drugs block alpha-1 receptors",
+        "Postganglionic sympathetic fibres to eccrine glands release acetylcholine",
+        "The drugs lower the hypothalamic set point"
+      ],
+      answer: 2,
+      explanation: "Sympathetic fibres to eccrine glands are an exception because they release acetylcholine onto M3 receptors, which antimuscarinics block. The vagus does not supply skin glands, these drugs do not act through alpha-1 receptors, and they tend to raise body temperature by reducing sweat.",
+      difficulty: "moderate"
+    },
+    {
+      id: "dermatology-hyperhidrosis-q5",
+      stem: "A 30-year-old asks for sympathectomy for palmar hyperhidrosis. Which consequence is most common and must be stressed in consent?",
+      options: [
+        "Permanent hand weakness",
+        "Compensatory sweating of the trunk",
+        "Chronic pancreatitis",
+        "Loss of touch in the palm"
+      ],
+      answer: 1,
+      explanation: "Compensatory sweating affects roughly half to four-fifths of patients and may be permanent. Temporary weakness is a feature of palmar botulinum toxin, sensory fibres are not cut in sympathectomy, and pancreatitis is unrelated.",
+      difficulty: "hard"
+    }
+  ],
+  theory: [
+    {
+      id: "dermatology-hyperhidrosis-t1",
+      paper: "II",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "less-common",
+      question: "A 24-year-old clerk complains of excessive sweating of palms and axillae that spoils his work. (a) Define and classify hyperhidrosis. (b) How will you separate primary from secondary sweating? (c) Describe stepwise management. (d) When will you refer?",
+      openingLines: [
+        "Hyperhidrosis is sweating beyond the need for body temperature control; it is primary or secondary, focal or generalised.",
+        "Focal, symmetrical sweating that began before 25 years and stops in sleep is primary and is treated by a stepwise ladder."
+      ],
+      answer: [
+        {
+          heading: "Definition and classification (2 marks)",
+          points: [
+            "Primary focal: axilla, palm, sole, face. Secondary: disease, drug or nerve lesion.",
+            "Severity by HDSS 1-4; 3 and 4 are severe."
+          ]
+        },
+        {
+          heading: "Primary or secondary (2 marks)",
+          points: [
+            "At least 6 months with 2 or more of: symmetry, impairment, weekly episodes, onset before 25, family history, dry sleep.",
+            "Secondary: generalised, nocturnal, late onset, fever, weight loss; CBC, ESR, glucose, TSH, HIV, chest X-ray."
+          ]
+        },
+        {
+          heading: "General and first-line care (2 marks)",
+          points: [
+            "Explain; clothing, footwear, triggers.",
+            "Aluminium chloride 20% at night on dry skin until control, then 1-2 times weekly."
+          ]
+        },
+        {
+          heading: "Step-up treatment (3 marks)",
+          points: [
+            "Palms: iontophoresis 15-20 mA, 20-30 minutes, 3 times a week.",
+            "Axilla: topical anticholinergic or botulinum toxin 50 units each side.",
+            "Oral oxybutynin or glycopyrrolate with cautions; sympathectomy last."
+          ]
+        },
+        {
+          heading: "Referral (1 mark)",
+          points: [
+            "HDSS 3-4 after 4 weeks of correct treatment, red flags, one-sided sweating."
+          ]
+        }
+      ],
+      mustDraw: [
+        "Treatment ladder by site",
+        "Table: primary versus secondary"
+      ],
+      markSplit: [
+        {
+          part: "Definition and classification",
+          marks: 2
+        },
+        {
+          part: "Primary or secondary",
+          marks: 2
+        },
+        {
+          part: "First-line care",
+          marks: 2
+        },
+        {
+          part: "Step-up treatment",
+          marks: 3
+        },
+        {
+          part: "Referral",
+          marks: 1
+        }
+      ],
+      keywords: [
+        "HDSS",
+        "aluminium chloride",
+        "iontophoresis",
+        "botulinum toxin",
+        "oxybutynin",
+        "compensatory sweating"
+      ]
+    },
+    {
+      id: "dermatology-hyperhidrosis-t2",
+      paper: "II",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "less-common",
+      question: "Write a short note on bromhidrosis.",
+      openingLines: [
+        "Bromhidrosis is chronic offensive body odour caused by bacterial breakdown of sweat or wet keratin.",
+        "It is apocrine in the axilla after puberty, or eccrine on the soles and in skin folds at any age."
+      ],
+      answer: [
+        {
+          heading: "Mechanism (1 mark)",
+          points: [
+            "Fresh sweat has no smell; Corynebacterium and Staphylococcus species form volatile fatty acids and thioalcohols."
+          ]
+        },
+        {
+          heading: "Assessment (2 marks)",
+          points: [
+            "Hygiene, clothing, footwear, obesity, diabetes, food.",
+            "Look for pitted keratolysis, erythrasma, trichomycosis and tinea; Wood's lamp and KOH.",
+            "Consider trimethylaminuria and olfactory reference disorder."
+          ]
+        },
+        {
+          heading: "Treatment (2 marks)",
+          points: [
+            "Wash twice daily, dry, trim hair, change clothes and socks.",
+            "Aluminium chloride 20% at night; benzoyl peroxide wash; clindamycin 1% for 2-4 weeks.",
+            "Refractory axillary disease: botulinum toxin or gland surgery."
+          ]
+        }
+      ],
+      mustDraw: [
+        "Table: odour clue, cause and treatment"
+      ],
+      markSplit: [
+        {
+          part: "Mechanism",
+          marks: 1
+        },
+        {
+          part: "Assessment",
+          marks: 2
+        },
+        {
+          part: "Treatment",
+          marks: 2
+        }
+      ],
+      keywords: [
+        "apocrine",
+        "Corynebacterium",
+        "pitted keratolysis",
+        "aluminium chloride",
+        "clindamycin"
+      ]
+    }
+  ],
+  references: [
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+    "Rook's Textbook of Dermatology, 10th edition, 2024",
+    "IADVL Textbook of Dermatology, 5th edition, 2022",
+    "NICE TA1175, Glycopyrronium bromide cream for treating severe primary axillary hyperhidrosis, July 2026",
+    "International Hyperhidrosis Society, primary axillary hyperhidrosis clinical guideline, 2024"
+  ]
+});
+
+topics.push({
+  id: "dermatology-cutaneous-tb",
+  title: "Cutaneous Tuberculosis and Atypical Mycobacteria",
+  oneLiner: "**Cutaneous tuberculosis** is skin infection by the **Mycobacterium tuberculosis complex**, whose form depends on the **route of entry and host immunity** - **lupus vulgaris** (apple-jelly plaque, high immunity) and **scrofuloderma** (undermined ulcer over a node or bone) are the common Indian types; diagnosis rests on **biopsy with culture and NAAT**, and treatment is the **NTEP regimen 2HRZE/4HRE**. **Atypical (non-tuberculous) mycobacteria** cause fish-tank granuloma and post-surgical or injection abscesses and need **different drugs**.",
+  frequency: "less-common",
+  keywords: [
+    "lupus vulgaris",
+    "scrofuloderma",
+    "tuberculosis verrucosa cutis",
+    "tuberculous chancre",
+    "tuberculids",
+    "erythema induratum of Bazin",
+    "papulonecrotic tuberculid",
+    "lichen scrofulosorum",
+    "apple jelly nodules",
+    "diascopy",
+    "CBNAAT",
+    "Truenat",
+    "2HRZE 4HRE",
+    "NTEP",
+    "non-tuberculous mycobacteria",
+    "Mycobacterium marinum",
+    "fish tank granuloma",
+    "Mycobacterium abscessus",
+    "Buruli ulcer",
+    "port-site infection",
+    "clarithromycin"
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Cutaneous TB** is disease of skin caused by M. tuberculosis, rarely M. bovis or the BCG strain, either growing in the skin or provoking an immune reaction there (**tuberculids**). [Standard teaching]",
+        "It forms about **0.5-2% of extrapulmonary TB** in published reviews. [Review of cutaneous TB]",
+        "**India**: a record review in Punjab found cutaneous TB in 0.02% of dermatology patients, so it is uncommon even in a high-burden country. [Punjab hospital series]",
+        "**Scrofuloderma and lupus vulgaris lead every Indian series**, in varying order: Muzaffarnagar 36.5% and 31%, Jaipur 37.8% and 42.2%. [Indian hospital series]",
+        "Children and young adults are often affected; scrofuloderma is especially common in children, over cervical nodes. [Standard teaching]",
+        "**National context**: India notified about **26.07 lakh TB cases in 2024**; every skin case must be notified on Ni-kshay like any other TB. [PIB]",
+        "**Non-tuberculous mycobacteria (NTM)** live in water and soil. Infection follows trauma, injections, surgery or cosmetic procedures; person-to-person spread to skin is not a concern. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Aetiology and risk factors",
+      points: [
+        "**M. tuberculosis** is a slow-growing, aerobic, acid-fast bacillus with a mycolic acid wall, so routine culture and routine antibiotics fail. [Standard teaching]",
+        "**Three routes**: **exogenous inoculation** (cut, tattoo, post-mortem wart), **contiguous spread** from node, bone, joint or epididymis, and **blood or lymph spread** from an internal focus. [Standard teaching]",
+        "**Host risks**: HIV, diabetes, malnutrition, alcohol, chronic kidney disease, steroids, TNF inhibitors, JAK inhibitors and recent contact with TB. [Standard teaching]",
+        "**Occupational**: butchers, farm workers, pathologists, laboratory and mortuary staff are at risk of warty TB. [Standard teaching]",
+        "**BCG** can rarely cause local ulcer, suppurative axillary lymphadenitis or lupus vulgaris at the vaccine site. [Standard teaching]",
+        "**M. marinum**: aquarium owners, fish handlers and swimmers with an abrasion. **M. ulcerans**: wetlands of Africa and Australia, very rare in India. [Standard teaching]",
+        "**Rapid growers** (M. abscessus, M. fortuitum, M. chelonae): contaminated water, instruments, glutaraldehyde trays, multi-dose vials, liposuction, mesotherapy, tattoo ink. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Pathophysiology",
+      points: [
+        "**Bacilli are engulfed by dermal macrophages**. T helper 1 cells release interferon-gamma, which activates macrophages and builds the **epithelioid granuloma with Langhans giant cells**. [Standard teaching]",
+        "**Immunity decides the form**: strong immunity gives few bacilli (**paucibacillary**: lupus vulgaris, warty TB, tuberculids); weak immunity gives many (**multibacillary**: scrofuloderma, orificial, miliary TB, chancre). [Standard teaching]",
+        "**Caseation** from delayed hypersensitivity softens a lymph node or bone focus. The cold abscess tracks to skin, breaks and leaves a **sinus with undermined, bluish edges** - scrofuloderma. [Standard teaching]",
+        "**Lupus vulgaris** needs earlier sensitisation: slow granuloma growth destroys dermis and cartilage, and heals with **atrophic scar in the centre while the edge advances**. [Standard teaching]",
+        "**Apple-jelly colour** on diascopy appears because pressing out blood reveals the yellow-brown dermal granuloma. [Standard teaching]",
+        "**Tuberculids** are hypersensitivity reactions to bacillary antigens reaching skin from a hidden focus; smear and culture from skin are negative but the tuberculin test is strongly positive. [Standard teaching]",
+        "**M. marinum and M. ulcerans prefer 30-33 degrees C**, which explains disease on cool limbs. M. ulcerans makes **mycolactone**, a toxin that kills fat and nerves, so the ulcer is painless. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Classification",
+      points: [
+        "**By route - exogenous**: tuberculous chancre (no previous immunity), **tuberculosis verrucosa cutis** (previous immunity), some lupus vulgaris. [Standard teaching]",
+        "**By route - endogenous**: **scrofuloderma** and orificial TB (contiguous or auto-inoculation); lupus vulgaris, acute miliary TB and tuberculous gumma (blood spread). [Standard teaching]",
+        "**Tuberculids**: papulonecrotic tuberculid, **lichen scrofulosorum**, **erythema induratum of Bazin** (nodular vasculitis). [Standard teaching]",
+        "**By bacillary load**: multibacillary (chancre, scrofuloderma, orificial, miliary, gumma) or paucibacillary (lupus vulgaris, verrucosa cutis, tuberculids). [Standard teaching]",
+        "**NTM - slow growers**: M. marinum, M. ulcerans, M. avium complex, M. kansasii, M. haemophilum. [Standard teaching]",
+        "**NTM - rapid growers** (colonies within 7 days): M. fortuitum, M. chelonae, M. abscessus - the group behind post-injection and laparoscopic port-site infection. [Standard teaching]",
+        "**Lupus vulgaris forms**: plaque (commonest), ulcerative or mutilating, vegetating, tumour-like and papulonodular. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Clinical features - history",
+      points: [
+        "Suspect TB in any **chronic plaque, wart, ulcer or sinus lasting more than 6 weeks that ignores antibiotics and antifungals**. A persistent warty lesion beyond 6 months is a key pointer. [ICMR STW 2022]",
+        "**Lupus vulgaris**: painless plaque growing over years, on the head and neck, and often on the **buttocks and limbs** in Indian children. [Standard teaching]",
+        "**Scrofuloderma**: a painless neck, axillary or groin swelling that softened, burst or was cut open, and never closed. [Standard teaching]",
+        "**Tuberculosis verrucosa cutis**: a single warty plaque on hand, knee, foot or buttock after a cut or walking barefoot. [Standard teaching]",
+        "**Systemic**: cough for 2 weeks, fever, night sweats, weight loss, bone or joint pain, previous TB treatment and close contact with TB. [Standard teaching]",
+        "**Exposure for NTM**: fish tank, swimming, recent surgery, injection, acupuncture, tattoo, filler. Port-site nodules typically appear weeks later; an Indian series found a **median of 42 days**. [Indian multicentre series]",
+        "**Clue to NTM**: a surgical wound with repeated 'sterile' pus that fails amoxicillin-clavulanate. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Examination findings",
+      points: [
+        "**Lupus vulgaris**: reddish-brown, soft, gyrate plaque with **active edge at one side and thin scar at the other**; new nodules within the scar are characteristic. [Standard teaching]",
+        "**Diascopy**: press a glass slide; **apple-jelly nodules** suggest a granuloma. The sign is hard to see in dark skin and also occurs in sarcoidosis. [Standard teaching]",
+        "**Match-stick (probe) test**: a blunt probe sinks into the soft nodule of lupus vulgaris; it is not specific. [Standard teaching]",
+        "**Scrofuloderma**: ulcer or sinus with **undermined bluish edge**, thin watery or cheesy discharge, puckered scars and skin bridges, over nodes, sternum, rib, joint or epididymis. [Standard teaching]",
+        "**Tuberculosis verrucosa cutis**: firm warty plaque with purple halo; pus may ooze from clefts on pressure; nodes are usually normal. [Standard teaching]",
+        "**Tuberculids**: grouped tiny follicular papules on a child's trunk (lichen scrofulosorum); symmetrical necrotic papules on extensor limbs; tender **calf nodules that ulcerate** (erythema induratum). [Standard teaching]",
+        "**Sporotrichoid spread** - nodules in a line along lymphatics - occurs in M. marinum, sporotrichosis and sometimes lupus vulgaris. [Standard teaching]",
+        "**Complete the examination**: all node groups, chest, abdomen, spine, joints, genitals, BCG scar, nutrition and HIV signs. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Lupus vulgaris**: sarcoidosis, **leprosy** (loss of sensation, thick nerves), leishmaniasis, discoid lupus, tinea, psoriasis, deep fungal infection, SCC. [Standard teaching]",
+        "**Scrofuloderma**: actinomycosis (sulphur granules, woody jaw), hidradenitis, bacterial abscess, NTM lymphadenitis, metastatic node and gumma. [Standard teaching]",
+        "**Warty TB**: viral wart, **chromoblastomycosis** (black dots, sclerotic bodies), hypertrophic lichen planus, verrucous carcinoma. [Standard teaching]",
+        "**Erythema induratum**: erythema nodosum lies on the **shins and does not ulcerate**; Bazin lesions lie on the calves and do. [Standard teaching]",
+        "**Sporotrichosis**: gardener, linear nodules, sub-Himalayan belt; culture grows Sporothrix. [Standard teaching]",
+        "**Cutaneous leishmaniasis**: crusted painless ulcer, Rajasthan and travel; Leishman-Donovan bodies on smear. [Standard teaching]",
+        "**Change in a long-standing plaque** - pain, thick growth, everted edge - means **SCC in lupus vulgaris** until biopsied. See the Skin Cancers topic. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "**Skin biopsy** from the active edge is the key test: histopathology with or without culture, plus **chest X-ray**. Send biopsy tissue, **not a swab**. FNAC can be used if biopsy is not available. [ICMR STW 2022]",
+        "**Split the sample**: one part in formalin for histology, one part in **normal saline (never formalin)** for AFB smear, culture and NAAT, one for fungal culture. [Standard teaching]",
+        "**Histology**: epithelioid granulomas with Langhans giant cells; caseation is marked in scrofuloderma and scanty in lupus vulgaris. The pattern supports but does not prove TB. [Standard teaching]",
+        "**Ziehl-Neelsen stain** is positive mainly in multibacillary forms, so a negative stain never excludes lupus vulgaris. [Standard teaching]",
+        "**CBNAAT (Xpert)** gives a result in hours with rifampicin resistance. Against culture, one Indian study in 41 patients found sensitivity of only **37.5%** and specificity of 91%, while another detected 9 of 10 culture-positive cases. **A negative NAAT does not rule out skin TB.** [Indian CBNAAT studies 2021, 2025]",
+        "**Culture (liquid MGIT, up to 6 weeks)** remains the reference test, gives drug susceptibility and separates NTM. [Standard teaching]",
+        "**Tuberculin test or IGRA** shows infection, not active disease; strongly positive in lupus vulgaris and tuberculids, often negative in miliary or HIV-related disease. [Standard teaching]",
+        "**Find the focus**: chest X-ray in all, sputum NAAT if cough or X-ray change, ultrasound of nodes or abdomen, X-ray or MRI of underlying bone. [Standard teaching]",
+        "**Baseline**: HIV, glucose, CBC, liver tests, creatinine, pregnancy test, weight, visual acuity and colour vision. [Standard teaching]",
+        "**For suspected NTM**: tell the laboratory. Ask for culture at **30 and 37 degrees C**, species identification and susceptibility, including inducible macrolide resistance. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Management in OPD and primary care",
+      points: [
+        "**Regimen**: treat as pulmonary TB under NTEP, and keep drug-resistant TB in mind. [ICMR STW 2022] For drug-sensitive disease this means **2HRZE + 4HRE daily, 6 months**. [NTEP workflow]",
+        "**Tablets**: 4-drug FDC contains isoniazid 75, rifampicin 150, pyrazinamide 400 and ethambutol 275 mg, given **by weight band**; recheck the band as weight changes. [NTEP]",
+        "**Daily dose per kg**: isoniazid 5 mg, rifampicin 10 mg, pyrazinamide 25 mg, ethambutol 15 mg. [Standard teaching]",
+        "**Pyridoxine 10-25 mg daily** for people with diabetes, HIV, alcohol use, malnutrition, pregnancy or kidney disease. [Standard teaching]",
+        "**Notify on Ni-kshay**, test for HIV and diabetes, screen household contacts and offer TB preventive treatment to eligible contacts. [Standard teaching]",
+        "**Ni-kshay Poshan Yojana** gives **Rs 1,000 per month** for the full course (raised from Rs 500 on 1 November 2024). [PIB 2024]",
+        "**Wound care**: saline cleaning and non-adherent dressing. **Do not incise a cold abscess**; aspirate through healthy skin from a non-dependent site if it is tense. [Standard teaching]",
+        "**Expect response in 4-6 weeks**: less redness and discharge, flatter plaque. No response by about 8 weeks means wrong diagnosis, NTM, poor adherence or resistance - send new tissue. [Standard teaching]",
+        "**Tuberculids** get the same full course, not steroid alone. Never use a two- or three-drug 'trial' or a quinolone alone. [Standard teaching]",
+        "**Strong clinical suspicion** with supportive histology justifies treatment even if bacteriology is negative; record the reason. [ICMR STW 2022]"
+      ]
+    },
+    {
+      heading: "Treatment of non-tuberculous mycobacteria",
+      points: [
+        "**Species decides the drugs**: do not start 2HRZE for proven NTM, and do not use one drug alone except in mild localised disease under advice. [Standard teaching]",
+        "**M. marinum**: **clarithromycin 500 mg twice daily plus ethambutol 15 mg/kg/day**; add rifampicin if tendon, joint or bone is involved. Continue **1-2 months after clearing, usually 3-4 months in total**. [Standard teaching]",
+        "**M. fortuitum**: two active oral drugs by susceptibility, such as ciprofloxacin or levofloxacin, doxycycline, or co-trimoxazole, for about 4 months. [Standard teaching]",
+        "**M. abscessus**: start with **amikacin 10-15 mg/kg/day IV plus imipenem or cefoxitin**, with a macrolide only if active; then oral therapy to a total of 4-6 months. Specialist care is needed. [Standard teaching]",
+        "**erm(41) gene** makes macrolides fail in M. abscessus after a few days, so do not count a macrolide as active unless the gene is absent or non-functional. [NTM review]",
+        "**Duration for skin NTM**: 2-4 months in mild disease and about 6 months in severe disease. [NTM skin review]",
+        "**Surgery**: remove foreign material, drain abscesses and excise port-site sinuses with nodules; drugs alone often fail when mesh or sutures remain. [Standard teaching]",
+        "**Buruli ulcer**: **rifampicin 10 mg/kg once daily plus clarithromycin 7.5 mg/kg twice daily for 8 weeks**; surgery is no longer the primary treatment. [WHO]",
+        "**M. avium complex skin disease** usually means advanced HIV: look for dissemination and start antiretroviral therapy with macrolide plus ethambutol. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Inpatient and emergency care",
+      points: [
+        "**Admit** for miliary TB, meningitis signs, spinal weakness, sepsis, severe malnutrition, large abscess with airway or joint threat, or inability to take oral drugs. [Standard teaching]",
+        "**Acute miliary cutaneous TB**: crops of papules, pustules and purpura in a very ill infant or HIV patient; start treatment without waiting for culture and look for meningitis. [Standard teaching]",
+        "**Drug hepatitis**: stop H, R and Z if ALT is over **3 times the upper limit with symptoms, or over 5 times without**. Restart one by one when ALT falls below twice normal. [Standard teaching]",
+        "**Severe cutaneous drug reaction** on anti-TB drugs: stop all drugs; never rechallenge after SJS/TEN or DRESS with the likely culprit. [Standard teaching]",
+        "**Paradoxical worsening** (new node or abscess after initial improvement) is common in HIV-negative lymph node disease and in HIV immune reconstitution. Exclude resistance, continue drugs and add steroid only when severe. [Standard teaching]",
+        "**HIV co-infection**: start TB drugs first and antiretroviral therapy **within 2 weeks**, except in TB meningitis, when it is delayed 4-8 weeks; double dolutegravir to 50 mg twice daily with rifampicin. [Standard teaching]",
+        "**Post-surgical NTM cluster**: inform infection control, trace cases, culture water, trays and disinfectant, and stop liquid sterilisation of laparoscopes in favour of gas-plasma or ethylene oxide. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Special situations",
+      points: [
+        "**Children**: scrofuloderma and lichen scrofulosorum predominate; use paediatric dispersible FDCs by weight, and always look for the adult source. [Standard teaching]",
+        "**Pregnancy and breastfeeding**: HRZE is safe with pyridoxine; avoid streptomycin and other aminoglycosides. Breastfeeding continues. [Standard teaching]",
+        "**HIV**: atypical, widespread and multibacillary forms; tuberculin test often negative; NAAT and culture matter more. [Standard teaching]",
+        "**Chronic kidney disease**: give pyrazinamide and ethambutol **three times a week** when creatinine clearance is below 30 mL/min, after dialysis on dialysis days. [Standard teaching]",
+        "**Liver disease**: avoid pyrazinamide in decompensated cirrhosis; use a specialist regimen with fewer liver-toxic drugs. [Standard teaching]",
+        "**Drug interactions**: rifampicin lowers the effect of combined pills, warfarin, prednisolone, azoles, sulfonylureas and many HIV drugs; use an additional barrier or an IUCD. [Standard teaching]",
+        "**Before a TNF or JAK inhibitor**: screen for latent TB by history, chest X-ray and IGRA or tuberculin test, and treat before starting where possible. [Standard teaching]",
+        "**Rifampicin-resistant disease**: refer to the DR-TB centre; the NTEP offers the 6-month all-oral **BPaLM** regimen to eligible patients. [PIB]"
+      ]
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Lupus vulgaris**: scarring, contracture, loss of nasal or ear cartilage, microstomia, lymphoedema, and **SCC in old scars**, reported in up to about 8% of long-standing cases. [Standard teaching]",
+        "**Scrofuloderma**: puckered scars, chronic sinus, lymphoedema, and spread within bone or joint. [Standard teaching]",
+        "**Coexisting internal TB** is common, most of all with scrofuloderma, orificial and miliary forms, and it decides overall risk. [Standard teaching]",
+        "**Cure** exceeds 95% with a full course in drug-sensitive disease; scars remain. [Standard teaching]",
+        "**Orificial and miliary TB** have the worst outlook because they signal advanced disease or poor immunity. [Standard teaching]",
+        "**M. marinum** untreated may extend to tendon sheath and bone; **M. abscessus** relapses often, and patients face months of wounds and cost. [Standard teaching]",
+        "**Buruli ulcer** heals with contracture if joints are not moved early. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Referral, follow-up and prevention",
+      points: [
+        "**Refer to dermatology** for biopsy, tuberculids, doubtful histology or a non-responding lesion; **to the DR-TB centre** for rifampicin resistance; **to surgery** for deep NTM or a contracture. [Standard teaching]",
+        "**Review** at 2 weeks, 4 weeks, then monthly: weight, adherence, symptoms, jaundice, vision, and a photograph with measurement. [Standard teaching]",
+        "**End of intensive phase**: compare photographs. Good clinical response allows the 4-month continuation; slow response needs new tissue before extending. [Standard teaching]",
+        "**After completion**: review at 6, 12, 18 and 24 months for relapse, and re-biopsy any new nodule in the scar. [Standard teaching]",
+        "**Household**: symptom screen and chest X-ray for contacts; preventive treatment for under-5s, HIV-positive and other eligible contacts after excluding active TB. [Standard teaching]",
+        "**BCG at birth** protects children from miliary and meningeal TB; it does not reliably prevent skin TB. [Standard teaching]",
+        "**Prevent NTM**: sterile (not tap) water for wounds, injections and instruments, autoclaving or gas-plasma, single-use vials, and no cosmetic injections at unlicensed clinics. [Standard teaching]",
+        "**Counselling**: skin TB is not a curse and not leprosy; it is not spread by touch, but undiagnosed lung TB in the patient or family is infectious. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Latest updates",
+      points: [
+        "**ICMR Standard Treatment Workflow for cutaneous TB (2022)**: biopsy for histology with or without culture plus chest X-ray, and pulmonary-type NTEP treatment. [ICMR STW 2022]",
+        "**CBNAAT on skin biopsy (India, 2025)**: positive in 6 of 41, against 8 by culture and compatible histology in 26 - use the three tests together. [Clin Epidemiol Glob Health 2025]",
+        "**Nutrition support doubled** to Rs 1,000 a month from November 2024. [PIB 2024]",
+        "**BPaLM** is now in NTEP use for rifampicin-resistant TB, with more than 15,000 patients started. [PIB]",
+        "**WHO Buruli advice**: oral rifampicin plus clarithromycin for 8 weeks has replaced the older streptomycin injections. [WHO fact sheet 2026]",
+        "**Indian port-site outbreak study (2024)**: M. abscessus biofilm was found in a plastic disinfection tray; gas-plasma sterilisation and strict asepsis were the key controls. [IJMR 2024]"
+      ]
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "**Classic long question**: 'Classify cutaneous TB and describe lupus vulgaris and scrofuloderma' - give the route and immunity table, then signs, biopsy and NTEP treatment. [Standard teaching]",
+        "**Classic short notes**: scrofuloderma, tuberculids, apple-jelly nodules, fish-tank granuloma, port-site infection. [Standard teaching]",
+        "**Common mistake**: excluding TB because AFB stain or CBNAAT is negative. Lupus vulgaris is paucibacillary. [Standard teaching]",
+        "**Common mistake**: placing the whole biopsy in formalin, so that no culture is possible. [Standard teaching]",
+        "**Common mistake**: incising a cold abscess, which leaves a chronic sinus. [Standard teaching]",
+        "**Viva**: edge of a tuberculous ulcer? Undermined, because fat is destroyed faster than skin. [Standard teaching]",
+        "**Viva**: skin TB with negative skin culture but strongly positive tuberculin test? A tuberculid. [Standard teaching]"
+      ]
+    }
+  ],
+  tables: [
+    {
+      heading: "Forms of cutaneous TB by route and immunity",
+      columns: [
+        "Form",
+        "Route",
+        "Immunity and bacilli",
+        "Key look"
+      ],
+      rows: [
+        [
+          "Tuberculous chancre",
+          "Inoculation",
+          "None; many bacilli",
+          "Painless ulcer with enlarged node"
+        ],
+        [
+          "Tuberculosis verrucosa cutis",
+          "Inoculation",
+          "High; few",
+          "Single warty plaque on hand or foot"
+        ],
+        [
+          "Lupus vulgaris",
+          "Blood, lymph or inoculation",
+          "High; few",
+          "Apple-jelly plaque, scar on one side"
+        ],
+        [
+          "Scrofuloderma",
+          "Direct spread from node or bone",
+          "Low to moderate; many",
+          "Undermined ulcer, sinus, puckered scar"
+        ],
+        [
+          "Orificial TB",
+          "Auto-inoculation",
+          "Low; many",
+          "Painful ulcer at mouth, anus or genitals"
+        ],
+        [
+          "Acute miliary TB",
+          "Blood",
+          "Very low; many",
+          "Papules, pustules, purpura in a sick patient"
+        ],
+        [
+          "Tuberculids",
+          "Immune reaction",
+          "High; none grown",
+          "Papules, necrotic papules, calf nodules"
+        ]
+      ]
+    },
+    {
+      heading: "Lupus vulgaris versus scrofuloderma",
+      columns: [
+        "Feature",
+        "Lupus vulgaris",
+        "Scrofuloderma"
+      ],
+      rows: [
+        [
+          "Start",
+          "Small soft papule",
+          "Deep node, bone or joint swelling"
+        ],
+        [
+          "Course",
+          "Years",
+          "Weeks to months"
+        ],
+        [
+          "Lesion",
+          "Plaque with central scar",
+          "Sinus or ulcer, undermined blue edge"
+        ],
+        [
+          "AFB stain",
+          "Usually negative",
+          "Often positive"
+        ],
+        [
+          "Caseation",
+          "Scanty",
+          "Marked"
+        ],
+        [
+          "Tuberculin test",
+          "Strongly positive",
+          "Usually positive"
+        ],
+        [
+          "Late risk",
+          "SCC, cartilage loss",
+          "Puckered scar, lymphoedema"
+        ]
+      ]
+    },
+    {
+      heading: "Tests and how to read them",
+      columns: [
+        "Test",
+        "Sample",
+        "Reading"
+      ],
+      rows: [
+        [
+          "Histology",
+          "Edge biopsy in formalin",
+          "Granuloma supports TB; not specific"
+        ],
+        [
+          "AFB stain",
+          "Tissue or pus",
+          "Positive in multibacillary forms"
+        ],
+        [
+          "CBNAAT or Truenat",
+          "Fresh tissue in saline",
+          "Positive confirms and tests rifampicin; negative does not exclude"
+        ],
+        [
+          "Culture and DST",
+          "Fresh tissue in saline",
+          "Reference test; up to 6 weeks; separates NTM"
+        ],
+        [
+          "Tuberculin test or IGRA",
+          "Skin or blood",
+          "Infection only, not disease"
+        ],
+        [
+          "Chest X-ray",
+          "All patients",
+          "Search for internal focus"
+        ]
+      ]
+    },
+    {
+      heading: "Differential of a chronic linear or warty lesion",
+      columns: [
+        "Disease",
+        "Clue",
+        "Test"
+      ],
+      rows: [
+        [
+          "Sporotrichosis",
+          "Linear nodules, gardener",
+          "Fungal culture"
+        ],
+        [
+          "M. marinum",
+          "Fish tank, hand nodules",
+          "Culture at 30 degrees C"
+        ],
+        [
+          "Chromoblastomycosis",
+          "Warty foot plaque, black dots",
+          "KOH: sclerotic bodies"
+        ],
+        [
+          "Leishmaniasis",
+          "Crusted ulcer, Rajasthan",
+          "Smear for LD bodies"
+        ],
+        [
+          "Leprosy",
+          "Anaesthetic patch, thick nerve",
+          "Slit-skin smear, biopsy"
+        ],
+        [
+          "SCC",
+          "Everted hard edge",
+          "Biopsy"
+        ]
+      ]
+    },
+    {
+      heading: "Drug table",
+      columns: [
+        "Drug",
+        "Dose and route",
+        "Duration/titration",
+        "Key adverse effects / contraindications"
+      ],
+      rows: [
+        [
+          "Isoniazid",
+          "5 mg/kg oral daily in FDC",
+          "6 months",
+          "Neuropathy, hepatitis; add pyridoxine"
+        ],
+        [
+          "Rifampicin",
+          "10 mg/kg oral daily in FDC",
+          "6 months",
+          "Orange urine, hepatitis, drug interactions"
+        ],
+        [
+          "Pyrazinamide",
+          "25 mg/kg oral daily in FDC",
+          "First 2 months",
+          "Hepatitis, gout, rash"
+        ],
+        [
+          "Ethambutol",
+          "15 mg/kg oral daily in FDC",
+          "6 months under NTEP",
+          "Optic neuritis; adjust in CKD"
+        ],
+        [
+          "Clarithromycin",
+          "500 mg oral twice daily",
+          "M. marinum about 3-4 months",
+          "QT prolongation, statin interaction"
+        ],
+        [
+          "Amikacin",
+          "10-15 mg/kg IV daily",
+          "Initial weeks in M. abscessus",
+          "Deafness, kidney injury; avoid in pregnancy"
+        ],
+        [
+          "Rifampicin plus clarithromycin",
+          "10 mg/kg once daily plus 7.5 mg/kg twice daily oral",
+          "Buruli ulcer, 8 weeks",
+          "Hepatitis, interactions"
+        ]
+      ]
+    }
+  ],
+  redFlags: [
+    "Fever, breathlessness and crops of papules or pustules: miliary TB",
+    "Headache, vomiting, drowsiness or neck stiffness: TB meningitis",
+    "Back pain with leg weakness or bladder trouble: spinal TB",
+    "Jaundice, vomiting or ALT over 3 times normal with symptoms on treatment",
+    "Loss of vision or red-green colour on ethambutol",
+    "Hard everted growth or pain in an old lupus vulgaris scar: SCC",
+    "Rifampicin resistance on CBNAAT, or no response by 8 weeks",
+    "Cluster of port-site or injection abscesses in one hospital"
+  ],
+  pearls: [
+    "Lupus vulgaris: advances on one side, scars on the other.",
+    "Undermined edge = tuberculosis; the fat dies before the skin.",
+    "Paucibacillary means negative smear; biopsy, not stain, makes the case.",
+    "One biopsy, three containers: formalin, saline for TB, saline for fungus.",
+    "Never cut a cold abscess; aspirate through healthy skin.",
+    "Calf nodules that ulcerate are Bazin; shin nodules that do not are erythema nodosum.",
+    "Fish tank and a line of nodules on the arm: M. marinum.",
+    "Late port-site nodules with sterile pus: rapid-growing mycobacteria.",
+    "Every skin TB patient needs a chest X-ray, an HIV test and a Ni-kshay ID."
+  ],
+  mcqs: [
+    {
+      id: "dermatology-cutaneous-tb-q1",
+      stem: "A 12-year-old has a slowly spreading reddish-brown plaque on the buttock for 3 years, with scarring at one side and yellow-brown nodules on diascopy. What is the most likely diagnosis?",
+      options: [
+        "Scrofuloderma",
+        "Tuberculosis verrucosa cutis",
+        "Lupus vulgaris",
+        "Tuberculous chancre"
+      ],
+      answer: 2,
+      explanation: "A plaque that advances at one edge and scars at the other, with apple-jelly nodules on diascopy, is lupus vulgaris. Scrofuloderma is an undermined ulcer over a node or bone, verrucosa cutis is warty, and a chancre is a recent ulcer with an enlarged node.",
+      difficulty: "easy"
+    },
+    {
+      id: "dermatology-cutaneous-tb-q2",
+      stem: "A biopsy from suspected lupus vulgaris shows epithelioid granulomas, but AFB stain and CBNAAT are negative. Which conclusion is correct?",
+      options: [
+        "TB remains likely because this form has few bacilli",
+        "TB is excluded by the negative CBNAAT",
+        "The diagnosis is certainly sarcoidosis",
+        "A three-week trial of a quinolone is needed"
+      ],
+      answer: 0,
+      explanation: "Lupus vulgaris is paucibacillary, and NAAT on skin has limited sensitivity, so negative tests do not exclude it; combine histology, culture, tuberculin test and response. Sarcoidosis is a differential, not a certainty, and quinolone alone can mask TB and breed resistance.",
+      difficulty: "moderate"
+    },
+    {
+      id: "dermatology-cutaneous-tb-q3",
+      stem: "Which regimen does NTEP practice support for drug-sensitive scrofuloderma without bone or CNS disease?",
+      options: [
+        "2HRZE followed by 10HRE",
+        "6 months of isoniazid alone",
+        "Clarithromycin with ethambutol for 4 months",
+        "2HRZE followed by 4HRE"
+      ],
+      answer: 3,
+      explanation: "Skin and lymph node TB is treated like drug-sensitive pulmonary TB, with 2HRZE and 4HRE. The 12-month course is for CNS and osteoarticular disease, isoniazid alone is a preventive regimen, and clarithromycin with ethambutol is used for M. marinum.",
+      difficulty: "easy"
+    },
+    {
+      id: "dermatology-cutaneous-tb-q4",
+      stem: "Five patients develop nodules and discharging sinuses at laparoscopic port sites about six weeks after surgery. Routine cultures are sterile. Which organism is most likely?",
+      options: [
+        "Staphylococcus aureus",
+        "Mycobacterium abscessus",
+        "Mycobacterium leprae",
+        "Pseudomonas aeruginosa"
+      ],
+      answer: 1,
+      explanation: "Late port-site nodules with sterile routine cultures suggest rapid-growing mycobacteria from contaminated water or instruments, and M. abscessus is often isolated in Indian outbreaks. Staphylococcus and Pseudomonas appear within days and grow on routine culture, and M. leprae does not cause wound outbreaks.",
+      difficulty: "moderate"
+    },
+    {
+      id: "dermatology-cutaneous-tb-q5",
+      stem: "A woman has recurrent tender nodules on both calves that ulcerate. Skin culture is negative and the tuberculin test is strongly positive. What is the best treatment after confirming the diagnosis?",
+      options: [
+        "Potassium iodide for 4 weeks",
+        "Prednisolone alone for 6 weeks",
+        "Full course of anti-TB treatment",
+        "Surgical excision of the nodules"
+      ],
+      answer: 2,
+      explanation: "This is erythema induratum of Bazin, a tuberculid caused by hypersensitivity to a hidden focus, and it needs a full anti-TB course to stop relapse. Steroid alone may flare latent disease, potassium iodide is used for erythema nodosum or sporotrichosis, and excision does not treat the cause.",
+      difficulty: "hard"
+    }
+  ],
+  theory: [
+    {
+      id: "dermatology-cutaneous-tb-t1",
+      paper: "II",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "less-common",
+      question: "A 15-year-old girl has a discharging sinus over a neck swelling for 4 months. (a) What is the likely diagnosis and mechanism? (b) Classify cutaneous tuberculosis. (c) How will you investigate her? (d) How will you manage and follow her under the national programme?",
+      openingLines: [
+        "A chronic sinus with undermined bluish edges over a cervical node is scrofuloderma, the direct extension of tuberculosis from node to skin.",
+        "Cutaneous TB is classified by route of infection and host immunity, and is treated under NTEP like other drug-sensitive TB."
+      ],
+      answer: [
+        {
+          heading: "Diagnosis and mechanism (2 marks)",
+          points: [
+            "Caseating node forms a cold abscess that breaks through skin; undermined edge, thin discharge, puckered scar.",
+            "Differential: actinomycosis, NTM, bacterial abscess, malignancy."
+          ]
+        },
+        {
+          heading: "Classification (2 marks)",
+          points: [
+            "Exogenous: chancre, verrucosa cutis.",
+            "Endogenous: scrofuloderma, orificial, lupus vulgaris, miliary, gumma.",
+            "Tuberculids: lichen scrofulosorum, papulonecrotic, erythema induratum."
+          ]
+        },
+        {
+          heading: "Investigations (2 marks)",
+          points: [
+            "Edge biopsy or node aspirate: histology, AFB, CBNAAT, culture with DST; tissue in saline.",
+            "Chest X-ray, sputum NAAT if cough, HIV, glucose, liver tests."
+          ]
+        },
+        {
+          heading: "Treatment (3 marks)",
+          points: [
+            "2HRZE + 4HRE daily by weight band, pyridoxine if at risk.",
+            "Dress the sinus; aspirate, do not incise, a cold abscess.",
+            "Notify on Ni-kshay, Ni-kshay Poshan Rs 1,000 a month, contact screening and preventive treatment."
+          ]
+        },
+        {
+          heading: "Follow-up (1 mark)",
+          points: [
+            "Monthly weight, adherence, jaundice, vision; response by 4-6 weeks; no response by 8 weeks: repeat tissue for resistance or NTM."
+          ]
+        }
+      ],
+      mustDraw: [
+        "Table: classification by route and immunity",
+        "Sketch: undermined edge of a tuberculous ulcer"
+      ],
+      markSplit: [
+        {
+          part: "Diagnosis and mechanism",
+          marks: 2
+        },
+        {
+          part: "Classification",
+          marks: 2
+        },
+        {
+          part: "Investigations",
+          marks: 2
+        },
+        {
+          part: "Treatment",
+          marks: 3
+        },
+        {
+          part: "Follow-up",
+          marks: 1
+        }
+      ],
+      keywords: [
+        "scrofuloderma",
+        "undermined edge",
+        "CBNAAT",
+        "2HRZE/4HRE",
+        "Ni-kshay",
+        "cold abscess"
+      ]
+    },
+    {
+      id: "dermatology-cutaneous-tb-t2",
+      paper: "II",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "less-common",
+      question: "Write a short note on skin infection due to atypical (non-tuberculous) mycobacteria.",
+      openingLines: [
+        "Non-tuberculous mycobacteria are environmental organisms of water and soil that enter skin through injury, injection or surgery.",
+        "They do not spread like TB and do not respond reliably to the standard anti-TB regimen."
+      ],
+      answer: [
+        {
+          heading: "Organisms and presentation (2 marks)",
+          points: [
+            "M. marinum: fish-tank granuloma, nodules in a line on the arm.",
+            "M. abscessus, fortuitum, chelonae: injection and port-site abscesses weeks later.",
+            "M. ulcerans: painless undermined Buruli ulcer."
+          ]
+        },
+        {
+          heading: "Diagnosis (1 mark)",
+          points: [
+            "Tissue culture at 30 and 37 degrees C, species and susceptibility; routine culture is sterile."
+          ]
+        },
+        {
+          heading: "Treatment and prevention (2 marks)",
+          points: [
+            "M. marinum: clarithromycin plus ethambutol, about 3-4 months.",
+            "M. abscessus: IV amikacin-based combination and surgical removal of nodules.",
+            "Buruli: rifampicin plus clarithromycin for 8 weeks.",
+            "Sterile water, autoclave or gas-plasma, single-use vials."
+          ]
+        }
+      ],
+      mustDraw: [
+        "Table: organism, exposure, look and treatment"
+      ],
+      markSplit: [
+        {
+          part: "Organisms and presentation",
+          marks: 2
+        },
+        {
+          part: "Diagnosis",
+          marks: 1
+        },
+        {
+          part: "Treatment and prevention",
+          marks: 2
+        }
+      ],
+      keywords: [
+        "M. marinum",
+        "M. abscessus",
+        "port site",
+        "clarithromycin",
+        "sterilisation"
+      ]
+    }
+  ],
+  references: [
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025 (tuberculosis; non-tuberculous mycobacterial infections)",
+    "Rook's Textbook of Dermatology, 10th edition, 2024",
+    "IADVL Textbook of Dermatology, 5th edition, 2022",
+    "ICMR Standard Treatment Workflow: Skin (cutaneous) tuberculosis, 2022",
+    "NTEP drug-sensitive TB treatment guidance, Central TB Division, MoHFW",
+    "WHO fact sheet: Buruli ulcer (Mycobacterium ulcerans infection)",
+    "Verma et al., Utility of CB-NAAT in cutaneous tuberculosis, Clinical Epidemiology and Global Health, 2025"
+  ]
+});
+
 export default topics;

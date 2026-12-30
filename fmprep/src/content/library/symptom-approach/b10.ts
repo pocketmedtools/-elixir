@@ -1398,4 +1398,764 @@ topics.push({
   ]
 });
 
+topics.push({
+  id: "symptom-approach-oropharyngeal-dysphagia-elderly",
+  title: "Swallowing Difficulty in the Elderly",
+  frequency: "less-common",
+  oneLiner: "**Oropharyngeal dysphagia** is difficulty in **starting a swallow or moving the bolus safely from mouth to upper oesophagus**; in older people it is mostly **neurological (stroke, Parkinson disease, dementia)** or **sarcopenic**, it shows as cough, choking, wet voice, slow meals, weight loss and repeated chest infection, and it needs a **swallow screen before oral intake**, instrumental study when unclear, individual swallow therapy, **oral hygiene** and nutrition care.",
+  keywords: [
+    "oropharyngeal dysphagia",
+    "transfer dysphagia",
+    "swallowing difficulty",
+    "presbyphagia",
+    "sarcopenic dysphagia",
+    "aspiration pneumonia",
+    "silent aspiration",
+    "EAT-10",
+    "water swallow test",
+    "GUSS",
+    "V-VST",
+    "IDDSI",
+    "videofluoroscopy",
+    "VFSS",
+    "FEES",
+    "thickened fluids",
+    "PEG",
+    "nasogastric feeding",
+    "Parkinson disease",
+    "stroke"
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Oropharyngeal dysphagia** is difficulty in forming the bolus, starting the swallow or passing the bolus safely through the pharynx and **upper oesophageal sphincter (UES)**. [Standard teaching]",
+        "**Presbyphagia** is the slower but **safe** swallow of healthy ageing; it is not a disease, but illness easily tips it into dysphagia. [Standard teaching]",
+        "**Penetration** is entry of material into the larynx above the vocal cords; **aspiration** is entry **below the cords**; **silent aspiration** produces no cough. [Standard teaching]",
+        "In a community study of **384 independent people aged 60 or more** using the Malayalam EAT-10, **9.9%** had symptoms. [Indian Journal of Gastroenterology 2023]",
+        "In a purposive sample of **361 older adults in Mangalore**, **36.6%** self-reported swallowing difficulty. [Dysphagia 2024]",
+        "The two Indian figures differ by sampling and cut-off, and neither is a national estimate. [Standard teaching]",
+        "It affects **up to half of patients with acute stroke** and a large share of care-home residents and people with Parkinson disease or dementia. [Standard teaching]",
+        "For oesophageal causes and the general algorithm, see the Dysphagia topic in Gastroenterology. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Aetiology and risk factors",
+      points: [
+        "**Stroke** is the commonest cause of sudden onset; brainstem and bilateral or large hemispheric strokes are worst. [Standard teaching]",
+        "**Neurodegenerative**: **Parkinson disease**, dementia, progressive supranuclear palsy, **motor neurone disease** and multiple sclerosis. [Standard teaching]",
+        "**Neuromuscular**: **myasthenia gravis**, inclusion-body myositis, polymyositis, oculopharyngeal dystrophy, thyroid myopathy. [Standard teaching]",
+        "**Sarcopenic dysphagia**: loss of swallowing muscle with generalised sarcopenia, often after **hospital admission, bed rest and fasting**. [Standard teaching]",
+        "**Structural**: head and neck cancer, radiotherapy fibrosis, **Zenker diverticulum**, cricopharyngeal bar, cervical osteophytes, large goitre. [Standard teaching]",
+        "**Drugs**: **antipsychotics** (rigidity), benzodiazepines and opioids (sedation), anticholinergics (dry mouth), and steroids or statins (myopathy). [Standard teaching]",
+        "**Risk factors**: increasing age, **missing teeth**, heart failure and digestive disease were linked with symptoms in the Malayalam EAT-10 study. [Indian Journal of Gastroenterology 2023]",
+        "**After intubation or tracheostomy**, reduced laryngeal sensation and weak muscles cause dysphagia for days to weeks. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Pathophysiology: the normal swallow and how it fails",
+      points: [
+        "**Oral phase** (voluntary): chewing, bolus formation and tongue propulsion; needs teeth, saliva, attention and **nerves V, VII and XII**. [Standard teaching]",
+        "**Pharyngeal phase** (reflex, about 1 second): soft palate rises, larynx moves up and forward, epiglottis tilts, **vocal cords close**, breathing pauses and the UES opens; **nerves IX and X**. [Standard teaching]",
+        "The **swallowing centre** lies in the medulla (nucleus tractus solitarius and nucleus ambiguus) under **bilateral cortical control**, so recovery after one-sided stroke comes from the healthy hemisphere. [Standard teaching]",
+        "**Impaired safety**: late laryngeal closure lets thin liquid enter the airway. **Impaired efficacy**: weak tongue and pharynx leave **residue** that is aspirated after the swallow. [Standard teaching]",
+        "**Ageing** reduces tongue pressure, pharyngeal sensation, saliva and cough strength, and delays laryngeal closure. [Standard teaching]",
+        "**Dopamine loss** in Parkinson disease slows tongue and pharynx and lowers **substance P**, which weakens the swallow and cough reflexes. [Standard teaching]",
+        "**Pneumonia needs three things**: aspiration, a mouth colonised with pathogens, and a weak host. This is why **oral hygiene** protects. [Standard teaching]",
+        "**Vicious cycle**: dysphagia causes poor intake, then sarcopenia, then a weaker swallow. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Classification and grading",
+      points: [
+        "**By phase**: oral preparatory, oral propulsive, pharyngeal, and UES or cricopharyngeal. [Standard teaching]",
+        "**By mechanism**: neurological, muscular (including sarcopenic), structural, and drug-related. [Standard teaching]",
+        "**By consequence**: unsafe swallow (aspiration, pneumonia) or inefficient swallow (malnutrition, dehydration). [Standard teaching]",
+        "**Penetration-Aspiration Scale (PAS) 1-8**: 1 is normal, 2-5 penetration, 6-8 aspiration, and **8 is silent aspiration**. [Standard teaching]",
+        "**IDDSI framework 0-7**: drinks 0 (thin) to 4 (extremely thick); foods 3 (liquidised) to **7 (regular)**. [Standard teaching]",
+        "**GUSS score 0-20**: 20 normal, 15-19 slight, 10-14 moderate and **0-9 severe** dysphagia with high aspiration risk. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Clinical features: history in the OPD",
+      points: [
+        "Ask **the patient and the carer**, since many older people deny or do not notice the problem. [Standard teaching]",
+        "**Core symptoms**: cough or choking within a second of swallowing, **wet voice**, nasal regurgitation, repeated swallows, drooling and food left in the mouth. [Standard teaching]",
+        "**Hidden symptoms**: meals over **30 minutes**, avoiding water or roti, weight loss, low mood at meals, repeated 'bronchitis' or unexplained fever. [Standard teaching]",
+        "**Thin liquids worse** suggests a neuromuscular cause; **solids worse** suggests obstruction or weak propulsion. [Standard teaching]",
+        "**Onset**: sudden suggests stroke; slow suggests Parkinson disease, dementia or motor neurone disease; **progressive over weeks** suggests cancer. [Standard teaching]",
+        "**Fatigue during the meal** with ptosis or diplopia suggests **myasthenia gravis**. [Standard teaching]",
+        "**Regurgitation of undigested food hours later, halitosis and gurgling** suggest **Zenker diverticulum**. [Standard teaching]",
+        "Use the **EAT-10** questionnaire: 10 items scored 0-4; a total of **3 or more** is abnormal. [Standard teaching]",
+        "Review **drugs, dentures, dry mouth, alcohol, tobacco** and who prepares and feeds the food. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Examination findings and bedside swallow tests",
+      points: [
+        "First check **alertness, sitting balance, breathing rate, SpO2, temperature and weight**. A drowsy patient must not be tested by mouth. [Standard teaching]",
+        "**Mouth**: teeth, dentures, dryness, candidiasis, pocketed food, tongue wasting or **fasciculation**. [Standard teaching]",
+        "**Voice, speech and cough**: hoarse or breathy voice, nasal speech, weak voluntary cough. [Standard teaching]",
+        "**Bulbar palsy** (LMN): wasted fasciculating tongue, nasal speech, absent gag. **Pseudobulbar palsy** (UMN): spastic tongue, brisk jaw jerk, emotional lability. [Standard teaching]",
+        "The **gag reflex does not predict a safe swallow**: it is absent in many healthy older people. [Standard teaching]",
+        "**Neck and nerves**: nodes, goitre, thyroidectomy scar; tremor, rigidity, ptosis, proximal weakness, focal deficit. [Standard teaching]",
+        "**Water swallow test**: patient upright and alert takes teaspoons first, then **90 mL without stopping**; cough, choking, wet voice or inability to finish is a **fail**. [Standard teaching]",
+        "The **volume-viscosity test (V-VST)** gives 5, 10 and 20 mL of different thicknesses with pulse oximetry, and helps choose a safe texture. [Standard teaching]",
+        "**Bedside tests miss silent aspiration**; recurrent pneumonia needs an instrumental study even if the test is passed. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Oesophageal dysphagia**: food sticks **seconds after** swallowing, behind the sternum, without cough at onset. [Standard teaching]",
+        "**Globus**: a lump felt **between meals** that improves on eating, with no weight loss. [Standard teaching]",
+        "**Odynophagia**: pain on swallowing from candida, ulcer, pill injury or pharyngitis. [Standard teaching]",
+        "**Dry mouth (xerostomia)**: needs water with dry food; see the Dry Mouth topic. [Standard teaching]",
+        "**Feeding or eating problem of dementia**: food refusal, forgetting to chew, distraction or low mood, with little true swallow defect. [Standard teaching]",
+        "**Laryngopharyngeal reflux or GERD**: throat clearing, heartburn and night cough. [Standard teaching]",
+        "**Acute food impaction or choking**: sudden inability to breathe, speak or swallow saliva; an emergency. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Investigations and interpretation",
+      points: [
+        "**First line**: CBC, glucose, **urea, creatinine, sodium, potassium, calcium, phosphate, albumin, TSH, B12** and chest X-ray. [Standard teaching]",
+        "**Albumin** falls with inflammation and is **not a nutrition test**; use weight change, BMI and **MNA-SF** (0-7 malnourished, 8-11 at risk, 12-14 normal). [Standard teaching]",
+        "**Videofluoroscopy (VFSS) and FEES** are the methods of choice for instrumental assessment. [UEG/ESNM 2025]",
+        "**VFSS** shows all phases and UES opening; it needs transport, contrast and radiation. [Standard teaching]",
+        "**FEES** is done at the bedside, repeats easily, and shows secretions, residue and cord movement; the view is lost at the moment of swallow. [Standard teaching]",
+        "**ENT endoscopy** for hoarseness, neck mass, pain or tobacco use; **CT or MRI neck** if a lesion is found. [Standard teaching]",
+        "**MRI brain** for new neurological signs or sudden onset; **AChR antibody, CK, EMG** for neuromuscular disease. [Standard teaching]",
+        "**Barium swallow** shows a pouch or cricopharyngeal bar; do it **before endoscopy** when a pouch is suspected, because of perforation risk. [Standard teaching]",
+        "**Upper GI endoscopy** when symptoms are oesophageal, or for weight loss, anaemia or solid-food sticking. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Management in OPD: safe eating and therapy",
+      points: [
+        "**Treat the cause**: optimise Parkinson drugs, treat myasthenia, stop sedatives and antipsychotics where possible, treat candida. [Standard teaching]",
+        "**Refer early to a speech-language pathologist (SLP)** and a dietitian; where there is none, use a trained nurse and tele-consultation. [Standard teaching]",
+        "**Posture**: sit upright at **90 degrees**, feet supported, and stay upright **30 minutes** after food. [Standard teaching]",
+        "**Safe feeding**: alert patient, quiet room, small sips and bites, one at a time, check the mouth is empty, no rushing and no talking. [Standard teaching]",
+        "**Chin tuck** helps delayed swallow with poor airway protection; **head turn to the weak side** helps one-sided pharyngeal weakness. Confirm benefit on VFSS or FEES. [Standard teaching]",
+        "**Exercises**: effortful swallow, Mendelsohn manoeuvre, **Shaker head lift**, tongue strengthening and **expiratory muscle strength training**. [Standard teaching]",
+        "**Oral hygiene**: brush teeth, gums and tongue at least **twice daily**, clean and remove dentures at night, treat caries. [Standard teaching]",
+        "**Texture**: choose the **least restrictive** IDDSI level that is safe, for example soft khichdi, dal, curd or mashed vegetables; review it regularly. [Standard teaching]",
+        "**Tablets**: ask about swallowing them; use liquid, dispersible or patch forms, and **never crush modified-release or enteric-coated** tablets. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Thickened fluids and nutrition",
+      points: [
+        "Thickened fluids can **reduce penetration and aspiration** seen on testing. [RCSLT 2024]",
+        "Evidence does **not** establish that they prevent **pneumonia, dehydration or death**, or improve quality of life. [RCSLT 2024]",
+        "They should **not be a blanket or first-line approach**, and need a detailed swallow assessment by a trained practitioner first. [RCSLT 2024]",
+        "Patients generally **prefer not** to have thickened fluids; reduced drinking then causes dehydration and constipation, so monitor intake. [RCSLT 2024]",
+        "**Fluid target**: about **1.6 L of drinks daily for women and 2 L for men**, unless heart failure or CKD needs restriction. [Standard teaching]",
+        "**Energy and protein**: about **30 kcal/kg/day** and at least **1 g/kg/day protein**, 1.2-1.5 g/kg in illness; adjust in advanced CKD. [Standard teaching]",
+        "**Fortify food** with milk, curd, egg, ghee, groundnut paste or pulses, and add oral nutritional supplements if weight still falls. [Standard teaching]",
+        "**Exercise plus protein** treats sarcopenic dysphagia better than diet alone. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Drug treatment",
+      points: [
+        "There is **no drug of proven routine benefit** for the swallow itself; drugs treat the cause or complications. [Standard teaching]",
+        "**Parkinson disease**: time meals for the **'on' period**, about 45-60 minutes after levodopa; never stop levodopa suddenly if the oral route is lost. [Standard teaching]",
+        "**Myasthenia gravis**: **pyridostigmine 30-60 mg** orally 30-60 minutes before meals, every 4-6 hours, with neurology care. [Standard teaching]",
+        "**Drooling**: behavioural advice and **glycopyrrolate 1 mg orally two to three times daily**; avoid trihexyphenidyl and hyoscine in confused older people. [Standard teaching]",
+        "**Severe sialorrhoea**: **botulinum toxin** to salivary glands by a specialist; excess spread can worsen dysphagia. [Standard teaching]",
+        "**Cricopharyngeal dysfunction**: dilatation, botulinum toxin or myotomy in a specialist centre after manometry or VFSS. [Standard teaching]",
+        "Give **alendronate only to patients who can swallow and sit upright 30 minutes**; otherwise use annual IV zoledronic acid if kidney function allows. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Management in IPD and emergency",
+      points: [
+        "**Choking with ineffective cough**: call for help, up to **5 back blows then 5 abdominal thrusts**, repeated; start **CPR** if unresponsive. [Standard teaching]",
+        "**Acute stroke**: do a bedside **swallow screen before any food or liquid** [AHA/ASA 2026] and hold oral medicines until it is passed. [Standard teaching]",
+        "If the screen fails or cannot be done, **endoscopic evaluation** of the swallow is reasonable. [AHA/ASA 2026]",
+        "Do **nutrition screening early, preferably within 48 hours**, with a validated tool. [AHA/ASA 2026]",
+        "**Pharyngeal electrical stimulation** can help severe stroke patients with a tracheostomy after ventilator weaning. [AHA/ASA 2026]",
+        "**Unsafe swallow**: nil by mouth, IV fluids, mouth care, and **nasogastric feeding within 24-72 hours and no later than 7 days**; confirm tube tip by **pH 5.5 or less or X-ray**. [Standard teaching]",
+        "**PEG** is considered when tube feeding is likely beyond about **4 weeks** and prognosis and wishes support it. [Standard teaching]",
+        "**Aspiration pneumonia**: oxygen to SpO2 94-98% (88-92% if CO2 retention risk) and **amoxicillin-clavulanate 1.2 g IV every 8 hours for 5-7 days**; add anaerobic cover only for abscess or empyema. [Standard teaching]",
+        "**Refeeding risk** (little intake over 5 days, low BMI): **thiamine 200-300 mg daily**, start about **10 kcal/kg/day**, and check potassium, phosphate and magnesium daily. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Special situations and end-of-life care",
+      points: [
+        "**Advanced dementia**: do **not** advise percutaneous feeding tubes; offer **careful hand feeding**. [AGS 2014]",
+        "Hand feeding is at least as good as tube feeding for **death, aspiration pneumonia, function and comfort**. [AGS 2014]",
+        "**Comfort (risk) feeding**: small amounts of favourite food, with accepted aspiration risk, a written plan and an informed family. [Standard teaching]",
+        "**Motor neurone disease**: discuss gastrostomy **early**, before FVC falls below about 50% or weight falls by 10%. [Standard teaching]",
+        "**Diabetes**: match insulin to actual intake; long-acting sulfonylureas are dangerous when meals are missed. [Standard teaching]",
+        "**CKD and heart failure**: individualise fluid, potassium and protein; starch thickeners add carbohydrate. [Standard teaching]",
+        "**Capacity and law**: assess capacity for this decision, use best interests, and follow the **Supreme Court procedure (2018, simplified 2023)** for advance directives and withdrawal of life support. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Complications and prognosis",
+      points: [
+        "**Aspiration pneumonia** is the main cause of death; it typically affects the **right lower lobe** or dependent segments. [Standard teaching]",
+        "**Aspiration pneumonitis** is chemical injury after vomiting, begins within hours and often clears in 24-48 hours without antibiotics. [Standard teaching]",
+        "**Malnutrition, dehydration, acute kidney injury and pressure sores** follow poor intake. [Standard teaching]",
+        "**Asphyxia** from choking can be sudden; meat, sticky sweets, whole grapes and dry roti are typical foods. [Standard teaching]",
+        "**Isolation, low mood and carer strain** come from difficult mealtimes. [Standard teaching]",
+        "**Stroke dysphagia** usually improves within **2-4 weeks**; persistence beyond this predicts pneumonia and death. [Standard teaching]",
+        "In dementia, the **onset of eating problems** marks advanced disease and should prompt a goals-of-care talk. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Referral, follow-up, prevention and latest updates",
+      points: [
+        "**Refer** to SLP for every failed screen, to neurology for new bulbar signs, and to **ENT urgently** for hoarseness over 3 weeks, neck mass or painful progressive dysphagia. [Standard teaching]",
+        "**Review** within 1-2 weeks, then monthly: weight, chest infections, hydration, meal time, mouth, carer skill and the need for texture limits. [Standard teaching]",
+        "**Prevent** with stroke risk control, early mobilisation, dental care, drug review, and **influenza and pneumococcal vaccines**. [Standard teaching]",
+        "**Programme links**: NPHCE geriatric clinics and home care, NP-NCD for stroke prevention, and **PM-JAY cover for all aged 70 or more** for admissions. [Standard teaching]",
+        "**UEG/ESNM 2025** strongly recommends VFSS and FEES as the instrumental methods of choice. [UEG/ESNM 2025]",
+        "**RCSLT 2024** moved thickened fluids from a default to one option after full assessment. [RCSLT 2024]",
+        "**AHA/ASA 2026** keeps the swallow screen before oral intake and supports pharyngeal stimulation in selected patients. [AHA/ASA 2026]",
+        "**ESPEN** updated its guideline on nutrition and hydration in dementia in 2024. [ESPEN 2024]"
+      ]
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "Start with **transfer dysphagia versus oesophageal dysphagia**, then neurological, muscular and structural causes. [Standard teaching]",
+        "State **screen before any oral intake, including tablets**. [Standard teaching]",
+        "**Viva**: 'Is a normal gag reflex enough?' No; gag does not predict aspiration. [Standard teaching]",
+        "**Viva**: 'Patient passes the water test but has repeated pneumonia?' Suspect **silent aspiration**; do VFSS or FEES. [Standard teaching]",
+        "**Common mistake**: writing 'thicken all fluids' or 'PEG for dementia'. [Standard teaching]",
+        "**Common mistake**: forgetting **oral hygiene**, drug review and the carer. [Standard teaching]",
+        "Draw a **flow chart** from screen to texture plan to tube decision. [Standard teaching]"
+      ]
+    }
+  ],
+  tables: [
+    {
+      heading: "Oropharyngeal versus oesophageal dysphagia",
+      columns: [
+        "Feature",
+        "Oropharyngeal",
+        "Oesophageal"
+      ],
+      rows: [
+        [
+          "Timing",
+          "Within about 1 second of swallowing",
+          "Several seconds later"
+        ],
+        [
+          "Where it is felt",
+          "Throat or neck",
+          "Behind the sternum or neck"
+        ],
+        [
+          "Associated",
+          "Cough, choking, nasal regurgitation, wet voice",
+          "Heartburn, regurgitation, chest pain"
+        ],
+        [
+          "Usual cause in elderly",
+          "Stroke, Parkinson disease, dementia, sarcopenia",
+          "Stricture, cancer, dysmotility"
+        ],
+        [
+          "First test",
+          "Swallow screen, then VFSS or FEES",
+          "Upper GI endoscopy"
+        ]
+      ]
+    },
+    {
+      heading: "Causes by onset and clue",
+      columns: [
+        "Cause",
+        "Onset",
+        "Discriminating clue"
+      ],
+      rows: [
+        [
+          "Stroke",
+          "Sudden",
+          "Focal deficit, dysarthria"
+        ],
+        [
+          "Parkinson disease",
+          "Slow",
+          "Rigidity, drooling, worse when 'off'"
+        ],
+        [
+          "Myasthenia gravis",
+          "Fluctuating",
+          "Worse through the meal, ptosis"
+        ],
+        [
+          "Motor neurone disease",
+          "Months",
+          "Tongue fasciculation, mixed UMN and LMN signs"
+        ],
+        [
+          "Sarcopenic dysphagia",
+          "After illness or bed rest",
+          "Low grip and calf size, no focal sign"
+        ],
+        [
+          "Zenker diverticulum",
+          "Slow",
+          "Late regurgitation, halitosis, gurgling neck"
+        ],
+        [
+          "Head and neck cancer",
+          "Weeks",
+          "Hoarseness, neck node, pain, tobacco use"
+        ]
+      ]
+    },
+    {
+      heading: "Screening and assessment tools",
+      columns: [
+        "Tool",
+        "How",
+        "Cut-off or meaning"
+      ],
+      rows: [
+        [
+          "EAT-10",
+          "10 questions, 0-4 each",
+          "3 or more is abnormal"
+        ],
+        [
+          "Water swallow test",
+          "90 mL without stopping",
+          "Cough, wet voice or stopping is a fail"
+        ],
+        [
+          "GUSS",
+          "Stepwise saliva, semisolid, liquid, solid",
+          "0-9 severe, 10-14 moderate, 15-19 slight, 20 normal"
+        ],
+        [
+          "V-VST",
+          "5, 10, 20 mL at different thickness",
+          "Finds safest volume and texture"
+        ],
+        [
+          "FEES or VFSS",
+          "Endoscope or X-ray video",
+          "PAS 6-8 aspiration; 8 silent"
+        ],
+        [
+          "MNA-SF",
+          "6 nutrition items",
+          "0-7 malnourished, 8-11 at risk"
+        ]
+      ]
+    },
+    {
+      heading: "IDDSI levels in kitchen terms",
+      columns: [
+        "Level",
+        "Name",
+        "Indian example"
+      ],
+      rows: [
+        [
+          "0",
+          "Thin",
+          "Water, black tea"
+        ],
+        [
+          "1",
+          "Slightly thick",
+          "A little thicker than water"
+        ],
+        [
+          "2",
+          "Mildly thick",
+          "Thin lassi that pours quickly from a spoon"
+        ],
+        [
+          "3",
+          "Moderately thick or liquidised",
+          "Smooth thick dal without lumps"
+        ],
+        [
+          "4",
+          "Extremely thick or pureed",
+          "Smooth thick curd, pureed khichdi"
+        ],
+        [
+          "5",
+          "Minced and moist",
+          "Soft mashed khichdi, lumps 4 mm or less"
+        ],
+        [
+          "6",
+          "Soft and bite-sized",
+          "Soft cooked vegetables, pieces 1.5 cm or less"
+        ],
+        [
+          "7",
+          "Regular (easy to chew or full)",
+          "Normal family diet"
+        ]
+      ]
+    },
+    {
+      heading: "Drug treatment",
+      columns: [
+        "Drug",
+        "Dose and route",
+        "Duration/titration",
+        "Key adverse effects / contraindications"
+      ],
+      rows: [
+        [
+          "Pyridostigmine (myasthenia)",
+          "30-60 mg orally every 4-6 hours, 30-60 minutes before meals",
+          "Adjust with neurologist",
+          "Diarrhoea, bradycardia, secretions; avoid in bowel or urinary obstruction"
+        ],
+        [
+          "Levodopa-carbidopa (Parkinson disease)",
+          "100/25 mg orally three times daily, 45-60 minutes before meals",
+          "Titrate with neurologist; do not stop suddenly",
+          "Nausea, postural hypotension, dyskinesia, hallucinations"
+        ],
+        [
+          "Glycopyrrolate (drooling)",
+          "1 mg orally two to three times daily",
+          "Review at 1-2 weeks; lowest dose",
+          "Dry mouth, constipation, retention; avoid in angle-closure glaucoma"
+        ],
+        [
+          "Amoxicillin-clavulanate (aspiration pneumonia)",
+          "1.2 g IV every 8 hours, then 625 mg orally three times daily if swallow is safe",
+          "5-7 days in total",
+          "Diarrhoea, cholestasis; penicillin allergy; reduce in CKD"
+        ],
+        [
+          "Nystatin (oral candidiasis)",
+          "400,000-600,000 units in the mouth four times daily",
+          "7-14 days",
+          "Nausea; remove dentures; use only if swallow is safe"
+        ],
+        [
+          "Thiamine (refeeding risk)",
+          "200-300 mg orally, by tube or IV daily",
+          "Before and for the first 10 days of feeding",
+          "Rare anaphylaxis with IV"
+        ]
+      ]
+    },
+    {
+      heading: "Which feeding route?",
+      columns: [
+        "Situation",
+        "Route",
+        "Reason"
+      ],
+      rows: [
+        [
+          "Safe with adaptation",
+          "Oral, chosen texture",
+          "Best for pleasure and function"
+        ],
+        [
+          "Unsafe, recovery expected",
+          "Nasogastric tube",
+          "Short term, usually under 4 weeks"
+        ],
+        [
+          "Unsafe beyond 4 weeks, good goals",
+          "PEG",
+          "More comfortable, fewer displacements"
+        ],
+        [
+          "Advanced dementia",
+          "Careful hand feeding",
+          "Tube gives no gain in survival or comfort"
+        ],
+        [
+          "Last days of life",
+          "Sips and mouth care",
+          "Comfort"
+        ]
+      ]
+    }
+  ],
+  redFlags: [
+    "Sudden onset with facial droop, limb weakness or slurred speech: acute stroke",
+    "Choking with stridor, cyanosis or inability to speak",
+    "Fever, tachypnoea or SpO2 below 94% after a coughing meal: aspiration pneumonia",
+    "Unable to swallow saliva or drooling continuously",
+    "Fluctuating dysphagia with ptosis, weak neck or breathlessness: myasthenic crisis",
+    "Hoarseness, neck mass, blood or progressive painful dysphagia: cancer",
+    "Weight loss of 5% in a month or 10% in 6 months, or signs of dehydration",
+    "No safe oral route for essential drugs such as levodopa or antiepileptics"
+  ],
+  pearls: [
+    "**Screen before you feed**, and before you give tablets.",
+    "**A normal gag does not mean a safe swallow.**",
+    "**Silent aspiration** is missed at the bedside; repeated pneumonia earns VFSS or FEES.",
+    "**Clean mouth, clean lungs**: oral hygiene is the cheapest pneumonia prevention.",
+    "**Turn the head to the weak side** to send food down the strong side.",
+    "**Thickener is an option, not a reflex.**",
+    "**Hand feeding, not PEG, in advanced dementia.**",
+    "**Barium before scope** when a pouch is suspected.",
+    "**Meals over 30 minutes** are a dysphagia sign families can spot.",
+    "**EAT-10 of 3 or more** is abnormal."
+  ],
+  mcqs: [
+    {
+      id: "symptom-approach-oropharyngeal-dysphagia-elderly-q1",
+      stem: "An 80-year-old man is admitted with acute ischaemic stroke. What must be done before he is given oral aspirin?",
+      options: [
+        "Check the gag reflex only",
+        "Insert a PEG tube",
+        "Bedside swallow screen",
+        "Start thickened fluids"
+      ],
+      answer: 2,
+      explanation: "A bedside swallow screen is needed before any food, liquid or oral medicine because dysphagia and aspiration are common after stroke. The gag reflex does not predict a safe swallow, a PEG is only for long-term need, and thickened fluids should follow a proper assessment.",
+      difficulty: "easy"
+    },
+    {
+      id: "symptom-approach-oropharyngeal-dysphagia-elderly-q2",
+      stem: "A woman with Parkinson disease passes a water swallow test but has had three right lower lobe pneumonias this year. What is the best next step?",
+      options: [
+        "Videofluoroscopy or FEES",
+        "Repeat the water test monthly",
+        "Long-term prophylactic antibiotics",
+        "Immediate PEG insertion"
+      ],
+      answer: 0,
+      explanation: "Repeated dependent-lobe pneumonia with no cough on testing suggests silent aspiration, which bedside tests miss, so an instrumental study is needed. Repeating the same test would miss it again, prophylactic antibiotics breed resistance, and a PEG does not stop aspiration of saliva or reflux.",
+      difficulty: "moderate"
+    },
+    {
+      id: "symptom-approach-oropharyngeal-dysphagia-elderly-q3",
+      stem: "The family of a bed-bound woman with advanced dementia asks for a PEG because she eats slowly and coughs at times. What is the best advice?",
+      options: [
+        "PEG will prevent pneumonia",
+        "Long-term nasogastric tube with hand restraint",
+        "Stop all oral intake at once",
+        "Careful hand feeding with comfort as the goal"
+      ],
+      answer: 3,
+      explanation: "Careful hand feeding is at least as good as tube feeding for survival, aspiration pneumonia, function and comfort in advanced dementia. A PEG does not prevent pneumonia, a nasogastric tube with restraints adds distress, and stopping all food removes comfort without benefit.",
+      difficulty: "moderate"
+    },
+    {
+      id: "symptom-approach-oropharyngeal-dysphagia-elderly-q4",
+      stem: "An old man has regurgitation of undigested food hours after meals, bad breath and a gurgling neck swelling. Which test should be done first?",
+      options: [
+        "Upper GI endoscopy",
+        "Barium swallow",
+        "Oesophageal pH study",
+        "Edrophonium test"
+      ],
+      answer: 1,
+      explanation: "The picture is of a Zenker diverticulum, which a barium swallow shows safely. Blind passage of an endoscope can enter and perforate the pouch, a pH study looks for acid reflux, and an edrophonium test is for myasthenia, which gives fatigable weakness and not late regurgitation.",
+      difficulty: "hard"
+    },
+    {
+      id: "symptom-approach-oropharyngeal-dysphagia-elderly-q5",
+      stem: "Which statement about thickened fluids in oropharyngeal dysphagia matches the 2024 RCSLT position paper?",
+      options: [
+        "They are proven to reduce deaths",
+        "They should be started in every patient who coughs",
+        "They can reduce aspiration, but benefit on pneumonia is not established",
+        "They improve quality of life in most patients"
+      ],
+      answer: 2,
+      explanation: "The paper accepts that thickening can lower penetration and aspiration, but finds that the evidence cannot show fewer pneumonias, less dehydration or fewer deaths. It advises against blanket use before a detailed assessment, and patients generally prefer to avoid thickened drinks.",
+      difficulty: "moderate"
+    }
+  ],
+  theory: [
+    {
+      id: "symptom-approach-oropharyngeal-dysphagia-elderly-t1",
+      paper: "IV",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "less-common",
+      question: "A 76-year-old man with a stroke 3 months ago coughs at meals and has lost 5 kg. Discuss the evaluation and management of his swallowing difficulty.",
+      openingLines: [
+        "Oropharyngeal dysphagia is difficulty in starting a swallow or passing the bolus safely from the mouth into the upper oesophagus.",
+        "After stroke it leads to aspiration pneumonia, malnutrition and dehydration, so safety and nutrition are assessed together."
+      ],
+      answer: [
+        {
+          heading: "Causes to consider",
+          points: [
+            "Persisting stroke dysphagia or a new stroke.",
+            "Parkinson disease, dementia, myasthenia, motor neurone disease.",
+            "Sarcopenia; sedatives and antipsychotics.",
+            "Head and neck cancer, Zenker diverticulum."
+          ]
+        },
+        {
+          heading: "History and examination",
+          points: [
+            "Cough, wet voice, meal time, texture, pneumonia, weight; EAT-10 of 3 or more.",
+            "Alertness, mouth, voice, cough, cranial nerves, chest.",
+            "90 mL water swallow test, sitting upright."
+          ]
+        },
+        {
+          heading: "Investigations",
+          points: [
+            "CBC, glucose, creatinine, electrolytes, TSH, chest X-ray.",
+            "MNA-SF for nutrition.",
+            "VFSS or FEES; ENT endoscopy or MRI if indicated."
+          ]
+        },
+        {
+          heading: "Swallow management",
+          points: [
+            "Speech-language pathologist; upright 90 degrees, small sips, chin tuck or head turn if shown to help.",
+            "Exercises, oral hygiene twice daily, dentures.",
+            "Least restrictive IDDSI texture; thickener only after assessment."
+          ]
+        },
+        {
+          heading: "Nutrition and drugs",
+          points: [
+            "30 kcal/kg/day and at least 1 g/kg/day protein, fortified food.",
+            "Review sedatives; suitable tablet forms.",
+            "NG tube if unsafe; PEG if needed beyond 4 weeks."
+          ]
+        },
+        {
+          heading: "Complications, carer and follow-up",
+          points: [
+            "Treat aspiration pneumonia early.",
+            "Teach the carer safe feeding and choking first aid.",
+            "Review weight and chest in 1-2 weeks; vaccines."
+          ]
+        }
+      ],
+      mustDraw: [
+        "Flow chart: screen, instrumental test, texture plan, tube decision"
+      ],
+      markSplit: [
+        {
+          part: "Definition and causes",
+          marks: 2
+        },
+        {
+          part: "Clinical assessment",
+          marks: 2
+        },
+        {
+          part: "Investigations",
+          marks: 1.5
+        },
+        {
+          part: "Swallow and nutrition care",
+          marks: 3
+        },
+        {
+          part: "Complications and follow-up",
+          marks: 1.5
+        }
+      ],
+      keywords: [
+        "oropharyngeal dysphagia",
+        "swallow screen",
+        "FEES",
+        "VFSS",
+        "IDDSI",
+        "oral hygiene",
+        "PEG"
+      ]
+    },
+    {
+      id: "symptom-approach-oropharyngeal-dysphagia-elderly-t2",
+      paper: "IV",
+      kind: "differentiate",
+      marks: 5,
+      minutes: 9,
+      frequency: "less-common",
+      question: "Differentiate oropharyngeal from oesophageal dysphagia in an elderly patient.",
+      openingLines: [
+        "Oropharyngeal dysphagia is a problem of starting and safely transferring the swallow.",
+        "Oesophageal dysphagia is a problem of passage down the oesophagus after a normal start."
+      ],
+      answer: [
+        {
+          heading: "Symptoms",
+          points: [
+            "Oropharyngeal: immediate cough, choking, nasal regurgitation, wet voice.",
+            "Oesophageal: sticking seconds later behind the sternum, with heartburn or chest pain."
+          ]
+        },
+        {
+          heading: "Causes",
+          points: [
+            "Oropharyngeal: stroke, Parkinson disease, dementia, sarcopenia, myasthenia, pouch.",
+            "Oesophageal: cancer, peptic stricture, achalasia, pill injury."
+          ]
+        },
+        {
+          heading: "Tests",
+          points: [
+            "Oropharyngeal: swallow screen, VFSS or FEES, neurological work-up.",
+            "Oesophageal: endoscopy first, then barium or manometry."
+          ]
+        },
+        {
+          heading: "Treatment",
+          points: [
+            "Oropharyngeal: swallow therapy, texture, oral care, tube if unsafe.",
+            "Oesophageal: treat cancer, dilate stricture, PPI, achalasia procedure."
+          ]
+        }
+      ],
+      mustDraw: [
+        "Two-column comparison table"
+      ],
+      markSplit: [
+        {
+          part: "Symptoms",
+          marks: 1.5
+        },
+        {
+          part: "Causes",
+          marks: 1.5
+        },
+        {
+          part: "Tests",
+          marks: 1
+        },
+        {
+          part: "Treatment",
+          marks: 1
+        }
+      ],
+      keywords: [
+        "transfer dysphagia",
+        "oesophageal",
+        "VFSS",
+        "endoscopy"
+      ]
+    }
+  ],
+  references: [
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+    "UEG/ESNM consensus guideline on oropharyngeal and oesophageal dysphagia, 2025",
+    "AHA/ASA Guideline for the Early Management of Patients With Acute Ischemic Stroke, 2026",
+    "Royal College of Speech and Language Therapists: Position paper on the use of thickened fluids in the management of people with swallowing difficulties, 2024",
+    "American Geriatrics Society: Feeding Tubes in Advanced Dementia Position Statement, 2014",
+    "ESPEN guideline on nutrition and hydration in dementia, update 2024",
+    "International Dysphagia Diet Standardisation Initiative (IDDSI) Framework, 2019",
+    "National Programme for Health Care of the Elderly (NPHCE), MoHFW, Government of India"
+  ]
+});
+
 export default topics;

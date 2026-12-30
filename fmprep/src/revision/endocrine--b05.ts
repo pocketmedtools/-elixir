@@ -446,7 +446,7 @@ const revision: RevisionSet = {
         "**Free T4 at the upper limit** on ATD protects the fetus.",
         "**No block-and-replace, no radioiodine** in pregnancy.",
         "**Postpartum depression? Check TSH.**",
-        "India: **MoHFW 2014 universal screening**.",
+        "India: **FOGSI/ITS all women; MoHFW 2014 at-risk women**.",
         "**ATA 2026: timing, not TPO.** Over 10 treat; mild and early, consider; mild and late, leave.",
       ],
     },

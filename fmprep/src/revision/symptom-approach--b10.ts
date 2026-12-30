@@ -800,6 +800,415 @@ const revision: RevisionSet = {
       ]
     }
   },
+  "symptom-approach-oropharyngeal-dysphagia-elderly": {
+    checked: "2026-12",
+    updated: [
+      "AHA/ASA 2026 stroke guideline: swallow screen before oral intake; pharyngeal electrical stimulation in selected patients",
+      "UEG/ESNM 2025: VFSS and FEES are the instrumental tests of choice",
+      "RCSLT 2024: thickened fluids are not a blanket or first-line measure"
+    ],
+    master: {
+      heading: "Swallowing difficulty in the elderly in one table",
+      columns: [
+        "Heading",
+        "What to write"
+      ],
+      rows: [
+        [
+          "Definition",
+          "Difficulty starting the swallow or moving the bolus safely to the upper oesophagus"
+        ],
+        [
+          "Causes",
+          "Stroke, Parkinson disease, dementia, sarcopenia, myasthenia, MND, cancer, pouch, drugs"
+        ],
+        [
+          "Mechanism",
+          "Late airway closure causes aspiration; weak push leaves residue"
+        ],
+        [
+          "Symptoms",
+          "Cough, wet voice, slow meals, weight loss, repeated pneumonia"
+        ],
+        [
+          "Screen",
+          "EAT-10 of 3 or more; 90 mL water swallow test"
+        ],
+        [
+          "Examination",
+          "Alertness, mouth, voice, cough, cranial nerves, chest"
+        ],
+        [
+          "Instrumental test",
+          "VFSS or FEES; PAS 8 is silent aspiration"
+        ],
+        [
+          "First steps",
+          "Upright, small sips, oral hygiene, drug review, speech-language pathologist"
+        ],
+        [
+          "Texture",
+          "Least restrictive IDDSI level; thickener only after assessment"
+        ],
+        [
+          "Nutrition",
+          "30 kcal/kg/day, protein 1 g/kg/day or more, MNA-SF"
+        ],
+        [
+          "Tube",
+          "NG if unsafe; PEG if beyond 4 weeks; hand feeding in advanced dementia"
+        ],
+        [
+          "Pneumonia",
+          "Amoxicillin-clavulanate 1.2 g IV every 8 hours for 5-7 days"
+        ],
+        [
+          "Refer",
+          "Stroke, cancer signs, bulbar signs, silent aspiration"
+        ]
+      ]
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Older person who coughs at meals",
+        steps: [
+          {
+            label: "Is this an emergency?",
+            detail: "Choking, stroke, SpO2 below 94%, myasthenic crisis",
+            tone: "warn"
+          },
+          {
+            label: "Timing: immediate or delayed?",
+            detail: "Seconds later behind the sternum: oesophageal pathway",
+            tone: "decision"
+          },
+          {
+            label: "EAT-10 and drug review",
+            detail: "3 or more is abnormal",
+            tone: "neutral"
+          },
+          {
+            label: "Alert and upright? Water swallow test",
+            detail: "Teaspoons first, then 90 mL",
+            tone: "decision"
+          },
+          {
+            label: "Fail, or pass with repeated pneumonia",
+            detail: "VFSS or FEES",
+            tone: "neutral"
+          },
+          {
+            label: "Find the cause",
+            detail: "Neurology, ENT, sarcopenia, MRI or antibodies as guided",
+            tone: "neutral"
+          },
+          {
+            label: "Individual plan",
+            detail: "Posture, exercises, oral care, texture, nutrition, carer training",
+            tone: "good"
+          }
+        ]
+      },
+      {
+        kind: "ladder",
+        heading: "Feeding ladder",
+        caption: "Use the lowest rung that is safe and wanted",
+        steps: [
+          {
+            label: "Normal food with safe feeding habits",
+            detail: "Upright, small bites, clean mouth",
+            tone: "neutral"
+          },
+          {
+            label: "Posture and swallow exercises",
+            detail: "Chin tuck, head turn to weak side, Shaker",
+            tone: "neutral"
+          },
+          {
+            label: "Modified texture",
+            detail: "Least restrictive IDDSI level; review often",
+            tone: "neutral"
+          },
+          {
+            label: "Nasogastric tube",
+            detail: "Short term; confirm pH 5.5 or less or X-ray",
+            tone: "decision"
+          },
+          {
+            label: "PEG",
+            detail: "Beyond about 4 weeks with suitable goals",
+            tone: "decision"
+          },
+          {
+            label: "Advanced dementia: careful hand feeding",
+            detail: "No PEG; comfort and dignity",
+            tone: "good"
+          }
+        ]
+      },
+      {
+        kind: "branch",
+        heading: "Causes of oropharyngeal dysphagia",
+        root: "Trouble starting the swallow",
+        arms: [
+          {
+            label: "Neurological",
+            tone: "warn",
+            steps: [
+              "Stroke",
+              "Parkinson disease, dementia",
+              "Motor neurone disease"
+            ]
+          },
+          {
+            label: "Muscular",
+            tone: "neutral",
+            steps: [
+              "Sarcopenia after illness",
+              "Myasthenia gravis",
+              "Myositis, thyroid disease"
+            ]
+          },
+          {
+            label: "Structural",
+            tone: "decision",
+            steps: [
+              "Head and neck cancer",
+              "Zenker diverticulum",
+              "Radiotherapy fibrosis, osteophytes"
+            ]
+          },
+          {
+            label: "Drugs",
+            tone: "neutral",
+            steps: [
+              "Antipsychotics, benzodiazepines",
+              "Opioids",
+              "Anticholinergics (dry mouth)"
+            ]
+          }
+        ]
+      }
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Oropharyngeal dysphagia** is trouble starting or safely transferring the swallow.",
+            "**Presbyphagia** is the slower but safe swallow of normal ageing.",
+            "**Aspiration** goes below the vocal cords; **silent aspiration** causes no cough.",
+            "Up to **half of acute stroke** patients are affected.",
+            "Indian community studies report **9.9% to 36.6%**, depending on method."
+          ]
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Stroke** is the main sudden cause.",
+            "**Parkinson disease, dementia and motor neurone disease** cause slow onset.",
+            "**Sarcopenic dysphagia** follows illness, fasting and bed rest.",
+            "**Myasthenia** gives dysphagia that worsens through the meal.",
+            "**Structural**: head and neck cancer, Zenker diverticulum, radiotherapy.",
+            "**Drugs**: antipsychotics, benzodiazepines, opioids and anticholinergics."
+          ]
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "The pharyngeal phase takes about **1 second** and is run by the medulla.",
+            "**Late laryngeal closure** lets thin liquid into the airway.",
+            "**Weak tongue and pharynx** leave residue that is aspirated later.",
+            "Pneumonia needs aspiration, a **dirty mouth** and a weak host.",
+            "Poor intake causes sarcopenia, which weakens the swallow further."
+          ]
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Cough, choking, **wet voice**, nasal regurgitation and drooling.",
+            "Hidden signs: meals over **30 minutes**, weight loss and repeated chest infection.",
+            "**Thin liquids worse** suggests a neuromuscular cause.",
+            "**Late regurgitation with bad breath** suggests Zenker diverticulum.",
+            "**EAT-10 of 3 or more** is abnormal."
+          ]
+        },
+        {
+          title: "Examination",
+          points: [
+            "Check **alertness** first; never test a drowsy patient by mouth.",
+            "Look at teeth, dentures, candida, tongue wasting and fasciculation.",
+            "Listen to voice, speech and **strength of cough**.",
+            "**Gag reflex** does not predict a safe swallow.",
+            "**Water swallow test**: cough, wet voice or stopping within 90 mL is a fail."
+          ]
+        },
+        {
+          title: "Investigations",
+          points: [
+            "CBC, glucose, creatinine, electrolytes, TSH, B12 and chest X-ray.",
+            "**MNA-SF** for nutrition; albumin is not a nutrition test.",
+            "**VFSS or FEES** is the instrumental test of choice.",
+            "**Barium swallow before endoscopy** if a pouch is suspected.",
+            "MRI brain, AChR antibody, CK or ENT endoscopy as the signs direct."
+          ]
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Treat the cause and **stop sedating drugs**.",
+            "Sit **upright at 90 degrees** and stay up for 30 minutes after food.",
+            "Small sips and bites, quiet room, no rushing.",
+            "**Oral hygiene** at least twice daily; remove dentures at night.",
+            "Speech-language pathologist for **chin tuck, head turn and exercises**.",
+            "**Least restrictive** safe texture; never crush modified-release tablets."
+          ]
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Thickened fluids** cut aspiration, but fewer pneumonias or deaths are not proven.",
+            "Give about **30 kcal/kg/day** and at least 1 g/kg/day protein.",
+            "**NG tube** if unsafe; **PEG** if needed beyond about 4 weeks.",
+            "**Advanced dementia**: careful hand feeding, not PEG.",
+            "**Levodopa** 45-60 minutes and **pyridostigmine** 30-60 minutes before meals."
+          ]
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Stroke**: swallow screen before any food, drink or tablet.",
+            "**Choking**: 5 back blows, then 5 abdominal thrusts; CPR if unresponsive.",
+            "**Aspiration pneumonia**: amoxicillin-clavulanate 1.2 g IV every 8 hours for 5-7 days.",
+            "**Refeeding risk**: thiamine first, start about 10 kcal/kg/day, check phosphate daily."
+          ]
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "**ENT urgently** for hoarseness over 3 weeks, neck mass or painful progression.",
+            "**Neurology** for new bulbar signs or fatigable weakness.",
+            "Review weight, chest, mouth, hydration and carer in **1-2 weeks**.",
+            "Give **influenza and pneumococcal** vaccines.",
+            "Link to **NPHCE** clinics and home care."
+          ]
+        }
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: [
+            "Drug",
+            "Dose and route",
+            "Duration",
+            "Key side effects / cautions"
+          ],
+          rows: [
+            [
+              "Pyridostigmine",
+              "30-60 mg orally every 4-6 hours before meals",
+              "Long term, by neurologist",
+              "Diarrhoea, bradycardia; avoid in obstruction"
+            ],
+            [
+              "Levodopa-carbidopa",
+              "100/25 mg orally three times daily",
+              "Long term; never stop suddenly",
+              "Nausea, low BP, dyskinesia"
+            ],
+            [
+              "Glycopyrrolate",
+              "1 mg orally two to three times daily",
+              "Review at 1-2 weeks",
+              "Constipation, retention"
+            ],
+            [
+              "Amoxicillin-clavulanate",
+              "1.2 g IV every 8 hours",
+              "5-7 days in total",
+              "Diarrhoea, cholestasis, allergy"
+            ],
+            [
+              "Thiamine",
+              "200-300 mg daily",
+              "First 10 days of refeeding",
+              "Rare IV anaphylaxis"
+            ]
+          ]
+        },
+        {
+          heading: "Oropharyngeal or oesophageal?",
+          columns: [
+            "Feature",
+            "Oropharyngeal",
+            "Oesophageal"
+          ],
+          rows: [
+            [
+              "Timing",
+              "Within 1 second",
+              "Seconds later"
+            ],
+            [
+              "Clue",
+              "Cough, wet voice",
+              "Sticks behind sternum"
+            ],
+            [
+              "Cause",
+              "Stroke, Parkinson disease",
+              "Cancer, stricture"
+            ],
+            [
+              "Test",
+              "VFSS or FEES",
+              "Endoscopy"
+            ]
+          ]
+        },
+        {
+          heading: "Tools and cut-offs",
+          columns: [
+            "Tool",
+            "Meaning"
+          ],
+          rows: [
+            [
+              "EAT-10",
+              "3 or more is abnormal"
+            ],
+            [
+              "Water swallow test",
+              "Cough or wet voice is a fail"
+            ],
+            [
+              "GUSS",
+              "0-9 severe, 20 normal"
+            ],
+            [
+              "PAS",
+              "6-8 aspiration, 8 silent"
+            ],
+            [
+              "MNA-SF",
+              "0-7 malnourished, 8-11 at risk"
+            ]
+          ]
+        }
+      ],
+      remember: [
+        "**Screen before you feed.**",
+        "**Gag is not a swallow test.**",
+        "**Turn to the weak side.**",
+        "**Clean mouth, clean lungs.**",
+        "**Thickener is an option, not a reflex.**",
+        "**Hand feeding, not PEG, in advanced dementia.**",
+        "**Barium before scope** for a pouch.",
+        "Repeated right lower lobe pneumonia: think **silent aspiration**."
+      ]
+    }
+  },
 };
 
 export default revision;
