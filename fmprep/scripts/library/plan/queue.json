@@ -4102,5 +4102,4805 @@
   "frequency": "uncommon",
   "scope": "Assessment, advice",
   "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "contraception-counselling-choice",
+  "title": "Choosing a Contraceptive: A Structured Counselling Visit",
+  "frequency": "core",
+  "scope": "GATHER, tiered effectiveness, newlywed, spacing, over-40 cases, myths, partner; leave MEC tables to contraception",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "lumbar-canal-stenosis",
+  "title": "Lumbar Canal Stenosis",
+  "frequency": "core",
+  "scope": "Neurogenic versus vascular claudication, shopping-trolley sign, MRI, exercise, surgery decision; leave radiculopathy to neurology",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "newborn-examination",
+  "title": "Head-to-Toe Newborn Examination and Discharge Check",
+  "frequency": "core",
+  "scope": "Normal variants, hips, heart, red reflex, pulse oximetry screen, weight loss, warning advice; leave illness signs to newborn care",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "antihypertensives-pregnancy",
+  "title": "Antihypertensive Drugs in Pregnancy and Postpartum",
+  "frequency": "core",
+  "scope": "Labetalol, nifedipine, methyldopa doses, acute control, breastfeeding choice, CHIPS and CHAP; leave diagnosis to hypertensive disorders",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "metformin-practice",
+  "title": "Metformin in Practice",
+  "frequency": "core",
+  "scope": "Dose titration, extended release, GI intolerance, eGFR limits, B12, contrast, lactic acidosis, non-diabetic uses",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "acute-angle-closure",
+  "title": "Acute Angle-Closure Glaucoma",
+  "frequency": "core",
+  "scope": "Pain with vomiting, mid-dilated pupil, drug triggers, acetazolamide, laser, fellow eye; leave open-angle disease to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "cbc-peripheral-smear",
+  "title": "Reading the Complete Blood Count and Peripheral Smear",
+  "frequency": "core",
+  "scope": "Indices, RDW, Mentzer index, smear clues, analyser flags, a stepwise report reading; leave the work-up of pancytopenia and individual anaemias to their own topics",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "bp-measurement-home-ambulatory",
+  "title": "Home, Ambulatory and Office BP Measurement",
+  "frequency": "core",
+  "scope": "Correct technique, validated devices, cuff size, white-coat and masked hypertension, ABPM report reading; leave staging and drugs to hypertension",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "haemorrhoids",
+  "title": "Haemorrhoids: Office and Surgical Treatment",
+  "frequency": "core",
+  "scope": "Grades, fibre, venotonics, banding, thrombosed pile, pregnancy, surgery types; leave other causes of rectal bleeding to anorectal overview",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "ckd-diet",
+  "title": "Diet in Chronic Kidney Disease: Indian Plates",
+  "frequency": "core",
+  "scope": "Protein, salt, potassium leaching, phosphate additives, dal and fruit advice, malnutrition, dialysis difference; leave staging to CKD",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "multimorbidity",
+  "title": "Caring for the Patient with Multimorbidity",
+  "frequency": "core",
+  "scope": "Treatment burden, conflicting guidelines, prioritising goals, consolidated visits, care plan; leave polypharmacy tools to geriatrics and chronic care model to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "monsoon-fever-test-timing",
+  "title": "Monsoon Fever Clinic: Ordering Tests by Day of Illness",
+  "frequency": "core",
+  "scope": "NS1, RDT, IgM timing, CBC trends, co-infection, cost-aware panels, daily review; leave each infection's treatment to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "screening-schedule-adult",
+  "title": "Periodic Health Examination: What to Check at Each Age",
+  "frequency": "core",
+  "scope": "Age-sex table, evidence, Indian programme, tests to avoid, visit plan; leave screening theory to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "physiology-ageing-atypical",
+  "title": "Normal Ageing and Atypical Presentation of Illness",
+  "frequency": "core",
+  "scope": "System-wise age change, homeostenosis, silent MI, afebrile infection, lab ranges in the old, drug handling; leave assessment tools to CGA",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "poisoning-general-approach",
+  "title": "The Unknown Poisoning: Toxidromes and General Approach",
+  "frequency": "core",
+  "scope": "ABCDE, toxidrome table, decontamination limits, bedside tests, poison centre call; leave specific poisons to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "generalised-anxiety",
+  "title": "Generalised Anxiety Disorder",
+  "frequency": "core",
+  "scope": "Worry pattern, GAD-7 use, somatic masks, SSRIs, pregabalin, CBT, benzodiazepine limits; leave panic to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "tb-diagnostic-tests",
+  "title": "TB Diagnostics: Smear, CBNAAT, Truenat, LPA and Culture",
+  "frequency": "core",
+  "scope": "What each test shows, sample collection, trace result, turnaround, NTEP algorithm, IGRA misuse; leave treatment to TB topics",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "gerd-refractory",
+  "title": "GERD: PPI Trial, Refractory Symptoms and Extra-Oesophageal Reflux",
+  "frequency": "core",
+  "scope": "Alarm features, dosing time, step-down, P-CABs, hiatus hernia, pH testing, surgery; leave ulcer disease to acid peptic topic",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "migraine-women",
+  "title": "Migraine in Women: Menstrual, Pregnancy and Contraception Issues",
+  "frequency": "core",
+  "scope": "Menstrual pattern, aura and oestrogen, pregnancy-safe drugs, lactation, menopause; leave general therapy to migraine",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "cellulitis-mimics-stasis",
+  "title": "Stasis Dermatitis and the Red Leg That Is Not Cellulitis",
+  "frequency": "core",
+  "scope": "Bilateral red legs, lipodermatosclerosis, contact allergy, compression, ALT-70, antibiotic restraint; leave cellulitis drugs to infectious",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "contraception-medical-conditions",
+  "title": "Contraception in Women with Medical Disease",
+  "frequency": "core",
+  "scope": "Diabetes, hypertension, migraine, epilepsy, heart, TB drugs, HIV, obesity; worked MEC cases",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "systemic-lupus",
+  "title": "Systemic Lupus Erythematosus in Primary Care",
+  "frequency": "core",
+  "scope": "2019 criteria, ANA use, hydroxychloroquine, flare versus infection, sun, contraception, vaccines; leave nephritis to renal",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "paediatric-pneumonia",
+  "title": "Pneumonia in Children",
+  "frequency": "core",
+  "scope": "WHO fast breathing, chest indrawing, amoxicillin DT, hypoxia, viral versus bacterial, empyema, SAANS",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "preeclampsia-prevention-screening",
+  "title": "Preventing Pre-eclampsia: Risk Screening, Aspirin and Calcium",
+  "frequency": "core",
+  "scope": "Risk list, dose and timing, ASPRE, PlGF, calcium separation from iron, counselling",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "sulfonylureas-pioglitazone-dpp4",
+  "title": "Sulfonylureas, Pioglitazone, Gliptins and Glitazars in Indian Practice",
+  "frequency": "core",
+  "scope": "Choice by patient, hypoglycaemia, oedema and fracture, bladder signal, CAROLINA, saroglitazar, low-cost regimens; leave algorithm to type 2 diabetes",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "bppv-epley",
+  "title": "Benign Paroxysmal Positional Vertigo and Repositioning",
+  "frequency": "core",
+  "scope": "Dix-Hallpike, Epley, lateral canal, no vestibular sedatives, recurrence, vitamin D; leave other vertigo to neurology",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "thrombocytopenia-itp",
+  "title": "Low Platelet Count and Immune Thrombocytopenia in Adults",
+  "frequency": "core",
+  "scope": "Pseudothrombocytopenia, causes beyond fever, bleeding risk by count, ITP first-line steroids/IVIG/TPO agonists, when to observe; leave febrile thrombocytopenia to infectious-fever",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "raas-inhibitors-practice",
+  "title": "ACE Inhibitors, ARBs and ARNI in Practice",
+  "frequency": "core",
+  "scope": "Choice, titration, cough, angioedema, creatinine and potassium checks, switching to sacubitril-valsartan, contraindications",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "anal-fissure",
+  "title": "Anal Fissure",
+  "frequency": "core",
+  "scope": "Acute versus chronic, sitz bath, diltiazem and nitrate, sphincterotomy, atypical fissure clues",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "ckd-drug-protection",
+  "title": "Slowing CKD: SGLT2 Inhibitors, RAAS Blockade and Finerenone",
+  "frequency": "core",
+  "scope": "CREDENCE, DAPA-CKD, FIDELIO, sequence, creatinine dip, potassium strategy; leave diabetic kidney diagnosis to endocrine",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "shared-decision-making",
+  "title": "Shared Decision-Making and Explaining Risk",
+  "frequency": "core",
+  "scope": "Three-talk model, absolute versus relative risk, NNT, icon arrays, decision aids, low-literacy settings; leave legal consent to ethics",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "severe-malaria",
+  "title": "Severe and Complicated Malaria",
+  "frequency": "core",
+  "scope": "WHO criteria, IV artesunate, pre-referral dose, hypoglycaemia, delayed haemolysis, exchange myths; leave uncomplicated regimens to malaria",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "vaccines-chronic-disease-immunocompromised",
+  "title": "Vaccination in Chronic Disease and Immunosuppression",
+  "frequency": "core",
+  "scope": "Live vaccine rules, steroids, biologics, transplant, asplenia, timing, household",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "injectable-implant-contraception",
+  "title": "DMPA Injections and Contraceptive Implants",
+  "frequency": "core",
+  "scope": "Antara, subcutaneous form, bone, bleeding, late dose, implant insertion and removal, return to fertility",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "hypertension-very-old",
+  "title": "Treating Hypertension After 80",
+  "frequency": "core",
+  "scope": "HYVET and SPRINT-senior, frailty-based targets, standing BP, drug choice, when to step down; leave general hypertension to cardiovascular",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "organophosphate-carbamate",
+  "title": "Organophosphate and Carbamate Poisoning",
+  "frequency": "core",
+  "scope": "Muscarinic, nicotinic and CNS signs, atropinisation endpoints, oximes debate, intermediate syndrome, delayed neuropathy, staff safety",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "treatment-resistant-depression",
+  "title": "Depression Not Getting Better",
+  "frequency": "core",
+  "scope": "Dose, duration, adherence, bipolar check, switching and augmentation steps, STAR*D, ECT/esketamine referral",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "first-line-att-drugs",
+  "title": "First-Line Anti-TB Drugs: Pharmacology, Dosing and Side Effects",
+  "frequency": "core",
+  "scope": "Weight bands, mechanism, interactions, optic and ear checks, pyridoxine, reintroduction overview; leave hepatitis detail to gastro",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "chronic-constipation",
+  "title": "Chronic Constipation in Adults: Subtypes and Stepwise Treatment",
+  "frequency": "core",
+  "scope": "Rome, transit versus dyssynergia, PEG, stimulant safety, prucalopride, biofeedback, opioid-induced; leave IBS to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "first-seizure-adult",
+  "title": "The First Unprovoked Seizure in an Adult",
+  "frequency": "core",
+  "scope": "Mimics, provoked causes, EEG and MRI, recurrence risk, treat or wait, safety advice; leave long-term drugs to antiepileptics",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "ankylosing-spondylitis",
+  "title": "Axial Spondyloarthritis",
+  "frequency": "core",
+  "scope": "Inflammatory back pain, HLA-B27 use, sacroiliac MRI, NSAID trial, TNF drugs, uveitis, exercises",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "antihistamines-practice",
+  "title": "Antihistamines in Practice",
+  "frequency": "core",
+  "scope": "Sedating versus newer, updosing in urticaria, pregnancy, elderly, driving, children, topical misuse",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "febrile-infant-under-3-months",
+  "title": "Fever in Infants Under Three Months",
+  "frequency": "core",
+  "scope": "Step-by-step risk rules, urine, blood, lumbar puncture, who goes home; leave older child fever to its topics",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "gdm-diet-insulin",
+  "title": "Treating Gestational Diabetes: Meal Plan, Metformin and Insulin",
+  "frequency": "core",
+  "scope": "Targets, glucometer plan, Indian meals, insulin start, growth scans, delivery timing; leave screening to GDM",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "sglt2-safety",
+  "title": "SGLT2 Inhibitors in Diabetes: Starting Safely",
+  "frequency": "core",
+  "scope": "Genital infection, volume, euglycaemic ketoacidosis, sick-day and surgical hold, eGFR; leave cardiac and renal outcomes to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "cataract-surgery-care",
+  "title": "Cataract Surgery: Timing, Lens Choice and After-Care",
+  "frequency": "core",
+  "scope": "Fitness, tamsulosin, phaco versus SICS, drops, red flags for endophthalmitis, posterior capsule haze",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "oral-iron-therapy",
+  "title": "Oral Iron Therapy: Choosing, Dosing and Treatment Failure",
+  "frequency": "core",
+  "scope": "Salts and elemental iron, alternate-day dosing, side effects, expected Hb response, refractory iron deficiency, when to go parenteral; leave IV iron in pregnancy to obstetrics",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "beta-blockers-practice",
+  "title": "Beta-Blockers in Practice",
+  "frequency": "core",
+  "scope": "Selectivity, indications by disease, asthma and diabetes concerns, heart rate goals, withdrawal, wrong uses",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "inguinal-hernia",
+  "title": "Inguinal and Femoral Hernia: Repair Choice and After-Care",
+  "frequency": "core",
+  "scope": "Watchful waiting, mesh, open versus laparoscopic, strangulation, chronic pain, lifting advice; leave classification to hernia overview",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "missed-pill-problems",
+  "title": "Pill Problems: Missed Pills, Breakthrough Bleeding and Interactions",
+  "frequency": "core",
+  "scope": "Rules, vomiting, rifampicin, spotting plan, when to change, centchroman; leave method facts to pill topic",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "egfr-acr-interpretation",
+  "title": "Interpreting Creatinine, eGFR, Cystatin C and Urine ACR",
+  "frequency": "core",
+  "scope": "Equations, muscle mass, dipstick versus ACR, transient albuminuria, KDIGO grid; leave urine microscopy to urinalysis",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "quaternary-prevention",
+  "title": "Quaternary Prevention, Overdiagnosis and Overtreatment",
+  "frequency": "core",
+  "scope": "Jamoulle's quadrant, health check packages, incidentalomas, Choosing Wisely India, protecting patients from excess medicine; leave screening criteria to preventive",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "vivax-radical-cure",
+  "title": "Vivax Relapse and Radical Cure",
+  "frequency": "core",
+  "scope": "Hypnozoites, primaquine courses, tafenoquine, G6PD testing, breastfeeding, relapse versus reinfection",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "physical-activity-guidelines",
+  "title": "Physical Activity: Guidelines and Prescription for Prevention",
+  "frequency": "core",
+  "scope": "WHO 2020, FITT, step counts, sedentary time, yoga, barriers, brief script; leave rehab to musculoskeletal",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "acute-monoarthritis",
+  "title": "The Acutely Hot Swollen Joint",
+  "frequency": "core",
+  "scope": "Septic until proven otherwise, crystals, haemarthrosis, aspiration, fluid table, same-day referral; leave septic arthritis therapy to infectious",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "growth-chart-interpretation",
+  "title": "Plotting and Reading Growth Charts",
+  "frequency": "core",
+  "scope": "WHO and IAP charts, Z-scores, velocity, crossing centiles, mid-parental height, worked cases; leave causes to growth topics",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "pregestational-diabetes",
+  "title": "Pregnancy in Women with Existing Diabetes",
+  "frequency": "core",
+  "scope": "Preconception HbA1c, drug switches, retina, folic acid, hypoglycaemia, labour, anomaly risk",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "diabetes-frail-elderly",
+  "title": "Diabetes in the Frail Older Adult",
+  "frequency": "core",
+  "scope": "Individual HbA1c goals, hypoglycaemia avoidance, simplifying insulin, drug choice, functional limits; leave adult targets and Ramadan to endocrine",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "antivenom-in-practice",
+  "title": "Giving Antivenom: Dose, Reactions and Repeat Decisions",
+  "frequency": "core",
+  "scope": "20-minute WBCT, 10-vial start, premedication, anaphylaxis handling, neostigmine, when to stop and transfer; leave species recognition to snakebite",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "insulin-technique-storage",
+  "title": "Insulin Injection Technique, Storage and Devices",
+  "frequency": "core",
+  "scope": "Syringe-vial matching U40/U100, pens, sites, lipohypertrophy, storage without fridge, sharps, teaching checklist",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "antidepressant-side-effects-stopping",
+  "title": "Stopping and Switching Antidepressants",
+  "frequency": "core",
+  "scope": "Discontinuation symptoms, tapering, relapse, cross-taper table, sexual and sodium effects; leave first choice to antidepressants",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "allergic-rhinitis-stepwise",
+  "title": "Allergic Rhinitis: Stepwise Drugs and Nasal Spray Technique",
+  "frequency": "core",
+  "scope": "ARIA, nasal steroid method, antihistamine, montelukast place, avoidance, children; leave immunotherapy to respiratory",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "heavy-menstrual-bleeding-treatment",
+  "title": "Medical Treatment of Heavy Menstrual Bleeding",
+  "frequency": "core",
+  "scope": "Tranexamic acid, LNG-IUS, NSAIDs, progestogen, acute bleed plan, anaemia; leave causes to AUB",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "iron-studies-interpretation",
+  "title": "Interpreting Ferritin and Iron Studies",
+  "frequency": "core",
+  "scope": "Ferritin, TSAT, TIBC, CRP effect, iron deficiency without anaemia, anaemia of inflammation, high ferritin and overload; leave treatment to the oral iron topic",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "calcium-channel-blockers-nitrates",
+  "title": "Calcium-Channel Blockers and Nitrates in Practice",
+  "frequency": "core",
+  "scope": "Amlodipine oedema, cilnidipine, diltiazem and verapamil hazards, nitrate-free interval, sublingual use, sildenafil interaction",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "suture-materials-techniques",
+  "title": "Suture Materials, Knots and Removal Times",
+  "frequency": "core",
+  "scope": "Absorbable versus not, size by site, needle types, glue and strips, removal table; leave wound assessment to wound care",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "sputum-negative-tb",
+  "title": "Suspected TB with Negative Sputum",
+  "frequency": "core",
+  "scope": "Repeat sampling, X-ray, induced sputum, antibiotic trial, mimics, clinical diagnosis; leave test principles to diagnostics",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "acute-pancreatitis",
+  "title": "Acute Pancreatitis: Diagnosis, Severity and Follow-up",
+  "frequency": "core",
+  "scope": "Revised Atlanta, causes, fluids, feeding, no routine antibiotics, collections, triglyceride pancreatitis, recurrence prevention",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "stroke-thrombolysis-thrombectomy",
+  "title": "Thrombolysis and Thrombectomy: Eligibility and After-Care",
+  "frequency": "core",
+  "scope": "Windows, tenecteplase, contraindications, BP limits, bleeding, hub-and-spoke referral; leave recognition to acute stroke",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "tinea-capitis-onychomycosis",
+  "title": "Tinea Capitis and Onychomycosis",
+  "frequency": "core",
+  "scope": "Kerion, KOH, griseofulvin versus terbinafine, nail dystrophy mimics, liver tests, contacts; leave body tinea to its topics",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "medical-expulsive-therapy",
+  "title": "Ureteric Colic: Analgesia, Expulsive Therapy and When to Intervene",
+  "frequency": "core",
+  "scope": "NSAID first, tamsulosin by size, CT, infected obstruction, ESWL/URS/PCNL basics; leave prevention to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "rotator-cuff-disorders",
+  "title": "Rotator Cuff Tendinopathy, Impingement and Tears",
+  "frequency": "core",
+  "scope": "Painful arc, tests, ultrasound use, exercise programme, injection, surgery; leave frozen shoulder to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "moderate-acute-malnutrition",
+  "title": "Moderate Malnutrition and Home Diet Rehabilitation",
+  "frequency": "core",
+  "scope": "MUAC, energy-dense Indian recipes, take-home ration, POSHAN, follow-up; leave SAM protocol to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "hypothyroidism-pregnancy",
+  "title": "Hypothyroidism in Pregnancy: TSH Targets and Dose Changes",
+  "frequency": "core",
+  "scope": "Trimester cut-offs, TPO antibodies, dose rise, monitoring, postpartum cut; leave Graves to endocrine",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "family-counselling-conference",
+  "title": "Family Counselling and the Family Conference",
+  "frequency": "core",
+  "scope": "When to convene, step-by-step conduct, levels of physician involvement, PRACTICE model, conflict and confidentiality; leave genogram and APGAR to the family-unit topic",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "dengue-high-risk-groups",
+  "title": "Dengue in Pregnancy, Infants, Elderly and Heart Disease",
+  "frequency": "core",
+  "scope": "Admission thresholds, fluid modification, delivery timing, antiplatelet handling, expanded dengue; leave standard phases to dengue",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "salt-sugar-transfat-nutrition-label",
+  "title": "Salt, Sugar, Trans Fat and Reading Food Labels",
+  "frequency": "core",
+  "scope": "Daily limits, hidden salt, oil choice, FSSAI, HFSS, eat-right; leave diet composition to balanced diet",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "hba1c-interpretation",
+  "title": "Interpreting HbA1c and Its Pitfalls",
+  "frequency": "core",
+  "scope": "Anaemia, haemoglobinopathy, CKD, discordance, NGSP, fructosamine, individual targets; leave CGM metrics to glucose monitoring",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "acute-chronic-rhinosinusitis",
+  "title": "Rhinosinusitis: Acute, Chronic and Complicated",
+  "frequency": "core",
+  "scope": "Viral versus bacterial, antibiotic timing, saline, CT, dental source, orbital spread; leave polyps to their topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "uterine-fibroids",
+  "title": "Uterine Fibroids",
+  "frequency": "core",
+  "scope": "FIGO site, symptoms, pregnancy, GnRH antagonists, embolisation, myomectomy, when to leave alone",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "thalassaemia-trait-hplc",
+  "title": "Thalassaemia Trait, HbE and the HPLC Report in Adults",
+  "frequency": "core",
+  "scope": "HbA2 cut-offs, iron deficiency confounders, HbE and HbD, partner testing and counselling before marriage or pregnancy; leave transfusion-dependent childhood disease to pediatrics",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "statin-intolerance",
+  "title": "Statin Side Effects and Intolerance",
+  "frequency": "core",
+  "scope": "Myalgia versus myopathy, CK, liver enzymes, new diabetes, nocebo, rechallenge, alternate-day dosing, substitutes; leave risk thresholds to dyslipidaemia",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "modern-dressings-npwt",
+  "title": "Choosing a Dressing: Foam, Alginate, Hydrocolloid, Silver and Vacuum",
+  "frequency": "core",
+  "scope": "Exudate-based table, cost, honey, debridement types, NPWT, change frequency; leave ulcer causes to non-healing ulcer",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "acute-functional-decline",
+  "title": "\"Suddenly Off Legs\": Acute Functional Decline in an Older Person",
+  "frequency": "core",
+  "scope": "Infection, drugs, retention, fracture, MI, subdural, metabolic causes; home work-up, admit or not",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "peri-arrest-arrhythmias",
+  "title": "Peri-Arrest Tachycardia and Bradycardia Algorithms",
+  "frequency": "core",
+  "scope": "Unstable features, synchronised cardioversion, adenosine, atropine, transcutaneous pacing; leave long-term rhythm care to cardiovascular",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "suicide-safety-planning",
+  "title": "Safety Planning After Suicidal Thoughts",
+  "frequency": "core",
+  "scope": "Stanley-Brown steps, means restriction for pesticides, follow-up calls, family, Tele-MANAS; leave assessment to suicide topic",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "nsaids-paracetamol-practice",
+  "title": "NSAIDs and Paracetamol in Practice",
+  "frequency": "core",
+  "scope": "Choice by GI, cardiac and renal risk, topical route, dose limit, FDC problems, nimesulide; leave GI protection to gastro",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "type1-diabetes-child",
+  "title": "Type 1 Diabetes in Children: Home and School",
+  "frequency": "core",
+  "scope": "Late presentation, starting insulin, school plan, hypoglycaemia, sick days, adolescence, screening; leave regimens to endocrine",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "threatened-incomplete-miscarriage",
+  "title": "Threatened, Missed and Incomplete Miscarriage",
+  "frequency": "core",
+  "scope": "Scan criteria, progesterone, expectant, misoprostol, evacuation, anti-D, grief; leave recurrent loss and ectopic to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "bph-drugs",
+  "title": "Drugs for BPH: Alpha-Blockers, 5-ARIs and Combinations",
+  "frequency": "core",
+  "scope": "IPSS choice, postural drop, floppy iris, PSA halving, sexual effects, tadalafil, MTOPS and CombAT; leave LUTS work-up to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "endometriosis-adenomyosis",
+  "title": "Endometriosis and Adenomyosis",
+  "frequency": "core",
+  "scope": "Delay, exam, scan, empirical therapy, dienogest, fertility, surgery, recurrence",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "inhaled-steroids-bronchodilators",
+  "title": "Inhaled Steroids and Bronchodilators: Drug Choice in Airway Disease",
+  "frequency": "core",
+  "scope": "SABA, LABA, LAMA, ICS dose equivalence, side effects, FDCs in India, SMART concept; leave device technique to inhaler devices",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "food-poisoning-adult-gastroenteritis",
+  "title": "Food Poisoning and Acute Gastroenteritis in Adults",
+  "frequency": "core",
+  "scope": "Incubation-based clues, stool test need, oral fluids, antibiotic restraint, notification; leave dysentery and children to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "stroke-young",
+  "title": "Stroke in the Young",
+  "frequency": "core",
+  "scope": "Dissection, rheumatic heart, venous, APLA, vasculitis, drugs, homocysteine, tests by yield; leave secondary prevention to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "herpes-simplex-skin",
+  "title": "Herpes Simplex: Lips, Genitals, Finger and Eczema Herpeticum",
+  "frequency": "core",
+  "scope": "Primary versus recurrent, episodic and suppressive therapy, counselling, whitlow, emergency spread; leave eye and neonate elsewhere",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "newly-diagnosed-diabetes-visit",
+  "title": "The First Visit and the Annual Review in Type 2 Diabetes",
+  "frequency": "core",
+  "scope": "Baseline tests, education order, complication calendar, vaccination, ABCs, follow-up template",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "corneal-foreign-body-abrasion",
+  "title": "Corneal Abrasion and Foreign Body Removal",
+  "frequency": "core",
+  "scope": "Fluorescein, eversion, needle removal, no patch, no steroid or anaesthetic drops, arc eye; leave ulcer to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "community-oriented-primary-care",
+  "title": "Community-Oriented Primary Care and Community Diagnosis",
+  "frequency": "core",
+  "scope": "COPC steps, defining the denominator, family folder survey, priority setting, intervention and evaluation around one practice",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "herpes-zoster-adult",
+  "title": "Herpes Zoster and Its Prevention",
+  "frequency": "core",
+  "scope": "Prodrome, antivirals within 72 hours, pain, disseminated disease, recombinant vaccine, contacts; leave eye disease to eye-ent",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "road-safety",
+  "title": "Road Traffic Injuries: Epidemiology and Prevention",
+  "frequency": "core",
+  "scope": "Haddon matrix, helmets, law, golden hour, cashless scheme, black spots; leave other accidents to injury topic",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "sickle-cell-adult",
+  "title": "Sickle Cell Disease in Adults and the National Elimination Mission",
+  "frequency": "core",
+  "scope": "Solubility test/HPLC, pain crisis, acute chest syndrome, hydroxyurea, vaccines, colour cards and the 2023 mission; leave newborn and childhood care to pediatrics",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "troponin-natriuretic-interpretation",
+  "title": "Interpreting Troponin and Natriuretic Peptides",
+  "frequency": "core",
+  "scope": "Myocardial injury versus infarction, kits and timing, CKD and sepsis, BNP age cut-offs, obesity and ARNI effects",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "venous-ulcer-compression",
+  "title": "Venous Leg Ulcer and Compression Therapy",
+  "frequency": "core",
+  "scope": "ABI first, four-layer and short-stretch, stocking classes, eczema, ablation EVRA; leave varicose diagnosis to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "methotrexate-hydroxychloroquine",
+  "title": "Methotrexate and Hydroxychloroquine: Safe Prescribing",
+  "frequency": "core",
+  "scope": "Weekly-dose errors, folic acid, alcohol, conception, lung, eye screening dose, interactions; leave monitoring calendar to DMARD topic",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "antibiotics-children-common",
+  "title": "Rational Antibiotics for Common Childhood Infections",
+  "frequency": "core",
+  "scope": "Weight-based table, when none needed, taste and formulation, dental staining, combination misuse; leave general dosing to prescribing topic",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "medical-abortion-practice",
+  "title": "Medical Abortion: Regimen, Follow-up and Complications",
+  "frequency": "core",
+  "scope": "Mifepristone-misoprostol to 9 weeks, bleeding advice, failure, self-use of pills, contraception; leave the Act to MTP topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "primary-dysmenorrhoea",
+  "title": "Period Pain in Adolescents and Young Women",
+  "frequency": "core",
+  "scope": "NSAID timing, pills, heat, exercise, when to scan, school absence; leave endometriosis to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "pain-older-adult",
+  "title": "Managing Persistent Pain in Older Adults",
+  "frequency": "core",
+  "scope": "PAINAD, paracetamol, topical agents, NSAID hazards, low-dose opioid, non-drug care; leave morphine rules to palliative care",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "choking-adult-child",
+  "title": "Choking: Recognition and Relief at Every Age",
+  "frequency": "core",
+  "scope": "Mild versus severe, back blows, thrusts, infant and pregnant variation, unresponsive victim, teaching families; leave bronchial foreign body to pediatrics",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "perinatal-psychotropics",
+  "title": "Psychotropic Drugs in Pregnancy and Breastfeeding",
+  "frequency": "core",
+  "scope": "Risk balance, SSRIs, lithium, valproate ban, neonatal adaptation, planning; leave diagnosis to perinatal mental health",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "psa-interpretation",
+  "title": "Interpreting a Raised PSA",
+  "frequency": "core",
+  "scope": "Causes, age ranges, density, repeat test, MRI before biopsy, counselling; leave cancer treatment to prostate cancer",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "levothyroxine-practice",
+  "title": "Levothyroxine Therapy: Dosing, Absorption and Persistent Symptoms",
+  "frequency": "core",
+  "scope": "Weight-based start, elderly and IHD, timing, interactions, brand change, high TSH on treatment, T3 debate",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "retinopathy-prematurity-leukocoria",
+  "title": "White Pupil and Retinopathy of Prematurity",
+  "frequency": "core",
+  "scope": "Red reflex test, retinoblastoma, congenital cataract, ROP screening dates, referral urgency",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "flank-pain",
+  "title": "Flank Pain",
+  "frequency": "core",
+  "scope": "Renal colic, pyelonephritis, zoster, muscular pain, aortic aneurysm, retrocaecal appendix; examination, urine dip, ultrasound versus CT; leave stone management to renal-urology",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "critical-appraisal-rct",
+  "title": "Critical Appraisal of a Randomised Controlled Trial",
+  "frequency": "core",
+  "scope": "Validity, randomisation, blinding, ITT, effect size, applicability, CONSORT, a worked paper; leave basic PICO and test statistics to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "young-hypertension",
+  "title": "Hypertension in Adults Under 40",
+  "frequency": "core",
+  "scope": "Isolated systolic, lifestyle and drug causes, when to hunt secondary causes, treatment threshold, women planning pregnancy; leave secondary disease detail to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "asthma-triggers-action-plan",
+  "title": "Asthma Trigger Control and the Written Action Plan",
+  "frequency": "core",
+  "scope": "House dust, pets, Diwali smoke, cold drinks myth, zones, reliever-count alarm, school and work; leave GINA steps to asthma",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "hepatitis-b-serology-carrier",
+  "title": "The HBsAg-Positive Patient: Serology and Counselling",
+  "frequency": "core",
+  "scope": "Marker patterns, occult infection, household steps, job and marriage issues, follow-up interval; leave antiviral therapy to chronic hepatitis B",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "hiv-primary-care",
+  "title": "Long-Term Primary Care of People Living with HIV",
+  "frequency": "core",
+  "scope": "Linkage to ART centre, annual checks, lipids, cervical screening, vaccines, conception, stigma; leave regimens to HIV topic",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "dysphagia-spasticity-stroke",
+  "title": "After Stroke: Swallowing, Spasticity, Shoulder Pain and Mood",
+  "frequency": "core",
+  "scope": "Bedside swallow, thickened feeds, baclofen and botulinum, central pain, depression, bladder; leave therapy planning to rehabilitation",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "early-ra-treat-to-target",
+  "title": "Early Rheumatoid Arthritis and Treat-to-Target",
+  "frequency": "core",
+  "scope": "Window, 2010 criteria, DAS28/CDAI worked score, bridging steroid, referral speed; leave drug monitoring to RA topic",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "diabetic-foot-infection",
+  "title": "Diabetic Foot Infection and Osteomyelitis",
+  "frequency": "core",
+  "scope": "IWGDF grade, probe-to-bone, culture, antibiotics, X-ray and MRI, drainage, revascularise; leave ulcer offloading to diabetic foot ulcer",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "isotretinoin-practice",
+  "title": "Prescribing Isotretinoin Safely",
+  "frequency": "core",
+  "scope": "Dose and cumulative target, pregnancy prevention, lipids, mood, dryness, low-dose use, procedures; leave acne ladder to acne",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "croup",
+  "title": "Croup",
+  "frequency": "core",
+  "scope": "Westley score, single dexamethasone, adrenaline, home care, bacterial tracheitis; leave other stridor to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "normal-labour-delivery-conduct",
+  "title": "Conducting a Normal Delivery and Active Third Stage",
+  "frequency": "core",
+  "scope": "Second stage, hands technique, delayed clamping, AMTSL, immediate newborn, documentation; leave partograph to labour topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "pcos-long-term-care",
+  "title": "Metabolic and Fertility Care in PCOS",
+  "frequency": "core",
+  "scope": "Glucose test, lipids, mood, letrozole, metformin, inositol evidence, endometrium; leave criteria to PCOS",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "vector-borne-programme-control",
+  "title": "Mosquito Control at Home and in the Community",
+  "frequency": "core",
+  "scope": "Breeding sites, larvicide, nets, repellents by age, IRS, Wolbachia, community drive; leave clinical disease to infectious",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "antithyroid-drugs",
+  "title": "Antithyroid Drugs in Practice",
+  "frequency": "core",
+  "scope": "Carbimazole versus PTU, titration, agranulocytosis plan, liver toxicity, beta-blockade, pregnancy switch, relapse; leave radioiodine choice to Graves",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "ophthalmia-neonatorum-nld-block",
+  "title": "Sticky Eye in Newborn and Blocked Tear Duct",
+  "frequency": "core",
+  "scope": "Gonococcal and chlamydial timing, systemic therapy, massage, probing age, glaucoma warning",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "nephrotic-syndrome-adult",
+  "title": "Nephrotic Syndrome in Adults",
+  "frequency": "core",
+  "scope": "Membranous, minimal change, FSGS, amyloid, PLA2R, oedema, clots, infection, steroid monitoring; leave childhood disease to pediatrics",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "last-days-of-life-home",
+  "title": "Care in the Last Days of Life at Home",
+  "frequency": "core",
+  "scope": "Recognising dying, anticipatory drugs, subcutaneous route, mouth care, family teaching, after-death steps; leave directives law to end-of-life decisions",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "chest-pain-emergency-room",
+  "title": "Acute Chest Pain in the Emergency Room: Rule-Out Pathways",
+  "frequency": "core",
+  "scope": "Killer six, HEART score, serial troponin, aortic risk, PE rules, safe discharge; leave ACS treatment to cardiovascular",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "adolescent-depression-self-harm",
+  "title": "Depression and Self-Harm in Adolescents",
+  "frequency": "core",
+  "scope": "Irritable mood, exam pressure, bullying, confidentiality, fluoxetine, black-box advice, school link",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "pelvic-inflammatory-disease",
+  "title": "Pelvic Inflammatory Disease",
+  "frequency": "core",
+  "scope": "Low threshold, regimens, IUCD in place, abscess, partner, infertility, Fitz-Hugh-Curtis; leave discharge syndromes to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "vertebral-compression-fracture",
+  "title": "Vertebral Compression Fracture",
+  "frequency": "core",
+  "scope": "Silent height loss, benign versus malignant versus TB, bracing, analgesia, calcitonin, vertebroplasty evidence",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "hfmd-child",
+  "title": "Hand, Foot and Mouth Disease and Viral Exanthems of Toddlers",
+  "frequency": "core",
+  "scope": "Coxsackie types, roseola, fifth disease, feeding, school exclusion, danger signs; leave measles and varicella to rash topics",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "caesarean-aftercare",
+  "title": "Caesarean Section: Indications, Rates and Home Care",
+  "frequency": "core",
+  "scope": "Robson groups, wound, pain, lifting, clots, spacing, driving, myths; leave later birth choice to VBAC",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "facial-puffiness-generalised-oedema",
+  "title": "Facial Puffiness and Generalised Oedema",
+  "frequency": "core",
+  "scope": "Renal, cardiac, hepatic, hypothyroid, drug, allergic and nutritional causes with bedside separation and first tests; leave isolated leg swelling to its own topics",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "premature-cad-indians",
+  "title": "Premature Coronary Disease in Indians",
+  "frequency": "core",
+  "scope": "Young MI, tobacco, Lp(a), family screening, risk enhancers, non-atheromatous causes; leave acute treatment to ACS",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "nipple-discharge",
+  "title": "Nipple Discharge and Nipple Changes",
+  "frequency": "core",
+  "scope": "Colour and duct number, eczema versus Paget, duct ectasia, papilloma, imaging; leave galactorrhoea to gynaecology",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "sample-size-sampling",
+  "title": "Sample Size and Sampling for the DNB Thesis",
+  "frequency": "core",
+  "scope": "Formulae for means and proportions, power, design effect, sampling methods, worked examples; leave tests of significance to biostatistics",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "fluoroquinolones-macrolides",
+  "title": "Fluoroquinolones and Macrolides: Right Use, Hazards and Misuse",
+  "frequency": "core",
+  "scope": "TB masking, tendon, QT, dysglycaemia, azithromycin overuse, resistance, better choices",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "water-testing-purification-home",
+  "title": "Making Water Safe at Home",
+  "frequency": "core",
+  "scope": "Boil, chlorine calculation, filter types, arsenic and fluoride, residual test, travel; leave community sanitation to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "thyroid-nodule-tirads-bethesda",
+  "title": "Thyroid Nodule Work-up: TI-RADS and Bethesda Reports",
+  "frequency": "core",
+  "scope": "TSH first, ultrasound score, FNAC threshold, each Bethesda class, follow-up, incidental nodules; leave cancer care to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "blunt-penetrating-eye-injury",
+  "title": "Blunt and Penetrating Eye Injury",
+  "frequency": "core",
+  "scope": "Hyphaema, open globe shield, blow-out, cracker injury, sympathetic ophthalmia; leave chemicals to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "cough-variant-uacs-gerd",
+  "title": "Chronic Cough with a Normal X-ray",
+  "frequency": "core",
+  "scope": "Cough-variant asthma, upper airway cough, reflux, ACE inhibitor, eosinophilic bronchitis, sequential trials, refractory cough; leave TB screening to cough approach",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "hepatitis-a-e",
+  "title": "Hepatitis A and E: Course, Diet Myths and Prevention",
+  "frequency": "core",
+  "scope": "Adult hepatitis A, HEV in pregnancy and cirrhosis, danger signs, restrictions unnecessary, vaccines, outbreak steps",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "alzheimer-disease-treatment",
+  "title": "Alzheimer's Disease: Diagnosis and Drug Treatment",
+  "frequency": "core",
+  "scope": "Stages, donepezil, memantine, biomarkers, anti-amyloid antibodies, stopping drugs; leave caregiver care and behaviour to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "insect-bite-papular-urticaria",
+  "title": "Insect Bites, Papular Urticaria and Paederus Dermatitis",
+  "frequency": "core",
+  "scope": "Child itch pattern, blister beetle, bed bugs, treatment, house measures, tick; leave venomous stings to emergency",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "chronic-pelvic-pain-women",
+  "title": "Chronic Pelvic Pain in Women",
+  "frequency": "core",
+  "scope": "Gynae, bowel, bladder, muscle and nerve sources, exam, congestion, staged treatment",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "asymptomatic-bacteriuria-pyuria",
+  "title": "Asymptomatic Bacteriuria and Sterile Pyuria",
+  "frequency": "core",
+  "scope": "Who to treat, TB, stones, NSAIDs, confused older patients, culture reading; leave pregnancy to obstetrics",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "spinal-tuberculosis",
+  "title": "Tuberculosis of the Spine and Joints",
+  "frequency": "core",
+  "scope": "Night pain, gibbus, MRI, biopsy, ATT duration, bracing, deficit, hip and knee TB; leave ATT pharmacology to respiratory",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "measles-child",
+  "title": "Measles: Case Care, Vitamin A and Elimination",
+  "frequency": "core",
+  "scope": "Complications, dose of vitamin A, contacts, MR campaign, fever-rash surveillance, SSPE",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "postpartum-warning-visits",
+  "title": "Common Postpartum Problems at Home",
+  "frequency": "core",
+  "scope": "Lochia, backache, piles, hair loss, constipation, diet taboos, sex, exercise; leave infection and mood to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "goals-of-care-conversation",
+  "title": "Goals-of-Care Conversations in Serious Illness",
+  "frequency": "core",
+  "scope": "Surprise question, SPICT, Serious Illness guide phrases, prognosis talk, documentation; leave SPIKES to breaking bad news",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "acute-breathlessness-emergency",
+  "title": "The Acutely Breathless Adult: First Ten Minutes",
+  "frequency": "core",
+  "scope": "Upright, oxygen, wheeze versus crackles versus clear chest, point-of-care tools, NIV start, simultaneous treatment; leave disease protocols to respiratory",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "relapse-prevention-alcohol",
+  "title": "Medicines for Alcohol Relapse Prevention",
+  "frequency": "core",
+  "scope": "Naltrexone, acamprosate, disulfiram consent and reaction, baclofen, liver limits, AA, follow-up; leave withdrawal to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "memory-complaints",
+  "title": "\"I Am Forgetting Things\": The Memory Complaint",
+  "frequency": "core",
+  "scope": "Normal ageing, depression, sleep loss, B12, thyroid, drugs, alcohol, brief cognitive test and collateral history; leave established dementia care to neurology and geriatrics",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "ventricular-atrial-ectopics",
+  "title": "Ectopic Beats: Atrial and Ventricular",
+  "frequency": "core",
+  "scope": "ECG recognition, PVC burden, echo, triggers, reassurance, beta-blocker, cardiomyopathy risk",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "surgical-site-infection",
+  "title": "Surgical Site Infection and Antibiotic Prophylaxis",
+  "frequency": "core",
+  "scope": "CDC classes, single-dose timing, prevention bundle, opening the wound, port-site mycobacteria",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "menopausal-hormone-practice",
+  "title": "Prescribing Hormone Therapy: Regimens, Risks and Stopping",
+  "frequency": "core",
+  "scope": "Route, uterus, WHI timing, contraindications, bleeding on therapy, tibolone, review; leave diagnosis to menopause",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "osteoporosis-drug-treatment",
+  "title": "Osteoporosis Drugs: Bisphosphonates, Denosumab and Anabolics",
+  "frequency": "core",
+  "scope": "FRAX, who to treat, zoledronate practice, drug holiday, jaw and femur events, rebound after denosumab, teriparatide; leave diagnosis to msk",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "acute-otitis-media-watchful",
+  "title": "Earache: From Otitis Media to Referred Pain",
+  "frequency": "core",
+  "scope": "Watchful waiting, amoxicillin dose, referred dental and throat pain, bullous myringitis; leave chronic discharge to CSOM",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "long-case-presentation",
+  "title": "The Family Medicine Long Case: Presenting a Family, Not a Disease",
+  "frequency": "core",
+  "scope": "History order, family and environment assessment, triaxial diagnosis, problem list, management plan, common examiner questions",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "beta-lactams-practice",
+  "title": "Penicillins and Cephalosporins in Clinic Practice",
+  "frequency": "core",
+  "scope": "Spectrum by generation, amoxicillin dosing, clavulanate use, cefixime misuse, injections; leave allergy testing to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "causation-association-bias",
+  "title": "Association, Causation, Bias and Confounding",
+  "frequency": "core",
+  "scope": "Hill criteria, bias types, confounding control, effect modification, worked examples; leave study designs to their topic",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "scaphoid-fracture",
+  "title": "Scaphoid and Carpal Injuries",
+  "frequency": "core",
+  "scope": "Snuffbox pain, normal first film, immobilise, non-union, lunate dislocation, follow-up plan",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "paediatric-uti",
+  "title": "First Urinary Infection in a Child",
+  "frequency": "core",
+  "scope": "Sample collection, dipstick by age, oral cefixime, scan need, bowel habits; leave reflux to renal",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "abnormal-liquor",
+  "title": "Oligohydramnios and Polyhydramnios",
+  "frequency": "core",
+  "scope": "AFI and pocket, causes, hydration, diabetes, anomaly, delivery decisions",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "stress-incontinence",
+  "title": "Stress Incontinence in Women",
+  "frequency": "core",
+  "scope": "Cough test, pelvic floor training, duloxetine, pessary, sling surgery, mixed leakage; leave urge symptoms to overactive bladder",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "cough-syrups-mucolytics",
+  "title": "Cough Medicines: What Works and What Harms",
+  "frequency": "core",
+  "scope": "Codeine, dextromethorphan, ambroxol, combinations banned, DEG contamination, under-fives ban, honey; leave cause-based treatment to cough topics",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "fib4-fibroscan",
+  "title": "Non-Invasive Fibrosis Tests: FIB-4, APRI and FibroScan",
+  "frequency": "core",
+  "scope": "Calculation, age cut-offs, two-step pathway, confounders, referral level; leave fatty liver treatment to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "reversible-dementia-nph",
+  "title": "Reversible Dementia and Normal Pressure Hydrocephalus",
+  "frequency": "core",
+  "scope": "B12, thyroid, syphilis, subdural, depression, drugs, gait-bladder-memory triad, tap test",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "lepra-reactions-disability-care",
+  "title": "Leprosy Reactions, Nerve Function and Disability Care",
+  "frequency": "core",
+  "scope": "Type 1 and 2, prednisolone course, thalidomide, voluntary muscle test, self-care, footwear, reconstructive surgery; leave MDT to leprosy",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "haemolytic-anaemia-g6pd",
+  "title": "Haemolytic Anaemia and G6PD Deficiency",
+  "frequency": "core",
+  "scope": "Haemolysis markers, Coombs test, autoimmune and drug causes, G6PD crises, unsafe drugs list, testing before primaquine; leave thalassaemia and sickle disease to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "post-pci-cabg-primary-care",
+  "title": "Primary Care After Stenting or Bypass Surgery",
+  "frequency": "core",
+  "scope": "Wound and graft leg, DAPT continuity, recurrent pain, dental and surgery planning, return to work; leave secondary prevention drugs to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "post-operative-fever",
+  "title": "Fever After an Operation",
+  "frequency": "core",
+  "scope": "Day-wise Ws, atelectasis myth, line, urine, wound, clot, drug, leak; leave home complications to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "genitourinary-syndrome-menopause",
+  "title": "Genitourinary Syndrome of Menopause",
+  "frequency": "core",
+  "scope": "Dryness, urgency, recurrent infection, vaginal oestrogen safety, moisturiser, ospemifene",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "four-principles-ethical-dilemma",
+  "title": "Working Through an Ethical Dilemma: Four Principles and Four Boxes",
+  "frequency": "core",
+  "scope": "Beauchamp-Childress, Jonsen grid, worked OPD dilemmas, ethics committee; leave NMC rules to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "hyperkalaemia-emergency",
+  "title": "Severe Hyperkalaemia: ECG Changes and Emergency Treatment",
+  "frequency": "core",
+  "scope": "Calcium, insulin-dextrose, salbutamol, binders, dialysis triggers, pseudohyperkalaemia, post-treatment monitoring; leave chronic control to renal",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "vitamin-d-toxicity",
+  "title": "Vitamin D and Calcium Supplements: Correct Use and Toxicity",
+  "frequency": "core",
+  "scope": "Megadose injections, preparations, calcium salts, hypervitaminosis presentation, treatment, monitoring; leave deficiency diagnosis to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "nms-serotonin-syndrome",
+  "title": "Neuroleptic Malignant and Serotonin Syndromes",
+  "frequency": "core",
+  "scope": "Comparison table, causative combinations, stop drugs, cooling, cyproheptadine, bromocriptine, rechallenge",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "ototoxicity-noise-loss",
+  "title": "Noise-Induced and Drug-Induced Hearing Loss",
+  "frequency": "core",
+  "scope": "4 kHz notch, earphones, aminoglycoside, cisplatin, prevention, workplace test, compensation",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "rib-costochondritis",
+  "title": "Chest Wall Pain: Rib Fracture and Costochondritis",
+  "frequency": "core",
+  "scope": "Tenderness limits, Tietze, elderly rib fractures, analgesia, breathing care; leave cardiac exclusion to chest pain topics",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "childhood-cancer-signs",
+  "title": "Recognising Childhood Cancer Early",
+  "frequency": "core",
+  "scope": "Leukaemia, Wilms, neuroblastoma, brain tumour, bone, delay reasons, referral; leave adult cancers to their topic",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "aneuploidy-screening-nipt",
+  "title": "Antenatal Screening for Down Syndrome: Combined Test, Quadruple and NIPT",
+  "frequency": "core",
+  "scope": "Timing, detection rates, report wording, invasive test, counselling, PCPNDT; leave anomaly scan to ultrasound",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "osce-communication-stations",
+  "title": "OSCE and Communication Stations in the DNB Practical",
+  "frequency": "core",
+  "scope": "Station types, counselling structure, marking schemes, time use, worked stations for inhaler, insulin and contraception counselling",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "typhoid-carrier-widal",
+  "title": "Typhoid Tests and the Chronic Carrier",
+  "frequency": "core",
+  "scope": "Widal misuse, Typhidot, blood culture yield, relapse, carrier eradication, food handlers; leave treatment to enteric fever",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "healthcare-worker-vaccination-safety",
+  "title": "Protecting Health Workers: Vaccines, Needlesticks and TB",
+  "frequency": "core",
+  "scope": "Pre-joining check, HBV titre, sharps, N95 fit, pregnancy, violence cell; leave post-exposure drug detail to infectious",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "nsaid-herbal-nephropathy",
+  "title": "Painkiller and Herbal Medicine Kidney Injury",
+  "frequency": "core",
+  "scope": "Analgesic nephropathy, triple whammy, bhasma heavy metals, aristolochic acid, interstitial nephritis; leave contrast to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "postcoital-cervicitis-ectropion",
+  "title": "Postcoital Bleeding, Cervicitis and Cervical Polyp",
+  "frequency": "core",
+  "scope": "Ectropion reassurance, infection tests, polyp removal, avoid cautery overuse",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "eosinophilia",
+  "title": "Eosinophilia in Indian Practice",
+  "frequency": "core",
+  "scope": "Absolute count grading, helminths, allergy, drugs, organ damage and hypereosinophilic syndrome, empirical anthelmintic use; leave tropical pulmonary eosinophilia to respiratory",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "bundle-branch-axis-ecg",
+  "title": "Bundle Branch Block, Axis and Chamber Enlargement on ECG",
+  "frequency": "core",
+  "scope": "LBBB, RBBB, hemiblock, LVH criteria, new LBBB with pain, when echo is needed; leave the systematic method to the ECG topic",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "venepuncture-iv-cannulation",
+  "title": "Venepuncture and IV Cannulation",
+  "frequency": "core",
+  "scope": "Sites, sizes and flow, order of draw, difficult veins, phlebitis score, extravasation, needle-stick prevention",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "dyslipidaemia-in-diabetes",
+  "title": "Lipids and Blood Pressure Targets in Diabetes",
+  "frequency": "core",
+  "scope": "Statin by age and risk, fenofibrate and FIELD/ACCORD, aspirin decision, BP goals and drugs, triglycerides",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "otomycosis",
+  "title": "Otomycosis",
+  "frequency": "core",
+  "scope": "Itch, spores, cleaning, clotrimazole, perforation caution, diabetes, recurrence; leave bacterial otitis externa to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "pulse-oximetry-peak-flow",
+  "title": "Pulse Oximetry and Peak Flow in the Clinic",
+  "frequency": "core",
+  "scope": "Technique, errors, skin colour, six-minute walk, PEF variability charting, action values; leave spirometry to PFT",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "cirrhosis-outpatient-checklist",
+  "title": "Outpatient Care of Compensated and Decompensated Cirrhosis",
+  "frequency": "core",
+  "scope": "Child-Pugh, MELD, surveillance dates, nutrition, vaccines, safe analgesia, driving, readmission prevention; leave complications to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "epilepsy-women-childbearing",
+  "title": "Epilepsy in Women of Childbearing Age",
+  "frequency": "core",
+  "scope": "Valproate restriction, contraceptive interactions, folic acid, bone, catamenial seizures; leave pregnancy care to obstetrics",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "de-quervain-trigger-finger",
+  "title": "De Quervain's Disease and Trigger Finger",
+  "frequency": "core",
+  "scope": "Finkelstein, new mothers, diabetes, splint, injection, release; leave injection technique to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "lichen-simplex-prurigo",
+  "title": "Lichen Simplex and Prurigo Nodularis",
+  "frequency": "core",
+  "scope": "Itch-scratch cycle, occlusion, steroid injection, neuropathic itch, dupilumab, search for causes",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "developmental-screening-tools",
+  "title": "Developmental Screening Tools: TDSC, DDST and M-CHAT",
+  "frequency": "core",
+  "scope": "Tool choice by age, administration, scoring, false alarms, DEIC referral; leave conditions to development topics",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "fever-in-pregnancy",
+  "title": "Fever in Pregnancy: An Approach",
+  "frequency": "core",
+  "scope": "Malaria, dengue, influenza, urinary, chorioamnionitis, safe drugs, fetal risk, admission; leave each infection to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "consumer-protection-negligence",
+  "title": "Medical Negligence and the Consumer Protection Act",
+  "frequency": "core",
+  "scope": "Bolam, Bolitho, Jacob Mathew, vicarious liability, answering a legal notice, indemnity cover; leave professional misconduct to NMC topic",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "damage-control-haemorrhage",
+  "title": "Stopping Bleeding: Pressure, Tourniquet and Tranexamic Acid",
+  "frequency": "core",
+  "scope": "Junctional packing, tourniquet timing, CRASH-2, permissive hypotension, massive transfusion; leave primary survey to trauma topic",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "metabolic-care-severe-mental-illness",
+  "title": "Physical Health in Severe Mental Illness",
+  "frequency": "core",
+  "scope": "Mortality gap, weight and glucose schedule, metformin, smoking, vaccines, shared-care record",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "ultrasound-pelvis-report",
+  "title": "Reading a Pelvic Ultrasound Report",
+  "frequency": "core",
+  "scope": "Endometrial thickness, follicle count, bulky uterus, simple cyst, free fluid; avoid overtreatment",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "transitions-of-care",
+  "title": "Transitions of Care and Medication Reconciliation After Discharge",
+  "frequency": "core",
+  "scope": "Reading a discharge summary, first visit within days, reconciliation, pending results, readmission prevention",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "fever-with-joint-pain",
+  "title": "Fever with Joint Pain",
+  "frequency": "core",
+  "scope": "Viral arthritis, chikungunya, rheumatic fever, septic joint, gonococcal, brucella, SLE; day-wise testing",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "asha-anm-cho-community-workers",
+  "title": "ASHA, ANM, CHO and Working with Community Health Teams",
+  "frequency": "core",
+  "scope": "Roles, incentives, VHSNC, HBNC visits, supervision, referral flow; leave facility norms to health care delivery",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "renal-replacement-choice",
+  "title": "Preparing for Dialysis: Modality Choice, Access and Transplant Referral",
+  "frequency": "core",
+  "scope": "Timing, fistula arm saving, PD versus HD, PMNDP, pre-emptive transplant, vaccines; leave patients already on dialysis to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "burning-feet",
+  "title": "Burning Feet",
+  "frequency": "core",
+  "scope": "Diabetes, B12, alcohol, isoniazid, hypothyroid, tarsal tunnel, small-fibre neuropathy, erythromelalgia; bedside testing and first-line relief; leave neuropathic drug detail to neurology",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "st-t-changes-ecg",
+  "title": "ST-T Changes That Are Not Infarction",
+  "frequency": "core",
+  "scope": "Early repolarisation, pericarditis, LVH strain, digoxin, electrolytes, Wellens and de Winter contrasts, practice strips",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "anaesthesia-fitness-asa-fasting",
+  "title": "Preoperative Fasting, ASA Grade and Medicine Instructions",
+  "frequency": "core",
+  "scope": "2-4-6 rule, which drugs to stop or continue, ayurvedic drugs, sensible tests, Mallampati; leave cardiac scoring to cardiovascular",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "diabetes-landmark-trials",
+  "title": "Landmark Diabetes Trials",
+  "frequency": "core",
+  "scope": "DCCT/EDIC, UKPDS, ACCORD, ADVANCE, VADT, DPP, IDPP, EMPA-REG, LEADER with legacy effect and practice change",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "oral-submucous-fibrosis",
+  "title": "Oral Submucous Fibrosis and Mouth Self-Examination",
+  "frequency": "core",
+  "scope": "Areca, mouth opening measure, malignant change, quitting, physiotherapy, injections; leave leukoplakia to oral ulcers",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "knee-hip-replacement-aftercare",
+  "title": "After Knee or Hip Replacement",
+  "frequency": "core",
+  "scope": "Thromboprophylaxis, wound, stiff knee, infected joint warning, dental care, sitting on floor, driving",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "immunodeficiency-recurrent-infection",
+  "title": "The Child with Recurrent Infections",
+  "frequency": "core",
+  "scope": "Normal frequency, warning signs, basic tests, live vaccine caution, day-care effect",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "antenatal-corticosteroids-magnesium",
+  "title": "Antenatal Steroids, Tocolysis and Magnesium for Neuroprotection",
+  "frequency": "core",
+  "scope": "Regimen at PHC, window, ACTION trials, nifedipine, in-utero transfer",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "hysterectomy-decision",
+  "title": "Does She Need a Hysterectomy?",
+  "frequency": "core",
+  "scope": "Indications, alternatives, unnecessary surgery in India, ovarian conservation, routes, consent; leave aftercare to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "aqi-advice-lung-disease",
+  "title": "Advising Patients on Bad-Air Days",
+  "frequency": "core",
+  "scope": "AQI bands, masks, purifiers, exercise timing, vulnerable groups, medicine step-up; leave pollution policy to preventive",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "nsaid-aspirin-gi-protection",
+  "title": "Protecting the Gut on NSAIDs, Aspirin and Anticoagulants",
+  "frequency": "core",
+  "scope": "Risk score, PPI co-prescription, H. pylori testing, COX-2 choice, small-bowel injury, restart after bleed; leave perforation to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "concussion-mild-tbi",
+  "title": "Concussion and Post-Concussion Symptoms",
+  "frequency": "core",
+  "scope": "SCAT, graded return to study and sport, persistent symptoms, post-traumatic headache; leave severe head injury to emergency",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "annular-granuloma-lesions",
+  "title": "Ring-Shaped Rashes: An Approach",
+  "frequency": "core",
+  "scope": "Tinea, granuloma annulare, leprosy, eczema, pityriasis rosea, lupus; bedside tests, decision table",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "death-certification-mccd",
+  "title": "Death Certification: Filling the MCCD Correctly",
+  "frequency": "core",
+  "scope": "Form 4/4A, cause chain, errors, when not to certify, unattended home death, police information; leave brainstem death to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "ratol-yellow-phosphorus-rodenticides",
+  "title": "Yellow Phosphorus and Anticoagulant Rodenticides",
+  "frequency": "core",
+  "scope": "Product recognition, latent phase, liver failure, INR timing, vitamin K, NAC, transplant referral; leave aluminium phosphide to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "cbt-insomnia",
+  "title": "CBT for Insomnia and Sleep Hygiene",
+  "frequency": "core",
+  "scope": "Sleep diary, restriction, stimulus control, digital tools, tapering hypnotics, shift work; leave diagnosis and drugs to insomnia",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "certificates-fitness-sickness",
+  "title": "Writing Medical Certificates: Sickness, Fitness and Beyond",
+  "frequency": "core",
+  "scope": "NMC format, sick leave, fitness for school, job, Amarnath travel and driving, false certificates; leave death certification to ethics",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "antipyretics-fever-advice",
+  "title": "Treating the Temperature: Antipyretics and Fever Advice",
+  "frequency": "core",
+  "scope": "Paracetamol dose, NSAID danger in dengue, tepid sponging, injections, myths, adult home plan",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "communicable-disease-notification",
+  "title": "Notifiable Diseases and How to Notify",
+  "frequency": "core",
+  "scope": "List, forms, timelines, Ni-kshay, IHIP, dengue, private-sector duty, confidentiality; leave surveillance system to IDSP",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "balanitis-penile-lesions",
+  "title": "Balanitis and Penile Lesions",
+  "frequency": "core",
+  "scope": "Candida and diabetes, lichen sclerosus, fixed eruption, Zoon, cancer penis, hygiene; leave phimosis surgery to surgery-office",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "anaemia-older-adult",
+  "title": "Anaemia in the Older Adult",
+  "frequency": "core",
+  "scope": "Multifactorial anaemia, CKD, inflammation, occult loss, myelodysplasia, how far to investigate in frailty, transfusion thresholds; leave GI work-up detail to gastro",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "dvt-outpatient",
+  "title": "Deep Vein Thrombosis: Outpatient Diagnosis and Treatment",
+  "frequency": "core",
+  "scope": "Wells score, D-dimer, compression scan, DOAC start, duration, post-thrombotic syndrome; leave embolism to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "chemotherapy-radiotherapy-side-effects",
+  "title": "Managing Chemotherapy and Radiotherapy Side Effects in Primary Care",
+  "frequency": "core",
+  "scope": "Vomiting, mucositis, diarrhoea, neuropathy, hand-foot, skin care, port; leave febrile neutropenia to infectious",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "obesity-counselling-behaviour",
+  "title": "Weight Management Consultation: 5 As, Diets and Maintenance",
+  "frequency": "core",
+  "scope": "Asking permission, calorie deficit, intermittent fasting and low-carb evidence, plateau, relapse; leave drugs and surgery to their topic",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "tooth-abscess-avulsion",
+  "title": "Dental Abscess, Avulsed Tooth and Post-Extraction Problems",
+  "frequency": "core",
+  "scope": "Antibiotic limits, storage in milk, dry socket, bleeding on anticoagulants, spread signs; leave caries and gums to dental topic",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "reading-bone-joint-xray",
+  "title": "Reading Bone and Joint X-rays",
+  "frequency": "core",
+  "scope": "System for fracture description, growth plates, OA versus RA versus gout, lytic lesion, common misses",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "worm-infestation-anal-itch",
+  "title": "Threadworm and Soil-Transmitted Worms in Children",
+  "frequency": "core",
+  "scope": "Night itch, tape test, family treatment, hygiene, deworming day; leave tissue helminths to infectious",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "exercise-travel-work-pregnancy",
+  "title": "Exercise, Travel, Work and Sex in Pregnancy",
+  "frequency": "core",
+  "scope": "Safe activity, flight limits, seat belt, Maternity Benefit Act, yoga, fasting; leave minor ailments to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "perimenopause",
+  "title": "Perimenopause: Irregular Cycles, Mood and Sleep",
+  "frequency": "core",
+  "scope": "Staging, tests not needed, contraception, bleeding threshold, therapy; leave established menopause to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "systematic-review-grade",
+  "title": "Reading Systematic Reviews, Meta-Analyses and GRADE",
+  "frequency": "common",
+  "scope": "Search, heterogeneity, funnel plot, PRISMA, certainty of evidence, worked forest plot; leave single-trial appraisal to its own topic",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "adult-female-acne-scars",
+  "title": "Acne in Adult Women, Acne Scars and Marks",
+  "frequency": "common",
+  "scope": "Hormonal clues, spironolactone, pills, cosmetics, pregnancy, scar types, realistic options",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "stroke-mimics-chameleons",
+  "title": "Stroke Mimics and Chameleons",
+  "frequency": "common",
+  "scope": "Hypoglycaemia, Todd paresis, migraine aura, functional weakness, posterior circulation miss, HINTS caution",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "psoriatic-reactive-arthritis",
+  "title": "Psoriatic and Reactive Arthritis",
+  "frequency": "common",
+  "scope": "CASPAR, dactylitis, enthesitis, post-infective triggers, HIV, treatment; leave skin disease to dermatology",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "social-anxiety-phobias",
+  "title": "Social Anxiety and Specific Phobias",
+  "frequency": "common",
+  "scope": "Exam, stage and needle phobia, agoraphobia, exposure, propranolol, SSRIs",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "muscle-cramps",
+  "title": "Muscle Cramps",
+  "frequency": "common",
+  "scope": "Nocturnal leg cramps, electrolyte, drug, pregnancy, cirrhosis and dialysis causes, stretching, what works and why quinine is avoided; leave restless legs to neurology",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "post-cardiac-arrest-care",
+  "title": "Post-Cardiac Arrest Care and When to Stop",
+  "frequency": "common",
+  "scope": "Oxygen and BP targets, temperature control, coronary angiography, prognostication, termination rules, family presence",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "tb-treatment-interruption",
+  "title": "Missed Doses, Loss to Follow-up and TB Relapse",
+  "frequency": "common",
+  "scope": "Definitions, restarting rules, DST, adherence tools, tracing, stigma; leave resistant regimens to DR-TB",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "anticholinergic-burden",
+  "title": "Anticholinergic Burden and Prescribing Cascades",
+  "frequency": "common",
+  "scope": "ACB score, common offenders in Indian prescriptions, cascades with amlodipine and antihistamines, tapering; leave Beers/STOPP lists to polypharmacy",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "hypertension-landmark-trials",
+  "title": "Landmark Hypertension Trials",
+  "frequency": "common",
+  "scope": "ALLHAT, HOPE, ACCOMPLISH, SPRINT, STEP, HYVET, ESPRIT, TIME: question, result, change in practice",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "fistula-perianal-abscess",
+  "title": "Perianal Abscess and Fistula-in-Ano",
+  "frequency": "common",
+  "scope": "Drain early, Goodsall, MRI, seton, ksharsutra, TB and Crohn, diabetes",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "vestibular-neuritis-migraine",
+  "title": "Vestibular Neuritis and Vestibular Migraine",
+  "frequency": "common",
+  "scope": "HINTS, short sedative course, rehabilitation exercises, diagnostic criteria, prophylaxis",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "zero-dose-u-win",
+  "title": "Mission Indradhanush, Zero-Dose Children and U-WIN",
+  "frequency": "common",
+  "scope": "Micro-planning, head count, dropout rates, digital tracking, drive organisation; leave schedule to immunisation",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "dka-child",
+  "title": "Diabetic Ketoacidosis in Children",
+  "frequency": "common",
+  "scope": "Differences from adults, slow fluids, cerebral oedema, 0.05-0.1 unit insulin, transfer",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "molar-pregnancy",
+  "title": "Molar Pregnancy and Gestational Trophoblastic Disease",
+  "frequency": "common",
+  "scope": "Snowstorm scan, evacuation, hCG follow-up, contraception, chemotherapy referral",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "art-toxicity-interactions",
+  "title": "Antiretroviral Side Effects and Drug Interactions",
+  "frequency": "common",
+  "scope": "Dolutegravir weight and rifampicin, tenofovir kidney and bone, metformin, statins, hormonal contraception",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "post-turp-care",
+  "title": "Prostate Surgery: Choosing It and Care Afterwards",
+  "frequency": "common",
+  "scope": "TURP, HoLEP, clot retention, incontinence, retrograde ejaculation, stricture, antithrombotics",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "gallbladder-cancer-polyps",
+  "title": "Gallbladder Polyps and Gallbladder Cancer",
+  "frequency": "common",
+  "scope": "Gangetic belt, polyp size rule, porcelain gallbladder, late jaundice, palliation; leave stones to their topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "ovulation-induction-iui-ivf",
+  "title": "Fertility Treatment Explained: Ovulation Induction, IUI and IVF",
+  "frequency": "common",
+  "scope": "Letrozole, monitoring, success by age, cost, risk, when to refer; leave first tests to infertility",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "diabetes-remission",
+  "title": "Diabetes Remission: Diet, Weight Loss and Surgery",
+  "frequency": "common",
+  "scope": "DiRECT, DIADEM, ADA definition, who can stop drugs, low-calorie Indian plans, relapse; leave drug and surgery indications to obesity topic",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "diagnostic-test-appraisal",
+  "title": "Appraising a Diagnostic Test Study and Using Likelihood Ratios",
+  "frequency": "common",
+  "scope": "Spectrum and verification bias, 2x2, LR and Fagan nomogram, testing and treatment thresholds with OPD examples",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "psoriasis-systemic-therapy",
+  "title": "Systemic and Biologic Therapy for Psoriasis",
+  "frequency": "common",
+  "scope": "PASI/DLQI, methotrexate, ciclosporin, apremilast, biologics, TB screen, flare after steroid withdrawal; leave topicals to psoriasis",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "vascular-lewy-frontotemporal",
+  "title": "Vascular, Lewy Body and Frontotemporal Dementia",
+  "frequency": "common",
+  "scope": "Distinguishing features, imaging, neuroleptic sensitivity, risk control, comparison table",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "opioid-muscle-relaxants",
+  "title": "Tramadol, Tapentadol and Muscle Relaxants",
+  "frequency": "common",
+  "scope": "Weak evidence, dependence, serotonin risk, thiocolchicoside, short courses, stopping; leave cancer pain to palliative care",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "lithium-practice",
+  "title": "Lithium: Levels, Interactions and Toxicity",
+  "frequency": "common",
+  "scope": "Sampling time, NSAID and thiazide, dehydration, thyroid and kidney, toxic signs, dialysis; leave other stabilisers to monitoring topic",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "loss-of-appetite",
+  "title": "Loss of Appetite in Adults",
+  "frequency": "common",
+  "scope": "Infection, malignancy, depression, drugs, uraemia, adrenal and liver disease, appetite stimulants and their misuse; leave weight-loss work-up and paediatric picky eating to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "trauma-in-pregnancy",
+  "title": "Trauma in Pregnancy and Maternal Cardiac Arrest",
+  "frequency": "common",
+  "scope": "Left uterine displacement, imaging, fetal monitoring, anti-D, perimortem section at four minutes",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "montelukast-theophylline-oral",
+  "title": "Montelukast, Theophylline and Oral Drugs in Airway Disease",
+  "frequency": "common",
+  "scope": "Real indications, neuropsychiatric warning, toxicity, interactions, oral salbutamol misuse, roflumilast, azithromycin",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "exercise-older-adults",
+  "title": "Exercise and Physical Activity for Older Adults",
+  "frequency": "common",
+  "scope": "Strength, balance, Otago and tai chi, sit-to-stand testing, prescribing after illness; leave falls work-up to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "heart-failure-landmark-trials",
+  "title": "Landmark Heart Failure Trials",
+  "frequency": "common",
+  "scope": "CONSENSUS, MERIT-HF, RALES, PARADIGM, DAPA-HF, EMPEROR-Preserved, FINEARTS, STRONG-HF and what each changed",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "ventral-umbilical-hernia",
+  "title": "Umbilical, Incisional and Epigastric Hernia",
+  "frequency": "common",
+  "scope": "Obesity, cirrhosis, pregnancy, divarication, repair timing, binder use",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "fungal-keratitis-contact-lens",
+  "title": "Fungal Keratitis and Contact Lens Problems",
+  "frequency": "common",
+  "scope": "Plant injury, natamycin, acanthamoeba, lens hygiene, urgent referral",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "polio-endgame",
+  "title": "Polio: Surveillance, Vaccines and the Endgame",
+  "frequency": "common",
+  "scope": "AFP reporting, bOPV and fIPV, cVDPV, pulse polio, legacy",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "puberty-assessment-tanner",
+  "title": "Assessing Puberty: Tanner Staging and Normal Variants",
+  "frequency": "common",
+  "scope": "Orchidometer, thelarche, adrenarche, constitutional delay, reassurance; leave disorders to endocrine",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "labour-pain-relief",
+  "title": "Pain Relief in Labour",
+  "frequency": "common",
+  "scope": "Support, positions, Entonox, opioids, epidural effects and myths, monitoring",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "hiv-iris-advanced-disease",
+  "title": "Advanced HIV Disease and IRIS",
+  "frequency": "common",
+  "scope": "CD4 under 200 package, TB-LAM, CrAg, cotrimoxazole, timing of ART, paradoxical reactions; leave OI treatment to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "obstructive-uropathy-hydronephrosis",
+  "title": "Hydronephrosis and Obstructive Uropathy",
+  "frequency": "common",
+  "scope": "Incidental scan, stones, cervix cancer, retroperitoneal fibrosis, PUJ, drainage urgency, post-obstructive diuresis",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "thesis-writing-publication",
+  "title": "Writing the Protocol, Thesis and Paper",
+  "frequency": "common",
+  "scope": "Protocol structure, NBEMS requirements, review of literature, Vancouver style, plagiarism, authorship; leave ethics approval to ethics topics",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "asymptomatic-gallstones-postcholecystectomy",
+  "title": "Silent Gallstones and Post-Cholecystectomy Symptoms",
+  "frequency": "common",
+  "scope": "Who needs surgery, pregnancy and diabetes, bile duct stones, bile diarrhoea, retained stones",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "scalp-guttate-palmoplantar-psoriasis",
+  "title": "Scalp, Guttate, Pustular and Palmoplantar Psoriasis",
+  "frequency": "common",
+  "scope": "Site-specific treatment, strep trigger, mimics, pustular emergency",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "unexplained-infertility-fertile-window",
+  "title": "Unexplained Infertility and Fertile-Window Advice",
+  "frequency": "common",
+  "scope": "Cycle tracking, LH kits, tubal test, lifestyle, wait or treat, emotional care; leave male disease to renal",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "mild-cognitive-impairment",
+  "title": "Mild Cognitive Impairment and Dementia Prevention",
+  "frequency": "common",
+  "scope": "Conversion, modifiable risks, Lancet Commission, FINGER, follow-up, supplement claims",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "ra-extraarticular-comorbidity",
+  "title": "Extra-Articular Rheumatoid Disease and Comorbidity",
+  "frequency": "common",
+  "scope": "Lung, heart, eyes, cervical instability before anaesthesia, infection, vaccines, bone",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "clozapine-lai",
+  "title": "Clozapine and Long-Acting Injections",
+  "frequency": "common",
+  "scope": "Blood counts, constipation, myocarditis, smoking change, depot schedule, missed dose; leave routine antipsychotics to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "weight-gain",
+  "title": "Unexplained Weight Gain",
+  "frequency": "common",
+  "scope": "Energy balance history, drugs, hypothyroidism, Cushing, fluid versus fat, PCOS and binge eating, sensible testing; leave obesity treatment to endocrine",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "paediatric-trauma",
+  "title": "The Injured Child",
+  "frequency": "common",
+  "scope": "Anatomical differences, weight estimates, PECARN, non-accidental injury flags, fluids; leave medical resuscitation to paediatric emergencies",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "atypical-legionella-mycoplasma",
+  "title": "Atypical Pneumonia: Mycoplasma, Chlamydia and Legionella",
+  "frequency": "common",
+  "scope": "Clinical clues, extrapulmonary features, tests, macrolide versus doxycycline, water source; leave empirical CAP rules to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "elderly-nutrition-tube-feeding",
+  "title": "Feeding Decisions and Tube Feeding in Advanced Illness",
+  "frequency": "common",
+  "scope": "Comfort feeding, NG versus PEG, dementia evidence, family pressure, blenderised home feeds; leave undernutrition screening to frailty",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "lipid-antithrombotic-trials",
+  "title": "Landmark Lipid, Antiplatelet and Anticoagulant Trials",
+  "frequency": "common",
+  "scope": "4S, HPS, JUPITER, IMPROVE-IT, FOURIER, CLEAR, ASPREE, RE-LY, ARISTOTLE, INVICTUS with bottom lines",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "dexa-interpretation",
+  "title": "Reading a DEXA Report",
+  "frequency": "common",
+  "scope": "T versus Z score, site choice, artefacts, Indian reference issue, repeat interval, heel ultrasound limits",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "hidradenitis-suppurativa",
+  "title": "Hidradenitis Suppurativa",
+  "frequency": "common",
+  "scope": "Hurley stages, delay in diagnosis, smoking and weight, clindamycin, adalimumab, deroofing",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "macular-degeneration",
+  "title": "Age-Related Macular Degeneration and Central Vision Loss",
+  "frequency": "common",
+  "scope": "Amsler, dry and wet, anti-VEGF, supplements, smoking, macular hole, central serous",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "dietary-guidelines-nin-millets",
+  "title": "Indian Dietary Guidelines, Millets and Vegetarian Diets",
+  "frequency": "common",
+  "scope": "NIN 2024 plate, protein gaps, B12, millet facts, fortification; leave programmes to nutrition",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "qualitative-research",
+  "title": "Qualitative Research in Family Medicine",
+  "frequency": "common",
+  "scope": "Focus groups, in-depth interviews, sampling to saturation, thematic analysis, trustworthiness, mixed methods",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "iga-vasculitis-hsp",
+  "title": "IgA Vasculitis (Henoch-Schonlein Purpura)",
+  "frequency": "common",
+  "scope": "Rash-joint-gut-kidney, urine follow-up, steroid role, intussusception",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "shoulder-dystocia-cord-prolapse",
+  "title": "Shoulder Dystocia and Cord Prolapse Drill",
+  "frequency": "common",
+  "scope": "HELPERR, knee-chest, call plan, newborn injury, simulation; leave list of emergencies to overview",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "dress-drug-reaction",
+  "title": "DRESS and AGEP",
+  "frequency": "common",
+  "scope": "Two-to-eight-week onset, eosinophils, liver, allopurinol and phenytoin, steroids, relapse, cross-reactivity; leave SJS to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "doxycycline-other-oral-antibiotics",
+  "title": "Doxycycline, Cotrimoxazole, Nitrofurantoin and Linezolid",
+  "frequency": "common",
+  "scope": "Best uses, pregnancy and child rules, marrow and lung toxicity, interactions, adherence",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "aki-follow-up",
+  "title": "After AKI: Follow-up and Sick-Day Medicine Rules",
+  "frequency": "common",
+  "scope": "Three-month check, restarting RAAS and metformin, SADMANS, dialysis recovery, education",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "cognitive-screening-tools",
+  "title": "Cognitive Screening Tools for Indian Patients",
+  "frequency": "common",
+  "scope": "HMSE, MMSE, MoCA, Mini-Cog, ACE-III, education effects, IADL scales, scoring worked example",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "metacarpal-finger-fractures",
+  "title": "Metacarpal and Finger Fractures",
+  "frequency": "common",
+  "scope": "Boxer's fracture, rotation check, buddy strap, safe splint position, fight bite; leave tendon injury to hand injuries",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "behavioural-activation-problem-solving",
+  "title": "Behavioural Activation and Problem-Solving in Ten Minutes",
+  "frequency": "common",
+  "scope": "Session script, activity chart, HAP trial, task-shifting, monitoring; leave therapy types to psychological therapies",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "gilbert-isolated-hyperbilirubinaemia",
+  "title": "Gilbert Syndrome and Isolated Raised Bilirubin",
+  "frequency": "common",
+  "scope": "Unconjugated pattern, haemolysis exclusion, Dubin-Johnson, triggers, reassurance; leave jaundice approach to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "arm-pain",
+  "title": "Arm Pain",
+  "frequency": "common",
+  "scope": "Cardiac referral pain, cervical radiculopathy, shoulder, entrapment, thoracic outlet, vascular and apical lung causes, examination sequence; leave treatment to msk topics",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "inhalation-injury-carbon-monoxide",
+  "title": "Smoke Inhalation, Carbon Monoxide and Cyanide",
+  "frequency": "common",
+  "scope": "Airway burn signs, co-oximetry, geyser and coal-stove deaths, high-flow oxygen, hydroxocobalamin; leave skin burns to burns",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "aspiration-pneumonia-elderly",
+  "title": "Pneumonia in Older Adults",
+  "frequency": "common",
+  "scope": "Atypical onset, aspiration risk, swallow, home or hospital, mouth care, recovery and mortality; leave abscess to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "history-of-family-medicine-india",
+  "title": "Evolution of Family Medicine in India and the World",
+  "frequency": "common",
+  "scope": "GP decline, Millis and Bhore references, WONCA, Leeuwenhorst, NMC and DNB/MD milestones, present policy; leave core principles to the definition topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "cervical-screening-hpv-programme",
+  "title": "Doing VIA and HPV Self-Sampling: Screen and Treat",
+  "frequency": "common",
+  "scope": "Technique, positive result, thermal ablation, HIV schedule, camp organisation; leave cytology reports to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "walking-aids-home-modification",
+  "title": "Walking Aids, Assistive Devices and Home Modification",
+  "frequency": "common",
+  "scope": "Fitting a stick and walker, toilet and stair changes, ADIP/Vayoshree schemes, OT assessment",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "cad-women-inoca",
+  "title": "Coronary Disease in Women, INOCA and MINOCA",
+  "frequency": "common",
+  "scope": "Atypical symptoms, pregnancy-related risk, microvascular angina, spasm, SCAD, treatment",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "mammogram-birads",
+  "title": "Breast Imaging and BI-RADS Reports",
+  "frequency": "common",
+  "scope": "Ultrasound versus mammogram by age, categories, next step, dense breast, screening limits",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "retinal-vascular-occlusion",
+  "title": "Retinal Artery and Vein Occlusion",
+  "frequency": "common",
+  "scope": "Painless loss timeline, embolic work-up, giant cell arteritis, anti-VEGF, neovascular glaucoma; leave general approach to sudden loss",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "micronutrient-fortification",
+  "title": "Food Fortification and Micronutrient Programmes",
+  "frequency": "common",
+  "scope": "Double salt, rice, oil, iodine monitoring, vitamin A rounds, controversies",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "erythema-nodosum-multiforme",
+  "title": "Erythema Nodosum and Erythema Multiforme",
+  "frequency": "common",
+  "scope": "TB, strep, sarcoid, drug and herpes triggers, limited tests, treatment, SJS separation",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "parkinson-drug-complications",
+  "title": "Levodopa Therapy and Motor Complications",
+  "frequency": "common",
+  "scope": "Starting dose, protein timing, wearing off, dyskinesia, impulse control, agonists, advanced therapy",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "itp-child",
+  "title": "Low Platelets and Bruising in a Child",
+  "frequency": "common",
+  "scope": "ITP observation, leukaemia clue, abuse, safe activity, IVIG need",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "pph-surgical-late",
+  "title": "Secondary Postpartum Haemorrhage and Retained Placenta",
+  "frequency": "common",
+  "scope": "Delayed bleeding, infection, products, manual removal, balloon tamponade; leave first response to PPH",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "foot-metatarsal-ankle-fractures",
+  "title": "Ankle, Metatarsal and Toe Fractures",
+  "frequency": "common",
+  "scope": "Weber, fifth metatarsal types, Lisfranc miss, boots, weight bearing; leave sprain to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "adult-adhd",
+  "title": "ADHD in Adults",
+  "frequency": "common",
+  "scope": "Childhood onset, ASRS, comorbidity, methylphenidate checks, atomoxetine, work strategies",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "antifungal-drugs-systemic",
+  "title": "Systemic Antifungal Drugs for the Clinician",
+  "frequency": "common",
+  "scope": "Azoles, terbinafine, amphotericin, echinocandins, interactions, liver monitoring; leave skin regimens to dermatology",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "peritoneal-dialysis-home",
+  "title": "Peritoneal Dialysis at Home",
+  "frequency": "common",
+  "scope": "CAPD exchange, cloudy effluent, intraperitoneal antibiotics, exit site, constipation, outflow failure",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "icpc-soap-problem-oriented-record",
+  "title": "ICPC and the Problem-Oriented Record",
+  "frequency": "common",
+  "scope": "SOAP notes, problem list, episode of care, ICPC-3 chapters, ICD-11 comparison, coding examples; leave EMR technology to digital health",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "charcot-foot",
+  "title": "Charcot Neuroarthropathy",
+  "frequency": "common",
+  "scope": "Hot swollen foot differentiation, staging, offloading, imaging, osteomyelitis confusion, footwear; leave ulcer care to surgery",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "groin-lump-pain",
+  "title": "Groin Pain and Groin Lump",
+  "frequency": "common",
+  "scope": "Hernia, nodes, hip disease, adductor strain, saphena varix, psoas abscess, femoral aneurysm; examination and ultrasound use; leave hernia repair to surgery",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "chemical-burns-acid-attack",
+  "title": "Chemical Burns and Acid Attack",
+  "frequency": "common",
+  "scope": "Irrigation, alkali and hydrofluoric acid, eye involvement, legal duty of free treatment, compensation, rehabilitation",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "pleurisy-pleuritic-pain",
+  "title": "Pleurisy and Pleuritic Chest Pain",
+  "frequency": "common",
+  "scope": "Viral, TB, embolism, pneumothorax, serositis, rib causes, exam, X-ray, analgesia",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "scabies-difficult",
+  "title": "Crusted, Recurrent and Institutional Scabies",
+  "frequency": "common",
+  "scope": "Treatment failure causes, ivermectin repeat, hostel outbreak, infants and pregnancy, post-scabetic itch; leave standard cases to scabies",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "cholangiocarcinoma-obstructive-jaundice",
+  "title": "Malignant Obstructive Jaundice",
+  "frequency": "common",
+  "scope": "Painless jaundice, Courvoisier, imaging order, drainage, itch, nutrition, palliative stent; leave pancreatic staging to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "caregiver-assessment",
+  "title": "Assessing and Supporting the Family Caregiver",
+  "frequency": "common",
+  "scope": "Zarit burden, respite, caregiver depression, training in lifting and feeding, paid attendants; leave dementia-specific advice to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "echo-tmt-report-reading",
+  "title": "Reading an Echo and Treadmill Report",
+  "frequency": "common",
+  "scope": "EF, diastolic grades, trivial regurgitation, wall motion, Duke score, false positives, explaining to patient; leave test selection to investigations",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "fnac-core-biopsy",
+  "title": "FNAC, Core and Lymph Node Biopsy",
+  "frequency": "common",
+  "scope": "Choosing method, technique, sample to TB test, report categories, false negative, consent",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "subconjunctival-episcleritis-scleritis",
+  "title": "Subconjunctival Haemorrhage, Episcleritis and Scleritis",
+  "frequency": "common",
+  "scope": "Reassure or worry, BP and INR, phenylephrine test, systemic disease link",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "suicide-prevention-policy",
+  "title": "National Suicide Prevention Strategy and Community Gatekeepers",
+  "frequency": "common",
+  "scope": "Pesticide ban, media guide, student focus, targets, helplines; leave clinical care to psychiatry",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "parkinson-nonmotor",
+  "title": "Non-Motor Problems in Parkinson's Disease",
+  "frequency": "common",
+  "scope": "Constipation, REM sleep, hypotension, psychosis, drooling, pain, drugs to avoid, falls",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "cervical-cancer-care",
+  "title": "Cervical Cancer: Symptoms, Staging and Follow-up",
+  "frequency": "common",
+  "scope": "Postcoital bleed, FIGO, treatment types, late effects, recurrence, palliative care; leave screening to its topics",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "preterm-graduate-followup",
+  "title": "Follow-up of the Preterm Graduate",
+  "frequency": "common",
+  "scope": "Corrected age, ROP, hearing, iron, vaccine timing, catch-up growth, development; leave nursery care to low birth weight",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "low-milk-supply-relactation",
+  "title": "Relactation, Expressed Milk and Milk Banks",
+  "frequency": "common",
+  "scope": "Working mothers, storage times, pumps, donor milk, galactagogue evidence; leave latch problems to breastfeeding",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "stress-fractures",
+  "title": "Stress Fractures",
+  "frequency": "common",
+  "scope": "Shin, metatarsal, femoral neck danger, recruits, RED-S, MRI, load plan; leave other running injuries to overuse topic",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "bipolar-depression",
+  "title": "Bipolar Depression",
+  "frequency": "common",
+  "scope": "Clues to hidden bipolarity, MDQ, avoiding antidepressant alone, quetiapine, lamotrigine, rhythm care; leave mania to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "telephone-video-consultation",
+  "title": "Remote Consulting Skills: Telephone, Video and Messaging",
+  "frequency": "common",
+  "scope": "Triage questions, remote examination, prescribing categories, safety-net, documentation, worked calls; leave guideline law and ABDM to digital health",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "female-pattern-scarring-alopecia",
+  "title": "Scarring Alopecia and Hair Loss in Women",
+  "frequency": "common",
+  "scope": "Dermoscopy, traction, lichen planopilaris, lupus, female pattern, minoxidil, tests worth doing; leave telogen effluvium to hair loss",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "low-blood-pressure-complaint",
+  "title": "\"My BP Is Low\": Chronic Low Blood Pressure",
+  "frequency": "common",
+  "scope": "Constitutional low readings, anaemia, dehydration, drugs, Addison clue, pregnancy, reassurance and avoiding needless tonics; leave shock and orthostatic hypotension to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "point-of-care-ultrasound-efast",
+  "title": "Point-of-Care Ultrasound: eFAST, Lung and IVC",
+  "frequency": "common",
+  "scope": "Probe positions, free fluid, lung sliding, B-lines, PCPNDT constraints, limits; leave obstetric scans to obstetrics",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "asthma-copd-overlap-elderly",
+  "title": "Asthma-COPD Overlap and Late-Onset Airway Disease",
+  "frequency": "common",
+  "scope": "Separating features, eosinophils, never LABA alone, older-patient pitfalls, cardiac wheeze",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "anthelmintics-mda",
+  "title": "Anthelmintic Drugs and Mass Drug Administration",
+  "frequency": "common",
+  "scope": "Albendazole, ivermectin, DEC, praziquantel, dosing by weight, IDA rounds, adverse reactions, exclusions",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "iga-nephropathy-haematuria-syndromes",
+  "title": "IgA Nephropathy and Hereditary Haematuria",
+  "frequency": "common",
+  "scope": "Synpharyngitic haematuria, Alport, thin membrane, proteinuria treatment, family screening",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "stopping-asm-refractory",
+  "title": "Drug-Resistant Epilepsy and Stopping Medication",
+  "frequency": "common",
+  "scope": "Adherence first, true resistance, surgery and ketogenic diet, seizure-free tapering, relapse",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "elder-surgery-decisions",
+  "title": "Should This Older Patient Have Surgery?",
+  "frequency": "common",
+  "scope": "Frailty screening, prehabilitation, delirium prevention, goals discussion, hip and cataract examples; leave cardiac risk scoring to cardiovascular",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "polypill-hypertension-control-initiative",
+  "title": "Fixed-Dose Combinations, the Polypill and the India Hypertension Control Initiative",
+  "frequency": "common",
+  "scope": "Single-pill rationale, simple protocols, TIPS and SECURE, IHCI drug steps, control-rate monitoring",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "arterial-puncture-central-line",
+  "title": "Arterial Sampling, Central Lines and PICC Care",
+  "frequency": "common",
+  "scope": "Allen test, sites, flushing, occlusion, infection, removal, port care at home",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "eyelid-malposition-ptosis",
+  "title": "Ptosis, Entropion, Ectropion and Trichiasis",
+  "frequency": "common",
+  "scope": "Causes, corneal risk, epilation, congenital ptosis and amblyopia, surgery timing",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "snakebite-national-plan",
+  "title": "Preventing Snakebite: NAPSE and Village Action",
+  "frequency": "common",
+  "scope": "2030 goals, notification, torch and boots, first-aid training, ASV supply; leave treatment to emergency",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "heartsink-frequent-attender",
+  "title": "The Frequent Attender and the Heartsink Patient",
+  "frequency": "common",
+  "scope": "Groves types, doctor factors, planned visits, boundaries, Balint reflection; leave angry patient and somatisation to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "ncpf-ehpvo-budd-chiari",
+  "title": "Non-Cirrhotic Portal Hypertension, EHPVO and Budd-Chiari",
+  "frequency": "common",
+  "scope": "Young variceal bleed with good liver, Doppler, growth, shunts, anticoagulation",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "bursitis-bakers-cyst",
+  "title": "Bursitis and Baker's Cyst",
+  "frequency": "common",
+  "scope": "Olecranon, prepatellar, trochanteric pain, septic bursa, ruptured cyst versus DVT, aspiration caution",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "persistent-depressive-psychotic",
+  "title": "Dysthymia and Psychotic Depression",
+  "frequency": "common",
+  "scope": "Chronic low mood, double depression, nihilistic delusions, elderly risk, ECT, combined treatment",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "impaired-hypoglycaemia-awareness",
+  "title": "Hypoglycaemia Unawareness and Nocturnal Hypoglycaemia",
+  "frequency": "common",
+  "scope": "Mechanism, Gold score, avoidance reset, basal adjustment, CGM alarms, family glucagon; leave acute treatment to hypoglycaemia",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "infant-colic-milk-allergy",
+  "title": "Cow's Milk Protein Allergy",
+  "frequency": "common",
+  "scope": "IgE and non-IgE types, elimination and rechallenge, formula choice, mother's diet, lactose confusion",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "reduced-growth-scan-doppler",
+  "title": "Fetal Growth Restriction: Growth Scans and Doppler",
+  "frequency": "common",
+  "scope": "SGA versus FGR, umbilical and MCA Doppler, surveillance interval, timing; leave wider high-risk care to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "skin-pregnancy",
+  "title": "Skin Changes and Dermatoses of Pregnancy",
+  "frequency": "common",
+  "scope": "Physiological, PEP, pemphigoid gestationis, safe creams; leave cholestasis to obstetrics",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "hyperpigmentation-general",
+  "title": "Diffuse Darkening of the Skin",
+  "frequency": "common",
+  "scope": "Addison, B12 deficiency, haemochromatosis, drugs, CKD, chronic liver disease, sun; leave melasma and localised pigmentation to dermatology",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "yellow-oleander-cardiac-glycoside",
+  "title": "Yellow Oleander and Other Plant Poisons",
+  "frequency": "common",
+  "scope": "Oleander arrhythmias, datura, castor, cleistanthus (oduvan) hypokalaemia, charcoal, pacing, digoxin antibody",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "exercise-aspirin-asthma",
+  "title": "Exercise-Induced and Aspirin-Exacerbated Airway Disease",
+  "frequency": "common",
+  "scope": "Diagnosis, warm-up, pre-treatment, NSAID avoidance list, polyps, desensitisation",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "vulval-ulcers-lumps",
+  "title": "Vulval Ulcers and Lumps",
+  "frequency": "common",
+  "scope": "Herpes, syphilis, Lipschutz, Behcet, cyst, cancer; exam and biopsy; leave itch to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "psychogenic-nonepileptic-seizures",
+  "title": "Dissociative (Non-Epileptic) Seizures",
+  "frequency": "common",
+  "scope": "Semiology, video on phone, delivering diagnosis, avoiding injections, therapy; leave other dissociative disorders to psychiatry",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "antiviral-drugs",
+  "title": "Antiviral Drugs Outside HIV and Hepatitis",
+  "frequency": "common",
+  "scope": "Aciclovir family, oseltamivir, ganciclovir, nirmatrelvir, renal dosing, treatment windows",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "lupus-nephritis",
+  "title": "Lupus Nephritis",
+  "frequency": "common",
+  "scope": "Urine screening at each lupus visit, classes, biopsies, mycophenolate, hydroxychloroquine, pregnancy; leave general lupus to musculoskeletal",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "doctor-patient-relationship",
+  "title": "The Doctor-Patient Relationship: Transference, Boundaries and Placebo",
+  "frequency": "common",
+  "scope": "Szasz-Hollender models, Balint's drug doctor, transference, placebo and nocebo, dependency, treating friends and relatives",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "dizziness-gait-disorders-elderly",
+  "title": "Gait Disorders in Older Adults",
+  "frequency": "common",
+  "scope": "Watching gait, timed up and go, parkinsonian, frontal, sensory, antalgic and cautious gait, treatable causes",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "af-elderly-stroke-bleeding",
+  "title": "Atrial Fibrillation in the Older or Frail Patient",
+  "frequency": "common",
+  "scope": "Falls and anticoagulation, DOAC dose by weight and renal function, left atrial appendage closure, combined antiplatelet, stopping; leave rhythm control to AF topic",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "last-local-anaesthetic-toxicity",
+  "title": "Local Anaesthetic Toxicity and Allergy",
+  "frequency": "common",
+  "scope": "Maximum dose table, early signs, lipid emulsion, vasovagal versus allergy, methaemoglobin; leave block techniques to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "colour-night-vision-rp",
+  "title": "Colour Blindness, Night Blindness and Retinitis Pigmentosa",
+  "frequency": "common",
+  "scope": "Ishihara, job rules, vitamin A versus RP, genetics, aids",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "screening-programme-evaluation",
+  "title": "Evaluating a Screening Programme: Lead Time, Length and Overdiagnosis",
+  "frequency": "common",
+  "scope": "Biases, yield, ROC, serial versus parallel test, NNS, examples; leave Wilson-Jungner to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "achilles-calf-injuries",
+  "title": "Achilles Tendinopathy, Rupture and Calf Injury",
+  "frequency": "common",
+  "scope": "Thompson test, eccentric loading, quinolones, boot versus surgery, calf strain",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "conduct-school-refusal",
+  "title": "School Refusal and Conduct Problems",
+  "frequency": "common",
+  "scope": "Truancy versus anxiety, bullying, parent training, graded return, juvenile law; leave ADHD to pediatrics",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "skin-elderly",
+  "title": "Skin Problems of Older Adults",
+  "frequency": "common",
+  "scope": "Asteatosis, senile purpura, seborrhoeic keratosis, tears, itch, zoster scars; leave pressure sores to geriatrics",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "ibd-primary-care",
+  "title": "Shared Care of Inflammatory Bowel Disease",
+  "frequency": "common",
+  "scope": "Flare plan, thiopurine and biologic checks, TB and HBV screening, vaccines, bone, contraception, cancer surveillance; leave diagnosis to UC and Crohn topics",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "food-allergy-child",
+  "title": "Food Allergy in Children",
+  "frequency": "common",
+  "scope": "Egg, nut, wheat; history, testing limits, early introduction, adrenaline plan; leave anaphylaxis care to emergency",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "haemoglobinopathy-antenatal",
+  "title": "Antenatal Screening for Thalassaemia and Sickle Cell",
+  "frequency": "common",
+  "scope": "Universal test, partner testing window, prenatal diagnosis, sickle mother care",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "clubbing-cyanosis",
+  "title": "Clubbing and Cyanosis",
+  "frequency": "common",
+  "scope": "How to confirm, central versus peripheral cyanosis, saturation gap, cardiac, lung and abdominal causes, first investigations; leave individual diseases to organ systems",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "opioid-benzodiazepine-overdose",
+  "title": "Opioid and Sedative Overdose",
+  "frequency": "common",
+  "scope": "Naloxone titration, flumazenil caution, tramadol seizures, airway first, observation time; leave dependence care to psychiatry",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "occupational-asthma",
+  "title": "Occupational and Work-Aggravated Asthma",
+  "frequency": "common",
+  "scope": "Sensitisers in Indian trades, serial PEF at work, compensation, relocation, reactive airways syndrome; leave pneumoconioses to their topic",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "foot-drop",
+  "title": "Foot Drop and Peroneal Neuropathy",
+  "frequency": "common",
+  "scope": "L5 versus peroneal, leprosy, injection palsy, examination, splints, nerve study, referral",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "health-literacy-teach-back",
+  "title": "Health Literacy and the Teach-Back Method",
+  "frequency": "common",
+  "scope": "Recognising low literacy, chunk and check, pictograms, regional-language prescriptions, checking understanding",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "palliative-breathlessness",
+  "title": "Palliative Management of Breathlessness, Cough and Death Rattle",
+  "frequency": "common",
+  "scope": "Fan, positioning, low-dose morphine, anxiolytics, secretions; leave oxygen criteria to respiratory",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "superficial-thrombophlebitis",
+  "title": "Superficial Vein Thrombosis",
+  "frequency": "common",
+  "scope": "Distance from junction, scan, fondaparinux, NSAIDs, cannula phlebitis, migratory type and cancer",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "diabetes-skin-joint",
+  "title": "Skin, Joint and Mouth Problems in Diabetes",
+  "frequency": "common",
+  "scope": "Dermopathy, necrobiosis, bullae, cheiroarthropathy, frozen shoulder, periodontitis; leave infections to diabetes infections",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "infectious-mononucleosis",
+  "title": "Infectious Mononucleosis and Mono-like Illness",
+  "frequency": "common",
+  "scope": "EBV, CMV, acute HIV, toxoplasma, amoxicillin rash, spleen and sport, monospot timing",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "interstitial-cystitis",
+  "title": "Bladder Pain Syndrome",
+  "frequency": "common",
+  "scope": "Exclusion list, diary, triggers, amitriptyline, instillation, pelvic floor therapy, overlap syndromes",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "hallux-flatfoot-metatarsalgia",
+  "title": "Bunion, Flat Foot, Metatarsalgia and Footwear",
+  "frequency": "common",
+  "scope": "Hallux valgus, tibialis posterior failure, Morton neuroma, insoles, referral; leave heel pain to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "couple-marital-counselling",
+  "title": "Marital and Relationship Problems in the Clinic",
+  "frequency": "common",
+  "scope": "Neutral stance, in-law conflict, infertility strain, safety screen, referral; leave violence to its topics",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "post-spinal-headache-complications",
+  "title": "Post-Dural Puncture Headache and Other After-Effects of Anaesthesia",
+  "frequency": "common",
+  "scope": "Posture test, caffeine, blood patch, back pain, sore throat, malignant hyperthermia family",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "skin-hiv",
+  "title": "Skin Manifestations of HIV",
+  "frequency": "common",
+  "scope": "Papular pruritic eruption, seborrhoea, giant molluscum, zoster, Kaposi, histoplasma, when to test",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "visual-certification-driving",
+  "title": "Vision Testing, Visual Fields and Certification",
+  "frequency": "common",
+  "scope": "Snellen and near chart, confrontation, driving and disability standards, percentage",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "imperforate-hymen-mullerian",
+  "title": "Mullerian Anomalies and Imperforate Hymen",
+  "frequency": "common",
+  "scope": "Cyclical pain, agenesis, septum, karyotype, surgery timing, psychological care; leave amenorrhoea approach to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "survival-regression-basics",
+  "title": "Survival Curves, Regression and Hazard Ratios for Clinicians",
+  "frequency": "common",
+  "scope": "Kaplan-Meier, Cox, logistic outputs, confidence interval, common misreadings; leave basic tests to biostatistics",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "adolescent-consultation",
+  "title": "Consulting with an Adolescent Alone and with Parents",
+  "frequency": "common",
+  "scope": "HEEADSSS, confidentiality limits, triadic visit choreography, consent rules; leave adolescent diseases and RKSK to pediatrics",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "wrist-drop-ulnar-claw",
+  "title": "Wrist Drop, Ulnar Claw and Upper Limb Nerve Palsies",
+  "frequency": "common",
+  "scope": "Radial, ulnar, median localisation, Saturday palsy, leprosy, splinting, recovery timing; leave carpal tunnel to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "low-grade-evening-fever",
+  "title": "Low-Grade Evening Fever: Measuring and Investigating It",
+  "frequency": "common",
+  "scope": "Normal diurnal rise, thermometer errors, TB, thyroid, drugs, habitual hyperthermia, anxiety; stopping rules for tests; leave true PUO to infectious-fever",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "cardiotoxic-drug-overdose",
+  "title": "Beta-Blocker, Calcium-Channel Blocker and Tricyclic Overdose",
+  "frequency": "common",
+  "scope": "Glucagon, high-dose insulin, calcium, bicarbonate for wide QRS, lipid rescue, referral",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "copd-comorbidity-stable",
+  "title": "Stable COPD Follow-up: Comorbidity, Frailty and Inhaler Review",
+  "frequency": "common",
+  "scope": "Annual review, cardiac disease, bone, anxiety, ICS withdrawal, eosinophil use, weight loss; leave staging and exacerbation to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "toilet-training-encopresis",
+  "title": "Toilet Training, Encopresis and Daytime Wetting",
+  "frequency": "common",
+  "scope": "Readiness, punishment harm, overflow soiling, bladder habits; leave night wetting and constipation to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "rubella-varicella-parvovirus-exposure",
+  "title": "Rash or Rash Contact in Pregnancy",
+  "frequency": "common",
+  "scope": "Rubella, chickenpox, parvovirus, Zika, serology timing, immunoglobulin, fetal follow-up; leave general infections to TORCH",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "stool-tests-calprotectin",
+  "title": "Stool Tests: Microscopy, Calprotectin, Elastase and FIT",
+  "frequency": "common",
+  "scope": "What to order, sample handling, false positives, IBS versus IBD cut-offs; leave cancer screening policy to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "cutaneous-lupus-dermatomyositis",
+  "title": "Cutaneous Lupus, Morphoea and Dermatomyositis",
+  "frequency": "common",
+  "scope": "Malar rash separation, discoid, Gottron, biopsy, antimalarials, cancer screen",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "knee-oa-injection-surgery",
+  "title": "Injections and Surgery for Knee Osteoarthritis",
+  "frequency": "common",
+  "scope": "Steroid, hyaluronate, PRP evidence, genicular block, osteotomy, timing of replacement; leave core care to knee OA",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "electroconvulsive-therapy-neuromodulation",
+  "title": "ECT and rTMS: What Patients Ask",
+  "frequency": "common",
+  "scope": "Indications, consent under MHCA, modified ECT, memory effect, myths, newer methods",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "palliative-nausea-bowel-obstruction",
+  "title": "Nausea, Vomiting and Malignant Bowel Obstruction in Palliative Care",
+  "frequency": "common",
+  "scope": "Receptor-based antiemetic choice, syringe-driver combinations, dexamethasone, octreotide, venting",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "lymphoedema",
+  "title": "Lymphoedema: Causes and Long-Term Care",
+  "frequency": "common",
+  "scope": "Primary, post-cancer, filarial, Stemmer sign, decongestive therapy, bandaging, cellulitis prevention; leave filaria elimination to infectious",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "appendix-lump-conservative",
+  "title": "Appendicular Lump, Abscess and Antibiotics-First Appendicitis",
+  "frequency": "common",
+  "scope": "Ochsner-Sherren, CODA and APPAC, interval surgery, cancer check; leave diagnosis to appendicitis",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "corneal-donation",
+  "title": "Eye Donation and Keratoplasty",
+  "frequency": "common",
+  "scope": "Timing, eligibility, home steps, pledge, graft rejection signs; leave solid organs to ethics",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "occupational-health-family-practice",
+  "title": "Work-Relatedness in the Clinic: Occupational History, ESI and Return to Work",
+  "frequency": "common",
+  "scope": "History template, ESI benefits, Workmen's compensation, notifiable disease, fitness plan; leave disease lists to occupational health",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "handling-test-results",
+  "title": "Handling Test Results and Incidental Findings",
+  "frequency": "common",
+  "scope": "Tracking system, normal ranges, regression to mean, repeat or ignore, communicating abnormal and incidental findings",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "varicella-adult-contacts",
+  "title": "Chickenpox in Adults and Exposed Contacts",
+  "frequency": "common",
+  "scope": "Pneumonitis, aciclovir, pregnant and immunosuppressed contacts, VZIG, vaccine, isolation; leave childhood rash to pediatrics",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "haematospermia-penile-problems",
+  "title": "Haematospermia, Peyronie's Disease and Priapism",
+  "frequency": "common",
+  "scope": "Reassurance rules, TB, curvature, ischaemic priapism as emergency, sickle disease; leave erectile dysfunction to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "b12-myelopathy",
+  "title": "Subacute Combined Degeneration and Nutritional Myeloneuropathy",
+  "frequency": "common",
+  "scope": "Posterior column signs, copper, nitrous oxide, lathyrism, treatment and recovery; leave B12 blood picture to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "ovarian-cyst-followup",
+  "title": "Ovarian Cyst: Watch, Repeat or Refer",
+  "frequency": "common",
+  "scope": "IOTA and O-RADS, CA-125 trap, pill myth, postmenopausal cyst, pregnancy; leave torsion to adnexal topic",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "polycythaemia",
+  "title": "Raised Haemoglobin and Polycythaemia",
+  "frequency": "common",
+  "scope": "Dehydration, smoking, hypoxia, sleep apnoea, testosterone, polycythaemia vera, JAK2, phlebotomy and aspirin; leave altitude illness to respiratory",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "household-chemicals-child",
+  "title": "Household Product Ingestion: What Is Harmless and What Is Not",
+  "frequency": "common",
+  "scope": "Bleach, detergents, naphthalene, mosquito repellent, button battery and magnets, camphor; leave corrosive management to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "covid19-current-management",
+  "title": "COVID-19 Now: Testing, Treatment and Isolation",
+  "frequency": "common",
+  "scope": "Current variants pattern, risk groups, antivirals, steroids only with hypoxia, ineffective drugs; leave long COVID and vaccines to their topics",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "dermoscopy-koh-wood-lamp",
+  "title": "KOH, Wood's Lamp, Dermoscopy and Skin Biopsy Choice",
+  "frequency": "common",
+  "scope": "Technique, positive patterns, false negatives, biopsy site and type; leave treatments to office procedures",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "macrocephaly-microcephaly",
+  "title": "Large Head, Small Head and Fontanelle Concerns",
+  "frequency": "common",
+  "scope": "Measuring, familial, hydrocephalus, craniosynostosis, Zika, scan timing",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "headache-pregnancy-postpartum",
+  "title": "Headache in Pregnancy and Postpartum",
+  "frequency": "common",
+  "scope": "Pre-eclampsia, migraine, venous clot, spinal headache, imaging safety; leave treatment detail to neurology",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "diabetes-distress-burnout",
+  "title": "Diabetes Distress and Insulin Refusal",
+  "frequency": "common",
+  "scope": "PAID screening, psychological insulin resistance, family roles, language, stigma; leave depressive disorder to psychiatry",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "myofascial-trigger-points",
+  "title": "Myofascial Pain and Trigger Points",
+  "frequency": "common",
+  "scope": "Trapezius, quadratus, examination, stretching, dry needling, posture; leave widespread pain to fibromyalgia",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "psychiatric-rating-scales",
+  "title": "Using Psychiatric Rating Scales",
+  "frequency": "common",
+  "scope": "PHQ-9, GAD-7, AUDIT, EPDS, HAM-D, YMRS; validity, scoring examples, follow-up use",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "point-of-care-testing-clinic",
+  "title": "Point-of-Care Tests in the Clinic",
+  "frequency": "common",
+  "scope": "Glucometer, dipstick, Hb meter, RDTs, ECG, pulse oximeter; selection, quality control, cost and when results mislead",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "cholera-rice-water",
+  "title": "Cholera: Case Management and Outbreak Control",
+  "frequency": "common",
+  "scope": "Rapid rehydration volumes, doxycycline/azithromycin, zinc, ring vaccination, notification; leave ordinary diarrhoea to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "malignant-wounds-lymphoedema",
+  "title": "Malignant Wounds, Odour and Oral Care in Advanced Cancer",
+  "frequency": "common",
+  "scope": "Metronidazole topical, bleeding control, dressings, myiasis, mucositis and candida; leave pressure ulcers to their topic",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "lipoprotein-a-calcium-score",
+  "title": "Coronary Calcium Score, Lipoprotein(a) and Other Risk Refiners",
+  "frequency": "common",
+  "scope": "Who benefits, zero score, ApoB, hs-CRP, carotid scan, avoiding package testing",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "peritonitis-perforation",
+  "title": "Peritonitis and Hollow Viscus Perforation",
+  "frequency": "common",
+  "scope": "Rigid abdomen, air under diaphragm, typhoid and ulcer causes, resuscitate, refer; leave ulcer prevention to gastro",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "mastoiditis-cholesteatoma",
+  "title": "Mastoiditis, Cholesteatoma and Ear Infection Complications",
+  "frequency": "common",
+  "scope": "Post-auricular swelling, attic crust, facial palsy, brain abscess, urgent scan",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "agricultural-workers-health",
+  "title": "Health of Farmers and Agricultural Workers",
+  "frequency": "common",
+  "scope": "Pesticide handling, heat, zoonoses, machinery injury, stress, hygiene; leave poisoning care to emergency",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "nerve-conduction-eeg-reports",
+  "title": "Making Sense of EEG, Nerve Conduction and EMG Reports",
+  "frequency": "common",
+  "scope": "When to ask, axonal versus demyelinating, normal EEG in epilepsy, overcalled reports",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "crp-procalcitonin-use",
+  "title": "CRP and Procalcitonin: Do They Need Antibiotics?",
+  "frequency": "common",
+  "scope": "Cut-offs, kinetics, point-of-care CRP trials, false reassurance, serial use",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "chyluria-filarial",
+  "title": "Chyluria and Milky Urine",
+  "frequency": "common",
+  "scope": "Filarial fistula, ether test, phosphaturia and pyuria difference, fat-restricted diet, sclerotherapy",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "thrombocytosis-leucocytosis",
+  "title": "High Platelet and High White Cell Counts",
+  "frequency": "common",
+  "scope": "Reactive causes, steroid effect, leukaemoid reaction, essential thrombocythaemia, repeat-and-refer rules; leave leukaemia treatment to the leukaemia topics",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "krait-bite-early-morning",
+  "title": "Krait Bite: The Painless Paralysis",
+  "frequency": "common",
+  "scope": "Sleeping on floor, abdominal pain, descending paralysis, ventilate, antivenom limits; leave wider neuroparalysis to neurology",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "high-altitude-illness",
+  "title": "High-Altitude Illness",
+  "frequency": "common",
+  "scope": "AMS, HACE, HAPE, ascent rules, acetazolamide, descent, pilgrims to Kedarnath and Ladakh, chronic disease fitness",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "patch-test-airborne-parthenium",
+  "title": "Parthenium and Other Plant Dermatitis",
+  "frequency": "common",
+  "scope": "Airborne pattern, patch testing series, azathioprine, prevention, mango and marking nut; leave general contact dermatitis to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "clinical-guidelines-use",
+  "title": "Using and Adapting Clinical Guidelines",
+  "frequency": "common",
+  "scope": "AGREE II, levels of recommendation, Indian STGs, conflicts between guidelines, local protocol making",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "complex-regional-pain",
+  "title": "Complex Regional Pain Syndrome",
+  "frequency": "common",
+  "scope": "Budapest criteria, after fracture, early mobilisation, vitamin C, drugs, referral",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "mental-disability-certification",
+  "title": "Mental Illness Disability Certification, Rehabilitation and Benefits",
+  "frequency": "common",
+  "scope": "IDEAS, 40 percent, RPwD Act, halfway homes, job schemes, pension; leave physical disability to geriatrics-ethics",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "neural-tube-hydrocephalus",
+  "title": "Spina Bifida and Hydrocephalus",
+  "frequency": "common",
+  "scope": "Folic acid prevention, shunt malfunction, bladder, latex, mobility, schooling",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "diagnostic-imaging-pregnancy",
+  "title": "X-ray, CT and MRI in Pregnancy",
+  "frequency": "common",
+  "scope": "Dose table, inadvertent exposure counselling, contrast, dental films, lactation",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "hysteroscopy-endometrial-biopsy",
+  "title": "Endometrial Sampling, Hysteroscopy and D&C",
+  "frequency": "common",
+  "scope": "Who needs it, Pipelle, preparation, risks, report interpretation",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "ct-mri-brain-reports",
+  "title": "Reading CT and MRI Brain Reports",
+  "frequency": "common",
+  "scope": "White matter change, lacunes, atrophy, sinus finding, granuloma, contrast safety, when to image",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "palliative-care-policy-india",
+  "title": "Community Palliative Care: the Kerala Model, NPPC and NDPS Rules",
+  "frequency": "common",
+  "scope": "Neighbourhood networks, NP-NCD linkage, essential narcotic drugs, recognised medical institutions, home-care kit",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "ie-prophylaxis-dental",
+  "title": "Endocarditis Prophylaxis and Dental Care in Heart Disease",
+  "frequency": "common",
+  "scope": "High-risk cardiac groups, procedures, amoxicillin regimen, allergy, oral hygiene, anticoagulant handling; leave IE treatment to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "bariatric-surgery-followup",
+  "title": "Primary Care After Bariatric Surgery",
+  "frequency": "common",
+  "scope": "Vitamin schedule, protein, dumping, gallstones, pregnancy delay, alcohol, weight regain; leave indications to endocrine",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "otosclerosis-audiogram",
+  "title": "Reading an Audiogram and Tympanogram",
+  "frequency": "common",
+  "scope": "Degrees, air-bone gap, notch, types A-B-C, otosclerosis example, next step",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "international-health-regulations",
+  "title": "IHR, WHO and Global Health Agencies",
+  "frequency": "common",
+  "scope": "PHEIC, core capacity, points of entry, UNICEF, Gavi, pandemic accord; leave outbreaks to their topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "abdominal-wall-pain-carnett",
+  "title": "Abdominal Wall Pain and Nerve Entrapment",
+  "frequency": "common",
+  "scope": "Carnett sign, ACNES, trigger injection, rectus haematoma, avoiding repeated scans",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "erythrasma-pitted-keratolysis",
+  "title": "Erythrasma, Pitted Keratolysis and Smelly Feet",
+  "frequency": "common",
+  "scope": "Coral fluorescence, sweat, shoes, topical antibiotic, tinea mimic",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "acute-leukaemia-recognition",
+  "title": "Recognising Acute Leukaemia",
+  "frequency": "common",
+  "scope": "Pallor-bleeding-fever-bone pain pattern, blasts on smear, same-day referral, avoiding steroids before diagnosis, supportive care; leave febrile neutropenia to infectious-fever",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "crush-injury-syndrome",
+  "title": "Crush Injury, Blast Injury and Rhabdomyolysis",
+  "frequency": "common",
+  "scope": "Pre-release fluids, hyperkalaemia, urine output, blast lung, building-collapse response; leave compartment syndrome to msk",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "cpap-adherence-home-niv",
+  "title": "CPAP and Home NIV: Starting, Troubleshooting and Adherence",
+  "frequency": "common",
+  "scope": "Mask leak, dryness, pressure, download data, alternatives, ventilator at home; leave diagnosis to OSA",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "addison-disease",
+  "title": "Primary Adrenal Insufficiency (Addison's Disease)",
+  "frequency": "common",
+  "scope": "TB versus autoimmune, pigmentation, hyponatraemia, cortisol and Synacthen, replacement, sick rules; leave crisis to emergencies",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "medical-errors-disclosure",
+  "title": "Medical Errors: Learning from Them and Telling the Patient",
+  "frequency": "common",
+  "scope": "Error types, cognitive bias, incident reporting, root cause, disclosure script, second victim; leave negligence law to ethics",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "mrsa-decolonisation",
+  "title": "Recurrent Staphylococcal Infection and MRSA Decolonisation",
+  "frequency": "common",
+  "scope": "Household spread, mupirocin, chlorhexidine, laundry, oral options, PVL; leave single boils to dermatology",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "solitary-kidney-donor",
+  "title": "Living with One Kidney: Donors, Agenesis and Nephrectomy",
+  "frequency": "common",
+  "scope": "Annual checks, sport, drugs, pregnancy, donor law counselling, horseshoe kidney",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "pseudogout-cppd",
+  "title": "Pseudogout and Other Crystal Arthritis",
+  "frequency": "common",
+  "scope": "Elderly knee and wrist, chondrocalcinosis, metabolic screen, colchicine, injection; leave gout to its topics",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "psychological-first-aid",
+  "title": "Psychological First Aid After Disaster or Trauma",
+  "frequency": "common",
+  "scope": "Look-listen-link, what not to do, children, responders, screening later; leave PTSD to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "diplopia-ptosis-pupils",
+  "title": "Diplopia, Ptosis and Unequal Pupils",
+  "frequency": "common",
+  "scope": "Third, fourth, sixth palsies, Horner, Adie, aneurysm warning, myasthenia, diabetic palsy",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "early-stimulation-nurturing-care",
+  "title": "Early Stimulation and Nurturing Care in the First 1000 Days",
+  "frequency": "common",
+  "scope": "Responsive care, play by age, HBYC, maternal mood, father role",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "advanced-maternal-age-ivf-pregnancy",
+  "title": "Pregnancy After 35 and After IVF",
+  "frequency": "common",
+  "scope": "Risks, tests, aspirin, twin, support drugs, delivery timing",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "staph-scalded-ecthyma",
+  "title": "Staphylococcal Scalded Skin and Ecthyma",
+  "frequency": "common",
+  "scope": "Nikolsky in children, admission, ecthyma ulcer, scab care; leave impetigo to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "treating-minors-consent",
+  "title": "Consent for Minors, Emergencies and Refusal of Treatment",
+  "frequency": "common",
+  "scope": "Ages in Indian law, guardians, mature minor, MTP and POCSO interplay, LAMA, blood refusal; leave general consent to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "exercise-sex-travel-heart",
+  "title": "Exercise, Sex, Work and Travel with Heart Disease",
+  "frequency": "common",
+  "scope": "MET levels, PDE5 and nitrates, flying after MI, altitude, driving; leave formal rehabilitation to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "surgical-safety-checklist",
+  "title": "WHO Surgical Safety Checklist and Safe Minor Surgery Set-Up",
+  "frequency": "common",
+  "scope": "Sign in, time out, sign out, wrong-site, specimen labels, minor OT list; leave sterilisation to asepsis",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "laryngopharyngeal-reflux-globus",
+  "title": "Globus and Laryngopharyngeal Reflux",
+  "frequency": "common",
+  "scope": "Throat clearing, exclusion of cancer, voice care, PPI evidence, anxiety link",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "sdg-uhc",
+  "title": "Sustainable Development Goals and Universal Health Coverage",
+  "frequency": "common",
+  "scope": "Goal 3 targets, UHC cube, India's status, NHP 2017 targets, indicators",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "toxic-shock-tampon-cup",
+  "title": "Menstrual Products: Pads, Cups, Tampons and Safety",
+  "frequency": "common",
+  "scope": "Cup technique, toxic shock, disposal, IUCD use, disability; leave programmes to menstrual health",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "nqas-kayakalp-accreditation",
+  "title": "NQAS, Kayakalp and Accreditation of Primary Care Facilities",
+  "frequency": "common",
+  "scope": "Areas of concern, checklists, scoring, NABH clinic standards, preparing an Arogya Mandir; leave audit cycle to quality improvement",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "lymphoma-primary-care",
+  "title": "Lymphoma: Recognition, Biopsy and Shared Care",
+  "frequency": "common",
+  "scope": "B symptoms, excision biopsy over FNAC, the trap of empirical ATT, staging, late effects; leave general node approach to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "penetrating-trauma-impaled",
+  "title": "Stab, Gunshot and Impaled Object Injuries",
+  "frequency": "common",
+  "scope": "Leave object in place, sucking wound, neck zones, transfer, evidence preservation",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "airway-clearance-physio",
+  "title": "Airway Clearance and Chest Physiotherapy at Home",
+  "frequency": "common",
+  "scope": "Active cycle, positioning, PEP devices, hypertonic saline, cough assist; leave rehabilitation programme to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "tropical-sprue-sibo",
+  "title": "Tropical Sprue and Small Intestinal Bacterial Overgrowth",
+  "frequency": "common",
+  "scope": "Presentation, breath test limits, B12/folate, doxycycline or rifaximin, underlying causes; leave coeliac to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "viral-chikungunya-arthritis",
+  "title": "Chronic Chikungunya and Post-Viral Arthritis",
+  "frequency": "common",
+  "scope": "Phases, RA mimic, NSAID, short steroid, hydroxychloroquine, methotrexate, prognosis",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "lgbtq-mental-health",
+  "title": "Mental Health of LGBTQ+ People",
+  "frequency": "common",
+  "scope": "Minority stress, no conversion therapy, coming out, family meeting, safe clinic; leave gender-affirming care to gynaecology",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "ataxia-adult",
+  "title": "Unsteadiness and Ataxia",
+  "frequency": "common",
+  "scope": "Cerebellar versus sensory, alcohol, phenytoin, hypothyroid, SCA, posterior fossa red flags",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "gonorrhoea-chlamydia-trichomonas",
+  "title": "Gonorrhoea, Chlamydia and Trichomonas",
+  "frequency": "common",
+  "scope": "NAAT, extragenital sites, ceftriaxone dose, resistance, partner therapy, retest; leave kits to syndromic STI",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "cardiorenal-syndrome",
+  "title": "Cardiorenal Syndrome: Rising Creatinine in Heart Failure",
+  "frequency": "common",
+  "scope": "Types, congestion versus low flow, accept or stop drugs, diuretic resistance, ultrafiltration",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "moles-actinic-melanoma-abcde",
+  "title": "Moles, Birthmarks and Pigmented Lesions",
+  "frequency": "common",
+  "scope": "ABCDE, acral melanoma in Indians, congenital naevi, longitudinal nail band, removal; leave cancer treatment to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "down-syndrome-followup",
+  "title": "Health Supervision in Down Syndrome",
+  "frequency": "common",
+  "scope": "Heart, thyroid, hearing, atlantoaxial, coeliac, adult transition; leave prenatal testing to obstetrics",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "cervical-insufficiency-cerclage",
+  "title": "Short Cervix, Cerclage and Progesterone",
+  "frequency": "common",
+  "scope": "Length scan, history, vaginal progesterone, stitch care, removal; leave active preterm labour to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "clinic-legal-registration",
+  "title": "Legal Requirements for Running a Clinic",
+  "frequency": "common",
+  "scope": "Clinical Establishments Act, NMC display rules, PCPNDT, BMW authorisation, drug stocking, records; leave business planning to setting up practice",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "medicolegal-injury-reports",
+  "title": "Writing Injury Reports and Giving Evidence in Court",
+  "frequency": "common",
+  "scope": "Simple versus grievous under BNS, age of injury, wound certificate, summons, expert witness conduct; leave ED case handling to emergency",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "pots-inappropriate-tachycardia",
+  "title": "Persistent Sinus Tachycardia and POTS",
+  "frequency": "common",
+  "scope": "Anaemia, thyroid, anxiety, drugs, active stand test, fluids and salt, exercise, drug options",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "cushing-syndrome",
+  "title": "Cushing Syndrome: From Suspicion to Localisation",
+  "frequency": "common",
+  "scope": "Discriminating signs, exogenous steroids first, screening tests, ACTH, imaging order, comorbidity care; leave steroid tapering to glucocorticoid therapy",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "amputated-part-preservation",
+  "title": "Amputated Finger: First Aid and Replantation",
+  "frequency": "common",
+  "scope": "Bag-in-ice rule, time limits, stump care, tetanus, referral, prosthesis; leave dry gangrene to amputation care",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "rhinitis-medicamentosa-atrophic",
+  "title": "Decongestant Overuse, Atrophic Rhinitis and Non-Allergic Rhinitis",
+  "frequency": "common",
+  "scope": "Weaning drops, vasomotor rhinitis, crusting and foul smell, saline, ipratropium",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "aids-control-programme-nacp",
+  "title": "NACP-V, 95-95-95 and Targeted Interventions",
+  "frequency": "common",
+  "scope": "HIV estimates, ICTC, Sampoorna Suraksha, HIV Act 2017, community role; leave treatment to infectious",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "multiple-myeloma-mgus",
+  "title": "Multiple Myeloma and MGUS",
+  "frequency": "common",
+  "scope": "Back pain with anaemia, raised ESR, CRAB, serum electrophoresis and light chains, MGUS follow-up, bone and renal care",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "nexus-ottawa-imaging-rules",
+  "title": "Decision Rules for Trauma Imaging",
+  "frequency": "common",
+  "scope": "NEXUS, Canadian C-spine and CT head, Ottawa knee and ankle; application, exclusions, worked cases",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "vaping-evali",
+  "title": "E-cigarettes, Hookah and Vaping Lung Injury",
+  "frequency": "common",
+  "scope": "Products, Indian ban, EVALI, dual use, teen counselling; leave tobacco drugs to psychiatry",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "sjogren-antiphospholipid",
+  "title": "Sjogren's and Antiphospholipid Syndromes",
+  "frequency": "common",
+  "scope": "Sicca tests, lymphoma alert, clots and miscarriage, repeat antibodies, warfarin not DOAC",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "stimulant-prescription-drug-misuse",
+  "title": "Prescription, Injectable and Stimulant Drug Misuse",
+  "frequency": "common",
+  "scope": "Codeine syrup, pregabalin, tramadol, pentazocine ulcers, methamphetamine, harm reduction; leave opioid substitution to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "chorea-dystonia-tics",
+  "title": "Chorea, Dystonia, Hemifacial Spasm and Tics",
+  "frequency": "common",
+  "scope": "Sydenham, Huntington, writer's cramp, cervical dystonia, botulinum toxin, Tourette",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "brca-familial-breast-ovarian",
+  "title": "Family History of Breast and Ovarian Cancer: BRCA Testing",
+  "frequency": "common",
+  "scope": "Who to refer, counselling, MRI, risk-reducing surgery, male relatives",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "infantile-haemangioma",
+  "title": "Infantile Haemangioma and Vascular Birthmarks",
+  "frequency": "common",
+  "scope": "Growth phases, propranolol checks, airway beard site, port-wine stain, PHACE",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "violence-against-doctors",
+  "title": "Violence Against Doctors: Prevention and De-escalation",
+  "frequency": "common",
+  "scope": "Triggers, waiting-room design, verbal de-escalation, state laws and BNS provisions, reporting and aftermath",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "hbv-reactivation-immunosuppression",
+  "title": "Hepatitis B Reactivation Before Steroids, Biologics and Chemotherapy",
+  "frequency": "common",
+  "scope": "Whom to screen, risk tiers, prophylaxis drug and duration, monitoring",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "kfd-cchf-tick",
+  "title": "Kyasanur Forest Disease and Crimean-Congo Fever",
+  "frequency": "common",
+  "scope": "Forest exposure, biphasic illness, infection control, vaccine status, ribavirin debate, tick removal",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "renal-ultrasound-report",
+  "title": "Reading a Kidney and Bladder Ultrasound Report",
+  "frequency": "common",
+  "scope": "Echogenicity, size, cysts, tiny calculi, post-void residue, next step table; leave cyst surveillance to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "infant-hip-dysplasia-clubfoot",
+  "title": "Hip Dysplasia and Clubfoot",
+  "frequency": "common",
+  "scope": "Ortolani, Barlow, scan, swaddling, Ponseti steps, brace adherence, free clinics; leave intoe and bow legs to orthopaedic topic",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "birth-spacing",
+  "title": "Birth Spacing and Short Interpregnancy Interval",
+  "frequency": "common",
+  "scope": "Risks, healthy timing, counselling at contacts, scheme incentives; leave method detail to postpartum contraception",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "drugs-law-prescription",
+  "title": "Prescription Law: Schedules H, H1, X and Narcotics",
+  "frequency": "common",
+  "scope": "Legal prescription elements, generic rules, stocking and dispensing by doctors, record retention, online sale",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "pacemaker-icd-followup",
+  "title": "Living with a Pacemaker or ICD",
+  "frequency": "common",
+  "scope": "Pocket problems, MRI, phones, diathermy, shocks, battery, end-of-life deactivation; leave indications to bradyarrhythmias",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "suprapubic-paracentesis-pleural-tap",
+  "title": "Bedside Abdominal Paracentesis and Suprapubic Tap",
+  "frequency": "common",
+  "scope": "Site, ultrasound, Z-track, coagulopathy myth, samples, complications; leave interpretation to ascites topics",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "smell-loss",
+  "title": "Loss of Smell and Taste",
+  "frequency": "common",
+  "scope": "Viral, trauma, polyps, Parkinson clue, smell training, safety at home; leave dry mouth to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "air-quality-indoor-cookstove",
+  "title": "Indoor Air Pollution, LPG and Household Energy",
+  "frequency": "common",
+  "scope": "Biomass exposure, PMUY, kitchen design, radon, incense, counselling; leave COPD to respiratory",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "hyposplenism-splenectomy-care",
+  "title": "Care After Splenectomy and Functional Hyposplenism",
+  "frequency": "common",
+  "scope": "Vaccine schedule, standby and prophylactic antibiotics, malaria and dog-bite risk, alert card, fever plan",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "intraosseous-difficult-access",
+  "title": "Difficult Vascular Access and the Intraosseous Route",
+  "frequency": "common",
+  "scope": "Sites, technique, external jugular, ultrasound-guided line, venous cut-down, complications; leave routine cannulation to surgery-office",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "asthma-copd-landmark-trials",
+  "title": "Landmark Asthma and COPD Trials",
+  "frequency": "common",
+  "scope": "SMART, SYGMA, Novel START, PRACTICAL, TORCH, UPLIFT, FLAME, IMPACT, ETHOS with bedside meaning",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "scoliosis-kyphosis",
+  "title": "Scoliosis, Kyphosis and School Spine Screening",
+  "frequency": "common",
+  "scope": "Adams test, Cobb angle, bracing window, Scheuermann, surgery, school bag advice",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "psychosis-general-medical",
+  "title": "Psychiatric Symptoms from Medical Disease and Drugs",
+  "frequency": "common",
+  "scope": "Steroids, thyroid, SLE, epilepsy, B12, Wilson, isoniazid; first-episode screening list",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "autoimmune-hsv-encephalitis",
+  "title": "Herpes Simplex and Autoimmune Encephalitis",
+  "frequency": "common",
+  "scope": "Behaviour change with fever or seizures, aciclovir early, anti-NMDA, tumour search; leave JE to infectious",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "cheilitis-angular-stomatitis",
+  "title": "Cheilitis and Lip Lesions",
+  "frequency": "common",
+  "scope": "Lick eczema, lipstick allergy, angular, actinic, drug, deficiency, lip cancer; leave mouth ulcers to eye-ent",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "care-of-migrants-tribal-homeless",
+  "title": "Primary Care for Migrants, Tribal and Homeless People",
+  "frequency": "common",
+  "scope": "Access barriers, disease patterns, portability of schemes, outreach, trust building; leave cultural communication basics to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "anabolic-steroid-gym-supplements",
+  "title": "Gym Supplements and Anabolic Steroid Misuse",
+  "frequency": "common",
+  "scope": "Testosterone cycles, infertility, gynaecomastia, polycythaemia, protein powders, stopping plan; leave therapeutic testosterone to hypogonadism",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "low-libido-women",
+  "title": "Low Libido and Orgasm Problems in Women",
+  "frequency": "common",
+  "scope": "Drug causes, relationship, hormone, sensate focus, testosterone limits; leave pain to dyspareunia",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "probiotics-gut-health-claims",
+  "title": "Probiotics, Prebiotics and Gut Health Claims",
+  "frequency": "common",
+  "scope": "Strain-specific evidence, antibiotic diarrhoea, curd and isabgol, harms, marketing; leave diet therapy to other topics",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "blood-culture-technique",
+  "title": "Blood Culture: Taking, Timing and Reading It",
+  "frequency": "common",
+  "scope": "Volume, sets, contamination, before antibiotics, coagulase-negative staph, repeat cultures; leave serology and PCR to microbiology topic",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "urology-devices-stents",
+  "title": "DJ Stents, Nephrostomy and Urinary Diversion in Primary Care",
+  "frequency": "common",
+  "scope": "Stent symptoms, forgotten stent, tube blockage, ileal conduit, neobladder, infection",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "thalassaemia-major-shared-care",
+  "title": "Shared Care of the Transfused Thalassaemia Child",
+  "frequency": "common",
+  "scope": "Transfusion goals, chelators, ferritin, growth, hepatitis checks, transplant, schemes; leave diagnosis to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "maternal-sepsis-obstetric-early-warning",
+  "title": "Obstetric Early Warning and Maternal Near Miss",
+  "frequency": "common",
+  "scope": "MEOWS chart, qSOFA change, HDU criteria, near-miss review; leave death audit to MDSR",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "data-protection-health",
+  "title": "Patient Data, Photography and Social Media",
+  "frequency": "common",
+  "scope": "DPDP Act 2023, clinical photographs, messaging apps, doctor's online conduct, breach response; leave disclosure dilemmas to confidentiality",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "heart-failure-comorbidities",
+  "title": "Managing Comorbidities in Heart Failure",
+  "frequency": "common",
+  "scope": "Iron deficiency, CKD and potassium, diabetes, gout, COPD, sleep apnoea, depression, drugs to avoid; leave GDMT titration to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "ear-lobe-tongue-tie-procedures",
+  "title": "Ear Piercing, Torn Earlobe, Tongue-Tie and Ring Removal",
+  "frequency": "common",
+  "scope": "Technique, keloid risk, indications for frenotomy, perichondritis, string method",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "burning-mouth-geographic-tongue",
+  "title": "Burning Mouth and Tongue Complaints",
+  "frequency": "common",
+  "scope": "Geographic, black hairy, deficiency, candida, clonazepam rinse, cancer worry",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "consanguinity-premarital-counselling",
+  "title": "Consanguinity and Premarital Counselling",
+  "frequency": "common",
+  "scope": "Risk figures, pedigree, tests offered, HIV and hepatitis, ethics, community disorders; leave disease lists to genetics",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "abnormal-coagulation-tests",
+  "title": "Prolonged PT, aPTT and the Unexpected Coagulation Report",
+  "frequency": "common",
+  "scope": "What each test measures, vitamin K deficiency, liver disease, drugs, mixing study, preoperative testing that is unnecessary; leave haemophilia and warfarin care elsewhere",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "lama-refusal-emergency",
+  "title": "Discharge from the Emergency Room: Safe Discharge, LAMA and Brought Dead",
+  "frequency": "common",
+  "scope": "Discharge checklist, observation unit, capacity, brought-dead steps; leave MLC formalities to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "second-line-tb-drug-monitoring",
+  "title": "Monitoring Patients on Second-Line TB Drugs",
+  "frequency": "common",
+  "scope": "Bedaquiline QT, linezolid neuropathy and marrow, pretomanid, clofazimine, visit calendar; leave regimen choice to DR-TB",
+  "pyq": 0
+ },
+ {
+  "subject": "musculoskeletal",
+  "id": "skeletal-fluorosis",
+  "title": "Fluorosis: Skeletal and Dental",
+  "frequency": "common",
+  "scope": "Endemic districts, stiffness, exostoses, urine fluoride, water and diet change, NPPCF",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "family-of-alcoholic",
+  "title": "Helping the Family of a Person Who Drinks",
+  "frequency": "common",
+  "scope": "5-step method, CRAFT, violence, children, finances, Al-Anon, reluctant patient",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "spinal-cord-injury-longterm",
+  "title": "Living with Spinal Cord Injury",
+  "frequency": "common",
+  "scope": "Bladder and bowel plan, autonomic dysreflexia, skin, spasticity, sexuality, vocational rehabilitation; leave acute care to emergency",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "phototherapy-calcineurin-topicals",
+  "title": "Tacrolimus, Calcipotriol, Retinoids and Other Non-Steroid Topicals",
+  "frequency": "common",
+  "scope": "Where each fits, face and folds, irritation, pregnancy, proactive use",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "ai-in-family-practice",
+  "title": "Artificial Intelligence in Family Practice",
+  "frequency": "common",
+  "scope": "Decision support, imaging AI in TB and retina, language models, bias, privacy, ICMR AI ethics guidance; leave EMR basics to digital health",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "sexual-health-elderly",
+  "title": "Sexual Health in Later Life",
+  "frequency": "less-common",
+  "scope": "Normal change, disease and drug effects, widowhood, STI risk, care homes, opening the subject",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "hair-dye-ppd-poisoning",
+  "title": "Hair Dye (Paraphenylenediamine) Poisoning",
+  "frequency": "less-common",
+  "scope": "Cervicofacial oedema, airway, rhabdomyolysis, chocolate urine, supportive care and dialysis",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "questionnaires-scales",
+  "title": "Designing and Validating Questionnaires and Scales",
+  "frequency": "less-common",
+  "scope": "Reliability, validity, Cronbach alpha, translation and back-translation, Likert scales, pilot testing",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "cyclic-vomiting-cannabis",
+  "title": "Cyclic Vomiting, Rumination and Cannabinoid Hyperemesis",
+  "frequency": "less-common",
+  "scope": "Pattern recognition, hot baths, amitriptyline, abortive therapy, behavioural treatment; leave gastroparesis to vomiting approach",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "atypical-parkinsonism",
+  "title": "Atypical Parkinsonism: PSP, MSA and Corticobasal",
+  "frequency": "less-common",
+  "scope": "Early falls, gaze palsy, autonomic failure, levodopa non-response, MRI signs, palliative need",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "chronic-leukaemias",
+  "title": "Chronic Myeloid and Chronic Lymphocytic Leukaemia in Primary Care",
+  "frequency": "less-common",
+  "scope": "Incidental counts, splenomegaly, BCR-ABL, imatinib adherence and side effects, CLL watch-and-wait, infection and vaccine care",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "secondary-obesity-lipodystrophy",
+  "title": "Genetic, Drug-Induced Obesity and Lipodystrophy",
+  "frequency": "less-common",
+  "scope": "Antipsychotics, steroids, hypothalamic, Prader-Willi, partial lipodystrophy clues, switching offending drugs",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "air-travel-diving-lung",
+  "title": "Flying and Diving with Lung Disease",
+  "frequency": "less-common",
+  "scope": "Hypoxia challenge, in-flight oxygen, pneumothorax interval, decompression illness, barotrauma",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "drug-fever-factitious",
+  "title": "Drug Fever and Factitious Fever",
+  "frequency": "less-common",
+  "scope": "Culprits, relative bradycardia, eosinophilia, stop test, clues to self-induced fever",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "delusional-disorder",
+  "title": "Delusional Disorder and Late-Onset Psychosis",
+  "frequency": "less-common",
+  "scope": "Jealous, persecutory and somatic type, dementia, hearing loss, engagement, risk to spouse",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "sporotrichosis-mycetoma",
+  "title": "Sporotrichosis, Mycetoma and Chromoblastomycosis",
+  "frequency": "less-common",
+  "scope": "Implantation, sub-Himalayan belt, grains, itraconazole, bacterial versus fungal treatment",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "nasopharyngeal-angiofibroma-tumours",
+  "title": "Nasopharyngeal Cancer, Angiofibroma and Unilateral Nasal Blockage",
+  "frequency": "less-common",
+  "scope": "Adolescent male epistaxis, neck node, unilateral glue ear, rhinosporidiosis, referral",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "cancer-older-adult",
+  "title": "Cancer Decisions in the Older Adult",
+  "frequency": "less-common",
+  "scope": "Geriatric oncology screen, stopping screening, chemotherapy fitness, goals of care",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "methaemoglobinaemia-dapsone",
+  "title": "Dapsone Poisoning and Methaemoglobinaemia",
+  "frequency": "less-common",
+  "scope": "Saturation gap, chocolate blood, methylene blue, G6PD caution, nitrates and aniline exposure",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "renal-tubular-disorders",
+  "title": "Renal Tubular Acidosis and Tubular Disorders",
+  "frequency": "less-common",
+  "scope": "Types, hypokalaemia with stones, rickets, Bartter and Gitelman, bicarbonate treatment",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "rectal-prolapse-foreign-body",
+  "title": "Rectal Prolapse and Rectal Foreign Body",
+  "frequency": "less-common",
+  "scope": "Child versus adult, reduction with sugar, solitary ulcer, removal, dignity",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "ovarian-hyperstimulation",
+  "title": "Ovarian Hyperstimulation and Early Complications of IVF",
+  "frequency": "less-common",
+  "scope": "Grading, fluid, clots, torsion, heterotopic pregnancy, outpatient watch",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "alcohol-policy-harm",
+  "title": "Reducing Alcohol Harm: Policy and Community Action",
+  "frequency": "less-common",
+  "scope": "SAFER, prohibition effects, illicit liquor, brief advice reach, workplace; leave treatment to psychiatry",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "primary-care-models-world",
+  "title": "Primary Care Systems Compared: UK, Canada, Cuba, Brazil and Thailand",
+  "frequency": "less-common",
+  "scope": "Gatekeeping, registration, payment, team structure, outcomes, lessons for India",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "radiation-microscopic-colitis",
+  "title": "Radiation Proctitis and Microscopic Colitis",
+  "frequency": "less-common",
+  "scope": "Timing, argon plasma, sucralfate enema, drug triggers, biopsies in normal colonoscopy, budesonide",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "cidp-chronic-neuropathies",
+  "title": "CIDP, Hereditary and Paraproteinaemic Neuropathy",
+  "frequency": "less-common",
+  "scope": "Progression beyond 8 weeks, CMT feet, electrophysiology, immunotherapy, referral; leave diabetic neuropathy to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "paediatric-palliative-care",
+  "title": "Palliative Care for Children",
+  "frequency": "less-common",
+  "scope": "Conditions, pain scales, WHO two-step analgesia, sibling and parent support, school",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "iron-salicylate-poisoning",
+  "title": "Iron and Salicylate Poisoning",
+  "frequency": "less-common",
+  "scope": "Stages, serum levels, deferoxamine, alkalinisation, mixed acid-base picture, childhood exposure",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "myelodysplasia-aplastic",
+  "title": "Aplastic Anaemia and Myelodysplastic Syndromes",
+  "frequency": "less-common",
+  "scope": "Macrocytosis and cytopenias after B12 is excluded, drug and toxin causes, transfusion support, referral; leave first approach to pancytopenia to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "carotid-stenosis-asymptomatic",
+  "title": "Carotid Bruit and Asymptomatic Carotid Stenosis",
+  "frequency": "less-common",
+  "scope": "Whether to scan, medical therapy, surgery thresholds, incidental reports; leave post-stroke care to neurology",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "hypophosphataemia-magnesium",
+  "title": "Hypophosphataemia, Refeeding and Magnesium Disorders",
+  "frequency": "less-common",
+  "scope": "Causes, FGF23 osteomalacia, refeeding prevention, oral and IV replacement; leave hypocalcaemia to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "cystic-fibrosis-pcd",
+  "title": "Cystic Fibrosis and Primary Ciliary Dyskinesia",
+  "frequency": "less-common",
+  "scope": "Indian presentation, sweat test, infection control, nutrition, adult survival, infertility",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "plague-anthrax-tularaemia",
+  "title": "Anthrax, Plague and Bioterror Agents",
+  "frequency": "less-common",
+  "scope": "Clinical forms, clusters, notification, prophylaxis, protective equipment, Indian foci",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "body-dysmorphic-skin-picking",
+  "title": "Body Dysmorphic Disorder, Hair-Pulling and Skin-Picking",
+  "frequency": "less-common",
+  "scope": "Recognition in cosmetic seekers, habit reversal, SSRI dose, N-acetylcysteine; leave OCD to its topic",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "cutaneous-leishmaniasis",
+  "title": "Cutaneous Leishmaniasis",
+  "frequency": "less-common",
+  "scope": "Rajasthan and Himachal foci, painless ulcer, smear, intralesional antimonial, heat; leave PKDL to infectious",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "cleft-lip-palate",
+  "title": "Cleft Lip and Palate: Primary Care Pathway",
+  "frequency": "less-common",
+  "scope": "Feeding, surgery timing, ear and speech follow-up, free programmes, genetics",
+  "pyq": 0
+ },
+ {
+  "subject": "pediatrics",
+  "id": "inborn-errors-metabolism",
+  "title": "When to Suspect an Inborn Error of Metabolism",
+  "frequency": "less-common",
+  "scope": "Sick neonate, hypoglycaemia, odour, ammonia, critical samples, stop feeds, counselling",
+  "pyq": 0
+ },
+ {
+  "subject": "obstetrics",
+  "id": "sle-kidney-cardiac-planning",
+  "title": "Autoimmune Disease in Pregnancy",
+  "frequency": "less-common",
+  "scope": "Lupus, RA, APLA, safe drugs, anti-Ro heart block, flare versus pre-eclampsia",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "home-subcutaneous-infusion-hypodermoclysis",
+  "title": "Hypodermoclysis and Subcutaneous Drug Delivery at Home",
+  "frequency": "less-common",
+  "scope": "Sites, fluids and volumes, compatible drugs, syringe driver, complications",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "marine-spider-injuries",
+  "title": "Marine Stings, Fish Spines and Spider Bites",
+  "frequency": "less-common",
+  "scope": "Jellyfish vinegar debate, hot water immersion, sea snake, stingray wound, tetanus, Vibrio",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "pharma-industry-conflict-interest",
+  "title": "Dealing with the Pharmaceutical Industry and Conflict of Interest",
+  "frequency": "less-common",
+  "scope": "Gifts, UCPMP 2024, reading promotional literature, generic prescribing, CME sponsorship",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "post-gastrectomy-short-bowel",
+  "title": "Life After Gastric or Bowel Resection",
+  "frequency": "less-common",
+  "scope": "Dumping, B12 and iron, bile diarrhoea, short-bowel fluids, monitoring calendar; leave bariatric follow-up to surgery",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "narcolepsy-parasomnia",
+  "title": "Narcolepsy and Parasomnias",
+  "frequency": "less-common",
+  "scope": "Cataplexy, sleepwalking, REM behaviour disorder, MSLT, safety, treatment; leave insomnia to psychiatry",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "spiritual-psychosocial-palliative",
+  "title": "Spiritual and Psychosocial Care in Serious Illness",
+  "frequency": "less-common",
+  "scope": "FICA, total pain, denial, children in the family, Indian rituals, volunteers; leave bereavement therapy to psychiatry",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "in-flight-emergencies",
+  "title": "Medical Emergencies in the Air, on Trains and in Public",
+  "frequency": "less-common",
+  "scope": "Good Samaritan law, onboard kit, syncope and chest pain, diversion advice, documentation",
+  "pyq": 0
+ },
+ {
+  "subject": "renal-urology",
+  "id": "hus-ttp-microangiopathy",
+  "title": "Haemolytic Uraemic Syndrome and TTP",
+  "frequency": "less-common",
+  "scope": "Anaemia-platelet-kidney triad, smear, Shiga toxin, ADAMTS13, plasma exchange, platelet caution",
+  "pyq": 0
+ },
+ {
+  "subject": "surgery-office",
+  "id": "immunotherapy-targeted-toxicity",
+  "title": "Immunotherapy and Targeted Cancer Drug Toxicity",
+  "frequency": "less-common",
+  "scope": "Colitis, pneumonitis, endocrine, rash, hypertension, steroid start, whom to call",
+  "pyq": 0
+ },
+ {
+  "subject": "gynaecology",
+  "id": "women-with-disability-gynae",
+  "title": "Reproductive Care for Women with Disability",
+  "frequency": "less-common",
+  "scope": "Accessible exam, menstrual suppression, consent, sterilisation law, abuse screen",
+  "pyq": 0
+ },
+ {
+  "subject": "preventive",
+  "id": "national-oral-deafness-fluorosis-programmes",
+  "title": "Smaller National Programmes: Oral Health, Fluorosis, Deafness, Burns and Trauma",
+  "frequency": "less-common",
+  "scope": "Aims, service levels, referral, exam table; leave disease management to clinical topics",
+  "pyq": 0
+ },
+ {
+  "subject": "symptom-approach",
+  "id": "thrombophilia-testing",
+  "title": "Thrombophilia: Who to Test and What to Do",
+  "frequency": "less-common",
+  "scope": "Unprovoked clots, protein C/S, antithrombin, factor V Leiden, antiphospholipid tests, timing on anticoagulants, family testing; leave clot treatment to cardiovascular",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "klinefelter-turner",
+  "title": "Klinefelter and Turner Syndromes Across Life",
+  "frequency": "less-common",
+  "scope": "Recognition ages, karyotype, hormone replacement, fertility, cardiac and metabolic surveillance",
+  "pyq": 0
+ },
+ {
+  "subject": "respiratory",
+  "id": "paragonimiasis-hydatid-lung",
+  "title": "Parasitic Lung Disease: Paragonimiasis and Hydatid",
+  "frequency": "less-common",
+  "scope": "Crab eating, TB mimic, cyst rupture, serology, praziquantel, albendazole and surgery; leave eosinophilic syndromes to their topic",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "q-fever-bartonella-lyme",
+  "title": "Q Fever, Cat-Scratch and Lyme Disease",
+  "frequency": "less-common",
+  "scope": "Animal exposure, culture-negative endocarditis, nodes, erythema migrans, tests, doxycycline",
+  "pyq": 0
+ },
+ {
+  "subject": "psychiatry",
+  "id": "factitious-malingering",
+  "title": "Factitious Disorder and Malingering",
+  "frequency": "less-common",
+  "scope": "Inconsistency, motives, imposed illness in children, documentation, compassionate confrontation, legal aspects",
+  "pyq": 0
+ },
+ {
+  "subject": "dermatology",
+  "id": "chilblain-livedo",
+  "title": "Chilblains, Livedo and Cold-Related Skin",
+  "frequency": "less-common",
+  "scope": "Winter toes, COVID toes, warming, nifedipine, vasculitis clues; leave Raynaud to cardiovascular",
+  "pyq": 0
+ },
+ {
+  "subject": "eye-ent",
+  "id": "cochlear-implant",
+  "title": "Cochlear Implants and Hearing Rehabilitation",
+  "frequency": "less-common",
+  "scope": "Candidacy age, ADIP scheme, vaccines, device care, language therapy; leave hearing aids to their topic",
+  "pyq": 0
+ },
+ {
+  "subject": "fm-principles",
+  "id": "group-visits-self-help",
+  "title": "Group Consultations and Patient Support Groups",
+  "frequency": "less-common",
+  "scope": "Shared medical appointments for diabetes and hypertension, facilitation, confidentiality, evidence",
+  "pyq": 0
+ },
+ {
+  "subject": "gastro-hepatology",
+  "id": "portal-vein-thrombosis",
+  "title": "Portal Vein Thrombosis and Splenic Vein Disease",
+  "frequency": "less-common",
+  "scope": "Acute versus chronic, cirrhotic clot, JAK2 search, anticoagulation decision, left-sided portal hypertension",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "neurocutaneous-syringomyelia",
+  "title": "Neurofibromatosis, Tuberous Sclerosis and Syringomyelia",
+  "frequency": "less-common",
+  "scope": "Skin clues, tumour surveillance, seizures, dissociated sensory loss, genetics",
+  "pyq": 0
+ },
+ {
+  "subject": "geriatrics-ethics",
+  "id": "medical-tourism-surrogacy-art-law",
+  "title": "ART and Surrogacy Acts: What a Family Physician Must Know",
+  "frequency": "less-common",
+  "scope": "Eligibility, registration, prohibited acts, counselling couples; leave fertility work-up to gynaecology",
+  "pyq": 0
+ },
+ {
+  "subject": "emergency",
+  "id": "mass-gathering-medicine",
+  "title": "Mass-Gathering Medicine: Melas, Yatras and Marathons",
+  "frequency": "less-common",
+  "scope": "Risk assessment, first-aid posts, stampede, surveillance, heat plans; leave triage categories to mass casualty",
+  "pyq": 0
+ },
+ {
+  "subject": "cardiovascular",
+  "id": "cardiac-tumours-myxoma",
+  "title": "Atrial Myxoma and Intracardiac Thrombus",
+  "frequency": "uncommon",
+  "scope": "Embolic, obstructive and constitutional triad, echo, surgery, LV thrombus anticoagulation",
+  "pyq": 0
+ },
+ {
+  "subject": "endocrine",
+  "id": "autoimmune-polyglandular",
+  "title": "Autoimmune Polyendocrine Syndromes",
+  "frequency": "uncommon",
+  "scope": "Type 1 and 2 components, who with type 1 diabetes or Addison to screen, order of replacement",
+  "pyq": 0
+ },
+ {
+  "subject": "infectious-fever",
+  "id": "actinomycosis-nocardia",
+  "title": "Actinomycosis and Nocardiosis",
+  "frequency": "uncommon",
+  "scope": "Sulphur granules, cervicofacial and pelvic forms, IUCD link, long antibiotics, TB and cancer mimic",
+  "pyq": 0
+ },
+ {
+  "subject": "neurology",
+  "id": "prion-disease-rapid-dementia",
+  "title": "Rapidly Progressive Dementia",
+  "frequency": "uncommon",
+  "scope": "Autoimmune, infective, CJD, metabolic, lymphoma; MRI and CSF, treatable causes first",
+  "pyq": 0
  }
 ]
