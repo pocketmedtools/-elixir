@@ -786,6 +786,287 @@ const revision: RevisionSet = {
   },
 },
 // END renal-urology-urethral-catheter-problems
+// BEGIN renal-urology-stone-prevention
+"renal-urology-stone-prevention": {
+  checked: "2026-12",
+  updated: [
+    "AUA 2026 medical management of kidney stones: replaces 2014; covers children; allows empirical drug prevention in recurrent stones.",
+    "PUSH trial (Lancet 2026): behavioural hydration programme did not reduce recurrence over 2 years.",
+    "NOSTONE (NEJM 2023): once-daily hydrochlorothiazide not significantly better than placebo.",
+  ],
+  master: {
+    heading: "Stone prevention in one table",
+    columns: ["Heading", "What to write"],
+    rows: [
+      ["Recurrence", "**20-67% at 5-10 years** in adults (AUA 2026)"],
+      ["Commonest correctable cause", "**Low urine volume**"],
+      ["Everyone", "Stone analysis, calcium, creatinine, uric acid, electrolytes, urinalysis with pH"],
+      ["24-hour urine", "High-risk, recurrent or interested; **4-6 weeks after** the episode"],
+      ["PTH", "If calcium is high or high-normal"],
+      ["Fluids", "Urine **over 2.5 L a day**"],
+      ["Diet", "Salt under 5 g, **calcium 1000-1200 mg**, animal protein 0.8-1.0 g/kg"],
+      ["High urine calcium", "Low salt, then **chlorthalidone 25 mg daily**"],
+      ["Low citrate", "**Potassium citrate 30-60 mEq/day**"],
+      ["High uric acid in urine", "Less meat, allopurinol 100-300 mg"],
+      ["Uric acid stone", "Raise pH to **6.5-7.0** to dissolve"],
+      ["Struvite", "Remove all stone and treat infection"],
+      ["Follow-up", "8-12 weeks after a change, then yearly"],
+    ],
+  },
+  flows: [
+    {
+      kind: "flow",
+      heading: "From passed stone to prevention plan",
+      steps: [
+        {
+          label: "Send the stone for analysis",
+          detail: "Strain urine; infrared or X-ray diffraction",
+          tone: "neutral",
+        },
+        {
+          label: "Basic blood and urine screen",
+          detail: "Calcium, creatinine, uric acid, bicarbonate, urine pH",
+          tone: "neutral",
+        },
+        {
+          label: "Calcium high or high-normal?",
+          detail: "Check PTH; refer if raised",
+          tone: "warn",
+        },
+        {
+          label: "High-risk or recurrent?",
+          detail: "Two 24-hour urines, 4-6 weeks after the episode",
+          tone: "decision",
+        },
+        {
+          label: "Fluids and diet for all",
+          detail: "Urine over 2.5 L; salt under 5 g; normal calcium",
+          tone: "good",
+        },
+        {
+          label: "Add a matched drug",
+          detail: "Citrate, thiazide or allopurinol",
+          tone: "neutral",
+        },
+        {
+          label: "Recheck at 8-12 weeks, then yearly",
+          detail: "Potassium, creatinine, urine pH, ultrasound",
+          tone: "good",
+        },
+      ],
+    },
+    {
+      kind: "branch",
+      heading: "Match the drug to the urine finding",
+      root: "24-hour urine abnormality",
+      arms: [
+        {
+          label: "High calcium",
+          tone: "decision",
+          steps: ["Low salt, normal calcium", "Chlorthalidone 25 mg daily"],
+        },
+        {
+          label: "Low citrate",
+          tone: "decision",
+          steps: ["Fruit and lime water", "Potassium citrate 30-60 mEq/day"],
+        },
+        {
+          label: "High uric acid",
+          tone: "decision",
+          steps: ["Less animal protein", "Allopurinol 100-300 mg daily"],
+        },
+        {
+          label: "High oxalate",
+          tone: "warn",
+          steps: ["Calcium with meals, fewer oxalate foods", "Very high: test for primary hyperoxaluria"],
+        },
+        {
+          label: "Low volume",
+          tone: "good",
+          steps: ["Urine over 2.5 L a day", "Adjust for heat and work"],
+        },
+      ],
+    },
+    {
+      kind: "ladder",
+      heading: "Prevention step by step",
+      steps: [
+        {
+          label: "Water",
+          detail: "Urine over 2.5 L a day, pale straw colour",
+          tone: "good",
+        },
+        {
+          label: "Diet",
+          detail: "Salt under 5 g, calcium 1000-1200 mg, less meat",
+          tone: "good",
+        },
+        {
+          label: "Treat the cause",
+          detail: "Parathyroid surgery, bowel disease, stop culprit drug",
+          tone: "neutral",
+        },
+        {
+          label: "One matched drug",
+          detail: "Citrate, thiazide or allopurinol",
+          tone: "decision",
+        },
+        {
+          label: "Combination or specialist drug",
+          detail: "Thiazide plus citrate; tiopronin; RNA interference",
+          tone: "warn",
+        },
+      ],
+    },
+  ],
+  notes: {
+    sections: [
+      {
+        title: "Definition and key facts",
+        points: [
+          "Prevention starts **after the stone has passed** or been removed.",
+          "Without it, **20-67%** of adults have another stone in 5-10 years.",
+          "India's **stone belt** runs from Punjab and Rajasthan to Maharashtra.",
+          "Stones go with **hypertension, diabetes, obesity**, low bone density and CKD.",
+          "High risk: recurrent, bilateral, childhood, solitary kidney, or non-calcium stones.",
+        ],
+      },
+      {
+        title: "Causes and risk factors",
+        points: [
+          "**Low urine volume** is the commonest correctable cause.",
+          "Diet: high salt, much meat, cola, **low calcium** and few fruits.",
+          "Disease: **hyperparathyroidism**, tubular acidosis, gout, Crohn disease, bariatric surgery.",
+          "Drugs: topiramate, acetazolamide, **vitamin C tablets**, excess vitamin D.",
+          "Genetic: **cystinuria** and primary hyperoxaluria.",
+        ],
+      },
+      {
+        title: "Pathophysiology",
+        points: [
+          "**Supersaturation** makes crystals; water dilutes every salt at once.",
+          "**Sodium drags calcium** into the urine.",
+          "Gut calcium **binds oxalate**, so a low-calcium diet raises urinary oxalate.",
+          "**Citrate** holds calcium and stops crystal growth.",
+          "Acid urine makes **uric acid** stones; infected alkaline urine makes struvite.",
+        ],
+      },
+      {
+        title: "Clinical features",
+        points: [
+          "Ask about earlier stones, **fluid diary**, work, diet, drugs and family.",
+          "Check BP, BMI and signs of **gout**.",
+          "Thirst, constipation and bone pain suggest **high calcium**.",
+          "Short stature or rickets in a child suggests **tubular disease**.",
+        ],
+      },
+      {
+        title: "Investigations",
+        points: [
+          "Everyone: **stone analysis**, calcium, creatinine, uric acid, bicarbonate, potassium and urinalysis.",
+          "Check **PTH** if calcium is high or high-normal.",
+          "**24-hour urine** for high-risk, recurrent or interested patients.",
+          "Collect it **4-6 weeks after** the episode, on the usual diet.",
+          "Read **sodium and creatinine first**: diet clue and completeness.",
+        ],
+      },
+      {
+        title: "Treatment - first line",
+        points: [
+          "Pass **over 2.5 L of urine** a day; more drink in summer.",
+          "Keep **salt under 5 g** a day.",
+          "Eat **normal calcium, 1000-1200 mg**, with meals; never stop milk.",
+          "Animal protein **0.8-1.0 g/kg a day**; limit soft drinks.",
+          "Restrict oxalate foods **only if urine oxalate is high**.",
+        ],
+      },
+      {
+        title: "Treatment - next steps",
+        points: [
+          "Low citrate or recurrent oxalate stones: **potassium citrate 30-60 mEq/day**.",
+          "High urine calcium: **chlorthalidone 25 mg** or indapamide 2.5 mg daily.",
+          "High urine uric acid: **allopurinol** 100 mg, raised to 300 mg.",
+          "Uric acid stone: raise urine pH to **6.5-7.0** to dissolve it.",
+          "Struvite: **remove all stone**; cystine: fluids, alkali, tiopronin.",
+        ],
+      },
+      {
+        title: "Special groups",
+        points: [
+          "**Children**: always high risk and need a full work-up.",
+          "**Pregnancy**: fluids and diet; delay the urine study until after delivery.",
+          "**CKD or RAAS blocker**: potassium citrate may cause hyperkalaemia.",
+          "**Osteoporosis**: keep food calcium; take supplements with meals.",
+        ],
+      },
+      {
+        title: "Referral and follow-up",
+        points: [
+          "Repeat urine tests **8-12 weeks** after a change, then yearly.",
+          "Check **potassium and creatinine** 2-4 weeks after a thiazide or citrate.",
+          "Refer children, CKD, solitary kidney, cystine, struvite and **high PTH**.",
+          "**Fever or no urine** with a stone needs same-day hospital care.",
+        ],
+      },
+      {
+        title: "Latest updates",
+        points: [
+          "**AUA 2026** replaces the 2014 guideline and includes children.",
+          "**AUA 2026** allows empirical drugs when urine studies are not available.",
+          "**PUSH 2026**: coaching raised urine output slightly but did not cut recurrence.",
+          "**NOSTONE 2023**: once-daily hydrochlorothiazide was no better than placebo.",
+        ],
+      },
+    ],
+    tables: [
+      {
+        heading: "Drug table",
+        columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+        rows: [
+          ["Potassium citrate", "30-60 mEq/day oral in 2-3 doses", "Long term", "Stomach upset, high potassium"],
+          ["Chlorthalidone", "25 mg oral daily", "Long term", "Low potassium, low sodium, gout"],
+          ["Indapamide", "2.5 mg oral daily", "Long term", "Low potassium"],
+          ["Allopurinol", "100-300 mg oral daily", "Long term", "Severe rash"],
+          ["Sodium bicarbonate", "650-1300 mg oral 3 times daily", "If potassium unsafe", "Sodium load"],
+          ["Tiopronin", "800-1000 mg/day oral, divided", "Specialist", "Proteinuria, low counts"],
+        ],
+      },
+      {
+        heading: "24-hour urine targets",
+        columns: ["Test", "Target", "Treatment if abnormal"],
+        rows: [
+          ["Volume", "Over 2.5 L", "Fluids"],
+          ["Calcium", "Under 250 mg (women), 300 mg (men)", "Low salt, thiazide"],
+          ["Oxalate", "Under 40-45 mg", "Calcium with meals"],
+          ["Citrate", "Over 320 mg", "Potassium citrate"],
+          ["Uric acid", "Under 750 mg (women), 800 mg (men)", "Less meat, allopurinol"],
+          ["Sodium", "Under 100-150 mmol", "Less salt"],
+        ],
+      },
+      {
+        heading: "Stone type at a glance",
+        columns: ["Stone", "Urine pH", "Clue", "Prevention"],
+        rows: [
+          ["Calcium oxalate", "Any", "Opaque, commonest", "Fluids, low salt, citrate"],
+          ["Calcium phosphate", "Over 6.5", "Tubular acidosis, high PTH", "Treat cause"],
+          ["Uric acid", "Under 5.5", "Lucent, diabetes, gout", "Alkali"],
+          ["Struvite", "Over 7", "Staghorn, infection", "Clear stone"],
+          ["Cystine", "Acid", "Hexagonal crystals, young", "Fluids, pH over 7"],
+        ],
+      },
+    ],
+    remember: [
+      "**Keep the milk, cut the salt.**",
+      "**SALT**: Stone analysis, Adequate fluid, Low salt with normal calcium, Targeted drug.",
+      "**Urine over 2.5 L** is the target, not just intake.",
+      "**Uric acid melts; calcium does not.**",
+      "Thiazide loses potassium, so **pair it with potassium citrate**.",
+      "**Lucent stone in acid urine** is uric acid.",
+      "**One serum calcium** can find a parathyroid adenoma.",
+    ],
+  },
+},
+// END renal-urology-stone-prevention
 };
 
 export default revision;

@@ -461,7 +461,7 @@ const diagrams: DiagramSet = {
           tone: "warn",
           steps: [
             "This is pelvic inflammatory disease - Kit 6, yellow",
-            "Cefixime 400 mg single dose",
+            "Cefixime 400 mg single dose (reported 800 mg in NACO 2024)",
             "Doxycycline 100 mg BD for 14 days",
             "Metronidazole 400 mg BD for 14 days",
           ],

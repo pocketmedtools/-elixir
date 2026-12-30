@@ -360,6 +360,127 @@ const revision: RevisionSet = {
       ],
     },
   },
+"eye-ent-spectacles-children": {
+    checked: "2026-12",
+    updated: [
+      "IMI 2025: focus on pre-myopia and outdoor time; 0.05% rated the most effective low-dose atropine.",
+      "FDA September 2025: Stellest, first spectacle lens authorised to slow myopia, ages 6-12 years.",
+      "EMA June 2025: atropine 0.01% authorised for slowing childhood myopia.",
+    ],
+    master: {
+      heading: "Refractive error in children: the whole answer in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Myopia -0.50 D or worse; high myopia -6.00 D or worse"],
+        ["Burden", "Indian children 5-15 years 7.5%; urban 21% in 2019 model"],
+        ["Risk factors", "Myopic parents, little outdoor time, long near work, early onset"],
+        ["Mechanism", "Axial growth: 1 mm is about 3 D; outdoor light releases dopamine"],
+        ["Symptoms", "Cannot see board; hypermetropia gives headache; anisometropia is silent"],
+        ["Examination", "Each eye alone, pinhole, red reflex, cover test"],
+        ["Key test", "Cycloplegic refraction: cyclopentolate 1%"],
+        ["Spectacles", "Full correction for myopia; full plus for esotropia"],
+        ["Control", "Outdoor 2 hours, defocus lenses, atropine 0.01-0.05%"],
+        ["School screening", "Teacher, optometrist, ophthalmologist, free glasses at school"],
+        ["Compliance", "Only about 40%; broken, lost, forgotten, parents disapprove"],
+        ["Complications", "Amblyopia; high myopia: detachment, maculopathy, glaucoma"],
+        ["Follow-up", "Every 6-12 months; refer if corrected vision below 6/9"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Child who fails a vision test",
+        steps: [
+          { label: "Acuity of each eye, then pinhole", detail: "With present glasses on" },
+          { label: "Red reflex and cover test", detail: "White pupil or new squint: urgent referral", tone: "warn" },
+          { label: "Cycloplegic refraction", detail: "Cyclopentolate 1%, refract at 30-45 minutes", tone: "decision" },
+          { label: "Full spectacles", detail: "Polycarbonate, good fit, child chooses frame", tone: "good" },
+          { label: "Corrected vision below 6/9", detail: "Ophthalmologist: amblyopia or eye disease", tone: "warn" },
+          { label: "Review at 1-3 months, then 6-12 monthly", detail: "Vision, wear and progression" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Myopia control ladder",
+        steps: [
+          { label: "All children: outdoors 2 hours a day", detail: "Near-work breaks; over 30 cm reading distance" },
+          { label: "Myopia: full correction", detail: "Never undercorrect" },
+          { label: "Progression 0.50 D or more a year", detail: "Defocus or lenslet glasses, or atropine 0.01-0.05% at night", tone: "decision" },
+          { label: "Still progressing", detail: "Higher strength up to 0.05%, or combine lens and drops" },
+          { label: "Stable for 2 years", detail: "Taper drops; watch for rebound", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Myopia or hypermetropia in a child",
+        columns: ["Feature", "Myopia", "Hypermetropia"],
+        rows: [
+          ["Complaint", "Blackboard blurred", "Headache on reading"],
+          ["Eye", "Long", "Short"],
+          ["Squint", "Uncommon", "Esotropia"],
+          ["Lens", "Concave, full power", "Convex; full if esotropia"],
+          ["Course", "Rises to late teens", "Usually falls"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["**Myopia** is -0.50 D or worse; **high myopia** is -6.00 D or worse.", "Indian children aged 5-15: **7.5%** have myopia, more in cities.", "Uncorrected refractive error is the leading cause of poor vision at school.", "**Pre-myopia** is the stage where prevention works best."] },
+        { title: "Causes and risk factors", points: ["Myopic parents and **early onset**.", "**Little outdoor time** is the main modifiable risk.", "Long near work held under 30 cm.", "Prematurity, Down syndrome and Marfan syndrome."] },
+        { title: "Pathophysiology", points: ["Babies are long-sighted; growth brings the eye to normal by 6-8 years.", "Myopic eyes grow too long: **1 mm is about 3 D**.", "Outdoor light releases **dopamine**, which slows growth.", "Blur before 7-8 years causes **amblyopia**."] },
+        { title: "Clinical features", points: ["Myopia: cannot see the **board**, sits near the TV.", "Hypermetropia: **headache on reading**, inward squint.", "**Anisometropia is silent**, so test each eye alone.", "Pinhole improves refractive error but not amblyopia.", "Check red reflex and cover test every time."] },
+        { title: "Investigations", points: ["**Cycloplegic refraction** is the key test.", "**Cyclopentolate 1%**: 1 drop, repeat after 5-10 minutes, refract at 30-45 minutes.", "Atropine 1% ointment for 3 days in esotropia.", "**Axial length** every 6 months best shows progression."] },
+        { title: "Treatment - first line", points: ["Myopia: **full correction**; undercorrection does not help.", "Accommodative esotropia: **full plus**, all day.", "Use polycarbonate lenses and a well-fitting frame.", "Do not prescribe trivial powers."] },
+        { title: "Treatment - next steps", points: ["Outdoors for about **2 hours daily** delays onset.", "**Stellest** lenses cut progression by 71% over 2 years.", "**Atropine 0.01-0.05%** at bedtime for at least 2 years.", "Stop atropine slowly because of **rebound**.", "Contact lenses and orthokeratology carry a risk of keratitis."] },
+        { title: "School screening and compliance", points: ["Teacher screens, optometrist refracts, ophthalmologist treats, **glasses come to school**.", "Cut-off is 6/9 by tradition; 6/12 halves referrals.", "Only about **40%** wear their glasses.", "Reasons: broken, lost, forgotten, **parents disapprove**.", "Let the child choose the frame, and repair quickly."] },
+        { title: "Complications and follow-up", points: ["High myopia risks **retinal detachment**, maculopathy and glaucoma.", "Review 1-3 months after new glasses, then every 6-12 months.", "Refer if corrected vision is **below 6/9**, or squint or rapid change.", "LASIK only after 18 years with stable power."] },
+        { title: "Latest updates", points: ["**IMI 2025**: find pre-myopia early; 0.05% atropine is the most effective low dose.", "**FDA 2025**: first spectacle lens authorised to slow myopia.", "**EMA 2025**: atropine 0.01% authorised for children."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Cyclopentolate 1%", "1 drop, repeat after 5-10 minutes", "Single visit", "Drowsiness; 0.5% in infants"],
+            ["Atropine 1% ointment", "2-3 times daily", "3 days before refraction", "Fever, flushing; poison if swallowed"],
+            ["Atropine 0.01%", "1 drop at bedtime", "At least 2 years", "Mild glare, modest effect"],
+            ["Atropine 0.05%", "1 drop at bedtime", "At least 2 years, then taper", "Glare, near blur, rebound"],
+          ],
+        },
+        {
+          heading: "Poor vision at school",
+          columns: ["Cause", "Clue"],
+          rows: [
+            ["Refractive error", "Pinhole improves vision"],
+            ["Amblyopia", "No pinhole gain; squint or unequal power"],
+            ["Keratoconus", "Eye rubbing, rising astigmatism"],
+            ["Cataract or retinal disease", "Abnormal red reflex or fundus"],
+            ["Accommodative spasm", "Myopia vanishes after cycloplegia"],
+          ],
+        },
+        {
+          heading: "Myopia control choices",
+          columns: ["Option", "Main point"],
+          rows: [
+            ["Outdoor time", "Delays onset"],
+            ["Defocus or lenslet glasses", "Correct and control together"],
+            ["Low-dose atropine", "0.05% strongest, 0.01% gentlest"],
+            ["Orthokeratology", "Works; keratitis risk"],
+            ["Undercorrection", "No benefit"],
+          ],
+        },
+      ],
+      remember: [
+        "One eye at a time.",
+        "No drops, no diagnosis: cycloplegia first.",
+        "Outdoors delays; lenses and drops slow.",
+        "Full minus for myopia, full plus for esotropia.",
+        "Count glasses worn, not glasses given.",
+        "Pinhole helps refraction, not amblyopia.",
+        "A long eye keeps its risks after LASIK.",
+      ],
+    },
+  },
 };
 
 export default revision;

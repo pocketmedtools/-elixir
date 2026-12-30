@@ -15,7 +15,7 @@ topics.push({
   ],
   sections: [
     {
-      heading: "Definition and epidemiology",
+      heading: "Definition, epidemiology and classification",
       points: [
         "**Hyperprolactinaemia** is a serum prolactin above the laboratory's upper limit on a correctly taken sample, usually **over 25 ng/mL (about 500 mIU/L)** in non-pregnant women; 1 ng/mL is about **21.2 mIU/L**. [Standard teaching]",
         "**Galactorrhoea** is **milky** discharge, usually from both breasts and several ducts, in a woman who is not pregnant and has not breastfed for at least **6-12 months**. [Standard teaching]",
@@ -24,6 +24,9 @@ topics.push({
         "**Prolactinoma** is the commonest hormone-secreting pituitary tumour (about **40%** of pituitary adenomas), and most cases in women are **microadenomas** found between 20 and 50 years. [Standard teaching]",
         "Women present early because periods stop; **men and postmenopausal women present late** with headache or visual loss from a macroadenoma. [Standard teaching]",
         "**India**: there is no national survey of prevalence; in Indian OPDs a very common avoidable cause is a **prokinetic (levosulpiride, domperidone, metoclopramide)**, often hidden in an acidity capsule. [Standard teaching]",
+        "**By tumour size**: **microprolactinoma under 10 mm**, **macroprolactinoma 10 mm or more**, giant prolactinoma **over 40 mm**. [Standard teaching]",
+        "**Resistance** to a dopamine agonist means prolactin does not normalise and the tumour does not shrink by about half on the highest tolerated dose. [Standard teaching]",
+        "**Microprolactinomas rarely grow**: only about **5-7%** progress to macroadenoma, so observation is safe in selected women. [Standard teaching]",
       ],
     },
     {
@@ -64,18 +67,6 @@ topics.push({
         "**Milk production** needs prolactin plus oestrogen priming of the breast; high oestrogen and progesterone in pregnancy block milk release until delivery. [Standard teaching]",
         "**Dopamine agonists** act on D2 receptors to stop prolactin synthesis and shrink lactotrophs, which is why drugs alone can **shrink a macroadenoma** and restore vision. [Standard teaching]",
         "**Macroprolactin** is prolactin bound to IgG: it clears slowly so the total level is high, but it is barely active, so the woman has few or no symptoms. [Standard teaching]",
-      ],
-    },
-    {
-      heading: "Classification that matters",
-      points: [
-        "**By cause**: physiological, pharmacological, pathological (pituitary, stalk, systemic, neurogenic) and idiopathic. [Standard teaching]",
-        "**By tumour size**: **microprolactinoma under 10 mm**, **macroprolactinoma 10 mm or more**, giant prolactinoma **over 40 mm**. [Standard teaching]",
-        "**By level**: 25-100 ng/mL suggests drugs, stalk effect, hypothyroidism or a microadenoma; **over 200-250 ng/mL** suggests a macroprolactinoma. [Standard teaching]",
-        "**Level tracks size**: a macroadenoma with prolactin **under 100 ng/mL** is usually a non-functioning tumour causing stalk effect, or a hook-effect error. [Standard teaching]",
-        "**By activity**: true (monomeric) hyperprolactinaemia versus **macroprolactinaemia**, which needs no treatment. [Standard teaching]",
-        "**Resistance** to a dopamine agonist means prolactin does not normalise and the tumour does not shrink by about half on the highest tolerated dose. [Standard teaching]",
-        "**Microprolactinomas rarely grow**: only about **5-7%** progress to macroadenoma, so observation is safe in selected women. [Standard teaching]",
       ],
     },
     {
@@ -167,7 +158,7 @@ topics.push({
         "**Adding aripiprazole** has the strongest trial evidence for lowering prolactin when switching is unsafe; about **5-10 mg orally daily** is commonly used. [Standard teaching]",
         "**Dopamine agonists are a last choice** in psychosis because they may trigger relapse; start only jointly with psychiatry. [Standard teaching]",
         "**If the drug cannot be changed** and she is amenorrhoeic, give oestrogen replacement or a combined pill to protect bone, after checking clot risk. [Standard teaching]",
-        "**Get an MRI** if the drug cannot be stopped and the rise did not clearly begin with the drug. [Endocrine Society 2011]",
+        "**Get an MRI** if the drug cannot be stopped and the rise did not clearly begin with the drug. [Standard teaching]",
       ],
     },
     {
@@ -201,12 +192,12 @@ topics.push({
         "**Pregnancy planned, microadenoma**: restore ovulation with cabergoline or bromocriptine and **stop the drug when the pregnancy test is positive**. [Standard teaching]",
         "**Risk of significant growth in pregnancy** is about **2-3%** for microprolactinomas and about **20-30%** for macroprolactinomas. [Standard teaching]",
         "**Macroadenoma in pregnancy**: plan with an endocrinologist; either stop and watch closely or continue if the tumour is near the chiasm. [Standard teaching]",
-        "**In pregnancy do not measure prolactin**: it rises normally; ask about headache and vision each visit, with regular fields for a large tumour or one near the chiasm. [ESE 2021]",
-        "**Symptoms of growth**: perform **MRI without gadolinium** and consider restarting the dopamine agonist. [ESE 2021]",
+        "**In pregnancy do not measure prolactin**: it rises normally; ask about headache and vision at each visit. [Standard teaching]",
+        "**Large tumour or one near the optic chiasm**: careful, regular monitoring for growth, including visual fields. [ESE 2021]",
+        "**Symptoms of growth**: consider restarting the dopamine agonist [ESE 2021]; confirm by **MRI without gadolinium**. [Standard teaching]",
         "**Breastfeeding is allowed** and does not make the tumour grow; do not give a dopamine agonist while she wishes to feed. [Standard teaching]",
         "**Avoid bromocriptine to stop lactation** in women with hypertension, pre-eclampsia, heart disease or psychosis: stroke, myocardial infarction and seizures are reported. [Standard teaching]",
         "**Menopause**: symptoms from low oestrogen no longer matter, so a microadenoma can often be left untreated; follow size, not milk. [Standard teaching]",
-        "**CKD**: avoid metoclopramide and domperidone; dialysis barely lowers prolactin, transplant usually does. [Standard teaching]",
         "**Small hospital without prolactin assay**: do hCG, stop the culprit drug, check TSH and fields, and send one serum sample to the district laboratory. [Standard teaching]",
       ],
     },
@@ -223,26 +214,17 @@ topics.push({
       ],
     },
     {
-      heading: "Latest guideline updates",
+      heading: "Latest updates and exam angle",
       points: [
         "**Pituitary Society consensus statement (Nature Reviews Endocrinology, 2023)** is the newest international document and updates the 2006 and 2011 guidance. [Pituitary Society 2023]",
         "It keeps **cabergoline as the preferred drug** and advises switching women who do poorly on other agonists to it. [Pituitary Society 2023]",
         "It gives **surgery a larger role**: it can be discussed for selected microprolactinomas and well-circumscribed macroprolactinomas, not only after drug failure. [Pituitary Society 2023]",
-        "It draws attention to **long-term dopamine agonist harm**, especially impulse control disorders. [Pituitary Society 2023]",
-        "It adds advice for **pregnant, perimenopausal, postmenopausal and transgender** patients. [Pituitary Society 2023]",
         "**Pregnancy** advice comes from the European Society of Endocrinology guideline on pituitary adenomas in pregnancy. [ESE 2021]",
         "**No newer Endocrine Society guideline** than 2011 on hyperprolactinaemia was found when this topic was checked in December 2026. [Standard teaching]",
-      ],
-    },
-    {
-      heading: "Exam and viva angle",
-      points: [
         "**Classic question**: 'A 26-year-old has galactorrhoea and amenorrhoea. Outline causes and evaluation.' Start with pregnancy test, drugs, TSH, prolactin, then MRI. [Standard teaching]",
-        "**Say the axis aloud**: dopamine inhibits prolactin; block dopamine and prolactin rises; high prolactin switches off GnRH. [Standard teaching]",
         "**Common mistake 1**: ordering MRI before a pregnancy test, TSH and drug history. [Standard teaching]",
         "**Common mistake 2**: calling a macroadenoma with prolactin 60 ng/mL a prolactinoma; think stalk effect or hook effect. [Standard teaching]",
         "**Common mistake 3**: stopping an antipsychotic without the psychiatrist. [Standard teaching]",
-        "**Common mistake 4**: sending every macroprolactinoma to surgery; drug treatment is first line even with visual loss, if vision is watched closely. [Standard teaching]",
         "**Favourite viva**: why does a craniopharyngioma raise prolactin but lower every other anterior pituitary hormone? Because it cuts off dopamine. [Standard teaching]",
       ],
     },

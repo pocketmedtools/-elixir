@@ -609,6 +609,205 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "pediatrics-picky-eating": {
+    checked: "2026-12",
+    updated: [
+      "Paediatric feeding disorder (2019 consensus) and the 2025 US expert consensus on how it overlaps with ARFID.",
+      "Repeated tasting for 8-10 days or more is supported at 4-24 months (systematic review 2019; USDA review 2025).",
+      "No IAP guideline specific to picky eating was found in December 2026.",
+    ],
+    master: {
+      heading: "Picky eating - whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Limited variety or amount of food in an otherwise well child"],
+        ["Course", "About 27% at 3 years, 13% at 6 years; most settle"],
+        ["Why", "Growth slows after 1 year; independence; fear of new foods"],
+        ["What prolongs it", "Excess milk, grazing, juice, screens, force"],
+        ["Patterns", "Limited appetite, selective intake, fear of feeding"],
+        ["First step", "Plot weight and height with earlier points"],
+        ["Warning signs", "Centiles crossed, choking, vomiting, lost food groups, delay, neglect"],
+        ["Tests", "None if well; Hb if pale or on much milk; full work-up if growth falters"],
+        ["Advice", "Parent: what, when, where. Child: whether and how much"],
+        ["Routine", "3 meals, 2 snacks, 20-30 minutes, no screen, no force"],
+        ["Milk", "400-500 mL a day, in a cup"],
+        ["Drugs", "Iron 3 mg/kg/day if anaemic; no tonic or routine cyproheptadine"],
+        ["Follow-up", "4-6 weeks; 2-4 weeks if growth is slow; refer if no change in 3 months"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "'My child does not eat'",
+        steps: [
+          { label: "Plot weight, height and earlier points", detail: "WHO chart; arm circumference at 6-59 months" },
+          { label: "Any warning sign?", detail: "Centiles crossed, choking, vomiting, delay, oedema: investigate or refer", tone: "warn" },
+          { label: "Take a food and milk history", detail: "Ask about bottle, juice, biscuits and who feeds" },
+          { label: "Pale, or much milk?", detail: "Check Hb; iron 3 mg/kg/day; milk 400-500 mL", tone: "decision" },
+          { label: "Well child, steady growth", detail: "Show the chart and reassure", tone: "good" },
+          { label: "Responsive feeding plan", detail: "Two or three changes; review in 4-6 weeks" },
+        ],
+      },
+      {
+        kind: "cycle",
+        heading: "The pressure loop to break",
+        steps: [
+          { label: "Child eats less", detail: "Normal after 1 year" },
+          { label: "Parent worries and pushes", detail: "Force, bribe, phone", tone: "warn" },
+          { label: "Child is stressed and refuses" },
+          { label: "Milk or biscuits are given instead", detail: "Hunger and iron fall", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Picky eating or ARFID",
+        columns: ["Feature", "Picky eating", "ARFID"],
+        rows: [
+          ["Growth", "Steady", "May fall"],
+          ["Foods", "Every group present", "Groups lost"],
+          ["Deficiency", "Rare", "Common"],
+          ["Body-image worry", "No", "No"],
+          ["Treatment", "Reassure and advise", "Feeding team"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Picky eating is a **limited variety or amount** of food in a well child.",
+            "It is common: about **27% at 3 years** and 13% at 6 years.",
+            "About **two thirds** settle within 3 years.",
+            "Undernutrition is common in India, so **plot before you reassure**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Growth slows after 1 year, so **appetite falls**.",
+            "Fear of new foods is normal at 2-6 years.",
+            "**Too much milk**, juice and snacks fill the child.",
+            "Force, bribes and screens make refusal last.",
+            "Late start of lumpy food causes texture refusal.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Toddlers balance energy over **days**, not at one meal.",
+            "Pressure causes stress, and stress reduces appetite.",
+            "Milk is poor in iron; **iron lack reduces appetite** further.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Three patterns: **limited appetite, selective intake, fear of feeding**.",
+            "**Feeding disorder**: poor intake with medical, nutrition, skill or psychosocial problems.",
+            "**ARFID**: weight loss, deficiency, supplement dependence or social harm, without body-image worry.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Take a **24-hour food and milk history**.",
+            "Ask who feeds, how long, and what happens on refusal.",
+            "Ask about choking, vomiting, stools, pica and development.",
+            "Plot **weight, height and arm circumference** with earlier points.",
+            "Look for pallor, vitamin signs, bad teeth and abnormal tone.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**No test** if growth and examination are normal.",
+            "Check **haemoglobin** if pale or on much milk.",
+            "Poor growth: blood count, urine, stool, tTG-IgA, TSH, TB tests as needed.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Show the growth chart and **reassure**.",
+            "Parent decides **what, when, where**; child decides **whether and how much**.",
+            "3 meals and 2 snacks, 20-30 minutes, with the family, no screen.",
+            "Milk **400-500 mL a day** in a cup.",
+            "Offer a new food daily for **8-10 days or more**.",
+            "Never force, bribe or chase.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Iron deficiency: **elemental iron 3 mg/kg/day**, then 2-3 months after Hb is normal.",
+            "Add ghee, egg, dal, nut paste and vitamin C fruit.",
+            "**No tonics**; cyproheptadine is not for routine use.",
+            "Severe selectivity or fear needs a feeding team.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Two centile lines crossed** or weight loss.",
+            "Arm circumference **under 11.5 cm** or oedema of both feet.",
+            "Choking, recurrent pneumonia or persistent vomiting.",
+            "Loss of a food group, delay, autism or neglect.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Well child: review in **4-6 weeks**.",
+            "Slow growth or anaemia: weigh every 2-4 weeks.",
+            "Use Anganwadi growth monitoring and the MCP card.",
+            "Refer for red flags or no change in **3 months**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs - only for a proven need",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Elemental iron", "3 mg/kg/day oral", "2-3 months after Hb is normal", "Constipation, black stools; keep locked away"],
+            ["Iron-folic acid syrup", "1 mL oral twice a week, 6-59 months", "Programme", "Not in acute illness or thalassaemia"],
+            ["Albendazole", "200 mg at 1-2 years, 400 mg from 2 years", "Twice a year", "Crush the tablet"],
+            ["Vitamin A", "2 lakh IU oral (1 lakh at 9 months)", "Every 6 months to 5 years", "Vomiting in excess"],
+            ["Cyproheptadine", "Not routine", "Specialist only", "Sleepiness; effect is lost on stopping"],
+          ],
+        },
+        {
+          heading: "Cut-offs",
+          columns: ["Measure", "Fine", "Act"],
+          rows: [
+            ["Weight trend", "Follows its line", "Crosses two lines down"],
+            ["Arm circumference", "12.5 cm or more", "Under 11.5 cm is severe"],
+            ["Milk", "400-500 mL", "Over 720 mL a day"],
+            ["Meal time", "20-30 minutes", "Over 45 minutes"],
+          ],
+        },
+        {
+          heading: "Pattern and first step",
+          columns: ["Pattern", "Clue", "First step"],
+          rows: [
+            ["Limited appetite", "Active, distracted, much milk", "Routine; water between meals"],
+            ["Selective intake", "Refuses textures or colours", "Daily small tastes"],
+            ["Fear of feeding", "Cries at sight of food", "Stop force; treat pain"],
+          ],
+        },
+      ],
+      remember: [
+        "Plot first, reassure second.",
+        "Parent provides, child decides.",
+        "Always ask: how much milk?",
+        "One tablespoon of each food per year of age.",
+        "Eight to ten tastes or more before giving up.",
+        "No screen, no force, no bribe.",
+        "ARFID has no fear of fatness.",
+      ],
+    },
+  },
 };
 
 export default revision;

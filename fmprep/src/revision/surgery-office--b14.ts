@@ -121,6 +121,126 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "surgery-office-snakebite-local-wound": {
+    checked: "2026-12",
+    updated: [
+      "US scoping review 2024: compartment syndrome after snakebite is rare and often does well without surgery",
+      "Cobra cohort 2023: antivenom did not reduce necrosis; early debridement of dead tissue helped",
+      "NAPSE 2024: national reporting of snakebite, including outcomes",
+    ],
+    master: {
+      heading: "Snakebite local wound on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Venom-induced swelling, blistering and necrosis at the bite"],
+        ["Snakes", "Cobra: skin necrosis. Vipers: massive swelling and bleeding. Krait: little"],
+        ["Mechanism", "Metalloproteinase, phospholipase A2, cytotoxin, hyaluronidase"],
+        ["Monitor", "Pen line, girth, stretch pain, sensation, Doppler, 20WBCT"],
+        ["First aid", "Splint, remove rings; no tie, cut, suck or ice"],
+        ["ASV", "8-10 vials IV if beyond half limb, fast spread, tender nodes or digit bite with swelling"],
+        ["Drugs", "Paracetamol or opioid; no NSAID; Td after clotting is restored"],
+        ["Blisters", "Leave intact; aspirate only if tense and clotting is normal"],
+        ["Necrosis", "Debride around days 3-5, re-look, graft or flap"],
+        ["Antibiotics", "Only if infected, tampered with or necrotic"],
+        ["Fasciotomy", "Signs, pressure over 40 mmHg or delta 30 or less, and normal clotting"],
+        ["Rehabilitation", "Move early, prevent contracture, disability support"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Tense swollen limb after snakebite",
+        steps: [
+          { label: "Check airway, bleeding and 20WBCT", tone: "warn", detail: "Treat systemic envenomation first" },
+          { label: "Give ASV 8-10 vials IV", detail: "Swelling beyond half limb, fast spread or not clotting" },
+          { label: "Stretch pain or new nerve loss?", tone: "decision", detail: "No: observe, mark edge, repeat checks" },
+          { label: "Measure compartment pressure", tone: "decision", detail: "Over 40 mmHg, or delta 30 mmHg or less, is high" },
+          { label: "Is clotting normal?", tone: "decision", detail: "No: more ASV and blood products under senior cover" },
+          { label: "Fasciotomy", tone: "good", detail: "All compartments; leave open; re-look at 24-48 hours" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Local wound care ladder",
+        steps: [
+          { label: "Protect", detail: "Splint, clean once, loose dressing" },
+          { label: "Neutralise", tone: "warn", detail: "ASV early; it cannot revive dead tissue" },
+          { label: "Watch", detail: "Girth, stretch pain, sensation; blisters left alone" },
+          { label: "Debride", tone: "decision", detail: "Around days 3-5 with normal clotting; sooner if infected" },
+          { label: "Cover", detail: "Negative pressure dressing, graft or flap" },
+          { label: "Restore", tone: "good", detail: "Physiotherapy, scar care, work and disability review" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Swelling: skin or compartment?",
+        columns: ["Feature", "Subcutaneous oedema", "Compartment syndrome"],
+        rows: [
+          ["Skin", "Tense", "Tense"],
+          ["Deep muscle", "Soft", "Hard"],
+          ["Passive stretch", "Tolerated", "Severe pain"],
+          ["Sensation", "Normal", "Reduced"],
+          ["Treatment", "ASV and rest", "ASV, clotting, then fasciotomy"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["**Local envenomation** is swelling, blisters and necrosis from venom.", "**Cobra** causes skin necrosis; **vipers** cause massive swelling.", "True **compartment syndrome is uncommon**.", "Krait bites leave **little or no mark**."] },
+        { title: "Causes and risk factors", points: ["**Digit bites** swell in tight skin and may turn gangrenous.", "**Late ASV** is the main avoidable cause of damage.", "**Tourniquets and cutting** add ischaemia and infection."] },
+        { title: "Pathophysiology", points: ["**Metalloproteinases** make small vessels leak and bleed.", "**Phospholipase A2** destroys muscle.", "Most swelling is **subcutaneous**, so deep pressure is often normal.", "ASV limits spread but **does not revive dead tissue**."] },
+        { title: "Examination", points: ["**Mark the edge** of swelling with the time.", "Measure **girth** at fixed points on both limbs.", "**Stretch pain** is the earliest useful compartment sign.", "**Pulselessness is late**; use Doppler in a swollen limb.", "Look for ptosis, bleeding gums and dark urine."] },
+        { title: "Differential diagnosis", points: ["**Oedema**: tense skin, soft muscle, no nerve loss.", "**Infection**: pain returning on day 2-4 with pus or fever.", "**Necrotising fasciitis**: toxic patient and crepitus.", "**Tourniquet injury**: sharp upper line, blue cold limb."] },
+        { title: "Investigations", points: ["Repeat the **20WBCT**; it decides safety of surgery.", "Check **INR, platelets, CK, potassium and creatinine**.", "Pressure **above 40 mmHg** is high.", "**Delta pressure** is diastolic minus compartment; 30 mmHg or less is high."] },
+        { title: "Treatment - first line", points: ["Splint loosely and **remove rings**.", "**ASV 8-10 vials IV**, same dose in children.", "Paracetamol or opioid; **avoid NSAIDs**.", "Give **Td after clotting is restored**.", "**No routine antibiotics** for a clean bite."] },
+        { title: "Treatment - next steps", points: ["Leave **blisters** intact in the first days.", "**Debride** dead tissue around days 3-5 when blood clots.", "Re-look at **24-48 hours**, then graft or flap.", "Infected: **amoxicillin-clavulanate**, or ceftriaxone plus metronidazole."] },
+        { title: "Inpatient / emergency care", points: ["**Fasciotomy** needs signs, high pressure and normal clotting.", "Aim for **INR about 1.5 or less** and platelets above 50,000.", "Leg: **two incisions, four compartments**.", "Leave the wound open; close or graft at about 3-7 days."] },
+        { title: "Complications and red flags", points: ["**Contracture, ulcer, osteomyelitis and amputation** are late results.", "Numbness, cold digit or stretch pain needs **urgent surgical review**.", "Release a **tourniquet slowly** after ASV has started.", "Start **finger or toe movement** by day 1-2."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Polyvalent ASV", "8-10 vials IV", "About 1 hour; repeat by clotting test", "Anaphylaxis"],
+            ["Paracetamol", "1 g oral or IV 6-hourly", "Maximum 4 g a day", "Liver disease"],
+            ["Td", "0.5 mL IM", "When due", "Wait until blood clots"],
+            ["Amoxicillin-clavulanate", "1.2 g IV 8-hourly", "5-10 days if infected", "Penicillin allergy"],
+          ],
+        },
+        {
+          heading: "Fasciotomy checklist",
+          columns: ["Need", "Target"],
+          rows: [
+            ["Signs", "Stretch pain, nerve loss"],
+            ["Pressure", "Over 40 mmHg or delta 30 mmHg or less"],
+            ["ASV", "Adequate dose given"],
+            ["Clotting", "20WBCT clots, INR about 1.5 or less, platelets over 50,000"],
+            ["Team", "Senior surgeon, blood, consent"],
+          ],
+        },
+        {
+          heading: "Timeline",
+          columns: ["Time", "Action"],
+          rows: [
+            ["0-6 hours", "ASV, splint, mark edge"],
+            ["6-72 hours", "Repeat limb checks"],
+            ["Day 3-5", "Debride dead tissue"],
+            ["Week 1-3", "Graft or flap, physiotherapy"],
+          ],
+        },
+      ],
+      remember: [
+        "**Clotting before cutting.**",
+        "**40 and 30**: pressure over 40, delta 30 or less.",
+        "A tense limb is not a tense compartment.",
+        "A palpable pulse does not exclude compartment syndrome.",
+        "No tie, no cut, no suck, no ice.",
+        "ASV stops spread; it does not revive dead skin.",
+        "Two incisions, four compartments.",
+      ],
+    },
+  },
 };
 
 export default revision;

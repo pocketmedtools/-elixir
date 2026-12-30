@@ -374,13 +374,13 @@ topics.push({
       stem: "A 78-year-old man has taken clonazepam 1 mg nightly for 6 years and agrees to stop after a fall. Which deprescribing approach is recommended?",
       options: [
         "Stop clonazepam abruptly and start zolpidem 5 mg",
-        "Reduce the dose by about 25% every 2 weeks, with smaller 12.5% steps near the end, alongside CBT-I",
+        "Reduce the dose by about 5-10% every 2-4 weeks, more slowly near the end, alongside CBT-I",
         "Halve the dose every 3 days until stopped",
         "Switch to an equivalent dose of diazepam and stop after 1 week",
       ],
       answer: 1,
       explanation:
-        "The Deprescribing.org BZRA guideline (2018) advises a gradual taper of about 25% every 2 weeks with 12.5% steps near the end, ideally with CBT-I and follow-up after each step. The 2025 ASAM-led joint guideline starts more slowly, at 5-10% every 2-4 weeks, and makes 25% every 2 weeks the upper limit. Abrupt stopping risks withdrawal seizures and delirium, and substituting a Z-drug keeps the same GABA-A risks. Halving every 3 days is far too fast. Switching to long-acting diazepam is not required and accumulates in older adults; a one-week course would not be a taper.",
+        "The 2025 ASAM-led joint guideline starts the taper at 5-10% every 2-4 weeks and makes 25% every 2 weeks the upper limit, ideally with CBT-I and follow-up after each step. The older Deprescribing.org guideline (2018) used about 25% every 2 weeks with 12.5% steps near the end. Abrupt stopping risks withdrawal seizures and delirium, and substituting a Z-drug keeps the same GABA-A risks. Halving every 3 days is far too fast. Switching to long-acting diazepam is not required and accumulates in older adults; a one-week course would not be a taper.",
       difficulty: "moderate",
     },
     {

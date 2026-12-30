@@ -193,7 +193,7 @@ const revision: RevisionSet = {
         ["Complications", "Hypothermia, **hypoglycaemia**, sepsis-meningitis, **VKDB (late 2-12 weeks, intracranial)**, HIE, omphalitis, neonatal tetanus, kernicterus, ophthalmia neonatorum."],
         ["Red flags & referral", "Any danger sign (same hour); **jaundice in 24 h or palms-soles**; bilious vomiting or no meconium by 48 h; **SpO2 under 90% or failed oximetry**; bleeding; spreading umbilical redness; weight loss over 10%."],
         ["Follow-up & monitoring", "**HBNC**: home birth days **1, 3, 7, 14, 21, 28, 42**; institutional 3, 7, 14, 21, 28, 42; extra for LBW; **HBYC 3, 6, 9, 12, 15 months**; discharge after **48 h (vaginal), 72-96 h (caesarean)**; ROP screen under 34 weeks or 2000 g."],
-        ["Prevention / programme", "**INAP** (single-digit NMR by 2030), Newborn Care Corner, NBSU, **SNCU**, HBNC, RBSK newborn screening (TSH after 48 h, OAE, pulse oximetry, red reflex), **chlorhexidine only for home births** with unhygienic practice."],
+        ["Prevention / programme", "**INAP** (single-digit NMR by 2030), Newborn Care Corner, NBSU, **SNCU**, HBNC, RBSK newborn screening (TSH after 48 h, OAE, pulse oximetry, red reflex), **cord chlorhexidine only where harmful traditional substances are used**."],
         ["Latest guideline change", "**NRP 2025** gestation-banded starting oxygen; **WHO PSBI 2024** - 7 days gentamicin preferred in simplified regimen, 0-6 day fast breathing referred, hospital ampicillin-gentamicin at least 10 days."],
         ["Exam one-liners", "Ventilation, not drugs, treats neonatal bradycardia; **APGAR never decides resuscitation**; no routine tracheal suction for meconium; **no cooling outside tertiary NICU (HELIX)**; never delay first antibiotic for culture."],
       ],

@@ -793,6 +793,276 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "musculoskeletal-juvenile-idiopathic-arthritis": {
+    checked: "2026-12",
+    updated: [
+      "ACR 2026: DMARD first for polyarthritis and jaw arthritis; IL-1 or IL-6 inhibitor first for systemic JIA; 3-monthly eye screening in high-risk children",
+      "ACR 2026: oral methotrexate conditionally preferred over subcutaneous; adalimumab preferred biologic for uveitis",
+      "EULAR/PReS 2024: systemic JIA and adult Still's disease treated as one disease",
+      "AAP 2026: new clinical report on eye screening in JIA",
+    ],
+    master: {
+      heading: "JIA on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Arthritis of unknown cause, onset under 16 years, 6 weeks or more, others excluded"],
+        ["Subtypes", "Systemic, oligo, poly RF-negative, poly RF-positive, ERA, psoriatic, undifferentiated"],
+        ["India", "ERA is large in a Pune cohort (36%); polyarticular leads in a Bengaluru series"],
+        ["Mechanism", "T cells with TNF and IL-6; systemic type is innate with IL-1, IL-6, IL-18"],
+        ["History", "Morning limp, gelling, loss of squatting; daily fever and rash in systemic type"],
+        ["Signs", "Swollen joint, contracture, longer leg, heel tenderness, small jaw"],
+        ["Exclude", "Sepsis, TB, leukaemia, rheumatic fever, haemophilia"],
+        ["Tests", "CBC with smear, ESR, CRP, ANA; RF or HLA-B27 by pattern; X-ray, ultrasound"],
+        ["Eye", "Slit lamp at diagnosis; every 3 months if high risk, otherwise 6-12 months"],
+        ["Drugs", "Joint steroid, methotrexate weekly, TNF or IL-6 inhibitor"],
+        ["Systemic", "IL-1 or IL-6 inhibitor with short steroid course"],
+        ["MAS", "Ferritin over 684 plus two others; methylprednisolone 30 mg/kg"],
+        ["Follow-up", "JADAS, growth, bloods 3-monthly, eye date, school, vaccines"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Child with joint swelling",
+        steps: [
+          {
+            label: "Hot single joint, fever, refuses movement?",
+            detail: "Yes: aspirate and treat as septic arthritis today",
+            tone: "warn",
+          },
+          {
+            label: "Night bone pain, bruising or abnormal smear?",
+            detail: "Yes: marrow and oncology; no steroids",
+            tone: "warn",
+          },
+          {
+            label: "Swelling for 6 weeks or more?",
+            detail: "Less: viral, reactive, rheumatic fever; review weekly",
+            tone: "decision",
+          },
+          {
+            label: "CBC with smear, ESR, CRP, ANA, X-ray, TB check",
+            detail: "Add RF or HLA-B27 only if the pattern fits",
+          },
+          {
+            label: "Count joints and look for fever, rash, psoriasis, enthesitis",
+            detail: "Assign ILAR subtype at 6 months",
+            tone: "decision",
+          },
+          {
+            label: "Refer to rheumatology and book slit lamp",
+            detail: "Joint clinic within 2 weeks; eye check within 6 weeks",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treating JIA by severity",
+        steps: [
+          {
+            label: "All children",
+            detail: "Exercise, school support, vaccines, eye screening, short NSAID bridge",
+          },
+          {
+            label: "Oligoarthritis",
+            detail: "Triamcinolone hexacetonide 1 mg/kg into the joint, maximum 40 mg",
+          },
+          {
+            label: "Polyarthritis or persistent oligoarthritis",
+            detail: "Methotrexate 10-15 mg/m2 weekly; early biologic if poor signs",
+            tone: "decision",
+          },
+          {
+            label: "Active at about 3 months",
+            detail: "Etanercept, adalimumab, tocilizumab or abatacept",
+          },
+          {
+            label: "Systemic JIA",
+            detail: "IL-1 or IL-6 inhibitor with short steroid course",
+          },
+          {
+            label: "Macrophage activation syndrome",
+            detail: "PICU, methylprednisolone 30 mg/kg, maximum 1 g, for 3 days",
+            tone: "warn",
+          },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Uveitis in JIA: which child, which eye",
+        root: "Child with JIA: slit lamp at diagnosis",
+        arms: [
+          {
+            label: "High risk",
+            tone: "warn",
+            steps: ["ANA positive", "Onset under 7 years", "Within 4 years of onset", "Oligo, RF-negative poly, psoriatic", "Slit lamp every 3 months"],
+          },
+          {
+            label: "Lower risk",
+            tone: "good",
+            steps: ["ANA negative or older onset", "Systemic or RF-positive", "Slit lamp every 6-12 months"],
+          },
+          {
+            label: "Enthesitis-related",
+            tone: "decision",
+            steps: ["Acute red painful eye", "Same-day eye care", "Routine check every 6-12 months"],
+          },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**JIA**: arthritis of unknown cause, onset **under 16 years**, lasting **6 weeks or more**.",
+            "Joint swelling is needed, or two of: limited movement, warmth, pain. Pain alone is not arthritis.",
+            "**Enthesitis-related arthritis** was the largest group (36%) in a Pune cohort.",
+            "It is not adult RA in a child, and not rheumatic fever.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Oligo and poly types: T cells with **TNF, IL-6 and IL-17**.",
+            "Systemic type: innate disease with **IL-1, IL-6 and IL-18**.",
+            "Inflamed growth plates grow faster, so the affected **leg is longer**.",
+            "Uveitis is linked to **ANA** and may be active when joints are quiet.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Oligoarthritis**: 1-4 joints in 6 months; extended if more than 4 later.",
+            "**Polyarthritis**: 5 or more joints, RF-negative or RF-positive.",
+            "**Systemic**: 2 weeks of fever plus rash, nodes, large spleen or serositis.",
+            "**ERA**: boy over 6, heel pain, HLA-B27, sacroiliac pain.",
+            "**Psoriatic**: psoriasis, dactylitis, nail pits or family history.",
+            "**Undifferentiated**: fits none or more than one.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Morning limp, stiffness after rest, refusal to squat or walk.",
+            "Systemic: **daily fever spike** with fading salmon-pink rash.",
+            "Young children seldom complain of pain, so examine every joint.",
+            "Look for contracture, wasting, small jaw and leg length difference.",
+            "Plot height and weight every visit.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Septic arthritis**: hot single joint; aspirate today.",
+            "**Tuberculosis**: chronic single joint with wasting.",
+            "**Leukaemia**: night bone pain, bruising, low counts.",
+            "**Rheumatic fever**: migrating pain with murmur.",
+            "Also haemophilia, viral arthritis, Perthes disease and scurvy.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Diagnosis is **clinical**; tests may be normal.",
+            "**CBC with smear**, ESR, CRP, X-ray, TB check.",
+            "**ANA** guides eye risk, not lupus diagnosis.",
+            "RF and anti-CCP for polyarthritis; **HLA-B27** for ERA.",
+            "Systemic: high ferritin, platelets and CRP.",
+          ],
+        },
+        {
+          title: "Uveitis screening",
+          points: [
+            "Uveitis is usually **silent with a white eye**.",
+            "First slit lamp within about **6 weeks** of diagnosis.",
+            "**High risk every 3 months**: ANA positive, onset under 7, first 4 years.",
+            "Others every **6-12 months**.",
+            "ERA gives an **acute red painful eye**: same-day care.",
+            "Continue screening after joints settle or drugs stop.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Oligo: **joint steroid injection**, then methotrexate if it returns.",
+            "Poly: **DMARD first** (ACR 2026).",
+            "**Methotrexate 10-15 mg/m2 once weekly** with folic acid.",
+            "Naproxen 5-7.5 mg/kg twice daily as a short bridge.",
+            "Systemic: **IL-1 or IL-6 inhibitor** with a short steroid course.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Active at 3 months: etanercept, **adalimumab**, tocilizumab or abatacept.",
+            "Uveitis: steroid drops, methotrexate, then **adalimumab**; not etanercept.",
+            "Screen for TB and hepatitis B before biologics.",
+            "Give inactivated vaccines; **avoid live vaccines** on strong immunosuppression.",
+            "Bloods at 1 month, then every 3 months.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**MAS**: continuous fever, falling platelets and ESR, ferritin over 684.",
+            "Treat MAS with **methylprednisolone 30 mg/kg**, maximum 1 g, for 3 days.",
+            "Blindness, contracture, short stature and small jaw are preventable.",
+            "Fever or chickenpox contact on treatment: same-day review.",
+            "RF-positive polyarthritis has the worst joint outcome.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in JIA",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Naproxen", "5-7.5 mg/kg/dose twice daily", "Weeks, as bridge", "Gastritis, renal injury"],
+            ["Triamcinolone hexacetonide", "1 mg/kg in joint, maximum 40 mg", "Single", "Skin atrophy"],
+            ["Methotrexate", "10-15 mg/m2 once weekly", "Long term", "Nausea, liver, cytopenia"],
+            ["Etanercept", "0.8 mg/kg SC weekly, maximum 50 mg", "Review at 3 months", "TB; not for uveitis"],
+            ["Adalimumab", "20 mg (15-<30 kg) or 40 mg (30 kg or more) every 2 weeks", "Review at 3 months", "TB, infection"],
+            ["Tocilizumab (systemic)", "12 mg/kg under 30 kg, 8 mg/kg from 30 kg, IV every 2 weeks", "Long term", "Infection; hides CRP"],
+            ["Methylprednisolone (MAS)", "30 mg/kg IV, maximum 1 g", "3 days", "High BP, high sugar"],
+          ],
+        },
+        {
+          heading: "Subtypes at a glance",
+          columns: ["Subtype", "Child", "Marker", "Eye"],
+          rows: [
+            ["Oligo", "Girl 1-5 years", "ANA", "Silent, common"],
+            ["Poly RF-negative", "Girl, any age", "ANA in some", "Silent"],
+            ["Poly RF-positive", "Teenage girl", "RF, anti-CCP", "Rare"],
+            ["Systemic", "Any", "Ferritin", "Rare"],
+            ["ERA", "Boy over 6", "HLA-B27", "Acute, red"],
+            ["Psoriatic", "Toddler or teenager", "ANA in some", "Silent in young"],
+          ],
+        },
+        {
+          heading: "Flare versus MAS",
+          columns: ["Feature", "Systemic flare", "MAS"],
+          rows: [
+            ["Fever", "Daily spike", "Continuous"],
+            ["Platelets", "High", "Falling"],
+            ["ESR", "High", "Falling"],
+            ["Fibrinogen", "High", "Low or falling"],
+            ["Action", "IL-1 or IL-6 inhibitor", "PICU, methylprednisolone"],
+          ],
+        },
+      ],
+      remember: [
+        "**16 and 6**: under 16 years, 6 weeks, subtype at 6 months.",
+        "**Silent eye in the small girl, red eye in the bigger boy**.",
+        "**ANA here means eye risk, not lupus**.",
+        "**Falling ESR in a sick child is MAS**.",
+        "**Smear before steroid**.",
+        "**Etanercept for joints, adalimumab for joints and eyes**.",
+        "**Methotrexate once a WEEK**.",
+      ],
+    },
+  },
 };
 
 export default revision;

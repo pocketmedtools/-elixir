@@ -1293,18 +1293,8 @@ topics.push({
         "In a LASI Wave 1 analysis, **23.8% had difficulty in activities of daily living** and **48.4% in instrumental activities**. [LASI Wave 1 analysis]",
         "**Women live longer**, are more often widowed and have more disability and less income. [Standard teaching]",
         "Social problems, elder abuse and pensions are covered in the topic on health problems of the elderly; this topic is about **the programme and its services**. [Standard teaching]",
-      ],
-    },
-    {
-      heading: "Why a separate programme: needs of the elderly",
-      points: [
-        "Most illness is **chronic and multiple**; hypertension, diabetes, arthritis, COPD, cataract, hearing loss and depression cluster together. [Standard teaching]",
-        "**Access** is poor: distance, cost, lack of an escort and disability keep frail people at home. [Standard teaching]",
-        "Presentation is **atypical**: a fall, confusion or loss of appetite may be the only sign of infection or infarction. [Standard teaching]",
-        "Specialist-by-specialist care causes **polypharmacy and duplicate tests**; the elderly need one coordinating doctor. [Standard teaching]",
-        "**Joint families are shrinking**, so care at home has fewer hands. [Standard teaching]",
+        "**Why a separate programme**: multiple chronic illness, atypical presentation, poor access, polypharmacy and shrinking joint families need one coordinating doctor near home. [Standard teaching]",
         "Few doctors and nurses are trained in geriatrics, so **training is a programme component**. [Standard teaching]",
-        "Out-of-pocket spending is high because medicines are lifelong and pensions are small. [Standard teaching]",
       ],
     },
     {

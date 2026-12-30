@@ -613,6 +613,208 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "psychiatry-smokeless-tobacco-areca": {
+    checked: "2026-12",
+    updated: [
+      "WHO 2024: first clinical guideline on stopping tobacco, covering all products including smokeless",
+      "Cochrane 2025: counselling (RR 1.76) and varenicline (RR 1.35) help smokeless users; nicotine replacement evidence is low certainty",
+      "IARC 2024: about 1 in 3 oral cancers worldwide is due to smokeless tobacco or areca nut",
+    ],
+    master: {
+      heading: "Smokeless tobacco and areca in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Tobacco used without burning; areca nut is a separate addictive carcinogen"],
+        ["Burden", "21.4% of Indian adults; about 83,400 attributable oral cancers in India in 2022"],
+        ["Products", "Khaini, gutkha, zarda, mawa, betel quid, mishri, gul"],
+        ["Mechanism", "Lime speeds nicotine entry; nitrosamines damage DNA; arecoline and copper cause fibrosis"],
+        ["Ask", "Tobacco or supari in any form, time to first use, number a day"],
+        ["Look", "All oral sites, bands, induration, mouth opening, neck nodes"],
+        ["Premalignant", "Leukoplakia, erythroplakia (highest risk), submucous fibrosis"],
+        ["Refer", "Ulcer over 3 weeks, red patch, hard lesion, node, opening under 3 fingers"],
+        ["Quit plan", "5 A's, quit date, 4 D's, stop areca too, quitline 1800-11-2356"],
+        ["Drugs", "Varenicline to 1 mg twice daily for 12 weeks; gum 2 or 4 mg; patch if mouth is sore"],
+        ["Fibrosis", "Stop areca, exercises, nutrition, injections, surgery; 4-6% malignant change"],
+        ["Prevention", "Oral check every 5 years from 30 to 65; COTPA; state gutkha bans"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Every visit: ask, look, act",
+        steps: [
+          { label: "Ask about tobacco or supari in any form", detail: "Type, number, time to first use" },
+          { label: "Two-minute mouth and neck check", detail: "All sites, feel lesions, measure opening" },
+          { label: "Suspicious lesion?", detail: "Red patch, hard area, ulcer over 3 weeks, node", tone: "decision" },
+          { label: "Yes: refer for biopsy", detail: "Cancer unit within 2 weeks", tone: "warn" },
+          { label: "All users: brief advice and quit date", detail: "Stop tobacco and areca together" },
+          { label: "Counselling plus drug if dependent", detail: "Review week 1, then 1, 3, 6, 12 months", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Quitting ladder",
+        steps: [
+          { label: "Brief advice", detail: "30 seconds to 3 minutes at every contact" },
+          { label: "Counselling and quitline", detail: "1800-11-2356; RR 1.76 for counselling" },
+          { label: "Add varenicline", detail: "0.5 mg rising to 1 mg twice daily for 12 weeks", tone: "good" },
+          { label: "Or nicotine replacement", detail: "Gum 2 or 4 mg; patch if mouth sore or stiff" },
+          { label: "Relapse or heavy dependence", detail: "Tobacco Cessation Centre, new date", tone: "decision" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "White, red or stiff?",
+        columns: ["Feature", "Leukoplakia", "Erythroplakia", "Submucous fibrosis"],
+        rows: [
+          ["Look", "White, not scraped off", "Velvety red", "Pale with bands"],
+          ["Main cause", "Tobacco", "Tobacco, alcohol", "Areca nut"],
+          ["Cancer risk", "Moderate", "Highest", "About 4-6%"],
+          ["Action", "Biopsy", "Urgent biopsy", "Stop areca, exercises, review"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Smokeless tobacco is **chewed, held, rubbed or sniffed** without burning.",
+            "**Areca nut (supari)** is addictive and carcinogenic even without tobacco.",
+            "**21.4%** of Indian adults use smokeless tobacco, twice as many as smoke.",
+            "About **83,400** oral cancers in India in 2022 were due to these habits.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Cheap sachets, sweet flavours, social custom, long work hours and health myths.",
+            "Women often use **mishri or gul** as a tooth cleaner.",
+            "Children start with **sweet supari** and move to gutkha.",
+            "Smoking, alcohol, depression and low schooling often go together.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Lime** raises pH, so nicotine crosses the mucosa faster.",
+            "Nicotine releases **dopamine**, which drives repeated use.",
+            "**Nitrosamines (NNN, NNK)** damage DNA and cause cancer.",
+            "**Arecoline and copper** increase and cross-link collagen, causing submucous fibrosis.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Ask about **tobacco in any form**, time to first use and overnight use.",
+            "First use **within 30 minutes of waking** means high dependence.",
+            "Burning with spicy food and stiff opening suggest **submucous fibrosis**.",
+            "**Ulcer over 3 weeks**, ear pain or a neck lump suggests cancer.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Check lips, cheeks, grooves, gums, tongue, floor of mouth, palate and throat.",
+            "**Feel** every lesion for hardness, and feel the neck nodes.",
+            "Mouth opening should admit **three of the patient's own fingers**.",
+            "**Red patch** is more dangerous than white.",
+            "Candidiasis scrapes off; leukoplakia does not.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Use the **5 A's**: Ask, Advise, Assess, Assist, Arrange.",
+            "Set a quit date within 2 weeks; stop **tobacco and areca together**.",
+            "**4 D's**: Delay, Deep breathing, Drink water, Do something else.",
+            "Use saunf or cardamom as a substitute, **never supari**.",
+            "Give the **quitline number 1800-11-2356**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Varenicline** 0.5 mg rising over a week to 1 mg twice daily, for 12 weeks.",
+            "**Gum 4 mg** if first use is within 30 minutes of waking, otherwise 2 mg.",
+            "Use a **patch** if the mouth is sore or stiff.",
+            "No drug is approved for areca dependence alone.",
+            "Submucous fibrosis: exercises, nutrition, specialist injections, surgery if severe.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: counselling first; avoid varenicline and bupropion.",
+            "**eGFR below 30**: varenicline 0.5 mg twice daily at most.",
+            "**Seizure disorder**: never bupropion.",
+            "**Limited mouth opening** is a difficult airway; warn the anaesthetist.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer red patches, hard lesions, ulcers over **3 weeks**, nodes and poor mouth opening.",
+            "Contact in **week 1**, then at 1, 3, 6 and 12 months.",
+            "Check premalignant lesions every **3-6 months**.",
+            "Submucous fibrosis turns malignant in about **4-6%**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**WHO 2024** guideline covers smokeless products as well as smoking.",
+            "**Cochrane 2025**: counselling and varenicline help smokeless users quit.",
+            "National programme: mouth check **every 5 years from age 30 to 65**.",
+            "Karnataka, Gujarat and Odisha acted against gutkha again in **2026**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drug table",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Varenicline", "0.5 mg oral daily for 3 days, twice daily for 4 days, then 1 mg twice daily", "12 weeks", "Nausea, vivid dreams; reduce if eGFR below 30"],
+            ["Nicotine gum", "2 mg or 4 mg every 1-2 hours, chew and park", "8-12 weeks, then taper", "Hiccups, jaw ache; unsuitable in stiff mouth"],
+            ["Nicotine patch", "21 mg/24 h on skin, then 14 mg, then 7 mg", "6 + 2 + 2 weeks", "Skin rash, poor sleep"],
+            ["Bupropion SR", "150 mg oral daily for 3 days, then twice daily", "7-12 weeks", "Insomnia; never with seizures or eating disorder"],
+          ],
+        },
+        {
+          heading: "Submucous fibrosis groups",
+          columns: ["Group", "Mouth opening", "Care"],
+          rows: [
+            ["I", "Over 35 mm", "Stop habit, review"],
+            ["II", "26-35 mm", "Exercises, antioxidants"],
+            ["III", "15-25 mm", "Specialist injections"],
+            ["IVA", "Under 15 mm", "Surgery and exercises"],
+            ["IVB", "With another premalignant or malignant lesion", "Cancer pathway"],
+          ],
+        },
+        {
+          heading: "Mouth lesion differential",
+          columns: ["Lesion", "Key clue"],
+          rows: [
+            ["Leukoplakia", "White, does not scrape off"],
+            ["Candidiasis", "Scrapes off, red base"],
+            ["Lichen planus", "Lacy lines on both cheeks"],
+            ["Aphthous ulcer", "Painful, soft, heals in under 2 weeks"],
+            ["Cancer", "Hard, bleeds, over 3 weeks"],
+          ],
+        },
+      ],
+      remember: [
+        "Ask **'tobacco in any form'**, not 'do you smoke?'",
+        "**Three fingers, three weeks**: poor opening or a lasting ulcer means refer.",
+        "**Red beats white** for danger.",
+        "Tobacco-free pan masala is **not** safe.",
+        "Stiff mouth: **patch, not gum**.",
+        "**4 D's**: Delay, Deep breathing, Drink water, Do something else.",
+        "Vitamins for a non-healing ulcer waste the curable weeks.",
+      ],
+    },
+  },
 };
 
 export default revision;

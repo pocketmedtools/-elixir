@@ -156,7 +156,7 @@ topics.push({
         "**Itraconazole 200 mg once daily for 1-2 weeks** with food is second line; avoid it in heart failure and check for CYP3A4 interactions. [Rook 10e 2024]",
         "**Oral terbinafine is not reliable for Candida** and is the wrong drug if yeast is on the smear. [Rook 10e 2024]",
         "**Candidal balanoposthitis**: clotrimazole 1% or miconazole 2% cream twice daily for **7-14 days**; fluconazole **150 mg single dose** if severe. [IUSTI 2022]",
-        "**Uncomplicated vulvovaginal candidiasis**: fluconazole **150 mg single oral dose** or a clotrimazole vaginal course; severe disease needs **150 mg every 72 hours for 2-3 doses**. [IDSA 2016; CDC STI 2021]",
+        "**Uncomplicated vulvovaginal candidiasis**: fluconazole **150 mg single oral dose** or a clotrimazole vaginal course; severe disease needs **two 150 mg doses 72 hours apart** (IDSA: 2-3 doses). [IDSA 2016; CDC STI 2021]",
         "**Mixed infection**: treat what is found - erythrasma with **clarithromycin 1 g single dose** or topical fusidic acid or clindamycin twice daily for about 2 weeks; streptococcal intertrigo with an oral penicillin or cephalexin. [AAFP 2014]",
       ],
     },
