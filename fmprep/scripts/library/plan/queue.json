@@ -4424,14 +4424,6 @@
   "pyq": 0
  },
  {
-  "subject": "obstetrics",
-  "id": "hypothyroidism-pregnancy",
-  "title": "Hypothyroidism in Pregnancy: TSH Targets and Dose Changes",
-  "frequency": "core",
-  "scope": "Trimester cut-offs, TPO antibodies, dose rise, monitoring, postpartum cut; leave Graves to endocrine",
-  "pyq": 0
- },
- {
   "subject": "fm-principles",
   "id": "family-counselling-conference",
   "title": "Family Counselling and the Family Conference",
@@ -4808,27 +4800,11 @@
   "pyq": 0
  },
  {
-  "subject": "surgery-office",
-  "id": "diabetic-foot-infection",
-  "title": "Diabetic Foot Infection and Osteomyelitis",
-  "frequency": "core",
-  "scope": "IWGDF grade, probe-to-bone, culture, antibiotics, X-ray and MRI, drainage, revascularise; leave ulcer offloading to diabetic foot ulcer",
-  "pyq": 0
- },
- {
   "subject": "dermatology",
   "id": "isotretinoin-practice",
   "title": "Prescribing Isotretinoin Safely",
   "frequency": "core",
   "scope": "Dose and cumulative target, pregnancy prevention, lipids, mood, dryness, low-dose use, procedures; leave acne ladder to acne",
-  "pyq": 0
- },
- {
-  "subject": "pediatrics",
-  "id": "croup",
-  "title": "Croup",
-  "frequency": "core",
-  "scope": "Westley score, single dexamethasone, adrenaline, home care, bacterial tracheitis; leave other stridor to its topic",
   "pyq": 0
  },
  {
