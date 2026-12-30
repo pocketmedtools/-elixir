@@ -204,6 +204,415 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "psychiatry-psychosis-first-episode": {
+    checked: "2026-12",
+    updated: [
+      "INTEGRATE 2025: choose by side effects, switch early, clozapine after two failures, metformin early with olanzapine or clozapine",
+      "WHO mhGAP 2023: continue treatment at least 12 months from remission of a first episode",
+      "NICE CG178 (reviewed September 2026): 'loading dose' wording removed and rapid neuroleptisation clarified",
+    ],
+    master: {
+      heading: "First-episode psychosis in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "First delusions, hallucinations or disorganisation; a syndrome, not yet schizophrenia"],
+        ["DUP", "First psychotic symptom to adequate treatment; longer DUP means less remission"],
+        ["Early signs", "Withdrawal, falling marks, poor hygiene, suspicion, talking to self, sleep reversal"],
+        ["Exclude first", "Delirium, drugs, encephalitis, epilepsy, HIV, thyroid, medicines"],
+        ["Risk", "Suicide, command voices, violence, neglect, abuse"],
+        ["Tests", "CBC, glucose, electrolytes, calcium, renal, liver, TSH, lipids, drug screen; imaging and CSF if organic pointers"],
+        ["Refer", "Every first episode, same day or within days"],
+        ["Drug", "Aripiprazole 5 to 10-15 mg or risperidone 1 to 2-4 mg, one drug, low dose"],
+        ["Trial", "Decide at about 4 weeks of a therapeutic dose; clozapine after two failures"],
+        ["Duration", "At least 12 months from remission"],
+        ["Psychosocial", "CBT, family intervention, return to study or work, stop cannabis"],
+        ["Monitoring", "Weight weekly for 6 weeks; BP, glucose, lipids at 12 weeks and yearly"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "New psychosis in the clinic",
+        steps: [
+          { label: "Suspected first psychosis", detail: "Delusions, voices, disorganised speech or behaviour" },
+          { label: "Is consciousness clear?", detail: "Clouded or fluctuating means delirium: admit", tone: "decision" },
+          { label: "Organic pointers?", detail: "Fever, seizure, focal signs, dyskinesia: imaging, EEG, CSF", tone: "warn" },
+          { label: "Assess risk and capacity", detail: "Suicide, command voices, violence, neglect", tone: "warn" },
+          { label: "Baseline tests, weight, BP", detail: "Do not delay treatment for non-urgent tests" },
+          { label: "Same-week psychiatric care", detail: "One low-dose antipsychotic plus family education", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treatment of the first episode",
+        steps: [
+          { label: "First drug, low dose", detail: "Aripiprazole 10-15 mg or risperidone 2-4 mg" },
+          { label: "Review at about 4 weeks", detail: "Check adherence, dose and substance use", tone: "decision" },
+          { label: "Second drug if no response", detail: "Different side-effect profile; metformin with olanzapine" },
+          { label: "Clozapine after two failures", detail: "Specialist only, with blood count monitoring", tone: "warn" },
+          { label: "Remission", detail: "Continue at least 12 months, then review", tone: "good" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "What could a first psychosis be?",
+        root: "First-episode psychosis",
+        arms: [
+          { label: "Organic or drug", tone: "warn", steps: ["Delirium", "Encephalitis", "Epilepsy", "Cannabis, stimulants, steroids"] },
+          { label: "Mood-related", steps: ["Mania with psychosis", "Psychotic depression", "Postpartum psychosis"] },
+          { label: "Primary, short", steps: ["Acute and transient: under 3 months", "Peak within 2 weeks, no prodrome"] },
+          { label: "Primary, persistent", steps: ["Schizophrenia", "Delusional disorder", "Schizoaffective disorder"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "First-ever **delusions, hallucinations or disorganised thinking**; keep the final label open.",
+            "**DUP** runs from the first psychotic symptom to adequate antipsychotic treatment.",
+            "Longer DUP means worse symptoms and a **lower chance of remission**.",
+            "Peak age is the late teens to mid-20s, a little later in women.",
+            "In Chennai, **1 in 4** patients saw a faith healer first.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Family history, birth complications, childhood trauma, migration and **early heavy cannabis use**.",
+            "Culprit medicines: **steroids, levodopa, anticholinergics, isoniazid, efavirenz, levetiracetam**.",
+            "Medical causes: encephalitis, epilepsy, HIV, syphilis, thyroid disease, lupus, Wilson disease.",
+            "Excess striatal **dopamine** gives ordinary events false meaning, which becomes delusion.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Families report a **change from the previous self**: withdrawal, falling marks, poor hygiene.",
+            "Prodrome has weak or brief symptoms with **insight partly kept**.",
+            "Frank psychosis brings fixed beliefs, voices, muddled speech and talking to self.",
+            "Always ask about **suicide and command voices**.",
+            "A belief shared by the community is not a delusion.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Clouded consciousness** means delirium until proved otherwise.",
+            "**Visual hallucinations** suggest an organic or drug cause.",
+            "Seizure, orofacial movements and unstable BP suggest **anti-NMDA receptor encephalitis**.",
+            "**Acute and transient psychosis**: no prodrome, peak in 2 weeks, under 3 months.",
+            "Mood change first suggests **mania or psychotic depression**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Every case: CBC, glucose, electrolytes, calcium, renal, liver, **TSH**, lipids and urine drug screen.",
+            "Add HIV, syphilis, B12 and a pregnancy test by risk.",
+            "**Image** for focal signs, seizures, headache, head injury, HIV or later onset.",
+            "**CSF and EEG** for fever, seizures, dyskinesia or catatonia.",
+            "Record weight, waist and BP **before the first dose**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Refer every first episode** the same day or within days.",
+            "Give **one antipsychotic at a low dose**, chosen by side effects.",
+            "**Aripiprazole 5 mg to 10-15 mg**, or **risperidone 1 mg to 2-4 mg**.",
+            "With olanzapine, start **metformin** early.",
+            "Neither argue nor agree with delusions; acknowledge the distress.",
+            "Do not give antipsychotics for a **prodrome alone**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Judge response at about **4 weeks** at a proper dose, then switch if needed.",
+            "Offer **clozapine after two failed trials**.",
+            "Continue **at least 12 months** from remission.",
+            "Add CBT, **family intervention** and early return to study or work.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Admit for danger, catatonia, refusal of food, suspected organic cause or no safe home.",
+            "De-escalate, then offer oral **lorazepam 1-2 mg**.",
+            "If needed, **haloperidol 2.5-5 mg with promethazine 25-50 mg IM**.",
+            "Under the 2017 Act, emergency treatment is limited to **72 hours**.",
+            "Fever, rigidity and confusion mean **neuroleptic malignant syndrome**: stop the drug.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Weight **weekly for 6 weeks**, then at 12 weeks and yearly.",
+            "BP, glucose and lipids at baseline, **12 weeks** and yearly.",
+            "Ask about akathisia, stiffness, sexual effects and mood at each visit.",
+            "Agree a written plan for early signs: poor sleep, suspicion and withdrawal.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**INTEGRATE 2025** backs early switching, clozapine after two failures and early metformin.",
+            "**WHO 2023** advises at least 12 months of treatment after remission.",
+            "**NICE** changed only its loading-dose wording at the 2026 review.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drug table",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Aripiprazole", "5 mg oral daily, to 10-15 mg", "At least 12 months from remission", "Akathisia, insomnia"],
+            ["Risperidone", "1 mg oral at night, to 2-4 mg", "At least 12 months from remission", "Stiffness, raised prolactin"],
+            ["Olanzapine", "5 mg oral at night, to 10-15 mg", "At least 12 months from remission", "Weight gain, diabetes; add metformin"],
+            ["Haloperidol with promethazine", "2.5-5 mg with 25-50 mg IM", "Emergency only", "Dystonia, QTc prolongation; monitor every 15 minutes"],
+            ["Lorazepam", "1-2 mg oral or IM", "Days only", "Sedation, breathing depression"],
+          ],
+        },
+        {
+          heading: "Primary psychosis or delirium?",
+          columns: ["Feature", "Primary psychosis", "Delirium"],
+          rows: [
+            ["Onset", "Weeks to months", "Hours to days"],
+            ["Consciousness", "Clear", "Clouded, fluctuating"],
+            ["Hallucinations", "Voices", "Visual"],
+            ["Vital signs", "Normal", "Often abnormal"],
+          ],
+        },
+        {
+          heading: "Names by duration",
+          columns: ["Diagnosis", "Duration"],
+          rows: [
+            ["Acute and transient psychotic disorder (ICD-11)", "Under 3 months"],
+            ["Brief psychotic disorder (DSM-5-TR)", "1 day to 1 month"],
+            ["Schizophreniform disorder (DSM-5-TR)", "1-6 months"],
+            ["Schizophrenia", "1 month (ICD-11), 6 months (DSM-5-TR)"],
+          ],
+        },
+      ],
+      remember: [
+        "**Organic first**, risk second, label last.",
+        "First episode, **half dose**.",
+        "DUP ends with **treatment**, not with the first visit.",
+        "**Two failures, then clozapine**.",
+        "**Metformin goes in with olanzapine**.",
+        "**12 months** from remission is the minimum.",
+        "Young, seizure, dyskinesia: think **NMDA encephalitis**.",
+      ],
+    },
+  },
+  "psychiatry-dementia-bpsd": {
+    checked: "2026-12",
+    updated: [
+      "FDA April 2026: dextromethorphan-bupropion approved for agitation in Alzheimer dementia, the first non-antipsychotic",
+      "BMJ 2024: antipsychotics in dementia linked to pneumonia, kidney injury, fracture and heart failure as well as stroke",
+      "NICE NG97 reviewed October 2025: recommendations unchanged",
+    ],
+    master: {
+      heading: "BPSD in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Disturbed perception, thought, mood or behaviour in dementia; up to 90% at some time"],
+        ["Burden", "Dementia in 7.4% of Indians aged 60 and over, about 8.8 million"],
+        ["Clusters", "Hyperactivity, psychosis, mood, apathy, sleep and appetite"],
+        ["Triggers", "PAIN-D: pain, ambience, infection or impaction, needs, drugs"],
+        ["Exclude", "Delirium: change over hours or days, poor attention"],
+        ["Assess", "ABC diary, drug review, bladder, bowel, pain, sight, hearing, caregiver"],
+        ["Approach", "DICE: describe, investigate, create, evaluate"],
+        ["Non-drug", "Routine, light, music, walks, validation, carer training, respite"],
+        ["Drug", "Risperidone 0.25 mg twice daily, up to 6 weeks, only for severe distress or danger"],
+        ["Risks", "Death 1.6 times, stroke, pneumonia HR 2.19, kidney injury HR 1.72, falls"],
+        ["Avoid", "Haloperidol and risperidone in Lewy body disease; benzodiazepines, valproate, anticholinergics"],
+        ["Review", "1-2 weeks, then at least every 6 weeks; stop if no benefit by 4 weeks"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Agitated person with dementia",
+        steps: [
+          { label: "New or worse behaviour", detail: "Describe it: what, when, where, with whom" },
+          { label: "Sudden change or poor attention?", detail: "Yes: delirium, find the cause today", tone: "decision" },
+          { label: "Search with PAIN-D", detail: "Pain, ambience, infection, needs, drugs" },
+          { label: "Non-drug plan with the carer", detail: "Review in 1-2 weeks", tone: "good" },
+          { label: "Still severe distress or danger?", detail: "Check for Lewy body disease, ECG, consent", tone: "decision" },
+          { label: "Short trial of low-dose drug", detail: "Risperidone 0.25 mg twice daily; review every 6 weeks", tone: "warn" },
+        ],
+      },
+      {
+        kind: "cycle",
+        heading: "The DICE cycle",
+        steps: [
+          { label: "Describe", detail: "Exact behaviour, ABC diary" },
+          { label: "Investigate", detail: "Pain, infection, drugs, needs, carer, room" },
+          { label: "Create", detail: "Plan with the carer, non-drug first" },
+          { label: "Evaluate", detail: "Did it work, was it safe? Adjust" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "BPSD, delirium or depression",
+        columns: ["Feature", "BPSD", "Delirium", "Depression"],
+        rows: [
+          ["Onset", "Weeks to months", "Hours to days", "Weeks"],
+          ["Attention", "Fairly stable", "Poor, fluctuating", "Poor effort"],
+          ["Mood", "Irritable, variable", "Fearful", "Low, guilty"],
+          ["First step", "ABC diary, triggers", "Treat the cause today", "Risk check, therapy"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "BPSD are disturbed **mood, perception, thought and behaviour** in dementia.",
+            "**Up to 90%** of patients have them at some time.",
+            "Dementia affects **7.4%** of Indians aged 60 and over, about 8.8 million.",
+            "BPSD, more than memory loss, **exhausts the caregiver**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Behaviour often signals an **unmet need**.",
+            "Use **PAIN-D**: Pain, Ambience, Infection or impaction, Needs, Drugs.",
+            "**Anticholinergics and benzodiazepines** are common culprits.",
+            "Arguing, rushing and noise make it worse.",
+            "Loss of frontal control and of **serotonin and acetylcholine** lies behind the symptoms.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Clusters: **hyperactivity, psychosis, mood, apathy, sleep and appetite**.",
+            "**Alzheimer disease**: apathy early, delusions of theft and agitation later.",
+            "**Lewy body dementia**: formed visual hallucinations, fluctuation, parkinsonism.",
+            "**Frontotemporal dementia**: disinhibition, loss of empathy, craving for sweets.",
+            "**Sundowning** is restlessness that starts in late afternoon.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Test **attention first**; a sudden change is delirium until proved otherwise.",
+            "Keep an **ABC diary**: antecedent, behaviour, consequence.",
+            "Feel for a **full bladder and loaded colon**; check mouth, ears, skin and hips.",
+            "Look for **parkinsonism**, because it changes the drug choice.",
+            "Ask the caregiver how they are coping, and look for **abuse**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "CBC, glucose, electrolytes, calcium, renal tests and TSH for a new change.",
+            "Test urine only with symptoms or fever; **bacteriuria alone is not a cause**.",
+            "**CT head** after a fall, on anticoagulants or with focal signs.",
+            "**ECG** before an antipsychotic or citalopram.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Use **DICE**: Describe, Investigate, Create, Evaluate.",
+            "Treat pain with regular **paracetamol**, relieve constipation, stop culprit drugs.",
+            "**Do not argue**; validate the feeling and distract.",
+            "Fixed routine, morning daylight, walks, favourite **music**, good lighting.",
+            "**Train and support the caregiver** and arrange respite.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Drugs are only for **severe distress, danger or failed non-drug care**.",
+            "**Risperidone 0.25 mg twice daily**, usually to 0.5 mg twice daily, for up to 6 weeks.",
+            "**Quetiapine 12.5-25 mg** at night if there is parkinsonism.",
+            "Review at 1-2 weeks, then **at least every 6 weeks**; stop if no benefit by 4 weeks.",
+            "Drugs do **not** help wandering, calling out or repeated questions.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Antipsychotics raise **death about 1.6 times**.",
+            "**Pneumonia HR 2.19**, kidney injury HR 1.72, plus stroke, clots and fracture.",
+            "Risk is **highest in the first week**.",
+            "**Lewy body disease**: haloperidol or risperidone can cause fatal rigidity.",
+            "Avoid benzodiazepines, **valproate** and anticholinergics.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer for danger, psychosis, suspected Lewy body or frontotemporal disease.",
+            "Admit for delirium, refusal of fluids, suspected abuse or carer collapse.",
+            "Resources: **ARDSI, Elderline 14567, Tele-MANAS 14416**.",
+            "Track falls, weight, swallowing, stiffness and caregiver strain.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**Dextromethorphan-bupropion** gained FDA approval in April 2026, the first non-antipsychotic for this use.",
+            "**Brexpiprazole** 2 mg, maximum 3 mg, was FDA approved in 2023.",
+            "Check Indian approval before using either drug.",
+            "NICE left its dementia guideline unchanged in October 2025.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drug table",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Risperidone", "0.25 mg oral twice daily, to 0.5 mg twice daily", "Up to 6 weeks", "Stroke, death, stiffness; not in Lewy body disease"],
+            ["Quetiapine", "12.5-25 mg oral at night", "Stop by 4 weeks if no benefit", "Sedation, low BP on standing, falls"],
+            ["Haloperidol", "0.25-0.5 mg oral or IM", "Emergency single doses", "Stiffness, QTc; never in Lewy body disease"],
+            ["Sertraline", "25 mg oral daily, to 50-100 mg", "Review at 6-8 weeks", "Low sodium, falls"],
+            ["Rivastigmine", "1.5 mg oral twice daily or 4.6 mg/24 h patch", "Long term if helpful", "Nausea, slow pulse; useful in Lewy body disease"],
+          ],
+        },
+        {
+          heading: "Which symptoms respond to drugs?",
+          columns: ["Symptom", "Drug response", "Better answer"],
+          rows: [
+            ["Severe aggression", "Modest", "Treat triggers, then short risperidone"],
+            ["Distressing psychosis", "Modest", "Exclude delirium, then short trial"],
+            ["Wandering", "None", "Escorted walks, identity card"],
+            ["Repeated questions", "None", "Calm answer, distraction"],
+            ["Rejection of care", "None", "Warmth, privacy, pain relief"],
+          ],
+        },
+        {
+          heading: "Clues to the type of dementia",
+          columns: ["Type", "Behaviour clue", "Drug warning"],
+          rows: [
+            ["Alzheimer", "Apathy, theft delusions, agitation", "Risperidone short term only"],
+            ["Lewy body", "Visual hallucinations, fluctuation", "No haloperidol or risperidone"],
+            ["Frontotemporal", "Disinhibition, sweet craving", "No cholinesterase inhibitor"],
+            ["Vascular", "Depression, lability", "Antipsychotic adds stroke risk"],
+          ],
+        },
+      ],
+      remember: [
+        "**PAIN-D** before any pill.",
+        "**DICE**: Describe, Investigate, Create, Evaluate.",
+        "**ABC**: Antecedent, Behaviour, Consequence.",
+        "Sudden change equals **delirium**.",
+        "Lewy body: **no haloperidol**, think rivastigmine.",
+        "Every antipsychotic needs a **target, consent, review date and stop date**.",
+        "Worse on an antipsychotic? Think **akathisia**.",
+        "Treat two people: **patient and caregiver**.",
+      ],
+    },
+  },
 };
 
 export default revision;

@@ -587,7 +587,7 @@ topics.push({
       heading: "Corticosteroids - who, what and how long",
       points: [
         "**Give to every HIV-negative patient with TBM, at every stage**. The Vietnam trial cut 9-month deaths from **41% to 32%**, though disability did not fall. [Thwaites 2004]",
-        "**ICMR choice**: **dexamethasone 0.4 mg/kg/day IV in 3-4 divided doses** in hospital, then oral taper; total about **8-12 weeks**. [ICMR STW 2022]",
+        "**ICMR choice**: **dexamethasone 0.4 mg/kg/day IV in 3-4 divided doses** in hospital, then oral taper; total about **8-12 weeks** (WHO: 6-8 weeks). [ICMR STW 2022; WHO 2022]",
         "**Vietnam schedule, stage II-III**: 0.4, 0.3, 0.2, 0.1 mg/kg/day IV, one week each, then oral 4 mg a day falling by 1 mg each week (**8 weeks**). [Thwaites 2004]",
         "**Vietnam schedule, stage I**: 0.3 then 0.2 mg/kg/day IV for a week each, oral 0.1 mg/kg/day for a week, then 3 mg a day falling by 1 mg weekly (**6 weeks**). [Thwaites 2004]",
         "**Oral alternative**: prednisolone **1-2 mg/kg/day (usual max 60 mg)** for 4 weeks, then taper over 4 weeks; rifampicin speeds its metabolism. [WHO 2022]",
@@ -683,7 +683,7 @@ topics.push({
         ["Rifampicin", "10 mg/kg (max 600 mg) oral daily", "12 months or more", "Hepatitis, orange urine, drug interactions"],
         ["Pyrazinamide", "25 mg/kg oral daily", "2 months (NTEP); throughout in ICMR TBM workflow", "Hepatitis, gout; adjust in CKD"],
         ["Ethambutol", "15 mg/kg oral daily", "2 months, or throughout (NTEP HRE)", "Optic neuritis; adjust in CKD"],
-        ["Dexamethasone", "0.4 mg/kg/day IV in 3-4 doses, then oral", "Weekly taper; 8-12 weeks (ICMR)", "Hyperglycaemia, GI bleed, infection; exclude cryptococcus"],
+        ["Dexamethasone", "0.4 mg/kg/day IV in 3-4 doses, then oral", "Weekly taper; 6-8 weeks (WHO), 8-12 weeks (ICMR)", "Hyperglycaemia, GI bleed, infection; exclude cryptococcus"],
         ["Prednisolone", "1-2 mg/kg/day oral, usual max 60 mg", "4 weeks, then taper over 4 weeks", "As above; rifampicin lowers levels"],
         ["Acetazolamide", "250 mg oral 2-4 times a day", "While communicating hydrocephalus settles", "Acidosis, low potassium, stones; sulfa allergy"],
         ["Levetiracetam", "500 mg oral or IV twice daily", "While seizure risk persists", "Irritability; reduce in CKD"],
@@ -849,7 +849,7 @@ topics.push({
           heading: "Specific treatment",
           points: [
             "2HRZE then at least 10 months of a three-drug continuation phase (HRE in NTEP, HRZ in the ICMR TBM workflow), with pyridoxine.",
-            "Dexamethasone 0.4 mg/kg/day IV, then oral taper over 8-12 weeks.",
+            "Dexamethasone 0.4 mg/kg/day IV, then oral taper over 6-8 weeks (WHO) or 8-12 weeks (ICMR).",
           ],
         },
         {
@@ -891,7 +891,7 @@ topics.push({
       ],
       answer: [
         { heading: "Evidence", points: ["Vietnam 2004: 9-month deaths 32% with dexamethasone, 41% with placebo.", "ACT HIV 2023: no significant benefit in HIV; no added harm.", "LAST ACT: genotype-based omission not supported."] },
-        { heading: "Dose", points: ["Dexamethasone 0.4 mg/kg/day IV in divided doses, reduced weekly, then oral; 8-12 weeks (ICMR).", "Alternative: prednisolone 1-2 mg/kg/day for 4 weeks, taper over 4 weeks."] },
+        { heading: "Dose", points: ["Dexamethasone 0.4 mg/kg/day IV in divided doses, reduced weekly, then oral; 6-8 weeks (WHO), 8-12 weeks (ICMR).", "Alternative: prednisolone 1-2 mg/kg/day for 4 weeks, taper over 4 weeks."] },
         { heading: "Precautions", points: ["Exclude cryptococcal infection, monitor glucose, protect the stomach, screen for strongyloides where likely.", "Never stop suddenly; rifampicin speeds steroid metabolism."] },
         { heading: "Other uses", points: ["Paradoxical tuberculoma, optochiasmatic and spinal arachnoiditis: increase or restart the course."] },
       ],

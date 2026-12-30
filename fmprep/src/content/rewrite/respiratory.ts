@@ -903,7 +903,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Drug-induced liver injury (DILI)**: **stop H, R and Z if ALT is over 3 times ULN with symptoms (nausea, vomiting, jaundice), over 5 times ULN without symptoms, or bilirubin is raised with jaundice**; if the patient is ill, give a non-hepatotoxic interim regimen (ethambutol, levofloxacin with or without an injectable or linezolid) under specialist advice. [NTEP TOG 2024]",
           "**Reintroduction after DILI**: once **ALT is under 2 times ULN and bilirubin is normal**, reintroduce **rifampicin first, then isoniazid after 3-7 days**, rechecking ALT; if both are tolerated after a severe episode, **omit pyrazinamide** and extend treatment (for example 2HRE + 7HR or as advised). [NTEP TOG 2024]",
           "**Cutaneous reaction**: mild itching - antihistamine and continue; generalised rash or mucosal involvement - **stop all drugs**, and after recovery rechallenge one drug at a time starting with the least likely culprit (isoniazid, then rifampicin, then pyrazinamide, then ethambutol). [NTEP TOG 2024]",
-          "**Corticosteroids** are added in **TB meningitis** (dexamethasone 0.4 mg/kg/day IV tapered over 6-8 weeks, or prednisolone about 1-2 mg/kg/day) and **TB pericarditis** in selected patients - they reduce death and disability. [WHO 2022]",
+          "**Corticosteroids** are added in **TB meningitis** (dexamethasone 0.4 mg/kg/day IV tapered over 6-8 weeks (ICMR 8-12 weeks), or prednisolone about 1-2 mg/kg/day) and **TB pericarditis** in selected patients - they reduce death and disability. [WHO 2022]",
           "**Isoniazid-resistant, rifampicin-sensitive TB (Hr-TB)**: **6 months of rifampicin, ethambutol, pyrazinamide and levofloxacin (6 R-E-Z-Lfx)** - no isoniazid. [NTEP PMDT 2021]",
           "**BPaLM for MDR/RR-TB** (preferred, age **14 years and over**, not pregnant, no extensive extrapulmonary or CNS disease, less than 1 month prior exposure to B, Pa, L or delamanid): **bedaquiline 400 mg daily for 2 weeks then 200 mg three times a week for 22 weeks, pretomanid 200 mg daily, linezolid 600 mg daily and moxifloxacin 400 mg daily - all for 26 weeks**. [NTEP DR-TB Guidelines 2025]",
           "**BPaL**: if **fluoroquinolone resistance** is confirmed (pre-XDR-TB), moxifloxacin is dropped and **BPaL** is given for 26 weeks, extendable to 39 weeks if the culture remains positive between months 4 and 6. [NTEP PMDT 2024]",
@@ -1067,7 +1067,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "NACO. National Guidelines for HIV Care and Treatment, 2021.",
       "Harrison's Principles of Internal Medicine, 22nd edition, 2025 - Tuberculosis.",
       "Goodman and Gilman's The Pharmacological Basis of Therapeutics, 14th edition, 2023 - Chemotherapy of tuberculosis.",
-      "Bhargava A et al. Nutritional support for adult patients with microbiologically confirmed pulmonary TB (RATIONS). Lancet 2023.",
+      "Bhargava A et al. Nutritional support for adult patients with microbiologically confirmed pulmonary TB: programmatic cohort nested within the RATIONS trial. Lancet Global Health 2023.",
     ],
   },
   "respiratory-tb-infection-contacts-tpt": {

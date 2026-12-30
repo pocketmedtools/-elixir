@@ -41,7 +41,7 @@ topics.push({
         "Never milk the cord in a baby **under 28 weeks** - the rapid bolus raises the risk of haemorrhage into a fragile germinal matrix. [WHO 2022]",
         "Cut the cord with a sterile blade and **apply nothing to the stump** - cow dung, ash and oil are the classic routes to neonatal tetanus. [NNF 2020]",
         "Keep the cord stump clean, dry and **outside the nappy** - urine and faeces on the stump are what turn colonisation into omphalitis. [NNF 2020]",
-        "Chlorhexidine **7.1% gel (delivering 4% chlorhexidine) once daily for 7 days** - it cuts omphalitis and mortality where cords are handled dirty. [WHO 2022]",
+        "Chlorhexidine **7.1% gel (delivering 4% chlorhexidine) once daily for 7 days** only where harmful traditional substances are commonly put on the cord; otherwise clean, dry cord care. [WHO 2022]",
         "Use it **only where home deliveries and unclean cord practices are common** - after a clean facility birth it adds nothing to dry cord care. [WHO 2022]",
         "Initiate breastfeeding **within the first hour** of birth - the suckling reflex is strongest then, and early suckling is what drives the supply. [WHO 2023]",
         "Give no prelacteal feeds - no honey, jaggery, gutti or animal milk. [WHO 2023]",
@@ -374,7 +374,7 @@ topics.push({
           heading: "6. Prevention for the next pregnancy and this family",
           points: [
             "Counsel on institutional delivery and the birth-dose vaccines - a clean birth prevents most of what was just treated. [MoHFW 2023]",
-            "Counsel on vitamin K and clean cord care with **7.1% chlorhexidine gel** where home delivery is likely - it cuts omphalitis and death. [WHO 2022]",
+            "Counsel on vitamin K and clean, dry cord care; **7.1% chlorhexidine gel** only where harmful traditional substances are commonly put on the cord. [WHO 2022]",
             "Enrol the baby in the HBNC visit schedule - most neonatal deaths happen at home in the first week. [HBNC MoHFW 2014]",
             "Enrol the mother in postnatal care and contraception - short birth intervals produce the next low birth weight baby. [MoHFW 2023]",
             "The seven danger signs are the family's own screening tool between visits - a baby can deteriorate within hours. [WHO 2022]",
@@ -6946,7 +6946,7 @@ const cases: ClinicalCase[] = [
       {
         test: "Stool routine microscopy, with a hanging drop if the stool is rice-water",
         why: "To find Giardia, Cryptosporidium or trophozoites of Entamoeba that need specific treatment, and to identify cholera, in which ReSoMal is replaced by standard low-osmolarity ORS.",
-        expected: "Usually no pus cells; Giardia cysts are common and are treated with metronidazole 7.5 mg/kg 8-hourly for 7 days.",
+        expected: "Usually no pus cells; Giardia cysts are common and are treated with metronidazole 5 mg/kg 8-hourly for 5-7 days.",
       },
       {
         test: "Mantoux test, gastric aspirate or induced sputum for CBNAAT, and HIV serology with consent",

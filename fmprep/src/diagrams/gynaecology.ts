@@ -454,7 +454,7 @@ const diagrams: DiagramSet = {
         },
         {
           label: "Cervicitis, risk factors, or cervix not seen",
-          steps: ["Add Kit 1, grey", "Azithromycin 1 g single dose", "Cefixime 400 mg single dose"],
+          steps: ["Add Kit 1, grey", "Azithromycin 1 g single dose", "Cefixime 800 mg single dose"],
         },
         {
           label: "Lower abdominal pain with tenderness",
@@ -492,7 +492,7 @@ const diagrams: DiagramSet = {
         },
         {
           label: "Ceftriaxone 500 mg IM single dose",
-          detail: "Cefixime 400 mg PO where injection is not feasible - this is what NACO Kit 6 provides",
+          detail: "Cefixime 400 mg PO (reported 800 mg in NACO 2024) where injection is not feasible - this is what NACO Kit 6 provides",
         },
         {
           label: "Doxycycline 100 mg BD for 14 days",
@@ -525,7 +525,7 @@ const diagrams: DiagramSet = {
           "Kit 1",
           "Grey",
           "Urethral discharge, cervicitis, anorectal discharge",
-          "Azithromycin 1 g single dose plus cefixime 400 mg single dose",
+          "Azithromycin 1 g single dose plus cefixime 800 mg single dose",
         ],
         [
           "Kit 2",
@@ -550,7 +550,7 @@ const diagrams: DiagramSet = {
           "Kit 6",
           "Yellow",
           "Lower abdominal pain and pelvic inflammatory disease",
-          "Cefixime 400 mg single dose, metronidazole 400 mg BD and doxycycline 100 mg BD, both 14 days",
+          "Cefixime 400 mg single dose (reported 800 mg in NACO 2024), metronidazole 400 mg BD and doxycycline 100 mg BD, both 14 days",
         ],
         [
           "Kit 7",
@@ -934,7 +934,7 @@ const diagrams: DiagramSet = {
             "Type 1 transformation zone with the whole squamocolumnar junction visible",
             "Lesion under 75% of the ectocervix and not extending into the canal",
             "No suspicion of invasive or glandular disease",
-            "Thermal ablation at 100-120 degrees C for 20-40 seconds, or cryotherapy with a double freeze-thaw",
+            "Thermal ablation at about 100 degrees C for 20-40 seconds, or cryotherapy with a double freeze-thaw",
           ],
         },
         {

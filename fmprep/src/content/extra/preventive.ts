@@ -1890,7 +1890,7 @@ const topics: Topic[] = [
         heading: "RBSK, WIFS, deworming and PM POSHAN",
         points: [
           "**Rashtriya Bal Swasthya Karyakram (RBSK, February 2013)** screens children aged 0-18 years for the **4Ds - Defects at birth, Deficiencies, Diseases and Developmental delays including disability**. [RBSK 2013]",
-          "RBSK covers **30 selected health conditions** for screening, early detection and free management, including tertiary surgery. [RBSK 2013]",
+          "RBSK covers **32 health conditions** (30 in the 2013 guidelines; **RBSK 2.0**, May 2026, widens the scope to mental health and NCD risk, reportedly 38) for screening, early detection and free management, including tertiary surgery. [RBSK 2013; RBSK 2.0 2026]",
           "Each block has **mobile health teams: two AYUSH doctors (one male, one female), one ANM or staff nurse and one pharmacist**. [RBSK 2013]",
           "Screening schedule: at delivery points at birth, by ASHAs at home up to 6 weeks, at **anganwadi centres twice a year** for 6 weeks-6 years, and in **schools once a year** for 6-18 years. [RBSK 2013]",
           "Children found positive are referred to the **District Early Intervention Centre (DEIC)** at the district hospital, staffed for paediatrics, audiology, optometry, physiotherapy, psychology and dental care. [RBSK 2013]",
@@ -1968,7 +1968,7 @@ const topics: Topic[] = [
       "Park's school health aspects - appraisal, remedial care, communicable disease, environment, nutrition, first aid, mental health, dental, eye, education, handicapped children and records.",
       "Class norms: 40 students, 10 sq ft each, windows 25 per cent of floor area, light from the left.",
       "SHWP 2020: two Health and Wellness Ambassadors per school and 11 themes.",
-      "RBSK 4Ds and 32 conditions; school screening once a year, anganwadi twice a year.",
+      "RBSK 4Ds and 32 conditions (30 in 2013; RBSK 2.0 widens it); school screening once a year, anganwadi twice a year.",
       "Blue tablet weekly for 10-19, pink tablet weekly for 5-9 years.",
       "PM POSHAN norms: 450 kcal/12 g for primary and 700 kcal/20 g for upper primary.",
       "Screening without follow-up treatment is the commonest failure of school health - measure completion of referral.",

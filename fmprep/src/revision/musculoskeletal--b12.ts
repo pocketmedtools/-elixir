@@ -258,6 +258,541 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "musculoskeletal-systemic-sclerosis-myositis": {
+    checked: "2026-12",
+    updated: [
+      "EULAR 2023 update: mycophenolate, rituximab, tocilizumab and nintedanib added for SSc skin and lung disease; first-line combination treatment for SSc-PAH",
+      "ERS/EULAR 2025: first joint guideline on connective tissue disease ILD",
+      "IMACS 2023: risk-based cancer screening in myositis",
+      "FDA August 2026: brepocitinib approved for adult dermatomyositis",
+    ],
+    master: {
+      heading: "SSc, myositis and overlap on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["SSc definition", "Vasculopathy, autoimmunity and fibrosis of skin and organs"],
+        ["SSc types", "Limited, diffuse, sine scleroderma"],
+        ["SSc criteria", "Thickening proximal to MCP joints 9 points; total 9 or more"],
+        ["Antibodies", "Scl-70 ILD; centromere PAH; RNA polymerase III renal crisis and cancer"],
+        ["SSc tests", "ANA, HRCT, spirometry with DLCO, echo, NT-proBNP, creatinine, BP"],
+        ["Raynaud's", "Warmth, nifedipine ER, sildenafil, iloprost, bosentan for ulcers"],
+        ["SSc-ILD", "Mycophenolate, rituximab, tocilizumab, nintedanib"],
+        ["Renal crisis", "Captopril, 20 mmHg a day reduction, continue on dialysis"],
+        ["Myositis", "Proximal weakness, high CK; rash means dermatomyositis"],
+        ["Myositis tests", "CK, TSH, antibodies, MRI, EMG, biopsy, HRCT, cancer screen"],
+        ["Myositis drugs", "Prednisolone 0.5-1 mg/kg plus methotrexate or azathioprine; IVIG; rituximab"],
+        ["Overlap", "MCTD: anti-U1 RNP, puffy hands, Raynaud's; watch PAH"],
+        ["Red flags", "High BP with rising creatinine, dysphagia, rapid ILD, digital gangrene"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Adult with Raynaud's phenomenon",
+        steps: [
+          {
+            label: "Black, ulcerated or infected fingertip?",
+            detail: "Yes: admit for IV iloprost and vascular opinion",
+            tone: "warn",
+          },
+          {
+            label: "Look for secondary clues",
+            detail: "Onset after 30, pits, puffy fingers, crackles, weakness",
+            tone: "decision",
+          },
+          {
+            label: "Nailfold examination and ANA, CBC, urine, creatinine, TSH",
+            detail: "Oil and dermatoscope or ophthalmoscope",
+          },
+          {
+            label: "All normal?",
+            detail: "Primary Raynaud's: warmth, stop tobacco, amlodipine if needed; review yearly",
+            tone: "good",
+          },
+          {
+            label: "Abnormal capillaries or ANA positive",
+            detail: "Send Scl-70, centromere, RNA polymerase III, U1-RNP; refer",
+            tone: "decision",
+          },
+          {
+            label: "SSc confirmed: BP, HRCT, DLCO, echo",
+            detail: "Home BP monitoring and organ-based treatment",
+          },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Adult with proximal weakness",
+        steps: [
+          {
+            label: "Dysphagia, weak breathing or chest pain?",
+            detail: "Yes: admit, vital capacity, ECG, troponin I",
+            tone: "warn",
+          },
+          {
+            label: "Check CK, TSH, potassium, calcium, vitamin D, drugs",
+            detail: "Stop statin; correct metabolic cause",
+          },
+          {
+            label: "CK high with rash, ILD or specific antibody?",
+            detail: "Yes: inflammatory myositis likely",
+            tone: "decision",
+          },
+          {
+            label: "No clue: MRI, EMG and muscle biopsy",
+            detail: "Exclude dystrophy and inclusion body disease",
+          },
+          {
+            label: "HRCT, lung function and risk-based cancer screen",
+            detail: "All myositis; enhanced panel if high risk",
+          },
+          {
+            label: "Prednisolone 0.5-1 mg/kg plus steroid-sparing drug",
+            detail: "Add exercise and bone protection",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "SSc versus dermatomyositis versus MCTD",
+        columns: ["Feature", "SSc", "Dermatomyositis", "MCTD"],
+        rows: [
+          ["Skin", "Tight, telangiectasia, pits", "Heliotrope, Gottron papules", "Puffy hands"],
+          ["Muscle", "Mild or absent", "Proximal weakness", "Variable myositis"],
+          ["Antibody", "Scl-70, centromere", "Mi-2, TIF1-gamma, MDA5", "U1-RNP"],
+          ["Main lung risk", "ILD and PAH", "ILD", "PAH"],
+          ["Cancer link", "RNA polymerase III", "Strong", "Weak"],
+          ["First drugs", "Nifedipine, mycophenolate", "Prednisolone, methotrexate", "By organ"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**SSc** combines small-vessel damage, autoantibodies and fibrosis.",
+            "**Myositis** is immune muscle disease with proximal weakness and usually raised CK.",
+            "**MCTD** is an overlap with high-titre **anti-U1 RNP**.",
+            "SSc affects women 3-5 times more, usually at 30-50 years.",
+            "Indian hospital series show much **diffuse disease, ILD and anti-Scl-70**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Silica dust**, solvents and vinyl chloride are linked to SSc.",
+            "**Statins** can trigger anti-HMGCR necrotising myopathy that persists after stopping.",
+            "**Cancer** is linked to anti-TIF1-gamma, anti-NXP2 and anti-RNA polymerase III.",
+            "Prednisolone **15 mg or more** can trigger renal crisis in diffuse SSc.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "SSc: **endothelial injury**, then immune activation, then fibrosis by TGF-beta.",
+            "Renal crisis is **high-renin**, so an ACE inhibitor is specific treatment.",
+            "Dermatomyositis is a **type I interferon** disease with perifascicular atrophy.",
+            "Inclusion body myositis has rimmed vacuoles and responds poorly to steroids.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Limited**: hands, forearms, face. **Diffuse**: also upper arms, thighs or trunk.",
+            "Thickening **proximal to the MCP joints** scores 9 and is enough.",
+            "Rodnan skin score: 17 sites, maximum **51**.",
+            "Myositis types: dermatomyositis, antisynthetase, necrotising, inclusion body, overlap.",
+            "Polymyositis is a **diagnosis of exclusion**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Raynaud's** in over 90% of SSc; pits and ulcers mean secondary disease.",
+            "Puffy then tight fingers, small mouth, **salt-and-pepper skin**, reflux.",
+            "Myositis: cannot climb stairs, rise from the floor or lift arms.",
+            "**Heliotrope and Gottron papules** mean dermatomyositis; often mislabelled as allergy.",
+            "**Mechanic's hands**, fever, arthritis and ILD: antisynthetase syndrome.",
+            "**Anti-MDA5**: skin ulcers and rapid ILD with little weakness.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "Thick skin without Raynaud's: scleredema, eosinophilic fasciitis, diabetic hands, morphea.",
+            "Weakness: **hypothyroidism, osteomalacia**, statin, steroid, low potassium, dystrophy.",
+            "Ptosis or diplopia points to **myasthenia gravis**, not myositis.",
+            "High AST and ALT with normal GGT: check **CK**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "SSc: ANA, specific antibodies, **HRCT, DLCO, echo**, creatinine and urine.",
+            "Screen for PAH **every year**; confirm by right heart catheter.",
+            "Myositis: CK, TSH, antibody panel, MRI thighs, EMG, biopsy if unclear.",
+            "All myositis: lung imaging, ECG, **troponin I**, swallow test.",
+            "Cancer screen by risk: basic or enhanced panel (**IMACS 2023**).",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Raynaud's: warmth, stop tobacco, **nifedipine ER 20-60 mg** daily.",
+            "Reflux: **omeprazole 20-40 mg** daily.",
+            "SSc-ILD: **mycophenolate 1-1.5 g twice daily** by a specialist.",
+            "Myositis: **prednisolone 0.5-1 mg/kg** plus weekly methotrexate or azathioprine.",
+            "Start supervised exercise and bone protection early.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Raynaud's: **sildenafil 20 mg three times daily**, then IV iloprost.",
+            "**Bosentan** prevents new digital ulcers; monthly LFT, teratogenic.",
+            "SSc-ILD: rituximab, tocilizumab or **nintedanib 150 mg twice daily**.",
+            "Refractory myositis: **IVIG 2 g/kg** every 4 weeks or rituximab.",
+            "**Brepocitinib** (FDA, August 2026) is the first oral drug for dermatomyositis.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Renal crisis**: new high BP and creatinine; captopril now, continue on dialysis.",
+            "**Dysphagia or weak breathing** in myositis: admit, IV methylprednisolone.",
+            "Syncope or loud P2: **PAH**.",
+            "Black or infected fingertip: IV iloprost in hospital.",
+            "Normal CK with worsening weakness on steroid: **steroid myopathy**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in SSc and myositis",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Nifedipine ER", "20-60 mg oral daily", "Long term", "Oedema, low BP, reflux"],
+            ["Sildenafil", "20 mg oral three times daily", "Long term", "Never with nitrates"],
+            ["Bosentan", "62.5 mg, then 125 mg twice daily", "Step up at 4 weeks", "Liver, teratogenic"],
+            ["Captopril", "6.25-12.5 mg, raise 6-8 hourly", "Lifelong after renal crisis", "High potassium, cough"],
+            ["Mycophenolate", "1-1.5 g oral twice daily", "Years", "Diarrhoea, cytopenia, teratogenic"],
+            ["Nintedanib", "150 mg oral twice daily", "Long term", "Diarrhoea, liver enzymes"],
+            ["Prednisolone", "0.5-1 mg/kg oral daily", "4 weeks then taper", "Keep low in SSc"],
+            ["Methotrexate", "15-25 mg once weekly", "Months to years", "Liver, lung, cytopenia, teratogenic"],
+            ["IVIG", "2 g/kg IV over 2-5 days", "Every 4 weeks", "Clots, renal injury"],
+          ],
+        },
+        {
+          heading: "Antibody and its meaning",
+          columns: ["Antibody", "Disease", "Watch for"],
+          rows: [
+            ["Anti-Scl-70", "Diffuse SSc", "ILD"],
+            ["Anticentromere", "Limited SSc", "PAH"],
+            ["Anti-RNA polymerase III", "Diffuse SSc", "Renal crisis, cancer"],
+            ["Anti-Jo-1", "Antisynthetase syndrome", "ILD"],
+            ["Anti-MDA5", "Amyopathic dermatomyositis", "Rapid ILD"],
+            ["Anti-TIF1-gamma, anti-NXP2", "Dermatomyositis", "Cancer"],
+            ["Anti-HMGCR, anti-SRP", "Necrotising myopathy", "Very high CK"],
+            ["Anti-U1 RNP", "MCTD", "PAH"],
+          ],
+        },
+        {
+          heading: "Causes of proximal weakness",
+          columns: ["Cause", "Clue", "CK"],
+          rows: [
+            ["Myositis", "Rash, ILD, weeks to months", "High"],
+            ["Hypothyroidism", "Slow reflexes", "High"],
+            ["Osteomalacia", "Bone pain, waddling", "Normal"],
+            ["Steroid myopathy", "On treatment, Cushingoid", "Normal"],
+            ["Myasthenia gravis", "Ptosis, fatigability", "Normal"],
+            ["Dystrophy", "Family history, years", "High"],
+          ],
+        },
+      ],
+      remember: [
+        "**CREST**: Calcinosis, Raynaud's, Esophagus, Sclerodactyly, Telangiectasia.",
+        "**Scl-70 scars the lung; centromere clogs the pulmonary artery**.",
+        "**RNA polymerase III: Renal crisis**.",
+        "**ACE inhibitor treats renal crisis; it does not prevent it**.",
+        "**Gottron on the joints, lupus between the joints**.",
+        "**MDA5: mild muscle, murderous lung**.",
+        "**Dermatomyositis over 40: look for cancer**.",
+      ],
+    },
+  },
+  "musculoskeletal-vasculitis-approach": {
+    checked: "2026-12",
+    updated: [
+      "EMA 2026: avacopan EU authorisation revoked (4 August 2026); FDA proposed withdrawal in April 2026",
+      "KDIGO 2024: PEXIVAS reduced-dose steroid; plasma exchange considered if creatinine over 3.4 mg/dL or haemorrhage with hypoxaemia",
+      "EULAR 2022 update: rituximab preferred for GPA/MPA maintenance; mepolizumab for relapsing non-severe EGPA",
+      "ACR/EULAR 2022: weighted criteria for GPA (5 or more) and EGPA (6 or more)",
+    ],
+    master: {
+      heading: "Vasculitis on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Vessel wall inflammation causing ischaemia, bleeding or aneurysm"],
+        ["Classification", "Large: TAK, GCA. Medium: PAN, Kawasaki. Small: GPA, MPA, EGPA, IgA, cryoglobulin, anti-GBM. Variable: Behcet"],
+        ["Mechanism", "ANCA-primed neutrophils; immune complexes; granulomatous T cells"],
+        ["Suspect when", "Multisystem illness with purpura, haematuria, haemoptysis, foot drop, bloody crusts"],
+        ["Mimics", "Endocarditis, TB, leprosy, APS, cholesterol emboli, lymphoma, drugs"],
+        ["First tests", "Urine dipstick and microscopy, creatinine, CBC, ESR, CRP, chest X-ray, cultures, HBV, HCV, HIV"],
+        ["ANCA", "PR3 - GPA; MPO - MPA, EGPA; false positive in infection and drugs"],
+        ["Proof", "Biopsy: leukocytoclastic skin lesion; pauci-immune crescentic nephritis; angiography in PAN"],
+        ["Severe treatment", "Methylprednisolone pulses, then prednisolone with rituximab or cyclophosphamide"],
+        ["Plasma exchange", "Creatinine over 3.4 mg/dL, dialysis, or lung bleed with hypoxaemia"],
+        ["Maintenance", "Rituximab every 6 months or azathioprine, 24-48 months; co-trimoxazole"],
+        ["IgA vasculitis", "Supportive; urine and BP for 6 months"],
+        ["Refer same day", "Lung, kidney, nerve, eye, gut or limb threat"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Suspected vasculitis in the clinic",
+        steps: [
+          {
+            label: "Haemoptysis, visual loss, gangrene, foot drop or shock?",
+            detail: "Yes: stabilise, cultures, refer now",
+            tone: "warn",
+          },
+          {
+            label: "Dip the urine and check creatinine, CBC, chest X-ray",
+            detail: "Blood, protein or casts: glomerulonephritis",
+            tone: "decision",
+          },
+          {
+            label: "Exclude mimics",
+            detail: "Cultures and echo if fever; TB NAAT; hepatitis B, C, HIV; drug list",
+          },
+          {
+            label: "Judge vessel size",
+            detail: "Pulses: large. Nodules, nerve: medium. Purpura, casts: small",
+            tone: "decision",
+          },
+          {
+            label: "Choose the test",
+            detail: "ANCA, C3, C4, cryoglobulins, angiography",
+          },
+          {
+            label: "Biopsy an affected site and refer",
+            detail: "Do not delay urgent treatment for biopsy",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Treating GPA and MPA",
+        steps: [
+          {
+            label: "Protect first",
+            detail: "Hepatitis B, TB, HIV checks; co-trimoxazole; bone care",
+          },
+          {
+            label: "Not organ-threatening",
+            detail: "Prednisolone plus rituximab, methotrexate or mycophenolate",
+          },
+          {
+            label: "Organ-threatening",
+            detail: "Methylprednisolone 500 mg-1 g for 3 days, plus rituximab or cyclophosphamide",
+            tone: "warn",
+          },
+          {
+            label: "Creatinine over 3.4 mg/dL or hypoxaemic lung bleed",
+            detail: "Consider plasma exchange",
+            tone: "decision",
+          },
+          {
+            label: "Remission",
+            detail: "Rituximab 500 mg every 6 months, or azathioprine 2 mg/kg, for 24-48 months",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Vasculitis by vessel size",
+        root: "Vasculitis (Chapel Hill 2012)",
+        arms: [
+          {
+            label: "Large",
+            steps: ["Takayasu: under 40, absent pulse", "Giant cell: over 50, headache"],
+          },
+          {
+            label: "Medium",
+            steps: ["PAN: neuropathy, high BP, hepatitis B", "Kawasaki: child, coronary aneurysm"],
+          },
+          {
+            label: "Small - ANCA",
+            tone: "warn",
+            steps: ["GPA: PR3, sinus, lung, kidney", "MPA: MPO, kidney, lung bleed", "EGPA: asthma, eosinophils"],
+          },
+          {
+            label: "Small - immune complex",
+            steps: ["IgA vasculitis: child, purpura", "Cryoglobulinaemic: hepatitis C, low C4", "Anti-GBM: linear IgG"],
+          },
+          {
+            label: "Variable",
+            steps: ["Behcet: oral and genital ulcers, uveitis", "Cogan: eye and ear"],
+          },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Vasculitis** is vessel wall inflammation causing ischaemia, bleeding or aneurysm.",
+            "Secondary causes and **mimics** are commoner than primary disease in the OPD.",
+            "Age helps: Kawasaki under 5, IgA 3-15, Takayasu under 40, GCA over 50.",
+            "**Takayasu arteritis** is relatively common in Asian populations.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Hepatitis B** causes PAN; **hepatitis C** causes cryoglobulinaemia.",
+            "**Propylthiouracil and hydralazine** can cause ANCA vasculitis.",
+            "Antibiotics and NSAIDs cause skin vasculitis 7-10 days after starting.",
+            "SLE, RA, cancer and infection are other causes.",
+            "Tobacco drives **Buerger disease**.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**ANCA** activates primed neutrophils, which injure small vessels.",
+            "Biopsy is **pauci-immune** in ANCA disease.",
+            "**Immune complexes** cause IgA and cryoglobulinaemic vasculitis; C4 may be low.",
+            "Granulomatous T-cell disease causes Takayasu and giant cell arteritis.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Large**: Takayasu, GCA. **Medium**: PAN, Kawasaki.",
+            "**Small, ANCA**: GPA, MPA, EGPA.",
+            "**Small, immune complex**: IgA, cryoglobulinaemic, anti-GBM.",
+            "**Variable**: Behcet, Cogan.",
+            "2022 criteria: GPA needs **5**, EGPA **6** points, after mimics are excluded.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Palpable purpura** on the legs: small vessel.",
+            "Nodules, livedo, **foot drop**, high BP: medium vessel.",
+            "Absent pulses, bruit, unequal BP: large vessel.",
+            "GPA: **bloody nasal crusts**, lung cavities and nephritis.",
+            "EGPA: late asthma, polyps, eosinophils; heart disease kills.",
+            "Kidney disease is silent, so **dip the urine every time**.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "**Endocarditis**: fever, murmur, may have positive ANCA; take three cultures.",
+            "**Tuberculosis**: cavities and haemoptysis; may give low-titre ANCA.",
+            "Leprosy reaction, antiphospholipid syndrome, cholesterol emboli.",
+            "Flat purpura: check platelets, dengue and meningococcaemia.",
+            "Black nasal crust in a diabetic: **mucormycosis**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Same day: **urine, creatinine, CBC, ESR, CRP, chest X-ray**.",
+            "Cultures, hepatitis B and C, HIV, TB tests.",
+            "**PR3** suggests GPA; **MPO** suggests MPA or EGPA.",
+            "ANCA alone neither proves nor excludes vasculitis.",
+            "**Biopsy** a fresh lesion; angiography for PAN and Takayasu.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Skin-only disease: stop the drug, rest, elevate legs; settles in 2-4 weeks.",
+            "**IgA vasculitis**: supportive; steroids do not prevent nephritis.",
+            "**Severe GPA/MPA**: steroid plus **rituximab or cyclophosphamide**.",
+            "Fast taper at 50-75 kg: **60 mg week 1, 30 mg week 2**.",
+            "Kawasaki: **IVIG 2 g/kg** within 10 days, plus aspirin.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Maintenance: **rituximab 500 mg every 6 months** or azathioprine, for 24-48 months.",
+            "**Plasma exchange** if creatinine over 3.4 mg/dL or hypoxaemic lung bleed.",
+            "**Co-trimoxazole 480 mg daily** to prevent Pneumocystis.",
+            "Relapsing EGPA: **mepolizumab 300 mg** every 4 weeks.",
+            "**Avacopan**: EU authorisation revoked August 2026; do not start there.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**Same day**: haemoptysis, casts, rising creatinine, foot drop, eye or limb threat.",
+            "Early deaths: infection and active disease.",
+            "Fever on immunosuppression is an emergency.",
+            "Shared care: urine, BP, creatinine and CBC every 1-3 months.",
+            "**PR3 disease** relapses more often.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in vasculitis",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Methylprednisolone", "500 mg-1 g IV daily", "3 days", "High sugar, infection"],
+            ["Prednisolone (50-75 kg)", "60 mg, then 30 mg in week 2", "Fast taper over months", "Diabetes, bone loss"],
+            ["Rituximab", "375 mg/m2 IV weekly x4", "500 mg every 6 months after", "Hepatitis B flare, low IgG"],
+            ["Cyclophosphamide", "15 mg/kg IV, maximum 1.2 g", "3-6 months", "Cystitis, cytopenia, infertility"],
+            ["Azathioprine", "2 mg/kg oral daily", "24-48 months", "Cytopenia; avoid allopurinol"],
+            ["Co-trimoxazole", "480 mg oral daily", "While immunosuppressed", "Rash, high potassium"],
+            ["IVIG (Kawasaki)", "2 g/kg IV once", "Within 10 days", "Haemolysis; delay live vaccines"],
+          ],
+        },
+        {
+          heading: "GPA, MPA, EGPA and PAN",
+          columns: ["Feature", "GPA", "MPA", "EGPA", "PAN"],
+          rows: [
+            ["ANCA", "PR3", "MPO", "MPO in 30-40%", "Negative"],
+            ["Lung", "Cavities", "Haemorrhage", "Asthma", "Spared"],
+            ["Kidney", "Nephritis", "Nephritis", "Less often", "Infarcts, high BP"],
+            ["Granuloma", "Yes", "No", "Yes", "No"],
+            ["Clue", "Nasal crusts", "Creatinine rising", "Eosinophils", "Hepatitis B, foot drop"],
+          ],
+        },
+        {
+          heading: "Mimics to exclude",
+          columns: ["Mimic", "Clue", "Test"],
+          rows: [
+            ["Endocarditis", "Fever, murmur", "Cultures, echo"],
+            ["Tuberculosis", "Cavity, contact", "Sputum NAAT"],
+            ["Leprosy", "Thick nerves", "Slit-skin smear"],
+            ["Antiphospholipid syndrome", "Clots, pregnancy loss", "Antibodies"],
+            ["Cholesterol emboli", "Blue toes after angiography", "Biopsy"],
+            ["Low platelets", "Flat purpura", "CBC"],
+          ],
+        },
+      ],
+      remember: [
+        "**Dip the urine**: the cheapest test that saves a kidney.",
+        "**GPA is the C disease**: c-ANCA, Cavities, Crusts, Crescents.",
+        "**PAN spares lung and glomerulus**.",
+        "**EGPA: asthma, eosinophils, heart**.",
+        "**Culture before steroid** if fever and murmur.",
+        "**Failed \"TB\" with haematuria**: think GPA.",
+        "**Old names**: Wegener GPA, Churg-Strauss EGPA, Henoch-Schonlein IgA vasculitis.",
+      ],
+    },
+  },
 };
 
 export default revision;

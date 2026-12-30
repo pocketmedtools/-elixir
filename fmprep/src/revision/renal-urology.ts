@@ -1485,7 +1485,7 @@ const revision: RevisionSet = {
             ["Acyclovir (zoster)", "800 mg TDS at CrCl 10-25", "Per course", "Neurotoxicity, crystals; hydrate"],
             ["Tramadol", "Max 200 mg/day 12-hourly if CrCl under 30", "Short course", "Seizures, serotonin syndrome"],
             ["Pregabalin", "25-150 mg/day at CrCl 15-30", "Taper to stop", "Sedation, falls"],
-            ["Allopurinol", "Start 50-100 mg OD, titrate slowly", "Long term to urate under 6", "Rash; HLA-B*58:01"],
+            ["Allopurinol", "Start 100 mg OD (50 mg in CKD stage 3 or worse), titrate slowly", "Long term to urate under 6", "Rash; HLA-B*58:01"],
           ],
         },
       ],

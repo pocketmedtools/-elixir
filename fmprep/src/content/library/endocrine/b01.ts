@@ -1657,7 +1657,7 @@ topics.push({
         "Prediabetes itself never needs admission; admit only for a coexisting acute illness or newly found **diabetes with ketosis or hyperosmolar features**. [ADA 2026]",
         "**Metabolic (bariatric) surgery** reduces incident diabetes by about **75-80%** (Swedish Obese Subjects) in severe obesity; in Asians it is considered at **BMI 35 or more**, or 32.5 with comorbidity. [IFSO-APC 2022]",
         "Opportunistic testing in hospital (for example an **HbA1c on admission**) identifies prediabetes that should be handed over to primary care for follow-up. [ADA 2026]",
-        "Women with GDM must have a **75 g OGTT 4-12 weeks postpartum** - many are lost to follow-up in India; link them before discharge. [ADA 2026]",
+        "Women with GDM must have a **75 g OGTT 4-12 weeks postpartum** (Indian programme: 6 weeks) - many are lost to follow-up in India; link them before discharge. [ADA 2026]",
         "Post-transplant, antipsychotic-treated and steroid-treated patients need **glucose surveillance** because their progression is faster. [ADA 2026]",
       ],
     },

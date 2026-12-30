@@ -108,7 +108,7 @@ const revision: RevisionSet = {
           title: "Prevention and programmes",
           points: [
             "**JSSK** gives free care, **JSY** gives cash for institutional birth.",
-            "**PMMVY** gives Rs 5000 for the first child and Rs 6000 for a second girl child.",
+            "**PMMVY** gives Rs 5000 for the first child and Rs 6000 for a second child if a girl.",
             "Offer a membrane sweep at 40-41 weeks and **induction at 41 weeks**.",
             "Every referral is written, to a named facility, with the MCP card and a phone call ahead.",
             "NFHS-6: **65.2% had 4 or more ANC visits** and **90.6% institutional births**.",
@@ -178,7 +178,7 @@ const revision: RevisionSet = {
         ["Key history", "**LMP and EDD (Naegele: LMP + 9 months + 7 days)**, **G P L A**, previous caesarean/PPH/pre-eclampsia/stillbirth, chronic disease, **teratogenic drugs**, folic acid, consanguinity and thalassaemia, partner's blood group, Td history, tobacco, mood and **domestic violence**."],
         ["Key examination", "Height, **BMI and weight gain**, pallor, oedema of face and hands, **BP seated with correct cuff (Korotkoff V)**, urine protein and sugar; **SFH (cm = weeks from 24-36, lag over 3 cm abnormal)**, **Leopold 1-4**, FHR 110-160 for a full minute."],
         ["Investigations", "Booking: **Hb, group and Rh, urine, HIV, syphilis, HBsAg, TSH**, **DIPSI 75 g at booking and 24-28 weeks (2-h 140 or more = GDM)**; ICT if Rh negative; dating scan (CRL), **NT at 11-13+6, anomaly scan 18-20 weeks** with Form F."],
-        ["Treatment - general measures", "Extra **350 kcal/day** in 2nd-3rd trimester, no tobacco or alcohol, 150 min/week activity, **danger signs taught**, written **birth preparedness plan** (108/102, donors, facility), JSY, JSSK, **PMMVY Rs 5000 (Rs 6000 second girl)**."],
+        ["Treatment - general measures", "Extra **350 kcal/day** in 2nd-3rd trimester, no tobacco or alcohol, 150 min/week activity, **danger signs taught**, written **birth preparedness plan** (108/102, donors, facility), JSY, JSSK, **PMMVY Rs 5000 (Rs 6000 for a second child if a girl)**."],
         ["Treatment - routine supplements", "**Folic acid 400 microgram OD preconception to 12 weeks (5 mg if high risk)**; **IFA 60 mg + 500 microgram OD from 14 weeks x 180 days**; **calcium 500 mg + D3 BD from 14 weeks**, 2 h apart from iron; **albendazole 400 mg** once after 1st trimester."],
         ["Prevention - vaccines and aspirin", "**Td 0.5 mL IM x 2 four weeks apart** (one booster if 2 doses within 3 years); Tdap 27-36 weeks optional; inactivated influenza any trimester; **no live vaccines**; **aspirin 150 mg at bedtime from 12 (before 16) to 36 weeks** for high risk."],
         ["Common symptoms - drugs", "**Doxylamine-pyridoxine 10/10 mg, 2 at bedtime up to 4/day**; antacid then famotidine 20 mg BD; lactulose 15 mL; **paracetamol** for pain; **avoid NSAIDs after 20 weeks**; ASB - **nitrofurantoin 100 mg BD x 5 days** or cephalexin."],
@@ -787,7 +787,7 @@ const revision: RevisionSet = {
           points: [
             "Deliver diet-controlled GDM at **39-40+6 weeks**, and medication-treated at 39-39+6 weeks.",
             "Breastfeed **within the first hour** and check baby's glucose before feeds for 24 hours.",
-            "Do a **75 g OGTT at 6-12 weeks postpartum**, not HbA1c.",
+            "Do a **75 g OGTT at 6-12 weeks postpartum** (India 6 weeks; ADA 4-12 weeks), not HbA1c.",
             "Then screen **every 1-3 years for life**, yearly if prediabetes.",
             "Refer for overt diabetes, insulin above 1 unit/kg, DKA, macrosomia or hypertension.",
           ],
@@ -835,7 +835,7 @@ const revision: RevisionSet = {
         "Targets 95 / 140 / 120 - fasting, 1-hour, 2-hour.",
         "Insulin does not cross the placenta; metformin and glibenclamide do.",
         "Omit morning insulin in labour; stop all drugs after the placenta.",
-        "Postpartum OGTT at 6-12 weeks, then every 1-3 years for life.",
+        "Postpartum OGTT at 6-12 weeks (India 6 weeks; ADA 4-12 weeks), then every 1-3 years for life.",
       ],
     },
     master: {
@@ -1610,7 +1610,7 @@ const revision: RevisionSet = {
           points: [
             "Check **Hb** after PPH and at 6 weeks after antenatal anaemia.",
             "Cord blood group and DCT if the mother is Rh negative.",
-            "**75 g OGTT at 6-12 weeks** after GDM.",
+            "**75 g OGTT at 6-12 weeks** after GDM (India 6 weeks; ADA 4-12 weeks).",
             "Puerperal fever: CBC, blood culture, high vaginal swab, urine culture, ultrasound.",
             "**EPDS 13 or more** is probable depression; any self-harm answer needs same-day review.",
           ],

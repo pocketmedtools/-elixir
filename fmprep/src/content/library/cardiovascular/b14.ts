@@ -41,7 +41,7 @@ topics.push({
         "**Aortic sclerosis** (valve thickening without obstruction) causes a midsystolic murmur in about **25-30% of people over 65**, and carries an increased risk of cardiovascular events even without stenosis. [Braunwald 12e]",
         "**Congenital heart disease** occurs in about **8-9 per 1000 live births**; in India this is roughly **2 lakh babies a year**, and many present first as a murmur on routine examination. [IAP 2019]",
         "**Rheumatic heart disease** remains the leading cause of a pathological murmur in young Indian adults; clinical school surveys found about **0.5-1 per 1000**, but **echocardiographic screening detects roughly 10 times more** (subclinical RHD). [ICMR / Indian school surveys]",
-        "India's **RBSK (Rashtriya Bal Swasthya Karyakram)** screens children 0-18 years for the 4 Ds, and lists **congenital heart disease and rheumatic heart disease** among the 32 conditions referred to District Early Intervention Centres. [MoHFW RBSK]",
+        "India's **RBSK (Rashtriya Bal Swasthya Karyakram)** screens children 0-18 years for the 4 Ds, and lists **congenital heart disease and rheumatic heart disease** among the 32 conditions (30 in 2013; widened by RBSK 2.0 in 2026) referred to District Early Intervention Centres. [MoHFW RBSK]",
       ],
     },
     {

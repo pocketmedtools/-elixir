@@ -1276,7 +1276,7 @@ const rewrites: Record<string, TopicRewrite> = {
       {
         heading: "Current Indian programme - RBSK, AMB, NDD and SHWP",
         points: [
-          "**Rashtriya Bal Swasthya Karyakram (RBSK, February 2013)** screens children **0-18 years** for the **4Ds - Defects at birth, Deficiencies, Diseases, Developmental delays including disability** - covering **32 conditions** (30 in the 2013 guidelines) with free management including surgery. [RBSK 2013]",
+          "**Rashtriya Bal Swasthya Karyakram (RBSK, February 2013)** screens children **0-18 years** for the **4Ds - Defects at birth, Deficiencies, Diseases, Developmental delays including disability** - covering **32 conditions** (30 in the 2013 guidelines; **RBSK 2.0**, May 2026, widens the scope to mental health and NCD risk, reportedly 38) with free management including surgery. [RBSK 2013; RBSK 2.0 2026]",
           "**RBSK mobile health teams** per block: **two AYUSH doctors (one male, one female), one ANM/staff nurse and one pharmacist**; schools screened **once a year**, anganwadis **twice a year**. [RBSK 2013]",
           "Positives go to the **District Early Intervention Centre (DEIC)** - paediatrics, audiology, optometry, physiotherapy, psychology, dental. [RBSK 2013]",
           "**Anemia Mukt Bharat (2018)** - **6x6x6 strategy**: **pink IFA (45 mg iron + 400 mcg folic acid) weekly for 5-9 years** and **blue IFA (60 mg + 500 mcg) weekly for 10-19 years (WIFS)**, supervised in school; target to cut anaemia by **3 percentage points a year**. [MoHFW AMB 2018]",
@@ -1365,7 +1365,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "Park's aspects: appraisal, remedial care, communicable disease, environment, nutrition, first aid, mental, dental, eye, education, handicapped children, records.",
       "Classroom: 40 students, 10 sq ft each, windows 25% of floor area, light from the left.",
       "SHWP 2020: two Health and Wellness Ambassadors per school, 11 themes.",
-      "RBSK: 4Ds, 32 conditions; school once a year, anganwadi twice a year.",
+      "RBSK: 4Ds, 32 conditions (30 in 2013; RBSK 2.0 widens it); school once a year, anganwadi twice a year.",
       "Pink IFA weekly 5-9 years; blue IFA weekly 10-19 years.",
       "NDD: albendazole 400 mg on 10 February and 10 August.",
       "PM POSHAN: 450 kcal/12 g primary; 700 kcal/20 g upper primary.",

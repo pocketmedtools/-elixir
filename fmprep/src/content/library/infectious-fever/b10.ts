@@ -1710,7 +1710,7 @@ topics.push({
     {
       heading: "Management in IPD and emergency: steroids, drainage and surgery",
       points: [
-        "**TB meningitis - dexamethasone for all HIV-negative adults**: grade II-III **0.4 mg/kg/day IV in week 1, 0.3 in week 2, 0.2 in week 3, 0.1 in week 4**, then oral tapering over the next 4 weeks; grade I starts at **0.3 mg/kg/day** - about **6-8 weeks** in total. [Thwaites 2004]",
+        "**TB meningitis - dexamethasone for all HIV-negative adults**: grade II-III **0.4 mg/kg/day IV in week 1, 0.3 in week 2, 0.2 in week 3, 0.1 in week 4**, then oral tapering over the next 4 weeks; grade I starts at **0.3 mg/kg/day** - about **6-8 weeks** in total (ICMR workflow 8-12 weeks). [Thwaites 2004]",
         "**ACT HIV trial (NEJM 2023)**: adjunctive dexamethasone **did not improve survival in HIV-positive adults** with TB meningitis - steroids are no longer automatic in this group. [ACT HIV 2023]",
         "**Hydrocephalus** in TB meningitis: communicating type may respond to acetazolamide and furosemide; **obstructive or worsening hydrocephalus needs VP shunt or endoscopic third ventriculostomy**. [INDEX-TB 2016]",
         "**Cardiac tamponade**: urgent **echocardiography-guided pericardiocentesis**; send fluid for ADA, Xpert, culture and cytology. [ESC 2015]",
@@ -1775,7 +1775,7 @@ topics.push({
         "**WHO Module 4 treatment (2022, consolidated 2025)**: 4-month regimen for non-severe childhood TB including peripheral node TB, and a 6-month intensive regimen for paediatric TB meningitis. [WHO 2022]",
         "**ACT HIV (NEJM 2023)**: dexamethasone did not reduce mortality in HIV-associated TB meningitis. [ACT HIV 2023]",
         "**NTEP (2024)** continues **upfront NAAT and universal DST** for all diagnosed TB, and **Ni-kshay Poshan Yojana** support was raised to **Rs 1000 per month** in 2024. [NTEP 2024]",
-        "**RATIONS (Lancet 2023)**: nutritional support for patients and household contacts in Jharkhand reduced TB incidence among contacts by about 40% and improved weight gain in patients. [RATIONS 2023]",
+        "**RATIONS (contacts: Lancet 2023; patients: Lancet Global Health 2023)**: nutritional support for patients and household contacts in Jharkhand reduced TB incidence among contacts by about 40% and improved weight gain in patients. [RATIONS 2023]",
         "**INDEX-TB (ICMR 2016)** remains the Indian reference for site-specific EPTB diagnosis and management, including the ADA cut-off of 40 U/L and the middle-path approach to spinal TB. [INDEX-TB 2016]",
       ],
     },
@@ -1802,7 +1802,7 @@ topics.push({
         ["Pyrazinamide (Z)", "25 mg/kg oral daily", "Intensive phase 2 months", "Hepatitis, hyperuricaemia, arthralgia"],
         ["Ethambutol (E)", "15 mg/kg oral daily", "Throughout (HRE continuation)", "Optic neuritis - test acuity and colour vision; reduce in CKD"],
         ["Adult FDC (H75/R150/Z400/E275)", "25-34 kg: 2; 35-49 kg: 3; 50-64 kg: 4; 65-75 kg: 5; over 75 kg: 6 tablets", "2 months, then HRE FDC", "Re-weigh monthly and change band"],
-        ["Dexamethasone (TB meningitis)", "0.4 mg/kg/day IV (grade II-III), 0.3 mg/kg/day (grade I)", "Reduce weekly over 4 weeks IV, then oral taper; 6-8 weeks total", "Hyperglycaemia, GI bleed; no survival benefit in HIV (ACT HIV)"],
+        ["Dexamethasone (TB meningitis)", "0.4 mg/kg/day IV (grade II-III), 0.3 mg/kg/day (grade I)", "Reduce weekly over 4 weeks IV, then oral taper; 6-8 weeks total (ICMR 8-12)", "Hyperglycaemia, GI bleed; no survival benefit in HIV (ACT HIV)"],
         ["Prednisolone (pericarditis)", "120 mg/day week 1, then 90, 60, 30, 15, 5 mg (IMPI)", "6 weeks", "Consider only in HIV-negative; cancer risk in HIV"],
         ["Pyridoxine", "10-25 mg oral daily", "Throughout ATT", "For diabetes, HIV, alcohol, pregnancy, malnutrition, CKD"],
       ],
@@ -2041,7 +2041,7 @@ topics.push({
         {
           heading: "TB meningitis",
           points: [
-            "Dexamethasone 0.4 mg/kg/day (grade II-III) or 0.3 mg/kg/day (grade I), tapered over 6-8 weeks; reduces mortality (Thwaites 2004).",
+            "Dexamethasone 0.4 mg/kg/day (grade II-III) or 0.3 mg/kg/day (grade I), tapered over 6-8 weeks (ICMR 8-12 weeks); reduces mortality (Thwaites 2004).",
             "ACT HIV 2023: no survival benefit in HIV-positive adults.",
           ],
         },

@@ -2983,7 +2983,7 @@ const revision: RevisionSet = {
             "NPEW strategies include **gender budgeting** since 2005-06.",
             "**Mission Vatsalya** runs child protection and **Childline 1098**.",
             "**Mission Shakti**: One Stop Centres (Sakhi), **181 helpline** and PMMVY.",
-            "**PMMVY**: Rs 5,000 for the first child; Rs 6,000 for a second girl child.",
+            "**PMMVY**: Rs 5,000 for the first child; Rs 6,000 for a second child if a girl.",
           ],
         },
         {
@@ -3067,7 +3067,7 @@ const revision: RevisionSet = {
         ["Women - PWDVA and POSH", "**PWDVA civil law**, physical/sexual/verbal/emotional/**economic** abuse; protection and **residence orders**; DIR by Protection Officer. **POSH: ICC at 10+ employees**, senior woman presiding, half women, NGO member; complaint 3 months, inquiry 90 days."],
         ["Dowry and criminal law", "Dowry - min 5 years; **dowry death within 7 years of marriage - IPC 304B now BNS 80**; cruelty **498A now BNS 85-86**; **CLA 2013** - refusal of free treatment to victims is an offence; 2018 - death for rape of girl under 12."],
         ["Maternity and MTP", "**Maternity Benefit 2017: 26 weeks** (first two), 12 weeks third/adoption, **creche at 50+**; now under **SS Code (in force 21 November 2025)**; **MTP 2021: 20 w one RMP, 20-24 w two (special categories), beyond 24 Medical Board**; S5A confidentiality."],
-        ["Policy and schemes", "**NPEW 2001 still in force** (2016 draft never notified); **Mission Vatsalya** (CWC, JJB, DCPU, **1098** with 112); **Mission Shakti** (Sambal - OSC, **181**, BBBP; Samarthya - PMMVY Rs 5,000, 6,000 for second girl); POSHAN 2.0."],
+        ["Policy and schemes", "**NPEW 2001 still in force** (2016 draft never notified); **Mission Vatsalya** (CWC, JJB, DCPU, **1098** with 112); **Mission Shakti** (Sambal - OSC, **181**, BBBP; Samarthya - PMMVY Rs 5,000, 6,000 for a second child if a girl); POSHAN 2.0."],
         ["Family physician duties", "**POCSO report - no discretion**; pregnant girl under 18 = POCSO report (identity may be withheld for MTP, SC 2022); **free treatment** to survivors; abandoned child to 1098/CWC **within 24 h**; DV - medical aid, OSC/181, **police reporting her choice**."],
         ["Medico-legal care", "Consent from child **12+** else guardian; woman doctor for a girl; body diagram, chain of custody, verbatim history; **never certify 'rape'** - record findings."],
         ["Follow-up & monitoring", "NCRB Crime in India; **NFHS-5 23.3% women 20-24 married before 18**, about 29-30% spousal violence; JJB, CWC, OSC functioning; POCSO court pendency."],
@@ -4093,7 +4093,7 @@ const revision: RevisionSet = {
           title: "Prevention and programmes",
           points: [
             "**RBSK (2013)** screens 0-18 years for the **4Ds**: defects, deficiencies, diseases, developmental delays.",
-            "RBSK covers **32 conditions**; schools once a year, anganwadis twice a year.",
+            "RBSK covers **32 conditions** (30 in 2013; RBSK 2.0 widens it); schools once a year, anganwadis twice a year.",
             "RBSK team: **two AYUSH doctors, an ANM and a pharmacist**; positives go to the **DEIC**.",
             "**SHWP (2020)**: **two Health and Wellness Ambassadors** per school and **11 themes**.",
             "**National Deworming Day**: 10 February and 10 August, ages 1-19.",
@@ -4158,7 +4158,7 @@ const revision: RevisionSet = {
       remember: [
         "Classroom: **40 students, 10 sq ft each, light from the left**.",
         "SHWP: **two ambassadors, 11 themes**.",
-        "RBSK: **4Ds, 32 conditions**.",
+        "RBSK: **4Ds, 32 conditions** (30 in 2013; RBSK 2.0 widens it).",
         "**Pink 5-9, blue 10-19**, weekly.",
         "Deworming on **10 February and 10 August**.",
         "Measure **referral completion**, not just screening.",

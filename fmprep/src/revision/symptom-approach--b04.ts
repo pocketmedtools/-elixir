@@ -52,7 +52,7 @@ const revision: RevisionSet = {
           { label: "Treat the flare within 24 hours", detail: "Colchicine 1 mg then 0.5 mg, or naproxen 500 mg BD, or prednisolone 30-35 mg x 5 days" },
           { label: "Lifestyle and drug review", detail: "Cut alcohol and sugary drinks; switch thiazide to losartan if possible" },
           { label: "Indication for ULT?", detail: "2 or more flares a year, tophi, erosions, CKD 3+, stones", tone: "decision" },
-          { label: "Allopurinol low and slow", detail: "100 mg (50 mg in CKD 4+), up 100 mg every 2-4 weeks" },
+          { label: "Allopurinol low and slow", detail: "100 mg (50 mg in CKD stage 3 or worse), up 100 mg every 2-4 weeks" },
           { label: "Prophylaxis", detail: "Colchicine 0.5 mg daily for 3-6 months" },
           { label: "Target urate under 6 mg/dL", detail: "Under 5 mg/dL with tophi; then lifelong ULT", tone: "good" },
         ],

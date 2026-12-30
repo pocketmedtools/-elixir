@@ -532,7 +532,7 @@ const revision: RevisionSet = {
         {
           title: "Special groups",
           points: [
-            "**Minors**: admitted by nominated representative; Board informed in 72 hours.",
+            "**Minors**: admitted by nominated representative after 2 independent examinations (a psychiatrist plus a psychiatrist, MHP or doctor); Board informed in 72 hours.",
             "**Homeless**: free care (s18); police bring them in within **24 hours** (s100).",
             "**RPwD Act 2016**: mental illness is a disability; certify with **IDEAS**, benchmark 40%.",
             "**Students**: UMMEED 2023 and Supreme Court 2025 guidelines.",

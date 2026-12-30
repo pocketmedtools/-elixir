@@ -1103,7 +1103,7 @@ topics.push({
         "**Cell-free DNA (NIPT)** from 10 weeks detects **over 99% of trisomy 21** with false-positive rate under 0.1%, but it is still a **screening test - a positive result needs invasive confirmation**. [ACMG 2023]",
         "**Chorionic villus sampling at 10-13 weeks** and **amniocentesis from 15 weeks** give fetal DNA for karyotype, QF-PCR, FISH, chromosomal microarray or mutation analysis; procedure-related loss is about **0.1-0.3%** in experienced hands. [ACOG 2020]",
         "**Chromosomal microarray** is first-line for a fetus with structural anomalies and for children with unexplained developmental delay or multiple anomalies; **exome sequencing** follows a non-diagnostic microarray. [ACMG 2021]",
-        "**Newborn screening** in India is state-led - congenital hypothyroidism (TSH), G6PD deficiency, CAH, galactosaemia, PKU and haemoglobinopathies - and **RBSK screens children 0-18 years for 32 conditions (4Ds)** with District Early Intervention Centres. [RBSK 2013]",
+        "**Newborn screening** in India is state-led - congenital hypothyroidism (TSH), G6PD deficiency, CAH, galactosaemia, PKU and haemoglobinopathies - and **RBSK screens children 0-18 years for 32 conditions (4Ds)** (30 in 2013; widened by RBSK 2.0 in 2026) with District Early Intervention Centres. [RBSK 2013]",
         "**Preimplantation genetic testing (PGT-M, PGT-A, PGT-SR)** on IVF embryos is permitted under the ART Act 2021 only for genetic disease, **never for sex selection**. [ART Act 2021]",
       ],
     },

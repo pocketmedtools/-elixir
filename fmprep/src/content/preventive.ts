@@ -662,7 +662,7 @@ topics.push({
         "**Biannual vitamin A and deworming rounds** - twice a year matches how long the liver stores that one dose of vitamin A. [Park 28e]",
         "**RBSK (2013) screens children from birth to 18 years** - a defect found in infancy is correctable, the same defect at 10 is not. [Park 28e]",
         "It screens the **4 Ds: defects at birth, deficiencies, diseases and developmental delay** - four groups that cover what is treatable early. [Park 28e]",
-        "RBSK covers **30 identified conditions** - a closed list is what lets a non-specialist team screen reliably. [Park 28e]",
+        "RBSK covers **32 identified conditions** (30 in the 2013 guidelines; **RBSK 2.0**, May 2026, widens the scope to mental health and NCD risk, reportedly 38) - a closed list is what lets a non-specialist team screen reliably. [Park 28e; RBSK 2.0 2026]",
         "Delivered by **mobile health teams at anganwadis and government schools** - that is where the children already are, so no parent travels. [Park 28e]",
         "Free treatment at **District Early Intervention Centres**, with tertiary tie-ups - screening without a treatment route only creates anxiety. [Park 28e]",
         "**RKSK (2014) covers ages 10-19 years** - adolescents were served neither by child services nor by adult ones. [Park 28e]",
@@ -1023,7 +1023,7 @@ topics.push({
           heading: "School age and adolescent",
           points: [
             "**RBSK screens birth to 18 years for the 4 Ds** - defects at birth, deficiencies, diseases, developmental delays including disability. [Park 28e]",
-            "RBSK covers 32 conditions (30 in the 2013 guidelines), with free treatment through **District Early Intervention Centres** - screening without treatment is only a survey. [Park 28e]",
+            "RBSK covers 32 conditions (30 in the 2013 guidelines; widened by RBSK 2.0 in 2026), with free treatment through **District Early Intervention Centres** - screening without treatment is only a survey. [Park 28e]",
             "**RKSK covers 10 to 19 years across six strategic areas** - the habits that cause adult disease are all formed in this decade. [Park 28e]",
             "RKSK works through **Adolescent Friendly Health Clinics and peer educators** - an adolescent will not take these questions to a family doctor. [Park 28e]",
             "**Weekly Iron and Folic Acid Supplementation** for adolescents - it builds iron stores before the first pregnancy, not during it. [Park 28e]",
@@ -1116,7 +1116,7 @@ topics.push({
       difficulty: "easy",
       answer: 1,
       explanation:
-        "RBSK, launched in 2013, screens children from birth to 18 years for defects at birth, deficiencies, diseases and developmental delays including disability - 30 identified conditions in all - through mobile health teams visiting anganwadis and government schools, with free management at District Early Intervention Centres. The other options mix in conditions that are covered under other programmes: diarrhoeal disease under the Intensified Diarrhoea Control Fortnight, and non-communicable disease risk factors under NP-NCD and the School Health and Wellness Programme.",
+        "RBSK, launched in 2013, screens children from birth to 18 years for defects at birth, deficiencies, diseases and developmental delays including disability - 30 identified conditions in the 2013 guidelines, later 32, and widened by RBSK 2.0 in 2026 - through mobile health teams visiting anganwadis and government schools, with free management at District Early Intervention Centres. The other options mix in conditions that are covered under other programmes: diarrhoeal disease under the Intensified Diarrhoea Control Fortnight, and non-communicable disease risk factors under NP-NCD and the School Health and Wellness Programme.",
     },
     {
       id: "preventive-national-health-programmes-q6",

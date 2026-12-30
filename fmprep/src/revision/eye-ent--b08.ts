@@ -589,7 +589,7 @@ const revision: RevisionSet = {
           title: "Latest updates",
           points: [
             "**ICD-11** grades impairment by presenting acuity.",
-            "**WHA 2030 targets**: refractive error coverage up 40%, cataract coverage up 30%.",
+            "**WHA 2030 targets**: refractive error coverage up 40 percentage points, cataract coverage up 30.",
             "WHO **SPECS 2030** (2024) expands spectacle access.",
             "**ADA 2025** accepts AI-graded retinal photographs for DR screening.",
           ],

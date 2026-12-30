@@ -5,7 +5,7 @@ const revision: RevisionSet = {
     checked: "2026-10",
     updated: [
       "WHO World Report on Hearing 2021: disabling hearing loss is now 35 dB or more in the better ear; new grade bands.",
-      "World Health Assembly 2021 targets: refractive error coverage up 40%, cataract surgical coverage up 30%, ear and hearing care up 20% by 2030.",
+      "World Health Assembly 2021 targets: refractive error coverage up 40 percentage points, cataract surgical coverage up 30 percentage points, ear and hearing care up 20% by 2030.",
       "WHO SPECS 2030 initiative (2024) on refractive error and spectacles.",
       "Lancet Commission 2024: hearing loss largest modifiable dementia risk (7%); untreated vision loss newly added.",
       "ACHIEVE trial (Lancet 2023): hearing intervention slowed cognitive decline only in the higher-risk subgroup.",

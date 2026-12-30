@@ -509,7 +509,7 @@ const topics: Topic[] = [
           "**Refusing treatment is an offence** under **BNS 2023 section 200** (formerly IPC 166B), punishable with imprisonment up to 1 year, fine, or both. [BNS 2023]",
           "Treat **injuries first** - resuscitation, wound care and **tetanus (Td) prophylaxis** take priority over evidence collection. [MoHFW 2014]",
           "**Emergency contraception**: **levonorgestrel 1.5 mg orally stat within 72 hours** (usable up to 120 hours with lower efficacy), or a **copper IUD within 5 days**, after a urine pregnancy test. [MoHFW 2014]",
-          "**STI prophylaxis**: **azithromycin 1 g orally stat + cefixime 400 mg orally stat** (or ceftriaxone 500 mg IM) **+ metronidazole 2 g orally stat** (can be deferred to reduce nausea, or if she has taken alcohol). [NACO 2021]",
+          "**STI prophylaxis**: **azithromycin 1 g orally stat + cefixime 800 mg orally stat** (400 mg in the 2014 kit) **+ metronidazole 2 g orally stat** (can be deferred to reduce nausea, or if she has taken alcohol); CDC 2021: **ceftriaxone 500 mg IM once + doxycycline 100 mg BD + metronidazole 500 mg BD, both for 7 days**. [NACO 2024; CDC 2021]",
           "**HIV post-exposure prophylaxis** as soon as possible and **within 72 hours**: **tenofovir 300 mg + lamivudine 300 mg + dolutegravir 50 mg once daily for 28 days**, after baseline HIV testing and counselling. [NACO 2021]",
           "**Hepatitis B**: start or complete **hepatitis B vaccination (0, 1, 6 months)** if not immune, with **HBIG** if the assailant is known HBsAg-positive. [MoHFW 2014]",
           "Baseline **HIV, HBsAg, HCV and syphilis** tests, and repeat at **6 weeks, 3 months and 6 months**; test for pregnancy at follow-up. [NACO 2021]",
@@ -548,7 +548,7 @@ const topics: Topic[] = [
         columns: ["Purpose", "Drug and dose", "Timing"],
         rows: [
           ["Emergency contraception", "Levonorgestrel 1.5 mg PO stat, or copper IUD", "Within 72 hours (LNG up to 120 h); IUD within 5 days"],
-          ["Chlamydia, gonorrhoea", "Azithromycin 1 g PO + cefixime 400 mg PO stat", "At first visit"],
+          ["Chlamydia, gonorrhoea", "Azithromycin 1 g PO + cefixime 800 mg PO stat", "At first visit"],
           ["Trichomonas, BV", "Metronidazole 2 g PO stat", "At first visit or deferred"],
           ["HIV PEP", "TDF 300 mg + 3TC 300 mg + DTG 50 mg PO once daily", "Within 72 hours, for 28 days"],
           ["Hepatitis B", "HBV vaccine 0, 1, 6 months +/- HBIG", "At first visit if not immune"],
@@ -664,7 +664,7 @@ const topics: Topic[] = [
             heading: "Medical management",
             points: [
               "Injuries and Td; UPT; levonorgestrel 1.5 mg stat or Cu-IUD.",
-              "Azithromycin 1 g + cefixime 400 mg + metronidazole 2 g stat.",
+              "Azithromycin 1 g + cefixime 800 mg + metronidazole 2 g stat (or CDC: ceftriaxone, doxycycline, metronidazole).",
               "HIV PEP TDF/3TC/DTG for 28 days; hepatitis B vaccine; baseline serology.",
             ],
           },

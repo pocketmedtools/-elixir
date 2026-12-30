@@ -678,7 +678,7 @@ topics.push({
       points: [
         "**Admit or refer the same day**: hyperacute purulent conjunctivitis, **any neonate with conjunctivitis**, corneal involvement, reduced vision, membranous conjunctivitis, and conjunctivitis with mucocutaneous lesions (SJS). [AAO Conjunctivitis PPP 2023]",
         "**Adult gonococcal conjunctivitis**: **ceftriaxone 1 g IM single dose** plus **saline lavage** of the eye, treat chlamydia presumptively (doxycycline) unless excluded, and ophthalmic examination for corneal ulcer. [CDC STI Guidelines 2021 / WHO STI 2024]",
-        "**Neonatal gonococcal ophthalmia**: **ceftriaxone 25-50 mg/kg IV or IM single dose (maximum 125 mg)**, hourly saline irrigation, hospitalise, screen for disseminated infection; use cefotaxime in hyperbilirubinaemic infants. [CDC STI Guidelines 2021]",
+        "**Neonatal gonococcal ophthalmia**: **ceftriaxone 25-50 mg/kg IV or IM single dose (maximum 250 mg)**, hourly saline irrigation, hospitalise, screen for disseminated infection; use cefotaxime in hyperbilirubinaemic infants. [CDC STI Guidelines 2021]",
         "**Neonatal chlamydial conjunctivitis**: **oral erythromycin 50 mg/kg/day in 4 divided doses for 14 days** or **azithromycin 20 mg/kg once daily for 3 days** - systemic treatment because of **chlamydial pneumonia** risk; topical alone is inadequate. [CDC STI Guidelines 2021]",
         "**Shield ulcer in VKC**: refer - intensive steroid, cyclosporine/tacrolimus, surgical debridement of plaque or amniotic membrane graft. [Kanski 10e]",
         "**Outbreak control** (school, hostel, clinic): case finding and line listing to **IDSP**, hand hygiene, no sharing of towels or kajal, home rest until discharge settles, **disinfect tonometers with dilute bleach (1:10 for 5 minutes)** - adenovirus resists alcohol wipes. [IDSP / AAO Conjunctivitis PPP 2023]",
@@ -776,7 +776,7 @@ topics.push({
       rows: [
         ["Chloramphenicol 0.5% drops / 1% ointment", "1 drop 2-hourly x 2 days then four times daily; ointment at night", "Total about 7 days", "Stinging; theoretical aplastic anaemia; avoid if previous blood dyscrasia"],
         ["Moxifloxacin 0.5% / ciprofloxacin 0.3%", "1 drop three to four times daily", "5-7 days", "Stinging, white ciprofloxacin deposits; reserve for contact lens wearers"],
-        ["Ceftriaxone", "Adult 1 g IM single; neonate 25-50 mg/kg IV/IM (max 125 mg)", "Single dose plus saline lavage", "Allergy; avoid in hyperbilirubinaemic neonates (use cefotaxime)"],
+        ["Ceftriaxone", "Adult 1 g IM single; neonate 25-50 mg/kg IV/IM (max 250 mg)", "Single dose plus saline lavage", "Allergy; avoid in hyperbilirubinaemic neonates (use cefotaxime)"],
         ["Doxycycline", "100 mg orally twice daily", "7 days", "Photosensitivity, oesophagitis; avoid in pregnancy and under 8 years"],
         ["Azithromycin", "Adult 1 g orally single; neonate 20 mg/kg once daily", "Single dose / 3 days", "GI upset, QT prolongation; infantile pyloric stenosis"],
         ["Erythromycin (neonate)", "50 mg/kg/day orally in 4 divided doses", "14 days", "Infantile hypertrophic pyloric stenosis"],
@@ -792,7 +792,7 @@ topics.push({
       columns: ["Cause", "Typical onset", "Clinical picture", "Treatment"],
       rows: [
         ["Chemical (silver nitrate)", "Day 1", "Mild redness, watering; resolves in 24-36 h", "None needed"],
-        ["Neisseria gonorrhoeae", "Days 2-5", "Hyperacute copious pus, lid oedema, corneal ulcer risk", "Ceftriaxone 25-50 mg/kg (max 125 mg) single, saline lavage, admit"],
+        ["Neisseria gonorrhoeae", "Days 2-5", "Hyperacute copious pus, lid oedema, corneal ulcer risk", "Ceftriaxone 25-50 mg/kg (max 250 mg) single, saline lavage, admit"],
         ["Chlamydia trachomatis", "Days 5-14", "Mucopurulent, lid swelling, pseudomembrane; pneumonia later", "Oral erythromycin 14 days or azithromycin 3 days"],
         ["Herpes simplex", "Days 6-14", "Vesicles on lids, keratitis, risk of systemic HSV", "IV acyclovir plus topical antiviral"],
         ["Other bacteria", "Days 4-28", "Mucopurulent discharge", "Topical antibiotic after swab"],
@@ -865,7 +865,7 @@ topics.push({
         "Chloramphenicol eye drops 2-hourly",
         "Oral erythromycin 50 mg/kg/day for 14 days",
         "Topical tetracycline ointment alone",
-        "Ceftriaxone 25-50 mg/kg IV or IM as a single dose (maximum 125 mg) with saline irrigation",
+        "Ceftriaxone 25-50 mg/kg IV or IM as a single dose (maximum 250 mg) with saline irrigation",
       ],
       answer: 3,
       explanation:
@@ -966,7 +966,7 @@ topics.push({
             "Hygiene, cleaning, no padding, no shared towels or drops.",
             "Bacterial: chloramphenicol 0.5% 2-hourly x 2 days then QID x 5 days; fluoroquinolone in lens wearers.",
             "Adenoviral: supportive, no antibiotic; steroid only by ophthalmologist for membranes or SEIs.",
-            "Gonococcal: ceftriaxone 1 g IM plus lavage; neonate 25-50 mg/kg (max 125 mg). Chlamydial: doxycycline 100 mg BD x 7 days; neonate erythromycin 14 days.",
+            "Gonococcal: ceftriaxone 1 g IM plus lavage; neonate 25-50 mg/kg (max 250 mg). Chlamydial: doxycycline 100 mg BD x 7 days; neonate erythromycin 14 days.",
             "Never use steroid-antibiotic combinations without a slit lamp.",
           ],
         },

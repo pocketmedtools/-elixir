@@ -850,7 +850,7 @@ topics.push({
           heading: "4. Stopping a patient who is already dependent",
           points: [
             "Convert the total daily dose to an equivalent dose of **diazepam or clonazepam** - a long half-life smooths inter-dose withdrawal. [NICE CG113 2020]",
-            "Reduce by about **5-10% of the dose every 2-4 weeks** (never above 25% every 2 weeks), slowing near the end - the last few milligrams are the hardest. [NICE CG113 2020]",
+            "Reduce by about **5-10% of the dose every 2-4 weeks** (never above 25% every 2 weeks), slowing near the end - the last few milligrams are the hardest. [ASAM Joint BZD Guideline 2025]",
             "**Abrupt cessation risks seizures** and severe rebound - the fit can come days after the last dose and can be fatal. [NICE CG113 2020]",
             "Treat the underlying anxiety in parallel with an **SSRI and CBT** - a taper without treating the disorder simply relapses. [NICE CG113 2020]",
             "Give a **written tapering schedule** and review fortnightly - a patient who controls the pace completes the taper. [NICE CG113 2020]",
@@ -2629,7 +2629,7 @@ topics.push({
           points: [
             "**Explain that alprazolam now maintains the insomnia through tolerance and inter-dose rebound** - it has become the cause, not the treatment. [Beers 2023]",
             "**Convert to an equivalent dose of longer-acting clonazepam or diazepam** - the longer half-life smooths withdrawal between doses. [Beers 2023]",
-            "**Reduce by about 5-10% every 2-4 weeks (never above 25% every 2 weeks), more slowly near the end** - with a written schedule and fortnightly review. [Beers 2023]",
+            "**Reduce by about 5-10% every 2-4 weeks (never above 25% every 2 weeks), more slowly near the end** - with a written schedule and fortnightly review. [ASAM Joint BZD Guideline 2025]",
             "**Never stop abruptly, since withdrawal seizures are possible** - the schedule is written down for exactly that reason. [Beers 2023]",
             "**Warn that rebound insomnia will last a few nights and is expected** - the unwarned patient reads it as proof he needs the drug. [Beers 2023]",
             "**Run CBT-I in parallel throughout the taper** - it is what makes the taper succeed rather than merely be attempted. [AASM 2021]",

@@ -1392,4 +1392,677 @@ topics.push({
   ]
 });
 
+topics.push({
+  id: "renal-urology-ckd-unknown-aetiology",
+  title: "CKD of Unknown Aetiology (Agricultural Nephropathy) in India",
+  oneLiner: "**CKD of unknown aetiology (CKDu)** is a **chronic tubulointerstitial kidney disease** of rural farming communities in which reduced eGFR or mild proteinuria persists for more than 3 months **without diabetes, hypertension, glomerular, obstructive or other known cause**; it is silent, has bland urine and small kidneys, clusters in hotspots such as **Uddanam in Andhra Pradesh**, and is managed by **screening with creatinine, removing heat and toxin exposure, and standard CKD care**.",
+  frequency: "less-common",
+  keywords: [
+    "CKDu",
+    "Uddanam nephropathy",
+    "agricultural nephropathy",
+    "Mesoamerican nephropathy",
+    "chronic interstitial nephritis in agricultural communities",
+    "CINAC",
+    "heat stress nephropathy",
+    "tubulointerstitial nephritis",
+    "Srikakulam",
+    "Sri Lanka nephropathy",
+    "STOP CKDu",
+    "agrochemicals",
+    "aristolochic acid",
+    "groundwater",
+    "NSAID nephropathy",
+    "occupational kidney disease",
+    "PMNDP"
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**CKDu** is CKD in which the usual causes have been looked for and excluded - it is a **diagnosis of exclusion**, and an untested cause is not an unknown cause. [Standard teaching]",
+        "Similar epidemics affect sugarcane workers in **Central America (Mesoamerican nephropathy)** and rice farmers in the **North Central Province of Sri Lanka**. [Standard teaching]",
+        "In India the best-studied hotspot is **Uddanam, coastal Srikakulam district, Andhra Pradesh**; clusters are also reported from Odisha, Goa, Telangana, Tamil Nadu, Chhattisgarh and Maharashtra. [Standard teaching]",
+        "One Uddanam survey of 2,210 adults found **CKD in 18.3%, with about 13% meeting a CKDu definition**, but relied on a single test. [Tatapudi et al. survey]",
+        "The larger study across **67 villages**, which repeated abnormal tests, found age-adjusted CKD in **21.3% of men and 16.2% of women**. [STOP CKDu study]",
+        "So **women are also affected** in Uddanam, unlike the strong male excess in Central America. [Standard teaching]",
+        "Typical patients are **30-60-year-old** farm or manual workers from poor rural families, often with several affected neighbours or relatives. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Risk factors - what is proven and what is only suspected",
+      points: [
+        "No single cause is proven; the accepted view is a **multifactorial disease** with repeated tubular injury in susceptible people. [Standard teaching]",
+        "**Heat stress and dehydration** from heavy outdoor work has the strongest evidence in Central America; its share in coastal Uddanam is less certain. [Standard teaching]",
+        "**Agrochemicals** (glyphosate, paraquat, organophosphates) are plausible, but studies give inconsistent exposure evidence. [Standard teaching]",
+        "**Water contaminants** such as silica, fluoride, cadmium, lead and arsenic, and water hardness, are suspected but vary between hotspots. [Standard teaching]",
+        "**Nephrotoxic drugs**: over-the-counter **NSAIDs** for work pain, and herbal remedies containing **aristolochic acid** or heavy metals. [Standard teaching]",
+        "**Infections** (leptospirosis, hantavirus) may add episodes of acute injury. [Standard teaching]",
+        "**Host factors**: family history and genetic susceptibility, low birth weight, undernutrition, tobacco and alcohol. [Standard teaching]",
+        "In an exam answer write **'associated with', not 'caused by'**, and give the strength of evidence. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Mechanism - how repeated injury becomes CKD",
+      points: [
+        "Heavy work in heat causes **sweat loss, volume depletion and raised core temperature**, and low renal blood flow injures the oxygen-hungry proximal tubule. [Standard teaching]",
+        "High osmolality releases **vasopressin** and activates the tubular **polyol-fructokinase pathway**, forming uric acid and oxidants; sugary drinks may worsen this. [Standard teaching]",
+        "**Subclinical rhabdomyolysis** and concentrated acidic urine with **urate crystals** add tubular injury. [Standard teaching]",
+        "Toxins and metals are concentrated in proximal tubular cells just when urine flow is lowest, so heat and toxins may act together. [Standard teaching]",
+        "Repeated small AKI episodes with incomplete repair lead to **interstitial fibrosis and tubular atrophy**. [Standard teaching]",
+        "Because the glomeruli are largely spared, **proteinuria is low, haematuria is absent and BP stays normal until late**. [Standard teaching]",
+        "Tubular damage also explains **hypokalaemia, hyperuricaemia, nocturia and salt wasting**. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Case definition and classification",
+      points: [
+        "**Suspected CKDu**: eGFR below **60 mL/min/1.73 m2**, or albuminuria above **30 mg/g**, or proteinuria above **150 mg/g**, not explained by hypertension, diabetes or AKI. [Indian CKDu consensus, Chennai 2017]",
+        "**Proteinuria above 2 g/g excludes** CKDu and points to glomerular disease. [Indian CKDu consensus, Chennai 2017]",
+        "**Probable CKDu**: suspected criteria plus **hypokalaemia or hyperuricaemia**, with autoimmune, glomerular, congenital and obstructive disease excluded. [Indian CKDu consensus, Chennai 2017]",
+        "**Confirmed CKDu**: findings **persist at 12 weeks and biopsy is consistent**; clinical confirmation is allowed where biopsy is not possible. [Indian CKDu consensus, Chennai 2017]",
+        "Definitions still differ between studies, so prevalence figures from different areas cannot be compared directly. [Standard teaching]",
+        "After diagnosis, stage every patient by **KDIGO G and A category** as for any CKD, for example 'CKD G3b A1, probable CKDu'. [Standard teaching]",
+        "**Mild hypertension that starts after the eGFR has fallen** is a result of CKD and does not by itself exclude CKDu. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Clinical features - history",
+      points: [
+        "Early disease is **silent**; most cases are found by a creatinine test at a camp or before surgery. [Standard teaching]",
+        "Early symptoms are vague: **nocturia, fatigue, cramps, backache, burning urine** or loss of appetite. [Standard teaching]",
+        "Take an **occupational history**: crop, hours in the sun, rest, shade, water drunk per shift, spraying and protective equipment. [Standard teaching]",
+        "Ask about **episodes of dark urine, fever, vomiting or collapse** in the hot season - possible past AKI. [Standard teaching]",
+        "Ask about **NSAID injections and tablets, herbal or Ayurvedic medicines**, tobacco and alcohol. [Standard teaching]",
+        "Record **village, drinking water source and family or neighbours with kidney disease or dialysis**. [Standard teaching]",
+        "Exclude other causes by asking about diabetes, long-standing hypertension, stones, urinary obstruction, childhood UTI, rash and joint pain. [Standard teaching]",
+        "**Late features** are pruritus, vomiting, breathlessness and swelling, when eGFR is usually under 15. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Examination",
+      points: [
+        "The examination is often **normal** in early disease - a normal BP and no oedema fit CKDu.",
+        "**Pallor** and scratch marks indicate advanced disease.",
+        "Measure **postural BP**, weight and hydration, because salt wasting and dehydration are common.",
+        "**Oedema or frothy urine** suggests heavy proteinuria and another diagnosis.",
+        "**Diabetic or hypertensive retinopathy** on fundoscopy points away from CKDu.",
+        "Look for a **palpable bladder, enlarged prostate or ballotable kidneys** (obstruction, polycystic disease).",
+        "Check for **arsenic skin changes** (keratoses, pigmentation), a lead line on the gums, and **mottled teeth** from fluoride where water is contaminated."
+      ]
+    },
+    {
+      heading: "Differential diagnosis",
+      points: [
+        "**Diabetic kidney disease**: diabetes for years, retinopathy, albuminuria and normal or large kidneys. [Standard teaching]",
+        "**Hypertensive nephrosclerosis**: high BP came years before the creatinine rise, with LVH and retinopathy. [Standard teaching]",
+        "**Chronic glomerulonephritis**: haematuria, red cell casts, proteinuria over 1-2 g/day and early hypertension. [Standard teaching]",
+        "**Analgesic or aristolochic acid nephropathy**: also bland urine and small kidneys; the exposure history separates it. Aristolochic acid brings a high risk of **urothelial cancer**. [Standard teaching]",
+        "**Obstructive and reflux nephropathy**: hydronephrosis, scars, stones or childhood UTI. [Standard teaching]",
+        "**Lead nephropathy**: gout, hypertension and occupational exposure. [Standard teaching]",
+        "**Inherited tubulointerstitial disease**: strong family history with early gout; **ADPKD** is excluded by ultrasound. [Standard teaching]",
+        "**Myeloma** in patients over 50 with anaemia out of proportion or bone pain; **Sjogren syndrome** with dry eyes and hypokalaemia. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Investigations",
+      points: [
+        "**First line**: serum creatinine with **CKD-EPI eGFR**, urine ACR, urine microscopy, BP and glucose or HbA1c. **Dipstick alone misses CKDu** because protein is low. [Standard teaching]",
+        "**Repeat after 3 months** and avoid testing straight after a hot working shift, because a temporary creatinine rise is common. [Standard teaching]",
+        "**Electrolytes**: low or normal potassium early, raised uric acid, low magnesium in some; late hyperkalaemia and acidosis. [Standard teaching]",
+        "**Ultrasound KUB**: normal early; later **bilateral small, smooth, echogenic kidneys** without obstruction. [Standard teaching]",
+        "**Exclusion tests by clue**: ANA, HBsAg, HCV, HIV, complement, serum protein electrophoresis with free light chains. [Standard teaching]",
+        "**Biopsy**: interstitial fibrosis, tubular atrophy and mild inflammation, with glomerulosclerosis but **negative immunofluorescence**. [Standard teaching]",
+        "Biopsy is useful in **early unexplained disease with normal-sized kidneys**; avoid it when kidneys are small and scarred. [Standard teaching]",
+        "**Water and heavy metal testing** is a public health investigation; a single blood or urine level seldom changes one patient's care. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Screening in the community",
+      points: [
+        "Screen adults in known hotspots, usually from **18-20 years**, and all outdoor workers with an affected family member or an episode of heat-related AKI. [Standard teaching]",
+        "Use **creatinine-based eGFR plus urine ACR, BP and glucose**; this is wider than the usual diabetes and hypertension screen. [Standard teaching]",
+        "Repeat abnormal results at **3 months** to separate AKI from CKD. [Standard teaching]",
+        "Offer **yearly retesting** to exposed workers with normal results, preferably before and after the hot season. [Standard teaching]",
+        "**Link screening to care**: a named doctor, free medicines, transport and dialysis access. A camp without follow-up causes fear and no benefit. [Standard teaching]",
+        "Map cases by village and occupation and report a cluster to the **district health authority**. [Standard teaching]",
+        "Give results privately, because kidney disease affects marriage and employment in high-prevalence villages. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Management in the OPD",
+      points: [
+        "There is **no specific cure**; treatment is exposure removal plus standard CKD care, which can slow loss of function. [Standard teaching]",
+        "**Heat protection**: water about **250 mL every 15-20 minutes** of hot work, shade, rest breaks, early-morning work and gradual acclimatisation over 1-2 weeks. [Standard teaching]",
+        "Use **ORS or salted buttermilk** in long sweating work; avoid alcohol and sugary drinks. **Fluid and salt advice must be changed** once there is oedema, heart failure or low urine output. [Standard teaching]",
+        "**Stop NSAIDs and unregulated herbal remedies**; give paracetamol 500 mg-1 g up to 3 g/day. [Standard teaching]",
+        "**BP under 130/80 mmHg** (systolic under 120 if tolerated by standardised measurement). [Standard teaching]",
+        "**ACE inhibitor or ARB** if there is hypertension with albuminuria, for example telmisartan 40-80 mg daily; the benefit is less certain in normotensive patients without albuminuria. [Standard teaching]",
+        "**SGLT2 inhibitor** (dapagliflozin 10 mg daily) is standard for eligible CKD, but trial data specific to CKDu are lacking; pause it during vomiting, fasting or severe heat exposure. [Standard teaching]",
+        "Correct **potassium and acidosis**; treat gout, but do not give allopurinol for symptom-free hyperuricaemia only to protect the kidney. [Standard teaching]",
+        "Give a **statin by CKD age rules**, hepatitis B and pneumococcal vaccination, and tobacco cessation. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Inpatient and emergency care",
+      points: [
+        "**Acute-on-chronic kidney injury** after heat work, gastroenteritis, leptospirosis or a course of NSAIDs is the commonest reason for admission. [Standard teaching]",
+        "Admit for oliguria, creatinine **1.5 times baseline or more**, potassium **6.0 mmol/L or more**, vomiting, confusion or breathlessness. [Standard teaching]",
+        "Give **isotonic crystalloid guided by examination**, and stop NSAID, ACE inhibitor or ARB, diuretic, metformin and SGLT2 inhibitor during the acute illness. [Standard teaching]",
+        "In **heat stroke** cool at once, then check creatine kinase, potassium, calcium, liver tests and coagulation. [Standard teaching]",
+        "Treat fever with AKI as **leptospirosis, malaria or scrub typhus** until tested; see the Tropical AKI topic. [Standard teaching]",
+        "**Urgent dialysis** for refractory hyperkalaemia, acidosis, pulmonary oedema, pericarditis or encephalopathy. [Standard teaching]",
+        "After recovery recheck eGFR and ACR at **3 months**, because each AKI episode speeds CKD. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Special groups and complications",
+      points: [
+        "**Women farm workers** are easily missed; ask about heat work, contraception and pregnancy plans, and refer before conception. [Standard teaching]",
+        "**Children and adolescents** should not do heavy heat-exposed labour; tubular injury may start early in affected areas. [Standard teaching]",
+        "**Older workers** with low muscle mass may have a falsely reassuring creatinine; **cystatin C** helps. [Standard teaching]",
+        "**Migrant and daily-wage workers** lose follow-up; give a portable record with eGFR results and drug list. [Standard teaching]",
+        "**Coexisting diabetes** does not prove diabetic kidney disease: no retinopathy and no albuminuria should raise the question of CKDu. [Standard teaching]",
+        "**Complications** are those of CKD: anaemia, mineral bone disease, acidosis, cardiovascular disease and kidney failure. [Standard teaching]",
+        "**Social harm** is large: loss of earnings, debt, migration and depression. Screen the family as well as the patient. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Prognosis, referral and follow-up",
+      points: [
+        "Progression varies widely; some patients reach kidney failure in a few years while others stay stable after exposure stops. [Standard teaching]",
+        "Refer when **eGFR is under 30, or falls by more than 5 mL/min/1.73 m2 in a year**, when ACR is over 300 mg/g, or when the cause is uncertain. [Standard teaching]",
+        "Follow **G1-G2 yearly, G3 every 6 months, G4 every 3 months** with creatinine, potassium, bicarbonate, Hb, ACR and BP. [Standard teaching]",
+        "From G4 protect the **non-dominant arm veins** and discuss transplant, haemodialysis, peritoneal dialysis and conservative care. [Standard teaching]",
+        "**Peritoneal dialysis** suits remote villages if clean storage and training are possible. [Standard teaching]",
+        "**Transplant** is a good option; related donors from the same hotspot need especially careful kidney assessment. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Prevention and programme links",
+      points: [
+        "Primary prevention is **water, rest, shade** at the workplace, with employer responsibility and not only individual advice. [Standard teaching]",
+        "Provide **tested safe drinking water** in hotspots; this is reasonable even though no single contaminant is proven. [Standard teaching]",
+        "**Safe pesticide use**: gloves, mask, long clothes, no spraying against the wind, wash after spraying, and never reuse containers. [Standard teaching]",
+        "**Control NSAID sale and herbal nephrotoxins**, and teach pharmacists and local practitioners. [Standard teaching]",
+        "The **Pradhan Mantri National Dialysis Programme** gives free dialysis to eligible poor patients at district hospitals; PM-JAY and state schemes give financial cover. [Standard teaching]",
+        "CKD is now included in **NP-NCD** work, so link hotspot patients with the **Ayushman Arogya Mandir** for BP, tests and drug refills. [Standard teaching]",
+        "Andhra Pradesh has invested in **piped safe water, dialysis units and a kidney research centre and hospital at Palasa** for Uddanam. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Latest evidence updates",
+      points: [
+        "**STOP CKDu** moved the evidence forward by random village sampling and **repeat testing**, confirming a very high burden in Uddanam. [STOP CKDu study]",
+        "Interim screening results reported in **September 2025** from four mandals counted **550 people with CKD, 399 of them classed as CKDu**. [STOP CKDu interim report 2025]",
+        "A **2025 review of 60 studies** showed that diagnostic criteria still vary widely, so a common definition is needed. [BMC Nephrology review 2025]",
+        "The **DEGREE protocol** offers a standard survey method so that countries can compare eGFR in working-age adults. [Standard teaching]",
+        "**KDIGO 2024** principles of cause, G and A staging, SGLT2 inhibitor use and risk prediction apply, but there is **no separate KDIGO treatment guideline for CKDu**. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Exam and viva angle",
+      points: [
+        "**Classic stem**: 42-year-old farmer from Srikakulam, creatinine 2.6 mg/dL, normal BP and glucose, trace protein, small kidneys.",
+        "**Define it with numbers**: over 3 months, eGFR under 60, low proteinuria and exclusion of known causes.",
+        "**Contrast three hotspots**: Central America - sugarcane and heat; Sri Lanka - rice farming and water; Uddanam - coconut, cashew and paddy area with both sexes affected.",
+        "**Common mistakes**: screening by dipstick alone, calling it 'pesticide nephropathy' as if proven, calling every raised creatinine CKDu, and advising high fluids to an oedematous patient.",
+        "**Community medicine link**: describe a response by levels - patient, family, workplace, village and health system.",
+        "**One-line viva answer**: 'It is a tubulointerstitial disease, so protein is little and pressure is normal until late.'"
+      ]
+    }
+  ],
+  tables: [
+    {
+      heading: "Indian case definition of CKDu in three steps",
+      columns: [
+        "Level",
+        "Criteria",
+        "Exclude"
+      ],
+      rows: [
+        [
+          "Suspected",
+          "eGFR under 60, or albuminuria over 30 mg/g, or proteinuria over 150 mg/g",
+          "Diabetes, hypertension, AKI as the explanation; proteinuria over 2 g/g"
+        ],
+        [
+          "Probable",
+          "Suspected plus hypokalaemia or hyperuricaemia",
+          "Autoimmune, glomerular, congenital and obstructive disease"
+        ],
+        [
+          "Confirmed",
+          "Persistent at 12 weeks plus consistent biopsy, or clinical confirmation if biopsy is not possible",
+          "As above"
+        ]
+      ]
+    },
+    {
+      heading: "CKDu against its common mimics",
+      columns: [
+        "Feature",
+        "CKDu",
+        "Diabetic kidney disease",
+        "Chronic glomerulonephritis",
+        "Hypertensive disease"
+      ],
+      rows: [
+        [
+          "BP",
+          "Normal until late",
+          "Usually high",
+          "High early",
+          "High for years before"
+        ],
+        [
+          "Proteinuria",
+          "Absent or low, under 1 g/day",
+          "Moderate to heavy",
+          "Often over 1 g/day",
+          "Low to moderate"
+        ],
+        [
+          "Urine sediment",
+          "Bland",
+          "Bland",
+          "Red cells and casts",
+          "Bland"
+        ],
+        [
+          "Fundus",
+          "Normal",
+          "Diabetic retinopathy",
+          "Normal or hypertensive",
+          "Hypertensive retinopathy"
+        ],
+        [
+          "Kidney size",
+          "Small later",
+          "Normal or large",
+          "Small later",
+          "Small later"
+        ],
+        [
+          "Potassium",
+          "Low or normal early",
+          "High early in some",
+          "Normal until late",
+          "Normal or drug-related"
+        ]
+      ]
+    },
+    {
+      heading: "Suspected risk factors and strength of evidence",
+      columns: [
+        "Factor",
+        "Evidence",
+        "Practical action"
+      ],
+      rows: [
+        [
+          "Heat stress and dehydration",
+          "Strong in Central America, uncertain in Uddanam",
+          "Water, rest, shade"
+        ],
+        [
+          "NSAIDs and herbal toxins",
+          "Known nephrotoxins; share in CKDu unclear",
+          "Stop and educate"
+        ],
+        [
+          "Agrochemicals",
+          "Plausible, inconsistent",
+          "Protective equipment, safe disposal"
+        ],
+        [
+          "Heavy metals, silica, fluoride",
+          "Suspected, varies by site",
+          "Test and supply safe water"
+        ],
+        [
+          "Genetic susceptibility, low birth weight",
+          "Limited evidence",
+          "Screen relatives; maternal nutrition"
+        ],
+        [
+          "Leptospirosis and other infection",
+          "Possible extra injury",
+          "Early treatment, boots, rodent control"
+        ]
+      ]
+    },
+    {
+      heading: "Drug treatment in CKDu",
+      columns: [
+        "Drug",
+        "Dose and route",
+        "Duration / titration",
+        "Key adverse effects / contraindications"
+      ],
+      rows: [
+        [
+          "Telmisartan",
+          "40-80 mg oral once daily",
+          "Long term if hypertension with albuminuria; labs at 2-4 weeks",
+          "Hyperkalaemia, AKI when dehydrated; not in pregnancy"
+        ],
+        [
+          "Amlodipine",
+          "5-10 mg oral once daily",
+          "Long term to BP target",
+          "Ankle swelling"
+        ],
+        [
+          "Dapagliflozin",
+          "10 mg oral once daily",
+          "Long term if eGFR 20 or more and CKD indication",
+          "Volume loss, genital infection, ketoacidosis; pause when ill"
+        ],
+        [
+          "Sodium bicarbonate",
+          "500 mg-1 g oral two or three times daily",
+          "Titrate when bicarbonate is under 18 mmol/L",
+          "Sodium load, bloating"
+        ],
+        [
+          "Potassium chloride",
+          "Oral, dose by level, only for proven hypokalaemia",
+          "Recheck within days",
+          "Hyperkalaemia as eGFR falls"
+        ],
+        [
+          "Paracetamol",
+          "500 mg-1 g oral, maximum 3 g/day",
+          "Short course for pain",
+          "Liver injury in overdose"
+        ]
+      ]
+    },
+    {
+      heading: "Screening results and action in a hotspot",
+      columns: [
+        "Result",
+        "Meaning",
+        "Action"
+      ],
+      rows: [
+        [
+          "eGFR 60 or more, ACR under 30 mg/g",
+          "No CKD at present",
+          "Heat and drug advice; retest yearly"
+        ],
+        [
+          "eGFR under 60 or ACR 30 mg/g or more, first time",
+          "AKI or CKD",
+          "Look for cause; repeat at 3 months"
+        ],
+        [
+          "Abnormal at 3 months, protein under 2 g/g, no cause",
+          "Suspected or probable CKDu",
+          "Electrolytes, uric acid, ultrasound, nephrology opinion"
+        ],
+        [
+          "Protein over 2 g/g, haematuria or casts",
+          "Glomerular disease",
+          "Refer for biopsy"
+        ],
+        [
+          "eGFR under 30",
+          "Advanced CKD",
+          "Refer; kidney replacement planning"
+        ]
+      ]
+    }
+  ],
+  redFlags: [
+    "Oliguria, dark urine or collapse after work in heat - AKI, rhabdomyolysis or heat stroke",
+    "Potassium 6.0 mmol/L or more, or any ECG change",
+    "Creatinine 1.5 times or more above the previous value",
+    "Vomiting, hiccups, confusion, pericardial rub or breathlessness - uraemia or overload",
+    "Fever with jaundice or low urine output - leptospirosis, malaria or sepsis",
+    "Visible haematuria, casts, oedema or proteinuria over 2 g/g - not CKDu, needs urgent work-up",
+    "eGFR under 15, or under 30 without a nephrology plan"
+  ],
+  pearls: [
+    "**Tubules first, so protein last**: a normal dipstick does not exclude CKDu.",
+    "**Normal BP + bland urine + small kidneys + farmer** = think CKDu.",
+    "**Three months and three exclusions**: diabetes, hypertension and glomerular disease.",
+    "**Over 2 g/g protein is not CKDu.**",
+    "**Low potassium and high uric acid** support a tubular disease.",
+    "**Water, rest, shade** is the preventive prescription.",
+    "Say **associated**, not caused: no single toxin is proven.",
+    "In Uddanam, **women are affected too**."
+  ],
+  mcqs: [
+    {
+      id: "renal-urology-ckd-unknown-aetiology-q1",
+      stem: "A 41-year-old paddy farmer from Srikakulam has creatinine 2.4 mg/dL on two tests 3 months apart. BP is 122/78 mmHg, HbA1c 5.4%, urine shows trace protein and no cells, and both kidneys are small. What is the most likely diagnosis?",
+      options: [
+        "IgA nephropathy",
+        "Diabetic kidney disease",
+        "CKD of unknown aetiology",
+        "Renal artery stenosis"
+      ],
+      answer: 2,
+      explanation: "Persistent low eGFR with normal BP and glucose, bland urine, little protein and small kidneys in a farmer from Uddanam fits CKDu. IgA nephropathy causes haematuria, diabetic disease needs diabetes and albuminuria, and renal artery stenosis usually causes hypertension and asymmetrical kidneys.",
+      difficulty: "easy"
+    },
+    {
+      id: "renal-urology-ckd-unknown-aetiology-q2",
+      stem: "Why is urine dipstick alone a poor screening test for CKDu?",
+      options: [
+        "Early disease is tubulointerstitial with little albuminuria",
+        "Agrochemicals give false-negative dipstick reactions",
+        "Heat exposure destroys urinary albumin",
+        "The disease affects only the renal pelvis"
+      ],
+      answer: 0,
+      explanation: "CKDu damages tubules and interstitium while sparing glomeruli early, so albuminuria can be absent although eGFR is low; creatinine must be measured. The claims about agrochemical interference and heat destroying albumin are not established, and the renal pelvis is not the main site.",
+      difficulty: "easy"
+    },
+    {
+      id: "renal-urology-ckd-unknown-aetiology-q3",
+      stem: "Which finding makes CKDu unlikely under the Indian consensus definition?",
+      options: [
+        "Hyperuricaemia",
+        "Protein excretion of 3.5 g/g with red cell casts",
+        "Hypokalaemia",
+        "eGFR of 48 persisting for 12 weeks"
+      ],
+      answer: 1,
+      explanation: "Proteinuria above 2 g/g excludes CKDu, and red cell casts indicate glomerulonephritis. Hypokalaemia and hyperuricaemia support tubular disease and form part of the probable category, while an eGFR below 60 that persists is the core abnormality.",
+      difficulty: "moderate"
+    },
+    {
+      id: "renal-urology-ckd-unknown-aetiology-q4",
+      stem: "What does a kidney biopsy in CKDu typically show?",
+      options: [
+        "Subepithelial deposits with spikes",
+        "Nodular glomerulosclerosis",
+        "Crescents with linear IgG",
+        "Interstitial fibrosis and tubular atrophy with negative immunofluorescence"
+      ],
+      answer: 3,
+      explanation: "The lesion is chronic tubulointerstitial disease without immune deposits. Subepithelial spikes indicate membranous nephropathy, nodular sclerosis indicates diabetic disease, and crescents with linear IgG indicate anti-GBM disease.",
+      difficulty: "moderate"
+    },
+    {
+      id: "renal-urology-ckd-unknown-aetiology-q5",
+      stem: "A medical officer finds 15 farm workers in one village with eGFR below 60 on a single test taken after harvest work. What is the best next step?",
+      options: [
+        "Label all as CKDu and start an ARB",
+        "Repeat eGFR and ACR at 3 months while assessing causes and reducing exposures",
+        "Close all village wells immediately",
+        "Arrange kidney biopsy for all workers"
+      ],
+      answer: 1,
+      explanation: "One low eGFR after hard work in heat may be reversible AKI, so chronicity must be proved and known causes excluded while heat, NSAID and other exposures are reduced. Labelling and drugs are premature, wells need testing before action, and mass biopsy is unsafe.",
+      difficulty: "moderate"
+    }
+  ],
+  theory: [
+    {
+      id: "renal-urology-ckd-unknown-aetiology-t1",
+      paper: "I",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "less-common",
+      question: "Discuss CKD of unknown aetiology in India under epidemiology, risk factors, diagnosis, management and prevention.",
+      openingLines: [
+        "CKD of unknown aetiology is a chronic tubulointerstitial disease persisting over 3 months in which diabetes, hypertension, glomerular, obstructive and other known causes are excluded.",
+        "It mainly affects rural farming communities; Uddanam in Andhra Pradesh is the best-known Indian hotspot."
+      ],
+      answer: [
+        {
+          heading: "Epidemiology",
+          points: [
+            "Uddanam: age-adjusted CKD about **21% in men and 16% in women**.",
+            "Other clusters: Odisha, Goa, Telangana, Tamil Nadu, Chhattisgarh; also Sri Lanka and Central America."
+          ]
+        },
+        {
+          heading: "Risk factors",
+          points: [
+            "Heat stress and dehydration, NSAIDs, herbal toxins, agrochemicals, heavy metals, infection, susceptibility.",
+            "No single cause is proven."
+          ]
+        },
+        {
+          heading: "Mechanism and features",
+          points: [
+            "Repeated tubular injury, interstitial fibrosis.",
+            "Silent, normal BP, bland urine, low potassium, high uric acid, small kidneys."
+          ]
+        },
+        {
+          heading: "Diagnosis",
+          points: [
+            "Suspected, probable and confirmed tiers; protein over 2 g/g excludes.",
+            "Repeat at 3 months; ultrasound; tests for known causes; biopsy in early disease."
+          ]
+        },
+        {
+          heading: "Management",
+          points: [
+            "Remove heat, NSAID and toxin exposure; BP control; ACE inhibitor or ARB if albuminuria; SGLT2 inhibitor if eligible; treat complications."
+          ]
+        },
+        {
+          heading: "Prevention and programme",
+          points: [
+            "Water, rest, shade; safe water; pesticide safety; hotspot screening with creatinine and ACR.",
+            "PMNDP, NP-NCD, Ayushman Arogya Mandir."
+          ]
+        },
+        {
+          heading: "Referral",
+          points: [
+            "eGFR under 30, rapid fall, heavy proteinuria or unclear diagnosis."
+          ]
+        }
+      ],
+      mustDraw: [
+        "Flow diagram: heat, toxins and drugs to repeated tubular injury to interstitial fibrosis to CKD",
+        "Table of the three-step case definition"
+      ],
+      markSplit: [
+        {
+          part: "Definition and epidemiology",
+          marks: 2
+        },
+        {
+          part: "Risk factors and mechanism",
+          marks: 2
+        },
+        {
+          part: "Diagnosis",
+          marks: 2
+        },
+        {
+          part: "Management",
+          marks: 2
+        },
+        {
+          part: "Prevention and referral",
+          marks: 2
+        }
+      ],
+      keywords: [
+        "Uddanam",
+        "tubulointerstitial",
+        "heat stress",
+        "screening",
+        "PMNDP"
+      ]
+    },
+    {
+      id: "renal-urology-ckd-unknown-aetiology-t2",
+      paper: "I",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "less-common",
+      question: "Write a short note on community screening for chronic kidney disease in a CKDu hotspot.",
+      openingLines: [
+        "Hotspot screening finds silent tubulointerstitial CKD before kidney failure in people without diabetes or hypertension.",
+        "It must use blood creatinine, because dipstick misses low-protein disease."
+      ],
+      answer: [
+        {
+          heading: "Whom and how",
+          points: [
+            "Adults in affected villages and heat-exposed workers.",
+            "eGFR, ACR, BP, glucose and an exposure questionnaire."
+          ]
+        },
+        {
+          heading: "Confirm",
+          points: [
+            "Repeat at **3 months**; exclude known causes; ultrasound and electrolytes."
+          ]
+        },
+        {
+          heading: "Act",
+          points: [
+            "Exposure advice, CKD care, referral if eGFR under 30, yearly recall.",
+            "Case mapping, safe water, workplace protection and dialysis access."
+          ]
+        }
+      ],
+      mustDraw: [
+        "Screening flow chart from first test to 3-month confirmation"
+      ],
+      markSplit: [
+        {
+          part: "Target group and tests",
+          marks: 2
+        },
+        {
+          part: "Confirmation",
+          marks: 1.5
+        },
+        {
+          part: "Action and linkage",
+          marks: 1.5
+        }
+      ],
+      keywords: [
+        "eGFR",
+        "ACR",
+        "hotspot",
+        "3 months"
+      ]
+    }
+  ],
+  references: [
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
+    "Chronic Kidney Disease of Unknown Etiology: Case Definition for India - A Perspective, Indian Journal of Nephrology (Chennai consensus meeting, 2017)",
+    "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+    "Tatapudi RR et al., High prevalence of CKD of unknown etiology in Uddanam, India, Kidney International Reports 2019",
+    "Pradhan Mantri National Dialysis Programme, Ministry of Health and Family Welfare"
+  ]
+});
+
 export default topics;

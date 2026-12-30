@@ -175,7 +175,7 @@ const diagrams: DiagramSet = {
           label: "Reproductive, child and adolescent",
           steps: [
             "RCH - institutional delivery 90.6 per cent (NFHS-6), MMR 88 per 100,000 (SRS 2021-23)",
-            "RBSK - birth to 18 years, the 4 Ds, 30 conditions",
+            "RBSK - birth to 18 years, the 4 Ds, 32 conditions (30 in 2013; RBSK 2.0 widens it)",
             "RKSK - 10 to 19 years, six strategic areas",
           ],
         },
@@ -212,7 +212,7 @@ const diagrams: DiagramSet = {
         ["Age covered", "Birth to 18 years", "10 to 19 years"],
         [
           "What it screens or covers",
-          "The 4 Ds - defects at birth, deficiencies, diseases, developmental delays including disability; 30 conditions",
+          "The 4 Ds - defects at birth, deficiencies, diseases, developmental delays including disability; 32 conditions (30 in 2013; RBSK 2.0 widens it)",
           "Six strategic areas - nutrition, sexual and reproductive health, mental health, injuries and violence, substance misuse, NCDs",
         ],
         [

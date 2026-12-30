@@ -641,7 +641,7 @@ topics.push({
         "**Admit** for active intent or plan, high-lethality attempt, psychosis or mania, refusal of food and fluids, abuse at home, or no safe adult. [IPS CPG 2023]",
         "**Safety plan with the family**: lock away pesticides, medicines and sharps, constant company for the first days, crisis numbers, next visit within **7 days**. [WHO LIVE LIFE 2021]",
         "**Agitation**: calm space, a trusted adult, food and water, then drugs only if needed and at weight-based doses under specialist advice. [IPS CPG 2023]",
-        "**Minor's admission**: the nominated representative applies, **two professionals examine independently**, and the Board is informed within **72 hours**. [MHCA 2017, section 87]",
+        "**Minor's admission**: the nominated representative applies, **two professionals examine independently** (two psychiatrists, or one psychiatrist plus one mental health professional or medical practitioner), and the Board is informed within **72 hours**. [MHCA 2017, section 87]",
         "**A minor is kept separate from adults, with a parent or attendant staying**; a stay beyond 30 days is reported to the Board at once. [MHCA 2017, section 87]",
         "**ECT is prohibited in minors** unless the guardian consents and the Board gives prior permission. [MHCA 2017, section 95]",
         "**Child sexual abuse**: any person who knows or suspects must report to the police or Special Juvenile Police Unit; failure is punishable. [POCSO Act 2012, sections 19 and 21]",

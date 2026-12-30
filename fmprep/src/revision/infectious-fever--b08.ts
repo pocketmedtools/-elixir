@@ -244,7 +244,7 @@ const revision: RevisionSet = {
         ["Clinical", "HSV - fever, aphasia, smell hallucinations, seizures; NMDAR - psychosis, dyskinesia; TBM - weeks of headache, VI palsy; crypto - indolent headache in AIDS; abscess - headache, triad in 20%."],
         ["Investigations", "CT before LP if indicated; **HSV PCR** (repeat if negative early); MRI DWI; TBM CSF protein 1-5 g/L, glucose ratio under 0.5, **Xpert Ultra**; **CrAg LFA**; abscess - MRI DWI, aspirate, no LP."],
         ["Treatment - encephalitis", "**Acyclovir 10 mg/kg IV 8-hourly 14-21 days**; autoimmune - methylprednisolone, IVIG/PLEX, rituximab, remove teratoma."],
-        ["Treatment - TBM", "**2HRZE + 10HRE** (12 months) + **dexamethasone 0.4 mg/kg/day** tapered 6-8 weeks; VP shunt or ETV for hydrocephalus."],
+        ["Treatment - TBM", "**2HRZE + 10HRE** (12 months) + **dexamethasone 0.4 mg/kg/day** tapered 6-8 weeks (ICMR 8-12 weeks); VP shunt or ETV for hydrocephalus."],
         ["Treatment - crypto", "**L-AmB 10 mg/kg once + flucytosine 100 mg/kg/day + fluconazole 1200 mg x 14 days**; then 800 mg x 8 weeks; 200 mg maintenance; therapeutic LP; no steroids."],
         ["Treatment - abscess", "Aspiration if over 2.5 cm; **ceftriaxone 2 g 12-hourly + metronidazole 500 mg 8-hourly**; vancomycin after trauma; 6-8 weeks."],
         ["Special groups", "HIV - ART after 4-6 weeks (crypto), 4-8 weeks (TBM); CKD - reduce acyclovir; children - 6-month TBM regimen option."],
@@ -355,7 +355,7 @@ const revision: RevisionSet = {
           title: "Treatment - first line",
           points: [
             "**Acyclovir 10 mg/kg IV 8-hourly** for 14 days, 21 if immunocompromised.",
-            "TBM: **2HRZE plus 10HRE** with dexamethasone 0.4 mg/kg/day, tapered over 6-8 weeks.",
+            "TBM: **2HRZE plus 10HRE** with dexamethasone 0.4 mg/kg/day, tapered over 6-8 weeks (ICMR 8-12).",
             "Crypto: **liposomal amphotericin 10 mg/kg once** plus flucytosine and fluconazole for 14 days.",
             "Abscess: **aspirate** if over 2.5 cm; ceftriaxone plus metronidazole for 6-8 weeks.",
             "Autoimmune: **steroids, IVIG or plasma exchange**, then rituximab; remove the teratoma.",
@@ -398,7 +398,7 @@ const revision: RevisionSet = {
           rows: [
             ["Acyclovir", "10 mg/kg IV 8-hourly", "14-21 days", "Crystal nephropathy; hydrate, adjust for CrCl"],
             ["HRZE then HRE", "NTEP weight-band doses oral", "2 + 10 months", "Hepatitis, neuropathy, optic neuritis"],
-            ["Dexamethasone (TBM)", "0.4 mg/kg/day IV (0.3 stage I)", "Taper over 6-8 weeks", "Hyperglycaemia; weak evidence in HIV"],
+            ["Dexamethasone (TBM)", "0.4 mg/kg/day IV (0.3 stage I)", "Taper over 6-8 weeks (ICMR 8-12 weeks)", "Hyperglycaemia; weak evidence in HIV"],
             ["Liposomal amphotericin B", "10 mg/kg IV once", "Single dose", "Low potassium, infusion reactions"],
             ["Flucytosine", "100 mg/kg/day oral in 4 doses", "14 days", "Marrow suppression; renal dosing"],
             ["Fluconazole", "1200, then 800, then 200 mg/day", "2 weeks, 8 weeks, 1 year or more", "QT prolongation, interactions"],

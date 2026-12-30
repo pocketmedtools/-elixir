@@ -16,7 +16,7 @@ const revision: RevisionSet = {
         ["Definition", "**Syndromic management** treats by syndrome on the **first visit** with a flow chart covering all common causes; **aetiological** confirms the organism (Gram stain, NAAT, serology)."],
         ["Burden", "**374 million curable STIs/year** (WHO); about **6% of Indian adults** have STI/RTI; HSV-2 is the commonest GUD; STIs raise HIV risk 2-4 fold."],
         ["Programme", "**Suraksha Clinics (DSRCs)** under **NACP Phase V (2021-2026)**; free colour-coded kits; EVTHS target; ICTC linkage."],
-        ["Kits 1-4", "**Grey** urethral/cervicitis (azithro 1 g + cefixime 400 mg); **Green** vaginitis (secnidazole 2 g + fluconazole 150 mg); **White** non-herpetic GUD (BPG 2.4 MU + azithro 1 g); **Blue** same if penicillin allergy (doxy 15 days + azithro)."],
+        ["Kits 1-4", "**Grey** urethral/cervicitis (azithro 1 g + cefixime 800 mg); **Green** vaginitis (secnidazole 2 g + fluconazole 150 mg); **White** non-herpetic GUD (BPG 2.4 MU + azithro 1 g); **Blue** same if penicillin allergy (doxy 15 days + azithro)."],
         ["Kits 5-7", "**Red** herpes (acyclovir 400 mg TDS 7 days); **Yellow** PID (cefixime + metronidazole + doxycycline 14 days); **Black** bubo (doxy 21 days + azithro 1 g)."],
         ["Urethral discharge", "Gonorrhoea (2-5 days, purulent, GNID) and chlamydia (7-21 days, mucoid); Gram stain **2+ PMN/OIF**; NAAT on first-void urine."],
         ["Vaginal discharge", "BV (pH over 4.5, whiff, clue cells, **Amsel 3 of 4**), trichomonas (frothy, strawberry cervix), candida (curdy, normal pH); only trichomonas needs partner treatment."],
@@ -49,7 +49,7 @@ const revision: RevisionSet = {
         steps: [
           { label: "Discharge or dysuria", detail: "Milk urethra if no visible discharge", tone: "neutral" },
           { label: "Microscope available?", detail: "Gram stain: 2+ PMN per oil-immersion field = urethritis", tone: "decision" },
-          { label: "Treat gonorrhoea and chlamydia - Kit 1 (Grey)", detail: "Azithromycin 1 g + cefixime 400 mg (or ceftriaxone 1 g IM + doxycycline 7 days)" },
+          { label: "Treat gonorrhoea and chlamydia - Kit 1 (Grey)", detail: "Azithromycin 1 g + cefixime 800 mg (or ceftriaxone 1 g IM + doxycycline 7 days)" },
           { label: "Partner treatment and 4 Cs", detail: "Partners in last 60 days" },
           { label: "Persistent at 7 days", detail: "Reinfection? Culture/NAAT; treat M. genitalium and trichomonas", tone: "warn" },
         ],
@@ -91,7 +91,7 @@ const revision: RevisionSet = {
         {
           title: "Classification that matters",
           points: [
-            "**Kit 1 Grey**: urethral discharge or cervicitis - azithromycin 1 g plus cefixime 400 mg.",
+            "**Kit 1 Grey**: urethral discharge or cervicitis - azithromycin 1 g plus cefixime 800 mg.",
             "**Kit 2 Green**: vaginitis - secnidazole 2 g plus fluconazole 150 mg.",
             "**Kit 3 White**: non-herpetic ulcer - benzathine penicillin 2.4 MU IM plus azithromycin 1 g.",
             "**Kit 4 Blue**: ulcer with penicillin allergy - doxycycline 15 days plus azithromycin.",
@@ -121,7 +121,7 @@ const revision: RevisionSet = {
         {
           title: "Treatment - first line",
           points: [
-            "Gonorrhoea: **ceftriaxone 1 g IM** (WHO 2024); NACO kit uses cefixime 400 mg orally.",
+            "Gonorrhoea: **ceftriaxone 1 g IM** (WHO 2024); NACO kit uses cefixime 800 mg orally.",
             "Chlamydia: **doxycycline 100 mg BD for 7 days**; azithromycin 1 g in pregnancy.",
             "Trichomonas and BV: **metronidazole 500 mg BD for 7 days**.",
             "Herpes first episode: **acyclovir 400 mg TDS** for 7-10 days.",
@@ -172,7 +172,7 @@ const revision: RevisionSet = {
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
             ["Ceftriaxone", "1 g IM (WHO) / 500 mg IM (CDC)", "Single dose", "Beta-lactam allergy; resistance rising"],
-            ["Cefixime", "400 mg oral", "Single dose", "Weaker for throat gonorrhoea"],
+            ["Cefixime", "800 mg oral (400 mg in 2014 kit)", "Single dose", "Weaker for throat gonorrhoea"],
             ["Doxycycline", "100 mg oral BD", "7 days (chlamydia), 21 days (LGV)", "Not in pregnancy or under 8 years"],
             ["Azithromycin", "1 g oral", "Single dose", "GI upset, QT prolongation"],
             ["Metronidazole", "500 mg oral BD", "7 days", "No alcohol; metallic taste"],

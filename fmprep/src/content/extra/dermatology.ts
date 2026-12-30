@@ -99,7 +99,7 @@ const topics: Topic[] = [
           "**Gram stain** showing **Gram-negative intracellular diplococci** in polymorphs is over 95 per cent sensitive for gonorrhoea in symptomatic men. [Harrison 22e]",
           "**Urethritis without diplococci** - 2 or more polymorphs per oil-immersion field - means NGU. [CDC STI 2021]",
           "NAAT on first-void urine is the most sensitive test for gonorrhoea and chlamydia, but **culture with sensitivity** is needed for resistance surveillance. [WHO STI 2024]",
-          "**NACO Kit 1 (grey): cefixime 400 mg orally plus azithromycin 1 g orally, both single dose**, covers gonorrhoea and chlamydia in urethral discharge and cervicitis. [NACP-V 2021]",
+          "**NACO Kit 1 (grey): cefixime 800 mg orally plus azithromycin 1 g orally, both single dose** (cefixime was 400 mg in the 2014 kit), covers gonorrhoea and chlamydia in urethral discharge and cervicitis. [NACO 2024]",
           "Because of rising resistance, **WHO 2024 recommends ceftriaxone 1 g IM single dose** for gonorrhoea, and **doxycycline 100 mg twice daily for 7 days** as first choice for chlamydia. [WHO STI 2024]",
           "Persistent discharge after proper treatment and no re-exposure: **metronidazole 2 g single dose for Trichomonas**, and cover Mycoplasma genitalium. [CDC STI 2021]",
           "Complications of untreated gonorrhoea include **epididymo-orchitis, urethral stricture**, disseminated gonococcal infection with arthritis-dermatitis, and neonatal ophthalmia. [Harrison 22e]",
@@ -169,12 +169,12 @@ const topics: Topic[] = [
         heading: "NACO colour-coded STI/RTI kits",
         columns: ["Kit", "Colour", "Syndrome", "Contents"],
         rows: [
-          ["Kit 1", "Grey", "Urethral discharge, cervicitis, anorectal discharge", "Cefixime 400 mg plus azithromycin 1 g, single dose"],
+          ["Kit 1", "Grey", "Urethral discharge, cervicitis, anorectal discharge", "Cefixime 800 mg (400 mg in 2014) plus azithromycin 1 g, single dose"],
           ["Kit 2", "Green", "Vaginitis", "Secnidazole 2 g plus fluconazole 150 mg, single dose"],
           ["Kit 3", "White", "Genital ulcer, non-herpetic", "Benzathine penicillin 2.4 MU IM plus azithromycin 1 g"],
           ["Kit 4", "Blue", "Genital ulcer, non-herpetic, penicillin allergy", "Doxycycline 100 mg BD 15 days plus azithromycin 1 g"],
           ["Kit 5", "Red", "Genital ulcer, herpetic", "Aciclovir 400 mg TDS 7 days"],
-          ["Kit 6", "Yellow", "Lower abdominal pain (PID)", "Cefixime 400 mg stat, metronidazole 400 mg BD and doxycycline 100 mg BD for 14 days"],
+          ["Kit 6", "Yellow", "Lower abdominal pain (PID)", "Cefixime 400 mg stat (reported 800 mg in NACO 2024), metronidazole 400 mg BD and doxycycline 100 mg BD for 14 days"],
           ["Kit 7", "Black", "Inguinal bubo", "Doxycycline 100 mg BD 21 days plus azithromycin 1 g"],
         ],
       },
@@ -245,7 +245,7 @@ const topics: Topic[] = [
           "Kit 3 (white): benzathine penicillin plus azithromycin",
           "Kit 7 (black): doxycycline 21 days plus azithromycin",
           "Kit 2 (green): secnidazole plus fluconazole",
-          "Kit 1 (grey): cefixime 400 mg plus azithromycin 1 g single dose",
+          "Kit 1 (grey): cefixime 800 mg plus azithromycin 1 g single dose",
         ],
         answer: 3,
         explanation:
@@ -317,7 +317,7 @@ const topics: Topic[] = [
           {
             heading: "Syndromic management",
             points: [
-              "Urethral discharge: Kit 1 grey - cefixime 400 mg plus azithromycin 1 g single dose.",
+              "Urethral discharge: Kit 1 grey - cefixime 800 mg plus azithromycin 1 g single dose.",
               "Non-herpetic ulcer: Kit 3 white - benzathine penicillin 2.4 MU IM plus azithromycin 1 g; Kit 4 blue if penicillin-allergic.",
               "Herpetic ulcer: Kit 5 red - aciclovir 400 mg TDS for 7 days.",
               "4 Cs: compliance, condoms, counselling, contact tracing of partners in the last 60-90 days.",

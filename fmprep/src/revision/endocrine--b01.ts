@@ -782,7 +782,7 @@ const revision: RevisionSet = {
         {
           title: "Special groups",
           points: [
-            "**Past GDM**: OGTT 4-12 weeks postpartum, then every 1-3 years.",
+            "**Past GDM**: OGTT 4-12 weeks postpartum (India 6 weeks), then every 1-3 years.",
             "**Youth**: lifestyle; metformin did not work in RISE.",
             "**Elderly**: activity and strength; drugs rarely needed.",
             "**Antipsychotics**: check glucose 3-monthly in the first year.",

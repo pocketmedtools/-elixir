@@ -4261,7 +4261,7 @@ topics.push({
             "Treat as a significant exposure if **the last report is undocumented, old, or above 200 copies/mL** - or if adherence is erratic or he is unwell. [NACO 2021]",
             "Significant exposure: **tenofovir 300 mg + lamivudine 300 mg + dolutegravir 50 mg, one tablet daily for 28 days**, as early as possible and within 72 hours. [NACO 2021]",
             "Before PEP: baseline **HIV, HBsAg, anti-HCV, haemogram, liver and renal function** and a pregnancy test in the wife - tenofovir is nephrotoxic. [NACO 2021]",
-            "Follow-up **HIV testing at 6 weeks, 3 months and 6 months** - seroconversion after PEP can be delayed past the usual window. [NACO 2021]",
+            "Follow-up **HIV testing at 6 weeks, 3 months and 6 months** (WHO 2024 simplified: 3 months) - seroconversion after PEP can be delayed past the usual window. [NACO 2021]",
             "Genuinely uncertain with the 72-hour window closing: **start PEP and stop it when the viral load arrives** - the window cannot be reopened. [NACO 2021]",
             "U=U ignores pregnancy: **emergency contraception if it is not desired** - levonorgestrel 1.5 mg within 72 hours or a copper IUD within 5 days. [NACO 2021]",
             "**Screen both partners for other STIs** - HIV suppression gives no protection against syphilis, gonorrhoea, chlamydia, herpes or hepatitis. [WHO 2021]",

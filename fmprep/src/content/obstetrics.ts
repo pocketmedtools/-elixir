@@ -1812,7 +1812,7 @@ topics.push({
       points: [
         "**Stop all antidiabetic drugs immediately after delivery** - insulin requirement falls abruptly once the placenta is delivered. [GoI GDM 2018]",
         "**Check a fasting or random plasma glucose before discharge** - it catches the woman who in fact had type 2 diabetes. [GoI GDM 2018]",
-        "**A 75 g oral glucose tolerance test at 6-12 weeks postpartum reclassifies her** as normal, prediabetic or diabetic - placental resistance has gone. [GoI GDM 2018]",
+        "**A 75 g oral glucose tolerance test at 6-12 weeks postpartum reclassifies her** (India 6 weeks; ADA 4-12 weeks) as normal, prediabetic or diabetic - placental resistance has gone. [GoI GDM 2018]",
         "**That 6-12 week test is mandated by the national guideline and is the step most often omitted** - book it before she leaves. [GoI GDM 2018]",
         "**About 50 per cent of women with GDM develop type 2 diabetes within 5-10 years**, Indian women faster - GDM unmasks a beta cell that was already failing. [GoI GDM 2018]",
         "**Screen her for life - annually, or at the very least every two years, with fasting glucose or HbA1c.** [GoI GDM 2018]",
@@ -1961,7 +1961,7 @@ topics.push({
           heading: "6. Postpartum and long term",
           points: [
             "**Stop metformin and insulin immediately after delivery and check a plasma glucose before discharge** - insulin resistance leaves with the placenta. [GoI GDM 2018]",
-            "**Do a 75 g oral glucose tolerance test at 6-12 weeks postpartum to reclassify her** - the most commonly omitted step. [GoI GDM 2018]",
+            "**Do a 75 g oral glucose tolerance test at 6-12 weeks postpartum to reclassify her** (India 6 weeks; ADA 4-12 weeks) - the most commonly omitted step. [GoI GDM 2018]",
             "**About half of women with GDM develop type 2 diabetes within 5-10 years** - arrange lifelong annual or biennial screening. [GoI GDM 2018]",
             "**Encourage breastfeeding for at least 3-6 months** - it lowers her diabetes risk and the child's obesity risk. [FOGSI 2019]",
             "**Advise weight optimisation before the next pregnancy and provide contraception** - recurrence is 30-70 per cent. [GoI GDM 2018]",
@@ -2078,7 +2078,7 @@ topics.push({
             "**Diabetes found in the first trimester means hyperglycaemia during organogenesis** - and therefore malformation risk, so WHO 2013 separates it from GDM. [WHO GDM 2013]",
             "**That woman needs an anomaly scan with fetal echocardiography, and screening for retinopathy and nephropathy** - pregnancy accelerates both complications. [FOGSI 2019]",
             "**True GDM appearing in the second half of pregnancy carries no such anomaly risk** - its complications are those of fetal overgrowth. [FOGSI 2019]",
-            "**Both groups need postpartum reclassification by a 75 g oral glucose tolerance test at 6-12 weeks** - only then is it clear who still has diabetes. [GoI GDM 2018]",
+            "**Both groups need postpartum reclassification by a 75 g oral glucose tolerance test at 6-12 weeks** (India 6 weeks; ADA 4-12 weeks) - only then is it clear who still has diabetes. [GoI GDM 2018]",
           ],
         },
       ],

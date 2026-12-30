@@ -468,7 +468,7 @@ topics.push({
         "**Childhood Diseases (6)**: skin conditions (scabies, fungal infection, eczema), otitis media, rheumatic heart disease, reactive airway disease, dental caries, convulsive disorders. [RBSK 2013]",
         "**Developmental delays and Disabilities (9)**: vision impairment, hearing impairment, neuromotor impairment, motor delay, cognitive delay, language delay, autism (behaviour disorder), learning disorder, ADHD. [RBSK 2013]",
         "**Item 30 (optional, by region)**: congenital hypothyroidism, sickle cell anaemia and beta thalassaemia. That makes the original **30 conditions**. [RBSK 2013]",
-        "The programme web page has since listed **32 conditions**, and **RBSK 2.0** widens the list further to mental health, behaviour and non-communicable disease risk. Quote '30 in 2013, expanded in 2026'. [RBSK 2.0 2026]",
+        "The programme web page has since listed **32 conditions**, and **RBSK 2.0** widens the list further to mental health, behaviour and non-communicable disease risk (reportedly 38 conditions). Quote '30 in 2013, expanded in 2026'. [RBSK 2.0 2026]",
         "**Adolescents** are also asked about growth, menstruation, substance use, low mood and reproductive tract symptoms, then linked with **RKSK** clinics. [RBSK 2013]",
       ],
     },

@@ -268,7 +268,7 @@ const revision: RevisionSet = {
           { label: "Report and assess exposure and source", detail: "Source HIV, HBsAg, anti-HCV with consent", tone: "decision" },
           { label: "HIV PEP if indicated", detail: "TDF + 3TC + DTG, within 2 h, max 72 h, 28 days" },
           { label: "HBV protection", detail: "Non-immune: HBIG 0.06 mL/kg plus vaccine" },
-          { label: "Follow-up tests", detail: "HIV, HBV, HCV at 6 weeks and 3 months" },
+          { label: "Follow-up tests", detail: "HIV at 6 weeks, 3 and 6 months (WHO 2024: 3 months); HBV, HCV" },
           { label: "Record in accident register", detail: "Form I for major accidents; fix the cause", tone: "good" },
         ],
       },

@@ -917,7 +917,7 @@ topics.push({
       heading: "Wound preparation and local anaesthesia",
       points: [
         "**Universal precautions**, good light, patient lying down; clip hair if needed but **never shave the eyebrow**. [Tintinalli 9e]",
-        "**Plain lignocaine: maximum 3 mg/kg** (some texts allow 4.5 mg/kg); **with adrenaline 7 mg/kg**. A 1% solution holds **10 mg/mL**. [BNF; Tintinalli 9e]",
+        "**Plain lignocaine: maximum 3 mg/kg** (US label 4.5 mg/kg); **with adrenaline 7 mg/kg**. A 1% solution holds **10 mg/mL**. [BNF; Tintinalli 9e]",
         "**Less painful injection**: 27-30 G needle, slow injection through the wound edge, warmed solution, and buffering with 1 mL of 8.4% bicarbonate to 9-10 mL lignocaine. [Tintinalli 9e]",
         "**Digital block**: 1-2 mL of 1% on each side of the finger base; adrenaline 1:100,000 is safe in healthy fingers but avoid it in poor circulation. [Tintinalli 9e]",
         "**Irrigate with at least 50-100 mL per cm of wound** using a 20-50 mL syringe and an 18-19 G cannula; more for dirty wounds. [Tintinalli 9e]",

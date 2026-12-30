@@ -71,12 +71,12 @@ topics.push({
       heading: "Classification - the STI syndromes and the NACO kits",
       points: [
         "NACO recognises **seven syndromes**: urethral discharge, vaginal discharge (vaginitis and cervicitis), genital ulcer (herpetic and non-herpetic), lower abdominal pain, inguinal bubo, scrotal swelling, and neonatal conjunctivitis, plus anorectal discharge and genital warts. [NACO 2014]",
-        "**Kit 1 - Grey**: urethral discharge, cervicitis, anorectal discharge, painful scrotal swelling - **azithromycin 1 g + cefixime 400 mg, both single oral doses**. [NACO 2014]",
+        "**Kit 1 - Grey**: urethral discharge, cervicitis, anorectal discharge, painful scrotal swelling - **azithromycin 1 g + cefixime 800 mg, both single oral doses** (cefixime was 400 mg in the 2014 kit). [NACO 2024]",
         "**Kit 2 - Green**: vaginitis (BV, trichomonas, candida) - **secnidazole 2 g single dose + fluconazole 150 mg single dose**. [NACO 2014]",
         "**Kit 3 - White**: non-herpetic genital ulcer - **benzathine penicillin 2.4 MU IM single dose (with skin test where required by local policy) + azithromycin 1 g single dose**. [NACO 2014]",
         "**Kit 4 - Blue**: non-herpetic genital ulcer in penicillin allergy - **doxycycline 100 mg BD for 15 days + azithromycin 1 g single dose**. [NACO 2014]",
         "**Kit 5 - Red**: herpetic genital ulcer - **acyclovir 400 mg TDS for 7 days**. [NACO 2014]",
-        "**Kit 6 - Yellow**: lower abdominal pain (PID) - **cefixime 400 mg single dose + metronidazole 400 mg BD for 14 days + doxycycline 100 mg BD for 14 days**. [NACO 2014]",
+        "**Kit 6 - Yellow**: lower abdominal pain (PID) - **cefixime 400 mg single dose + metronidazole 400 mg BD for 14 days + doxycycline 100 mg BD for 14 days** (cefixime reported raised to 800 mg in NACO 2024). [NACO 2014]",
         "**Kit 7 - Black**: inguinal bubo - **doxycycline 100 mg BD for 21 days + azithromycin 1 g single dose**; fluctuant nodes are aspirated through healthy skin, never incised. [NACO 2014]",
       ],
     },
@@ -131,7 +131,7 @@ topics.push({
       heading: "Management in OPD / primary care",
       points: [
         "Treat on the **first visit** with the syndromic flow chart - the main advantage of syndromic management is that **no patient leaves untreated** while waiting for results. [WHO 2021]",
-        "**Gonorrhoea**: WHO 2024 recommends **ceftriaxone 1 g IM single dose**; CDC 2021 uses **ceftriaxone 500 mg IM** (1 g if 150 kg or more); the NACO kit uses **cefixime 400 mg orally** - an acceptable option where injections are impractical, but cefixime is less reliable for pharyngeal infection. [WHO 2024]",
+        "**Gonorrhoea**: WHO 2024 recommends **ceftriaxone 1 g IM single dose**; CDC 2021 uses **ceftriaxone 500 mg IM** (1 g if 150 kg or more); the NACO kit uses **cefixime 800 mg orally** (400 mg before 2024) - an acceptable option where injections are impractical, but cefixime is less reliable for pharyngeal infection. [WHO 2024]",
         "**Chlamydia**: **doxycycline 100 mg BD for 7 days** is now preferred over azithromycin 1 g single dose (better cure of rectal infection); azithromycin is used in pregnancy and when adherence is doubtful. [WHO 2024]",
         "**Trichomoniasis**: **metronidazole 500 mg BD for 7 days** in women (better than the 2 g single dose); men may take 2 g single dose; avoid alcohol for 24 hours (48-72 hours after tinidazole or secnidazole). [CDC 2021]",
         "**Bacterial vaginosis**: **metronidazole 400-500 mg BD for 7 days** or 0.75% gel; **candidiasis**: **fluconazole 150 mg single oral dose** or clotrimazole 500 mg vaginal tablet; partners of BV or candida patients are **not** treated routinely. [CDC 2021]",
@@ -204,7 +204,7 @@ topics.push({
         "**WHO 2024** - updated treatment recommendations: **ceftriaxone 1 g IM single dose** for gonorrhoea, **doxycycline 100 mg BD for 7 days** as preferred chlamydia treatment, and **benzathine penicillin** for syphilis with alternatives during shortages. [WHO 2024]",
         "**CDC 2021** STI treatment guidelines: ceftriaxone **500 mg** (no routine co-treatment with azithromycin unless chlamydia is not excluded), metronidazole 7 days for trichomoniasis in women, and **metronidazole added to all PID regimens**. [CDC 2021]",
         "**CDC 2024** - doxy-PEP recommended for MSM and transgender women with a recent bacterial STI; concern remains about **tetracycline resistance** in gonococci and commensals. [CDC 2024]",
-        "**Rising resistance**: ceftriaxone-resistant gonorrhoea (penA mosaic strains) is increasing in Asia - culture and susceptibility in every treatment failure; the NACO kit (2014) still uses oral **cefixime** - note the difference from WHO 2024. [WHO 2024]",
+        "**Rising resistance**: ceftriaxone-resistant gonorrhoea (penA mosaic strains) is increasing in Asia - culture and susceptibility in every treatment failure; the NACO kit still uses oral **cefixime** (raised from 400 mg to 800 mg in 2024) - note the difference from WHO 2024. [WHO 2024; NACO 2024]",
       ],
     },
     {
@@ -223,12 +223,12 @@ topics.push({
       heading: "NACO colour-coded STI/RTI kits",
       columns: ["Kit (colour)", "Syndrome", "Contents", "Key cautions"],
       rows: [
-        ["Kit 1 (Grey)", "Urethral discharge, cervicitis, anorectal discharge, scrotal swelling", "Azithromycin 1 g + cefixime 400 mg, single oral doses", "Cefixime weaker for pharyngeal gonorrhoea; exclude torsion"],
+        ["Kit 1 (Grey)", "Urethral discharge, cervicitis, anorectal discharge, scrotal swelling", "Azithromycin 1 g + cefixime 800 mg (400 mg in 2014), single oral doses", "Cefixime weaker for pharyngeal gonorrhoea; exclude torsion"],
         ["Kit 2 (Green)", "Vaginitis (BV, trichomonas, candida)", "Secnidazole 2 g + fluconazole 150 mg, single doses", "No alcohol for 72 h; metronidazole 7 days preferred in pregnancy"],
         ["Kit 3 (White)", "Non-herpetic genital ulcer", "Benzathine penicillin 2.4 MU IM + azithromycin 1 g", "Observe 30 min for anaphylaxis; keep adrenaline ready"],
         ["Kit 4 (Blue)", "Non-herpetic ulcer, penicillin allergy", "Doxycycline 100 mg BD x 15 days + azithromycin 1 g", "Doxycycline contraindicated in pregnancy - desensitise instead"],
         ["Kit 5 (Red)", "Herpetic genital ulcer", "Acyclovir 400 mg TDS x 7 days", "Start within 72 h for best effect; suppression if 6+ recurrences/year"],
-        ["Kit 6 (Yellow)", "Lower abdominal pain (PID)", "Cefixime 400 mg single + metronidazole 400 mg BD x 14 days + doxycycline 100 mg BD x 14 days", "Pregnancy test first; admit if TOA, pregnancy or failure at 72 h"],
+        ["Kit 6 (Yellow)", "Lower abdominal pain (PID)", "Cefixime 400 mg single (reported 800 mg in NACO 2024) + metronidazole 400 mg BD x 14 days + doxycycline 100 mg BD x 14 days", "Pregnancy test first; admit if TOA, pregnancy or failure at 72 h"],
         ["Kit 7 (Black)", "Inguinal bubo", "Doxycycline 100 mg BD x 21 days + azithromycin 1 g", "Aspirate, never incise, fluctuant nodes"],
       ],
     },
@@ -309,7 +309,7 @@ topics.push({
       stem: "A 26-year-old truck driver has purulent urethral discharge for 3 days. At the PHC there is no laboratory. Which NACO kit should be given?",
       options: [
         "Kit 2 (Green) - secnidazole and fluconazole",
-        "Kit 1 (Grey) - azithromycin 1 g and cefixime 400 mg",
+        "Kit 1 (Grey) - azithromycin 1 g and cefixime 800 mg",
         "Kit 3 (White) - benzathine penicillin and azithromycin",
         "Kit 7 (Black) - doxycycline for 21 days and azithromycin",
       ],
@@ -401,11 +401,11 @@ topics.push({
         {
           heading: "The syndromes and NACO kits",
           points: [
-            "Kit 1 Grey - urethral discharge/cervicitis: azithromycin 1 g + cefixime 400 mg.",
+            "Kit 1 Grey - urethral discharge/cervicitis: azithromycin 1 g + cefixime 800 mg.",
             "Kit 2 Green - vaginitis: secnidazole 2 g + fluconazole 150 mg.",
             "Kit 3 White - non-herpetic GUD: benzathine penicillin 2.4 MU IM + azithromycin 1 g; Kit 4 Blue - same with penicillin allergy: doxycycline 100 mg BD 15 days + azithromycin 1 g.",
             "Kit 5 Red - herpetic GUD: acyclovir 400 mg TDS 7 days.",
-            "Kit 6 Yellow - PID: cefixime 400 mg + metronidazole 400 mg BD 14 days + doxycycline 100 mg BD 14 days; Kit 7 Black - bubo: doxycycline 100 mg BD 21 days + azithromycin 1 g.",
+            "Kit 6 Yellow - PID: cefixime 400 mg (reported 800 mg in NACO 2024) + metronidazole 400 mg BD 14 days + doxycycline 100 mg BD 14 days; Kit 7 Black - bubo: doxycycline 100 mg BD 21 days + azithromycin 1 g.",
           ],
         },
         {

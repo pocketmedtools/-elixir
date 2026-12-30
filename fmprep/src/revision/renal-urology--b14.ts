@@ -471,7 +471,7 @@ const revision: RevisionSet = {
         heading: "Diagnosing ADPKD",
         steps: [
           {
-            label: "Hypertension under 40, flank mass, haematuria or family history",
+            label: "Early hypertension, flank mass, haematuria or family history",
             detail: "Take a three-generation tree"
           },
           {
@@ -775,6 +775,379 @@ const revision: RevisionSet = {
         "Mayo for ADPKD, **Bosniak** for one complex cyst.",
         "Sterile urine does not exclude an **infected cyst**.",
         "Measure **BP in every relative**."
+      ]
+    }
+  },
+  "renal-urology-ckd-unknown-aetiology": {
+    checked: "2026-12",
+    updated: [
+      "STOP CKDu interim report, September 2025: 550 people with CKD, 399 classed as CKDu, in four Uddanam mandals",
+      "BMC Nephrology review 2025: diagnostic criteria for CKDu still differ widely between studies"
+    ],
+    master: {
+      heading: "CKDu in India: the whole topic in one table",
+      columns: [
+        "Heading",
+        "What to write"
+      ],
+      rows: [
+        [
+          "Definition",
+          "Persistent CKD with known causes excluded; tubulointerstitial"
+        ],
+        [
+          "Where",
+          "Uddanam; also Odisha, Goa, Telangana, Tamil Nadu, Chhattisgarh"
+        ],
+        [
+          "Burden",
+          "Uddanam CKD: about 21% of men and 16% of women"
+        ],
+        [
+          "Who",
+          "Rural farm workers aged 30-60 years, both sexes"
+        ],
+        [
+          "Suspected causes",
+          "Heat, dehydration, NSAIDs, herbal toxins, agrochemicals, metals; none proven alone"
+        ],
+        [
+          "Mechanism",
+          "Repeated tubular injury to interstitial fibrosis"
+        ],
+        [
+          "Clinical picture",
+          "Silent, normal BP, bland urine, nocturia, small kidneys"
+        ],
+        [
+          "Laboratory",
+          "Low eGFR, protein under 2 g/g, low potassium, high uric acid"
+        ],
+        [
+          "Biopsy",
+          "Interstitial fibrosis, tubular atrophy, no immune deposits"
+        ],
+        [
+          "Screening",
+          "Creatinine eGFR + ACR + BP + glucose; repeat at 3 months"
+        ],
+        [
+          "Treatment",
+          "Remove exposure; standard CKD care"
+        ],
+        [
+          "Prevention",
+          "Water, rest, shade; safe water; no NSAIDs"
+        ],
+        [
+          "Programme",
+          "PMNDP, NP-NCD, Ayushman Arogya Mandir"
+        ]
+      ]
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Screening and diagnosis in a hotspot",
+        steps: [
+          {
+            label: "Adult farm worker or resident of a hotspot",
+            detail: "Exposure history, BP, glucose"
+          },
+          {
+            label: "Creatinine eGFR and urine ACR",
+            detail: "Never dipstick alone"
+          },
+          {
+            label: "eGFR under 60 or ACR 30 mg/g or more?",
+            detail: "No: advice and yearly retest",
+            tone: "decision"
+          },
+          {
+            label: "Look for AKI and repeat at 3 months",
+            detail: "Stop NSAIDs; avoid testing just after hot work"
+          },
+          {
+            label: "Exclude diabetes, hypertension, GN, obstruction",
+            detail: "Ultrasound, microscopy; protein over 2 g/g excludes CKDu",
+            tone: "warn"
+          },
+          {
+            label: "Probable CKDu: stage by G and A",
+            detail: "Potassium, uric acid; consider early biopsy",
+            tone: "good"
+          }
+        ]
+      },
+      {
+        kind: "ladder",
+        heading: "Management ladder in CKDu",
+        steps: [
+          {
+            label: "Remove exposure",
+            detail: "Water 250 mL every 15-20 minutes in heat; rest; no NSAIDs"
+          },
+          {
+            label: "Standard CKD care",
+            detail: "BP under 130/80 mmHg; ARB if albuminuria; SGLT2 inhibitor if eligible"
+          },
+          {
+            label: "Treat complications",
+            detail: "Potassium, acidosis, anaemia, bone disease"
+          },
+          {
+            label: "eGFR under 30 or rapid fall: refer",
+            detail: "Protect arm veins; counsel family",
+            tone: "decision"
+          },
+          {
+            label: "Kidney replacement",
+            detail: "Transplant, or dialysis under PMNDP",
+            tone: "good"
+          }
+        ]
+      },
+      {
+        kind: "compare",
+        heading: "CKDu, diabetic disease or glomerulonephritis",
+        columns: [
+          "Feature",
+          "CKDu",
+          "Diabetic kidney disease",
+          "Glomerulonephritis"
+        ],
+        rows: [
+          [
+            "BP",
+            "Normal until late",
+            "Usually high",
+            "High early"
+          ],
+          [
+            "Protein",
+            "Low",
+            "Moderate to heavy",
+            "Often over 1 g/day"
+          ],
+          [
+            "Sediment",
+            "Bland",
+            "Bland",
+            "Red cells and casts"
+          ],
+          [
+            "Clue",
+            "Farm work, hotspot",
+            "Retinopathy",
+            "Haematuria, oedema"
+          ],
+          [
+            "Kidney size",
+            "Small later",
+            "Normal or large",
+            "Small later"
+          ]
+        ]
+      }
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**CKDu** is CKD with all known causes excluded.",
+            "It is a **tubulointerstitial** disease of rural farming communities.",
+            "**Uddanam** in Srikakulam, Andhra Pradesh, is the main Indian hotspot.",
+            "There, CKD affects about **21% of men and 16% of women**.",
+            "Similar disease occurs in **Sri Lanka and Central America**."
+          ]
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "No single cause is proven; write **associated with**.",
+            "**Heat stress and dehydration** have the best evidence, mainly from Central America.",
+            "Other suspects: **NSAIDs**, herbal toxins, agrochemicals, metals and silica.",
+            "Family history and low birth weight may add risk."
+          ]
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Heat and volume loss reduce blood flow to the **proximal tubule**.",
+            "Repeated small injuries heal badly and cause **interstitial fibrosis**.",
+            "Glomeruli are spared early, so **protein is low** and BP is normal.",
+            "Tubular loss causes **low potassium**, high uric acid and nocturia."
+          ]
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Suspected**: eGFR under 60, ACR over 30 mg/g or protein over 150 mg/g.",
+            "**Probable**: also low potassium or high uric acid, with other diseases excluded.",
+            "**Confirmed**: persists at 12 weeks with a consistent biopsy.",
+            "Protein over **2 g/g excludes** CKDu.",
+            "Also give the KDIGO **G and A stage**."
+          ]
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Early disease is **silent**; later nocturia, cramps and fatigue.",
+            "BP is normal and there is **no oedema**.",
+            "Ask about crop, heat, water, spraying, **NSAIDs** and affected neighbours.",
+            "Oedema, haematuria or retinopathy suggests **another diagnosis**."
+          ]
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Measure **creatinine and ACR**; dipstick alone misses cases.",
+            "Repeat at **3 months** to exclude AKI.",
+            "Ultrasound shows normal, later **small smooth kidneys**.",
+            "Check potassium, uric acid, glucose and urine microscopy.",
+            "Biopsy: fibrosis, tubular atrophy and **negative immunofluorescence**."
+          ]
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "There is no specific cure; **remove exposure** and give CKD care.",
+            "Drink about **250 mL every 15-20 minutes** in hot work, with shade and rest.",
+            "Stop **NSAIDs** and unregulated herbal medicines.",
+            "BP under **130/80 mmHg**; use an ARB if albuminuria is present.",
+            "Use an **SGLT2 inhibitor** if eligible; pause when ill or dehydrated."
+          ]
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Dark urine or collapse in heat: **AKI, rhabdomyolysis or heat stroke**.",
+            "Fever with AKI: think **leptospirosis or malaria**.",
+            "Potassium **6.0 mmol/L or more**: admit.",
+            "Do not push fluids in a patient with **oedema** or low urine output."
+          ]
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer if eGFR is **under 30**, falls quickly, or the cause is unclear.",
+            "G1-G2 yearly, G3 every 6 months, G4 every **3 months**.",
+            "Protect arm veins from **G4**.",
+            "**PMNDP** gives free dialysis to eligible poor patients.",
+            "Report clusters to the district health authority."
+          ]
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**STOP CKDu** repeated abnormal tests across 67 villages, giving stronger prevalence data.",
+            "Its 2025 interim report counted **399 CKDu among 550 CKD** cases.",
+            "Criteria still differ, so compare studies with care."
+          ]
+        }
+      ],
+      tables: [
+        {
+          heading: "Drugs in CKDu",
+          columns: [
+            "Drug",
+            "Dose and route",
+            "Duration",
+            "Key side effects / cautions"
+          ],
+          rows: [
+            [
+              "Telmisartan",
+              "40-80 mg oral daily",
+              "Long term if albuminuria with hypertension",
+              "Potassium rise; stop when dehydrated"
+            ],
+            [
+              "Dapagliflozin",
+              "10 mg oral daily",
+              "Long term if eligible",
+              "Volume loss; pause when ill"
+            ],
+            [
+              "Amlodipine",
+              "5-10 mg oral daily",
+              "Long term",
+              "Ankle swelling"
+            ],
+            [
+              "Sodium bicarbonate",
+              "500 mg-1 g oral 2-3 times daily",
+              "By bicarbonate level",
+              "Sodium load"
+            ],
+            [
+              "Paracetamol",
+              "500 mg-1 g oral, maximum 3 g/day",
+              "Short course",
+              "Use instead of NSAIDs"
+            ]
+          ]
+        },
+        {
+          heading: "Case definition",
+          columns: [
+            "Level",
+            "Needs"
+          ],
+          rows: [
+            [
+              "Suspected",
+              "Low eGFR or mild proteinuria, no known cause"
+            ],
+            [
+              "Probable",
+              "Plus low potassium or high uric acid"
+            ],
+            [
+              "Confirmed",
+              "Plus 12 weeks and biopsy, or clinical if biopsy impossible"
+            ],
+            [
+              "Excluded",
+              "Protein over 2 g/g"
+            ]
+          ]
+        },
+        {
+          heading: "Three hotspots compared",
+          columns: [
+            "Place",
+            "Typical workers",
+            "Main suspect"
+          ],
+          rows: [
+            [
+              "Uddanam, India",
+              "Farm and rural workers, both sexes",
+              "Unknown, probably several factors"
+            ],
+            [
+              "Sri Lanka",
+              "Rice farmers",
+              "Water and agrochemicals"
+            ],
+            [
+              "Central America",
+              "Sugarcane workers, mostly men",
+              "Heat stress and dehydration"
+            ]
+          ]
+        }
+      ],
+      remember: [
+        "**Tubules first, protein last.**",
+        "**Water, rest, shade.**",
+        "Farmer + normal BP + bland urine + small kidneys = **CKDu**.",
+        "**Over 2 g/g is not CKDu.**",
+        "Test **blood, not only dipstick**.",
+        "Repeat at **3 months** before you label.",
+        "Associated, **not proven cause**."
       ]
     }
   },

@@ -1112,7 +1112,7 @@ topics.push({
         "**PMSMA** (2016): free, assured ANC by specialists on the **9th of every month** in the second and third trimesters; **extended PMSMA (2022)** gives high-risk women up to 3 additional visits with financial incentives for tracking. [MoHFW PMSMA 2022]",
         "**SUMAN** (Surakshit Matritva Aashwasan, October 2019): assured, dignified, respectful, free care for every woman and newborn, with **zero tolerance for preventable deaths**. [MoHFW SUMAN 2019]",
         "**Midwifery initiative (2018)**: **Nurse Practitioners in Midwifery** in midwifery-led care units at FRUs to reduce over-medicalisation and CS rates; first batches deployed from 2023. [MoHFW 2018]",
-        "**PMMVY** (MWCD): **₹5000** maternity benefit for the first child in instalments, and **₹6000 for a second girl child** (Mission Shakti, 2022). [MWCD 2022]",
+        "**PMMVY** (MWCD): **₹5000** maternity benefit for the first child in instalments, and **₹6000 for a second child if a girl** (Mission Shakti, 2022). [MWCD 2022]",
         "The family physician **registers early, identifies high-risk women**, ensures birth preparedness and the facility plan (L1, L2 or L3), gives **pre-referral treatment** and follows up mother and baby postnatally (see the Maternal Mortality topic for programme detail). [MoHFW 2016]",
         "Explain **JSY and JSSK entitlements** to every pregnant woman - many still pay for drugs, diagnostics and transport because they do not know they are free. [MoHFW 2013]",
       ],

@@ -1909,7 +1909,7 @@ topics.push({
         "**HIV PEP**: **tenofovir 300 mg + lamivudine 300 mg + dolutegravir 50 mg once daily for 28 days**, started as soon as possible and **within 72 hours**. [NACO 2021]",
         "**Bacterial STI (CDC)**: **ceftriaxone 500 mg IM once + doxycycline 100 mg twice daily for 7 days + metronidazole 500 mg twice daily for 7 days**; men omit metronidazole. [CDC 2021]",
         "**Pregnant**: replace doxycycline with **azithromycin 1 g once**. [CDC 2021]",
-        "**Simple Indian regimen** where injections are not available: azithromycin 1 g plus cefixime 400 mg single dose, with metronidazole. [NACO STI guidelines]",
+        "**Simple Indian regimen** where injections are not available: azithromycin 1 g plus cefixime 800 mg (400 mg in the 2014 kit) and metronidazole 2 g, all single oral doses. [NACO 2024]",
         "**Hepatitis B vaccine at 0, 1 and 6 months** if unvaccinated; add **HBIG 0.06 mL/kg IM** if the assailant is known to be HBsAg positive. [CDC 2021]",
         "**HPV vaccine** for the unvaccinated aged 9-26 years. [CDC 2021]",
         "Give an antiemetic, take metronidazole after alcohol has cleared, and **separate dolutegravir from iron, calcium and antacids** (2 hours before or 6 hours after them). [NACO 2021]",

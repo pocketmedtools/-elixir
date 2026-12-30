@@ -143,7 +143,7 @@ topics.push({
         "OA drugs: **topical NSAID** (diclofenac 1% gel 3-4 times daily) first for the knee and hand, then the lowest-dose **oral NSAID** with a PPI for the shortest time; **intra-articular corticosteroid** for flares. [NICE NG226 2022]",
         "**Acute gout flare**: start within 24 hours with **colchicine 1 mg then 0.5 mg after 1 hour** (low-dose regimen), or **naproxen 500 mg twice daily**, or **prednisolone 30-35 mg daily for 5 days**. [ACR 2020 gout; EULAR 2016]",
         "**Urate-lowering therapy** is indicated for 2 or more flares per year, tophi, radiographic damage, CKD stage 3 or worse, urate over 9 mg/dL or urolithiasis; **allopurinol** is first line. [ACR 2020 gout]",
-        "**Allopurinol** starts at **100 mg daily** (50 mg in CKD stage 4 or worse) and rises by 100 mg every 2-4 weeks to reach **serum urate under 6 mg/dL** (under 5 mg/dL with tophi); give colchicine **0.5 mg daily prophylaxis for 3-6 months**. [ACR 2020 gout]",
+        "**Allopurinol** starts at **100 mg daily** (50 mg in CKD stage 3 or worse) and rises by 100 mg every 2-4 weeks to reach **serum urate under 6 mg/dL** (under 5 mg/dL with tophi); give colchicine **0.5 mg daily prophylaxis for 3-6 months**. [ACR 2020 gout]",
         "**Suspected RA**: refer to a rheumatologist within **6 weeks** of symptom onset; methotrexate is the anchor drug and should start as soon as the diagnosis is made. [EULAR 2022 RA]",
         "**Methotrexate** starts at **7.5-15 mg once weekly** orally and is increased to **20-25 mg weekly** within 4-6 weeks, with **folic acid 5 mg weekly** on a different day. [EULAR 2022 RA; IRA]",
         "**Bridging glucocorticoid** (prednisolone up to 7.5-10 mg/day) may be used when starting a csDMARD, but should be tapered and stopped within **3 months**. [EULAR 2022 RA]",
@@ -294,7 +294,7 @@ topics.push({
         ["Naproxen", "250-500 mg orally twice daily with food", "Shortest time; gout flare 5-7 days", "GI bleed (add PPI), AKI, raised BP, avoid in CKD and heart failure"],
         ["Colchicine", "1 mg then 0.5 mg after 1 hour (flare); 0.5 mg once or twice daily (prophylaxis)", "Prophylaxis 3-6 months with ULT", "Diarrhoea; toxicity with clarithromycin, CYP3A4 inhibitors, CKD"],
         ["Prednisolone", "30-35 mg orally daily (gout flare); 12.5-25 mg daily (PMR)", "Gout 5 days; PMR slow taper over 1-2 years", "Hyperglycaemia, BP, osteoporosis; give calcium and vitamin D for long courses"],
-        ["Allopurinol", "Start 100 mg daily (50 mg in CKD stage 4 or worse)", "Increase 100 mg every 2-4 weeks to urate under 6 mg/dL; max 800-900 mg", "Rash, SJS/TEN, DRESS (HLA-B*58:01); interaction with azathioprine"],
+        ["Allopurinol", "Start 100 mg daily (50 mg in CKD stage 3 or worse)", "Increase 100 mg every 2-4 weeks to urate under 6 mg/dL; max 800-900 mg", "Rash, SJS/TEN, DRESS (HLA-B*58:01); interaction with azathioprine"],
         ["Febuxostat", "40 mg daily, up to 80 mg", "Second line if allopurinol fails or not tolerated", "Possible CV mortality signal (CARES); LFT rise"],
         ["Methotrexate", "7.5-15 mg once weekly orally, to 20-25 mg weekly; folic acid 5 mg weekly", "Titrate over 4-6 weeks; long term", "Cytopenia, hepatotoxicity, pneumonitis, teratogenic; avoid in eGFR under 30"],
         ["Hydroxychloroquine", "200-400 mg orally daily (5 mg/kg or less)", "Long term; onset 2-3 months", "Retinopathy (annual eye screen after 5 years), QT prolongation"],
@@ -378,7 +378,7 @@ topics.push({
       ],
       answer: 0,
       explanation:
-        "Two or more flares a year is a strong indication for urate-lowering therapy, and allopurinol is first line even in CKD: start low (100 mg, or 50 mg in stage 4 or worse) and titrate to a target urate under 6 mg/dL with 3-6 months of anti-inflammatory prophylaxis. A fixed 300 mg dose without monitoring ignores treat-to-target and raises hypersensitivity risk. Febuxostat is second line, and waiting for tophi lets joint damage progress.",
+        "Two or more flares a year is a strong indication for urate-lowering therapy, and allopurinol is first line even in CKD: start low (100 mg, or 50 mg in stage 3 or worse) and titrate to a target urate under 6 mg/dL with 3-6 months of anti-inflammatory prophylaxis. A fixed 300 mg dose without monitoring ignores treat-to-target and raises hypersensitivity risk. Febuxostat is second line, and waiting for tophi lets joint damage progress.",
       difficulty: "moderate",
     },
     {

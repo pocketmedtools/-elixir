@@ -794,7 +794,7 @@ const revision: RevisionSet = {
         ["Evidence", "By history; swabs to 96 h; paper bags; seal, label, chain of custody"],
         ["Pregnancy", "Levonorgestrel 1.5 mg at once; copper IUD within 5 days"],
         ["HIV", "TLD once daily for 28 days, within 72 h"],
-        ["STI", "Ceftriaxone 500 mg IM, doxycycline and metronidazole for 7 days"],
+        ["STI", "CDC: ceftriaxone 500 mg IM, doxycycline and metronidazole for 7 days; Indian oral: azithromycin 1 g + cefixime 800 mg + metronidazole 2 g"],
         ["Other", "Hepatitis B vaccine, HBIG if source positive, Td, HPV"],
         ["Mind", "Psychological first aid, suicide check; PTSD care after 1 month"],
         ["Law", "BNSS 184, 397; BNS 72, 200; POCSO 19, 21, 27"],

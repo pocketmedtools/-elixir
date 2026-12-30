@@ -229,7 +229,7 @@ const revision: RevisionSet = {
         ["CNS", "Subacute headache, VI palsy; CSF lymphocytes, protein high, glucose under 50%; **Xpert Ultra CSF**; MRI; **12 months + dexamethasone**."],
         ["Spine", "Thoracolumbar, gibbus, psoas abscess, paraplegia; **MRI + CT-guided biopsy**; 12 months; surgery for deficit or instability."],
         ["Genitourinary", "Sterile pyuria; **3-5 early-morning urines**; putty kidney, thimble bladder; endometrial biopsy; never treat on PCR alone."],
-        ["Steroid doses", "**Dexamethasone 0.4 mg/kg/day** week 1, reduce 0.1 weekly, then oral taper (total 6-8 weeks); IMPI prednisolone 120 mg tapering over 6 weeks."],
+        ["Steroid doses", "**Dexamethasone 0.4 mg/kg/day** week 1, reduce 0.1 weekly, then oral taper (total 6-8 weeks; ICMR 8-12); IMPI prednisolone 120 mg tapering over 6 weeks."],
         ["Paradoxical reaction", "Worsening after initial improvement in 10-25% of node TB; **continue ATT**, aspirate, exclude resistance, steroids if severe."],
         ["HIV", "ART within 2 weeks for most EPTB but **4-8 weeks delay in TBM**; LF-LAM if CD4 200 or less."],
         ["Exam traps", "TST/IGRA cannot diagnose active EPTB; serology banned; residual nodes at 6 months are not failure."],
@@ -332,7 +332,7 @@ const revision: RevisionSet = {
         {
           title: "Treatment - next steps",
           points: [
-            "**Dexamethasone** for HIV-negative TBM, tapered over 6-8 weeks.",
+            "**Dexamethasone** for HIV-negative TBM, tapered over 6-8 weeks (ICMR 8-12).",
             "Steroids may be used in **pericarditis** but avoided in HIV.",
             "Hydrocephalus needs **acetazolamide** or a shunt.",
             "Spine surgery for **deficit, instability or kyphosis**.",
@@ -370,7 +370,7 @@ const revision: RevisionSet = {
           rows: [
             ["HRZE fixed-dose combination", "Oral by weight band: 2-6 tablets daily", "2 months intensive", "Hepatitis, optic neuritis, gout"],
             ["HRE fixed-dose combination", "Oral by weight band daily", "4 months (10 in CNS/bone)", "Hepatitis, neuropathy"],
-            ["Dexamethasone", "0.4 mg/kg/day IV, cut by 0.1 weekly, then oral taper", "6-8 weeks (TBM)", "Hyperglycaemia; no benefit in HIV"],
+            ["Dexamethasone", "0.4 mg/kg/day IV, cut by 0.1 weekly, then oral taper", "6-8 weeks (TBM; ICMR 8-12)", "Hyperglycaemia; no benefit in HIV"],
             ["Prednisolone", "120 mg/day oral tapering (IMPI)", "6 weeks (pericarditis)", "Avoid in HIV"],
             ["Pyridoxine", "10 mg oral daily", "Whole course", "Prevents isoniazid neuropathy"],
           ],
@@ -415,7 +415,7 @@ const revision: RevisionSet = {
       "WHO 2021 / NACO 2021: ART within 2 weeks of ATT (TBM 4-8 weeks); TLD with dolutegravir 50 mg BD on rifampicin",
       "WHO 2024: urine LF-LAM for PLHIV with CD4 200 or less or serious illness",
       "MoHFW 2024: Ni-kshay Poshan Yojana Rs 1000/month, energy-dense nutrition for underweight, differentiated TB care",
-      "RATIONS trial (Lancet 2023): nutritional support for patients and household contacts",
+      "RATIONS trial 2023: nutritional support for household contacts (Lancet) and patients (Lancet Global Health)",
     ],
     master: {
       heading: "Master revision table - TB in special situations",

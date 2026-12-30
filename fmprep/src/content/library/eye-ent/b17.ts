@@ -237,7 +237,7 @@ topics.push({
         "Explain that **chalazion is not contagious** and not a cancer in the usual case, but the same-site return must be shown again. [Standard teaching]",
         "Under **Ayushman Bharat**, basic eye and ENT care is part of the expanded package at **Ayushman Arogya Mandirs**; lid lumps with red flags go up the NPCBVI referral chain. [Standard teaching]",
         "**Update - Demodex**: **lotilaner 0.25% eye drops** were approved by the US FDA in 2023; a 2025 expert Delphi panel (DEPTH) made it first line for Demodex blepharitis and reached **no consensus on tea tree oil**. Check Indian availability before prescribing. [DEPTH consensus 2025]",
-        "**Update - evidence**: the internal hordeolum Cochrane review still rests on **zero trials**, and the American Academy of Ophthalmology blepharitis guideline was reissued by its 2022-2023 panel. [Cochrane 2017]",
+        "**Update - evidence**: the internal hordeolum Cochrane review still rests on **zero trials**, so no drug or compress schedule can be called proven. [Cochrane 2017]",
         "**Viva - 'Which direction is the incision?'** Vertical on the conjunctiva (parallel to the glands); horizontal on the skin (parallel to the margin). [Standard teaching]",
         "**Viva - 'Why no antibiotic in chalazion?'** It is a sterile lipogranuloma; the antibiotic has nothing to kill, and doxycycline in recurrent cases acts on meibum and inflammation. [Standard teaching]",
         "**Common mistakes**: calling chalazion an infection, missing lid eversion, forgetting histology, prescribing steroid-antibiotic drops for weeks, and incising a hard unripe stye. [Standard teaching]",

@@ -25,7 +25,7 @@ const revision: RevisionSet = {
         ["Alternatives", "Third drug ATV/r, DRV/r, LPV/r or RAL; **AZT backbone if CrCl under 50**; **never nevirapine**."],
         ["Hepatitis B", "Known responder - nothing; unvaccinated + positive source - **HBIG 0.06 mL/kg + vaccine**; non-responder x2 - HBIG twice."],
         ["Hepatitis C", "No PEP; **HCV RNA at 3-6 weeks**, anti-HCV at 4-6 months; DAA cure if infected."],
-        ["Tests and follow-up", "Baseline HIV, HBsAg, anti-HBs, anti-HCV, creatinine, pregnancy; HIV at **3 months** (NACO adds 6 weeks, 6 months); condoms, no blood donation."],
+        ["Tests and follow-up", "Baseline HIV, HBsAg, anti-HBs, anti-HCV, creatinine, pregnancy; HIV at **3 months** (NACO: 6 weeks, 3 and 6 months); condoms, no blood donation."],
         ["Special groups", "Pregnancy - TLD safe; CKD - AZT; rifampicin - **DTG 50 mg BD**; metformin max about 1000 mg/day."],
         ["Prevention", "**Never recap**; white puncture-proof sharps container (**BMW Rules 2016**); safety devices; HBV vaccine for all staff; 24x7 PEP box."],
       ],
@@ -189,7 +189,7 @@ const revision: RevisionSet = {
           heading: "Risk by virus",
           columns: ["Virus", "Needlestick risk", "Prophylaxis", "Follow-up test"],
           rows: [
-            ["HIV", "0.3%", "TLD 28 days", "HIV at 3 months"],
+            ["HIV", "0.3%", "TLD 28 days", "HIV at 3 months (NACO: 6 weeks, 3 and 6 months)"],
             ["Hepatitis B", "Up to 30% clinical, 62% seroconversion", "HBIG plus vaccine by status", "Anti-HBs; HBsAg at 6 months"],
             ["Hepatitis C", "0.2% (older 1.8%)", "None", "HCV RNA at 3-6 weeks"],
           ],

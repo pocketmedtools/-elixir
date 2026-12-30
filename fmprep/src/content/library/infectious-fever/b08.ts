@@ -666,7 +666,7 @@ topics.push({
         "**HSV encephalitis**: **acyclovir 10 mg/kg IV 8-hourly** (infused over 1 hour, with good hydration, dose by ideal body weight and adjusted for creatinine clearance) for **14 days, 21 days if immunocompromised**; repeat CSF PCR at the end if still unwell and continue until negative. [ABN/BIA 2012]",
         "**Neonatal HSV**: acyclovir **20 mg/kg IV 8-hourly for 21 days**; children 3 months-12 years **500 mg/m2 8-hourly**. [IDSA 2008]",
         "**Autoimmune encephalitis**: first-line **methylprednisolone 1 g IV daily for 5 days**, **IVIG 2 g/kg over 5 days** or plasma exchange; second-line **rituximab** or cyclophosphamide if no response by 2 weeks; **remove the teratoma**. [Dalmau 2019]",
-        "**TBM**: start ATT on clinical suspicion - **NTEP: 2 months HRZE then 10 months HRE (12 months total)** at weight-band doses - plus **dexamethasone** (Thwaites): 0.4 mg/kg/day IV for stage II-III (0.3 mg/kg for stage I) tapered over **6-8 weeks**; obstructive hydrocephalus needs **VP shunt or endoscopic third ventriculostomy**. [NTEP 2025]",
+        "**TBM**: start ATT on clinical suspicion - **NTEP: 2 months HRZE then 10 months HRE (12 months total)** at weight-band doses - plus **dexamethasone** (Thwaites): 0.4 mg/kg/day IV for stage II-III (0.3 mg/kg for stage I) tapered over **6-8 weeks** (ICMR workflow 8-12 weeks); obstructive hydrocephalus needs **VP shunt or endoscopic third ventriculostomy**. [NTEP 2025]",
         "**Cryptococcal meningitis (WHO 2022)**: induction with a **single dose of liposomal amphotericin B 10 mg/kg** plus **14 days of flucytosine 100 mg/kg/day** (4 divided doses) and **fluconazole 1200 mg/day**; then consolidation fluconazole **800 mg/day for 8 weeks**, maintenance **200 mg/day**. [WHO 2022]",
         "Where liposomal amphotericin is unavailable (common in Indian district hospitals): **amphotericin B deoxycholate 1 mg/kg/day plus flucytosine for 1 week**, then fluconazole 1200 mg/day for week 2; give saline preloading and potassium and magnesium supplements. [WHO 2022]",
         "**Raised ICP in crypto**: if opening pressure is **25 cm H2O or more** or symptoms, do **therapeutic LPs** daily to reduce pressure by 50% or below 20 cm; **steroids, acetazolamide and mannitol are not used**. [WHO 2022]",
@@ -748,7 +748,7 @@ topics.push({
       rows: [
         ["Acyclovir", "10 mg/kg IV 8-hourly over 1 h (neonate 20 mg/kg; child 500 mg/m2)", "14 days; 21 days if immunocompromised or neonate; repeat PCR", "Crystal nephropathy (hydrate), neurotoxicity in renal failure; adjust for CrCl"],
         ["HRZE then HRE (NTEP weight bands)", "Isoniazid 5, rifampicin 10, pyrazinamide 25, ethambutol 15 mg/kg daily oral", "2 months HRZE + 10 months HRE (12 months)", "Hepatitis, peripheral neuropathy (add pyridoxine), optic neuritis, gout, drug interactions"],
-        ["Dexamethasone (TBM)", "0.4 mg/kg/day IV stage II-III; 0.3 mg/kg/day stage I", "IV 4 weeks then oral taper over 4 weeks (6-8 weeks total)", "Hyperglycaemia, GI bleed; benefit unproven in HIV-positive (ACT HIV 2023)"],
+        ["Dexamethasone (TBM)", "0.4 mg/kg/day IV stage II-III; 0.3 mg/kg/day stage I", "IV 4 weeks then oral taper over 4 weeks (6-8 weeks total; ICMR 8-12)", "Hyperglycaemia, GI bleed; benefit unproven in HIV-positive (ACT HIV 2023)"],
         ["Liposomal amphotericin B", "10 mg/kg IV single dose (induction)", "Once, with flucytosine and fluconazole for 14 days", "Infusion reactions, hypokalaemia, nephrotoxicity (less than deoxycholate)"],
         ["Amphotericin B deoxycholate", "1 mg/kg/day IV with 1 L saline preload", "7 days with flucytosine (if liposomal unavailable)", "Nephrotoxicity, hypokalaemia, hypomagnesaemia, anaemia, rigors"],
         ["Flucytosine", "100 mg/kg/day oral in 4 divided doses", "14 days (induction)", "Marrow suppression, hepatitis; reduce in renal failure"],
@@ -937,7 +937,7 @@ topics.push({
         {
           heading: "Management",
           points: [
-            "NTEP 2HRZE + 10HRE (12 months); dexamethasone 0.4 mg/kg/day (0.3 in stage I) tapered over 6-8 weeks.",
+            "NTEP 2HRZE + 10HRE (12 months); dexamethasone 0.4 mg/kg/day (0.3 in stage I) tapered over 6-8 weeks (ICMR 8-12 weeks).",
             "Hydrocephalus: VP shunt or ETV; manage sodium, seizures, nutrition; ART 4-8 weeks after ATT in HIV.",
           ],
         },

@@ -77,7 +77,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Tuberculosis**: symptom screening of all attendees and **active case finding** in vulnerable groups, with **upfront NAAT (CBNAAT or TrueNat)** for every presumptive case, and the **100-day TB Mukt Bharat Abhiyaan (December 2024)** added chest X-ray screening (including handheld AI X-ray) of high-risk people. [MoHFW 2024]",
           "**Sickle cell disease**: the **National Sickle Cell Anaemia Elimination Mission (July 2023)** aims to screen **7 crore people aged 0-40 in tribal areas** by 2025-26 with point-of-care tests and issue genetic status cards. [MoHFW 2024]",
           "**Antenatal screening** covers Hb, blood group and Rh, urine protein and sugar, BP, **HIV, syphilis and HBsAg** (triple elimination), and **GDM by the DIPSI test - 75 g glucose non-fasting, 2-hour value 140 mg/dL or more** - at first visit and again at 24-28 weeks. [MoHFW 2024]",
-          "**Newborn and child screening under RBSK** covers the **4 Ds - defects at birth, diseases, deficiencies and developmental delays including disability** (32 conditions), with universal newborn hearing and congenital hypothyroidism screening where available. [MoHFW 2024]",
+          "**Newborn and child screening under RBSK** covers the **4 Ds - defects at birth, diseases, deficiencies and developmental delays including disability** (32 conditions; 30 in 2013, widened by RBSK 2.0 in 2026), with universal newborn hearing and congenital hypothyroidism screening where available. [MoHFW 2024]",
         ],
       },
       {
@@ -1023,7 +1023,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Vitamin A prophylaxis** gives **1 lakh IU at 9 months with MR-1** and **2 lakh IU every 6 months to 5 years - 9 doses**. [Park 28e]",
           "**NIDDCP** (National Iodine Deficiency Disorders Control Programme, 1992, from the 1962 National Goitre Control Programme) relies on **universal salt iodisation - 30 ppm at production, 15 ppm at consumer level**; **94.3% of households** now use adequately iodised salt. [NFHS-5 2021]",
           "**Food fortification**: FSSAI standards (+F logo) for rice and wheat flour (iron, folic acid, B12), oil and milk (vitamins A and D) and **double fortified salt**, and **fortified rice through PDS, ICDS and PM POSHAN was universalised by March 2024** and extended to 2028. [FSSAI 2024]",
-          "Related schemes: **MAA (2016)** for breastfeeding promotion, **Nutrition Rehabilitation Centres** for complicated SAM, and **PMMVY** maternity benefit of **Rs 5,000 for the first child and Rs 6,000 for a second girl child** (PMMVY 2.0, 2022). [MoWCD 2022]",
+          "Related schemes: **MAA (2016)** for breastfeeding promotion, **Nutrition Rehabilitation Centres** for complicated SAM, and **PMMVY** maternity benefit of **Rs 5,000 for the first child and Rs 6,000 for a second child if a girl** (PMMVY 2.0, 2022). [MoWCD 2022]",
         ],
       },
       {

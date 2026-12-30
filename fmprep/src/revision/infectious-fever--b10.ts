@@ -674,7 +674,7 @@ const revision: RevisionSet = {
         ["Investigations", "Tissue or fluid for **Xpert Ultra, culture, histology**; chest X-ray; **ADA over 40 U/L** pleural and pericardial; MRI spine; 3-5 early-morning urines."],
         ["Treatment - standard", "**2HRZE + 4HRE** by weight-band FDC (H5, R10, Z25, E15 mg/kg); pyridoxine if at risk; Ni-kshay support."],
         ["Treatment - extended", "**Spine and bone 9-12 months; CNS 12 months (2HRZE + 10HRE)**."],
-        ["Steroids", "**TBM dexamethasone 0.4 mg/kg/day tapered over 6-8 weeks** (HIV-negative); pericarditis prednisolone if HIV-negative (IMPI); none for pleural or nodal TB."],
+        ["Steroids", "**TBM dexamethasone 0.4 mg/kg/day tapered over 6-8 weeks** (ICMR 8-12 weeks; HIV-negative); pericarditis prednisolone if HIV-negative (IMPI); none for pleural or nodal TB."],
         ["Procedures", "Aspirate cold abscess from above; pericardiocentesis for tamponade; pericardiectomy if no response at 4-8 weeks; middle-path spinal surgery; ureteric stent; VP shunt."],
         ["Special groups", "HIV: ART within 2 weeks but **delay 4-8 weeks in TBM**; pregnancy HRZE safe; CKD Z and E thrice weekly; children 4-month regimen for non-severe TB."],
         ["Complications", "Paradoxical reaction 20-25% (not failure); constriction; paraplegia and kyphosis; ureteric stricture; infertility; TBM 20-30% mortality."],
@@ -797,7 +797,7 @@ const revision: RevisionSet = {
         {
           title: "Inpatient / emergency care",
           points: [
-            "TBM: **dexamethasone 0.4 mg/kg/day**, tapered over 6-8 weeks.",
+            "TBM: **dexamethasone 0.4 mg/kg/day**, tapered over 6-8 weeks (ICMR 8-12).",
             "Tamponade: urgent **pericardiocentesis**.",
             "Constriction not better at 4-8 weeks: **pericardiectomy**.",
             "Cord compression: **MRI and spinal surgeon** today.",
@@ -834,7 +834,7 @@ const revision: RevisionSet = {
             ["Rifampicin", "10 mg/kg oral daily, max 600 mg", "As isoniazid", "Hepatitis, orange urine, drug interactions"],
             ["Pyrazinamide", "25 mg/kg oral daily", "2 months", "Hepatitis, gout, arthralgia"],
             ["Ethambutol", "15 mg/kg oral daily", "Whole course", "Optic neuritis; check vision"],
-            ["Dexamethasone (TBM)", "0.4 mg/kg/day IV (grade II-III)", "Taper over 6-8 weeks", "Hyperglycaemia; no benefit in HIV"],
+            ["Dexamethasone (TBM)", "0.4 mg/kg/day IV (grade II-III)", "Taper over 6-8 weeks (ICMR 8-12 weeks)", "Hyperglycaemia; no benefit in HIV"],
             ["Prednisolone (pericarditis)", "120 mg/day, tapered", "6 weeks", "HIV-negative only; cancer risk in HIV"],
             ["Pyridoxine", "10-25 mg oral daily", "Whole course", "For diabetes, HIV, pregnancy, alcohol"],
           ],

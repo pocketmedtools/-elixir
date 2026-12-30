@@ -1244,7 +1244,7 @@ const topics: Topic[] = [
           "Risk factors are **poverty, overcrowding, poor housing, undernutrition and poor access to care** for sore throat - ARF is a disease of social deprivation. [Park 28e]",
           "India has high-risk pockets, so Indian children are classified as a **moderate-to-high risk population** under the 2015 Jones revision. [AHA Jones 2015]",
           "**Juvenile mitral stenosis** - severe, symptomatic MS before the age of 20 - is characteristic of the Indian subcontinent because of early and repeated attacks. [Harrison 22e]",
-          "RHD is one of the **30 conditions screened under Rashtriya Bal Swasthya Karyakram (RBSK)** and its adult consequences are managed under the **NP-NCD** (formerly NPCDCS). [MoHFW RBSK 2021]",
+          "RHD is one of the **conditions screened under Rashtriya Bal Swasthya Karyakram (RBSK; 30 in 2013, now 32, widened by RBSK 2.0 in 2026)** and its adult consequences are managed under the **NP-NCD** (formerly NPCDCS). [MoHFW RBSK 2021]",
         ],
       },
       {

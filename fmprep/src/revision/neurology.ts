@@ -1248,7 +1248,7 @@ const revision: RevisionSet = {
           points: [
             "Duration: meningococcus 5-7 days, pneumococcus 10-14 days, Listeria at least 21 days.",
             "**TBM: 12 months of ATT**, 2HRZE then 10 months HRE, started on clinical suspicion.",
-            "**Steroids for every stage of TBM**, tapered over 6-8 weeks.",
+            "**Steroids for every stage of TBM**, tapered over 6-8 weeks (ICMR 8-12).",
             "TBM with HIV: start ATT first and **defer ART for 4-8 weeks**.",
             "Cryptococcal: **liposomal amphotericin 10 mg/kg once** plus flucytosine and fluconazole for 14 days.",
             "Neurocysticercosis: **albendazole with steroid cover**; none for calcified cysts.",
@@ -1344,7 +1344,7 @@ const revision: RevisionSet = {
         ["Investigations", "**Blood cultures first**; CT before LP only if GCS under 10 or falling, focal deficit, papilloedema, new seizures, immunocompromise; CSF cells, protein, **CSF/blood glucose**, Gram, culture, **Xpert Ultra**, ADA (over 10), PCR, CrAg; MRI for NCC."],
         ["Diagnostic criteria", "Bacterial: **neutrophils, protein high, glucose ratio under 0.4**; TB: **lymphocytes, protein 1-5 g/L, ratio under 0.5**, basal enhancement, hydrocephalus; NCC: **cyst with scolex (dot-in-cyst)**, Del Brutto criteria."],
         ["Treatment - first line", "Bacterial: **dexamethasone 10 mg (0.15 mg/kg) 6-hourly for 4 days with/before first antibiotic + ceftriaxone 2 g IV 12-hourly** (child 100 mg/kg/day, max 4 g) within 1 hour; add **ampicillin 2 g 4-hourly** for Listeria risk; vancomycin if resistant pneumococcus."],
-        ["Treatment - escalation", "TBM: **2HRZE + 10HR(E) = 12 months daily** + **dexamethasone 0.3-0.4 mg/kg/day tapered over 6-8 weeks**; children option **6HRZEto**; HSV - **acyclovir 10 mg/kg 8-hourly 14-21 days**; cryptococcal - **liposomal AmB 10 mg/kg single + flucytosine + fluconazole 14 days**."],
+        ["Treatment - escalation", "TBM: **2HRZE + 10HR(E) = 12 months daily** + **dexamethasone 0.3-0.4 mg/kg/day tapered over 6-8 weeks** (ICMR 8-12 weeks); children option **6HRZEto**; HSV - **acyclovir 10 mg/kg 8-hourly 14-21 days**; cryptococcal - **liposomal AmB 10 mg/kg single + flucytosine + fluconazole 14 days**."],
         ["Devices / procedures", "Pre-referral **ceftriaxone 2 g IV/IM** or benzylpenicillin 2.4 g; **therapeutic LP** in cryptococcal (pressure under 20 cm H2O); **VP shunt/ETV** for TBM hydrocephalus; NCC - **albendazole 15 mg/kg/day 10-14 days** (+ praziquantel 50 mg/kg if over 2 cysts) under **steroid cover**."],
         ["Special groups", "**Pregnancy**: ceftriaxone + ampicillin, HRZE safe, avoid streptomycin, albendazole in first trimester; neonates - cefotaxime + ampicillin; **HIV-TBM - defer ART 4-8 weeks**; cryptococcal - ART after 4-6 weeks."],
         ["Complications", "**Deafness** (hearing test), seizures, hydrocephalus, SIADH, infarcts, cognitive impairment, visual loss; TBM paradoxical reaction; NCC encephalitis; ATT hepatitis, ethambutol optic neuritis."],

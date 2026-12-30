@@ -190,7 +190,7 @@ const revision: RevisionSet = {
         ["Launch", "February 2013, National Health Mission"],
         ["Age", "Birth to 18 years"],
         ["4Ds", "Defects at birth, Deficiencies, Diseases, Developmental delays and Disability"],
-        ["Number", "30 conditions in 2013; expanded in RBSK 2.0 (2026)"],
+        ["Number", "30 conditions in 2013, now 32; expanded in RBSK 2.0 (2026)"],
         ["At birth", "Facility staff; ASHA at home to 6 weeks"],
         ["6 weeks to 6 years", "Mobile team at anganwadi, at least twice a year"],
         ["6-18 years", "Mobile team at government schools, at least once a year"],

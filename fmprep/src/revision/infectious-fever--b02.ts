@@ -696,7 +696,7 @@ revision["infectious-fever-hospital-acquired-infection"] = {
         { label: "HIV risk: start TLD", detail: "Within 72 hours, ideally 2 hours; 28 days", tone: "good" },
         { label: "HBV: check vaccination and anti-HBs", detail: "Unvaccinated: HBIG 0.06 mL/kg + vaccine", tone: "decision" },
         { label: "HCV: no PEP, follow-up testing", detail: "HCV RNA at 3 weeks or later; anti-HCV at 6 months", tone: "neutral" },
-        { label: "Follow-up HIV tests", detail: "6 weeks, 3 months, 6 months", tone: "neutral" },
+        { label: "Follow-up HIV tests", detail: "6 weeks, 3 and 6 months (WHO 2024: 3 months)", tone: "neutral" },
       ],
     },
     {

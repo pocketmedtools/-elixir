@@ -970,7 +970,7 @@ topics.push({
     "Guidelines for Programmatic Management of TB Preventive Treatment in India, NTEP, MoHFW, 2021",
     "National TB Prevalence Survey in India 2019-2021, ICMR and MoHFW, 2022",
     "India TB Report 2024, Central TB Division, MoHFW",
-    "Bhargava A et al. Nutritional support for adult patients with pulmonary tuberculosis and household contacts (RATIONS). Lancet 2023",
+    "Bhargava A et al. Nutritional supplementation to prevent tuberculosis incidence in household contacts (RATIONS). Lancet 2023; patient cohort in Lancet Global Health 2023",
     "Sterling TR et al. Three months of rifapentine and isoniazid for latent tuberculosis infection (PREVENT TB). N Engl J Med 2011",
   ],
 });
@@ -1616,7 +1616,7 @@ topics.push({
         "**Neonates and infants**: any fever with rash under 3 months is admitted; **SSSS** in neonates and young children; maternal varicella 5 days before to 2 days after delivery needs VZIG for the baby. [Harrison 22e]",
         "**Immunocompromised and HIV**: disseminated varicella or zoster, atypical measles without rash, disseminated fungal nodules (cryptococcus, histoplasma, talaromyces in North-East India) - biopsy early. [Harrison 22e]",
         "**Elderly**: drug eruptions dominate because of polypharmacy; **herpes zoster** and SCAR mortality are higher. [Harrison 22e]",
-        "**CKD**: allopurinol SCAR risk is higher - start low (50-100 mg) and consider HLA-B 58:01 screening where available. [ACR 2020]",
+        "**CKD**: allopurinol SCAR risk is higher - start low (50 mg in stage 3 or worse) and consider HLA-B 58:01 screening where available. [ACR 2020]",
       ],
     },
     {

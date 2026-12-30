@@ -120,6 +120,127 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "neurology-leprosy-neuropathy": {
+    checked: "2026-12",
+    updated: [
+      "NLEP 2025: revised classification and three-drug MDT for PB as well as MB from 1 April 2025",
+      "TENLEP 2017: 20 weeks of prednisolone is as good as 32 weeks and safer",
+      "WHO SEARO 2020 technical guidance is the current document on reactions and disability prevention",
+    ],
+    master: {
+      heading: "Leprous neuropathy on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "M. leprae and immune damage to skin nerves and superficial trunks"],
+        ["Pattern", "Mononeuritis multiplex; symmetrical in LL; sometimes no skin lesion"],
+        ["Mechanism", "PGL-1 binds laminin-2; oedema in a tight sheath; ischaemia; fibrosis"],
+        ["Order of loss", "Temperature, pain, touch; reflexes and position sense spared until late"],
+        ["Nerves", "Ulnar, posterior tibial, common peroneal, median, facial, radial"],
+        ["Tests", "Palpate, VMT, pen or monofilament, eye closure, nerve chart"],
+        ["Emergency", "Any new loss under 6 months, painful or silent"],
+        ["Steroid", "Prednisolone 40 mg daily, up to 1 mg/kg, taper over about 20 weeks"],
+        ["Never", "Stop MDT for a reaction"],
+        ["Local care", "Padded splint, then exercises; foot-drop brace"],
+        ["Self-care", "Inspect, soak, oil, protect; MCR footwear; blink and shield eyes"],
+        ["Surgery", "Decompress abscess; tendon transfer once stable for 6-12 months"],
+        ["Follow-up", "Monthly nerve test on MDT; every 2 weeks on steroid"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Numb hand or foot: is it leprosy?",
+        steps: [
+          { label: "Numbness, weakness or painless injury", detail: "Ask duration in weeks" },
+          { label: "Inspect skin and palpate all nerves", tone: "decision", detail: "Patch or thick nerve with matching loss confirms leprosy" },
+          { label: "Check reflexes", tone: "decision", detail: "Preserved: leprosy. Absent: look for diabetes, B12, alcohol, CMT" },
+          { label: "Chart VMT, sensation and WHO grade", detail: "Two eyes, two hands, two feet" },
+          { label: "Smear; biopsy sensory nerve if doubtful", detail: "Ultrasound or NCS where available" },
+          { label: "Start MDT and look for recent loss", tone: "good", detail: "New loss under 6 months also needs steroid" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Management of neuritis and recent nerve loss",
+        steps: [
+          { label: "Continue MDT", detail: "Three drugs for both PB and MB in India" },
+          { label: "Prednisolone 40 mg every morning", tone: "warn", detail: "Up to 1 mg/kg; screen glucose, BP, TB; deworm" },
+          { label: "Splint the limb at rest", detail: "Then passive and active exercises" },
+          { label: "Review every 2 weeks", tone: "decision", detail: "Same nerve chart; no gain by about 4 weeks: refer" },
+          { label: "Taper to 5 mg by weeks 19-20", tone: "good", detail: "Restart higher if function falls" },
+          { label: "Surgery", detail: "Abscess or failure: decompress. Stable palsy: tendon transfer" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Nerve problem in leprosy: which arm?",
+        root: "Pain, tenderness or loss of function",
+        arms: [
+          { label: "Painful or tender nerve", tone: "warn", steps: ["Acute neuritis", "Prednisolone and splint"] },
+          { label: "New loss, no pain, under 6 months", tone: "warn", steps: ["Silent neuropathy", "Prednisolone as for neuritis"] },
+          { label: "Stable loss over 6 months", steps: ["Self-care, footwear, brace", "Reconstructive surgery"] },
+          { label: "Burning pain, stable chart", steps: ["Neuropathic pain", "Amitriptyline or gabapentin"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["**Nerve damage** is the reason leprosy disables.", "**Silent neuropathy** is new loss of function without pain or tenderness.", "**Recent** means under **6 months** and may be reversible.", "India reported **91,783** of the world's 167,356 new cases in 2025."] },
+        { title: "Pathophysiology", points: ["M. leprae enters the **Schwann cell** through PGL-1 and laminin-2.", "It prefers **cool, superficial** nerve segments.", "Swelling inside a tight nerve sheath causes **ischaemia**.", "**Heat and cold** sense go first, position sense last."] },
+        { title: "Classification that matters", points: ["Usual pattern is **mononeuritis multiplex**.", "**Pure neuritic leprosy** has no skin lesion.", "WHO counts **nerve involvement as multibacillary**.", "WHO grade **1** is anaesthesia; grade **2** is visible damage.", "**EHF score** runs from 0 to 12."] },
+        { title: "Examination", points: ["**Ulnar**: above and behind the medial epicondyle.", "**Common peroneal**: neck of the fibula.", "**Posterior tibial**: behind the medial malleolus.", "Test eye closure, little finger, thumb, wrist and foot power.", "**Reflexes are preserved**, unlike diabetic neuropathy."] },
+        { title: "Differential diagnosis", points: ["**Diabetes**: stocking loss, absent ankle jerks, thin nerves.", "**Charcot-Marie-Tooth**: family history, high arch, no patch.", "**Vasculitis**: painful and stepwise with raised ESR.", "**Syringomyelia**: lost arm reflexes and leg long tract signs."] },
+        { title: "Investigations", points: ["The **nerve chart** is the best test.", "**Slit-skin smear** may be negative in nerve-only disease.", "**Ultrasound** shows a swollen nerve or abscess.", "Before steroids, check **glucose, blood pressure and TB**.", "Biopsy only a **sensory, already damaged** nerve."] },
+        { title: "Treatment - first line", points: ["**Never stop MDT** during neuritis.", "**Prednisolone 40 mg daily**, up to 1 mg/kg.", "Taper over about **20 weeks**, reaching 5 mg in weeks 19-20.", "**Splint** the limb, then start exercises.", "Treat silent loss under 6 months in the same way."] },
+        { title: "Treatment - next steps", points: ["No gain by about **4 weeks**: refer.", "**Nerve abscess** needs surgical drainage.", "Late burning pain: **amitriptyline 10-25 mg at night**.", "Foot drop: brace, then **tibialis posterior transfer**.", "Operate only after 6-12 months of stable palsy."] },
+        { title: "Referral and follow-up", points: ["Test nerves **monthly on MDT** and every 2 weeks on steroid.", "Soak about **20 minutes**, rub gently, then oil daily.", "Use **MCR footwear** and check inside before wearing.", "A red eye or weak eye closure needs **same-day referral**."] },
+        { title: "Latest updates", points: ["**1 April 2025**: three-drug MDT for PB and a revised classification.", "**TENLEP 2017**: 20 weeks equals 32 weeks, with fewer serious harms.", "**NSP 2023-27** aims for zero transmission by 2027."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Prednisolone", "40 mg oral daily, up to 1 mg/kg", "Taper over about 20 weeks", "Diabetes, TB, strongyloides"],
+            ["MDT", "Rifampicin 600 mg + clofazimine 300 mg monthly; clofazimine 50 mg + dapsone 100 mg daily", "PB 6 months, MB 12 months", "Hepatitis, dark skin, haemolysis"],
+            ["Amitriptyline", "10-25 mg oral at night", "Raise slowly", "Sedation, retention"],
+            ["Gabapentin", "300 mg oral at night, raise to three times daily", "Review at 8 weeks", "Dizziness; reduce in CKD"],
+          ],
+        },
+        {
+          heading: "Nerve, deformity and test",
+          columns: ["Nerve", "Deformity", "Test"],
+          rows: [
+            ["Ulnar", "Claw of ring and little fingers", "Little finger abduction"],
+            ["Median", "Ape thumb", "Thumb abduction"],
+            ["Radial", "Wrist drop", "Wrist extension"],
+            ["Common peroneal", "Foot drop", "Dorsiflexion"],
+            ["Posterior tibial", "Numb sole, claw toes", "Monofilament on sole"],
+            ["Facial", "Lagophthalmos", "Tight eye closure"],
+          ],
+        },
+        {
+          heading: "Leprosy versus diabetes",
+          columns: ["Feature", "Leprosy", "Diabetes"],
+          rows: [
+            ["Pattern", "Patchy", "Stocking"],
+            ["Nerve", "Thick", "Normal"],
+            ["Ankle jerk", "Present", "Absent"],
+            ["Skin patch", "Often present", "Absent"],
+          ],
+        },
+      ],
+      remember: [
+        "**Six and twenty**: loss under 6 months, steroid for 20 weeks.",
+        "Painless is not harmless.",
+        "Numb hand, normal reflexes: feel the ulnar nerve.",
+        "Thick nerves: **LANCAR** - Leprosy, Amyloid, Neurofibromatosis, CMT/CIDP, Acromegaly, Refsum.",
+        "Never stop MDT in a reaction.",
+        "Soak, scrape, smear every day.",
+        "Commonest trunk is ulnar; the numb sole is posterior tibial.",
+      ],
+    },
+  },
 };
 
 export default revision;

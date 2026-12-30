@@ -1776,7 +1776,7 @@ const revision: RevisionSet = {
         {
           title: "Treatment - first line",
           points: [
-            "**Kit 1 (grey)** for discharge: cefixime 400 mg plus azithromycin 1 g, single dose.",
+            "**Kit 1 (grey)** for discharge: cefixime 800 mg plus azithromycin 1 g, single dose.",
             "WHO 2024 prefers **ceftriaxone 1 g IM** for gonorrhoea and doxycycline 7 days for chlamydia.",
             "**Kit 3 (white)** for non-herpetic ulcer: benzathine penicillin 2.4 MU IM plus azithromycin 1 g.",
             "**Kit 5 (red)** for herpes: aciclovir 400 mg three times daily for 7 days.",
@@ -1833,7 +1833,7 @@ const revision: RevisionSet = {
           rows: [
             ["Benzathine penicillin G", "2.4 MU deep IM (1.2 MU each buttock)", "Once; weekly x 3 for late latent", "Jarisch-Herxheimer, rare anaphylaxis"],
             ["Ceftriaxone", "1 g IM single dose (WHO 2024)", "Once", "Injection pain; dilute in lidocaine"],
-            ["Cefixime", "400 mg orally", "Single dose", "Diarrhoea, rash"],
+            ["Cefixime", "800 mg orally (400 mg in 2014 kit)", "Single dose", "Diarrhoea, rash"],
             ["Azithromycin", "1 g orally, empty stomach", "Single dose", "Nausea, QT prolongation"],
             ["Doxycycline", "100 mg twice daily orally", "7 days chlamydia; 21 days LGV", "Oesophagitis, photosensitivity; not pregnancy"],
             ["Aciclovir", "400 mg three times daily orally", "7-10 days first; 5 days recurrence", "Reduce in renal impairment"],
@@ -1855,7 +1855,7 @@ const revision: RevisionSet = {
           heading: "NACO colour-coded kits",
           columns: ["Kit and colour", "Syndrome", "Contents"],
           rows: [
-            ["Kit 1 Grey", "Urethral or cervical discharge", "Cefixime 400 mg plus azithromycin 1 g"],
+            ["Kit 1 Grey", "Urethral or cervical discharge", "Cefixime 800 mg plus azithromycin 1 g"],
             ["Kit 2 Green", "Vaginitis", "Secnidazole 2 g plus fluconazole 150 mg"],
             ["Kit 3 White", "Non-herpetic genital ulcer", "Benzathine penicillin 2.4 MU plus azithromycin 1 g"],
             ["Kit 4 Blue", "Ulcer with penicillin allergy", "Doxycycline 15 days plus azithromycin 1 g"],
@@ -1889,7 +1889,7 @@ const revision: RevisionSet = {
         ["Key history (OPD)", "Private confidential **5 Ps** (partners, practices, protection, past STI, pregnancy); last contact and onset; painful vs painless, vesicles first; recurrence (herpes/FDE); discharge amount; scrotal pain (torsion); anal sex; rash, headache, eye/ear symptoms; penicillin allergy; child - POCSO."],
         ["Key examination", "Chaperone; ulcer number, edge, base, **induration, tenderness**; nodes - rubbery bilateral (syphilis), **suppurating unilateral bubo (chancroid)**, **groove sign (LGV)**, pseudobubo (donovanosis); milk urethra; testes; palms/soles rash, condylomata lata; HIV signs."],
         ["Minimal investigations", "**Gram stain: Gram-negative intracellular diplococci**; 2+ polymorphs/oil field without GNID = NGU; **RPR/VDRL + TPHA** (quantitative titre before treatment; prozone, window period); **HIV, HBsAg, anti-HCV**; NAAT first-void urine; DGM, Tzanck/HSV PCR; biopsy if not healed in 4-6 weeks."],
-        ["Treatment - discharge", "**Kit 1 grey: cefixime 400 mg + azithromycin 1 g stat**; **WHO 2024: ceftriaxone 1 g IM** for gonorrhoea (CDC 500 mg), **doxycycline 100 mg BD 7 days** for chlamydia; persistent - metronidazole 2 g, then doxycycline + moxifloxacin for M. genitalium."],
+        ["Treatment - discharge", "**Kit 1 grey: cefixime 800 mg + azithromycin 1 g stat**; **WHO 2024: ceftriaxone 1 g IM** for gonorrhoea (CDC 500 mg), **doxycycline 100 mg BD 7 days** for chlamydia; persistent - metronidazole 2 g, then doxycycline + moxifloxacin for M. genitalium."],
         ["Treatment - ulcer", "**Kit 3 white: benzathine penicillin 2.4 MU IM + azithromycin 1 g**; **Kit 4 blue** (penicillin allergy): doxycycline 100 mg BD 15 days + azithromycin 1 g; **Kit 5 red: aciclovir 400 mg TDS 7 days**; **Kit 7 black** (bubo/LGV): doxycycline BD 21 days + azithromycin 1 g."],
         ["Treatment - syphilis by stage", "Early: **BPG 2.4 MU IM once**; late latent/unknown: **2.4 MU weekly x 3**; neurosyphilis/ocular/otic: **aqueous penicillin 18-24 MU/day IV 10-14 days**; warn of **Jarisch-Herxheimer** reaction; adrenaline ready."],
         ["Treatment - genital herpes", "First episode aciclovir 400 mg TDS 7-10 days or valaciclovir 1 g BD; recurrence 400 mg TDS 5 days from prodrome; **suppression aciclovir 400 mg BD or valaciclovir 500 mg OD** for 6+ recurrences/year; HIV - 400 mg five times daily."],

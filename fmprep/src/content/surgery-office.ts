@@ -179,7 +179,7 @@ topics.push({
         "**Tetanus immunoglobulin is not needed for a clean minor wound** - it is aerobic, and Clostridium tetani needs anaerobic tissue. [Bailey and Love 28e 2023]",
         "A tetanus-prone wound is dirty, deep, puncture, burn, crush or over **6 hours** old - all create the anaerobic conditions. [Bailey and Love 28e 2023]",
         "Fewer than 3 doses: vaccine **plus human tetanus immunoglobulin 250 IU IM** - the vaccine takes weeks to raise antibody. [Bailey and Love 28e 2023]",
-        "Give **500 IU** if the wound is over 24 hours old, heavily contaminated, or over 90 kg - more toxin needs more antitoxin. [Bailey and Love 28e 2023]",
+        "Give **500 IU** if the wound is over 24 hours old, heavily contaminated or a burn (UK Green Book), or if over 90 kg - more toxin needs more antitoxin. [UKHSA Green Book ch30; Bailey and Love 28e 2023]",
         "Give the immunoglobulin at a **different site with a different syringe** - mixed in one syringe, the antibody neutralises the toxoid. [Bailey and Love 28e 2023]",
         "With 3 or more doses: booster if the last dose was over **5 years** ago - a dirty wound justifies the shorter interval. [Bailey and Love 28e 2023]",
         "Equine antitetanus serum **1500 IU** is used where human immunoglobulin is unavailable - the dose is higher as clearance is faster. [Bailey and Love 28e 2023]",

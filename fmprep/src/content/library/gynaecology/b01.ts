@@ -154,7 +154,7 @@ topics.push({
         "**Section 357C CrPC** (now **Section 397 BNSS 2023**) obliges all hospitals to give **immediate free first aid and medical treatment** to survivors of rape; refusal is punishable. [BNSS 2023]",
         "**EC choice after assault**: Cu-IUD if within 5 days and acceptable, otherwise UPA or LNG immediately - do not wait for police requisition or consent for forensic examination. [MoHFW Sexual Violence Guidelines 2014]",
         "**HIV PEP**: start **as soon as possible and within 72 hours** with **TDF 300 mg + lamivudine 300 mg + dolutegravir 50 mg (TLD) once daily for 28 days**. [NACO 2021; WHO PEP 2024]",
-        "**STI presumptive treatment**: a single dose of **azithromycin 1 g plus cefixime 400 mg** orally (NACO kit 1), with **metronidazole 2 g** orally once for trichomonas. [NACO STI/RTI 2014]",
+        "**STI presumptive treatment**: a single dose of **azithromycin 1 g plus cefixime 800 mg** orally (NACO kit 1; 400 mg in the 2014 kit), with **metronidazole 2 g** orally once for trichomonas; CDC 2021 uses ceftriaxone 500 mg IM with 7 days of doxycycline and metronidazole. [NACO 2024; CDC 2021]",
         "**Hepatitis B**: start the vaccine series (0, 1, 6 months) if not immune; add **HBIG** if the assailant is known to be HBsAg positive. [NACO 2021]",
         "**Baseline tests** with consent: HIV, HBsAg, VDRL/RPR, UPT; repeat HIV at **6 weeks, 3 months and 6 months** (WHO 2024: 3 months). [NACO 2021]",
         "**Mandatory reporting**: police intimation is required by law, but the **survivor's treatment does not depend** on her choice to file a complaint. [MoHFW Sexual Violence Guidelines 2014]",
@@ -281,7 +281,7 @@ topics.push({
       rows: [
         ["Emergency contraception", "Cu-IUD, UPA 30 mg or LNG 1.5 mg", "As soon as possible", "UPT at 3 weeks"],
         ["HIV PEP", "TDF 300 + 3TC 300 + DTG 50 mg once daily", "Within 72 h, 28 days", "HIV test at 6 weeks, 3 and 6 months (WHO: 3 months)"],
-        ["Gonorrhoea/chlamydia prophylaxis", "Azithromycin 1 g + cefixime 400 mg oral once", "Same visit", "NAAT at 2 weeks if not treated"],
+        ["Gonorrhoea/chlamydia prophylaxis", "Azithromycin 1 g + cefixime 800 mg oral once", "Same visit", "NAAT at 2 weeks if not treated"],
         ["Trichomonas/BV", "Metronidazole 2 g oral once", "Same visit (can delay if on PEP and nauseated)", "Symptom review"],
         ["Hepatitis B", "Vaccine 0, 1, 6 months +/- HBIG", "Within 24 h ideally, up to 7 days for HBIG", "Anti-HBs after series"],
         ["Syphilis", "Serology baseline", "Same visit", "Repeat at 6 weeks and 3 months"],

@@ -789,6 +789,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Irregular cycles in adults** (over 3 years after menarche): cycles **under 21 or over 35 days, or fewer than 8 a year**; 1-3 years after menarche, under 21 or over 45 days; any cycle over 90 days is irregular at any stage. [PCOS Guideline 2023]",
           "**PCOM**: **20 or more follicles of 2-9 mm in either ovary, or ovarian volume 10 mL or more** on a transvaginal probe of 8 MHz or higher; **AMH** can replace ultrasound in adults, but **neither is used within 8 years of menarche**. [PCOS Guideline 2023]",
           "**Adolescents**: diagnose only with **both irregular cycles and hyperandrogenism**; if only one is present, label them 'at risk' and reassess later. [PCOS Guideline 2023]",
+          "**Name change**: a May 2026 international consensus renamed PCOS **polyendocrine metabolic ovarian syndrome (PMOS)**, with a transition of about three years; the diagnostic criteria did not change. [Lancet 2026]",
           "**Phenotypes (NIH 2012)**: **A** - all three features (most severe metabolic risk); **B** - hyperandrogenism plus anovulation; **C** - hyperandrogenism plus PCOM (ovulatory); **D** - anovulation plus PCOM without hyperandrogenism (mildest). [PCOS Guideline 2023]",
           "**Burden in India**: prevalence **3.7-22.5%** depending on criteria and population, with more insulin resistance and central adiposity at any BMI - hence **Asian-Indian cut-offs** (BMI 23 overweight, 25 obese, waist over 80 cm). [ICMR 2020]"
         ]
@@ -1129,19 +1130,19 @@ const rewrites: Record<string, TopicRewrite> = {
       {
         "heading": "Treatment - drugs",
         "points": [
-          "**Syndromic approach (NACO)**: vaginitis alone gets **Kit 2 (green): secnidazole 2 g single oral dose + fluconazole 150 mg single oral dose**; cervicitis gets **Kit 1 (grey): azithromycin 1 g + cefixime 400 mg single doses**; lower abdominal pain gets **Kit 6 (yellow)**. [NACO 2024]",
+          "**Syndromic approach (NACO)**: vaginitis alone gets **Kit 2 (green): secnidazole 2 g single oral dose + fluconazole 150 mg single oral dose**; cervicitis gets **Kit 1 (grey): azithromycin 1 g + cefixime 800 mg single doses** (400 mg in the 2014 kit); lower abdominal pain gets **Kit 6 (yellow)**. [NACO 2024]",
           "**Bacterial vaginosis**: **metronidazole 400-500 mg orally twice daily for 7 days** (first-line); alternatives are **metronidazole 0.75% gel 5 g intravaginally at night for 5 days**, clindamycin 2% cream 5 g at night for 7 days, or **secnidazole 2 g** or tinidazole 2 g daily for 2 days. [CDC 2021]",
           "**Metronidazole - how to take and side effects**: take **with or after food**; metallic taste, nausea and dark urine are common; traditional advice is **no alcohol during and for 24 hours after** (48-72 hours for tinidazole); it is safe in all trimesters of pregnancy. [CDC 2021]",
           "**Clindamycin cream** is oil-based and **weakens latex condoms and diaphragms for 5 days**; recurrent BV (3 or more a year) can be suppressed with **metronidazole gel twice weekly for 4-6 months** after a treatment course. [CDC 2021]",
           "**Vulvovaginal candidiasis (uncomplicated)**: **fluconazole 150 mg orally single dose**, or **clotrimazole 500 mg vaginal pessary single dose at night** (or 100 mg nightly for 6-7 days), or clotrimazole 1% cream for vulval symptoms. [CDC 2021]",
-          "**Severe or complicated VVC**: **fluconazole 150 mg every 72 hours for 3 doses**; **recurrent VVC**: induction as above, then **fluconazole 150 mg once weekly for 6 months** (check LFT if prolonged); non-albicans (C. glabrata) needs boric acid 600 mg vaginally daily for 14 days. [CDC 2021]",
+          "**Severe VVC**: **fluconazole 150 mg, two doses 72 hours apart**; **recurrent VVC**: induction with 150 mg every 72 hours for 3 doses, then **fluconazole 150 mg once weekly for 6 months** (check LFT if prolonged); non-albicans (C. glabrata) needs a non-fluconazole azole for 7-14 days, then boric acid 600 mg vaginally daily for 3 weeks if it recurs (IDSA 2016: 14 days). [CDC 2021]",
           "**Candida in pregnancy**: use **topical clotrimazole for 7 days only** - avoid oral fluconazole (miscarriage and malformation signal with high or prolonged doses). [CDC 2021]",
           "**Fluconazole cautions**: CYP inhibitor - raises **warfarin, sulfonylurea and some statin** levels; QT prolongation with other QT drugs; mild nausea and headache. [CDC 2021]",
           "**Trichomoniasis**: **metronidazole 500 mg orally twice daily for 7 days** in women (more effective than the single 2 g dose; the 2 g single dose is used for men and where adherence is doubtful), treat all partners, and **retest at 3 months** because reinfection is common. [CDC 2021]",
-          "**Gonococcal cervicitis**: **ceftriaxone 500 mg IM single dose** (1 g if weight 150 kg or over); cefixime 400 mg orally single dose is the NACO kit alternative where injection is not feasible. [CDC 2021]",
+          "**Gonococcal cervicitis**: **ceftriaxone 500 mg IM single dose** (1 g if weight 150 kg or over); cefixime 800 mg orally single dose (400 mg in the 2014 kit) is the NACO kit alternative where injection is not feasible. [CDC 2021; NACO 2024]",
           "**Chlamydial cervicitis**: **doxycycline 100 mg orally twice daily for 7 days** (preferred) or **azithromycin 1 g orally single dose** (used in pregnancy); take doxycycline **upright with a full glass of water**, not at bedtime, and avoid milk, antacids and iron within 2 hours. [CDC 2021]",
           "**Doxycycline cautions**: photosensitivity, **pill oesophagitis**, GI upset; **contraindicated in pregnancy, breastfeeding and children under 8** (teeth staining, bone deposition). [CDC 2021]",
-          "**PID - outpatient (mild to moderate)**: **ceftriaxone 500 mg IM single dose + doxycycline 100 mg twice daily for 14 days + metronidazole 500 mg twice daily for 14 days**; NACO Kit 6 uses **cefixime 400 mg single dose + doxycycline 100 mg BD + metronidazole 400 mg BD, both for 14 days**. [CDC 2021]",
+          "**PID - outpatient (mild to moderate)**: **ceftriaxone 500 mg IM single dose + doxycycline 100 mg twice daily for 14 days + metronidazole 500 mg twice daily for 14 days**; NACO Kit 6 uses **cefixime 400 mg single dose + doxycycline 100 mg BD + metronidazole 400 mg BD, both for 14 days** (cefixime reported raised to 800 mg in NACO 2024). [CDC 2021; NACO 2014]",
           "**PID - inpatient**: **ceftriaxone 1 g IV every 24 hours + doxycycline 100 mg orally or IV twice daily + metronidazole 500 mg orally or IV twice daily**; or **clindamycin 900 mg IV 8-hourly + gentamicin** (2 mg/kg load then 1.5 mg/kg 8-hourly, or 3-5 mg/kg once daily) for TOA; switch to oral 24-48 hours after improvement to complete **14 days**. [CDC 2021]",
           "**PID with an IUCD in place**: treat without removing the device; remove only if there is **no improvement in 48-72 hours**. [WHO MEC 2025]",
           "**PID in pregnancy** (rare, but serious): admit and give parenteral **ceftriaxone plus azithromycin** (no doxycycline); exclude ectopic first. [CDC 2021]",
@@ -1222,7 +1223,7 @@ const rewrites: Record<string, TopicRewrite> = {
           [
             "Kit 1 - Grey",
             "Urethral discharge, cervicitis, anorectal discharge",
-            "Azithromycin 1 g + cefixime 400 mg, single doses"
+            "Azithromycin 1 g + cefixime 800 mg, single doses"
           ],
           [
             "Kit 2 - Green",
@@ -1247,7 +1248,7 @@ const rewrites: Record<string, TopicRewrite> = {
           [
             "Kit 6 - Yellow",
             "Lower abdominal pain (PID)",
-            "Cefixime 400 mg single + metronidazole 400 mg BD + doxycycline 100 mg BD, 14 days"
+            "Cefixime 400 mg single (reported 800 mg in NACO 2024) + metronidazole 400 mg BD + doxycycline 100 mg BD, 14 days"
           ],
           [
             "Kit 7 - Black",
@@ -1304,7 +1305,7 @@ const rewrites: Record<string, TopicRewrite> = {
           [
             "Cefixime",
             "Oral cephalosporin",
-            "400 mg single dose",
+            "800 mg single dose (400 mg in the 2014 kit)",
             "Diarrhoea, allergy",
             "NACO kit alternative to ceftriaxone"
           ],
@@ -2110,7 +2111,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**National programme**: India launched the **nationwide HPV vaccination programme on 28 February 2026** - **a single dose of quadrivalent vaccine (Gardasil-4) free for girls aged 14 years** (about 1.15 crore a year), a 3-month campaign then continued on routine immunisation days at government facilities, with parental consent; private catch-up to **26 years**, and **27-45 years by shared decision**. [MoHFW 2026]",
           "**Efficacy**: over **90% protection against vaccine-type CIN2+** in HPV-naive girls, with falling cervical cancer rates in high-coverage countries - but **vaccinated women must still be screened**. [WHO 2022]",
           "**Ablation eligibility**: **type 1 transformation zone** (whole SCJ visible), lesion covering **under 75% of the ectocervix**, not extending into the canal, and **no suspicion of invasion or glandular disease**. [WHO 2021]",
-          "**Thermal ablation**: probe at **100-120 C for 20-40 seconds per application** (overlapping to cover the zone), no anaesthesia needed, portable and battery-operated - the preferred ablation in screen-and-treat. [WHO 2021]",
+          "**Thermal ablation**: probe at **about 100 degrees C for 20-40 seconds per application** (overlapping to cover the zone), no anaesthesia needed, portable and battery-operated - the preferred ablation in screen-and-treat. [WHO 2021]",
           "**Cryotherapy**: **double freeze-thaw (3 minutes freeze, 5 minutes thaw, 3 minutes freeze)** with CO2 or N2O, an ice ball extending 4-5 mm beyond the lesion; equally effective but gas supply is a barrier. [WHO 2021]",
           "**LLETZ (LEEP)**: for lesions not eligible for ablation (type 2-3 zones, large lesions, suspected invasion or glandular disease, recurrence); under **local anaesthetic (lidocaine with adrenaline cervical block)**, with a specimen for histology. [WHO 2021]",
           "**Cold knife conisation** for suspected microinvasion, **adenocarcinoma in situ** or deep canal disease; **hysterectomy is never the primary treatment for CIN**. [WHO 2021]",
@@ -3041,7 +3042,7 @@ const rewrites: Record<string, TopicRewrite> = {
         points: [
           "**Emergency contraception - levonorgestrel 1.5 mg orally once** as soon as possible and **within 72 hours** (some effect to 120 hours): delays ovulation; side effects are nausea, spotting and a changed next period - **repeat the dose if she vomits within 2 hours**. [MoHFW 2014]",
           "**Copper IUD within 5 days** is the most effective emergency contraception (over 99%) and gives ongoing contraception - offer it if she accepts a pelvic procedure. [WHO MEC 2025]",
-          "**STI prophylaxis** at the first visit: **azithromycin 1 g orally once** (chlamydia) **plus cefixime 400 mg orally once** or **ceftriaxone 500 mg IM** (gonorrhoea), **plus metronidazole 2 g orally once** (trichomonas, BV) - metronidazole may be deferred to reduce nausea or if she has taken alcohol. [NACO 2021]",
+          "**STI prophylaxis** at the first visit: **azithromycin 1 g orally once** (chlamydia) **plus cefixime 800 mg orally once** (gonorrhoea; 400 mg in the 2014 kit), **plus metronidazole 2 g orally once** (trichomonas, BV) - metronidazole may be deferred to reduce nausea or if she has taken alcohol; CDC 2021 uses **ceftriaxone 500 mg IM once + doxycycline 100 mg BD + metronidazole 500 mg BD, both for 7 days**. [NACO 2024; CDC 2021]",
           "**HIV PEP - mechanism and regimen**: antiretrovirals stop viral replication before infection is established; **tenofovir 300 mg + lamivudine 300 mg + dolutegravir 50 mg (TLD) one tablet once daily for 28 days**, started as soon as possible and **within 72 hours**. [NACO 2021]",
           "**PEP side effects and adherence**: nausea, headache, insomnia (dolutegravir), rarely renal toxicity; take at the same time daily, separate dolutegravir from iron or calcium by 2 hours before or 6 hours after; missing doses risks failure. [NACO 2021]",
           "**Hepatitis B**: start or complete **hepatitis B vaccine (0, 1, 6 months)** if not immune, with **HBIG 0.06 mL/kg IM** if the assailant is known HBsAg-positive. [MoHFW 2014]",
@@ -3082,7 +3083,7 @@ const rewrites: Record<string, TopicRewrite> = {
           ["Levonorgestrel (EC)", "Delays or prevents ovulation", "1.5 mg orally once, within 72 hours (some effect to 120 h)", "Nausea, spotting, altered next period", "Repeat if vomited within 2 hours; pregnancy test at 3 weeks"],
           ["Copper IUD (EC)", "Copper is toxic to sperm and ovum, prevents implantation", "Inserted within 5 days; can stay for 10 years", "Pain, heavier periods, infection risk", "Fitted by trained provider after consent"],
           ["Azithromycin", "Macrolide - blocks bacterial 50S ribosome", "1 g orally once", "Nausea, diarrhoea", "With food; observe if vomiting"],
-          ["Cefixime (or ceftriaxone)", "Third-generation cephalosporin cell-wall inhibitor", "Cefixime 400 mg orally once, or ceftriaxone 500 mg IM", "Allergy, diarrhoea", "Once at first visit"],
+          ["Cefixime (or ceftriaxone)", "Third-generation cephalosporin cell-wall inhibitor", "Cefixime 800 mg orally once, or ceftriaxone 500 mg IM", "Allergy, diarrhoea", "Once at first visit"],
           ["Metronidazole", "Nitroimidazole - DNA damage in anaerobes and trichomonas", "2 g orally once", "Nausea, metallic taste, disulfiram reaction", "No alcohol for 48 hours; may defer to reduce nausea"],
           ["TLD (tenofovir, lamivudine, dolutegravir)", "NRTIs plus integrase inhibitor block HIV replication", "One tablet daily for 28 days, start within 72 hours", "Nausea, headache, insomnia", "Same time daily; separate from iron or calcium"],
           ["Hepatitis B vaccine with or without HBIG", "Active and passive immunity", "Vaccine 0, 1, 6 months; HBIG 0.06 mL/kg if source HBsAg-positive", "Local soreness", "Deltoid IM; HBIG at a separate site"],

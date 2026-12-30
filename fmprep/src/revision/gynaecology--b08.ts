@@ -183,7 +183,7 @@ const revision: RevisionSet = {
           heading: "Drugs for vulval itch",
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
-            ["Fluconazole", "150 mg oral once; 150 mg every 72 h x 3 if complicated", "RVVC: 150 mg weekly for 6 months", "Avoid in pregnancy; drug interactions; QT"],
+            ["Fluconazole", "150 mg oral once; 2 doses 72 h apart if severe; x 3 to induce in RVVC", "RVVC: 150 mg weekly for 6 months", "Avoid in pregnancy; drug interactions; QT"],
             ["Clotrimazole", "500 mg vaginal once, or 100 mg x 7 nights; 1% cream twice daily", "1-14 days", "Local burning; weakens latex condoms"],
             ["Boric acid", "600 mg vaginal capsule daily", "21 days", "Fatal if swallowed; not in pregnancy"],
             ["Clobetasol 0.05% ointment", "Fingertip unit at night to vulva", "4 wk daily, 4 wk alternate, 4 wk twice weekly", "Atrophy of thigh skin if overused; 30 g lasts 3 months"],

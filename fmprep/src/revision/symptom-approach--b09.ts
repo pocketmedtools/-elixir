@@ -1,6 +1,193 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
+  "symptom-approach-hair-nail-skin-complaints": {
+    checked: "2026-12",
+    updated: [
+      "FDA September 2026: baricitinib for severe alopecia areata from 12 years",
+      "JAMA Dermatology Delphi consensus 2025: low-dose oral minoxidil starting doses",
+      "AAD: Trichophyton indotineae often terbinafine-resistant; itraconazole 100-200 mg/day generally first",
+    ],
+    master: {
+      heading: "Hair, nail and skin complaints - whole topic in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Approach", "**Describe, distribute, date, decide** (local, systemic, drug), test, treat, review."],
+        ["Exclude first", "**Sick patient with rash**: anaphylaxis, SJS/TEN, meningococcaemia, necrotising fasciitis, erythroderma."],
+        ["History", "Onset, spread, **itch at night, contacts**, creams used, drugs in 8 weeks, occupation, systemic symptoms."],
+        ["Examination", "Whole skin, mouth, scalp, nails; **sensation in pale patches**; glass test."],
+        ["Scaly rash", "**KOH first**; tinea, psoriasis, eczema, lichen planus, syphilis."],
+        ["Itch, no rash", "Dry skin, **iron, liver, kidney, thyroid, lymphoma, HIV**, drugs."],
+        ["Hair loss", "**Scarring or not**; patchy, patterned or diffuse; pull test over 6 hairs."],
+        ["Hair tests", "**CBC, ferritin, TSH**; androgens if hirsute; biopsy if scarring."],
+        ["Nail signs", "Pits psoriasis; spoon iron; clubbing lung/heart; Terry liver; **half-and-half kidney**."],
+        ["Nail danger", "Single widening band, pigment on fold: **melanoma**, urgent biopsy."],
+        ["Treatment keys", "Permethrin for all contacts; **no steroid in tinea**; minoxidil 6-12 months; terbinafine 12 weeks for toenails."],
+        ["Refer", "Cancer, scarring alopecia, blisters, erythroderma, failure after 4-8 weeks."],
+        ["Programme", "**NLEP** (free MDT), RBSK and school health, eSanjeevani teledermatology."],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Any rash - seven steps",
+        steps: [
+          { label: "Is the patient sick?", detail: "Fever with purpura, blisters, mucosal erosions, swelling, shock: treat and transfer", tone: "warn" },
+          { label: "New drug in the last 8 weeks?", detail: "Stop the likely drug; look for SJS, DRESS", tone: "decision" },
+          { label: "Name lesion and distribution", detail: "Scaly, eczematous, blistering, purpuric, wheals, pigment" },
+          { label: "Pale or numb patch?", detail: "Test sensation and feel nerves for leprosy", tone: "decision" },
+          { label: "If it scales, scrape it", detail: "KOH 10% skin, 20-40% nail" },
+          { label: "Treat one clear diagnosis", detail: "Right vehicle, right amount, contacts treated", tone: "good" },
+          { label: "Review in 2-4 weeks", detail: "No response: recheck diagnosis, use, re-infection; refer" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Hair loss",
+        root: "Are follicular openings visible?",
+        arms: [
+          { label: "No: scarring", tone: "warn", steps: ["Lichen planopilaris, discoid lupus", "Scalp biopsy", "Urgent dermatology"] },
+          { label: "Yes, patchy", steps: ["Smooth: alopecia areata", "Scaly with black dots: tinea capitis, KOH", "Broken hairs: trichotillomania"] },
+          { label: "Yes, patterned", steps: ["Vertex, temples or wide parting", "Androgenetic alopecia", "Minoxidil; finasteride in men"] },
+          { label: "Yes, diffuse", tone: "good", steps: ["Trigger 2-3 months ago: telogen effluvium", "CBC, ferritin, TSH", "Correct cause, recovery in 3-6 months"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Thick or abnormal nail: fungus, psoriasis or lichen planus?",
+        columns: ["Feature", "Onychomycosis", "Psoriasis", "Lichen planus"],
+        rows: [
+          ["Nails affected", "One or few, toes", "Many, fingers", "Several, fingers"],
+          ["Key sign", "Debris, yellow streak", "Pits, oil drop", "Ridging, pterygium"],
+          ["Clue elsewhere", "Tinea of feet", "Scalp, elbows, joints", "Mouth lace, violet papules"],
+          ["Test", "KOH or PAS positive", "KOH negative", "Biopsy if unclear"],
+          ["Treatment", "Terbinafine 12 weeks (toe)", "Topical, then systemic", "Early referral, steroid"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: [
+          "Name the **primary lesion, distribution and time course** before the diagnosis.",
+          "Decide if it is **local, systemic or drug-related**.",
+          "Skin disease causes about **4% of disability years** in India (GBD 2017).",
+          "Scabies, lice and bacterial infection lead in school surveys.",
+        ] },
+        { title: "Causes and risk factors", points: [
+          "Infection: tinea, scabies, impetigo, warts, **leprosy**.",
+          "Inflammation: eczema, psoriasis, lichen planus, urticaria, acne.",
+          "Systemic: iron deficiency, thyroid, diabetes, liver, kidney, lupus, HIV, cancer.",
+          "Drugs, poor diet, sweat, wet work and tight hairstyles.",
+          "**Steroid combination creams** alter tinea and thin the skin.",
+        ] },
+        { title: "Pathophysiology", points: [
+          "Illness pushes hairs into telogen; they shed **2-3 months later**.",
+          "Dihydrotestosterone shrinks follicles in pattern hair loss.",
+          "**Scarring** destroys stem cells, so hair does not return.",
+          "Matrix disease gives pits; nail-bed disease gives onycholysis.",
+          "Fingernails grow about **3 mm a month**.",
+        ] },
+        { title: "Clinical features", points: [
+          "**Night itch with itchy contacts** means scabies.",
+          "Ask to see every cream and tablet used.",
+          "Hair fall: ask about fever, childbirth, dieting and periods.",
+          "**Itch without rash**: check iron, liver, kidney, thyroid and nodes.",
+          "Ask about sleep, stigma and mood.",
+        ] },
+        { title: "Examination", points: [
+          "Look at scalp, mouth, nails, palms, soles and genital area.",
+          "**Test sensation** in every pale patch and feel the nerves.",
+          "Pull 50-60 hairs: **more than 6** is positive.",
+          "No follicular openings means scarring.",
+          "Glass test: spots that do not fade are an emergency with fever.",
+          "On dark skin, redness looks violet or grey.",
+        ] },
+        { title: "Differential diagnosis", points: [
+          "Ring lesion: tinea scales, granuloma annulare does not, **leprosy is numb**.",
+          "Pale patch: versicolor, pityriasis alba, vitiligo, leprosy.",
+          "Spoon nails: iron deficiency. Terry nails: cirrhosis.",
+          "Half-and-half nails: **chronic kidney disease**.",
+          "Only about half of thick nails are fungal.",
+        ] },
+        { title: "Investigations", points: [
+          "**KOH mount** for any scaly rash or thick nail.",
+          "Diffuse hair loss: **CBC, ferritin, TSH**.",
+          "Ferritin under 30 ng/mL means iron deficiency.",
+          "Biopsy scarring alopecia, blisters, vasculitis and suspected cancer.",
+          "Food allergy panels do not help ordinary eczema or urticaria.",
+        ] },
+        { title: "Treatment - first line", points: [
+          "Scabies: **permethrin 5%** overnight, repeat day 7, treat all contacts.",
+          "Tinea: systemic plus topical antifungal, **no steroid**.",
+          "Telogen effluvium: treat the cause and reassure; recovery in 3-6 months.",
+          "Pattern loss: **minoxidil** for at least 6-12 months.",
+          "Toenail fungus: confirm, then terbinafine for **12 weeks**.",
+          "Ointment for dry skin, lotion for hair and weeping skin.",
+        ] },
+        { title: "Complications and red flags", points: [
+          "Skin pain, blisters and mouth erosions after a drug: **SJS/TEN**.",
+          "Fever with purpura: **ceftriaxone** at once.",
+          "Severe pain with dusky skin: necrotising fasciitis, urgent surgery.",
+          "Single widening nail band with pigment on the fold: **melanoma**.",
+          "Refer if no response after 4-8 weeks of correct treatment.",
+        ] },
+        { title: "Latest updates", points: [
+          "**Baricitinib** is FDA-approved from 12 years for severe alopecia areata (2026).",
+          "Oral minoxidil starts at **1.25 mg in women, 2.5 mg in men** (Delphi 2025).",
+          "**T. indotineae** often resists terbinafine; itraconazole is generally preferred.",
+        ] },
+      ],
+      tables: [
+        {
+          heading: "Common drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Permethrin 5%", "Neck to toe, 8-14 h", "Day 1 and 7", "Mild burning; safe in pregnancy"],
+            ["Ivermectin", "200 micrograms/kg oral", "Day 1 and 7", "Not under 15 kg or in pregnancy"],
+            ["Itraconazole", "100-200 mg/day oral with meal", "4-8 weeks in tinea", "Not in heart failure; interactions"],
+            ["Terbinafine", "250 mg oral daily", "Finger 6, toe 12 weeks", "Liver, taste loss, resistance"],
+            ["Minoxidil 5% or 2%", "1 mL to scalp twice daily", "6-12 months or longer", "Early shedding, facial hair"],
+            ["Finasteride (men)", "1 mg oral daily", "12 months or longer", "Sexual and mood effects"],
+            ["Mometasone 0.1%", "Thin layer once daily", "2-4 weeks", "Atrophy; not on tinea"],
+          ],
+        },
+        {
+          heading: "Nail sign to disease",
+          columns: ["Sign", "Think of", "Test"],
+          rows: [
+            ["Pits, oil drop", "Psoriasis", "Skin and joints"],
+            ["Koilonychia", "Iron deficiency", "CBC, ferritin"],
+            ["Clubbing", "Lung, heart, liver, bowel", "Chest X-ray"],
+            ["Beau lines", "Past severe illness", "History"],
+            ["Terry nails", "Cirrhosis", "LFT"],
+            ["Half-and-half", "Chronic kidney disease", "Creatinine"],
+            ["Widening dark band", "Melanoma", "Urgent biopsy"],
+          ],
+        },
+        {
+          heading: "Hair loss at a glance",
+          columns: ["Type", "Clue", "Action"],
+          rows: [
+            ["Telogen effluvium", "Trigger 2-3 months ago", "CBC, ferritin, TSH; reassure"],
+            ["Pattern loss", "Vertex or wide parting", "Minoxidil"],
+            ["Alopecia areata", "Smooth patch, exclamation hairs", "Steroid; JAK inhibitor if severe"],
+            ["Tinea capitis", "Child, scale, black dots", "KOH, oral antifungal"],
+            ["Scarring", "No openings, shiny skin", "Urgent biopsy"],
+          ],
+        },
+      ],
+      remember: [
+        "If it scales, scrape it.",
+        "Night itch plus itchy family means scabies.",
+        "Test sensation in every pale patch.",
+        "Hair fall: what happened 3 months ago?",
+        "One nail is local; many nails are systemic.",
+        "Never put steroid on tinea.",
+        "No hair openings means an urgent referral.",
+        "Itch without rash: iron, liver, kidney, thyroid, lymphoma.",
+      ],
+    },
+  },
 };
 
 export default revision;

@@ -297,6 +297,546 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "preventive-noise-radiation": {
+    checked: "2026-12",
+    updated: [
+      "SHANTI Act 2025: Atomic Energy Act 1962 repealed; AERB gains statutory status; draft rules issued in 2026.",
+      "OSH (Central) Rules 2026 notified on 8 May 2026: free yearly medical check for listed workers over 40.",
+      "WHO 2022 venue standard: maximum average sound level 100 dB.",
+    ],
+    master: {
+      heading: "Noise and radiation hazards on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Noise definition", "Unwanted sound; dB is logarithmic, 3 dB doubles the energy"],
+        ["Auditory effects", "Temporary shift, permanent sensorineural loss, acoustic trauma, tinnitus"],
+        ["Audiogram", "Bilateral notch at 4 kHz, recovery at 8 kHz"],
+        ["Non-auditory effects", "Annoyance, poor sleep, raised BP, heart disease, accidents"],
+        ["Noise limits", "Residential 55/45, silence 50/40, commercial 65/55, industrial 75/70 dB(A) day/night"],
+        ["Noise control", "Source, enclosure, rotation, ear protection, yearly audiometry"],
+        ["Radiation types", "Ionising: X, gamma, alpha, beta, neutron; non-ionising: UV, infrared, radiofrequency"],
+        ["Units", "Gray = absorbed dose; sievert = harm-weighted dose; becquerel = activity"],
+        ["Effects", "Tissue reactions have a threshold; stochastic effects do not"],
+        ["ARS", "Marrow 0.7-10 Gy; gut over 10 Gy; CNS over 50 Gy"],
+        ["Protection", "Justify, optimise, limit; time, distance, shielding"],
+        ["AERB limits", "Worker 20 mSv average and 30 mSv maximum a year; public 1 mSv"],
+        ["Accident care", "Save life, remove clothes, wash, lymphocyte counts, G-CSF, notify AERB"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Hearing loss in a noise-exposed worker",
+        steps: [
+          {
+            label: "Ask exposure, protection, tinnitus, drugs",
+            detail: "Must he shout at arm's length?",
+            tone: "neutral",
+          },
+          {
+            label: "Otoscopy, Rinne and Weber",
+            detail: "Drum normal; Rinne positive both sides",
+            tone: "neutral",
+          },
+          {
+            label: "Audiometry after 14-16 hours of quiet",
+            detail: "Compare with the baseline record",
+            tone: "neutral",
+          },
+          {
+            label: "Notch at 4 kHz, both ears equal?",
+            detail: "Yes: noise loss. No: find another cause",
+            tone: "decision",
+          },
+          {
+            label: "One-sided or sudden loss",
+            detail: "Urgent ENT; steroids and MRI as indicated",
+            tone: "warn",
+          },
+          {
+            label: "Control noise at source; add ear protection",
+            detail: "Repeat audiometry yearly",
+            tone: "neutral",
+          },
+          {
+            label: "Hearing aid, counselling, notification",
+            detail: "Loss stops progressing when exposure stops",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Person exposed in a radiation accident",
+        steps: [
+          {
+            label: "Treat airway, bleeding and shock first",
+            detail: "Do not delay care for decontamination",
+            tone: "warn",
+          },
+          {
+            label: "Remove clothes, wash, survey again",
+            detail: "Removing clothes clears up to about 90%",
+            tone: "neutral",
+          },
+          {
+            label: "Record time of first vomiting",
+            detail: "Under 2 hours suggests a high dose",
+            tone: "neutral",
+          },
+          {
+            label: "Serial lymphocyte count for 48 hours",
+            detail: "Below 1000 per microlitre: severe exposure",
+            tone: "decision",
+          },
+          {
+            label: "Give G-CSF and supportive care",
+            detail: "Irradiated blood, antibiotics, antiemetics, fluids",
+            tone: "neutral",
+          },
+          {
+            label: "Specific agent only for its isotope",
+            detail: "Iodine: KI; caesium: Prussian blue; plutonium: DTPA",
+            tone: "neutral",
+          },
+          {
+            label: "Transfer, notify AERB, long-term cancer follow-up",
+            detail: "Cordon the source; never touch it",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Tissue reaction versus stochastic effect",
+        columns: ["Point", "Tissue reaction", "Stochastic effect"],
+        rows: [
+          ["Threshold", "Yes", "No"],
+          ["Rises with dose", "Severity", "Probability"],
+          ["Example", "Burn, cataract", "Leukaemia, cancer"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Noise** is unwanted sound; a **3 dB** rise doubles its energy.",
+            "**Radiation** is ionising when it can remove electrons from atoms.",
+            "**Gray** measures absorbed dose; **sievert** measures dose weighted for harm.",
+            "Natural background radiation averages about **2.4 mSv a year**.",
+            "**Mayapuri 2010**: cobalt-60 in a scrap shop; seven injured, one died.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Occupational noise**: looms, forging, drills, tractors, engines.",
+            "**Community noise**: traffic, horns, firecrackers, loudspeakers, earphones.",
+            "Age, smoking, diabetes and **ototoxic drugs** increase noise damage.",
+            "**Radiation**: imaging, radiotherapy, industrial sources, radon.",
+            "**Non-ionising**: sunlight, welding arc, laser, radiofrequency.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Loud sound kills **outer hair cells** in the basal turn; they never regrow.",
+            "**Temporary shift** recovers after rest; permanent shift does not.",
+            "Radiation breaks **DNA** directly and through free radicals.",
+            "**Fast-dividing cells** suffer most: marrow, gut, gonads, lens, fetus.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Tissue reactions** have a threshold; severity rises with dose.",
+            "**Stochastic effects** have no assumed threshold; chance rises with dose.",
+            "Noise zones day/night: **residential 55/45**, silence 50/40, commercial 65/55, industrial 75/70 dB(A).",
+            "Exposure may be **irradiation, external contamination or internal contamination**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Noise: **tinnitus**, muffled hearing after work, poor speech in crowds.",
+            "Otoscopy is normal; **Rinne positive** on both sides.",
+            "Radiation: **early vomiting**, quiet phase, then infection, bleeding and hair loss.",
+            "Painless burn in a scrap worker suggests a **radioactive source**.",
+            "**Arc eye**: painful gritty eyes 6-12 hours after welding.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Audiometry** after 14-16 hours of quiet: 4 kHz notch, recovery at 8 kHz.",
+            "**Sound level meter** checks the area; a dosimeter checks the worker.",
+            "**Lymphocyte count** every 6-12 hours for 48 hours estimates radiation severity.",
+            "**Dicentric assay** is the reference test for biological dose.",
+            "**TLD badge** is read every three months.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Noise loss cannot be reversed: **remove exposure**, fit a hearing aid, counsel for tinnitus.",
+            "Acute acoustic trauma: early ENT review; **prednisolone** may be tried.",
+            "Arc eye: lubricant, antibiotic drops, oral analgesic; no take-home anaesthetic.",
+            "Radiation accident: **save life first**, remove clothes, wash, survey.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "**Marrow syndrome** 0.7-10 Gy: G-CSF, antibiotics, irradiated blood.",
+            "**Gut syndrome** over about 10 Gy; **CNS syndrome** over about 50 Gy.",
+            "**Potassium iodide** protects only the thyroid, only from radioiodine.",
+            "**Prussian blue** for caesium; **DTPA** for plutonium.",
+            "Inform **AERB** and the district authority.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: under 50-100 mGy there is no proven malformation risk; do not terminate.",
+            "**8-15 weeks** is the period of highest risk for intellectual disability.",
+            "**Children** are more radiosensitive; prefer ultrasound or MRI.",
+            "Pregnant staff should **declare early** and avoid fluoroscopy.",
+          ],
+        },
+        {
+          title: "Prevention and latest updates",
+          points: [
+            "Noise: control the **source first**; ear plugs come last.",
+            "Radiation: **justify, optimise, limit**; use time, distance, shielding.",
+            "AERB: worker **20 mSv average, 30 mSv maximum** a year; public 1 mSv.",
+            "**SHANTI Act 2025** gives AERB statutory status.",
+            "**WHO 2022**: venues should not exceed an average of 100 dB.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drug table",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Prednisolone", "1 mg/kg oral daily, maximum 60 mg", "7-14 days, taper", "Hyperglycaemia; weak evidence"],
+            [
+              "Potassium iodide",
+              "Adult 130 mg; child 65 or 32 mg; neonate 16 mg oral",
+              "Single dose; repeat on official advice",
+              "Thyroid dysfunction",
+            ],
+            ["Filgrastim", "10 micrograms/kg SC daily", "Until neutrophils recover", "Bone pain"],
+            ["Prussian blue", "3 g oral three times daily", "30 days or more", "Constipation"],
+            ["DTPA", "1 g IV daily", "By body counting", "Zinc loss"],
+            ["Ondansetron", "8 mg oral or IV", "While vomiting", "QT prolongation"],
+          ],
+        },
+        {
+          heading: "High-tone hearing loss: differential",
+          columns: ["Condition", "Audiogram", "Clue"],
+          rows: [
+            ["Noise", "4 kHz notch", "Years of exposure"],
+            ["Presbycusis", "Smooth slope", "Old age"],
+            ["Ototoxicity", "Highest tones first", "Drug history"],
+            ["Schwannoma", "One-sided", "Poor speech score"],
+          ],
+        },
+        {
+          heading: "Dose limits and ARS",
+          columns: ["Item", "Value"],
+          rows: [
+            ["Worker", "20 mSv a year average; 30 mSv maximum"],
+            ["Public", "1 mSv a year"],
+            ["Marrow syndrome", "0.7-10 Gy"],
+            ["Gut syndrome", "Over about 10 Gy"],
+            ["CNS syndrome", "Over about 50 Gy"],
+          ],
+        },
+      ],
+      remember: [
+        "**85 dB for 8 hours**; halve the time for each 3 dB.",
+        "Noise notch **4 kHz**; otosclerosis notch **2 kHz**.",
+        "**Time, distance, shielding**: double the distance, quarter the dose.",
+        "**Threshold for burns, chance for cancer.**",
+        "**Lymphocyte count** is the poor man's dosimeter.",
+        "Irradiated patients are **not radioactive**.",
+        "KI: **one organ, one element**.",
+      ],
+    },
+  },
+  "preventive-elderly-programme": {
+    checked: "2026-12",
+    updated: [
+      "WHO ICOPE handbook, second edition (2025): updated primary-care pathways for intrinsic capacity.",
+      "Ayushman Vay Vandana: two years completed on 29 October 2026; cover for all aged 70 and above.",
+      "Elderly care delivered through Ayushman Arogya Mandirs with CBAC, mobility grouping and CGA.",
+    ],
+    master: {
+      heading: "NPHCE on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "National programme (2010-11) for health care of people aged 60 and above"],
+        ["Legal root", "Section 20, MWPSC Act 2007; National Policy on Older Persons 1999"],
+        ["Need", "149 million (10.5%) in 2022; 347 million (20.8%) by 2050"],
+        ["Objectives", "Access, early detection, capacity building, referral, convergence"],
+        ["Home and sub-centre", "Education, home visits, callipers and aids, caregiver training"],
+        ["Ayushman Arogya Mandir", "CBAC, mobility groups, CGA by CHO, Sanjeevini groups"],
+        ["PHC", "Weekly clinic by trained Medical Officer"],
+        ["CHC", "Twice-weekly clinic, physiotherapy, first referral unit"],
+        ["District hospital", "Regular OPD, 10-bed ward"],
+        ["Regional Geriatric Centre", "OPD, 30-bed ward, training, research"],
+        ["National Centre for Ageing", "AIIMS Delhi and Madras Medical College"],
+        ["Linked schemes", "PM-JAY Vay Vandana 70+, Elderline 14567, Rashtriya Vayoshri Yojana"],
+        ["Family physician", "CGA, deprescribing, vaccines, caregiver support, coordination"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "From the doorstep to the geriatric ward",
+        steps: [
+          {
+            label: "ASHA completes the checklist at home",
+            detail: "All residents aged 60 and above",
+            tone: "neutral",
+          },
+          {
+            label: "How mobile is the person?",
+            detail: "Bed-bound first, then restricted, then mobile",
+            tone: "decision",
+          },
+          {
+            label: "CHO does the geriatric assessment",
+            detail: "Function, cognition, mood, nutrition, senses",
+            tone: "neutral",
+          },
+          {
+            label: "PHC doctor writes the care plan",
+            detail: "Weekly geriatric clinic",
+            tone: "neutral",
+          },
+          {
+            label: "CHC clinic and physiotherapy",
+            detail: "Twice a week; first referral unit",
+            tone: "neutral",
+          },
+          {
+            label: "District hospital, 10-bed ward",
+            detail: "Delirium, sepsis, fracture, uncontrolled disease",
+            tone: "warn",
+          },
+          {
+            label: "Regional Geriatric Centre, then back home",
+            detail: "30-bed ward; return with a written plan",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Levels of service under NPHCE",
+        steps: [
+          {
+            label: "Home and sub-centre",
+            detail: "Education, visits, aids, support group",
+            tone: "neutral",
+          },
+          {
+            label: "PHC",
+            detail: "Weekly clinic",
+            tone: "neutral",
+          },
+          {
+            label: "CHC",
+            detail: "Twice-weekly clinic and rehabilitation",
+            tone: "neutral",
+          },
+          {
+            label: "District hospital",
+            detail: "Regular OPD and 10 beds",
+            tone: "neutral",
+          },
+          {
+            label: "Regional Geriatric Centre",
+            detail: "30 beds, training and research",
+            tone: "neutral",
+          },
+          {
+            label: "National Centre for Ageing",
+            detail: "AIIMS Delhi, Madras Medical College",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Service by mobility",
+        root: "Elderly person aged 60 or above",
+        arms: [
+          {
+            label: "Mobile",
+            tone: "good",
+            steps: ["Clinic visit", "Yearly assessment", "Sanjeevini group and exercise"],
+          },
+          {
+            label: "Restricted mobility",
+            tone: "decision",
+            steps: ["Home assessment", "Walking aid and physiotherapy", "Home safety"],
+          },
+          {
+            label: "Bed-bound",
+            tone: "warn",
+            steps: ["Visit first", "Skin care, feeding, turning 2-hourly", "Train and support the caregiver"],
+          },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**NPHCE** began in 2010-11 for people aged **60 and above**.",
+            "Aim: accessible, affordable care and healthy ageing, \"**a society for all ages**\".",
+            "Legal root: **section 20, MWPSC Act 2007**.",
+            "India had **149 million** elderly in 2022; the share will be 20.8% by 2050.",
+            "About **one in four** has difficulty in daily activities in LASI analysis.",
+          ],
+        },
+        {
+          title: "Objectives and organisation",
+          points: [
+            "Give **promotive, preventive, curative and rehabilitative** care near home.",
+            "Train health workers and **family caregivers**.",
+            "Run with NP-NCD through state and district **NCD cells**.",
+            "Tertiary part is **RVJSY**: regional and national centres.",
+            "Two **National Centres for Ageing**: AIIMS Delhi and Madras Medical College.",
+          ],
+        },
+        {
+          title: "Services at home and sub-centre",
+          points: [
+            "**ASHA** fills the checklist for every elder.",
+            "Visit **bed-bound first**, then restricted, then mobile.",
+            "Give health education, **callipers and aids**, and caregiver training.",
+            "**CHO** does the Comprehensive Geriatric Assessment.",
+            "**Sanjeevini** groups give peer support.",
+          ],
+        },
+        {
+          title: "Services at PHC, CHC and above",
+          points: [
+            "**PHC**: weekly clinic by a trained Medical Officer.",
+            "**CHC**: clinic twice a week plus physiotherapy; first referral unit.",
+            "**District hospital**: regular OPD and **10-bed** ward.",
+            "**Regional Geriatric Centre**: OPD, **30-bed** ward, training and research.",
+          ],
+        },
+        {
+          title: "Clinical features to look for",
+          points: [
+            "Ask about **falls, memory, mood, incontinence, pain, sleep and appetite**.",
+            "Illness may show only as **confusion, a fall or not eating**.",
+            "**Delirium** comes in hours; dementia in years.",
+            "\"Old age\" is never a diagnosis.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Timed Up and Go**: 12 seconds or more means fall risk.",
+            "**GDS-15**: 5 or more suggests depression; **Mini-Cog** under 3 suggests cognitive loss.",
+            "Check **postural BP**, vision, hearing, weight and haemoglobin.",
+            "Calculate **eGFR** before renally cleared drugs.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Review drugs** at every visit; stop what is not needed.",
+            "**Exercise** 150 minutes a week with balance and strength work.",
+            "**Protein** 1-1.2 g/kg/day unless advanced CKD.",
+            "Provide spectacles, hearing aid, stick, dentures and **vaccines**.",
+            "Turn bed-bound patients **every 2 hours**; teach the caregiver.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Admit **delirium, sepsis, stroke, heart attack, hip fracture, unsafe home**.",
+            "Avoid restraints and **benzodiazepines**; mobilise early.",
+            "Start **discharge planning** on day 1.",
+            "Look for **elder abuse** when the story and injury do not match.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Stable: every 3 months; frail: monthly; all: **yearly full assessment**.",
+            "Indicators: elders assessed, clinic days, home visits, aids given, staff trained.",
+            "Gaps: **vacant posts**, few physiotherapists, weak back-referral.",
+            "Family physician keeps **one record and one plan**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**Vay Vandana**: PM-JAY cover up to Rs 5 lakh for everyone aged 70 and above.",
+            "**WHO ICOPE second edition (2025)** guides primary-care assessment.",
+            "Care now runs through **Ayushman Arogya Mandirs**.",
+            "Helpline: **Elderline 14567**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drug table",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Paracetamol", "500 mg oral 6-8 hourly, maximum 3 g/day if frail", "As needed", "Liver injury"],
+            ["Amlodipine", "2.5-5 mg oral daily", "Long term", "Ankle oedema"],
+            ["Metformin", "500 mg oral daily, raise slowly", "Long term", "Avoid if eGFR under 30"],
+            ["Escitalopram", "5-10 mg oral daily", "At least 6-12 months", "Hyponatraemia, QT"],
+            ["Donepezil", "5 mg at night, then 10 mg", "Review benefit", "Bradycardia"],
+            ["Tamsulosin", "0.4 mg oral at night", "Review at 4-6 weeks", "Postural fall"],
+            ["Lactulose", "15 mL oral once or twice daily", "To soft stool", "Bloating"],
+          ],
+        },
+        {
+          heading: "Services by level",
+          columns: ["Level", "Clinic", "Beds and extras"],
+          rows: [
+            ["Sub-centre", "Home visits", "Aids, education"],
+            ["PHC", "Weekly", "Camps, medicines"],
+            ["CHC", "Twice weekly", "Physiotherapy"],
+            ["District hospital", "Regular OPD", "10 beds"],
+            ["Regional Geriatric Centre", "Specialist OPD", "30 beds, training"],
+          ],
+        },
+        {
+          heading: "Delirium, dementia, depression",
+          columns: ["Feature", "Delirium", "Dementia", "Depression"],
+          rows: [
+            ["Onset", "Hours to days", "Months to years", "Weeks"],
+            ["Attention", "Poor", "Good until late", "Mildly low"],
+            ["Action", "Admit, find cause", "Memory work-up", "GDS-15, treat"],
+          ],
+        },
+      ],
+      remember: [
+        "**1-2-10-30**: PHC weekly, CHC twice weekly, district 10 beds, regional 30 beds.",
+        "**60** for NPHCE, **70** for Vay Vandana.",
+        "Visit order: **bed-bound, restricted, mobile**.",
+        "Six capacities: **think, move, eat, see, hear, feel**.",
+        "**Start low, go slow** and stop what is not needed.",
+        "Write the answer **level by level**.",
+        "NPHCE gives **services, not pensions**.",
+      ],
+    },
+  },
 };
 
 export default revision;

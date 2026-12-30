@@ -131,7 +131,7 @@ const revision: RevisionSet = {
             "**Multimorbidity (NICE NG56)**: assess treatment burden, deprescribe, one coordinating clinician.",
             "**Frail elderly**: relaxed targets, such as HbA1c below 8.0%; avoid hypoglycaemia and falls.",
             "**Depression** worsens adherence; screen with PHQ-2 then PHQ-9.",
-            "**Gestational diabetes**: recall for 75 g OGTT at 4-12 weeks post-partum, then every 1-3 years.",
+            "**Gestational diabetes**: recall for 75 g OGTT at 4-12 weeks post-partum (India 6 weeks), then every 1-3 years.",
             "**TB and HIV** registers with defaulter tracing are India's original chronic care models.",
           ],
         },

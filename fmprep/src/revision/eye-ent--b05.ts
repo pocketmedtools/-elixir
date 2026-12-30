@@ -357,7 +357,7 @@ const revision: RevisionSet = {
           points: [
             "Adult gonococcal: **ceftriaxone 1 g IM** single dose plus saline lavage.",
             "Adult chlamydial: **doxycycline 100 mg** twice daily for 7 days; azithromycin in pregnancy.",
-            "Neonatal gonococcal: ceftriaxone 25-50 mg/kg, **maximum 125 mg**, and admit.",
+            "Neonatal gonococcal: ceftriaxone 25-50 mg/kg, **maximum 250 mg**, and admit.",
             "Neonatal chlamydial: **oral erythromycin** for 14 days to prevent pneumonia.",
             "VKC: short **soft-steroid pulses**, then cyclosporine or tacrolimus to spare steroids.",
           ],
@@ -400,7 +400,7 @@ const revision: RevisionSet = {
           rows: [
             ["Chloramphenicol 0.5% drops", "1 drop 2-hourly x 2 days, then four times daily", "About 7 days", "Stinging; avoid with past blood dyscrasia"],
             ["Moxifloxacin 0.5%", "1 drop three to four times daily", "5-7 days", "Stinging; reserve for lens wearers"],
-            ["Ceftriaxone", "Adult 1 g IM; neonate 25-50 mg/kg (max 125 mg)", "Single dose", "Allergy; cefotaxime in jaundiced neonates"],
+            ["Ceftriaxone", "Adult 1 g IM; neonate 25-50 mg/kg (max 250 mg)", "Single dose", "Allergy; cefotaxime in jaundiced neonates"],
             ["Doxycycline", "100 mg orally twice daily", "7 days", "Avoid in pregnancy and under 8 years"],
             ["Erythromycin (neonate)", "50 mg/kg/day orally in 4 doses", "14 days", "Pyloric stenosis"],
             ["Olopatadine 0.1%", "1 drop twice daily", "Through the season", "Stinging, bitter taste"],

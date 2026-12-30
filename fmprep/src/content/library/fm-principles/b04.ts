@@ -172,7 +172,7 @@ topics.push({
         "**Elderly and frail**: relax targets (for example HbA1c below 8.0% in frail or limited life expectancy), avoid hypoglycaemia and orthostatic hypotension, screen for falls and cognition. [ADA Standards of Care 2025]",
         "**Mental health comorbidity**: depression doubles the burden of diabetes and heart disease and lowers adherence; screen with **PHQ-2/PHQ-9** and use collaborative care. [ADA 2025; WHO mhGAP 2023]",
         "**Low literacy and low income**: pictorial instructions, teach-back, pill boxes, fixed-dose combinations, free drugs and home visits by ASHA. [AHRQ]",
-        "**Pregnancy and post-partum**: women with gestational diabetes need recall for a **75 g OGTT at 4-12 weeks after delivery** and lifelong screening every 1-3 years - a classic recall-system task. [ADA Standards of Care 2025]",
+        "**Pregnancy and post-partum**: women with gestational diabetes need recall for a **75 g OGTT at 4-12 weeks after delivery** (Indian programme: 6 weeks) and lifelong screening every 1-3 years - a classic recall-system task. [ADA Standards of Care 2025]",
         "**Children and adolescents** with type 1 diabetes, asthma or epilepsy need school links, transition to adult services and family-centred self-management. [ISPAD 2022]",
         "**Chronic communicable disease**: TB (Ni-kshay registers, DOT, Ni-kshay Poshan Yojana) and HIV (ART centre registers) are the original Indian examples of register-based chronic care with defaulter tracing. [NTEP 2024; NACO]",
         "**Advanced illness**: when the trajectory turns downward, shift goals to symptom control and advance care planning - see palliative care. [WHO 2020]",

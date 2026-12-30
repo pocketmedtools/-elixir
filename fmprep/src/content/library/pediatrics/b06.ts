@@ -1647,7 +1647,7 @@ topics.push({
     {
       heading: "Prevention and counselling",
       points: [
-        "**Clean birth practices** - the **'six cleans'** (hands, surface, blade, cord tie, cord care, perineum) - and **clean dry cord care**; **chlorhexidine 4% (7.1% chlorhexidine digluconate)** to the cord in high-mortality home-birth settings. [WHO 2014]",
+        "**Clean birth practices** - the **'six cleans'** (hands, surface, blade, cord tie, cord care, perineum) - and **clean dry cord care**; **chlorhexidine 4% (7.1% chlorhexidine digluconate)** to the cord daily in week 1 only where harmful traditional substances are commonly put on the cord. [WHO 2022]",
         "**Warm chain - WHO 10 steps**: warm delivery room (**25-28 °C**), immediate drying, skin-to-skin, early breastfeeding, **delayed bathing (at least 24 hours)**, appropriate clothing, mother and baby together, warm transport, warm resuscitation, training. [WHO Thermal Protection 1997]",
         "**Early and exclusive breastfeeding**, no prelacteal feeds and no bottles. [WHO 2023]",
         "**Hand hygiene** for all carers and staff, and antimicrobial stewardship in units. [ICMR Antimicrobial Treatment Guidelines 2022]",

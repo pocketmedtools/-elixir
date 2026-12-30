@@ -1251,7 +1251,7 @@ topics.push({
     {
       heading: "Latest guideline updates",
       points: [
-        "**WHA 2021 global targets for 2030**: a **40% increase in effective refractive error coverage** and **30% in effective cataract surgical coverage**; WHO launched the **SPECS 2030 initiative in 2024** to expand refractive services. [WHO 2021; WHO 2024]",
+        "**WHA 2021 global targets for 2030**: a **40-percentage-point increase in effective refractive error coverage** and **30 percentage points in effective cataract surgical coverage**; WHO launched the **SPECS 2030 initiative in 2024** to expand refractive services. [WHO 2021; WHO 2024]",
         "**WHO Package of Eye Care Interventions (2022)** lists evidence-based eye care actions by level, including acuity testing and fundus screening at primary care. [WHO 2022]",
         "**ADA Standards of Care 2025** accept **autonomous AI-based retinal image grading** for DR screening, with referral to an eye care professional when positive. [ADA 2025]",
         "**USPSTF 2022**: insufficient evidence for routine vision screening of asymptomatic adults 65 and older, while acuity testing remains indicated when symptoms are present. [USPSTF 2022]",

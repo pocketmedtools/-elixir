@@ -1757,7 +1757,7 @@ const rewrites: Record<string, TopicRewrite> = {
       {
         heading: "Treatment - drugs",
         points: [
-          "**NACO Kit 1 (grey) for urethral discharge**: **cefixime 400 mg orally plus azithromycin 1 g orally, both single dose** under observation - covers gonorrhoea and chlamydia. [NACP-V 2021]",
+          "**NACO Kit 1 (grey) for urethral discharge**: **cefixime 800 mg orally plus azithromycin 1 g orally, both single dose** under observation - covers gonorrhoea and chlamydia (cefixime was 400 mg in the 2014 kit). [NACO 2024]",
           "Because of cephalosporin and azithromycin resistance, **WHO 2024 recommends ceftriaxone 1 g IM single dose** for gonorrhoea (CDC: 500 mg IM, 1 g if weight 150 kg or more), with **doxycycline 100 mg twice daily for 7 days** as preferred chlamydia treatment. [WHO STI 2024]",
           "**Ceftriaxone** is a third-generation cephalosporin that blocks cell-wall transpeptidases; dilute in **1% lidocaine** for a less painful deep IM gluteal injection; side effects are pain, rash and rarely anaphylaxis. [BNF 2025]",
           "**Azithromycin** binds the 50S ribosome, has a long tissue half-life and is taken as **1 g single dose on an empty stomach (1 hour before or 2 hours after food)**; side effects are nausea, diarrhoea and QT prolongation. [BNF 2025]",
@@ -1822,12 +1822,12 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "NACO colour-coded STI/RTI kits: types by syndrome",
         columns: ["Kit", "Colour", "Syndrome", "Contents"],
         rows: [
-          ["Kit 1", "Grey", "Urethral discharge, cervicitis, anorectal discharge", "Cefixime 400 mg plus azithromycin 1 g, single dose"],
+          ["Kit 1", "Grey", "Urethral discharge, cervicitis, anorectal discharge", "Cefixime 800 mg (400 mg in 2014) plus azithromycin 1 g, single dose"],
           ["Kit 2", "Green", "Vaginitis", "Secnidazole 2 g plus fluconazole 150 mg, single dose"],
           ["Kit 3", "White", "Genital ulcer, non-herpetic", "Benzathine penicillin 2.4 MU IM plus azithromycin 1 g"],
           ["Kit 4", "Blue", "Genital ulcer, non-herpetic, penicillin allergy", "Doxycycline 100 mg BD 15 days plus azithromycin 1 g"],
           ["Kit 5", "Red", "Genital ulcer, herpetic", "Aciclovir 400 mg TDS 7 days"],
-          ["Kit 6", "Yellow", "Lower abdominal pain (PID)", "Cefixime 400 mg stat plus metronidazole 400 mg BD and doxycycline 100 mg BD 14 days"],
+          ["Kit 6", "Yellow", "Lower abdominal pain (PID)", "Cefixime 400 mg stat (reported 800 mg in NACO 2024) plus metronidazole 400 mg BD and doxycycline 100 mg BD 14 days"],
           ["Kit 7", "Black", "Inguinal bubo", "Doxycycline 100 mg BD 21 days plus azithromycin 1 g"],
         ],
       },
@@ -1837,7 +1837,7 @@ const rewrites: Record<string, TopicRewrite> = {
         rows: [
           ["Benzathine penicillin G", "Blocks cell-wall transpeptidase; depot gives 2-3 weeks of levels", "2.4 MU IM once (early syphilis); weekly for 3 weeks (late latent)", "Pain, Jarisch-Herxheimer reaction, anaphylaxis (rare)", "Deep IM gluteal, 1.2 MU each side; adrenaline ready; observe 30 min"],
           ["Ceftriaxone", "Third-generation cephalosporin - cell wall", "Gonorrhoea 1 g IM single dose (WHO 2024); epididymitis 500 mg", "Injection pain, rash, diarrhoea", "Dilute in 1% lidocaine; deep IM"],
-          ["Cefixime", "Oral third-generation cephalosporin", "400 mg single dose (Kit 1, Kit 6)", "Diarrhoea, rash", "With or without food, under observation"],
+          ["Cefixime", "Oral third-generation cephalosporin", "800 mg single dose in Kit 1 (400 mg in the 2014 kits)", "Diarrhoea, rash", "With or without food, under observation"],
           ["Azithromycin", "Macrolide - 50S ribosome", "1 g single dose; LGV in pregnancy 1 g weekly x 3; donovanosis 1 g weekly at least 3 weeks", "Nausea, diarrhoea, QT prolongation", "Empty stomach, 1 hour before food"],
           ["Doxycycline", "Tetracycline - 30S ribosome", "100 mg BD: chlamydia 7 days, early syphilis 14-15 days, LGV/bubo 21 days", "Pill oesophagitis, photosensitivity, nausea", "Full glass of water, upright, not at bedtime; no milk or iron within 2 h; not in pregnancy"],
           ["Aciclovir", "Viral thymidine kinase activated DNA chain terminator", "400 mg TDS 7-10 days (first); 5 days (recurrence); 400 mg BD suppression", "Headache, nausea; renal crystals IV", "Start at prodrome; reduce in renal impairment"],

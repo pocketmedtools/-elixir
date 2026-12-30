@@ -609,7 +609,7 @@ topics.push({
     {
       heading: "Steroids, surgery and inpatient care",
       points: [
-        "**TBM - dexamethasone for all HIV-negative patients**: Grade II/III **0.4 mg/kg/day IV week 1, 0.3 week 2, 0.2 week 3, 0.1 week 4**, then oral tapering over 4 weeks; Grade I starts at 0.3 mg/kg/day. [Thwaites NEJM 2004]",
+        "**TBM - dexamethasone for all HIV-negative patients**: Grade II/III **0.4 mg/kg/day IV week 1, 0.3 week 2, 0.2 week 3, 0.1 week 4**, then oral tapering over 4 weeks; Grade I starts at 0.3 mg/kg/day; total 6-8 weeks (ICMR workflow 8-12 weeks). [Thwaites NEJM 2004; ICMR STW 2022]",
         "Steroids reduce **TBM mortality by about 25%** in HIV-negative adults; the **ACT HIV trial (2023)** found **no survival benefit in HIV-positive TBM**. [NEJM 2023]",
         "**TB pericarditis**: prednisolone (IMPI regimen **120 mg/day tapering over 6 weeks**) did not reduce mortality but **halved constrictive pericarditis**; WHO suggests steroids may be used, avoiding them in HIV because of Kaposi sarcoma risk. [IMPI NEJM 2014]",
         "**TBM with hydrocephalus**: communicating hydrocephalus may respond to **acetazolamide and furosemide**; obstructive hydrocephalus or worsening sensorium needs **ventriculoperitoneal shunt or endoscopic third ventriculostomy**. [Harrison 22e]",
@@ -850,7 +850,7 @@ topics.push({
           heading: "Treatment",
           points: [
             "2HRZE + 10HRE (12 months) under NTEP; DST on CSF.",
-            "Dexamethasone 0.4 mg/kg/day tapered over 6-8 weeks in HIV-negative patients.",
+            "Dexamethasone 0.4 mg/kg/day tapered over 6-8 weeks (ICMR 8-12 weeks) in HIV-negative patients.",
             "Hydrocephalus: acetazolamide, furosemide, VP shunt or ETV.",
             "In HIV, ART after 4-8 weeks.",
           ],
@@ -1074,7 +1074,7 @@ topics.push({
         "**Ni-kshay Poshan Yojana** pays **Rs 1000 per month** by direct benefit transfer for the duration of treatment (raised from Rs 500 in November 2024). [MoHFW 2024]",
         "**Energy-dense nutritional supplementation** is given for the first 2 months to underweight patients (BMI under 18.5) under the 2024 NTEP scheme. [MoHFW 2024]",
         "**Pradhan Mantri TB Mukt Bharat Abhiyaan (2022)**: **Ni-kshay Mitra** donors provide monthly food baskets and support. [MoHFW 2022]",
-        "**RATIONS trial (Jharkhand, Lancet 2023)**: food baskets to **household contacts reduced TB incidence by about 40-50%**, and early weight gain in patients was linked to **lower mortality**. [Lancet 2023]",
+        "**RATIONS trial (Jharkhand, Lancet 2023)**: food baskets to **household contacts reduced TB incidence by about 40-50%**, and early weight gain in patients was linked to **lower mortality**. [Lancet 2023; Lancet Global Health 2023]",
         "Screen and treat **alcohol use and tobacco**; refer to tobacco cessation (quitline 1800-11-2356) and de-addiction services. [NTEP 2023]",
       ],
     },
@@ -1104,7 +1104,7 @@ topics.push({
         "**Ni-kshay Poshan Yojana raised to Rs 1000/month and energy-dense nutrition for underweight patients (2024)**. [MoHFW 2024]",
         "**WHO 2024** recommends **urine LF-LAM** for PLHIV with CD4 200 or less or serious illness, and Xpert Ultra as the initial test. [WHO 2024]",
         "**WHO 2022 Module 4 update**: first-line regimen unchanged in pregnancy, with explicit guidance on renal and hepatic modifications. [WHO 2022]",
-        "**RATIONS trial (2023)** provided the trial evidence behind food support for patients and contacts. [Lancet 2023]",
+        "**RATIONS trial (2023)** provided the trial evidence behind food support for contacts; the nested patient cohort is in Lancet Global Health 2023. [Lancet 2023]",
       ],
     },
     {

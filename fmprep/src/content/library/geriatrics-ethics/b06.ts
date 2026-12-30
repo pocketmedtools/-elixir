@@ -214,7 +214,7 @@ topics.push({
       heading: "Latest guideline updates (2019-2026)",
       points: [
         "**WHO World Report on Hearing 2021** introduced the new grading (disabling loss 35 dB or more in the better ear) and the **H.E.A.R.I.N.G.** package; the World Health Assembly 2021 set a **20% increase in effective coverage of ear and hearing care** by 2030. [WHO 2021]",
-        "The **World Health Assembly 2021** also set targets of a **40% increase in effective refractive error coverage** and **30% increase in effective cataract surgical coverage** by 2030, supported by the **WHO SPECS 2030** initiative (2024). [WHO 2021]",
+        "The **World Health Assembly 2021** also set targets of a **40-percentage-point increase in effective refractive error coverage** and **30-percentage-point increase in effective cataract surgical coverage** by 2030, supported by the **WHO SPECS 2030** initiative (2024). [WHO 2021]",
         "**Lancet Commission 2024** on dementia lists 14 modifiable risk factors; hearing loss remains the largest (about 7%) and **untreated vision loss was newly added** - correcting both is now a dementia-prevention step. [Lancet Commission 2024]",
         "**ACHIEVE trial (Lancet 2023)**: a hearing intervention did not slow cognitive decline overall over 3 years, but slowed it by 48% in older adults at higher risk - fit aids for function and quality of life, not as a guaranteed dementia cure. [Lin Lancet 2023]",
         "**WHO ICOPE Handbook, 2nd edition 2024**: vision and hearing are two of the six intrinsic-capacity domains screened in primary care, with step-by-step pathways for care plans. [WHO ICOPE 2024]",
