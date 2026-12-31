@@ -3651,7 +3651,7 @@ const revision: RevisionSet = {
             ["Cephalexin", "500 mg oral 6-hourly", "5-7 days", "Diarrhoea, rash"],
             ["Cloxacillin", "500 mg oral 6-hourly, before food", "5-7 days", "Cholestatic jaundice"],
             ["Amoxicillin-clavulanate", "625 mg oral 8-hourly; IV 1.2 g", "5 days bite prophylaxis; 10-14 if infected", "Diarrhoea"],
-            ["Co-trimoxazole DS", "1 tablet BD", "5-7 days (MRSA)", "Hyperkalaemia; avoid in G6PD deficiency"],
+            ["Co-trimoxazole DS", "1 tablet BD", "5-7 days (MRSA)", "Hyperkalaemia; caution in G6PD deficiency"],
             ["Clindamycin", "300-450 mg oral 8-hourly", "5-7 days", "C. difficile; not alone for bites"],
             ["Cefazolin", "2 g IV 8-hourly", "10-14 days total", "Phlebitis"],
             ["Vancomycin", "15-20 mg/kg IV 8-12 hourly", "With deep MRSA infection", "Nephrotoxicity; infuse over 60 min"],

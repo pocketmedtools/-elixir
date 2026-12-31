@@ -3890,7 +3890,7 @@ topics.push({
         "Treat asthma with **ICS-formoterol for 4 to 8 weeks** and a peak flow diary - a shorter trial cannot be interpreted [GINA 2025]",
         "**Cough-variant asthma** responds to the same treatment as classical asthma - the 1 difference is the absent wheeze [GINA 2025]",
         "A course of **oral prednisolone is not a diagnostic trial** in family practice - 1 course masks tuberculosis and unmasks diabetes [CHEST 2018]",
-        "Treat symptomatic reflux with a **proton pump inhibitor twice daily** before meals for 8 weeks - cough responds far slower than heartburn [CHEST 2018]",
+        "Treat symptomatic reflux with a **proton pump inhibitor** before meals - AGA 2023 allows up to **12 weeks**, BTS 2023 describes **4 weeks** at twice-daily dose; stop if cough does not improve [AGA 2023; BTS 2023]",
         "Add **head-of-bed elevation** and a 3-hour gap between dinner and bed, with weight loss - gravity and an empty stomach do half the work [CHEST 2018]",
         "**Empirical PPI therapy without reflux symptoms** is not first line - randomised trials show 0 gain over placebo [CHEST 2018]",
         "Treat post-infectious cough with **explanation and time** - naming 8 weeks as the expected course is what stops the antibiotic request [CHEST 2018]",

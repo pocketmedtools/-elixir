@@ -637,7 +637,7 @@ topics.push({
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
         ["Human immunoglobulin (antibody deficiency)", "400-600 mg/kg IV every 3-4 weeks, or 100-150 mg/kg SC weekly", "Lifelong in most; adjust to infections and trough IgG", "Headache, fever, anaphylaxis, thrombosis, kidney injury; blocks live viral vaccines"],
-        ["Co-trimoxazole (Pneumocystis prevention)", "Trimethoprim 5 mg/kg/day oral in 2 doses, 3 days a week", "Until immune recovery", "Rash, low counts, high potassium; avoid in severe G6PD deficiency and under 4 weeks"],
+        ["Co-trimoxazole (Pneumocystis prevention)", "Trimethoprim 5 mg/kg/day oral in 2 doses, 3 days a week", "Until immune recovery", "Rash, low counts, high potassium; caution in G6PD deficiency; not under 4 weeks"],
         ["Itraconazole (CGD prevention)", "5 mg/kg/day oral", "Long term, specialist", "Liver toxicity, interactions, avoid in heart failure"],
         ["Ceftriaxone (fever, severe infection)", "100 mg/kg/day IV, maximum 4 g/day", "By culture and site", "Avoid in jaundiced newborn or with IV calcium in newborn"],
         ["Elemental iron (proven deficiency)", "3 mg/kg/day oral", "Until Hb normal, then 2-3 months", "Dark stool, constipation"],

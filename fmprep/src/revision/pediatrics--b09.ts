@@ -157,7 +157,7 @@ const revision: RevisionSet = {
             "**Neonates**: interval by gestational and postnatal age; avoid benzyl alcohol and ceftriaxone with jaundice.",
             "**SAM**: routine amoxicillin, no iron in week 1, slow fluids.",
             "**Renal disease**: dose by eGFR; avoid NSAIDs and nitrofurantoin.",
-            "**G6PD deficiency**: avoid dapsone, nitrofurantoin, sulphonamides; monitor primaquine.",
+            "**G6PD deficiency**: avoid dapsone and nitrofurantoin; caution with co-trimoxazole; monitor primaquine.",
             "Children over **40-50 kg** usually take adult doses; consider pregnancy in adolescents.",
           ],
         },

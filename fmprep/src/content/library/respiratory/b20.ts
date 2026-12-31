@@ -128,7 +128,7 @@ topics.push({
       points: [
         "**Do not give a PPI for cough alone.** Without heartburn or regurgitation a PPI performs about as well as placebo. [Standard teaching]",
         "The British statement describes a trial of **lansoprazole 30 mg twice daily or equivalent for 4 weeks**, and warns that most patients do not respond. [BTS 2023]",
-        "Older teaching used 8-12 weeks. If typical reflux symptoms improve but cough does not, stop the PPI for cough and treat heartburn at the lowest dose. [Standard teaching]",
+        "AGA 2023 accepts a trial of **up to 12 weeks** when typical reflux symptoms are present, so quote both figures with their source. If typical reflux symptoms improve but cough does not, stop the PPI for cough and treat heartburn at the lowest dose. [AGA 2023; Standard teaching]",
         "**Lifestyle measures** come first: weight loss, last meal 3 hours before bed, head end raised 15-20 cm, less alcohol and tobacco. [Standard teaching]",
         "**Fundoplication cannot be recommended for cough alone** when typical reflux symptoms are absent. [BTS 2023]",
         "Failed twice-daily PPI plus ongoing suspicion calls for **pH-impedance testing**, not a third PPI brand. [Standard teaching]",

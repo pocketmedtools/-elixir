@@ -812,7 +812,7 @@ topics.push({
     { heading: "Investigations", points: [
       "**Pure tone audiometry** at 0.5, 1, 2, 3, 4, 6 and 8 kHz, air and bone. Include **3 and 6 kHz**, or the notch may be missed. [Standard teaching]",
       "**Noise notch**: threshold at 3, 4 or 6 kHz at least **10 dB worse** than at lower frequencies, with recovery at 8 kHz. [Standard teaching]",
-      "**Quiet period before a baseline test**: at least **12 hours away from loud noise**; many programmes ask for 14-16 hours. [NIOSH]",
+      "**Quiet period before a baseline test**: at least **12 hours away from loud noise** (NIOSH); **OSHA asks for 14 hours**. [NIOSH 1998; OSHA 1910.95]",
       "**Extended high-frequency audiometry (9-16 kHz)** and **otoacoustic emissions** find ototoxic damage before speech is affected. [Standard teaching]",
       "**OAE or ABR** for infants, sick patients and doubtful claims. [Standard teaching]",
       "**Sound level meter or personal dosimeter** proves exposure. A phone app is only a guide. [Standard teaching]",

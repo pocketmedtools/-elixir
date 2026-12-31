@@ -1142,7 +1142,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Gonococcal cervicitis**: **ceftriaxone 500 mg IM single dose** (1 g if weight 150 kg or over); cefixime 800 mg orally single dose (400 mg in the 2014 kit) is the NACO kit alternative where injection is not feasible. [CDC 2021; NACO 2024]",
           "**Chlamydial cervicitis**: **doxycycline 100 mg orally twice daily for 7 days** (preferred) or **azithromycin 1 g orally single dose** (used in pregnancy); take doxycycline **upright with a full glass of water**, not at bedtime, and avoid milk, antacids and iron within 2 hours. [CDC 2021]",
           "**Doxycycline cautions**: photosensitivity, **pill oesophagitis**, GI upset; **contraindicated in pregnancy, breastfeeding and children under 8** (teeth staining, bone deposition). [CDC 2021]",
-          "**PID - outpatient (mild to moderate)**: **ceftriaxone 500 mg IM single dose + doxycycline 100 mg twice daily for 14 days + metronidazole 500 mg twice daily for 14 days**; NACO Kit 6 uses **cefixime 400 mg single dose + doxycycline 100 mg BD + metronidazole 400 mg BD, both for 14 days** (cefixime reported raised to 800 mg in NACO 2024). [CDC 2021; NACO 2014]",
+          "**PID - outpatient (mild to moderate)**: **ceftriaxone 500 mg IM single dose + doxycycline 100 mg twice daily for 14 days + metronidazole 500 mg twice daily for 14 days**; NACO Kit 6 uses **cefixime 800 mg single dose + doxycycline 100 mg BD + metronidazole 400 mg BD, both for 14 days** (cefixime was 400 mg in the 2014 kit). [CDC 2021; NACO 2024]",
           "**PID - inpatient**: **ceftriaxone 1 g IV every 24 hours + doxycycline 100 mg orally or IV twice daily + metronidazole 500 mg orally or IV twice daily**; or **clindamycin 900 mg IV 8-hourly + gentamicin** (2 mg/kg load then 1.5 mg/kg 8-hourly, or 3-5 mg/kg once daily) for TOA; switch to oral 24-48 hours after improvement to complete **14 days**. [CDC 2021]",
           "**PID with an IUCD in place**: treat without removing the device; remove only if there is **no improvement in 48-72 hours**. [WHO MEC 2025]",
           "**PID in pregnancy** (rare, but serious): admit and give parenteral **ceftriaxone plus azithromycin** (no doxycycline); exclude ectopic first. [CDC 2021]",
@@ -1248,7 +1248,7 @@ const rewrites: Record<string, TopicRewrite> = {
           [
             "Kit 6 - Yellow",
             "Lower abdominal pain (PID)",
-            "Cefixime 400 mg single (reported 800 mg in NACO 2024) + metronidazole 400 mg BD + doxycycline 100 mg BD, 14 days"
+            "Cefixime 800 mg single (400 mg in the 2014 kit) + metronidazole 400 mg BD + doxycycline 100 mg BD, 14 days"
           ],
           [
             "Kit 7 - Black",
@@ -2431,7 +2431,7 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "Follow-up, monitoring and when to refer",
         points: [
           "Review **3 months after starting or changing MHT** for symptom response and side effects, then **once a year** - BP, weight, bleeding pattern, breast check and screening due. [NICE NG23 2024]",
-          "**Stop MHT by tapering** over 3-6 months rather than abruptly - abrupt withdrawal brings back flushes; local vaginal oestrogen continues as long as needed. [NICE NG23 2024]",
+          "**Stopping MHT**: offer a choice of gradual or immediate stopping - tapering over 3-6 months may limit the early return of flushes, but long-term symptoms are the same; local vaginal oestrogen continues as long as needed. [NICE NG23 2024]",
           "**DXA every 2-3 years** on osteoporosis treatment, and reassess fracture risk before any bisphosphonate holiday. [IMS 2020]",
           "**Refer urgently** for postmenopausal bleeding (2-week pathway), unscheduled bleeding beyond 6 months of continuous combined MHT, or a breast lump. [NICE NG12 2023]",
           "**Refer** women with **POI**, those with contraindications who still have severe symptoms, breast cancer survivors with severe GSM or flushes, and uncertain diagnosis. [NICE NG23 2024]",

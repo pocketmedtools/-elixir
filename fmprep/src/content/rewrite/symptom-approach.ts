@@ -1495,7 +1495,7 @@ const rewrites: Record<string, TopicRewrite> = {
   },
   "symptom-approach-chronic-cough": {
     oneLiner:
-      "In India a **cough of 2 weeks or more is presumptive pulmonary tuberculosis** under NTEP until an **upfront sputum NAAT (CBNAAT or Truenat) and a chest X-ray** say otherwise - so the visit ends with a sputum container, not a syrup; once TB is excluded, chronic cough (over 8 weeks) in a non-smoker with a normal film and no ACE inhibitor is **upper airway cough syndrome, asthma (including cough-variant) or reflux** in over 90%, worked through with **spirometry and full-length sequential trials** (stop ACE inhibitor, antihistamine or nasal steroid 2-4 weeks, ICS-formoterol 4-8 weeks, PPI twice daily 8 weeks only with reflux symptoms), never fluoroquinolone trials or steroid injections, and with CT for smokers over 40 even when the film is normal.",
+      "In India a **cough of 2 weeks or more is presumptive pulmonary tuberculosis** under NTEP until an **upfront sputum NAAT (CBNAAT or Truenat) and a chest X-ray** say otherwise - so the visit ends with a sputum container, not a syrup; once TB is excluded, chronic cough (over 8 weeks) in a non-smoker with a normal film and no ACE inhibitor is **upper airway cough syndrome, asthma (including cough-variant) or reflux** in over 90%, worked through with **spirometry and full-length sequential trials** (stop ACE inhibitor, antihistamine or nasal steroid 2-4 weeks, ICS-formoterol 4-8 weeks, PPI for 4 weeks (BTS) to 12 weeks (AGA) only with reflux symptoms), never fluoroquinolone trials or steroid injections, and with CT for smokers over 40 even when the film is normal.",
     sections: [
       {
         heading: "Definition and the classification that matters",
@@ -1599,7 +1599,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**pMDI with spacer technique**: shake, exhale away, seal lips on spacer mouthpiece, **1 puff then 4-6 tidal breaths or one slow deep breath with 10-second hold**, wait 30-60 seconds before the next puff. [GINA 2025]",
           "**Leukotriene antagonist**: **montelukast 10 mg at night** as an add-on in cough-variant asthma - warn about **neuropsychiatric effects** (sleep disturbance, mood change, suicidality). [GINA 2025]",
           "**Eosinophilic bronchitis**: **inhaled budesonide 400 microgram twice daily** (or beclometasone equivalent) for 4-8 weeks. [ERS 2020]",
-          "**Reflux cough (only with reflux symptoms)**: **pantoprazole 40 mg once daily 30-60 minutes before breakfast, stepped up to twice daily** (or omeprazole 20-40 mg) for **up to 12 weeks** - cough responds slower than heartburn; **empirical PPI without reflux symptoms is not recommended**; test for reflux first. [ERS 2020; AGA 2023]",
+          "**Reflux cough (only with reflux symptoms)**: **pantoprazole 40 mg once daily 30-60 minutes before breakfast, stepped up to twice daily** (or omeprazole 20-40 mg) - AGA 2023 allows up to **12 weeks**, BTS 2023 describes **4 weeks** at twice-daily dose; stop if cough does not improve; **empirical PPI without reflux symptoms is not recommended**; test for reflux first. [AGA 2023; BTS 2023]",
           "**Post-infectious cough**: **ipratropium 40 microgram (2 puffs) four times daily** or a short ICS course if troublesome; oral prednisolone only for severe paroxysms after TB is excluded. [CHEST 2018]",
           "**Pertussis**: **azithromycin 500 mg on day 1 then 250 mg daily on days 2-5** (child 10 mg/kg day 1 then 5 mg/kg; infant under 6 months 10 mg/kg daily for 5 days) within 3 weeks of onset; exclude from school or work for 5 days of treatment. [CHEST 2018]",
           "**Symptomatic antitussive (adults, short term)**: **dextromethorphan 10-20 mg every 4 hours or 30 mg every 6-8 hours (max 120 mg/day)** - avoid with MAOIs and SSRIs (serotonin syndrome); **codeine is not recommended** and never in children; no cough and cold preparations **under 4 years**. [BNF 2025]",
@@ -1685,7 +1685,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "Non-smoker, normal film, no ACE inhibitor: UACS, asthma or reflux - and a quarter have two causes.",
       "First-generation antihistamines work in UACS through their anticholinergic effect.",
       "Normal spirometry does not exclude cough-variant asthma.",
-      "PPIs help chronic cough only when there are reflux symptoms - and need up to 12 weeks, once daily stepped up to twice daily; without reflux symptoms, test first.",
+      "PPIs help chronic cough only when there are reflux symptoms - for 4 weeks (BTS 2023) to 12 weeks (AGA 2023), then stop if cough is no better; without reflux symptoms, test first.",
       "Every TB patient gets an HIV and sugar test; every diabetic with cough gets a TB test.",
       "About 1 in 10 lung cancers has a normal chest X-ray.",
     ],

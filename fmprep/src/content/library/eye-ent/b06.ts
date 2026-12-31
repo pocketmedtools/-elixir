@@ -1158,7 +1158,7 @@ topics.push({
         "Prognosis follows the grade: **Roper-Hall I-II good**, III guarded, **IV poor**; Dua I-II very good to good, VI very poor. [Dua 2001]",
         "**Ocular Trauma Score (OTS)** predicts final vision after globe injury from initial acuity, rupture, endophthalmitis, perforating injury, retinal detachment and **RAPD** (each lowers the score). [Kuhn et al, OTS]",
         "**Endophthalmitis** complicates about **2-7% of open globe injuries**, more with delayed repair, retained IOFB and rural or soil-contaminated injuries (**Bacillus cereus**). [AAO 2024]",
-        "**Sympathetic ophthalmia** - bilateral granulomatous panuveitis after penetrating injury - occurs in about **0.1-0.3%**; enucleation of a blind, painful injured eye **within 2 weeks** is the classical preventive step. [Khurana 8e]",
+        "**Sympathetic ophthalmia** - bilateral granulomatous panuveitis after penetrating injury - occurs in about **0.1-0.3%**; older books advise enucleation **within 2 weeks** to prevent it, but in recent cohort data early removal did not significantly lower the risk, so **primary repair is preferred** and removal is kept for a blind, painful eye. [Khurana 8e; Cohort 2026]",
       ],
     },
     {

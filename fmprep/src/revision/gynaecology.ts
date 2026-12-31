@@ -870,7 +870,7 @@ const revision: RevisionSet = {
         heading: "PID - outpatient to inpatient",
         steps: [
           { label: "Suspect PID: pain + one tender sign", detail: "CMT, uterine or adnexal tenderness; exclude ectopic and appendicitis" },
-          { label: "Outpatient triple therapy 14 days", detail: "Ceftriaxone 500 mg IM once + doxycycline 100 mg BD + metronidazole 500 mg BD (Kit 6: cefixime 400 mg, reported 800 mg in NACO 2024)", tone: "good" },
+          { label: "Outpatient triple therapy 14 days", detail: "Ceftriaxone 500 mg IM once + doxycycline 100 mg BD + metronidazole 500 mg BD (Kit 6: cefixime 800 mg, 400 mg in the 2014 kit)", tone: "good" },
           { label: "Review at 72 hours", detail: "No improvement -> re-examine, TVS, admit; do not just repeat the prescription", tone: "decision" },
           { label: "Inpatient IV therapy", detail: "Ceftriaxone 1 g IV daily + doxycycline + metronidazole; or clindamycin 900 mg 8-hourly + gentamicin" },
           { label: "Tubo-ovarian abscess", detail: "Drain (image-guided or laparoscopic) if over 7 cm or no response in 48-72 h; ruptured TOA = laparotomy", tone: "warn" },
@@ -1651,7 +1651,7 @@ const revision: RevisionSet = {
           title: "Referral and follow-up",
           points: [
             "Review **3 months** after starting or changing MHT, then yearly.",
-            "Taper MHT over 3-6 months rather than stopping abruptly.",
+            "Stopping MHT: tapering or sudden stopping are both acceptable; tapering may ease early flushes.",
             "Refer urgently for postmenopausal bleeding or a breast lump.",
             "Refer POI and women with contraindications who still have severe symptoms.",
           ],

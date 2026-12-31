@@ -23,7 +23,7 @@ const revision: RevisionSet = {
         ["Impedance on PPI", "Only for already proven GERD"],
         ["P-CAB", "Vonoprazan 20 mg daily for 8 weeks, then 10 mg; not first-line"],
         ["Functional heartburn", "Amitriptyline 10-25 mg at night; stop escalating acid suppression"],
-        ["Throat or cough only", "Test first; with heartburn, PPI trial up to 12 weeks"],
+        ["Throat or cough only", "Test first; with heartburn, PPI trial 4 weeks (BTS) to 12 weeks (AGA)"],
         ["Surgery", "Proven reflux, manometry done; Nissen or Toupet; bypass in severe obesity"],
         ["Lifelong PPI", "LA grade C/D, Barrett oesophagus, stricture"],
       ],

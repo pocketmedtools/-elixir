@@ -26,7 +26,7 @@ const guide: PresentationGuide = {
     /* ------------------------------------------------------------------ */
     {
       id: "long-case-medicine",
-      title: "Long case - adult medicine (45-60 min work-up, 10-15 min presentation)",
+      title: "Long case - adult medicine (planned for 60 min; NBEMS time varies by session)",
       kind: "long",
       minutes: 60,
       steps: [
@@ -35,7 +35,7 @@ const guide: PresentationGuide = {
           points: [
             "Greet the patient and the attendant, sit at the same level, and say: \"Namaste. I am Dr [name], I am a candidate in today's examination. I have about forty-five minutes with you. May I take your history and examine you? Anything you do not wish to answer, please just say so.\"",
             "Write the skeleton of your presentation on the first page BEFORE you start asking: the seven headings (identification, presenting complaint, HPI, past, personal/family, treatment, examination). You will fill boxes rather than write prose, and prose is what makes candidates run out of time.",
-            "Note the time you started in the margin. Set an internal checkpoint: history done by minute 25, examination done by minute 45, summary written by minute 52.",
+            "The clock below assumes 60 minutes. This is a practice plan, not an NBEMS rule: we could not confirm an official work-up time, so follow the exam-day instructions. For 45 minutes use 20 history, 5 family and environment, 12 examination and 8 to think and write.","Note the time you started in the margin. Set an internal checkpoint: history done by minute 25, examination done by minute 45, summary written by minute 52.",
             "Look at what is at the bedside before you touch the patient - oxygen, catheter, insulin pen, walking frame, nebuliser, a pile of old prescriptions. Free marks, and it tells you the case.",
           ],
         },
@@ -800,7 +800,7 @@ const guide: PresentationGuide = {
   /* -------------------------------------------------------------------- */
   tables: [
     {
-      heading: "Long case - time allocation for a 60-minute work-up and a 12-minute presentation",
+      heading: "Long case - practice plan for a 60-minute work-up and a 12-minute presentation (not an NBEMS rule)",
       columns: ["Clock", "Task", "Output on paper", "Failure mode if you overrun"],
       rows: [
         ["0-2 min", "Greet, consent, write the seven headings as boxes, scan the bedside", "Skeleton page", "You write prose later and run out of time"],

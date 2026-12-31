@@ -549,7 +549,7 @@ const revision: RevisionSet = {
           points: [
             "Avoid **tetracycline under 8 years**; stains are permanent.",
             "A short **doxycycline** course is safe for teeth; use it in scrub typhus.",
-            "Avoid nitrofurantoin and co-trimoxazole in **G6PD deficiency**.",
+            "**G6PD deficiency**: avoid nitrofurantoin; co-trimoxazole with caution.",
             "Avoid co-trimoxazole under 6 weeks and ceftriaxone in jaundiced newborns.",
             "After penicillin **anaphylaxis**, avoid beta-lactams until assessed.",
           ],

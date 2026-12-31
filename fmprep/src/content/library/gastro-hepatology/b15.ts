@@ -669,7 +669,7 @@ topics.push({
         "**HBsAg positive**: ALT, AST, CBC with platelets, bilirubin, albumin, INR, creatinine, **HBeAg, HBV DNA**, anti-HCV, HIV test and ultrasound abdomen. [Standard teaching]",
         "**Anti-HCV positive**: HCV RNA, the same liver panel, HBsAg, HIV test and ultrasound; **genotyping is not needed** for pan-genotypic treatment. [Standard teaching]",
         "**APRI** = (AST divided by its upper limit x 100) divided by platelet count in thousands. Example: AST 80, limit 40, platelets 120 gives **1.67**. [Standard teaching]",
-        "**WHO 2024 cut-offs for hepatitis B**: APRI **above 0.5** or elastography **above 7 kPa** = significant fibrosis; APRI **above 1** or **above 12.6 kPa** = cirrhosis. [WHO HBV 2024]",
+        "**WHO 2024 cut-offs for hepatitis B**: APRI **above 0.5** or elastography **above 7 kPa** = significant fibrosis; APRI **above 1** or **above 12.5 kPa** = cirrhosis. [WHO HBV 2024]",
         "**Clinical cirrhosis overrides every score**: ascites, varices, encephalopathy or a nodular liver need referral now. [Standard teaching]",
         "**Hepatocellular carcinoma surveillance**: ultrasound with AFP every 6 months in cirrhosis and in other high-risk hepatitis B. [Standard teaching]",
         "Register the person with the **NVHCP treatment centre** and record contact details for follow-up. [Standard teaching]",

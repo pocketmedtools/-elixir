@@ -1582,7 +1582,7 @@ topics.push({
       heading: "Investigations",
       points: [
         "**Baseline panel**: HBeAg, anti-HBe, **quantitative HBV DNA**, LFT, CBC with platelets, INR, creatinine, ultrasound. [WHO 2024]",
-        "**APRI = (AST/ULN x 100) / platelets (10^9/L)**; WHO 2024 uses **APRI over 0.5** as significant fibrosis and over 1.5 as cirrhosis; FIB-4 is an alternative. [WHO 2024]",
+        "**APRI = (AST/ULN x 100) / platelets (10^9/L)**; WHO 2024 uses **APRI over 0.5** as significant fibrosis and **over 1.0** as cirrhosis (older cut-off over 2); FIB-4 is an alternative. [WHO 2024]",
         "**Transient elastography**: WHO 2024 uses **over 7 kPa for significant fibrosis** and **over 12.5 kPa for cirrhosis**; inflammation (ALT flare) overestimates stiffness. [WHO 2024]",
         "Test **anti-HDV in all HBsAg-positive people**, and HDV RNA if positive. [WHO 2024]",
         "Test for **HIV and HCV co-infection**, and **anti-HAV IgG** to vaccinate non-immune patients. [WHO 2024]",

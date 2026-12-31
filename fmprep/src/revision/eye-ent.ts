@@ -1941,7 +1941,7 @@ const revision: RevisionSet = {
           title: "Referral and follow-up",
           points: [
             "Review preseptal cellulitis at **24-48 hours**; admit under 1 year or unwell.",
-            "Congenital duct block: over 90% resolve; **probe at about 12 months** if watering persists.",
+            "Congenital duct block: over 90% resolve; **probe at about 9-12 months** if watering persists.",
             "Chronic dacryocystitis needs **DCR**, and treatment before any cataract surgery.",
             "Review dry eye and blepharitis at **4-6 weeks**.",
             "Screen users: **20-20-20 rule** and screen top at or below eye level.",
@@ -2016,12 +2016,12 @@ const revision: RevisionSet = {
         ["Treatment - escalation", "Chalazion: **triamcinolone 40 mg/mL 0.1-0.2 mL** via conjunctiva or **vertical incision and curettage**. Blepharitis: azithromycin 1% drops or chloramphenicol ointment to margin; **doxycycline 100 mg OD 6-12 weeks** (anti-lipase/MMP); Demodex - tea tree oil, ivermectin, lotilaner. Dry eye: **ciclosporin 0.05% BD 3-6 months**, loteprednol pulse, punctal plugs."],
         ["Treatment - infections", "Stye spreading as **preseptal cellulitis: co-amoxiclav 625 mg TDS x 7 days**, review 24-48 h; acute dacryocystitis - co-amoxiclav, **no probing in acute phase**, later **DCR**; orbital cellulitis - **admit, IV ceftriaxone** + vancomycin/metronidazole, CT; mucormycosis - liposomal amphotericin 5 mg/kg/day + debridement."],
         ["Devices / procedures", "One drop in lower lid pocket, close eye 1-2 min, **punctal occlusion**, 5 min between drops, ointment last (1 cm ribbon, bedtime); preservative-free if over 4 times a day; discard bottle 4 weeks after opening; lid-margin ointment rubbed into lash line."],
-        ["Special groups", "**Congenital NLDO: Crigler massage 10 strokes QID**, antibiotic only for pus, **probe at about 12 months** (over 90% resolve by 1 year); preseptal cellulitis **under 1 year - admit**; doxycycline not in pregnancy or under 8 - **azithromycin** instead; triamcinolone via conjunctiva in dark skin (depigmentation)."],
+        ["Special groups", "**Congenital NLDO: Crigler massage 10 strokes QID**, antibiotic only for pus, **probe at about 9-12 months** (over 90% resolve by 1 year); preseptal cellulitis **under 1 year - admit**; doxycycline not in pregnancy or under 8 - **azithromycin** instead; triamcinolone via conjunctiva in dark skin (depigmentation)."],
         ["Complications", "Preseptal -> orbital cellulitis -> abscess -> **cavernous sinus thrombosis**; chalazion astigmatism; corneal ulcer from trichiasis/exposure; post-cataract endophthalmitis from untreated dacryocystitis; **missed sebaceous gland carcinoma**."],
         ["Red flags & referral", "Proptosis, painful restricted movement, reduced vision, RAPD - admit; black eschar in diabetic; **recurrent chalazion same site or unilateral chronic blepharitis over 50 - biopsy**; lash loss, ulceration, bleeding; ptosis + dilated pupil (aneurysm); infant watering + large hazy cornea (congenital glaucoma)."],
         ["Follow-up & monitoring", "Preseptal cellulitis 24-48 h; chalazion not resolved at 6 weeks - refer; dry eye and blepharitis 4-6 weeks for adherence; **lacrimal syringing before every cataract referral**; NPCBVI school screening for children with screen strain."],
         ["Latest guideline change", "**TFOS DEWS III 2025**: dry eye is always symptomatic; tear film and/or ocular surface; diagnosis by OSDI-6 4+ plus one sign (NIBUT under 10 s, osmolarity, staining) after excluding mimics; subtype the drivers."],
-        ["Exam one-liners", "Stye painful at lash line, chalazion painless away from margin; **vertical conjunctival incision** for chalazion; recurrent chalazion in elderly = sebaceous carcinoma until histology; ROPLAS = NLDO; probe at 12 months; doxycycline works on lipase not bacteria; blepharitis is controlled, not cured."],
+        ["Exam one-liners", "Stye painful at lash line, chalazion painless away from margin; **vertical conjunctival incision** for chalazion; recurrent chalazion in elderly = sebaceous carcinoma until histology; ROPLAS = NLDO; probe at 9-12 months; doxycycline works on lipase not bacteria; blepharitis is controlled, not cured."],
       ],
     },
     flows: [

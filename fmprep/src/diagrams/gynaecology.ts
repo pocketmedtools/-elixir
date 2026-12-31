@@ -461,7 +461,7 @@ const diagrams: DiagramSet = {
           tone: "warn",
           steps: [
             "This is pelvic inflammatory disease - Kit 6, yellow",
-            "Cefixime 400 mg single dose (reported 800 mg in NACO 2024)",
+            "Cefixime 800 mg single dose (400 mg in the 2014 kit)",
             "Doxycycline 100 mg BD for 14 days",
             "Metronidazole 400 mg BD for 14 days",
           ],
@@ -492,7 +492,7 @@ const diagrams: DiagramSet = {
         },
         {
           label: "Ceftriaxone 500 mg IM single dose",
-          detail: "Cefixime 400 mg PO (reported 800 mg in NACO 2024) where injection is not feasible - this is what NACO Kit 6 provides",
+          detail: "Cefixime 800 mg PO (400 mg in the 2014 kit) where injection is not feasible - this is what NACO Kit 6 provides",
         },
         {
           label: "Doxycycline 100 mg BD for 14 days",
@@ -550,7 +550,7 @@ const diagrams: DiagramSet = {
           "Kit 6",
           "Yellow",
           "Lower abdominal pain and pelvic inflammatory disease",
-          "Cefixime 400 mg single dose (reported 800 mg in NACO 2024), metronidazole 400 mg BD and doxycycline 100 mg BD, both 14 days",
+          "Cefixime 800 mg single dose (400 mg in the 2014 kit), metronidazole 400 mg BD and doxycycline 100 mg BD, both 14 days",
         ],
         [
           "Kit 7",

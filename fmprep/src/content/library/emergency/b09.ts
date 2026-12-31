@@ -338,7 +338,7 @@ topics.push({
         ],
         [
           "Calcium gluconate 10%",
-          "10-30 mL IV over 5-10 min in hyperkalaemia with ECG change",
+          "30 mL IV over 10 min in hyperkalaemia with ECG change",
           "Repeat after 5-10 min if ECG unchanged",
           "Tissue injury if it leaks; caution with digoxin toxicity",
         ],

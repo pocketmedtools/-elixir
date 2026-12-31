@@ -1114,7 +1114,7 @@ topics.push({
         "**Sickle cell disease**: **hydroxyurea** for all children from 9 months and adults with frequent crises, **penicillin prophylaxis to 5 years**, pneumococcal and other vaccines, folic acid, hydration, and early treatment of fever. [NSCAEM 2023] [NHLBI 2014]",
         "**Haemophilia**: factor VIII or IX replacement (free under NHM in many states), avoid IM injections and NSAIDs, prophylaxis in severe disease; **emicizumab** for prophylaxis in haemophilia A. [WFH 2020]",
         "**Down syndrome**: echocardiography at birth, **thyroid function at birth, 6 months, 12 months and then yearly**, hearing and vision checks, early intervention, and screening for atlantoaxial instability symptoms. [AAP 2022]",
-        "**G6PD deficiency**: avoid **primaquine (test before radical cure), dapsone, nitrofurantoin, sulfonamides and fava beans**; India's malaria policy requires G6PD testing where available. [NCVBDC 2023]",
+        "**G6PD deficiency**: avoid **primaquine (test before radical cure), dapsone, nitrofurantoin and fava beans**; co-trimoxazole with caution (CPIC 2022: low-to-no risk); India's malaria policy requires G6PD testing where available. [NCVBDC 2023; CPIC 2022]",
         "**Inborn errors**: dietary therapy - phenylalanine-restricted diet in PKU, lactose-free diet in galactosaemia - started early prevents intellectual disability (euthenics). [Nelson 22e]",
         "**Curative options**: **haematopoietic stem cell transplant** for thalassaemia and sickle cell (Thalassaemia Bal Sewa Yojana funds HSCT), and **gene therapy** now approved abroad for sickle cell and haemophilia. [FDA 2023]",
       ],

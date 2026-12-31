@@ -1109,7 +1109,7 @@ topics.push({
         "**Avoid**: **dapsone, rasburicase, pegloticase, methylene blue, toluidine blue, tafenoquine** and daily primaquine at standard anti-relapse doses. [Standard teaching]",
         "**Primaquine risk depends on dose.** Avoid standard relapse-prevention courses except within malaria protocols with close monitoring. [CPIC G6PD guideline 2022]",
         "**Best avoided if a substitute exists**: nitrofurantoin, sulfadiazine, phenazopyridine, nalidixic acid, and high-dose IV vitamin C. [Standard teaching]",
-        "**Cotrimoxazole**: labels and Indian teaching advise caution, but evidence for harm at usual doses is weak. Use only if needed, and check urine colour and Hb. [Standard teaching]",
+        "**Cotrimoxazole**: labels and Indian teaching advise caution, but evidence for harm at usual doses is weak and **CPIC 2022 rates it low-to-no risk**. Use only if needed, and check urine colour and Hb. [CPIC G6PD guideline 2022; Standard teaching]",
         "**Usually safe at normal doses**: paracetamol, low-dose aspirin, chloroquine, hydroxychloroquine, artemisinins, ciprofloxacin, amoxicillin, isoniazid. [Standard teaching]",
         "**Non-drug triggers**: fava beans, **naphthalene balls**, henna on infants' skin, aniline dyes, amyl nitrite. [Standard teaching]",
         "**Infection is the commonest trigger**. A drug given for the infection is often blamed wrongly. [Standard teaching]",

@@ -1775,7 +1775,7 @@ const revision: RevisionSet = {
           columns: ["Fracture", "Immobilisation", "Duration", "Refer if"],
           rows: [
             ["Colles (distal radius)", "Below-elbow back slab, then cast", "About 6 weeks", "Intra-articular, unstable, median nerve signs"],
-            ["Scaphoid", "Thumb spica or below-elbow cast", "6-12 weeks", "Displaced or proximal pole"],
+            ["Scaphoid", "Below-elbow cast, thumb free", "6-12 weeks", "Displaced or proximal pole"],
             ["Clavicle (middle third)", "Broad arm sling", "3-4 weeks", "Open, skin tenting, over 2 cm shortening"],
             ["Boxer (fifth metacarpal neck)", "Ulnar gutter slab or buddy strapping", "3-4 weeks", "Rotation, fight bite"],
             ["Weber A ankle", "Back slab, then walking boot", "About 6 weeks", "Bimalleolar or talar shift"],

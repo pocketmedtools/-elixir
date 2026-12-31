@@ -753,7 +753,7 @@ const revision: RevisionSet = {
             "**Epidural steroid injection** for acute severe sciatica.",
             "**Microdiscectomy** gives faster relief; outcomes similar at 1-2 years.",
             "**ACDF or foraminotomy** for persistent cervical radiculopathy.",
-            "**Spinal TB**: ATT 9-12 months, surgery for compression.",
+            "**Spinal TB**: ATT 12 months, surgery for compression.",
           ],
         },
         {

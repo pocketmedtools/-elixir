@@ -339,7 +339,7 @@ const revision: RevisionSet = {
             tone: "neutral",
           },
           {
-            label: "Audiometry after 14-16 hours of quiet",
+            label: "Audiometry after 12 h (NIOSH) or 14 h (OSHA) of quiet",
             detail: "Compare with the baseline record",
             tone: "neutral",
           },
@@ -470,7 +470,7 @@ const revision: RevisionSet = {
         {
           title: "Investigations",
           points: [
-            "**Audiometry** after 14-16 hours of quiet: 4 kHz notch, recovery at 8 kHz.",
+            "**Audiometry** after at least 12 hours (NIOSH) or 14 hours (OSHA) of quiet: 4 kHz notch, recovery at 8 kHz.",
             "**Sound level meter** checks the area; a dosimeter checks the worker.",
             "**Lymphocyte count** every 6-12 hours for 48 hours estimates radiation severity.",
             "**Dicentric assay** is the reference test for biological dose.",

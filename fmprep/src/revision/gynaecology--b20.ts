@@ -359,6 +359,128 @@ const revision: RevisionSet = {
     ],
   },
 },
+"gynaecology-perimenopause": {
+  checked: "2026-12",
+  updated: [
+    "ACOG Clinical Practice Guideline 13 (October 2026): flushes, sleep and mood covered together; hormone therapy strongly recommended",
+    "NICE NG23 (November 2024): new advice on CBT and on health effects of hormone therapy",
+    "FSRH (amended July 2023): FSH above 30 IU/L rule applies to women over 50 without periods",
+  ],
+  master: {
+    heading: "Perimenopause: whole answer in one table",
+    columns: ["Heading", "What to write"],
+    rows: [
+      ["Definition", "First lasting cycle change to 12 months after the final period"],
+      ["India", "Mean menopause about 46 years; transition starts about 4 years earlier"],
+      ["Mechanism", "Fewer follicles, high FSH, swinging oestradiol, low progesterone"],
+      ["STRAW+10", "Early: 7 days or more variation. Late: gap of 60 days or more"],
+      ["Symptoms", "Irregular periods, flushes, poor sleep, low mood, brain fog"],
+      ["Diagnosis", "Over 45: clinical, no hormone tests"],
+      ["Useful tests", "Pregnancy test, blood count, ferritin; TSH if suggested"],
+      ["Bleeding threshold", "Over 8 days, under 21-day cycles, between periods, after sex"],
+      ["Biopsy", "45 or over with abnormal bleeding; earlier with risk"],
+      ["Contraception", "2 years under 50, 1 year at 50 or over, stop at 55"],
+      ["Flushes", "Oestradiol plus sequential progestogen or LNG-IUS; or SSRI or SNRI"],
+      ["Mood and sleep", "Treat depression as depression; CBT for insomnia first"],
+    ],
+  },
+  flows: [
+    {
+      kind: "flow",
+      heading: "Irregular cycles in the forties",
+      steps: [
+        { label: "Pregnancy test", detail: "Any missed period, whatever her age", tone: "decision" },
+        { label: "Is she under 40?", detail: "Yes: FSH and ovarian insufficiency work-up", tone: "warn" },
+        { label: "Is the bleeding abnormal?", detail: "Over 8 days, under 21-day cycles, flooding, between periods or after sex", tone: "decision" },
+        { label: "If abnormal: see the cervix, biopsy at 45 or over", detail: "Earlier with obesity, PCOS, tamoxifen or Lynch syndrome", tone: "warn" },
+        { label: "Over 45 and typical: diagnose clinically", detail: "No FSH, oestradiol or AMH" },
+        { label: "Treat the worst symptom, plan contraception", detail: "Review at 3 months", tone: "good" },
+      ],
+    },
+    {
+      kind: "branch",
+      heading: "Choose treatment by main symptom",
+      root: "What troubles her most?",
+      arms: [
+        { label: "Heavy or irregular bleeding", tone: "warn", steps: ["Investigate first", "LNG-IUS or cyclical progestogen", "Iron if deficient"] },
+        { label: "Flushes and night sweats", tone: "neutral", steps: ["Transdermal oestradiol", "Progestogen if she has a uterus", "SSRI or SNRI if hormones are unsuitable"] },
+        { label: "Low mood", tone: "decision", steps: ["PHQ-9 and suicide question", "Talking therapy, SSRI or both", "Hormones may help if flushes coexist"] },
+        { label: "Poor sleep", tone: "good", steps: ["Look for sweats, apnoea and restless legs", "CBT for insomnia", "Avoid long-term sleeping tablets"] },
+      ],
+    },
+    {
+      kind: "compare",
+      heading: "Early and late transition",
+      columns: ["Feature", "Early (-2)", "Late (-1)"],
+      rows: [
+        ["Cycle", "Varies by 7 days or more", "Gap of 60 days or more"],
+        ["Oestradiol", "Swings, often high", "Swings, then falls"],
+        ["FSH", "Variable", "Often 25 IU/L or more"],
+        ["Usual complaint", "Heavy periods, breast pain", "Flushes, poor sleep"],
+        ["Contraception", "Needed", "Still needed"],
+      ],
+    },
+  ],
+  notes: {
+    sections: [
+      { title: "Definition and key facts", points: ["Starts with lasting **cycle change** and ends **12 months after** the final period.", "Mean age at menopause in India is about **46 years**.", "The transition begins about **4 years** before the final period.", "Risk of depression is about **40% higher** than before menopause."] },
+      { title: "Pathophysiology", points: ["Fewer follicles mean less **inhibin B**, so FSH rises.", "**Oestradiol swings** and may be high at first.", "**Progesterone falls first**, so bleeding becomes irregular and heavy.", "**KNDy neurons** in the hypothalamus drive flushes."] },
+      { title: "Classification that matters", points: ["**STRAW+10** uses bleeding pattern first.", "**Early transition**: cycle length varies by 7 days or more.", "**Late transition**: a gap of 60 days or more.", "Staging fails with an **LNG-IUS**, after hysterectomy and in PCOS."] },
+      { title: "Clinical features", points: ["Ask about **periods, flushes, sleep and mood** in every visit.", "Use **PHQ-9** and ask about suicide directly.", "Mild **brain fog** is common; loss of function is not.", "Check **blood pressure, BMI**, thyroid and pallor."] },
+      { title: "Differential diagnosis", points: ["**Pregnancy** comes first after a missed period.", "**Thyroid disease**, anaemia and depression copy it.", "Sweats with weight loss suggest **tuberculosis or lymphoma**.", "Snoring and sleepiness suggest **sleep apnoea**."] },
+      { title: "Investigations", points: ["Over 45 with typical symptoms: **no hormone tests**.", "**FSH** helps under 40, or at 40-45 with symptoms.", "**Biopsy** at 45 or over with abnormal bleeding.", "Abnormal means **over 8 days**, between periods, after sex or flooding.", "Any bleed after **12 months** without periods needs assessment."] },
+      { title: "Treatment - first line", points: ["Explain, keep a **diary**, exercise and stop tobacco.", "**Transdermal oestradiol** treats flushes best.", "With a uterus, add **progesterone 200 mg** for 12-14 nights a month.", "**LNG-IUS plus patch** also controls bleeding and prevents pregnancy.", "**CBT for insomnia** comes before sleeping tablets."] },
+      { title: "Treatment - next steps", points: ["**Escitalopram or venlafaxine** helps mood and flushes.", "**Gabapentin at night** helps sweats that break sleep.", "Avoid **paroxetine and fluoxetine** with tamoxifen.", "Do not give hormones with **unexplained bleeding** or breast cancer."] },
+      { title: "Special groups", points: ["Contraception: **2 years** after the last period under 50, **1 year** at 50 or over.", "All methods can stop at **55**.", "Change from the **combined pill** at 50.", "**Hormone therapy is not contraception**."] },
+      { title: "Referral and follow-up", points: ["Review at **3 months**, then every 6-12 months.", "Refer **postmenopausal bleeding** or a suspicious cervix urgently.", "**Suicidal intent** needs same-day psychiatric care.", "Haemoglobin **under 7 g/dL** or syncope: admit."] },
+    ],
+    tables: [
+      {
+        heading: "Drugs by symptom",
+        columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+        rows: [
+          ["Oestradiol patch", "25-50 microgram/24 h", "Review at 3 months", "Unexplained bleeding, breast cancer, active clot"],
+          ["Micronised progesterone", "200 mg oral at night", "12-14 days a month", "Drowsiness"],
+          ["LNG-IUS", "52 mg intrauterine", "5 years for lining protection", "Spotting"],
+          ["Escitalopram", "5-10 mg oral daily", "Review at 2-4 weeks", "Nausea, low sodium"],
+          ["Venlafaxine", "37.5-75 mg oral daily", "Taper to stop", "Raised blood pressure"],
+          ["Gabapentin", "100-300 mg oral at night", "Raise slowly", "Sedation; kidney disease"],
+        ],
+      },
+      {
+        heading: "When to stop contraception",
+        columns: ["Situation", "Stop"],
+        rows: [
+          ["Non-hormonal, under 50", "2 years after the last period"],
+          ["Non-hormonal, 50 or over", "1 year after the last period"],
+          ["Combined pill", "Change method at 50"],
+          ["Progestogen-only, over 50, no periods", "1 year after one FSH above 30 IU/L"],
+          ["Any method", "At 55"],
+        ],
+      },
+      {
+        heading: "Normal change or not?",
+        columns: ["Pattern", "Meaning", "Action"],
+        rows: [
+          ["Varying cycles, a skipped period", "Expected", "Pregnancy test, explain"],
+          ["Over 8 days or flooding", "Abnormal", "Blood count, biopsy at 45 or over"],
+          ["Between periods or after sex", "Abnormal", "See the cervix, biopsy"],
+          ["After 12 months without periods", "Postmenopausal bleeding", "Prompt assessment"],
+        ],
+      },
+    ],
+    remember: [
+      "**Over 45: history, not hormones.**",
+      "**Seven days early, sixty days late.**",
+      "**Two under 50, one over 50, stop at 55.**",
+      "**Progesterone falls first**, so bleeding is heavy before it stops.",
+      "**Sequential while she bleeds, continuous after a year.**",
+      "**45 and abnormal means biopsy.**",
+      "**Coil plus patch** solves four problems.",
+      "**Sweats with weight loss**: think tuberculosis.",
+    ],
+  },
+},
 };
 
 export default revision;

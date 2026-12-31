@@ -703,7 +703,7 @@ topics.push({
         ["Cefazolin (caesarean prophylaxis)", "2 g IV (3 g if over 120 kg)", "Single dose within 60 minutes before skin incision", "Allergy: clindamycin 900 mg IV plus gentamicin"],
         ["Carbetocin or oxytocin at caesarean", "Carbetocin 100 micrograms IV slowly, or oxytocin 5 IU slow IV then infusion", "Single dose at delivery of the baby", "Hypotension with rapid bolus; carbetocin heat-stable formulation"],
         ["Tranexamic acid (PPH)", "1 g IV over 10 minutes", "Within 3 hours of birth; repeat 1 g after 30 minutes if bleeding continues", "Thrombosis rare; avoid if known thromboembolic disease"],
-        ["Enoxaparin (post-caesarean thromboprophylaxis)", "40 mg SC once daily (weight-adjusted)", "Usually 10 days; 6 weeks if high risk", "Bleeding, HIT; avoid with epidural catheter timing rules"],
+        ["Enoxaparin (post-caesarean thromboprophylaxis)", "40 mg SC once daily (weight-adjusted)", "Usually 10 days; 6 weeks if high risk (RCOG revised its score and doses in September 2026; check)", "Bleeding, HIT; avoid with epidural catheter timing rules"],
         ["Betamethasone (planned CS before 39 weeks)", "12 mg IM, two doses 24 hours apart", "One course", "Neonatal hypoglycaemia; not routine at 39 weeks or later"],
       ],
     },

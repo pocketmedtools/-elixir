@@ -23,7 +23,7 @@ const revision: RevisionSet = {
         ["Investigations", "**Aspirate before antibiotics**: WBC over 50 000, PMN over 90%, Gram stain 50%, culture 70-90%, crystals; blood cultures; CRP; X-ray normal for 10-14 days; **MRI** best; bone biopsy; PJI WBC over 3000 or PMN over 80%."],
         ["Treatment - drainage", "Aspiration, arthroscopic lavage or arthrotomy (hip always); debridement for chronic OM; DAIR vs one/two-stage exchange for PJI."],
         ["Treatment - antibiotics", "**Cefazolin 2 g IV 8-hourly** or cloxacillin 2 g 6-hourly; vancomycin if MRSA; ceftriaxone 1 g for gonococcus; early **oral step-down** (OVIVA); rifampicin for retained hardware."],
-        ["Duration", "Native arthritis 2-4 weeks; child arthritis 2-3, osteomyelitis 3-4 weeks; vertebral 6 weeks; DFO 6 weeks (3 after minor amputation); PJI 12 weeks; spinal TB 6 months, extendable."],
+        ["Duration", "Native arthritis 2-4 weeks; child arthritis 2-3, osteomyelitis 3-4 weeks; vertebral 6 weeks; DFO 6 weeks (3 after minor amputation); PJI 12 weeks; spinal TB 12 months (up to 18)."],
         ["Special groups", "Neonate - GBS and Gram-negatives; sickle cell - Salmonella; CKD - vancomycin levels; pregnancy - beta-lactams; Kingella resistant to vancomycin and clindamycin."],
         ["Complications", "Secondary OA, AVN, growth arrest, chronic OM, pathological fracture, epidural abscess, paraplegia, Marjolin ulcer, amputation."],
         ["Prevention", "Aseptic joint injections, nasal decolonisation and cefazolin before arthroplasty, NP-NCD foot screening, antibiotics within 1 h of open fracture."],

@@ -159,7 +159,7 @@ topics.push({
         "**Caesarean prophylaxis**: cefazolin **2 g IV, or 3 g if weight is 120 kg or more**, within 60 minutes before the incision. [ACOG PB 199 2018]",
         "Close subcutaneous fat that is **over 2 cm** deep to reduce wound breakdown. [RCOG GTG 72 2018]",
         "**VTE prophylaxis**: early walking and fluids for all; **enoxaparin by weight** - 40 mg daily for 50-90 kg, 60 mg for 91-130 kg, 80 mg for 131-170 kg. [RCOG GTG 37a 2015]",
-        "Consider LMWH for **10 days after birth in class III obesity** or with two or more risk factors; six weeks if she has had a VTE. [RCOG GTG 37a 2015]",
+        "Consider LMWH for **10 days after birth in class III obesity** or with two or more risk factors; six weeks if she has had a VTE. RCOG's **September 2026 interim statement** revised the risk score and weight-based doses, so check the current table before quoting these 2015 figures. [RCOG GTG 37a 2015; RCOG 2026]",
       ],
     },
     {

@@ -380,7 +380,7 @@ const revision: RevisionSet = {
             ["U-slab then functional brace", "Humeral shaft fracture", "Watch radial nerve"],
             ["Cock-up splint", "Radial nerve palsy", "Keep fingers free"],
             ["Mallet splint", "Mallet finger", "6-8 weeks continuous"],
-            ["Thumb spica", "Scaphoid fracture", "Repeat imaging if suspected"],
+            ["Below-elbow, thumb free", "Scaphoid fracture (older: thumb spica)", "Repeat imaging if suspected"],
           ],
         },
         {

@@ -221,7 +221,7 @@ const revision: RevisionSet = {
           heading: "Drugs that matter when the QRS is wide",
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
-            ["Calcium gluconate 10%", "30 mL IV", "Over 5-10 minutes; repeat if ECG unchanged", "Extravasation injury; does not lower potassium"],
+            ["Calcium gluconate 10%", "30 mL IV", "Over 10 minutes; repeat if ECG unchanged", "Extravasation injury; does not lower potassium"],
             ["Sodium bicarbonate", "1-2 mmol/kg IV bolus", "Repeat until QRS narrows", "Hypokalaemia, alkalosis"],
             ["Aspirin", "300 mg chewed", "Once, then 75 mg daily", "Bleeding, allergy"],
             ["Telmisartan", "40-80 mg oral once daily", "Long term", "High potassium; avoid in pregnancy"],

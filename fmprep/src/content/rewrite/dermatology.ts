@@ -1827,7 +1827,7 @@ const rewrites: Record<string, TopicRewrite> = {
           ["Kit 3", "White", "Genital ulcer, non-herpetic", "Benzathine penicillin 2.4 MU IM plus azithromycin 1 g"],
           ["Kit 4", "Blue", "Genital ulcer, non-herpetic, penicillin allergy", "Doxycycline 100 mg BD 15 days plus azithromycin 1 g"],
           ["Kit 5", "Red", "Genital ulcer, herpetic", "Aciclovir 400 mg TDS 7 days"],
-          ["Kit 6", "Yellow", "Lower abdominal pain (PID)", "Cefixime 400 mg stat (reported 800 mg in NACO 2024) plus metronidazole 400 mg BD and doxycycline 100 mg BD 14 days"],
+          ["Kit 6", "Yellow", "Lower abdominal pain (PID)", "Cefixime 800 mg stat (400 mg in the 2014 kit) plus metronidazole 400 mg BD and doxycycline 100 mg BD 14 days"],
           ["Kit 7", "Black", "Inguinal bubo", "Doxycycline 100 mg BD 21 days plus azithromycin 1 g"],
         ],
       },

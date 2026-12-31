@@ -1038,7 +1038,7 @@ const diagrams: DiagramSet = {
           steps: [
             "Snuffbox tenderness, scaphoid tubercle tenderness or pain on axial thumb compression",
             "Up to 20% of scaphoid fractures are invisible on the first radiograph",
-            "Thumb spica cast and re-image at 10-14 days even if that film is normal",
+            "Splint or below-elbow cast, then MRI or re-image at 10-14 days even if that film is normal",
             "A missed fracture means avascular necrosis of the proximal pole and non-union",
           ],
         },
@@ -1097,7 +1097,7 @@ const diagrams: DiagramSet = {
         ],
         [
           "Scaphoid",
-          "Thumb spica (scaphoid) cast",
+          "Below-elbow cast, thumb free (older: thumb spica)",
           "6-12 weeks",
           "Displaced, proximal pole, or persistent pain with non-union at follow-up",
         ],

@@ -1564,7 +1564,7 @@ topics.push({
   id: "infectious-fever-tb-extrapulmonary",
   title: "Extrapulmonary tuberculosis: lymph node, pleural, pericardial, genitourinary, spinal",
   oneLiner:
-    "**Extrapulmonary TB (EPTB)** is TB of organs other than the lung parenchyma - in India mainly **lymph node, pleura, abdomen, CNS, spine and genitourinary tract** - diagnosed by **tissue or fluid sampling with CBNAAT/Truenat, culture and histology** (supported by **ADA over 40 U/L** in pleural and pericardial fluid), treated under **NTEP with 2HRZE + 4HRE for most sites but 12 months for CNS TB and 9-12 months for spinal and osteoarticular TB**, with **corticosteroids in TB meningitis** (and selectively in pericarditis) but not in pleural or nodal disease.",
+    "**Extrapulmonary TB (EPTB)** is TB of organs other than the lung parenchyma - in India mainly **lymph node, pleura, abdomen, CNS, spine and genitourinary tract** - diagnosed by **tissue or fluid sampling with CBNAAT/Truenat, culture and histology** (supported by **ADA over 40 U/L** in pleural and pericardial fluid), treated under **NTEP with 2HRZE + 4HRE for most sites but 12 months for CNS, spinal and osteoarticular TB**, with **corticosteroids in TB meningitis** (and selectively in pericarditis) but not in pleural or nodal disease.",
   frequency: "common",
   keywords: [
     "EPTB",
@@ -1698,7 +1698,7 @@ topics.push({
         "**Drug-sensitive EPTB** at most sites is treated with **2HRZE (intensive) + 4HRE (continuation) daily**, using weight-band fixed-dose combinations. [NTEP 2024]",
         "**Adult daily FDC (H75/R150/Z400/E275)**: **2 tablets for 25-34 kg, 3 for 35-49 kg, 4 for 50-64 kg, 5 for 65-75 kg, 6 over 75 kg**; doses correspond to **H 5, R 10, Z 25 and E 15 mg/kg**. [NTEP 2024]",
         "**CNS TB (meningitis, tuberculoma)**: extend the continuation phase - **2HRZE + 10HRE (12 months total)**. [NTEP 2024]",
-        "**Spinal and osteoarticular TB**: extend the continuation phase to give **9-12 months total**, guided by clinical and MRI response; the 6-month regimen is enough for lymph node, pleural, abdominal and genitourinary TB. [INDEX-TB 2016]",
+        "**Spinal and osteoarticular TB**: extend the continuation phase to give **12 months (2HRZE + 10HRE), extendable to 18 months** case by case, guided by clinical and MRI response; the 6-month regimen is enough for lymph node, pleural, abdominal and genitourinary TB. [INDEX-TB 2016]",
         "**Pericardial TB**: 6 months of standard ATT; adjunctive prednisolone may be considered in HIV-negative patients with large effusion or early constriction. [ESC 2015]",
         "**Pyridoxine (10-25 mg daily)** for patients at risk of neuropathy (diabetes, HIV, alcohol, malnutrition, pregnancy, CKD). [NTEP 2024]",
         "**Nutritional support**: enrol on **Ni-kshay**, ensure **Ni-kshay Poshan Yojana** direct benefit transfer (**Rs 1000 per month** since 2024) and link to a **Ni-kshay Mitra** for food baskets. [NTEP 2024]",
@@ -1797,7 +1797,7 @@ topics.push({
       heading: "Drugs in extrapulmonary TB",
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
-        ["Isoniazid (H)", "5 mg/kg oral daily (max 300 mg) in FDC", "6 months (12 in CNS, 9-12 in spinal)", "Hepatitis, peripheral neuropathy (give pyridoxine)"],
+        ["Isoniazid (H)", "5 mg/kg oral daily (max 300 mg) in FDC", "6 months (12 in CNS and spinal)", "Hepatitis, peripheral neuropathy (give pyridoxine)"],
         ["Rifampicin (R)", "10 mg/kg oral daily (max 600 mg) in FDC", "As above", "Hepatitis, orange secretions, many interactions (OCP, warfarin, ART)"],
         ["Pyrazinamide (Z)", "25 mg/kg oral daily", "Intensive phase 2 months", "Hepatitis, hyperuricaemia, arthralgia"],
         ["Ethambutol (E)", "15 mg/kg oral daily", "Throughout (HRE continuation)", "Optic neuritis - test acuity and colour vision; reduce in CKD"],
@@ -1854,7 +1854,7 @@ topics.push({
         ["Pleural", "2HRZE + 4HRE (6 months)", "Therapeutic tap; no steroids"],
         ["Pericardial", "2HRZE + 4HRE (6 months)", "Pericardiocentesis for tamponade; consider prednisolone if HIV-negative; pericardiectomy if no response at 4-8 weeks"],
         ["Genitourinary", "2HRZE + 4HRE (6 months)", "Stent strictures; ultrasound at 6-8 weeks"],
-        ["Spinal / osteoarticular", "2HRZE + 7-10HRE (9-12 months)", "Middle-path surgery for deficit, instability, deformity"],
+        ["Spinal / osteoarticular", "2HRZE + 10HRE (12 months, up to 18)", "Middle-path surgery for deficit, instability, deformity"],
         ["CNS (meningitis, tuberculoma)", "2HRZE + 10HRE (12 months)", "Dexamethasone (HIV-negative); delay ART 4-8 weeks; shunt for hydrocephalus"],
       ],
     },
@@ -1873,7 +1873,7 @@ topics.push({
     "**Get tissue: NAAT, culture, histology - and a chest X-ray** in every EPTB.",
     "**ADA over 40 U/L** in a lymphocytic exudate in a young Indian patient is TB until proved otherwise.",
     "**Mesothelial cells over 5% argue against TB pleurisy.**",
-    "**6 months for most sites, 9-12 for spine, 12 for CNS.**",
+    "**6 months for most sites, 12 for spine and CNS.**",
     "**Steroids: yes in TB meningitis (HIV-negative), maybe in pericarditis, no in pleural or nodal TB.**",
     "**Paradoxical node enlargement is not failure** - continue ATT and aspirate.",
     "**Aspirate a cold abscess from above through healthy skin - never incise.**",
@@ -1906,7 +1906,7 @@ topics.push({
       ],
       answer: 2,
       explanation:
-        "CNS TB is treated with 2 months of HRZE followed by an extended continuation phase of 10 months of HRE, a total of 12 months. Six months is the standard for lymph node, pleural and most other EPTB, 9-12 months is used for spinal and osteoarticular TB, and 18 months is not a standard drug-sensitive regimen.",
+        "CNS TB is treated with 2 months of HRZE followed by an extended continuation phase of 10 months of HRE, a total of 12 months. Six months is the standard for lymph node, pleural and most other EPTB, spinal and osteoarticular TB also get 12 months, and 18 months is not the standard for TB meningitis; it is only the upper limit of a case-by-case extension in spinal disease.",
       difficulty: "easy",
     },
     {

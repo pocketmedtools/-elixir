@@ -1619,7 +1619,7 @@ const revision: RevisionSet = {
         {
           title: "Treatment - next steps",
           points: [
-            "Reflux cough: **pantoprazole 40 mg once daily, stepped up to twice daily, for up to 12 weeks**, only with reflux symptoms.",
+            "Reflux cough: **pantoprazole 40 mg once daily, stepped up to twice daily, for 4 weeks (BTS) to 12 weeks (AGA)**, only with reflux symptoms.",
             "Eosinophilic bronchitis: inhaled budesonide 400 microgram twice daily for 4-8 weeks.",
             "Pertussis: **azithromycin** for 5 days, within 3 weeks of onset.",
             "Drug-sensitive TB: daily **2HRZE then 4HRE** by weight band, with pyridoxine 10 mg.",
@@ -1671,7 +1671,7 @@ const revision: RevisionSet = {
             ["Post-infectious or pertussis", "Began with a cold; whoop or vomiting", "Resolves in 3-8 weeks; pertussis PCR"],
             ["Upper airway cough syndrome", "Postnasal drip, throat clearing", "2-4 week antihistamine or nasal steroid"],
             ["Asthma or cough-variant asthma", "Night, exercise or cold air cough", "Spirometry, PEF diary, 4-8 week ICS"],
-            ["Reflux", "Heartburn, cough after meals or lying", "8-12 week twice-daily PPI"],
+            ["Reflux", "Heartburn, cough after meals or lying", "PPI trial, 4 weeks (BTS) to 12 weeks (AGA)"],
             ["ACE inhibitor", "Dry tickly cough after enalapril", "Settles 1-4 weeks after switching"],
             ["COPD, bronchiectasis, cancer", "Smoke exposure, purulent sputum, haemoptysis", "Spirometry, HRCT, CT and bronchoscopy"],
           ],

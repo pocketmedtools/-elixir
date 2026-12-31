@@ -141,7 +141,7 @@ topics.push({
         "Optimise **glycaemic control** (insulin when HbA1c is very high or there is infection), stop smoking, treat anaemia and nutrition - each changes healing. [IWGDF/IDSA 2023]",
         "**Oral step-down after IV start** is now standard (OVIVA): once afebrile, clinically improving and CRP falling, switch to a well-absorbed oral agent chosen by culture - see the drug table; native septic arthritis usually needs **2-4 weeks** in total after drainage, longer if bone is involved. [OVIVA NEJM 2019]",
         "Follow outpatients on oral therapy weekly at first with **CRP, CBC, LFT and creatinine** (linezolid - platelets; co-trimoxazole - potassium and creatinine; rifampicin - LFT and interactions). [OVIVA NEJM 2019]",
-        "**TB spine** confirmed or strongly suspected: start NTEP treatment (**2HRZE + 4HRE**, extended in bone and joint TB as below), notify on **Ni-kshay**, enrol for **Ni-kshay Poshan Yojana** nutrition support, and refer for spinal surgical opinion. [NTEP 2025]",
+        "**TB spine** confirmed or strongly suspected: start NTEP treatment (**2HRZE + 10HRE, 12 months**, extendable to 18 case by case), notify on **Ni-kshay**, enrol for **Ni-kshay Poshan Yojana** nutrition support, and refer for spinal surgical opinion. [NTEP EPTB module 2023; INDEX-TB 2016]",
       ],
     },
     {
@@ -292,7 +292,7 @@ topics.push({
         ["Vertebral osteomyelitis", "6 weeks", "IDSA 2015; Bernard Lancet 2015"],
         ["Diabetic foot osteomyelitis", "6 weeks without resection; 3 weeks after minor amputation with positive margin", "IWGDF/IDSA 2023"],
         ["Prosthetic joint infection", "12 weeks (DAIR or one-stage)", "DATIPO NEJM 2021"],
-        ["Spinal TB", "6 months NTEP, extended to 9-12 months on specialist judgment", "NTEP 2025; INDEX-TB 2016"],
+        ["Spinal TB", "12 months (2HRZE + 10HRE), extendable to 18 months case by case", "NTEP EPTB module 2023; INDEX-TB 2016"],
       ],
     },
   ],

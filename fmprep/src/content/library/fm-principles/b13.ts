@@ -428,7 +428,7 @@ topics.push({
     {
       heading: "Using the allotted time",
       points: [
-        "Plan backwards from the presentation. For a 45-minute work-up a workable split is **20 minutes history, 5 family and environment, 12 examination, 8 to think and write**. Adjust to the time you are given. [Standard teaching]",
+        "Plan backwards from the presentation. For a 45-minute work-up a workable split is **20 minutes history, 5 family and environment, 12 examination, 8 to think and write**. This is a practice example, as is the 60-minute plan in the case presentation guide; we could not confirm an official NBEMS time, so adjust to the time you are given. [Standard teaching]",
         "**First two minutes**: greet, introduce yourself, take consent, check comfort and language, note who has come with the patient. [Standard teaching]",
         "Ask early: **'What is the illness, what tablets do you take, and what worries you most?'** This gives the diagnosis, the drugs and the agenda in one minute. [Standard teaching]",
         "Draw the **genogram while asking the family history**, not afterwards. [Standard teaching]",

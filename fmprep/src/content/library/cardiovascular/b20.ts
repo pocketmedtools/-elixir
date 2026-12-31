@@ -203,7 +203,7 @@ topics.push({
         "**Syncope with bifascicular block, cause unclear**: electrophysiology study; pace if the **HV interval is 70 ms or more** or infra-Hisian block is shown. [ESC 2021 pacing]",
         "**Alternating bundle branch block needs a permanent pacemaker with or without symptoms**. [ESC 2021 pacing]",
         "**New RBBB with left anterior hemiblock in anterior infarction** indicates a large proximal LAD infarct with a risk of heart block and shock: reperfuse and keep transcutaneous pads ready. [Standard teaching]",
-        "**Suspected hyperkalaemia**: 10% **calcium gluconate 30 mL IV over 5-10 minutes**, then insulin with glucose; repeat calcium if the QRS stays wide. [Standard teaching]",
+        "**Suspected hyperkalaemia**: 10% **calcium gluconate 30 mL IV over 10 minutes**, then insulin with glucose; repeat calcium if the QRS stays wide. [Standard teaching]",
         "**Tricyclic poisoning with QRS over 100 ms**: **sodium bicarbonate 1-2 mmol/kg IV bolus**, repeated to narrow the QRS, with blood pH kept about 7.45-7.55. [Standard teaching]",
         "**Symptomatic bradycardia with a wide-QRS escape** may not respond to atropine; use transcutaneous pacing or an adrenaline or dopamine infusion while transferring. [Standard teaching]",
       ],
@@ -758,7 +758,7 @@ topics.push({
       points: [
         "**When unsure and pain continues, treat as acute coronary syndrome**: aspirin 300 mg, monitor, serial ECGs and urgent transfer. Withhold fibrinolysis unless STEMI criteria are met. [Standard teaching]",
         "**Consider dissection and pericarditis before any anticoagulant or lytic**: tearing pain, pulse or BP difference, rub or positional pain. [Standard teaching]",
-        "**Hyperkalaemia with ECG change**: calcium gluconate 10% **30 mL IV over 5-10 minutes**; insulin 10 units with 25 g glucose IV; salbutamol 10-20 mg nebulised; then remove potassium. [Standard teaching]",
+        "**Hyperkalaemia with ECG change**: calcium gluconate 10% **30 mL IV over 10 minutes**; insulin 10 units with 25 g glucose IV; salbutamol 10-20 mg nebulised; then remove potassium. [Standard teaching]",
         "**Severe or symptomatic hypokalaemia (under 2.5 mmol/L or arrhythmia)**: IV potassium chloride **10 mmol/hour**, up to 20 mmol/hour with cardiac monitoring; never as a bolus. Add magnesium. [Standard teaching]",
         "**Torsades de pointes**: magnesium sulphate **2 g IV over 10 minutes** if stable, faster in arrest; stop the QT drug. Shock if pulseless. [Standard teaching]",
         "**Symptomatic hypocalcaemia**: calcium gluconate 10% 10-20 mL IV over 10 minutes with monitoring, slower and with care in a patient on digoxin. [Standard teaching]",

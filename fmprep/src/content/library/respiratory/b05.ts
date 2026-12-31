@@ -599,7 +599,7 @@ topics.push({
       heading: "Treatment - standard regimen and duration",
       points: [
         "Most EPTB (lymph node, pleural, abdominal, genitourinary, pericardial) receives the NTEP regimen **2HRZE + 4HRE (6 months)**, daily, as weight-band fixed-dose combinations. [NTEP 2023]",
-        "**CNS TB (meningitis, tuberculoma) and osteoarticular/spinal TB**: **2HRZE + 10HRE (12 months total)** under NTEP; INDEX-TB allows 9-12 months individualised by response. [NTEP 2023]",
+        "**CNS TB (meningitis, tuberculoma) and osteoarticular/spinal TB**: **2HRZE + 10HRE (12 months total)** under NTEP; spinal TB can be extended to 18 months case by case. [NTEP 2023; INDEX-TB 2016]",
         "**Abdominal TB**: **6 months is as good as 9 months** in Indian trials, so routine extension is not needed. [INDEX-TB 2016]",
         "Adult FDC dosing (H75 R150 Z400 E275 per tablet): **25-34 kg 2 tablets, 35-49 kg 3, 50-64 kg 4, 65-75 kg 5, over 75 kg 6** daily. [NTEP 2023]",
         "Every EPTB patient needs **universal DST** where a specimen exists; RR found on tissue or fluid means a DR-TB regimen - see the Drug-resistant TB topic. [NTEP 2023]",

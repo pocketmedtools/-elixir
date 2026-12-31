@@ -739,7 +739,7 @@ topics.push({
       points: [
         "**Every woman needs a VTE score after birth**, repeated if she is readmitted, immobile or infected. [Standard teaching]",
         "**Everyone**: early walking, good hydration, calf exercises and removal of the catheter as early as practical. [Standard teaching]",
-        "**CS in labour, or a planned CS with another risk factor**: **LMWH for 10 days** is standard in the RCOG approach. [Standard teaching]",
+        "**CS in labour, or a planned CS with another risk factor**: **LMWH for 10 days** is standard in the 2015 RCOG approach, which was amended in September 2026 (see below). [Standard teaching]",
         "**Previous VTE, high-risk thrombophilia or antenatal LMWH**: continue for **6 weeks**, under specialist advice. [Standard teaching]",
         "Other risk factors: age over 35, BMI 30 or more, parity 3 or more, smoking, pre-eclampsia, PPH with transfusion, infection, varicose veins and long travel. [Standard teaching]",
         "RCOG issued an **interim statement in September 2026** amending its 2015 guideline, with a revised risk assessment and weight-based doses. The full update is expected in spring 2027. [RCOG 2026]",
@@ -1044,7 +1044,7 @@ topics.push({
         {
           heading: "Clot prevention",
           points: [
-            "Score every woman; emergency caesarean usually means enoxaparin 40 mg daily for 10 days, adjusted for weight.",
+            "Score every woman; emergency caesarean usually means enoxaparin 40 mg daily for 10 days, adjusted for weight (check the September 2026 RCOG table).",
             "Six weeks if previous VTE or high-risk thrombophilia.",
           ],
         },

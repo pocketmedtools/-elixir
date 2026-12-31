@@ -1642,7 +1642,7 @@ topics.push({
         "**NERVES trial (UK, 2021)**: for sciatica under 1 year, **transforaminal epidural injection** was **non-inferior to microdiscectomy** at 18 weeks and cheaper - a reasonable first step for many. [NERVES, Lancet Rheumatol 2021]",
         "**Lumbar microdiscectomy** gives **faster leg-pain relief** than prolonged conservative care (Peul, NEJM 2007; SPORT), but outcomes converge by **1-2 years**; offer when disabling pain persists **6-12 weeks** or deficit is significant. [Peul, NEJM 2007]",
         "**Cervical surgery**: **anterior cervical discectomy and fusion (ACDF)**, **cervical disc arthroplasty**, or **posterior foraminotomy**, for persistent disabling radicular pain over **6-12 weeks**, progressive weakness or myelopathy. [NASS 2011]",
-        "**Spinal TB**: **anti-tubercular therapy** (2HRZE then HRE continuation, usually extended to a total of **9-12 months** for spinal TB under NTEP/INDEX-TB), with surgery for cord compression, instability or deformity. [NTEP 2023]",
+        "**Spinal TB**: **anti-tubercular therapy** (2HRZE + 10HRE, a total of **12 months** for spinal TB under NTEP/INDEX-TB, extendable to 18), with surgery for cord compression, instability or deformity. [NTEP 2023]",
       ],
     },
     {

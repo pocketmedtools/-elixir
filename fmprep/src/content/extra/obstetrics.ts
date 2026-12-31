@@ -2397,7 +2397,7 @@ const topics: Topic[] = [
           "**Signs of scar rupture:** abnormal CTG (the most consistent sign), severe or constant pain, shoulder-tip pain, vaginal bleeding, haematuria, loss of station and maternal shock. [RCOG GTG 45 2015]",
           "**Postoperative care:** early oral fluids and food, early mobilisation, regular analgesia (paracetamol plus NSAID, with opioid if needed) and early skin-to-skin and breastfeeding. [NICE NG192 2021]",
           "**Remove the urinary catheter** once the woman is mobile after regional anaesthesia and not sooner than 12 hours after the last epidural top-up; remove the dressing at 24 hours. [NICE NG192 2021]",
-          "**Thromboprophylaxis:** caesarean in labour is an intermediate VTE risk - give **LMWH for at least 10 days** after delivery. [RCOG GTG 37a 2015]",
+          "**Thromboprophylaxis:** caesarean in labour is an intermediate VTE risk - give **LMWH for at least 10 days** after delivery. RCOG's **September 2026 interim statement** revised the risk score and weight-based doses, so check the current table before quoting these 2015 figures. [RCOG GTG 37a 2015; RCOG 2026]",
           "Watch for **wound infection, endometritis, PPH, ileus, urinary retention and VTE**, and advise an interpregnancy interval of at least 18 months. [NICE NG192 2021]",
           "**Family physician's role:** counsel antenatally on VBAC versus repeat caesarean, document the previous operative note, and ensure delivery at a facility with theatre and blood. [RCOG GTG 45 2015]",
         ],

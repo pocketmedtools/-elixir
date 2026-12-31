@@ -1213,7 +1213,7 @@ const rewrites: Record<string, TopicRewrite> = {
         points: [
           "**Acute vertebral fracture**: sudden thoracic or lumbar pain after trivial strain with midline tenderness - radiograph, **paracetamol, short NSAID course or weak opioid with laxative**, early mobilisation and physiotherapy; avoid prolonged bed rest (bone loss, pneumonia, VTE). [NOGG 2024]",
           "**Neurological deficit, sphincter disturbance or sensory level** with a vertebral fracture - urgent MRI to exclude **retropulsion, metastasis or myeloma**. [NOGG 2024]",
-          "**Vertebroplasty or kyphoplasty** only for severe pain persisting beyond **6 weeks** despite optimal analgesia, in specialist centres; most fractures settle in 6-12 weeks. [NICE TA279 2013]",
+          "**Vertebroplasty or kyphoplasty is not routine**: against a sham procedure vertebroplasty gave no important benefit (Cochrane 2018). NICE keeps it as an option for severe ongoing pain from a **recent, unhealed fracture** despite optimal analgesia, in specialist centres; most fractures settle in 6-12 weeks. [Cochrane 2018; NICE TA279 2013]",
           "**Hip fracture**: shortened externally rotated leg, unable to weight-bear - analgesia (including **fascia iliaca block**), admit, **surgery within 36-48 hours**, orthogeriatric care and early mobilisation; start bone protection (zoledronic acid after 2 weeks post-surgery is common). [NICE CG124 2023]",
           "**Every fragility fracture is a trigger**: refer to a **fracture liaison service** or assess and start treatment before discharge - refracture risk is highest in the **first 1-2 years (imminent risk)**. [NOGG 2024]",
         ],
@@ -1620,7 +1620,7 @@ const rewrites: Record<string, TopicRewrite> = {
         points: [
           "**Apply decision rules before any X-ray** (table below) - the Ottawa rules are nearly **100% sensitive** for significant fractures and cut radiographs by about a third. [Rosen 10e]",
           "**Two views at right angles, including the joint above and below** - a single AP view misses **posterior shoulder dislocation** and displaced fractures; ask for **scaphoid views** for suspected scaphoid injury. [Apley 10e]",
-          "**Suspected scaphoid with normal X-ray**: splint in a removable wrist splint or thumb spica and arrange **MRI (first-line in NICE) or repeat X-ray at 10-14 days**; up to 20% are invisible on the first film. [NICE NG38 2016]",
+          "**Suspected scaphoid with normal X-ray**: splint the wrist (a removable splint or below-elbow cast; the thumb need not be included) and arrange **MRI (first-line in NICE) or repeat X-ray at 10-14 days**; up to 20% are invisible on the first film. [NICE NG38 2016]",
           "**Suspected hip fracture with normal films** - **MRI (or CT) within 24 hours**; do not discharge an elderly patient who cannot walk. [NICE CG124 2023]",
           "**Children**: compare with the other side only if needed; look for **fat pad signs, the anterior humeral line and buckle fractures**; a normal film with physeal tenderness is **Salter-Harris I** - treat as a fracture. [Apley 10e]",
           "**Stress fracture**: X-ray is normal for **2-6 weeks** - order **MRI** when the story fits; a **weight-bearing foot film** is needed for suspected Lisfranc injury. [BJSM 2020]",
@@ -1702,7 +1702,7 @@ const rewrites: Record<string, TopicRewrite> = {
         columns: ["Fracture", "Immobilisation", "Duration", "Refer if"],
         rows: [
           ["Colles (distal radius)", "Below-elbow dorsal back slab, then cast", "About 6 weeks", "Intra-articular, comminuted, unacceptable position after reduction, median nerve signs"],
-          ["Scaphoid", "Thumb spica or below-elbow cast", "6-12 weeks", "Displaced, proximal pole, delayed union"],
+          ["Scaphoid", "Below-elbow cast, thumb free (older: thumb spica)", "6-12 weeks", "Displaced, proximal pole, delayed union"],
           ["Clavicle (middle third)", "Broad arm sling, early elbow and hand movement", "3-4 weeks", "Open, skin tenting, neurovascular deficit, over 2 cm shortening, displaced lateral third"],
           ["Fifth metacarpal neck (boxer)", "Ulnar gutter slab, MCP flexed 70-90 degrees, or neighbour strapping", "3-4 weeks", "Rotational deformity, marked angulation, fight bite"],
           ["Undisplaced lateral malleolus (Weber A)", "Below-knee back slab then walking boot at 90 degrees", "About 6 weeks", "Bimalleolar, talar shift, syndesmotic widening, open"],

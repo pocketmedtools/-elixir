@@ -798,7 +798,7 @@ topics.push({
     {
       heading: "Investigations and interpretation",
       points: [
-        "**Pure tone audiometry** is done after **14-16 hours away from noise**, so that temporary shift does not mislead. [Standard teaching]",
+        "**Pure tone audiometry** baseline is done after **at least 12 hours (NIOSH) or 14 hours (OSHA) away from noise**, so that temporary shift does not mislead; ask for 14 hours to meet both. [NIOSH 1998; OSHA 1910.95]",
         "A **notch at 3-6 kHz with recovery at 8 kHz** in both ears supports the diagnosis. [Standard teaching]",
         "A **standard threshold shift** is an average worsening of 10 dB or more at 2, 3 and 4 kHz in either ear from baseline. [Standard teaching]",
         "**Otoacoustic emissions** fall before the audiogram changes; useful in screening and suspected malingering. [Standard teaching]",

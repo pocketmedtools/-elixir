@@ -205,7 +205,7 @@ const revision: RevisionSet = {
         "Test **HBsAg and anti-HBc** before every DAA course.",
         "**Rifampicin and amiodarone**: the two interactions examiners ask.",
         "**Cirrhosis plus SVR** still needs 6-monthly ultrasound for life.",
-        "**APRI over 2** equals cirrhosis under NVHCP.",
+        "**APRI over 2** equals cirrhosis in hepatitis C (NVHCP); over 1.0 in hepatitis B (WHO 2024).",
       ],
     },
   },

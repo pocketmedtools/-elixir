@@ -192,7 +192,7 @@ topics.push({
         "**Before transfer**: skin-to-skin warmth, breastfeed or expressed milk if safe (not in bilious vomiting), first dose **ampicillin 50 mg/kg plus gentamicin 5 mg/kg IM** if sepsis is suspected, and a referral note. [IMNCI India 2019]",
         "**HBNC visits** by the ASHA: days **3, 7, 14, 21, 28 and 42** after institutional birth, with an extra **day 1** visit after home birth; cord, eyes, skin, temperature, weight and feeding are checked each time. [MoHFW HBNC 2014]",
         "**Local infection**: review in **2 days**; no improvement or any spread means referral, not a second oral antibiotic. [IMNCI India 2019]",
-        "**Refer to ophthalmology** when watering persists at **12 months** for probing, or earlier for a blue swelling over the sac (dacryocystocele) or acute dacryocystitis. [AAO]",
+        "**Refer to ophthalmology** when watering persists at **9-12 months** for probing, or earlier for a blue swelling over the sac (dacryocystocele) or acute dacryocystitis. [AAO]",
       ],
     },
     {
@@ -270,7 +270,7 @@ topics.push({
         ["Chlamydial", "Days 5-14", "Moderate discharge, swollen lids, later cough", "NAAT or culture from lid", "Oral erythromycin 14 days or azithromycin 3 days"],
         ["Other bacterial", "Days 5-14", "Purulent, less severe", "Gram stain, culture", "Topical antibiotic once gonococcus excluded"],
         ["Herpes simplex", "First 2 weeks", "Vesicles, dendritic ulcer, unwell", "PCR", "IV aciclovir, topical antiviral"],
-        ["Nasolacrimal duct obstruction", "Weeks 1-4", "White eye, watering, reflux on sac pressure", "None", "Crigler massage; probe if persists at 12 months"],
+        ["Nasolacrimal duct obstruction", "Weeks 1-4", "White eye, watering, reflux on sac pressure", "None", "Crigler massage; probe if persists at 9-12 months"],
         ["Congenital glaucoma", "Birth to months", "Photophobia, large hazy cornea", "Eye pressure", "Urgent ophthalmology"],
       ],
     },

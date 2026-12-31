@@ -133,7 +133,7 @@ const revision: RevisionSet = {
             "Chlorhexidine 7.1% daily in week 1 **only to replace harmful substances**.",
             "Stump-only infection: **amoxicillin 50 mg/kg twice daily for 5 days**, review in 2 days.",
             "Granuloma: silver nitrate 75% weekly, protecting the skin with petroleum jelly.",
-            "Blocked duct: Crigler massage; refer for probing if present at **12 months**.",
+            "Blocked duct: Crigler massage; refer for probing if present at **9-12 months**.",
             "Possetting: correct feeding technique; no PPI, antiemetic or gripe water.",
           ],
         },
