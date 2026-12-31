@@ -1554,7 +1554,7 @@ topics.push({
         "Azithromycin is also used **under 8 years** - tetracyclines are barred there, as they stain developing teeth permanently. [IAA-IADVL 2021]",
         "**Hormonal therapy in women: a combined pill containing ethinylestradiol** - oestrogen raises sex-hormone-binding globulin and cuts free androgen. [AAD 2024]",
         "Pair it with cyproterone acetate, drospirenone or desogestrel - these progestogens are anti-androgenic rather than androgenic. [AAD 2024]",
-        "Or **spironolactone 50 to 100 mg daily** - contraindicated in pregnancy, needs contraception and potassium checks. [AAD 2024]",
+        "Or **spironolactone 50 to 100 mg daily** - contraindicated in pregnancy and needs contraception; potassium checks only with renal disease, older age or drugs such as ACE inhibitors, not in healthy young women. [AAD 2024]",
         "Both take **3 to 6 months** and suit persistent lower-face acne with premenstrual flare - sebaceous glands respond slowly to androgen withdrawal. [AAD 2024]",
         "**Oral isotretinoin for severe nodulocystic acne, acne conglobata and scarring acne** - nothing else prevents the scars these leave. [AAD 2024]",
         "Also for acne with severe psychological impact, or failure of adequate conventional therapy - repeating a failed antibiotic only breeds resistance. [AAD 2024]",

@@ -214,7 +214,8 @@ topics.push({
       heading: "Complications, prognosis, benefits of quitting and follow-up",
       points: [
         "**Diseases caused**: cancers of lung, mouth, larynx, oesophagus, stomach, pancreas, bladder, cervix; CAD, stroke, PAD; COPD; TB; diabetes; infertility; poor wound healing. [US Surgeon General 2014]",
-        "**Oral cancer** is the commonest cancer in Indian men, driven mainly by **smokeless tobacco and areca**; OSMF transforms to cancer in about **7-13%**. [ICMR-NCRP 2020]",
+        "**Oral cancer** is the commonest cancer in Indian men, driven mainly by **smokeless tobacco and areca**. [ICMR-NCRP 2020]",
+        "**OSMF turning malignant**: **7.6%** in the classic 17-year Kerala follow-up (Murti 1985), often quoted in exams as 7-13%; pooled studies give **4-6%** overall and about **8%** in Indian studies. [Meta-analyses 2021 and 2022]",
         "**Benefits of quitting**: CO normal in **12 hours**, coronary risk halved in **1 year**, stroke risk near a non-smoker's in **5-15 years**, lung cancer risk halved in **10 years**. [US Surgeon General 2020]",
         "**Doll and Peto (British doctors)**: stopping at **30** avoids almost all excess risk; stopping at **40, 50 and 60** gains about **9, 6 and 3 years** of life. [Doll 2004]",
         "**Unaided quit attempts** succeed in only about **3-5%** at 1 year; counselling plus pharmacotherapy reaches **20-30%**. Relapse is the rule, not failure - most users need several attempts. [Harrison 22e]",
@@ -292,7 +293,7 @@ topics.push({
       rows: [
         ["Leukoplakia", "White patch, cannot be scraped off", "Diagnosis of exclusion; persists after removing irritants", "Moderate; higher if non-homogeneous or speckled"],
         ["Erythroplakia", "Red velvety patch", "Often dysplastic on biopsy", "Highest of all oral potentially malignant disorders"],
-        ["Oral submucous fibrosis", "Blanching, vertical fibrous bands, trismus", "Areca nut use; progressive reduction of mouth opening", "About 7-13%"],
+        ["Oral submucous fibrosis", "Blanching, vertical fibrous bands, trismus", "Areca nut use; progressive reduction of mouth opening", "4-6% pooled, 8% Indian studies; classic exam figure 7.6%"],
         ["Frictional keratosis", "White patch at a sharp tooth or denture", "Resolves within 2 weeks of removing cause", "None"],
         ["Oral candidiasis", "Creamy plaque", "Wipes off to leave red base; responds to antifungal", "None (chronic hyperplastic form excepted)"],
         ["Oral lichen planus", "Bilateral lacy white striae", "Wickham striae, symmetry, burning", "Low"],

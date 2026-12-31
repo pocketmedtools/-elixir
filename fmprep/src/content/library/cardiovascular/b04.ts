@@ -731,6 +731,7 @@ topics.push({
       points: [
         "Classify the **procedure's bleeding risk** (minimal, low-moderate, high) and the **patient's thrombotic risk** - together they decide interruption and bridging. [CHEST 2022]",
         "**Minimal-risk procedures** (most dental extractions, cataract, minor skin surgery, diagnostic endoscopy): **continue warfarin** with INR in range, or operate at DOAC trough 12-24 hours after the last dose; tranexamic acid mouthwash for dental work. [EHRA 2021]",
+        "**Dental guidance on DOACs**: no interruption for 1-3 simple extractions; miss or delay only the morning dose for higher-risk dental work. [SDCEP 2022]",
         "**Warfarin**: stop **5 days before**; check INR the day before - give **oral vitamin K 1-2 mg if over 1.5**; restart the evening of surgery or next day at the usual dose once haemostasis is secure. [CHEST 2022]",
         "**DOACs (PAUSE protocol)**: apixaban, rivaroxaban, edoxaban - omit **1 day before low-moderate** and **2 days before high bleeding-risk** procedures; dabigatran 1-2 days, extended to 2-4 days if CrCl is under 50; no bridging and no pre-operative levels. [PAUSE 2019]",
         "**Resume DOACs** 24 hours after low-risk and **48-72 hours** after high-risk surgery, with prophylactic LMWH in between if VTE risk is high. [CHEST 2022]",

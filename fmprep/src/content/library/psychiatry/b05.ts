@@ -176,7 +176,7 @@ topics.push({
         "**Parkinson disease and Lewy body dementia**: **avoid typicals and risperidone** (severe sensitivity reactions); use **quetiapine 12.5-50 mg** or **clozapine 6.25-50 mg** (or pimavanserin where available). [NICE NG71; Maudsley 15e 2024]",
         "**Pregnancy**: antipsychotics are **not major teratogens**; continue an effective drug rather than switch; **olanzapine and quetiapine raise gestational diabetes risk**, so screen with an OGTT; watch for neonatal EPS and withdrawal. [NICE CG192; Maudsley 15e 2024]",
         "**Breastfeeding**: **olanzapine and quetiapine** are preferred; **avoid clozapine** (neonatal agranulocytosis and sedation). [Maudsley 15e 2024]",
-        "**Diabetes or obesity**: prefer **aripiprazole, lurasidone or ziprasidone**; for gain over 7% add **metformin 500 mg twice daily, rising to 1 g twice daily**, with diet and exercise; GLP-1 receptor agonists have growing evidence. [Maudsley 15e 2024]",
+        "**Diabetes or obesity**: prefer **aripiprazole, lurasidone or ziprasidone**. Start **metformin** together with olanzapine or clozapine, or with any antipsychotic once weight rises **over 3%** in the first year (older threshold 7%): **500 mg once daily, rising to 1 g twice daily by week 6**, with diet and exercise; GLP-1 receptor agonists have growing evidence. [Carolan et al, Schizophrenia Bulletin 2024]",
         "**CKD**: **amisulpride, sulpiride and paliperidone** are renally cleared - reduce dose or avoid at low eGFR; **hepatic impairment**: avoid chlorpromazine, start low. [Maudsley 15e 2024]",
         "**Children and adolescents**: risperidone and aripiprazole are used for **irritability in autism** and tics; children gain weight faster and need closer monitoring. [Maudsley 15e 2024]",
         "**Resource-limited setting**: **haloperidol, chlorpromazine, olanzapine, risperidone and fluphenazine decanoate** are on the essential list and available at Jan Aushadhi prices; weight, BP and glucose monitoring needs no specialist laboratory. [NLEM 2022; WHO mhGAP 2023]",
@@ -261,7 +261,7 @@ topics.push({
       heading: "Physical health monitoring schedule on antipsychotics",
       columns: ["Parameter", "Baseline", "During first year", "Thereafter", "Action threshold"],
       rows: [
-        ["Weight and BMI", "Yes", "Weekly for 6 weeks, at 12 weeks, at 1 year", "Annually (each visit ideally)", "Gain of 7% or more: diet, exercise, switch, metformin"],
+        ["Weight and BMI", "Yes", "Weekly for 6 weeks, at 12 weeks, at 1 year", "Annually (each visit ideally)", "Gain over 3%: diet, exercise, metformin; 7% or more: also review the drug"],
         ["Waist circumference", "Yes", "12 weeks, 1 year", "Annually", "Over 90 cm men, over 80 cm women (Asian Indian)"],
         ["BP and pulse", "Yes", "During titration, 12 weeks, 1 year", "Annually", "Hypertension or postural drop over 20 mmHg"],
         ["HbA1c or fasting glucose", "Yes", "12 weeks, 1 year", "Annually (6-monthly on clozapine/olanzapine)", "HbA1c 6.5% or more = diabetes"],
@@ -434,7 +434,7 @@ topics.push({
           points: [
             "Baseline weight, BMI, waist, BP, HbA1c or fasting glucose, lipids, prolactin, ECG if risk.",
             "Weight weekly for 6 weeks, at 12 weeks, 1 year, then annually; glucose, lipids and BP at 12 weeks, 1 year, then annually.",
-            "Act on 7% weight gain: lifestyle, switch to aripiprazole or lurasidone, metformin 500 mg-1 g twice daily.",
+            "Metformin with olanzapine or clozapine from the start, or once gain is over 3%; at 7% also consider a switch to aripiprazole or lurasidone.",
           ],
         },
         {

@@ -1,5 +1,7 @@
 # Daily library job (60 topics a round, back to back)
 
+**PAUSED by the user on 2026-12-31. Do nothing until the user says to continue.** Then remove this note, re-enable the recurring scheduled task, and resume the day 21 agents (plan/agents-today.json): 22 topics and 1 revision entry (renal-urology-obstructive-uropathy-hydronephrosis) are left, fix list 7 is part done, and fix list 8 has not been started.
+
 CHANGED 2026-12-22: the user asked to go faster and cover most topics now. This replaces the
 20-a-day rule below. Run 60 topics per round (`daily_batch.py $S 60`), and start the next round
 as soon as a round is finished, committed and its topic list posted; do not wait for the next

@@ -50,7 +50,7 @@ const revision: RevisionSet = {
           { label: "Prevent: choose low-risk drug, counsel diet and activity", detail: "Weigh weekly in first 6 weeks" },
           { label: "Gain of 7% or more: lifestyle programme", detail: "Diet, 150 min/week exercise, stop sugary drinks" },
           { label: "Reduce dose or switch", detail: "To aripiprazole, lurasidone or ziprasidone if mental state allows", tone: "decision" },
-          { label: "Add metformin", detail: "500 mg twice daily, rising to 1 g twice daily; check eGFR" },
+          { label: "Add metformin", detail: "With olanzapine or clozapine, or gain over 3%; 500 mg daily to 1 g twice daily; check eGFR" },
           { label: "Specialist options", detail: "GLP-1 receptor agonist; treat diabetes and lipids by standard targets", tone: "warn" },
         ],
       },

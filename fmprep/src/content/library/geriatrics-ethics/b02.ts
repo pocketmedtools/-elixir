@@ -744,6 +744,7 @@ topics.push({
         "**AAN 2023**: one examination is sufficient in adults when performed by a qualified clinician, but two examinations are required in neonates, infants and children. [AAN/AAP/CNS/SCCM 2023]",
         "**World Brain Death Project (2020)** gave international minimum clinical criteria, consistent with the Indian Form 10 tests. [Greer, JAMA 2020]",
         "**MoHFW/NOTTO February 2023**: removal of the 65-year age cap for deceased-donor organ registration, domicile requirement and fees ('One Nation One Policy'). [MoHFW 2023]",
+        "**Rules amended**: the THOTA Rules 2014 were amended in **November 2025** (corneal centres), **February 2026** (rule 31, networks) and **July 2026** (rule 33). The titles seen concern networks and administration; check the gazette before quoting any rule. [THOT Amendment Rules 2025-26]",
         "**Indian Organ Donation Day** observed on **3 August** from 2023 (previously 27 November). [NOTTO 2023]",
         "**Common Cause v Union of India (2018, simplified January 2023)** streamlined withdrawal of life support and advance directives, which enables controlled DCD in future; see the End-of-life decisions topic. [SC 2023]",
         "Where THOTA (2011) and Form 10 (2014) differ from the AAN 2023 numbers (temperature, interval, single exam), **follow THOTA for legal certification** in India and use AAN as best-practice context. [THOTA Rules 2014]",

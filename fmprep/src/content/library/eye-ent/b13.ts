@@ -277,7 +277,7 @@ topics.push({
       rows: [
         ["Leukoplakia", "White plaque that does not wipe off, no other cause", "About 10%; higher if non-homogeneous or on tongue or floor", "Stop habit, biopsy, excise if dysplasia"],
         ["Erythroplakia", "Velvety red patch", "About one third; many already malignant at biopsy", "Urgent biopsy, never observe"],
-        ["Submucous fibrosis", "Blanched, stiff mucosa with bands and trismus", "About 5%", "Stop areca nut, exercises, lifelong review"],
+        ["Submucous fibrosis", "Blanched, stiff mucosa with bands and trismus", "About 4-6% pooled; classic 7.6%", "Stop areca nut, exercises, lifelong review"],
         ["Proliferative verrucous leukoplakia", "Spreading warty white plaques, older women", "About half", "Specialist care, repeated biopsy"],
         ["Oral lichen planus", "Bilateral lace-like white lines", "About 1-2%", "Treat symptoms, review 6-12 monthly"],
       ],

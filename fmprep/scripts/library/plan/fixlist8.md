@@ -1,0 +1,6 @@
+- Tocolysis: rewrite/obstetrics.ts ~2416 cites WHO 2022 for "no maintenance after 48 h" vs obstetrics b19 (WHO 2022 nifedipine 20 mg then 10 mg 6-hourly for 3-7 days or until transfer). Confirm, retag, give both labelled.
+- Adoption leave: preventive.ts ~11034 under-3-months limit; Supreme Court reportedly removed it 17 March 2026. Confirm.
+- Maternity Benefit Act cited as current in preventive.ts; Code on Social Security 2020 in force since 21 Nov 2025. Confirm; grep other labour laws (Factories Act, ESI Act, Employees Compensation) for same issue.
+- First-trimester falciparum: WHO artemether-lumefantrine vs Indian quinine; check NCVBDC current; infectious-fever/b09.ts, obstetrics b19.
+- NACO 2024 PID syndromic kit: first-line drug (cefixime 800 mg vs ceftriaxone)? Confirm; gynaecology b18, rewrite/gynaecology.ts.
+- Simple ovarian cyst follow-up: library/gynaecology/b02.ts RCOG (yearly 5-7 cm; MRI/surgery >7) vs b20 O-RADS v2022 (12-month scan >5 to <10 cm). Give both labelled in both topics.

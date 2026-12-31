@@ -1360,7 +1360,7 @@ topics.push({
         ["Combined pill (EE 30 + levonorgestrel 150 microgram)", "1 tablet oral daily", "Review at 3 months; hirsutism at 6 months", "Nausea, spotting, BP rise, VTE; avoid in migraine with aura, VTE, severe hypertension"],
         ["Metformin", "500 mg oral daily with food", "Raise by 500 mg every 1-2 weeks, maximum 2 g/day", "Nausea, diarrhoea, low B12; stop if eGFR under 30"],
         ["Medroxyprogesterone acetate", "10 mg oral daily", "10-14 days at least every 3 months", "Bloating, mood change; not contraceptive"],
-        ["Spironolactone", "50-100 mg oral daily", "After 6 months of pill if needed", "Teratogenic; hyperkalaemia, dizziness; check potassium"],
+        ["Spironolactone", "50-100 mg oral daily", "After 6 months of pill if needed", "Teratogenic; hyperkalaemia, dizziness; potassium if CKD, ACEi/ARB or older"],
         ["Adapalene 0.1% gel", "Topical at night", "At least 12 weeks", "Dryness, irritation; avoid in pregnancy"],
         ["Tranexamic acid (heavy flow)", "1 g oral three times daily", "Up to 5 days", "Avoid in active thromboembolism"],
       ],

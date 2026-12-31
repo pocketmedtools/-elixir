@@ -4,7 +4,7 @@ const revision: RevisionSet = {
   "renal-urology-renal-replacement-choice": {
     checked: "2026-12",
     updated: [
-      "KDIGO 2024: plan pre-emptive transplant and/or dialysis access at eGFR under 15-20 or 2-year KRT risk over 40%.",
+      "KDIGO 2024: plan pre-emptive transplant and/or dialysis access at 2-year KRT risk over 40%; usual eGFR trigger under 15-20.",
       "NOTTO 2024-25: upper age limit removed for deceased-donor registration.",
       "NOTTO 2025 advisory: priority for women patients and relatives of deceased donors.",
       "PMNDP 2026: 751 districts covered; registration uses an ABHA number.",
@@ -15,7 +15,7 @@ const revision: RevisionSet = {
       rows: [
         ["Definition", "Planned care in CKD G4-G5 leading to an informed choice, timely access and an elective start"],
         ["Options", "Pre-emptive transplant, peritoneal dialysis, haemodialysis, conservative kidney management"],
-        ["When to plan", "eGFR under 15-20 or 2-year risk over 40% (KDIGO 2024); education and vein care from G4"],
+        ["When to plan", "2-year risk over 40% (KDIGO 2024) or eGFR under 15-20; education and vein care from G4"],
         ["Exclude first", "AKI on CKD, obstruction, drugs, dehydration, heart failure"],
         ["Arm care", "No needles in the non-dominant forearm; no PICC; no subclavian line; use dorsum of hand"],
         ["Fistula", "About 6 months ahead; ready in 6-12 weeks; rule of 6s; daily thrill check"],

@@ -52,7 +52,7 @@ const revision: RevisionSet = {
         heading: "Anticoagulant interruption by risk",
         caption: "Climb as the bleeding and thrombotic risk rise.",
         steps: [
-          { label: "Minimal-bleeding procedure: continue anticoagulant", detail: "Warfarin INR in range (below 4 dental); DOAC - skip morning dose only", tone: "good" },
+          { label: "Minimal-bleeding procedure: continue anticoagulant", detail: "Warfarin INR in range (below 4 dental); DOAC - none missed for 1-3 simple extractions; else morning dose only", tone: "good" },
           { label: "DOAC, low-moderate bleeding risk: stop 1 day before", detail: "Restart 24 h after; no bridging" },
           { label: "DOAC, high bleeding risk: stop 2 days before", detail: "Dabigatran CrCl 30-49: 4 days; restart 48-72 h; neuraxial 72 h" },
           { label: "Warfarin, low or moderate thrombotic risk: stop 5 days", detail: "INR day -1, vitamin K 1-2 mg oral if 1.5 or more; no bridge", tone: "decision" },
@@ -210,7 +210,7 @@ const revision: RevisionSet = {
           heading: "Procedural bleeding risk",
           columns: ["Risk", "Examples", "Action"],
           rows: [
-            ["Minimal", "1-3 dental extractions, cataract, skin excision", "Continue warfarin; DOAC skip morning dose"],
+            ["Minimal", "1-3 dental extractions, cataract, skin excision", "Continue warfarin; DOAC continue for 1-3 extractions, else skip morning dose"],
             ["Low to moderate", "Hernia repair, laparoscopic cholecystectomy, arthroscopy", "DOAC stop 1 day; warfarin 5 days"],
             ["High", "Major abdominal, cancer, intracranial, spinal, TURP, neuraxial block", "DOAC stop 2 days (dabigatran up to 4); restart 48-72 h"],
           ],

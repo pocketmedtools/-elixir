@@ -19,7 +19,7 @@ const revision: RevisionSet = {
         ["Burden", "Oral cavity: **commonest cancer in Indian men**, about 1.60 lakh new cases, 20.4% of male cancers (GLOBOCAN 2024). Tobacco use 28.6%, smokeless 21.4% (GATS-2)."],
         ["Causes", "**Smokeless tobacco, areca nut (Group 1 alone), smoking, alcohol (multiplies)**, HPV-16 (oropharynx), EBV (nasopharynx), iron deficiency (post-cricoid)."],
         ["Mechanism", "Field cancerisation; 9p21 loss then TP53; HPV E6-p53, E7-Rb, p16 rises. Glottis: early voice change, few lymphatics."],
-        ["Precancer", "Erythroplakia about a third, leukoplakia about 10%, submucous fibrosis about 5%, lichen planus 1-2%."],
+        ["Precancer", "Erythroplakia about a third, leukoplakia about 10%, submucous fibrosis about 4-6%, lichen planus 1-2%."],
         ["Staging", "Oral T1: up to 2 cm **and 5 mm deep**. Glottic T3: **fixed cord**. Any node means stage III or more."],
         ["Symptoms", "Non-healing ulcer, patch, trismus; hoarseness; neck node; dysphagia; **ear pain with normal drum**; unilateral effusion."],
         ["Examination", "Seven-area mouth inspection, **palpate for induration**, mouth opening, tongue movement, neck levels, laryngoscopy."],
@@ -204,7 +204,7 @@ const revision: RevisionSet = {
           rows: [
             ["Erythroplakia", "Red velvet patch", "About one third", "Urgent biopsy"],
             ["Leukoplakia", "White, cannot be wiped off", "About 10%", "Stop habit, biopsy"],
-            ["Submucous fibrosis", "Pale, bands, trismus", "About 5%", "Stop areca nut, review for life"],
+            ["Submucous fibrosis", "Pale, bands, trismus", "About 4-6%", "Stop areca nut, review for life"],
             ["Lichen planus", "Lace-like, both cheeks", "1-2%", "Review 6-12 monthly"],
           ],
         },

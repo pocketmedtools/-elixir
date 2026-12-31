@@ -1584,7 +1584,7 @@ topics.push({
         "**Submucous fibrosis, early**: stop areca, correct anaemia, bland diet, **mouth-opening exercises** several times daily, and antioxidants such as **lycopene** where offered. [Standard teaching]",
         "**Submucous fibrosis, moderate**: specialist **injections of steroid with hyaluronidase** into the bands over several weeks, plus physiotherapy. [Standard teaching]",
         "**Severe (under about 15-20 mm)**: surgical release of bands with a graft or flap, then months of exercises. [Standard teaching]",
-        "**Malignant change** in submucous fibrosis is about **4-6%** in pooled studies (Indian estimate about 8%), roughly **0.7% a year**. [Meta-analyses 2021 and 2022]",
+        "**Malignant change** in submucous fibrosis is about **4-6%** in pooled studies (Indian estimate about 8%), roughly **0.7% a year**. The classic exam figure is **7.6%** over 17 years in Kerala (Murti 1985). [Meta-analyses 2021 and 2022]",
         "**Suspected cancer: refer within 2 weeks** to a cancer or head and neck unit; do not try empirical treatment. [Standard teaching]",
         "**Cancer treatment**: surgery with neck dissection is the mainstay; radiotherapy, with or without chemotherapy, for high-risk or advanced disease. [Standard teaching]",
       ],

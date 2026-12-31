@@ -658,7 +658,7 @@ const revision: RevisionSet = {
             ["EE 30 + levonorgestrel 150 microgram", "1 tablet oral daily", "Review at 3 and 6 months", "VTE, BP rise; not in migraine with aura"],
             ["Metformin", "500 mg daily, up to 2 g/day oral", "Long-term, with review", "GI upset, low B12"],
             ["Medroxyprogesterone", "10 mg oral daily", "10-14 days at least every 3 months", "Bloating; not contraceptive"],
-            ["Spironolactone", "50-100 mg oral daily", "After 6 months of pill", "Teratogenic; check potassium"],
+            ["Spironolactone", "50-100 mg oral daily", "After 6 months of pill", "Teratogenic; potassium if CKD or ACEi/ARB"],
             ["Tranexamic acid", "1 g oral three times daily", "Up to 5 days", "Avoid in active clots"],
           ],
         },

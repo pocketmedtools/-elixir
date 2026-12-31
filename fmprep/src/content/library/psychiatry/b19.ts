@@ -142,7 +142,7 @@ topics.push({
       heading: "Metformin and other drugs for antipsychotic weight gain",
       points: [
         "**Start with the antipsychotic** if it is high-risk: **olanzapine or clozapine**. [Carolan et al, Schizophrenia Bulletin 2024]",
-        "**With quetiapine, risperidone or paliperidone**, co-start if there is a risk factor such as prediabetes, diabetes, hypertension, dyslipidaemia, raised BMI or age 10-25 years. [Carolan et al, Schizophrenia Bulletin 2024]",
+        "**With quetiapine, risperidone or paliperidone**, co-start if there is a risk factor such as prediabetes, diabetes, hypertension, dyslipidaemia, **BMI over 25** (one summary of the guideline words it as 25-30) or age 10-25 years. [Carolan et al, Schizophrenia Bulletin 2024]",
         "**With any antipsychotic**, start if weight rises by **more than 3%** in the first year. [Carolan et al, Schizophrenia Bulletin 2024]",
         "**Titration**: 500 mg once daily with food, 500 mg twice daily by 2 weeks, then add 500 mg every 2 weeks to **1 g twice daily at week 6** as tolerated. [Carolan et al, Schizophrenia Bulletin 2024]",
         "**Stop** if lactic acidosis is suspected or its risk appears, BMI falls **below 20**, or the antipsychotic is stopped; avoid with harmful alcohol use. [Carolan et al, Schizophrenia Bulletin 2024]",
@@ -531,6 +531,7 @@ topics.push({
         "**Step 2**: set time in bed equal to it, but **never below 5 hours**; many clinicians add 30 minutes for comfort. [Standard teaching]",
         "**Step 3**: fix the rising time first, then count back. Rising at 6 am with a 5.5-hour window means bed at **12.30 am**. [Standard teaching]",
         "**Step 4**: review weekly. Efficiency **85% or more: add 15 minutes**; **80-84%: hold**; **under 80%: cut 15 minutes**, not below 5 hours. [Standard teaching]",
+        "**Older rule (Spielman)**: add 15 minutes only when efficiency is **over 90%** (85% in older adults), hold at 85-90% and cut below 85%. Protocols differ; quote one set and use it consistently. [Standard teaching]",
         "**Step 5**: stop extending when daytime function is good; the target is feeling well, not 8 hours. [Standard teaching]",
         "**Sleep compression** is the gentler form: cut time in bed by 15-30 minutes a week. Prefer it for older or anxious people. [Standard teaching]",
         "**Avoid or refer first**: bipolar disorder, epilepsy, untreated sleep apnoea, sleepwalking, high falls risk and unstable psychosis. [Standard teaching]",

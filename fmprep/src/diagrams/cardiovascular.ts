@@ -1190,7 +1190,7 @@ const diagrams: DiagramSet = {
         {
           label: "DVT likely or D-dimer positive: ultrasound",
           detail:
-            "Compression ultrasonography, where non-compressibility is diagnostic; repeat a negative proximal two-point scan in 5-7 days if suspicion stays high",
+            "Compression ultrasonography, where non-compressibility is diagnostic; repeat a negative proximal two-point scan in 6-8 days if suspicion stays high",
         },
         {
           label: "Anticoagulate",

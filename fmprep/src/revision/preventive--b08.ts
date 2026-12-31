@@ -208,7 +208,7 @@ const revision: RevisionSet = {
           rows: [
             ["Leukoplakia", "White patch, cannot be scraped off", "Moderate"],
             ["Erythroplakia", "Red velvety patch", "Highest"],
-            ["Oral submucous fibrosis", "Fibrous bands, trismus, areca use", "About 7-13%"],
+            ["Oral submucous fibrosis", "Fibrous bands, trismus, areca use", "4-6% pooled; classic 7.6%"],
             ["Candidiasis", "Wipes off, red base", "None"],
             ["Frictional keratosis", "Next to sharp tooth, resolves in 2 weeks", "None"],
           ],

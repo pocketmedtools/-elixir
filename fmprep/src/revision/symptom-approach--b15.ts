@@ -1,6 +1,247 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
+  "symptom-approach-loss-of-appetite": {
+    checked: "2026-12",
+    updated: [
+      "ASCO 2023: low-dose olanzapine preferred for cancer cachexia; megestrol or steroid second",
+      "ESE/Endocrine Society 2024: morning cortisol cut-offs of 10 and 5 microgram/dL after long-term steroid",
+      "CDSCO August 2024: cyproheptadine with B-vitamin combinations prohibited",
+      "NICE NG12 (April 2026 version): appetite loss at 40 and over can trigger a chest X-ray within 2 weeks",
+    ],
+    master: {
+      heading: "Loss of appetite on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Reduced desire to eat; not early satiety, sitophobia or dysphagia"],
+        ["When to worry", "Over 2 weeks, weight loss of 5% or more, age over 40, fever, jaundice, mass"],
+        ["Causes", "Infection, malignancy, depression, drugs, uraemia, liver disease, adrenal failure, mouth disease"],
+        ["Mechanism", "Cytokines and GDF-15 suppress feeding; ghrelin and NPY drive it"],
+        ["Key question", "Do you feel hungry, and what stops you eating?"],
+        ["Examination", "Weight, postural BP, pigmentation, mouth, Virchow node, liver, uraemic signs"],
+        ["First panel", "CBC, CRP, HbA1c, creatinine, Na/K, LFT, calcium, TSH, urine; HIV and chest X-ray"],
+        ["Treatment", "Stop culprit drug, treat cause, small fortified meals, protein, company, supplements"],
+        ["Appetite drugs", "Olanzapine 2.5 mg in advanced cancer; mirtazapine if depressed; no cyproheptadine tonic"],
+        ["Emergency", "Hydrocortisone 100 mg IV in crisis; thiamine before feeding"],
+        ["Refer", "Crisis, liver failure, uraemia: same day. Mass, dysphagia, node: 2 weeks"],
+        ["Follow-up", "Weight on the same scale at 2, 4 and 12 weeks"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Diagnostic flow for loss of appetite",
+        steps: [
+          { label: "Is the patient hungry?", detail: "Yes: early satiety, sitophobia, dysphagia or restriction. No: true anorexia", tone: "decision" },
+          { label: "Weigh, check postural BP, mouth, nodes, abdomen", detail: "Compare with an old recorded weight" },
+          { label: "Red flag present?", detail: "Shock, jaundice with drowsiness, uraemia, no intake: same-day admission", tone: "warn" },
+          { label: "Review drugs, mood, alcohol and pregnancy", detail: "Metformin, GLP-1, digoxin, antituberculous drugs, steroid stopped" },
+          { label: "Over 2 weeks or weight loss: one first panel", detail: "CBC, CRP, HbA1c, creatinine, Na/K, LFT, calcium, TSH, urine, HIV, chest X-ray" },
+          { label: "Directed test", detail: "Endoscopy, ultrasound, NAAT, morning cortisol, PHQ-9", tone: "decision" },
+          { label: "Treat the cause; recheck weight at 2-4 weeks", detail: "No gain: reopen the diagnosis", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Management ladder",
+        steps: [
+          { label: "Remove the cause", detail: "Stop or change drug; treat TB, depression, constipation, mouth disease" },
+          { label: "Food first", detail: "5-6 small meals, 30 kcal/kg and 1.0-1.5 g protein/kg daily, company" },
+          { label: "Oral supplements between meals", detail: "MUST 2 or more" },
+          { label: "Appetite drug for a named indication", detail: "Olanzapine 2.5 mg in advanced cancer; set a stop date", tone: "decision" },
+          { label: "Tube feeding with refeeding precautions", detail: "Thiamine first, 10 kcal/kg/day, daily phosphate", tone: "warn" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Poor appetite or good appetite with weight loss",
+        columns: ["Feature", "Poor appetite", "Good appetite"],
+        rows: [
+          ["Main causes", "Cancer, TB, depression, uraemia, Addison", "Diabetes, thyrotoxicosis, malabsorption"],
+          ["Mechanism", "Cytokines, low mood, toxins", "Calories lost or burnt"],
+          ["Clue", "Food disliked, fever, low mood", "Polyuria, tremor, bulky stool"],
+          ["First tests", "Panel, chest X-ray, HIV", "HbA1c, TSH, tTG-IgA"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["**Anorexia** is loss of the desire to eat; it is a symptom, not anorexia nervosa.", "Separate it from **early satiety, sitophobia, dysphagia** and altered taste.", "Over **2 weeks**, or any weight loss, needs an explanation.", "Weight loss of **5% or more** moves the patient to the weight-loss work-up."] },
+        { title: "Causes and risk factors", points: ["Infection: **TB, HIV, hepatitis**, typhoid and liver abscess.", "Malignancy: stomach, pancreas, liver, lung, colon and lymphoma.", "Mind and social: **depression**, dementia, alcohol, loneliness and poverty.", "Organs: **uraemia**, cirrhosis, heart failure and COPD.", "Endocrine: **adrenal insufficiency**, hypercalcaemia and hypothyroidism.", "Drugs: metformin, GLP-1 drugs, digoxin, theophylline, SSRIs and antituberculous drugs."] },
+        { title: "Pathophysiology", points: ["**NPY/AgRP** neurones drive eating; **POMC** neurones stop it.", "**Ghrelin** is the hunger hormone; leptin, GLP-1 and PYY cause satiety.", "TNF, IL-1, IL-6 and **GDF-15** suppress appetite in infection and cancer.", "Cortisol stimulates appetite, so deficiency causes anorexia."] },
+        { title: "Clinical features", points: ["Ask: **Are you hungry, and what stops you eating?**", "Hepatitis: sudden distaste for food and cigarettes before jaundice.", "Adrenal: salt craving, vomiting, dizziness, or a **steroid recently stopped**.", "Write a **drug timeline** with start dates.", "In elders, not eating may be the only sign of pneumonia or digoxin toxicity."] },
+        { title: "Examination", points: ["Weigh the patient and compare with an old record.", "A **20 mmHg postural fall** suggests adrenal failure or dehydration.", "**Pigmented palmar creases and gums** mean primary adrenal failure.", "Check mouth, dentures, **Virchow node**, liver, mass and ascites.", "Look for temporal wasting and weak grip."] },
+        { title: "Investigations", points: ["Short illness, stable weight: no tests, reweigh in 2 weeks.", "Otherwise one panel: CBC, CRP, HbA1c, creatinine, electrolytes, LFT, calcium, TSH and urine.", "Add **HIV test, chest X-ray and NAAT** for cough or fever.", "**Low sodium with high potassium** suggests Addison disease.", "Morning cortisol **above 10 microgram/dL** after steroid means recovery; below 5 means continue.", "Do not order tumour-marker panels."] },
+        { title: "Treatment - first line", points: ["**Stop the culprit drug and treat the cause.**", "Give 5-6 small fortified meals, with the main meal when appetite is best.", "Aim for **30 kcal/kg and 1.0-1.5 g protein/kg** daily, adjusted in CKD.", "Use supplements between meals if **MUST is 2 or more**.", "Anorexia on antituberculous drugs is **hepatitis until ALT is known**."] },
+        { title: "Treatment - next steps", points: ["Advanced cancer: **olanzapine 2.5 mg** at night is preferred.", "Megestrol or steroid is a short second-line trial only.", "**Mirtazapine** is for depression with poor appetite.", "Cyproheptadine is weak and sedating; **do not use it in undiagnosed adults**.", "Cyproheptadine with B-vitamin combinations were **prohibited in India in 2024**."] },
+        { title: "Inpatient / emergency care", points: ["Adrenal crisis: **hydrocortisone 100 mg IV** at once, then 200 mg over 24 hours, with saline.", "Refeeding risk: BMI under 16 or little intake for over 10 days.", "Give **thiamine before calories**, then start at about 10 kcal/kg/day.", "Check phosphate, potassium and magnesium daily for a week."] },
+        { title: "Referral and follow-up", points: ["Same day: crisis, liver failure, severe uraemia, no intake or suicidal intent.", "Within 2 weeks: mass, dysphagia, node, jaundice or unexplained weight loss.", "Reweigh on the same scale at 2, 4 and 12 weeks.", "Set a **stop date** for every appetite drug.", "In cirrhosis do not restrict protein; add a late-evening snack."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs around appetite loss",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Olanzapine", "2.5 mg oral at night", "Review at 4 weeks", "Sedation, high glucose, falls"],
+            ["Megestrol", "160-800 mg/day oral", "Stop at 4-8 weeks if no benefit", "Thromboembolism, oedema, adrenal suppression"],
+            ["Dexamethasone", "2-4 mg oral in the morning", "1-2 week trial", "Myopathy, high glucose, infection"],
+            ["Mirtazapine", "7.5-15 mg oral at night", "Judge mood at 4-6 weeks", "Sedation, weight gain, low sodium"],
+            ["Hydrocortisone", "Crisis 100 mg IV; 15-25 mg/day oral", "Lifelong in Addison disease", "Never stop suddenly; sick-day rules"],
+            ["Thiamine", "200-300 mg/day oral or IV", "Before feeding, then 10 days", "Give before glucose"],
+          ],
+        },
+        {
+          heading: "Cause and clue",
+          columns: ["Cause", "Clue", "Test"],
+          rows: [
+            ["TB", "Evening fever, cough", "NAAT, chest X-ray"],
+            ["Hepatitis", "Distaste for cigarettes, dark urine", "ALT, viral markers"],
+            ["Gastric cancer", "Early satiety, Virchow node", "Endoscopy"],
+            ["Uraemia", "Itch, nocturia, morning nausea", "Creatinine, eGFR"],
+            ["Addison disease", "Pigmentation, postural fall", "Cortisol, Synacthen"],
+            ["Depression", "Early waking, no interest", "PHQ-9"],
+          ],
+        },
+        {
+          heading: "MUST score",
+          columns: ["Item", "0", "1", "2"],
+          rows: [
+            ["BMI", "Over 20", "18.5-20", "Under 18.5"],
+            ["Weight loss in 3-6 months", "Under 5%", "5-10%", "Over 10%"],
+            ["Ill with no intake over 5 days", "No", "Not used", "Yes"],
+          ],
+        },
+      ],
+      remember: [
+        "**Hungry or not hungry** is the first branch.",
+        "Good appetite with weight loss: diabetes, thyrotoxicosis, malabsorption.",
+        "**Pigmented is primary**; steroid withdrawal does not pigment.",
+        "Rifampicin can unmask Addison disease.",
+        "Megestrol adds **fat and clots**, not muscle.",
+        "**Thiamine before calories.**",
+        "Elders: **MEALS ON WHEELS**.",
+      ],
+    },
+  },
+  "symptom-approach-weight-gain": {
+    checked: "2026-12",
+    updated: [
+      "Indian revised obesity definition 2025: two stages using BMI over 23, waist and disease effects",
+      "Metformin guideline 2024: co-start with olanzapine or clozapine",
+      "International PCOS guideline 2023: AMH may replace ultrasound in adults only",
+    ],
+    master: {
+      heading: "Unexplained weight gain on one page",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Gain of 5% or more in a year that the patient cannot explain"],
+        ["First decision", "Fluid, fat, or mass including pregnancy"],
+        ["Fluid clue", "Over 2 kg in 3 days, pitting, breathlessness, frothy urine"],
+        ["Fat, primary", "Diet, inactivity, short sleep, alcohol, life stage, stopping smoking"],
+        ["Fat, secondary", "Drugs, hypothyroidism, Cushing, PCOS, binge eating, depression, hypothalamic"],
+        ["Best history tool", "Weight timeline against drugs and life events"],
+        ["Cushing signs", "Bruising, plethora, proximal weakness, purple striae over 1 cm"],
+        ["Tests for all", "HbA1c, lipids, ALT, creatinine, urine protein, TSH, pregnancy test"],
+        ["Cushing screen", "1 mg dexamethasone: cortisol above 1.8 microgram/dL is abnormal"],
+        ["Management", "Change the drug safely, treat the cause, two agreed habits, review at 4 weeks"],
+        ["Refer today", "Heart failure, anasarca, pre-eclampsia, adrenal crisis"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Diagnostic flow for weight gain",
+        steps: [
+          { label: "Confirm on the scale; draw a weight timeline", detail: "5% or more in a year is significant" },
+          { label: "Pregnant?", detail: "Last period and urine test", tone: "decision" },
+          { label: "Fluid?", detail: "Over 2 kg in 3 days, pitting, breathless: test heart, kidney, liver", tone: "warn" },
+          { label: "Drug or hidden steroid?", detail: "Injections, creams, powders, migraine and psychiatric drugs", tone: "decision" },
+          { label: "Mood, binge eating, sleep, food and activity", detail: "PHQ-2, loss of control, snoring, 24-hour recall" },
+          { label: "Endocrine signs?", detail: "Slow ankle jerk: TSH. Long cycles: PCOS. Bruising and weakness: Cushing", tone: "decision" },
+          { label: "Treat the cause; review weight and waist at 4 weeks", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Managing drug-induced weight gain",
+        steps: [
+          { label: "Warn and weigh before starting", detail: "Weight, waist, BP, HbA1c, lipids" },
+          { label: "Weigh monthly for 3 months", detail: "Early gain predicts later gain" },
+          { label: "Lowest dose, or weight-neutral switch", detail: "Agree with the prescriber", tone: "decision" },
+          { label: "Add metformin", detail: "Co-start with olanzapine or clozapine; 500 mg up to 2 g daily", tone: "good" },
+          { label: "Never stop suddenly", detail: "Steroid, antiepileptic, antipsychotic", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Three kinds of weight gain",
+        root: "Weight gain",
+        arms: [
+          { label: "Fluid", tone: "warn", steps: ["Heart failure", "Nephrotic syndrome or CKD", "Cirrhosis", "NSAID, steroid, pioglitazone"] },
+          { label: "Fat", tone: "neutral", steps: ["Energy balance and sleep", "Drugs", "Hypothyroidism, Cushing, PCOS", "Binge eating, depression"] },
+          { label: "Mass", tone: "decision", steps: ["Pregnancy", "Ovarian tumour", "Ascites", "Fibroid or spleen"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["Significant gain is **5% or more in a year**.", "Over **2 kg in 3 days is fluid**; 1 kg of fat needs about 7,700 extra kcal.", "About **40% of Indian adults** have abdominal obesity (ICMR-INDIAB).", "Endocrine disease explains only a small minority."] },
+        { title: "Causes and risk factors", points: ["Life: portions, sweet drinks, alcohol, desk work, pregnancy, menopause and **stopping smoking**.", "Drugs: **steroid, insulin, sulfonylurea, olanzapine, valproate**, pregabalin, flunarizine and DMPA.", "Endocrine: hypothyroidism, **Cushing, PCOS** and hypothalamic disease.", "Mind and sleep: depression, **binge eating**, short sleep and sleep apnoea.", "Fluid: heart failure, nephrotic syndrome, CKD and cirrhosis."] },
+        { title: "Pathophysiology", points: ["Obesity brings **leptin resistance**, so the brain defends the higher weight.", "Cortisol moves fat centrally and **breaks down muscle and collagen**.", "Hypothyroid gain is modest and mostly **salt and water**.", "Olanzapine blocks **H1 and 5-HT2C**, which removes satiety."] },
+        { title: "Classification that matters", points: ["Sort into **fluid, fat, mass or muscle**.", "Indian **Stage 1**: BMI over 23 without organ or activity effects.", "Indian **Stage 2**: adds raised waist plus limitation or related disease.", "Older Asian cut-offs: 23 overweight, 25 obesity, waist 90 cm men and 80 cm women."] },
+        { title: "Clinical features", points: ["Draw a **weight timeline** with each drug, pregnancy and job change.", "Ask about creams, injections, inhalers and **unlabelled powders**.", "Ask: **Do you eat a large amount and feel you cannot stop?**", "PCOS: cycles over 35 days, hirsutism and acne.", "Always ask the **last menstrual period**."] },
+        { title: "Examination", points: ["Record BMI, waist, BP, and pitting at shin and sacrum.", "Cushing: **bruising, plethora, proximal weakness, purple striae over 1 cm**.", "Hypothyroid: slow ankle jerk, bradycardia and puffy eyelids.", "Acanthosis means insulin resistance; **virilisation means tumour**.", "A big belly with thin limbs is ascites, mass or Cushing."] },
+        { title: "Investigations", points: ["All: HbA1c, lipids, ALT, creatinine, urine protein, **TSH once** and pregnancy test.", "Do not screen every obese patient for Cushing.", "**1 mg dexamethasone**: cortisol above 1.8 microgram/dL is abnormal.", "**Two different abnormal tests** mean referral.", "Oestrogen pills and rifampicin give false positives.", "**AMH** may replace ultrasound for PCOS in adults, not adolescents."] },
+        { title: "Treatment - first line", points: ["Remove or change the culprit drug with the prescriber; **never stop suddenly**.", "Start **metformin with olanzapine or clozapine**.", "Treat overt hypothyroidism; **no thyroxine for weight loss**.", "Binge eating: focused **CBT** first; avoid strict diets.", "Agree two habits and review at 4 weeks."] },
+        { title: "Inpatient / emergency care", points: ["Acute heart failure: **furosemide 20-40 mg IV**, oxygen if SpO2 is under 90%, and transfer.", "Severe Cushing: low potassium, sepsis or psychosis needs admission.", "Steroid user who is vomiting: **hydrocortisone 100 mg IV**.", "Pregnancy with rapid gain and high BP is **pre-eclampsia**."] },
+        { title: "Referral and follow-up", points: ["Endocrine: abnormal cortisol test, virilisation or field loss.", "High-risk drug: weigh **monthly for 3 months**, then metabolic tests.", "Heart failure: weigh daily and call if over 2 kg in 3 days.", "Child gaining weight but **not height** needs endocrine review."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs once the cause is known",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Metformin", "500 mg oral daily, up to 1-2 g/day", "While antipsychotic continues", "GI upset, low B12; avoid eGFR under 30"],
+            ["Levothyroxine", "1.6 microgram/kg/day oral; 12.5-25 microgram if cardiac", "TSH every 6-8 weeks", "AF, bone loss if excess"],
+            ["Furosemide", "20-40 mg oral or IV", "Titrate to weight", "Low potassium, kidney injury"],
+            ["Fluoxetine (bulimia)", "20 mg up to 60 mg oral daily", "Review at 4-6 weeks", "Nausea, insomnia, suicidality in the young"],
+            ["Hydrocortisone", "100 mg IV, then 200 mg over 24 hours", "Until stable", "High glucose; do not delay"],
+          ],
+        },
+        {
+          heading: "Simple obesity versus Cushing syndrome",
+          columns: ["Feature", "Simple obesity", "Cushing syndrome"],
+          rows: [
+            ["Fat", "Generalised", "Central, thin limbs"],
+            ["Muscle", "Strong", "Weak thighs"],
+            ["Skin", "Normal, pale striae", "Thin, bruised, wide purple striae"],
+            ["Bone", "Preserved", "Osteoporosis, fractures"],
+            ["Child", "Tall for age", "Growth slows"],
+          ],
+        },
+        {
+          heading: "Swap the drug",
+          columns: ["Class", "Causes gain", "Better choice"],
+          rows: [
+            ["Antipsychotic", "Olanzapine, clozapine", "Aripiprazole, lurasidone"],
+            ["Antidepressant", "Mirtazapine, amitriptyline, paroxetine", "Fluoxetine, sertraline"],
+            ["Antiepileptic", "Valproate, pregabalin", "Lamotrigine, levetiracetam"],
+            ["Diabetes", "Insulin, sulfonylurea, pioglitazone", "Metformin, SGLT2 inhibitor, GLP-1 agonist"],
+            ["Migraine", "Flunarizine", "Topiramate, candesartan"],
+          ],
+        },
+      ],
+      remember: [
+        "**Fluid, fat, fetus or tumour** comes first.",
+        "Moon face: ask about **steroid** before cortisol.",
+        "Low cortisol in a Cushingoid patient means **exogenous steroid**.",
+        "Dexamethasone cut-off is **1.8**.",
+        "Fat and tall is nutrition; **fat and short is endocrine**.",
+        "Bulimia compensates; binge eating disorder does not.",
+        "**Warn, weigh, review** with every high-risk drug.",
+      ],
+    },
+  },
 };
 
 export default revision;

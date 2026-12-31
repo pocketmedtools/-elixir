@@ -749,6 +749,7 @@ topics.push({
       points: [
         "**About 4 in 100 patients developed cancer** in pooled data (4.2%), roughly **0.73% a year**. [Kujan meta-analysis 2021]",
         "A later analysis gave **6% overall and 8% in Indian studies**, with wide variation between studies. [Murthy meta-analysis 2022]",
+        "**Classic exam figure**: **7.6%** in the classic 17-year Kerala follow-up (Murti 1985), often quoted in exams as 7-13%. Say which figure you are quoting. [Murti 1985]",
         "**Dysplasia on biopsy** raises the chance of cancer. [Kujan meta-analysis 2021]",
         "**Suspicious signs**: red or mixed patch, ulcer beyond 2-3 weeks, hard edge, growth, bleeding, loose tooth, numb lip, ear pain, neck node, or a quick fall in opening. [Standard teaching]",
         "**Cancer is easily missed** because the mouth does not open: use a small mirror, a strong light and your finger, and refer for examination under anaesthesia if you cannot see. [Standard teaching]",

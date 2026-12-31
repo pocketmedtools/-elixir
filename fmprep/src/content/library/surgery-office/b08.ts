@@ -144,7 +144,7 @@ topics.push({
     {
       heading: "Management in OPD - the anticoagulant interruption plan",
       points: [
-        "**Minimal-bleeding-risk procedures** (1-3 dental extractions, cataract, skin excisions, endoscopy without biopsy): **continue warfarin** with INR checked within 72 hours and below 4 (dental); for a DOAC, **omit or delay only the dose on the morning** of the procedure; use **tranexamic acid 5% mouthwash 10 mL four times daily for 2-5 days** after dental extraction. [SDCEP 2022]",
+        "**Minimal-bleeding-risk procedures** (1-3 dental extractions, cataract, skin excisions, endoscopy without biopsy): **continue warfarin** with INR checked within 72 hours and below 4 (dental); for a DOAC, **do not interrupt for 1-3 simple extractions**; for higher-risk dental work miss (apixaban, dabigatran) or delay (rivaroxaban, edoxaban) only the morning dose; use **tranexamic acid 5% mouthwash 10 mL four times daily for 2-5 days** after dental extraction. [SDCEP 2022]",
         "**Warfarin**: stop **5 days before** (acenocoumarol about **3 days**); check INR the day before; restart **12-24 hours after surgery** (evening of surgery or next morning) at the usual dose when haemostasis is secure. [CHEST 2022]",
         "**Apixaban, rivaroxaban, edoxaban**: stop **1 day before low-to-moderate** and **2 days before high-bleeding-risk** surgery (last dose day -2 or day -3); restart **24 hours after low-risk** and **48-72 hours after high-risk** surgery. [CHEST 2022]",
         "**Dabigatran**: CrCl **50 mL/min or more** - stop 1 day (low) or 2 days (high) before; CrCl **30-49 mL/min** - stop **2 days (low) or 4 days (high)** before; restart as for the Xa inhibitors. [PAUSE trial 2019]",
@@ -278,7 +278,7 @@ topics.push({
       heading: "Procedural bleeding risk and action",
       columns: ["Bleeding risk", "Examples", "Warfarin", "DOAC"],
       rows: [
-        ["Minimal", "1-3 dental extractions, root canal, cataract, minor skin excision, diagnostic endoscopy", "Continue; INR within range (below 4 for dental)", "Omit or delay only the morning dose"],
+        ["Minimal", "1-3 dental extractions, root canal, cataract, minor skin excision, diagnostic endoscopy", "Continue; INR within range (below 4 for dental)", "1-3 simple extractions: no interruption (SDCEP 2022); others: omit or delay only the morning dose"],
         ["Low to moderate", "Hernia repair, laparoscopic cholecystectomy, arthroscopy, colonoscopy with small polypectomy, pacemaker", "Stop 5 days; restart 12-24 h", "Stop 1 day before; restart 24 h"],
         ["High", "Major abdominal, cancer, cardiac, intracranial, spinal, TURP, joint replacement, neuraxial block, kidney biopsy", "Stop 5 days; restart 12-24 h; LMWH restart 48-72 h", "Stop 2 days before (dabigatran up to 4 days); restart 48-72 h"],
       ],

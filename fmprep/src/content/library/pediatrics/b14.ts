@@ -153,7 +153,7 @@ topics.push({
       heading: "Dental injury: the first hour",
       points: [
         "**Knocked-out permanent tooth**: hold by the **crown**, rinse briefly, put it back in the socket at once and bite on a cloth; the best result is within minutes, and storage beyond **60 minutes dry** ruins the root cells. [IADT 2020]",
-        "If it cannot be put back, carry it in **milk**, Hanks solution or saliva, **not in tap water**. [IADT 2020]",
+        "If it cannot be put back, carry it in **milk** (best), Hanks solution, saliva or saline. **Tap water is a last resort**, only better than letting it dry. [IADT 2020]",
         "**Never replant a primary tooth**: it can damage the permanent bud. [IADT 2020]",
         "Check **tetanus status**, jaw fracture, head injury, and account for every fragment (chest X-ray if one is missing). [IADT 2020]",
         "The dentist fits a **flexible splint for about 2 weeks** after replantation. [IADT 2020]",
@@ -289,7 +289,7 @@ topics.push({
     "The first permanent molar erupts at 6 years behind the milk teeth and is the tooth most often lost to neglect.",
     "Fluoride acts mainly after eruption, on the surface; fluorosis arises only before eruption, from swallowing.",
     "dmft in small letters for milk teeth, DMFT in capitals for permanent teeth.",
-    "Replant a permanent tooth, never a primary one; carry it in milk, not water.",
+    "Replant a permanent tooth, never a primary one; carry it in milk; water is only a last resort.",
     "One before one: the first dental visit is due by the first birthday.",
   ],
   mcqs: [
@@ -350,7 +350,7 @@ topics.push({
         "Scrub the root clean and keep it wrapped in gauze",
       ],
       answer: 2,
-      explanation: "Immediate replantation after a short rinse, holding only the crown, gives the best chance that root ligament cells survive. Tap water is hypotonic and kills these cells, scrubbing strips them off, and dry gauze does the same within the hour. Only primary teeth should not be replanted.",
+      explanation: "Immediate replantation after a short rinse, holding only the crown, gives the best chance that root ligament cells survive. Tap water is hypotonic and harms these cells (a last resort, only better than drying), scrubbing strips them off, and dry gauze does the same within the hour. Only primary teeth should not be replanted.",
       difficulty: "hard",
     },
   ],

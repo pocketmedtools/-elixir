@@ -94,7 +94,7 @@ topics.push({
       heading: "Investigations and who needs a biopsy",
       points: [
         "Every woman with AUB needs a **full blood count with peripheral smear** - iron deficiency anaemia is the treatable harm here. [NICE NG88 2018]",
-        "Add a urine pregnancy test and **serum ferritin** where affordable - ferritin falls before haemoglobin does, so it catches earlier depletion. [FIGO 2023]",
+        "Add a urine pregnancy test and **serum ferritin** where affordable - ferritin falls before haemoglobin does, so it catches earlier depletion. [Standard teaching]",
         "Haemoglobin alone underestimates iron deficiency in Indian women - **ferritin under 15 micrograms/L means depleted stores** despite a normal Hb. [WHO 2020]",
         "Order **TSH** only with thyroid symptoms or irregular cycles - hypothyroidism causes anovulatory HMB, but blanket testing has no yield. [NICE NG88 2018]",
         "Order **prolactin** with galactorrhoea or amenorrhoea - a prolactinoma suppresses GnRH pulses and so stops ovulation. [Shaw 17e]",
@@ -247,7 +247,7 @@ topics.push({
         {
           heading: "4. Investigations",
           points: [
-            "**Urine pregnancy test in every case** - then complete blood count with peripheral smear and serum ferritin. [FIGO 2023]",
+            "**Urine pregnancy test in every case** - then complete blood count with peripheral smear and serum ferritin. [Standard teaching]",
             "TSH, and a coagulation screen with **von Willebrand studies** if the bleeding screen is positive - vWD is the commonest inherited cause. [FIGO 2018]",
             "**Transvaginal ultrasound** to assess endometrium, fibroids, adenomyosis and adnexa - one test covers the entire PALM group. [NICE NG88 2018]",
             "Saline sonohysterography or hysteroscopy if an **intracavitary lesion** is suspected - a collapsed cavity hides polyps on plain TVS. [NICE NG88 2018]",
@@ -1231,7 +1231,7 @@ topics.push({
         ["Combined oral contraceptive", "One tablet PO daily", "Cycle regulation, hirsutism, endometrial protection", "Apply WHO MEC; avoid in migraine with aura"],
         ["Metformin", "500 mg PO OD titrated to 1500-2000 mg/day", "Impaired glucose tolerance, metabolic features", "GI upset; hold if eGFR under 30"],
         ["Medroxyprogesterone acetate", "10 mg PO daily for 10-14 days every 2-3 months", "Endometrial protection when the pill is refused", "Not contraceptive"],
-        ["Spironolactone", "50-100 mg PO daily", "Hirsutism not responding to the pill at 6 months", "Teratogenic; mandatory contraception; check potassium"],
+        ["Spironolactone", "50-100 mg PO daily", "Hirsutism not responding to the pill at 6 months", "Teratogenic; mandatory contraception; potassium if CKD, ACEi/ARB or older"],
         ["Letrozole", "2.5-7.5 mg PO daily, days 3-7", "First-line ovulation induction", "Monitor follicles; stop after 6 ovulatory cycles"],
         ["Clomiphene citrate", "50-150 mg PO daily, days 2-6", "Alternative ovulation induction", "Multiple pregnancy, antioestrogenic on endometrium"],
       ],
@@ -2878,7 +2878,7 @@ topics.push({
             "**50-80% of fibroids are asymptomatic and need no treatment** - so a scan finding alone never justifies an operation. [FIGO 2018]",
             "Transvaginal ultrasound maps the fibroids by **FIGO type 0-8**, because position decides both the bleeding and the operation. [FIGO 2018]",
             "Add **saline sonohysterography or hysteroscopy** for an intracavitary lesion, since ultrasound alone can miss a type 0 or 1 fibroid. [FIGO 2018]",
-            "Check **blood count and serum ferritin** - anaemia from chronic loss is the finding that changes management first. [FIGO 2023]",
+            "Check **blood count and serum ferritin** - anaemia from chronic loss is the finding that changes management first. [Standard teaching]",
             "Biopsy the endometrium if she is **over 45**, bleeds between periods or has failed medical treatment - fibroids do not exclude cancer. [NICE NG88 2018]",
           ],
         },

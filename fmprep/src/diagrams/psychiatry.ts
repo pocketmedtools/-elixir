@@ -632,8 +632,8 @@ const diagrams: DiagramSet = {
           tone: "decision",
         },
         {
-          label: "Efficiency over 85-90 percent for a week",
-          detail: "Add 15-20 minutes to the time in bed and repeat weekly until he is sleeping enough",
+          label: "Efficiency 85 percent or more for a week",
+          detail: "Add 15 minutes to the time in bed and repeat weekly until he is sleeping enough",
           tone: "good",
         },
         {

@@ -36,7 +36,7 @@ topics.push({
         "**Kidney transplantation** places a living or deceased donor kidney, usually extraperitoneally in the **iliac fossa**, and is the best treatment for suitable patients with kidney failure because it gives longer survival and better quality of life than dialysis. [Standard teaching]",
         "A transplant recipient **still has CKD** whatever the eGFR: write the diagnosis with the suffix T, for example **CKD G2 A1 T**, and continue CKD care. [Standard teaching]",
         "India recorded **18,911 organ transplants in 2024, of which 13,476 were kidneys**; living donors far outnumber the 1,128 deceased donors, and the deceased donation rate is below 1 per million population. [NOTTO annual report 2024-25]",
-        "Transplantation is governed by the **Transplantation of Human Organs and Tissues Act (THOTA) 1994**, amended in 2011 with rules in 2014; **NOTTO, ROTTO and SOTTO** run the national, regional and state registries and allocation. [Standard teaching]",
+        "Transplantation is governed by the **Transplantation of Human Organs and Tissues Act (THOTA) 1994**, amended in 2011 with rules in 2014 (rules amended again in 2025 and 2026); **NOTTO, ROTTO and SOTTO** run the national, regional and state registries and allocation. [Standard teaching]",
         "**Pre-emptive transplantation** (before dialysis starts) gives the best results, so refer suitable patients for assessment when the eGFR is falling towards **20 mL/min/1.73 m2**. [Standard teaching]",
         "The family physician sees these patients for **fever, diarrhoea, cough, BP, diabetes, vaccines and drug refills** - every one of these can cost the graft if handled as routine. [Standard teaching]"
       ]
