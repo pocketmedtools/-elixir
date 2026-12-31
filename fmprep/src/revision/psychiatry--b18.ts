@@ -56,7 +56,7 @@ const revision: RevisionSet = {
         root: "Medically safe and psychosocial assessment done",
         arms: [
           { label: "Intent continues, psychosis or unsafe home", tone: "warn", steps: ["Do not leave alone", "Same-day psychiatry", "Admit under the procedure for minors"] },
-          { label: "Distress, support present, no current plan", tone: "decision", steps: ["Written safety plan", "Lock away medicines and pesticides", "Review in 48-72 hours"] },
+          { label: "Distress, support present, no current plan", tone: "decision", steps: ["Written safety plan", "Lock away medicines; pesticides out of the house", "Review in 48-72 hours"] },
           { label: "Repeated self-injury", steps: ["Refer for DBT-A", "Treat depression and trauma", "Involve parents and school"] },
         ],
       },

@@ -454,7 +454,7 @@ topics.push({
         {
           heading: "Diabetes mellitus",
           points: [
-            "Target under 130/80 (ADA 2025); ACEi/ARB first if UACR 30 or more; two-drug pill if 150/90 or more.",
+            "Target under 130/80 (ADA 2025); ACEi/ARB first if UACR 30 or more; two-drug pill if 140/90 or more (ADA 2027).",
             "SGLT2i and GLP-1 RA lower BP 2-5 mmHg with cardio-renal benefit; finerenone for albuminuric CKD.",
             "Beta-blockers only for compelling indication; prefer nebivolol or carvedilol.",
             "Watch for autonomic neuropathy, non-dipping and orthostatic hypotension.",

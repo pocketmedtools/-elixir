@@ -1226,7 +1226,7 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "Follow-up, monitoring and when to refer",
         points: [
           "Recheck **TSH 6-8 weeks** after starting or any dose change or brand switch, then **every 6-12 months** once stable. [ATA 2014]",
-          "**Target TSH**: about **0.5-2.5 mIU/L** in most adults; accept **4-6 mIU/L in those over 70** (ETA: 1-5); in pregnancy keep TSH **within the trimester-specific range** - the fixed 2.5 (first trimester) and 3.0 targets are dropped. [ATA 2026]",
+          "**Target TSH**: about **0.5-2.5 mIU/L** in most adults; accept **4-6 mIU/L in those over 70** (some quote 1-5); in pregnancy keep TSH **within the trimester-specific range** - the fixed 2.5 (first trimester) and 3.0 targets are dropped. [ATA 2026]",
           "**Pregnancy monitoring**: TSH **every 4 weeks until 20 weeks** and once around 30 weeks; recheck **6 weeks post-partum**. Without a local range, use **about 0.1-4.0 mIU/L in the first trimester** (or the non-pregnant upper limit minus 0.5); testing is **targeted** (age, BMI or one miscarriage alone are no longer indications). [ATA 2026]",
           "**Untreated subclinical disease**: recheck TSH and free T4 **every 6-12 months** and treat if TSH exceeds 10 or symptoms appear; do not treat asymptomatic over-70s with TSH under 10. [ETA 2013]",
           "**High TSH on a large dose (over 2 mcg/kg)** is non-adherence or malabsorption until proved otherwise - check timing, interactions, coeliac disease and H. pylori, then try a **supervised weekly dose**. [ATA 2014]",

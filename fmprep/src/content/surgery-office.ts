@@ -209,7 +209,7 @@ topics.push({
         ["Scalp", "3-0 nylon or staples", "7-10"],
         ["Neck", "4-0 or 5-0 nylon", "5-7"],
         ["Trunk and abdomen", "3-0 nylon", "7-10"],
-        ["Upper limb and dorsum of hand", "4-0 nylon", "10"],
+        ["Upper limb and dorsum of hand", "4-0 nylon", "7-10"],
         ["Palm, sole and over a joint", "3-0 nylon", "12-14"],
         ["Lower limb", "3-0 or 4-0 nylon", "10-14"],
         ["Oral mucosa and tongue", "3-0 or 4-0 polyglactin 910 or chromic catgut", "Absorbs, no removal"],

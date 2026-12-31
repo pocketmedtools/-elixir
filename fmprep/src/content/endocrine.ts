@@ -2299,7 +2299,7 @@ topics.push({
           heading: "Treatment and follow-up",
           points: [
             "**Levothyroxine 25-50 mcg daily**, titrated by 12.5-25 mcg every 6-8 weeks - TSH takes that long to settle at a new steady state. [ATA 2014]",
-            "Target TSH 0.5-2.5 mIU/L in younger adults and 4-6 mIU/L over 70 (ETA: 1-5) - TSH rises physiologically with age, and over-treatment harms. [ATA 2014]",
+            "Target TSH 0.5-2.5 mIU/L in younger adults and 4-6 mIU/L over 70 (some quote 1-5) - TSH rises physiologically with age, and over-treatment harms. [ATA 2014]",
             "Reassess symptoms after 3-6 months of an adequate dose - tissue effects lag well behind the biochemistry, so an earlier review misleads. [ATA 2014]",
             "**If treatment was started for symptoms alone and there is no benefit, stop and re-test** rather than continue lifelong - the symptoms had another cause. [ATA 2014]",
           ],

@@ -406,7 +406,7 @@ const revision: RevisionSet = {
           heading: "Sick-day insulin by ketones",
           columns: ["Blood ketone (mmol/L)", "Extra rapid insulin", "Action"],
           rows: [
-            ["Under 0.6", "Usual corrections", "Glucose 2-3 hourly"],
+            ["Under 0.6", "Usual corrections", "Glucose 1-2 hourly"],
             ["0.6-1.4", "5-10% of TDD", "Recheck in 2 hours"],
             ["1.5-2.9", "10-20% of TDD", "Call the team"],
             ["3.0 or more", "10-20% of TDD", "Hospital now"],

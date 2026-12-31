@@ -981,7 +981,7 @@ const revision: RevisionSet = {
           title: "Referral and follow-up",
           points: [
             "Recheck **TSH 6-8 weeks** after any dose change, then every 6-12 months.",
-            "Target TSH about **0.5-2.5 mIU/L**; over 70 accept 4-6 (ATA) or 1-5 (ETA).",
+            "Target TSH about **0.5-2.5 mIU/L**; over 70 accept 4-6 (ATA); some quote 1-5.",
             "Pregnancy: TSH every 4 weeks until 20 weeks, and 6 weeks post-partum.",
             "High TSH on a large dose is non-adherence or malabsorption until proved otherwise.",
             "Refer central disease, children, cardiac disease and difficult pregnancy control.",

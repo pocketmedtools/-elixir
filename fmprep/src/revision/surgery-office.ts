@@ -145,7 +145,7 @@ const revision: RevisionSet = {
             ["Face and eyelid", "5-0 or 6-0 nylon", "4-5"],
             ["Scalp", "3-0 nylon or staples", "7-10"],
             ["Trunk", "3-0 nylon", "7-10"],
-            ["Upper limb and hand", "4-0 nylon", "10"],
+            ["Upper limb and hand", "4-0 nylon", "7-10"],
             ["Palm, sole, over a joint", "3-0 or 4-0 nylon", "12-14"],
             ["Lower limb", "3-0 or 4-0 nylon", "10-14"],
           ],

@@ -72,7 +72,7 @@ const rewrites: Record<string, TopicRewrite> = {
         "heading": "Minimal investigations",
         "points": [
           "**Urine pregnancy test** in every woman of reproductive age with AUB, before any imaging or drug. [NICE NG88 2021]",
-          "**Full blood count** in all women with HMB; **serum ferritin** is useful, as stores fall before Hb: FIGO 2023 favours it, while NICE dropped its old 'not routinely' advice in July 2026. **Under 30 microgram/L** means iron deficiency; under 15 means empty stores. [FIGO 2023; NICE NG88 2026]",
+          "**Full blood count** in all women with HMB; **serum ferritin** is useful, as stores fall before Hb: FIGO 2023 says Hb alone should not be used to judge iron status, while NICE dropped its old 'not routinely' advice in July 2026. **Under 30 microgram/L** means iron deficiency; under 15 means empty stores. [FIGO 2023; NICE NG88 2026]",
           "**TSH** only with thyroid symptoms or irregular cycles, **prolactin** only with galactorrhoea or amenorrhoea - not routinely for regular HMB. [NICE NG88 2021]",
           "**Coagulation tests (vWF antigen, ristocetin cofactor activity, factor VIII)** only when the coagulopathy screen is positive, ideally before surgery and not on estrogen. [FIGO 2018]",
           "**Transvaginal ultrasound** is first-line imaging when the uterus is enlarged, a mass or pelvic pathology is suspected, or medical treatment fails; it shows fibroids (with FIGO type), adenomyosis, polyps and **endometrial thickness**. [NICE NG88 2021]",

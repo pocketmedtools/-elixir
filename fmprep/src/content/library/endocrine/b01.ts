@@ -934,7 +934,7 @@ topics.push({
         {
           heading: "Sick-day rules and hypoglycaemia",
           points: [
-            "Never stop basal; glucose 2-3 hourly; ketones if over 250.",
+            "Never stop basal; glucose 1-2 hourly (3-4 at the least); ketones 2-4 hourly.",
             "Extra 5-10% TDD (ketone 0.6-1.4) or 10-20% (1.5 or more); hospital at 3.0 or persistent vomiting.",
             "Hypoglycaemia: 15 g sugar, recheck in 15 min; glucagon 0.5-1 mg IM at home.",
           ],

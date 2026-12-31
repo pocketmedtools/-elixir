@@ -8,7 +8,7 @@ const revision: RevisionSet = {
       "AHA/ACC 2025: target under 130/80 for all adults including 65-plus, diabetes and CKD; wider primary aldosteronism screening",
       "KDIGO 2021 BP in CKD: SBP under 120 with standardised office BP, when tolerated",
       "KDIGO 2024 CKD: SGLT2 inhibitor if eGFR 20 or more; finerenone for type 2 diabetes with albuminuria",
-      "ADA Standards of Care 2025: target under 130/80; ACEi/ARB for UACR 30 or more; two-drug pill if 150/90 or more",
+      "ADA Standards of Care 2025: target under 130/80; ACEi/ARB for UACR 30 or more; two-drug pill if 140/90 or more since ADA 2027 (150/90 earlier)",
       "Endocrine Society 2025: suggests aldosterone-renin ratio screening in all people with hypertension",
       "ESPRIT 2024 and BPROAD 2025 trials: SBP under 120 reduces cardiovascular events in high-risk and diabetic patients",
     ],
