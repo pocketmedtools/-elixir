@@ -431,7 +431,7 @@ const revision: RevisionSet = {
       "NICE NG232 Head injury 2023: revised CT head and CT cervical spine criteria used in facial trauma.",
       "ATLS 11th edition 2025: x-ABCDE with catastrophic haemorrhage control first.",
       "Bharatiya Nyaya Sanhita 2023 (from July 2024): bone fracture is grievous hurt under Section 116 (was IPC 320).",
-      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025: up to Rs 1.5 lakh for 7 days.",
+      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025 (PM RAHAT since February 2026): up to Rs 1.5 lakh for 7 days.",
     ],
     master: {
       heading: "Master revision table - Nasal bone fracture and facial trauma",

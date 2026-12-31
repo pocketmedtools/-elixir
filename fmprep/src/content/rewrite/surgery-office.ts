@@ -108,7 +108,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Step 8 - Choose the stitch**: **simple interrupted** for most wounds; **vertical mattress** (far-far, near-near) for eversion of a gaping wound; **horizontal mattress** for fragile or bleeding edges and scalp; **subcuticular** absorbable for clean linear cosmetic wounds; a **deep absorbable layer** to close dead space. [Bailey and Love 28e]",
           "**Step 9 - Tie**: instrument tie with a **square knot (3 throws for nylon)**, knots to one side of the wound, and tie only until the edges **just meet** - swelling tightens them later and strangulation gives railway-track marks. [Bailey and Love 28e]",
           "**Step 10 - Dress and document**: non-adherent dressing; write the time of injury and of repair, wound size, neurovascular findings, **LA drug, concentration and total dose in mg**, sutures used, tetanus, rabies and antibiotic given, and the removal date. [Bailey and Love 28e]",
-          "**Step 11 - Remove sutures on time**: face and eyelid 4-5 days, scalp 7-10, trunk 7-10, upper limb 10, palm, sole and over joints 12-14, lower limb 10-14 days; support with adhesive strips after removal. [Bailey and Love 28e]",
+          "**Step 11 - Remove sutures on time**: face and eyelid 4-5 days, scalp 7-10, trunk 7-10, upper limb 7-10, palm, sole and over joints 12-14, lower limb 10-14 days; support with adhesive strips after removal. [Bailey and Love 28e]",
         ],
       },
       {
@@ -855,7 +855,7 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "Follow-up, monitoring and when to refer",
         points: [
           "**Review at 48 hours** after nail surgery (infection check), start daily saline soaks from day 2, and review weekly until healed (2-4 weeks with phenol). [Farquharson 10e]",
-          "**Suture removal**: face 5 days, scalp and trunk 7-10 days, upper limb 10 days, back and lower limb 10-14 days. [Bailey and Love 28e]",
+          "**Suture removal**: face 5 days, scalp and trunk 7-10 days, upper limb 7-10 days, back and lower limb 10-14 days. [Bailey and Love 28e]",
           "**Chase and communicate every histology report** - an unread report is the commonest route to a delayed cancer diagnosis. [Bailey and Love 28e]",
           "**Refer for MRI and sarcoma service** any lump over 5 cm, deep, growing, painful or recurrent. [NICE NG12 2023]",
           "**Refer on the suspected-cancer pathway** any pigmented lesion scoring 3 or more on the Glasgow 7-point checklist, and any non-healing wart-like lesion in an adult, scar or sinus (SCC, amelanotic melanoma, Marjolin ulcer). [NICE NG12 2023]",
@@ -1755,7 +1755,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Postpone and refer for cardiac opinion** before elective surgery with active cardiac conditions: unstable angina or recent MI, decompensated heart failure, significant arrhythmia, **severe aortic stenosis**, or poor functional capacity with RCRI 2 or more before intermediate or high-risk surgery. [ESC 2022]",
           "**Never stop dual antiplatelet therapy after a recent stent** without the cardiologist; write a single **anticoagulation plan** with stop day, bridging and restart day, shared by all clinicians. [ESC 2022]",
           "**First post-operative visit**: medicine reconciliation (restart ACEi, metformin, anticoagulants at the stated time; stop peri-operative-only drugs and taper stress steroids), wound check, bowels, urine, mobility and mood. [NICE NG5 2015]",
-          "**Suture removal**: face 4-5 days, scalp and trunk 7-10 days, upper limb 10 days, lower limb and over joints 10-14 days; staples at 10-14 days on abdomen. [Bailey and Love 28e]",
+          "**Suture removal**: face 4-5 days, scalp and trunk 7-10 days, upper limb 7-10 days, lower limb and over joints 10-14 days; staples at 10-14 days on abdomen. [Bailey and Love 28e]",
           "**Chase the operation note and histopathology report** - an unread histology report is the commonest failure in post-operative primary care. [RCGP 2019]",
           "**Refer urgently** for suspected leak, burst abdomen, necrotising wound infection, PE, secondary haemorrhage, or delirium with no clear cause. [Bailey and Love 28e]",
           "**Rehabilitation**: correct anaemia and nutrition, physiotherapy for lost function, screen for post-operative cognitive decline in the elderly, address body image after stoma, mastectomy or amputation, and resume chronic disease reviews and targets. [NICE NG180 2020]",

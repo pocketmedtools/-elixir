@@ -1226,7 +1226,7 @@ topics.push({
         "**Cryotherapy**: loss of colour, hair loss, nail ridging, and temporary numbness over a nerve. [Bolognia 5e]",
         "**Infection** is uncommon in clean skin procedures; suspect it if pain, redness or discharge **increases after day 3**. [Rook 10e 2024]",
         "**Keep the dressing dry for 24-48 hours**, then wash gently and use plain petrolatum; topical antibiotic is not needed on a clean wound. [AAD Choosing Wisely]",
-        "**Remove sutures**: face about **5-7 days**, scalp 7-10, trunk and arms 10-14, legs and over joints about **14 days or more**. [Bolognia 5e]",
+        "**Remove sutures**: face about **5-7 days**, scalp 7-10, arms 7-10, trunk 7-14, legs 10-14 and over joints about **14 days**. [Standard teaching]",
         "**Paracetamol** is enough for most patients. [Rook 10e 2024]",
         "**A missed diagnosis is the worst complication** - every lesion that was removed goes for histology, and every report is read. [Rook 10e 2024]",
       ],

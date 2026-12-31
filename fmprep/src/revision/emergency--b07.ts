@@ -8,7 +8,7 @@ const revision: RevisionSet = {
       "European major bleeding guideline, 6th edition (2023): early binder, early tranexamic acid, restricted fluid, ionised calcium 1.1-1.3 mmol/L.",
       "UK-REBOA trial (2023): emergency department balloon occlusion of the aorta did not reduce deaths; not routine.",
       "PECARN abdominal rule validated (2024): children with none of seven findings can avoid CT.",
-      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025: up to Rs 1.5 lakh for 7 days.",
+      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025 (PM RAHAT since February 2026): up to Rs 1.5 lakh for 7 days.",
     ],
     master: {
       heading: "Abdominal and pelvic trauma on one page",
@@ -135,7 +135,7 @@ const revision: RevisionSet = {
           "Warn about **delayed splenic rupture**: fainting, new pain, shoulder pain.",
           "Vaccinate after splenectomy, ideally from **day 14**.",
           "Fever after splenectomy: antibiotic at once and hospital.",
-          "Cashless road crash scheme covers up to Rs 1.5 lakh for 7 days.",
+          "PM RAHAT (cashless road crash scheme) covers up to Rs 1.5 lakh for 7 days.",
         ] },
       ],
       tables: [
@@ -194,7 +194,7 @@ const revision: RevisionSet = {
       "PREVENT CLOT trial (2023): aspirin non-inferior to enoxaparin for death after operated limb fracture.",
       "PREPARE trial (2024): iodine povacrylex in alcohol gave fewer infections in closed limb fractures.",
       "ATLS 11th edition (2025): exsanguinating haemorrhage first (xABCDE).",
-      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025: up to Rs 1.5 lakh for 7 days.",
+      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025 (PM RAHAT since February 2026): up to Rs 1.5 lakh for 7 days.",
     ],
     master: {
       heading: "Fracture first aid on one page",
@@ -559,7 +559,7 @@ const revision: RevisionSet = {
       "Disaster Management (Amendment) Act 2025: urban authorities, State response forces, national disaster database.",
       "NHS England 2023: Ten Second Triage and the Major Incident Triage Tool replaced the older triage sieve.",
       "ATLS 11th edition (2025): exsanguinating haemorrhage first.",
-      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025: up to Rs 1.5 lakh for 7 days.",
+      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025 (PM RAHAT since February 2026): up to Rs 1.5 lakh for 7 days.",
     ],
     master: {
       heading: "Mass casualty and triage on one page",

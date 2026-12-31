@@ -1,7 +1,6 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
-/*b gynaecology-pcos-long-term-care*/
 "gynaecology-pcos-long-term-care": {
   checked: "2026-12",
   updated: [
@@ -379,8 +378,6 @@ const revision: RevisionSet = {
     ]
   }
 },
-/*e gynaecology-pcos-long-term-care*/
-/*b gynaecology-pelvic-inflammatory-disease*/
 "gynaecology-pelvic-inflammatory-disease": {
   checked: "2026-12",
   updated: [
@@ -744,8 +741,6 @@ const revision: RevisionSet = {
     ]
   }
 },
-/*e gynaecology-pelvic-inflammatory-disease*/
-/*b gynaecology-chronic-pelvic-pain-women*/
 "gynaecology-chronic-pelvic-pain-women": {
   checked: "2026-12",
   updated: [
@@ -1131,7 +1126,389 @@ const revision: RevisionSet = {
     ]
   }
 },
-/*e gynaecology-chronic-pelvic-pain-women*/
+"gynaecology-menopausal-hormone-practice": {
+  checked: "2026-12",
+  updated: [
+    "BMS May 2026: revised pathway for unscheduled bleeding and new oestrogen dose bands",
+    "NICE NG23 April 2026: bleeding advice aligned with its suspected cancer guideline",
+    "US FDA November 2025: heart, breast and dementia statements leave the boxed warning; endometrial cancer warning stays for oestrogen alone"
+  ],
+  master: {
+    heading: "Prescribing MHT on one page",
+    columns: [
+      "Heading",
+      "What to write"
+    ],
+    rows: [
+      [
+        "Best window",
+        "Under 60 or within 10 years of menopause"
+      ],
+      [
+        "Indications",
+        "Troublesome flushes; POI and early menopause to about 51; bone in symptomatic women"
+      ],
+      [
+        "Four questions",
+        "Timing, uterus, risk, bleeding stage"
+      ],
+      [
+        "Do not start",
+        "Breast cancer, unexplained bleeding, active liver disease, recent MI or stroke, acute VTE"
+      ],
+      [
+        "Uterus, period in last 12 months",
+        "Sequential: oestrogen daily, progestogen 12-14 days a month"
+      ],
+      [
+        "Uterus, 12 months without period",
+        "Continuous combined"
+      ],
+      [
+        "No uterus",
+        "Oestrogen alone"
+      ],
+      [
+        "Route",
+        "Transdermal for obesity, clots, migraine, triglycerides, gallstones"
+      ],
+      [
+        "Doses",
+        "Patch 25-50 microgram or gel 0.75-1.5 mg; progesterone 100 or 200 mg nightly"
+      ],
+      [
+        "Tibolone",
+        "2.5 mg daily; not over 60 or after breast cancer"
+      ],
+      [
+        "WHI combined arm",
+        "8 more breast cancers, strokes and PE per 10,000 a year"
+      ],
+      [
+        "Bleeding",
+        "4 mm on continuous, 7 mm on sequential; biopsy if above"
+      ],
+      [
+        "Review and stop",
+        "3 months, then yearly; no fixed limit; taper or stop"
+      ]
+    ]
+  },
+  flows: [
+    {
+      kind: "flow",
+      heading: "Starting hormone therapy",
+      steps: [
+        {
+          label: "Troublesome menopausal symptoms"
+        },
+        {
+          label: "Under 60 or within 10 years of menopause?",
+          detail: "If not, specialist or non-hormonal care",
+          tone: "decision"
+        },
+        {
+          label: "Any contraindication?",
+          detail: "Breast cancer, bleeding, liver, MI, stroke, acute VTE",
+          tone: "warn"
+        },
+        {
+          label: "Uterus present?",
+          detail: "No: oestrogen alone. Yes: add progestogen",
+          tone: "decision"
+        },
+        {
+          label: "Period in the last 12 months?",
+          detail: "Yes: sequential. No: continuous combined",
+          tone: "decision"
+        },
+        {
+          label: "Choose the route",
+          detail: "Transdermal if any clot or metabolic risk"
+        },
+        {
+          label: "Review at 3 months, then yearly",
+          tone: "good"
+        }
+      ]
+    },
+    {
+      kind: "flow",
+      heading: "Unscheduled bleeding on MHT",
+      steps: [
+        {
+          label: "Take history and do a speculum examination",
+          detail: "Missed doses, progestogen dose, STI, cervix"
+        },
+        {
+          label: "Heavy, or most days for 4 weeks?",
+          detail: "Urgent pathway",
+          tone: "warn"
+        },
+        {
+          label: "One major or two minor risk factors?",
+          detail: "BMI 40 or above, Lynch; BMI 30-39, diabetes, PCOS",
+          tone: "decision"
+        },
+        {
+          label: "Low risk and early: adjust progestogen",
+          detail: "Up to 6 months in total"
+        },
+        {
+          label: "Still bleeding: transvaginal ultrasound",
+          detail: "4 mm continuous, 7 mm sequential",
+          tone: "decision"
+        },
+        {
+          label: "Above cut-off, irregular or not seen: biopsy",
+          tone: "warn"
+        }
+      ]
+    },
+    {
+      kind: "compare",
+      heading: "Three ways to treat",
+      columns: [
+        "Feature",
+        "Sequential",
+        "Continuous combined",
+        "Tibolone"
+      ],
+      rows: [
+        [
+          "When",
+          "Period within 12 months",
+          "No period for 12 months",
+          "No period for 12 months"
+        ],
+        [
+          "Bleeding",
+          "Monthly",
+          "None after 3-6 months",
+          "None after 3-6 months"
+        ],
+        [
+          "Progestogen",
+          "12-14 days a month",
+          "Daily",
+          "Built in"
+        ],
+        [
+          "Main caution",
+          "Not contraceptive",
+          "Breast risk with duration",
+          "Stroke over 60, breast cancer"
+        ]
+      ]
+    }
+  ],
+  notes: {
+    sections: [
+      {
+        title: "Definition and key facts",
+        points: [
+          "MHT is **oestrogen, plus progestogen if there is a uterus**.",
+          "Best window: **under 60 or within 10 years** of menopause.",
+          "Main use is **troublesome flushes**.",
+          "In POI and early menopause, replace until about **51**.",
+          "Do not use it to prevent **heart disease or dementia**."
+        ]
+      },
+      {
+        title: "Pathophysiology",
+        points: [
+          "Oral oestrogen passes the liver and raises **clotting factors and triglycerides**.",
+          "Transdermal oestradiol **avoids** this first pass.",
+          "Oestrogen alone causes **endometrial hyperplasia** and cancer.",
+          "Progestogen protects the uterus but adds **breast** risk."
+        ]
+      },
+      {
+        title: "Classification that matters",
+        points: [
+          "**Sequential**: period within 12 months; monthly bleed.",
+          "**Continuous combined**: no period for 12 months; no bleed after 3-6 months.",
+          "**Oestrogen alone**: after total hysterectomy.",
+          "**LNG-IUS plus oestrogen**: also gives contraception; change at 5 years.",
+          "Move from sequential to continuous after **5 years or by age 54**."
+        ]
+      },
+      {
+        title: "Examination",
+        points: [
+          "Ask about bleeding, clots, breast, heart, stroke, liver and migraine.",
+          "Check **BP and BMI**; examine a symptomatic breast.",
+          "**No FSH** over 45 with typical symptoms.",
+          "No routine endometrial scan or thrombophilia test."
+        ]
+      },
+      {
+        title: "Treatment - first line",
+        points: [
+          "Patch **25-50 microgram/24 h** twice weekly, or gel **0.75-1.5 mg** daily.",
+          "Oral oestradiol 1-2 mg only if clot risk is low.",
+          "Micronised progesterone **100 mg nightly**, or **200 mg for 12-14 days** a month.",
+          "Adjust at **6-12 weeks** by symptoms, not blood level.",
+          "High-dose oestrogen needs **more progestogen**."
+        ]
+      },
+      {
+        title: "Treatment - next steps",
+        points: [
+          "**Tibolone 2.5 mg daily** suits women under 60 with low desire.",
+          "Never use tibolone **after breast cancer**.",
+          "Progesterone upset: give at bedtime, change type or use LNG-IUS.",
+          "Severe symptoms with a contraindication need **non-hormonal** drugs."
+        ]
+      },
+      {
+        title: "Special groups",
+        points: [
+          "**POI**: oral oestradiol 2 mg or patch 100 microgram, with progestogen.",
+          "**Past VTE**: no oral oestrogen; transdermal only with specialist advice.",
+          "**Migraine with aura** is not an absolute bar to transdermal MHT.",
+          "**Levothyroxine**: recheck TSH after starting oral oestrogen.",
+          "Perimenopause still needs **contraception**."
+        ]
+      },
+      {
+        title: "Complications and red flags",
+        points: [
+          "WHI combined arm: **8 more** breast cancers, strokes and PE per 10,000 a year.",
+          "The same arm had **5 fewer** hip fractures.",
+          "WHI women averaged **63 years** and took oral drugs.",
+          "Stop oestrogen for suspected **clot, stroke, MI or jaundice**.",
+          "Heavy bleeding or bleeding on most days for 4 weeks is **urgent**."
+        ]
+      },
+      {
+        title: "Referral and follow-up",
+        points: [
+          "Review at **3 months**, then yearly.",
+          "Reassuring lining: **4 mm** continuous, **7 mm** sequential.",
+          "New bleeding after a bleed-free period needs **scan and biopsy**.",
+          "There is **no fixed 5-year limit**.",
+          "Taper over 3-6 months or stop at once; both are acceptable."
+        ]
+      },
+      {
+        title: "Latest updates",
+        points: [
+          "**FDA November 2025**: heart, breast and dementia statements removed from the boxed warning.",
+          "**Endometrial cancer warning stays** for systemic oestrogen alone.",
+          "**BMS May 2026**: urgent pathway for one major or two minor risk factors.",
+          "**NICE April 2026**: bleeding advice aligned with its cancer guideline."
+        ]
+      }
+    ],
+    tables: [
+      {
+        heading: "MHT drugs",
+        columns: [
+          "Drug",
+          "Dose and route",
+          "Duration",
+          "Key side effects / cautions"
+        ],
+        rows: [
+          [
+            "Oestradiol patch",
+            "25-50 microgram/24 h, twice weekly",
+            "Review yearly",
+            "Skin rash, breast tenderness"
+          ],
+          [
+            "Oestradiol gel",
+            "0.75-1.5 mg on skin daily",
+            "Review yearly",
+            "Let it dry; avoid contact transfer"
+          ],
+          [
+            "Oral oestradiol",
+            "1-2 mg daily",
+            "Review yearly",
+            "VTE, gallstones, triglycerides"
+          ],
+          [
+            "Micronised progesterone",
+            "100 mg nightly or 200 mg 12-14 days",
+            "With all systemic oestrogen",
+            "Sleepiness; take at bedtime"
+          ],
+          [
+            "Tibolone",
+            "2.5 mg orally daily",
+            "Review yearly",
+            "Stroke over 60; not after breast cancer"
+          ]
+        ]
+      },
+      {
+        heading: "Pick the regimen",
+        columns: [
+          "Situation",
+          "Regimen"
+        ],
+        rows: [
+          [
+            "Period within 12 months",
+            "Sequential combined"
+          ],
+          [
+            "No period for 12 months",
+            "Continuous combined or tibolone"
+          ],
+          [
+            "Total hysterectomy",
+            "Oestrogen alone"
+          ],
+          [
+            "Subtotal hysterectomy or ablation",
+            "Combined"
+          ],
+          [
+            "Vaginal symptoms only",
+            "Local oestrogen"
+          ]
+        ]
+      },
+      {
+        heading: "Contraindication or caution",
+        columns: [
+          "Do not start",
+          "Prefer transdermal"
+        ],
+        rows: [
+          [
+            "Breast or oestrogen-dependent cancer",
+            "Obesity, smoking"
+          ],
+          [
+            "Unexplained bleeding",
+            "High triglycerides, gallstones"
+          ],
+          [
+            "Recent MI or stroke, acute VTE",
+            "Migraine, controlled hypertension"
+          ],
+          [
+            "Active liver disease",
+            "Diabetes"
+          ]
+        ]
+      }
+    ],
+    remember: [
+      "**TURB**: Timing, Uterus, Risk, Bleeding stage.",
+      "**Any uterus, always progestogen.**",
+      "**Skin route for risk**: metabolic and clot risk go transdermal.",
+      "**4 and 7 mm**: continuous and sequential cut-offs.",
+      "**12 months** without a period separates sequential from continuous.",
+      "WHI was **oral hormones at a mean age of 63**.",
+      "MHT is **not contraception**."
+    ]
+  }
+},
 };
 
 export default revision;

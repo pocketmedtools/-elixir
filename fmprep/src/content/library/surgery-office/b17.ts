@@ -5,7 +5,7 @@ const topics: Topic[] = [];
 topics.push({
   id: "surgery-office-suture-materials-techniques",
   title: "Suture Materials, Knots and Removal Times",
-  oneLiner: "A suture is chosen by **absorbability, filament structure, size and needle**: use the **finest monofilament that holds the wound without tension** for skin, an **absorbable stitch for the deep dermis and mucosa**, a secure **square knot**, and remove skin sutures by site - **face about 5 days, scalp and trunk 7-10, limbs 10-14, over joints, palm and sole up to 14 days**.",
+  oneLiner: "A suture is chosen by **absorbability, filament structure, size and needle**: use the **finest monofilament that holds the wound without tension** for skin, an **absorbable stitch for the deep dermis and mucosa**, a secure **square knot**, and remove skin sutures by site - **face about 5 days, scalp, trunk and arm 7-10, leg 10-14, over joints, palm and sole up to 14 days**.",
   frequency: "core",
   keywords: [
     "suture",
@@ -1617,7 +1617,7 @@ topics.push({
         "**Under 0.5**: no compression; urgent vascular referral. [Standard teaching]",
         "**Over 1.3**: stiff calcified arteries (diabetes, CKD); the ABI is unreliable, so use **toe pressure, toe-brachial index and waveforms**. [Standard teaching]",
         "**Upper limit is changing**: recent documents use **1.4** in place of 1.3 for diagnosing incompressible arteries; a diagnostic cut-off for arterial disease should not by itself stop compression. [Wounds UK, discussing NICE 2025]",
-        "**Repeat** the ABI every 6-12 months, and at once if pain, colour or the ulcer worsens. [Standard teaching]"
+        "**Repeat** the ABI every 6-12 months (6-monthly if under 1.0), and at once if pain, colour or the ulcer worsens. [Standard teaching]"
       ]
     },
     {

@@ -39,7 +39,7 @@ const revision: RevisionSet = {
           { label: "Medically fit and sober?", detail: "Exclude delirium before psychiatric judgement", tone: "decision" },
           { label: "Psychosocial assessment", detail: "Act, current intent, mental disorder, stressors, supports, means" },
           { label: "Persistent intent, psychosis or no safe home?", detail: "Yes = psychiatric admission (MHCA)", tone: "decision" },
-          { label: "Safety plan and means removal with family", detail: "Pesticides, tablets locked; 1-2 week supplies" },
+          { label: "Safety plan and means removal with family", detail: "Pesticides out of the house, tablets locked; 1-2 week supplies" },
           { label: "Treat cause and review in 48-72 hours", detail: "SSRI, CBT; Tele-MANAS 14416", tone: "good" },
         ],
       },
@@ -131,7 +131,7 @@ const revision: RevisionSet = {
           points: [
             "**Psychosocial assessment** for every self-harm presentation (NICE NG225).",
             "**Safety plan**: warning signs, coping, people, professionals, safe environment.",
-            "**Means restriction**: lock pesticides and tablets; prescribe 1-2 weeks at a time.",
+            "**Means restriction**: pesticides out of the house, tablets locked; prescribe 1-2 weeks at a time.",
             "Treat depression with an **SSRI**; avoid TCAs (lethal in overdose).",
             "**Lithium** in mood disorders and **clozapine** in schizophrenia reduce suicide.",
             "Brief CBT or problem-solving; **DBT-A** for repeated adolescent self-harm.",

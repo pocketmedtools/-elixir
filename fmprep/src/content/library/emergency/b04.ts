@@ -183,7 +183,7 @@ topics.push({
     {
       heading: "Prevention, counselling and programme links",
       points: [
-        "**Means restriction** - safe locked storage, small pack sizes and bans of highly hazardous pesticides - is the evidence-based population strategy; Sri Lanka's bans cut pesticide suicides sharply. [WHO 2023]",
+        "**Means restriction** - above all bans of highly hazardous pesticides, plus small pack sizes and storage away from the home - is the evidence-based population strategy (home lock boxes alone did not cut poisoning in a 2017 Lancet trial); Sri Lanka's bans cut pesticide suicides sharply. [WHO 2023]",
         "The **National Suicide Prevention Strategy (MoHFW, 2022)** targets a **10% fall in suicide mortality by 2030** and lists restricting access to pesticides among its actions. [NSPS 2022]",
         "Sale and use of AlP is regulated under the **Insecticides Act 1968** and its rules, which restrict who may buy and apply fumigants; enforcement at village level remains weak. [Insecticides Act 1968]",
         "Counsel farming families to **store fumigants and herbicides locked, away from the house** and never to fumigate living rooms. [WHO 2023]",
@@ -285,7 +285,7 @@ topics.push({
     "Most AlP deaths are in **24 hours**; a patient alive and stable at 48 hours usually survives.",
     "**Paraquat dose rule 20/40 mg/kg**: under 20 survives, 20-40 fibrosis, over 40 fulminant.",
     "**Proudfoot line**: 2 mg/L at 4 h, 0.6 at 6 h, 0.3 at 10 h, 0.16 at 16 h, 0.1 at 24 h.",
-    "Population fix: **ban highly hazardous pesticides and lock storage**.",
+    "Population fix: **ban highly hazardous pesticides; keep the rest away from the home**.",
   ],
   mcqs: [
     {

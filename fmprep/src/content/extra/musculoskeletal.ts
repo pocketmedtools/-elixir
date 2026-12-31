@@ -134,7 +134,7 @@ const topics: Topic[] = [
           "**New dry cough or breathlessness** on methotrexate suggests pneumonitis - stop the drug and get a chest X-ray or HRCT urgently. [BSR DMARD Guideline 2017]",
           "Mouth ulcers, sore throat, bruising or fever on methotrexate need an **urgent CBC** for marrow suppression. [BSR DMARD Guideline 2017]",
           "**Never co-prescribe trimethoprim or co-trimoxazole** with methotrexate, as both are antifolates and cause pancytopenia; keep alcohol to a minimum. [BNF 2025]",
-          "**Hydroxychloroquine needs no blood monitoring** but needs retinal screening (OCT and visual fields) at baseline within the first year and annually after 5 years, earlier with risk factors. [AAO 2016]",
+          "**Hydroxychloroquine needs no blood monitoring** but needs retinal screening (OCT and autofluorescence, with visual fields to confirm) at baseline within the first year and annually after 5 years, earlier with risk factors. [AAO 2025]",
           "**Contraception:** stop methotrexate at least 1-3 months before conception; leflunomide needs washout; hydroxychloroquine, sulfasalazine, low-dose prednisolone and most TNF inhibitors can continue in pregnancy. [BSR Pregnancy Guideline 2022]",
           "**Glucocorticoid monitoring:** blood pressure, weight, blood glucose or HbA1c, lipids, mood and eyes for cataract and glaucoma. [ACR GIOP 2022]",
           "For prednisolone **2.5 mg or more daily for 3 months or longer**, give calcium and vitamin D and assess fracture risk for a bisphosphonate such as alendronate 70 mg weekly. [ACR GIOP 2022]",

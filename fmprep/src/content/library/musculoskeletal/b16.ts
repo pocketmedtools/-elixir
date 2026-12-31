@@ -1467,7 +1467,7 @@ topics.push({
       points: [
         "**Alcohol**: least is best. UK practice accepts a limit of 14 units a week, spread out. In India, where measures are uncertain, advise **none, or rare and small**. [Standard teaching]",
         "**One unit** is 8-10 g of alcohol, about 25-30 mL of spirits or half a small bottle of strong beer. [Standard teaching]",
-        "**Raised ALT or AST** below twice the upper limit: repeat, check alcohol, new drugs, fatty liver and folic acid. Between 2 and 3 times: lower the dose. **Above 3 times: hold** and look for a cause. [Standard teaching]",
+        "**Raised ALT or AST** below twice the upper limit: repeat, check alcohol, new drugs, fatty liver and folic acid. Between 2 and 3 times: lower the dose. **Above 3 times (or over 100 U/L, the BSR limit): hold** and look for a cause. [Standard teaching]",
         "**Falling albumin** without another cause may be the first sign of fibrosis. [Standard teaching]",
         "**During an infection needing antibiotics**, omit methotrexate until recovered. One or two missed weeks rarely cause a flare. Hydroxychloroquine continues. [Standard teaching]",
         "**Vomiting, diarrhoea or poor intake**: miss that week's dose, because dehydration raises the level. [Standard teaching]",
@@ -1653,7 +1653,7 @@ topics.push({
           "Repeat in 2-4 weeks; alcohol, fatty liver, other drugs"
         ],
         [
-          "ALT over 3 times the limit",
+          "ALT over 3 times the limit or over 100 U/L",
           "Hold",
           "Hepatitis tests, ultrasound, specialist"
         ],
@@ -1762,7 +1762,7 @@ topics.push({
     "Any history of taking methotrexate daily, even if the patient looks well",
     "New dry cough, breathlessness or low SpO2",
     "Positive pregnancy test on methotrexate",
-    "Jaundice, or ALT above 3 times the upper limit",
+    "Jaundice, or ALT above 3 times the upper limit (or over 100 U/L)",
     "New difficulty in reading, blind spots or colour change on hydroxychloroquine",
     "Fainting or palpitations on hydroxychloroquine",
     "A child who has swallowed any hydroxychloroquine tablet"

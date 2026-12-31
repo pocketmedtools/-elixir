@@ -8,14 +8,14 @@ const revision: RevisionSet = {
       "ERC 2025 traumatic cardiac arrest: reversible causes before compressions; bilateral thoracostomy for suspected tension.",
       "EAST 2021: 14 Fr pigtail acceptable for traumatic haemothorax in stable patients.",
       "BTS 2023 pleural guideline: triangle of safety, blunt dissection, never a trocar.",
-      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025: up to Rs 1.5 lakh for 7 days.",
+      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025 (PM RAHAT since February 2026): up to Rs 1.5 lakh for 7 days.",
     ],
     master: {
       heading: "Chest trauma on one page",
       columns: ["Heading", "What to write"],
       rows: [
         ["Definition", "Injury to chest wall, pleura, lung, heart, great vessels; 20-25% of trauma deaths; over 85% need only ICD, oxygen, analgesia"],
-        ["Indian burden", "MoRTH 2022: 4.61 lakh road accidents, 1.68 lakh deaths; falls, assault, bull gore"],
+        ["Indian burden", "MoRTH 2022: 4.61 lakh road accidents, 1.68 lakh deaths (1.85 lakh in 2025); falls, assault, bull gore"],
         ["Lethal six (primary survey)", "Airway obstruction, tension pneumothorax, open pneumothorax, massive haemothorax, tamponade, traumatic arrest"],
         ["Tension pneumothorax", "Clinical diagnosis: distress, hypotension, silent hyper-resonant side, distended neck veins, late tracheal shift"],
         ["Needle decompression", "14 G, 8 cm, 4th-5th ICS anterior to mid-axillary line (adult); 2nd ICS MCL in children; then ICD"],
@@ -73,7 +73,7 @@ const revision: RevisionSet = {
           points: [
             "**Chest trauma** causes about 20-25% of trauma deaths.",
             "Over **85%** need only oxygen, analgesia and an intercostal drain.",
-            "India 2022: **1.68 lakh** road crash deaths, the main source of blunt chest injury.",
+            "India 2022: **1.68 lakh** road crash deaths (1.85 lakh in 2025), the main source of blunt chest injury.",
             "**Tension pneumothorax** is the commonest preventable death in chest trauma.",
           ],
         },

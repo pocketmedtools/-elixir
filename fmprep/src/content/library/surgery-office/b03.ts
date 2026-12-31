@@ -657,7 +657,7 @@ topics.push({
       points: [
         "**Refer urgently** any lump **over 5 cm, deep to fascia, increasing in size, painful or recurrent** - imaging and sarcoma centre review. [BSG UK 2016]",
         "Refer for surgical excision: **symptomatic or recurrent ganglion** wanting definitive treatment, volar wrist ganglion, mucous cyst with nail deformity, and lipomas beyond office limits. [Green's Operative Hand Surgery 8e]",
-        "Review wounds at **suture removal** (face 5 days, trunk and limbs 7-10 days) and **give the histology result** to the patient. [ICMR STW 2023]",
+        "Review wounds at **suture removal** (face 5 days, trunk and upper limb 7-10 days, lower limb 10-14) and **give the histology result** to the patient. [ICMR STW 2023]",
         "Counsel ganglion patients that it is **benign, may disappear**, and that surgery has a scar and real recurrence risk. [Green's Operative Hand Surgery 8e]",
         "Counsel cyst patients **not to squeeze** the cyst, as rupture causes painful inflammation and a larger scar later. [Rook 10e]",
       ],

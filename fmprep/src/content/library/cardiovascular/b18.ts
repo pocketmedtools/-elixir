@@ -187,7 +187,7 @@ topics.push({
         "Use a dose **5-10 minutes before** predictable exertion such as climbing stairs or sexual activity (but never with a PDE5 inhibitor). [Standard teaching]",
         "Keep GTN tablets in the **original dark glass bottle**, away from heat, not in a shirt pocket or pill strip. Note the opening date; replace after about **8 weeks** or as the label states. [Standard teaching]",
         "**ISMN extended-release**: start **30-60 mg once every morning**; usual maximum 120 mg, and 240 mg is rarely needed. It does **not** stop an acute attack. [ISMN label]",
-        "**Nitrate-free interval**: leave about **10-14 hours** each day. For plain ISDN or ISMN, give doses in the **morning and midday or afternoon**, not every 8 or 12 hours. [ISMN label]",
+        "**Nitrate-free interval**: leave about **10-12 hours** each day (sources quote 8-14). For plain ISDN or ISMN, give doses in the **morning and midday or afternoon**, not every 8 or 12 hours. [ISMN label]",
         "**GTN patch 5-10 mg/24 hours**: apply in the morning and **remove at bedtime** for 10-12 hours. [Standard teaching]",
         "For **night-time angina**, reverse the timing so the gap falls in the day. Cover the gap with a beta-blocker or CCB. [Standard teaching]",
         "Treat headache with **paracetamol** and a lower starting dose. Do not stop a long-used nitrate suddenly, because **rebound angina** can occur. [Standard teaching]"
@@ -653,7 +653,7 @@ topics.push({
           heading: "Tolerance",
           points: [
             "Develops within 24-48 hours of continuous exposure.",
-            "Prevent it with a 10-14 hour nitrate-free interval: ISMN ER once every morning, or remove the patch at night."
+            "Prevent it with a 10-12 hour nitrate-free interval: ISMN ER once every morning, or remove the patch at night."
           ]
         },
         {

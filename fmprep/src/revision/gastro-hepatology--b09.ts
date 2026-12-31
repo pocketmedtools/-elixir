@@ -233,7 +233,7 @@ const revision: RevisionSet = {
       "GLIM 2019 with 2022 muscle-mass and 2024 inflammation guidance.",
       "ASPEN 2020 refeeding syndrome consensus: severity by percentage fall in phosphate, potassium, magnesium.",
       "ESPEN ICU 2023: gradual feeding and protein 1.3 g/kg/day.",
-      "ACG 2024 acute pancreatitis: early oral feeding within 24-72 hours; enteral over parenteral.",
+      "ACG 2024 acute pancreatitis: early oral feeding within 24-48 hours; enteral over parenteral.",
       "ICMR-NIN Dietary Guidelines for Indians 2024; Ni-kshay Poshan Yojana raised to Rs 1,000/month (2024).",
     ],
     master: {
@@ -358,7 +358,7 @@ const revision: RevisionSet = {
         {
           title: "Special groups",
           points: [
-            "**Acute pancreatitis**: oral feeding within 24-72 hours; enteral if severe.",
+            "**Acute pancreatitis**: oral feeding within 24-48 hours; enteral if severe.",
             "**Paediatric Crohn**: exclusive enteral nutrition for 6-8 weeks.",
             "**Short bowel**: limit plain water; use high-sodium ORS.",
             "**Hyperemesis or alcohol**: thiamine before dextrose.",

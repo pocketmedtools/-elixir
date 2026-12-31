@@ -705,7 +705,7 @@ topics.push({
     {
       heading: "Special situations",
       points: [
-        "**Diabetes 40-75 years**: statin for all (at least moderate intensity), high intensity with organ damage or 2 or more risk factors; aspirin only after a bleeding-risk discussion; SGLT2i or GLP-1 RA per the Cardiometabolic topic. [ADA 2025]",
+        "**Diabetes 40-75 years**: statin for all (at least moderate intensity), high intensity with added risk factors, organ damage or PREVENT 10-year risk of 10% or more; aspirin only after a bleeding-risk discussion; SGLT2i or GLP-1 RA per the Cardiometabolic topic. [ADA 2025; ADA 2027]",
         "**CKD (not on dialysis), age 50+**: statin or statin plus ezetimibe regardless of LDL; do **not start** statins de novo in dialysis patients. [KDIGO 2024]",
         "**HIV**: **pitavastatin 4 mg** cut major events by 35% in low-to-moderate-risk people with HIV (REPRIEVE); mind antiretroviral interactions. [REPRIEVE 2023]",
         "**Pregnancy and lactation**: stop statins when planning pregnancy or on diagnosis and during breastfeeding; low-dose aspirin is used only for pre-eclampsia prevention, not CVD. [ESC/EAS 2025]",

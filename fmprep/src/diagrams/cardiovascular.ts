@@ -306,7 +306,7 @@ const diagrams: DiagramSet = {
         {
           label: "Second line: add a long-acting nitrate",
           detail:
-            "Isosorbide mononitrate SR 30-60 mg once daily with a nitrate-free interval of 8-12 hours, or add amlodipine 5-10 mg, which is safe with a beta-blocker",
+            "Isosorbide mononitrate SR 30-60 mg once daily with a nitrate-free interval of 10-12 hours, or add amlodipine 5-10 mg, which is safe with a beta-blocker",
         },
         {
           label: "Third line: metabolic and rate agents",

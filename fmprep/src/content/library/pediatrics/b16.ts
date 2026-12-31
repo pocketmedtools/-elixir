@@ -683,7 +683,7 @@ topics.push({
       heading: "Self-harm, violence and injury",
       points: [
         "**Every adolescent with self-harm gets same-day assessment**: intent, method, plan, access, past attempts, mood, substance use, supports. [Standard teaching]",
-        "**Safety plan on paper**: warning signs, own coping steps, people to call, emergency number, and **removal of means** - lock away **pesticides, medicines, ropes and kerosene**. [Standard teaching]",
+        "**Safety plan on paper**: warning signs, own coping steps, people to call, emergency number, and **removal of means** - **pesticides out of the house**; medicines, ropes and kerosene removed or locked away. [Standard teaching]",
         "**Tele-MANAS 14416** gives free 24-hour help; review within **2-7 days** after a crisis. [Standard teaching]",
         "**Attempted suicide is not to be punished**: the Mental Healthcare Act 2017 presumes severe stress and asks for care. [Standard teaching]",
         "**Bullying and violence**: ask who, where, how often and online; involve the school with the adolescent's agreement. [Standard teaching]",

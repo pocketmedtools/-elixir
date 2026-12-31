@@ -578,7 +578,7 @@ topics.push({
         "Review at **1 week and 2-4 weeks** for gait, foot drop, mood and suicidal thoughts; arrange physiotherapy for neuropathy. [Standard teaching]",
         "After intentional ingestion, arrange **mental-health assessment, safety planning and Tele-MANAS 14416** before discharge. [Standard teaching]",
         "Workers should avoid further exposure until **well and cholinesterase has recovered**, and need gloves, boots, mask and washing facilities. [Standard teaching]",
-        "Families should keep pesticide **locked, labelled and never decanted**, or use community storage; restriction of highly hazardous products prevents deaths. [Standard teaching]",
+        "Families should keep pesticide **locked, labelled and never decanted**, to protect children, and out of the house if anyone is at risk of self-harm; bans of highly hazardous products are what prevent deaths. [Standard teaching]",
         "Call the **National Poisons Information Centre, 1800 116 117**, for 24-hour advice. [AIIMS NPIC]",
       ],
     },

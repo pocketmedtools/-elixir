@@ -1029,7 +1029,7 @@ const revision: RevisionSet = {
           title: "Complications and red flags",
           points: [
             "**Dry cough or breathlessness**: stop methotrexate, X-ray the same day.",
-            "ALT above **3 times** the limit: hold.",
+            "ALT above **3 times** the limit or 100 U/L: hold.",
             "**Co-trimoxazole** with methotrexate causes marrow failure.",
             "Late retinal damage shows as **bull's-eye maculopathy**.",
             "Hydroxychloroquine can cause **QT prolongation and low glucose**."
@@ -1096,7 +1096,7 @@ const revision: RevisionSet = {
               "Hold, repeat"
             ],
             [
-              "ALT over 3 times limit",
+              "ALT over 3 times limit or 100 U/L",
               "Hold, find cause"
             ],
             [

@@ -17,7 +17,7 @@ topics.push({
         "It is **blunt** (road crash, fall, assault, bull gore without entry) or **penetrating** (stab, gunshot, impalement); blunt injury dominates Indian civilian practice. [Bailey and Love 28e]",
         "In blunt trauma the organs hit most often are the **spleen (40-55%), liver (35-45%) and small bowel (5-10%)**. [ATLS 10e]",
         "**Stab wounds** hit the liver (40%), small bowel (30%), diaphragm (20%) and colon (15%); **gunshots** hit the small bowel (50%), colon (40%) and liver (30%). [ATLS 10e]",
-        "Road crashes kill about **1.7 lakh Indians a year** (4.6 lakh crashes and 1.68 lakh deaths in 2022), and two-wheeler riders and pedestrians carry most of the burden. [MoRTH 2022]",
+        "Road crashes kill about **1.85 lakh Indians a year** (2025; 1.68 lakh in 2022), and two-wheeler riders and pedestrians carry most of the burden. [MoRTH 2022]",
         "Unrecognised abdominal and pelvic bleeding remains a leading cause of **preventable trauma death**, because the abdomen can hold litres of blood with few signs. [ATLS 10e]",
       ],
     },
@@ -181,7 +181,7 @@ topics.push({
       heading: "Prevention and programme links",
       points: [
         "**Seat belts worn low over the pelvis**, helmets, child restraints and airbags; a lap belt over the soft abdomen causes injury. [WHO 2023]",
-        "**Cashless Treatment of Road Accident Victims Scheme 2025**: up to **Rs 1.5 lakh per victim for 7 days** at designated hospitals. [MoRTH 2025]",
+        "**Cashless Treatment of Road Accident Victims Scheme 2025** (PM RAHAT since February 2026): up to **Rs 1.5 lakh per victim for 7 days** at designated hospitals. [MoRTH 2025]",
         "**Good Samaritan protection** covers bystanders who bring victims; no hospital may detain them or demand payment. [Motor Vehicles Act section 134A]",
         "**National Programme for Prevention and Management of Trauma and Burn Injuries** funds trauma centres along national highways. [MoHFW]",
         "**Register a medicolegal case** and record wounds with diagrams, but treatment comes first (see the Medicolegal Cases topic). [MoHFW]",
@@ -396,7 +396,7 @@ topics.push({
     "CRASH-2 Collaborators. Tranexamic acid in bleeding trauma patients. Lancet 2010",
     "Stengel D et al. Point-of-care ultrasonography for diagnosing thoracoabdominal injuries. Cochrane Database of Systematic Reviews 2018",
     "Bailey and Love's Short Practice of Surgery, 28th edition, 2023",
-    "Ministry of Road Transport and Highways: Road Accidents in India 2022; Cashless Treatment of Road Accident Victims Scheme 2025",
+    "Ministry of Road Transport and Highways: Road Accidents in India 2022; Cashless Treatment of Road Accident Victims Scheme 2025 (PM RAHAT since February 2026)",
   ],
 });
 
@@ -592,7 +592,7 @@ topics.push({
         "**PREVENT CLOT (2023)**: aspirin 81 mg twice daily was **non-inferior to enoxaparin** for death after operated limb fracture. [PREVENT CLOT 2023]",
         "**PREPARE (2024)**: iodine povacrylex in alcohol gave **fewer surgical infections than chlorhexidine-alcohol in closed** limb fractures; no clear difference in open ones. [PREPARE 2024]",
         "**AAOS (2022)**: early systemic antibiotic, saline irrigation without additives and earliest reasonable debridement for major limb trauma. [AAOS 2022]",
-        "**Cashless Treatment of Road Accident Victims Scheme (2025)**: up to Rs 1.5 lakh for 7 days, so cost should not delay referral. [MoRTH 2025]",
+        "**Cashless Treatment of Road Accident Victims Scheme (2025)** (PM RAHAT since February 2026): up to Rs 1.5 lakh for 7 days, so cost should not delay referral. [MoRTH 2025]",
       ],
     },
     {
@@ -803,7 +803,7 @@ topics.push({
     "Major Extremity Trauma Research Consortium. Aspirin or low-molecular-weight heparin for thromboprophylaxis after a fracture (PREVENT CLOT). N Engl J Med 2023",
     "Apley and Solomon's System of Orthopaedics and Trauma, 10th edition, 2018; Rockwood and Green's Fractures in Adults, 9th edition, 2020",
     "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
-    "Ministry of Road Transport and Highways: Road Accidents in India 2022; Cashless Treatment of Road Accident Victims Scheme 2025",
+    "Ministry of Road Transport and Highways: Road Accidents in India 2022; Cashless Treatment of Road Accident Victims Scheme 2025 (PM RAHAT since February 2026)",
   ],
 });
 
@@ -1412,7 +1412,7 @@ topics.push({
         "**UK Ten Second Triage and the Major Incident Triage Tool (2023)** replaced the older triage sieve for ambulance and hospital use. [NHS England 2023]",
         "**ATLS 11th edition (2025)** puts exsanguinating haemorrhage first, which supports tourniquet use during triage. [ATLS 11e]",
         "**BHISHM portable hospital cubes**, designed to treat up to about 200 casualties, have been introduced for rapid deployment in India. [MoHFW 2024]",
-        "**Cashless Treatment of Road Accident Victims Scheme (2025)** also covers victims of a bus or multi-vehicle crash. [MoRTH 2025]",
+        "**Cashless Treatment of Road Accident Victims Scheme (2025)** (PM RAHAT since February 2026) also covers victims of a bus or multi-vehicle crash. [MoRTH 2025]",
         "**Draw the START flow chart**; it earns most of the marks in a 5-mark note. [START]",
         "**Common mistake**: starting CPR on a black-tag adult, or treating while triaging. [START]",
         "**Common mistake**: using adult rate limits in a small child. [JumpSTART]",

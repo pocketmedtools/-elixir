@@ -258,7 +258,7 @@ const revision: RevisionSet = {
             "**Emollient** twice daily; keep paraffin away from flames.",
             "**Mometasone 0.1%** once daily for 1-2 weeks, then step down.",
             "**Permanganate soaks 1:10,000** if weeping.",
-            "**Class 2 stockings** (18-24 mmHg) when ABPI is 0.8-1.3.",
+            "**Class 2 stockings** (18-24 mmHg British, 23-32 European) when ABPI is 0.8-1.3.",
             "Raise the legs and **walk daily**.",
             "**No antibiotics just in case**; mark the edge and review in 24-48 hours."
           ]

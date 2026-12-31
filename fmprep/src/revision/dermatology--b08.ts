@@ -418,7 +418,7 @@ const revision: RevisionSet = {
         ["Electrocautery", "Hot wire, no current in the patient; lowest setting; send tissue"],
         ["Precautions", "Pacemaker, spirit fire, smoke, cold disease, keloid, brown skin"],
         ["Emergencies", "Faint: lie flat. Anaphylaxis: adrenaline 0.5 mg IM. Toxicity: 20% lipid 1.5 mL/kg"],
-        ["Aftercare", "Petrolatum, sutures out: face 5-7 days, trunk 10-14, legs 14 or more"],
+        ["Aftercare", "Petrolatum, sutures out: face 5-7 days, arms 7-10, trunk 7-14, legs 10-14"],
         ["Records", "Consent, settings, biopsy register, biomedical waste colours"],
       ],
     },
@@ -544,7 +544,7 @@ const revision: RevisionSet = {
           title: "Referral and follow-up",
           points: [
             "Refer suspected **melanoma**, and lesions of eyelid, lip or nerve danger zones.",
-            "Remove sutures: face **5-7 days**, trunk 10-14, legs 14 or more.",
+            "Remove sutures: face **5-7 days**, arms 7-10, trunk 7-14, legs 10-14.",
             "Keep a **biopsy register** and give a date for the report.",
             "Waste: tissue yellow, gloves red, sharps white, glass blue.",
           ],

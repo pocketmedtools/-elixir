@@ -308,7 +308,7 @@ const topics: Topic[] = [
             "High glucose, BP, infection; exclude cellulitis"
           ],
           [
-            "Compression class 2 (18-24 mmHg)",
+            "Compression class 2 (18-24 mmHg British, 23-32 European)",
             "Below-knee stocking, daytime",
             "Long term; replace every 3-6 months",
             "Not in severe arterial disease or uncontrolled heart failure"

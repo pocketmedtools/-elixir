@@ -101,7 +101,7 @@ const revision: RevisionSet = {
           title: "Referral and follow-up",
           points: [
             "Review 2-4 weeks after any change, then **HbA1c 3-monthly** until at target.",
-            "Targets: **HbA1c under 7%**, BP under 130/80, LDL under 70 (under 55 with ASCVD).",
+            "Targets: **HbA1c under 7%**, BP under 130/80, LDL under 100, under 70 at high risk, under 55 with ASCVD.",
             "Yearly: urine ACR, eGFR, lipids, dilated fundus, full foot check, B12 on metformin.",
             "Refer suspected type 1, LADA, MODY, three-drug failure, pregnancy or eGFR under 30.",
             "Register in **NP-NCD** at the Ayushman Arogya Mandir for free metformin and glimepiride.",
@@ -179,7 +179,7 @@ const revision: RevisionSet = {
         ["Special groups", "**Pregnancy - insulin** (stop SGLT2i, GLP-1 RA, gliptins, pioglitazone); **eGFR 30-45 cap metformin 1 g, stop under 30**; elderly - avoid glibenclamide, HbA1c under 8%; **Ramadan - break fast if under 70 or over 300**."],
         ["Complications", "Hypoglycaemia (SU), **euglycaemic DKA (SGLT2i - stop 3 days pre-op)**, genital mycosis, **B12 deficiency (metformin)**, lactic acidosis (rare), pancreatitis/bullous pemphigoid (gliptins), oedema/HF (pioglitazone); micro- and macrovascular disease."],
         ["Red flags & referral", "Lean young + weight loss + ketonuria; **glucose over 300 with vomiting/drowsiness (DKA/HHS)**; euglycaemic DKA; foot sepsis; sudden visual loss; suspected LADA/MODY/FCPD, 3-drug failure, pregnancy, eGFR under 30."],
-        ["Follow-up & monitoring", "Review 2-4 weeks after a change; **HbA1c 3-monthly until target, then 6-monthly**; targets **HbA1c under 7%**, FPG 80-130, PPG under 180, **BP under 130/80**, LDL under 70 (under 55 with ASCVD); yearly ACR, eGFR, fundus, feet, B12."],
+        ["Follow-up & monitoring", "Review 2-4 weeks after a change; **HbA1c 3-monthly until target, then 6-monthly**; targets **HbA1c under 7%**, FPG 80-130, PPG under 180, **BP under 130/80**, LDL under 100 (under 70 at high risk, 55 with ASCVD); yearly ACR, eGFR, fundus, feet, B12."],
         ["Prevention / programme", "**NP-NCD**: screening over 30 at Ayushman Arogya Mandir, free metformin and glimepiride; **IDPP-1**: lifestyle cut progression **28.5%**, metformin 26.4%, both 28.2%; metformin in prediabetes if 25-59 with BMI 35+, HbA1c 6.0%+ or past GDM; vaccinate."],
         ["Latest guideline change", "**ADA 2026**: **CGM from diagnosis** for insulin or hypoglycaemia-causing drugs; vaccines - **PCV20 or PCV21 alone (or PCV15 then PPSV23)**, **RSV once at 75+ or 50-74 at risk**."],
         ["Exam one-liners", "Second drug by organ, not by HbA1c; **no meal, no pill** for SU; **SGLT2i eGFR dip 3-5 is protective**; never diagnose on a glucometer; check Hb before trusting HbA1c."],
@@ -509,7 +509,7 @@ const revision: RevisionSet = {
           points: [
             "**Urine ACR yearly**; confirm albuminuria on **2 of 3 samples** over 3-6 months.",
             "Creatinine with eGFR yearly; potassium when on ACE inhibitor, ARB or finerenone.",
-            "Fasting lipids yearly, ECG at baseline, B12 on long-term metformin.",
+            "Lipids every 6-12 months, lipoprotein(a) once, ECG at baseline, B12 on long-term metformin.",
             "No routine stress test or coronary CT in patients without symptoms.",
             "Calcified arteries give a **falsely high ABI over 1.3**; use toe pressure.",
             "Infected ulcer: foot X-ray, **deep-tissue culture** (not a swab), and probe-to-bone.",
@@ -520,7 +520,7 @@ const revision: RevisionSet = {
           points: [
             "Control everything: HbA1c under 7%, **BP under 130/80**, LDL to target, no smoking.",
             "Lower a very high HbA1c over months, after examining the fundus first.",
-            "**Statin for everyone aged 40-75**; LDL under 70, or under 55 with ASCVD.",
+            "**Statin for everyone aged 40-75**; LDL under 100, under 70 at high risk, under 55 with ASCVD.",
             "**ACE inhibitor or ARB** at maximum tolerated dose for albuminuria.",
             "**SGLT2 inhibitor** for CKD with eGFR 20 or more, regardless of HbA1c.",
             "Foot education: **never walk barefoot**, inspect soles daily, and wear proper footwear.",

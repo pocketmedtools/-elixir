@@ -700,7 +700,7 @@ topics.push({
     {
       heading: "Disease-specific nutrition (special situations)",
       points: [
-        "**Acute pancreatitis**: start **oral feeding within 24-72 hours** in mild disease as pain allows, without waiting for lipase to normalise; in severe disease **enteral (NG or NJ) is preferred to PN**. [ACG 2024]",
+        "**Acute pancreatitis**: start **oral feeding within 24-48 hours** in mild disease as pain allows, with tube feeding if not eating by about 72 hours, without waiting for lipase to normalise; in severe disease **enteral (NG or NJ) is preferred to PN**. [ACG 2024]",
         "**Chronic pancreatitis**: no routine fat restriction; give **pancreatic enzyme replacement (PERT) 25,000-50,000 lipase units with each meal** (half with snacks), with a PPI if response is poor; see the Chronic pancreatitis topic. [ESPEN 2024]",
         "**Crohn disease**: **exclusive enteral nutrition for 6-8 weeks** is first-line induction in children and an option in adults; check iron, **B12 after ileal resection**, vitamin D and zinc. [ESPEN 2023]",
         "**Short bowel syndrome** (under 200 cm small bowel): high-output jejunostomy needs **restriction of hypotonic fluids to about 500 mL/day** and **oral rehydration solution with sodium 90-120 mmol/L**, plus loperamide and PPI; teduglutide in PN-dependent adults. [ESPEN 2023]",
@@ -753,7 +753,7 @@ topics.push({
         "**ASPEN 2020 consensus** redefined refeeding syndrome as a fall in phosphate, potassium or magnesium by **10-20% (mild), 20-30% (moderate) or over 30% or organ dysfunction (severe)** within 5 days of feeding. [ASPEN 2020]",
         "**ESPEN ICU 2023 update** endorsed gradual feeding (no full feeding in the first 48 hours) and **protein 1.3 g/kg/day** progressively. [ESPEN ICU 2023]",
         "**ESPEN 2023 IBD guideline** reaffirmed exclusive enteral nutrition in paediatric Crohn and screening for malnutrition at every IBD visit. [ESPEN 2023]",
-        "**ACG 2024 acute pancreatitis** guideline supports **early oral feeding within 24-72 hours** and enteral over parenteral nutrition in severe disease. [ACG 2024]",
+        "**ACG 2024 acute pancreatitis** guideline supports **early oral feeding within 24-48 hours** and enteral over parenteral nutrition in severe disease. [ACG 2024]",
         "**ICMR-NIN Dietary Guidelines for Indians (2024)** replaced the 2011 edition. [ICMR-NIN 2024]",
       ],
     },

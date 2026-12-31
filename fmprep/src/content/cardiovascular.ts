@@ -726,7 +726,7 @@ topics.push({
         "Metoprolol succinate **25-50 mg PO once daily**, titrated upwards - the endpoint is a resting rate of 55-60/min, not a dose. [ESC 2024]",
         "Diltiazem sustained-release **90-180 mg PO once daily** if a beta-blocker is contraindicated, as in asthma. [ESC 2024]",
         "Second line: add isosorbide mononitrate sustained-release **30-60 mg PO once daily** - venodilatation cuts preload and wall stress. [ESC 2024]",
-        "Give nitrates on an eccentric schedule with a **nitrate-free interval of 8-12 hours** - overnight, when exertional angina is least likely. [ESC 2024]",
+        "Give nitrates on an eccentric schedule with a **nitrate-free interval of about 10-12 hours** (sources quote 8-14) - overnight, when exertional angina is least likely. [Standard teaching]",
         "Without a nitrate-free interval, **tolerance** develops within 24-48 hours - the receptor needs a daily period free of drug. [ESC 2024]",
         "Alternatively add **amlodipine 5-10 mg PO once daily** to the beta-blocker - it dilates coronaries and lowers afterload. [ESC 2024]",
         "A dihydropyridine with a beta-blocker is a safe combination - it has no effect on the AV node. [ESC 2024]",
@@ -798,7 +798,7 @@ topics.push({
         ["Bisoprolol", "2.5-10 mg PO OD", "First-line, also in HFrEF", "Same as above"],
         ["Diltiazem SR", "90-180 mg PO OD", "Beta-blocker intolerant, vasospastic angina", "Do not combine with a beta-blocker"],
         ["Amlodipine", "5-10 mg PO OD", "Add-on to beta-blocker", "Ankle oedema"],
-        ["Isosorbide mononitrate SR", "30-60 mg PO OD", "Second-line add-on", "Headache; keep an 8-12 h nitrate-free interval"],
+        ["Isosorbide mononitrate SR", "30-60 mg PO OD", "Second-line add-on", "Headache; keep a 10-12 h nitrate-free interval"],
         ["Nitroglycerin sublingual", "0.5 mg SL, repeat x3 at 5 min", "Acute attack and pre-exertion", "Never with PDE-5 inhibitors"],
         ["Ivabradine", "5 mg PO BD (max 7.5 mg BD)", "Sinus rhythm, HR 70/min or more", "Not in AF; phosphenes"],
         ["Ranolazine", "500 mg PO BD (max 1000 mg BD)", "Refractory angina, no haemodynamic effect", "QT prolongation, avoid with strong CYP3A4 inhibitors"],
@@ -1044,7 +1044,7 @@ topics.push({
       ],
       answer: 1,
       explanation:
-        "Twice-daily dosing 12 hours apart gives continuous nitrate exposure, and tolerance develops within 24-48 hours, which is exactly the pattern of initial benefit followed by loss of effect over weeks. The fix is an eccentric schedule that leaves an 8-12 hour nitrate-free interval, usually overnight. Disease progression is possible but would not typically restore the symptoms to precisely their previous frequency in a patient whose regimen has a known pharmacological flaw. Nitrates do not cause anaemia, and aspirin does not interact with them meaningfully.",
+        "Twice-daily dosing 12 hours apart gives continuous nitrate exposure, and tolerance develops within 24-48 hours, which is exactly the pattern of initial benefit followed by loss of effect over weeks. The fix is an eccentric schedule that leaves a 10-12 hour nitrate-free interval, usually overnight. Disease progression is possible but would not typically restore the symptoms to precisely their previous frequency in a patient whose regimen has a known pharmacological flaw. Nitrates do not cause anaemia, and aspirin does not interact with them meaningfully.",
       difficulty: "easy",
     },
     {

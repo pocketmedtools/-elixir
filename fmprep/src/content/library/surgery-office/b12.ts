@@ -804,7 +804,7 @@ topics.push({
       heading: "Referral, follow-up and monitoring",
       points: [
         "**Planned contacts**: phone call at 48-72 hours, visit at **days 7-10**, and at 4-6 weeks; earlier for high-risk patients. [Good practice]",
-        "**Stitch removal**: face 3-5 days, scalp 7-10, trunk 7-10, midline abdomen 10-14, limbs 10-14, over joints and in diabetics or steroid users 14 days. [Bailey and Love 28e]",
+        "**Stitch removal**: face 3-5 days, scalp 7-10, trunk 7-10, midline abdomen 10-14, upper limb 7-10, lower limb 10-14, over joints and in diabetics or steroid users 14 days. [Bailey and Love 28e]",
         "**On a DOAC**: CBC and creatinine at the start and at about 3 months; ask about bleeding and missed tablets. [NICE NG158]",
         "**On LMWH over 5 days after recent heparin or surgery**: check platelets - a fall of half or more suggests heparin-induced thrombocytopenia. [ASH 2018]",
         "**Wound left open**: see every 1-2 days at first, then twice weekly; clean granulation by 7-10 days is the target. [Good practice]",

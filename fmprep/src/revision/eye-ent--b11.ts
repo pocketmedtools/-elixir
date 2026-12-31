@@ -146,7 +146,7 @@ const revision: RevisionSet = {
             "Baseline **vision, IOP and fluorescein** before any steroid course.",
             "IOP at **2-4 weeks**, then every 4-6 weeks on steroids.",
             "**KOH mount** and Gram stain of corneal scrapings for ulcers.",
-            "**HCQ**: SD-OCT plus fields; 24-2 fields in Asians.",
+            "**HCQ**: SD-OCT plus autofluorescence; fields confirm (24-2 in Asians).",
             "**Ethambutol**: monthly acuity and Ishihara colour vision.",
           ],
         },

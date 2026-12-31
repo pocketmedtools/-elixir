@@ -1028,7 +1028,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Trimodal death distribution**: immediate (seconds-minutes: brain, brainstem, great vessel injury - prevention only), **early (minutes-hours, the 'golden hour': airway obstruction, tension pneumothorax, haemothorax, tamponade, haemorrhage, extradural haematoma)** and late (days-weeks: sepsis, multi-organ failure) - the primary survey targets the second peak. [ATLS 11e]",
           "The classification examiners expect is **ATLS classes of haemorrhagic shock (I-IV)** by percentage blood loss (table) - it links physiology to the need for blood. [ATLS 11e]",
           "**Six immediately life-threatening chest injuries** found at B and C: **airway obstruction, tension pneumothorax, open pneumothorax, massive haemothorax, flail chest with pulmonary contusion, and cardiac tamponade**. [ATLS 11e]",
-          "Road traffic injuries kill about **1.7 lakh Indians a year**; under the **Good Samaritan law (MoRTH 2016)** bystanders who help are protected, and the **cashless treatment scheme for road accident victims (2025)** covers initial care. [MoRTH 2025]",
+          "Road traffic injuries kill about **1.85 lakh Indians a year** (2025); under the **Good Samaritan law (MoRTH 2016)** bystanders who help are protected, and the **cashless treatment scheme for road accident victims (2025; PM RAHAT since February 2026)** covers initial care. [MoRTH 2025]",
         ],
       },
       {
@@ -1201,7 +1201,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "European guideline on management of major bleeding and coagulopathy following trauma, 6th edition, 2023",
       "Association of Anaesthetists - Safe transfer of the critically ill, 2019",
       "Brain Trauma Foundation Guidelines for Severe TBI, 4th edition",
-      "Ministry of Road Transport and Highways - Good Samaritan guidelines 2016 and Cashless Treatment of Road Accident Victims Scheme 2025",
+      "Ministry of Road Transport and Highways - Good Samaritan guidelines 2016 and Cashless Treatment of Road Accident Victims Scheme 2025 (PM RAHAT since February 2026)",
     ],
   },
   "emergency-altered-sensorium": {
@@ -1553,7 +1553,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Moderate and severe TBI**: long-term rehabilitation for cognition, behaviour, epilepsy, endocrine dysfunction (hypopituitarism) and return to work; screen for depression. [Harrison 22e]",
           "**Driving**: advise patients to check licensing rules after seizures or significant TBI. [NICE NG232 2023]",
           "**Brainstem death** in India is certified under the **THOT Act 1994 (amended 2011) and Rules 2014** by a **four-member board**, with **two sets of tests at least 6 hours apart** in adults, including a positive **apnoea test** (no breathing with PaCO2 over 60 mmHg). [THOT Rules 2014]",
-          "**Prevention**: helmets (Motor Vehicles Amendment Act 2019), seat belts, no drink-driving, fall-proofing homes; the **Cashless Treatment of Road Accident Victims Scheme 2025** covers up to Rs 1.5 lakh for 7 days. [MoRTH 2025]",
+          "**Prevention**: helmets (Motor Vehicles Amendment Act 2019), seat belts, no drink-driving, fall-proofing homes; the **Cashless Treatment of Road Accident Victims Scheme 2025** (PM RAHAT since February 2026) covers up to Rs 1.5 lakh for 7 days. [MoRTH 2025]",
         ],
       },
     ],
@@ -1636,7 +1636,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "Amsterdam International Consensus Statement on Concussion in Sport, 2022",
       "Transplantation of Human Organs and Tissues Rules, 2014",
       "Bailey and Love's Short Practice of Surgery, 28th edition - Head injury",
-      "MoRTH Road Accidents in India report; Cashless Treatment of Road Accident Victims Scheme 2025",
+      "MoRTH Road Accidents in India report; Cashless Treatment of Road Accident Victims Scheme 2025 (PM RAHAT since February 2026)",
     ],
   },
   "emergency-snake-bite-envenomation": {

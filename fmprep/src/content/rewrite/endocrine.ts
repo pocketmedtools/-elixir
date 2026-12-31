@@ -150,7 +150,7 @@ const rewrites: Record<string, TopicRewrite> = {
         points: [
           "Review at **2-4 weeks** after starting or changing a drug (tolerance, hypoglycaemia, self-monitored values), then **HbA1c every 3 months** until at target, then every 6 months. [ADA 2026]",
           "**Glycaemic targets**: HbA1c **below 7%** for most; **6.5% or lower** in young newly diagnosed patients without hypoglycaemia; **under 8%** (or symptom-free) in frail elderly, limited life expectancy or hypoglycaemia unawareness; FPG **80-130 mg/dL**, 2-hour postprandial **under 180 mg/dL**. [ADA 2026]",
-          "**Other targets**: BP **under 130/80 mmHg**; LDL-C **under 70 mg/dL**, or **under 55 mg/dL with ASCVD**; no tobacco. [ADA 2026]",
+          "**Other targets**: BP **under 130/80 mmHg**; LDL-C **under 100 mg/dL** with no added risk factor, **under 70 mg/dL** at higher risk, and **under 55 mg/dL with ASCVD**; no tobacco. [ADA 2027]",
           "If off target at 3 months, **check adherence, cost, technique and diet first**, then **add a drug from a different class** rather than substituting - failure mostly reflects progressive beta-cell loss. [ADA 2026]",
           "**At every visit**: weight, waist, BP, feet inspection, hypoglycaemia enquiry, and tablet count; **yearly**: urine ACR, eGFR, lipids, dilated fundus, full foot risk assessment, B12 on metformin. [ADA 2026]",
           "**Sick-day rules**: keep drinking, check glucose 4-hourly, **hold metformin, SGLT2 inhibitors, diuretics, ACE inhibitors/ARBs and NSAIDs** during vomiting or dehydration, never stop insulin, and come in if unable to keep fluids down. [ADA 2026]",
@@ -374,7 +374,7 @@ const rewrites: Record<string, TopicRewrite> = {
       {
         heading: "Special situations",
         points: [
-          "**Sick days**: **never stop basal insulin**; check glucose every 4 hours and ketones if over 250 mg/dL; give an **extra 10-20% of the total daily dose as rapid-acting insulin every 2-4 hours** while ketones are moderate or high; drink 100-200 mL fluid hourly; come to hospital for persistent vomiting, ketones or drowsiness. [ADA 2026]",
+          "**Sick days**: **never stop basal insulin**; check glucose every 2-4 hours (1-2 hourly in a sick child) and ketones if type 1 or over 250 mg/dL; give an **extra 10-20% of the total daily dose as rapid-acting insulin every 2-4 hours** while ketones are moderate or high; drink 100-200 mL fluid hourly; come to hospital for persistent vomiting, ketones or drowsiness. [ADA 2026]",
           "**Ramadan**: reduce basal by **20-40%**, take the main dose at **iftar**, halve the morning premix dose and give it at suhoor, and **break the fast** if glucose is under 70 or over 300 mg/dL. [IDF-DAR 2021]",
           "**Surgery**: on the evening before, give **75-80% of usual basal** (NPH or glargine); omit prandial insulin while fasting; use an IV insulin-glucose infusion for long procedures or poor control. [ADA 2026]",
           "**Hospital**: basal-bolus with correction doses is preferred over sliding scale alone; target **140-180 mg/dL** in most inpatients. [ADA 2026]",
@@ -532,7 +532,7 @@ const rewrites: Record<string, TopicRewrite> = {
         points: [
           "**Urine albumin-creatinine ratio** on a spot early-morning sample yearly; repeat abnormal values (fever, exercise, UTI, menstruation, heart failure and very high glucose raise it transiently) and confirm on **2 of 3 samples**. [KDIGO 2024]",
           "**Serum creatinine with eGFR** (CKD-EPI 2021) yearly, or every 3-6 months if eGFR is under 60 or ACR is raised; **potassium** when on ACE inhibitor, ARB or finerenone. [KDIGO 2024]",
-          "**Fasting lipid profile** yearly - LDL-C drives statin intensity. [ADA 2026]",
+          "**Lipid profile** every **6-12 months** (yearly before ADA 2027), and **lipoprotein(a) at least once** - LDL-C drives statin intensity. [ADA 2027]",
           "**ECG** at baseline and with any symptom; **no routine stress testing or coronary CT in asymptomatic patients** - it does not improve outcomes over treating risk factors. [ADA 2026]",
           "**Retinal imaging**: fundus photography (including validated **AI-based grading**) is acceptable for screening; **OCT** confirms macular oedema. [ADA 2026]",
           "**ABI** if pulses are absent or claudication; **toe pressure** if ABI is over 1.3; **arterial Doppler** before any debridement of an ischaemic foot. [IWGDF 2023]",
@@ -563,7 +563,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**SGLT2 inhibitor for CKD with eGFR 20 or more**, regardless of HbA1c: **dapagliflozin 10 mg OD** or **empagliflozin 10 mg OD**, continued until dialysis - slows eGFR decline and reduces heart failure admissions (DAPA-CKD, EMPA-KIDNEY). [KDIGO 2024]",
           "**Finerenone** (non-steroidal MR antagonist) for persistent albuminuria (ACR 30 or more) on maximum RAS blockade with **K 5.0 or less** and **eGFR 25 or more**: **10 mg OD if eGFR 25-59, 20 mg OD if 60 or more**; check K at 4 weeks - continue if K 5.5 or less. [KDIGO 2024]",
           "**GLP-1 agonist with kidney benefit**: **semaglutide 1 mg weekly** reduced kidney failure, CV death and all-cause death in type 2 diabetes with CKD (FLOW) - add when further glucose lowering or cardio-renal risk reduction is needed. [ADA 2026]",
-          "**Statins for all with diabetes aged 40-75**: at least **moderate intensity (atorvastatin 10-20 mg, rosuvastatin 5-10 mg)**; **high intensity (atorvastatin 40-80 mg, rosuvastatin 20-40 mg)** if one or more ASCVD risk factors (LDL target under 70 mg/dL) or established ASCVD (target **under 55 mg/dL**). [ADA 2026]",
+          "**Statins for all with diabetes aged 40-75**: at least **moderate intensity (atorvastatin 10-20 mg, rosuvastatin 5-10 mg)**, LDL target under 100 mg/dL; **high intensity (atorvastatin 40-80 mg, rosuvastatin 20-40 mg)** if there are added ASCVD risk factors or **PREVENT 10-year risk is 10% or more** (LDL target under 70 mg/dL), or established ASCVD (target **under 55 mg/dL**). [ADA 2027]",
           "**Add ezetimibe 10 mg OD** if LDL remains above target on maximally tolerated statin; **PCSK9 inhibitor or inclisiran** for very high risk; **bempedoic acid 180 mg** for statin intolerance. [ADA 2026]",
           "**Aspirin 75-150 mg OD for secondary prevention**; in primary prevention only for high-risk patients after discussing bleeding - not routine. [ADA 2026]",
           "**Fenofibrate 145-160 mg OD** slows retinopathy progression (FIELD, ACCORD-Eye, LENS) - an adjunct, not a substitute for ophthalmology; reduce dose in CKD. [ADA 2026]",

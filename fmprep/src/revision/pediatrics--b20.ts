@@ -209,7 +209,7 @@ const revision: RevisionSet = {
   "pediatrics-type1-diabetes-child": {
     checked: "2026-12",
     updated: [
-      "ISPAD 2024: HbA1c target 6.5% or less, individualised; 6-10 finger-prick tests a day without CGM",
+      "ISPAD 2024: HbA1c target 6.5% or less with technology, otherwise 7% or less; 6-10 finger-prick tests a day without CGM",
       "ISPAD 2022: DKA bicarbonate cut-off 18 mmol/L; first bolus over 20-30 minutes",
       "NCPCR 2023: schools must allow testing, insulin and snacks",
       "MHRA August 2025: teplizumab for stage 2 disease from 8 years",
@@ -229,7 +229,7 @@ const revision: RevisionSet = {
         ["Sick day", "Never stop insulin; test glucose and ketones; extra 5-20%; fluids"],
         ["School", "Test, inject, eat, treat a low, phone; NCPCR 2023, CBSE exam rules"],
         ["Teens", "Missed doses, distress, eating disorder, transition"],
-        ["Targets", "HbA1c 6.5% or less (ISPAD 2024), individualise"],
+        ["Targets", "HbA1c 6.5% or less with technology, else 7% or less (ISPAD 2024)"],
         ["Screening", "TSH, tTG-IgA at diagnosis; ACR and eyes from 11 years or puberty with 2-5 years' disease"],
       ],
     },
@@ -356,7 +356,7 @@ const revision: RevisionSet = {
         {
           title: "Latest updates",
           points: [
-            "**ISPAD 2024**: HbA1c target 6.5% or less, adjusted to the child.",
+            "**ISPAD 2024**: HbA1c 6.5% or less with technology, otherwise 7% or less.",
             "**ISPAD 2022**: bicarbonate under 18 mmol/L defines DKA.",
             "**Teplizumab** delays stage 3 from 8 years of age; licensed in the UK in 2025.",
             "Check Indian availability before mentioning it to a family.",

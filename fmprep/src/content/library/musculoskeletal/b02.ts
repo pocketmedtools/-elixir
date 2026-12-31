@@ -578,7 +578,7 @@ topics.push({
         "**Plaster of Paris** is named after the large **gypsum deposits of Montmartre, Paris**; **Antonius Mathijsen**, a Dutch army surgeon, introduced the plaster-impregnated bandage in **1852**. [Bailey and Love 28e]",
         "A **splint** is any rigid or semi-rigid device that immobilises a part; a **slab** is a non-circumferential plaster splint; a **cast** is a circumferential plaster or synthetic shell. [Apley 10e]",
         "**Hugh Owen Thomas** introduced the **Thomas splint** (1870s); its use in the First World War cut the mortality of open femoral fractures from about **80% to under 20%**. [Bailey and Love 28e]",
-        "In India **road traffic injuries** are the leading cause of fractures; MoRTH reported over **4.6 lakh road crashes and about 1.7 lakh deaths in 2022**, and most surviving limb fractures are first immobilised by a primary or district doctor. [MoRTH 2022]",
+        "In India **road traffic injuries** are the leading cause of fractures; MoRTH reported over **4.6 lakh road crashes and about 1.7 lakh deaths in 2022** (1.85 lakh in 2025), and most surviving limb fractures are first immobilised by a primary or district doctor. [MoRTH 2022]",
         "POP remains the **workhorse in Indian district and primary care** because it is cheap, available, mouldable and radiolucent enough for check X-rays; synthetic casts are used where affordable. [Maheshwari 6e]",
         "The family physician must be able to **apply a slab, recognise a dangerous cast, and choose the right emergency splint** before transfer. [ATLS 11e]",
       ],
@@ -1595,7 +1595,7 @@ topics.push({
         "**Extension-type supracondylar fractures account for about 95-98%**, flexion type for 2-5%. [Rockwood and Wilkins 9e]",
         "**Birth fracture of the clavicle** is the **commonest birth fracture** (about 0.5-1.6% of vaginal deliveries), associated with macrosomia and shoulder dystocia. [Nelson 22e]",
         "**Non-union** complicates about **5-10% of all fractures**; rates are highest in the scaphoid, femoral neck, distal tibia and displaced clavicle fractures. [Rockwood and Green 9e]",
-        "In India **road traffic injuries, falls from height and falls in children while playing** dominate; MoRTH recorded about **1.7 lakh road deaths in 2022**, with two-wheeler riders the largest group - and clavicle and humeral fractures are among their commonest injuries. [MoRTH 2022]",
+        "In India **road traffic injuries, falls from height and falls in children while playing** dominate; MoRTH recorded about **1.7 lakh road deaths in 2022** (1.85 lakh in 2025), with two-wheeler riders the largest group - and clavicle and humeral fractures are among their commonest injuries. [MoRTH 2022]",
       ],
     },
     {

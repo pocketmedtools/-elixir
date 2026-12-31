@@ -1056,7 +1056,7 @@ const rewrites: Record<string, TopicRewrite> = {
       {
         heading: "Devices and how to use them",
         points: [
-          "**Graduated compression stockings** (pressure highest at the ankle): **lighter compression (20-30 mmHg; European class 1 is 15-21 mmHg)** for C2-C3 and prevention; **firmer compression (30-40 mmHg; European class 2 is 23-32 mmHg)** for C4-C6 and after an ulcer heals; below-knee is enough for most, thigh-length only for thigh varices or after surgery. [ESVS 2022]",
+          "**Graduated compression stockings** (pressure highest at the ankle): **lighter compression (20-30 mmHg; class 1 is 14-17 mmHg British, 18-21 mmHg European RAL)** for C2-C3 and prevention; **firmer compression (30-40 mmHg; class 2 is 18-24 mmHg British, 23-32 mmHg European RAL)** for C4-C6 and after an ulcer heals; below-knee is enough for most, thigh-length only for thigh varices or after surgery. [ESVS 2022]",
           "**Fitting**: measure the ankle and calf circumference (and length) **in the morning before swelling**; stockings are made-to-measure when the leg is misshapen; replace **every 3-6 months** as elasticity fails. [ESVS 2022]",
           "**Putting on a stocking** - 1. put on in the morning before rising; 2. turn the stocking inside out down to the heel; 3. slip the foot in and centre the heel pocket; 4. roll the rest up the leg without twisting; 5. smooth out wrinkles (never fold the top down - it acts as a tourniquet); 6. a donning aid or rubber gloves helps the elderly; remove at night. [ESVS 2022]",
           "**Four-layer bandage (for C6 ulcers, ABPI 0.8 or more)** - orthopaedic wool, crepe, light compression and cohesive layer applied from the base of the toes to below the knee with 50% overlap, **delivering about 40 mmHg at the ankle**; changed weekly; heals about 70% of venous ulcers in 12-24 weeks. [NICE CKS 2024]",
@@ -1080,7 +1080,7 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "Follow-up, monitoring and when to refer",
         points: [
           "**Ulcer review weekly** with measurement (tracing or photograph): an ulcer that has **not reduced by 40% in 4 weeks** is unlikely to heal and needs re-assessment; biopsy at 12 weeks if not healed. [NICE CKS 2024]",
-          "**Repeat ABPI every 3-6 months** during compression therapy and whenever the ulcer deteriorates or pain changes. [NICE CKS 2024]",
+          "**Repeat ABPI every 6-12 months** during compression therapy (6-monthly if it is under 1.0), and at once if the ulcer deteriorates or pain or colour changes. [Standard teaching]",
           "**After healing**: **lifelong class 2 compression** - venous ulcers **recur in up to two-thirds** without it; review stocking fit and replace every 3-6 months. [ESVS 2022]",
           "**Refer for duplex and intervention** all symptomatic C2 disease and all C3-C6 disease, and any venous ulcer - ideally within 2 weeks. [ESVS 2022]",
           "**Refer urgently**: **bleeding varix**, suspected DVT, thrombophlebitis near the SFJ, **ABPI below 0.5 or rest pain**, suspected malignancy, and spreading cellulitis or sepsis. [NICE CKS 2024]",

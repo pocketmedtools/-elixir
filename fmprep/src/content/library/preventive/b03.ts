@@ -595,7 +595,7 @@ topics.push({
         "**Hypertension and diabetes** are now common in slums; ICMR-INDIAB found diabetes in **11.4%** and hypertension in **35.5%** of Indian adults, with urban prevalence higher than rural. [ICMR-INDIAB 2023]",
         "**Obesity and abdominal obesity** are higher in urban adults (NFHS-5: overweight or obese women 24%, men 23% nationally, with higher urban figures), coexisting with undernutrition in children. [NFHS-5]",
         "**Mental illness and substance use**: depression, anxiety, alcohol use disorder and solvent abuse among street children, driven by stress, isolation and violence; the urban treatment gap is large. [NMHS 2016]",
-        "**Road traffic injuries** fall heavily on pedestrians, cyclists and two-wheeler riders from poor households; India recorded about **1.7 lakh road deaths in 2022**. [MoRTH 2022]",
+        "**Road traffic injuries** fall heavily on pedestrians, cyclists and two-wheeler riders from poor households; India recorded about **1.7 lakh road deaths in 2022** and 1.85 lakh in 2025. [MoRTH 2022]",
         "**Occupational disease and injury**: falls in construction, silicosis, burns, needle-stick injury in rag pickers, and **heat stroke** in outdoor workers. [Park 28e]",
         "**Air pollution** (PM2.5 far above the WHO 2021 guideline of 5 microgram/m3 annual mean) worsens asthma, COPD, cardiovascular disease and childhood pneumonia (see the Air pollution topic). [WHO 2021 AQG]",
         "**Violence** - domestic violence, child abuse and trafficking - and **elder neglect** are hidden urban problems that present as injuries or somatic complaints. [NFHS-5]",

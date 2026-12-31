@@ -1232,7 +1232,7 @@ const diagrams: DiagramSet = {
           tone: "warn",
         },
         {
-          label: "Feed enterally within 24-72 hours",
+          label: "Feed by mouth within 24-48 hours, tube by 72",
           detail:
             "Orally as tolerated, or nasogastric or nasojejunal; prolonged nil by mouth and routine parenteral nutrition are obsolete and increase infected necrosis",
           tone: "good",
@@ -1249,9 +1249,9 @@ const diagrams: DiagramSet = {
             "Necrosis is not radiologically apparent earlier; early scanning underestimates severity and risks contrast nephropathy in a volume-depleted patient",
         },
         {
-          label: "ERCP only for cholangitis or obstruction",
+          label: "Urgent ERCP only for cholangitis",
           detail:
-            "Urgent ERCP within 24-48 hours only with concurrent cholangitis or persistent biliary obstruction; same-admission cholecystectomy for mild gallstone pancreatitis, since 25-30 percent otherwise return within six weeks",
+            "Urgent ERCP within 24 hours only with concurrent cholangitis; same-admission cholecystectomy for mild gallstone pancreatitis, since 25-30 percent otherwise return within six weeks",
         },
       ],
     },

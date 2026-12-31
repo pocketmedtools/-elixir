@@ -5,7 +5,7 @@ const revision: RevisionSet = {
     checked: "2026-12",
     updated: [
       "MoHFW Operational Guidelines on National Ambulance Services 2026: AIS-125 compliance, GPS dispatch, link with 112.",
-      "MoRTH 2025: cashless treatment for road accident victims up to Rs 1.5 lakh for up to 7 days.",
+      "PM RAHAT (2026 name of the 2025 cashless scheme): road accident victims, up to Rs 1.5 lakh for up to 7 days.",
       "ESC 2023 and AHA/ACC 2025: 120-minute limit for transfer to primary PCI.",
       "BNSS 2023 replaces the CrPC sections used for inquest and free emergency treatment.",
     ],

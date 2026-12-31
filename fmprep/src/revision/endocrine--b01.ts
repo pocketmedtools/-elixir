@@ -227,7 +227,7 @@ const revision: RevisionSet = {
     updated: [
       "ADA 2026: CGM from diagnosis and automated insulin delivery offered to all with type 1 who can use it.",
       "ADA 2025-2026: teplizumab for stage 2 type 1 aged 8 and over; monitoring of antibody-positive relatives.",
-      "ISPAD 2022: paediatric HbA1c target under 7% with time in range over 70%; ketone-based sick-day insulin.",
+      "ISPAD 2024: paediatric HbA1c 6.5% or less with technology, otherwise 7% or less (2022 target), time in range over 70%; ketone-based sick-day insulin.",
       "ICMR Guidelines for Management of Type 1 Diabetes 2022: Indian carb exchanges, non-refrigerated storage, school care.",
       "ADA 2024 hyperglycaemic crises consensus: ketone 3.0 mmol/L or more defines DKA, glucose 200 or more or known diabetes.",
     ],
@@ -242,7 +242,7 @@ const revision: RevisionSet = {
         ["Regimens", "**MDI basal-bolus** standard; **pump / AID** best; twice-daily premixed only if cost-limited."],
         ["Insulins", "Rapid analogue 10-15 min onset, 3-5 h; regular 30 min before meals; NPH peaks 4-10 h; glargine 24 h; **degludec over 42 h**."],
         ["Carb counting", "**ICR = 500/TDD** g per unit; **ISF = 1800/TDD** mg/dL per unit; chapati 15 g, katori rice 28-30 g."],
-        ["Sick-day rules", "**Never stop basal**; glucose 2-3 hourly; ketones if over 250; extra **5-10% TDD (0.6-1.4)**, **10-20% (1.5-2.9)**; hospital at **3.0**."],
+        ["Sick-day rules", "**Never stop basal**; glucose 1-2 hourly (3-4 at the least); ketones 2-4 hourly; extra **5-10% TDD (0.6-1.4)**, **10-20% (1.5-2.9)**; hospital at **3.0**."],
         ["Exercise", "Start at **126-180**; under 90 take 10-20 g; ketones 1.5+ no exercise; cut bolus 25-75%; reduce night basal 20%."],
         ["Hypoglycaemia", "**15 g sugar, 15 minutes**; glucagon **1 mg IM** (0.5 mg under 25 kg) or 3 mg nasal."],
         ["Screening", "TSH and **tTG-IgA**; ACR and retina from **11 years/puberty after 2-5 years**; adults within 5 years."],
@@ -258,7 +258,7 @@ const revision: RevisionSet = {
         caption: "ISPAD 2022 - teach every family at diagnosis.",
         steps: [
           { label: "Unwell: never stop basal insulin", detail: "Illness raises insulin needs", tone: "warn" },
-          { label: "Check glucose 2-3 hourly and ketones", detail: "Ketones if glucose over 250 mg/dL or vomiting", tone: "decision" },
+          { label: "Check glucose 1-2 hourly, ketones 2-4 hourly", detail: "Glucose 3-4 hourly at the least, day and night", tone: "decision" },
           { label: "Ketone under 0.6", detail: "Usual corrections, fluids" },
           { label: "Ketone 0.6-1.4", detail: "Extra 5-10% of TDD as rapid insulin; recheck 2 h" },
           { label: "Ketone 1.5-2.9", detail: "Extra 10-20% of TDD; call the team", tone: "warn" },

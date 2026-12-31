@@ -785,6 +785,263 @@ const revision: RevisionSet = {
       ],
     },
   },
+  "obstetrics-abnormal-liquor": {
+    checked: "2026-12",
+    updated: [
+      "ACOG CO 831 (2021): uncomplicated oligohydramnios with SDP under 2 cm, birth at 36+0 to 37+6 weeks",
+      "SMFM Consult 46 (2018): still the main polyhydramnios guidance found; mild cases await 39 weeks or labour",
+      "J Perinat Med 2025 meta-analysis: evidence for oral hydration remains weak",
+    ],
+    master: {
+      heading: "Abnormal liquor: the whole answer",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Oligo definition", "SDP under 2 cm, or AFI 5 cm or less"],
+        ["Poly definition", "SDP 8 cm or more, or AFI 24 cm or more"],
+        ["Source of liquor", "Fetal urine after 16 weeks; removed by swallowing"],
+        ["Oligo causes", "Leak, placenta, kidneys, NSAID, ACE inhibitor, post-term"],
+        ["Poly causes", "Idiopathic, diabetes, gut or brain anomaly, fetal anaemia, TTTS"],
+        ["Better test", "SDP for low liquor; AFI causes needless induction"],
+        ["Oligo tests", "Speculum, growth, Doppler, fetal kidneys, BP"],
+        ["Poly tests", "75 g glucose, anomaly scan, antibodies, syphilis"],
+        ["Oligo care", "Treat cause, stop drugs, hydrate, test weekly or twice weekly"],
+        ["Poly care", "Control diabetes; amnioreduction only for severe symptoms"],
+        ["Birth timing", "Oligo 36+0 to 37+6; mild poly 39 weeks or later"],
+        ["Labour", "Cord compression in oligo; prolapse, abruption, PPH in poly"],
+        ["Newborn", "Lungs and urine in oligo; nasogastric tube in poly"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Low liquor: three questions",
+        steps: [
+          {
+            label: "Confirm: SDP under 2 cm",
+            detail: "Repeat after good hydration; check dates",
+            tone: "decision",
+          },
+          {
+            label: "Are the membranes intact?",
+            detail: "Speculum: pooling, ferning",
+            tone: "decision",
+          },
+          {
+            label: "Is the baby growing?",
+            detail: "Growth scan and umbilical Doppler",
+            tone: "decision",
+          },
+          {
+            label: "Are kidneys and bladder normal?",
+            detail: "If absent, fetal medicine",
+            tone: "warn",
+          },
+          {
+            label: "Stop NSAID, ACE inhibitor or ARB",
+            detail: "Change to labetalol or nifedipine",
+          },
+          {
+            label: "Isolated: test once or twice weekly",
+            detail: "Movement awareness",
+          },
+          {
+            label: "Birth at 36+0 to 37+6 weeks",
+            detail: "Vaginal birth allowed, monitor closely",
+            tone: "good",
+          },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Excess liquor: work-up and care",
+        steps: [
+          {
+            label: "SDP 8 cm or more, or AFI 24 cm or more",
+            detail: "Grade severity",
+            tone: "decision",
+          },
+          {
+            label: "75 g glucose test",
+            detail: "Repeat even if normal earlier",
+          },
+          {
+            label: "Detailed anomaly scan",
+            detail: "Stomach, brain, heart, placenta",
+          },
+          {
+            label: "Antibody screen and MCA Doppler",
+            detail: "If Rh negative or hydrops",
+          },
+          {
+            label: "Mild: growth scan every 3-4 weeks",
+            detail: "Await labour; no induction before 39 weeks",
+            tone: "good",
+          },
+          {
+            label: "Severe: tertiary centre",
+            detail: "Amnioreduction only for severe symptoms",
+            tone: "warn",
+          },
+          {
+            label: "Labour: watch for prolapse, abruption and PPH",
+            detail: "Oxytocin 10 IU IM at birth",
+            tone: "warn",
+          },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Oligohydramnios versus polyhydramnios",
+        columns: ["Feature", "Oligohydramnios", "Polyhydramnios"],
+        rows: [
+          ["SDP", "Under 2 cm", "8 cm or more"],
+          ["AFI", "5 cm or less", "24 cm or more"],
+          ["Fundus", "Small for dates", "Large for dates"],
+          ["First test", "Speculum for leak", "75 g glucose"],
+          ["Labour risk", "Cord compression", "Cord prolapse, PPH"],
+          ["Baby check", "Lungs, urine", "Oesophageal atresia"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Oligohydramnios**: deepest pocket under 2 cm, or AFI 5 cm or less.",
+            "**Polyhydramnios**: deepest pocket 8 cm or more, or AFI 24 cm or more.",
+            "Polyhydramnios affects about **1-2%** of pregnancies, and most cases are mild.",
+            "**Borderline liquor** (AFI 5-8 cm) alone is not a reason to deliver.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "After 16 weeks, liquor is mostly **fetal urine**.",
+            "It is removed by **swallowing** and absorption through the placental surface.",
+            "Poor placental flow means less urine: a sign of **chronic hypoxia**.",
+            "High maternal glucose makes the baby pass **more urine**.",
+            "No liquor before 24 weeks causes **lung hypoplasia**.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Low: **leak, placental failure, renal anomaly, post-term, dehydration**.",
+            "Drugs that lower liquor: **NSAIDs, ACE inhibitors, ARBs**.",
+            "High: **idiopathic, diabetes, fetal anomaly, fetal anaemia**.",
+            "Twins sharing a placenta: donor has low liquor, recipient has high.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "Mild polyhydramnios: AFI **24-29.9 cm**.",
+            "Moderate: AFI **30-34.9 cm**.",
+            "Severe: AFI **35 cm or more**.",
+            "In twins, use the deepest pocket in **each sac**.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Low liquor: small uterus, fetal parts easily felt, possible trickle.",
+            "High liquor: tense abdomen, **fluid thrill**, unstable lie, breathlessness.",
+            "Many women have no symptoms, so follow **fundal height**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Low liquor: **speculum**, BP, growth, Doppler, fetal kidneys.",
+            "High liquor: **75 g glucose test**, anomaly scan, antibodies, syphilis test.",
+            "**SDP beats AFI** for low liquor: fewer inductions, same outcomes.",
+            "**MCA velocity above 1.5 MoM** suggests fetal anaemia.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Stop harmful drugs and correct dehydration.",
+            "**Two litres of water over 2 hours** can raise liquor; benefit is unproved.",
+            "Sildenafil and amino-acid drips are **not proved**.",
+            "Control diabetes in polyhydramnios.",
+            "**Amnioreduction** only for severe symptoms; no indomethacin for liquor alone.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Uncomplicated low liquor: birth at **36+0 to 37+6 weeks**.",
+            "Mild high liquor: no induction **before 39 weeks**.",
+            "Vaginal birth is allowed in both unless there is another reason.",
+            "Waters break in polyhydramnios: examine for **cord prolapse** at once.",
+            "Give **oxytocin 10 IU IM** and be ready for PPH.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Reduced movements, leak with fever, or absent umbilical flow: same-day care.",
+            "Rapid painful growth of the abdomen: **acute polyhydramnios**.",
+            "Newborn with frothy saliva: suspect **oesophageal atresia**.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ACOG 831 (2021)** sets birth timing for uncomplicated low liquor.",
+            "**SMFM 46 (2018)** is still the main guidance found for high liquor.",
+            "A **2025 meta-analysis** found hydration evidence still weak.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs to use and avoid",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Betamethasone", "12 mg IM", "2 doses, 24 h apart", "Raises glucose"],
+            ["Dexamethasone", "6 mg IM", "4 doses, 12 h apart", "Raises glucose"],
+            ["Erythromycin", "250 mg orally 6-hourly", "10 days", "PPROM only"],
+            ["Oxytocin", "10 IU IM", "Once at birth", "PPH prevention"],
+            ["NSAIDs", "Avoid from 20 weeks", "Stop", "Fetal kidney and ductus harm"],
+            ["ACE inhibitor or ARB", "Contraindicated", "Stop", "Fetal renal failure"],
+          ],
+        },
+        {
+          heading: "Cut-offs",
+          columns: ["Category", "SDP", "AFI"],
+          rows: [
+            ["Low", "Under 2 cm", "5 cm or less"],
+            ["Normal", "2 to under 8 cm", "Above 5 to under 24 cm"],
+            ["High", "8 cm or more", "24 cm or more"],
+            ["Severe high", "16 cm or more", "35 cm or more"],
+          ],
+        },
+        {
+          heading: "Scan clue to cause",
+          columns: ["Finding", "Think of"],
+          rows: [
+            ["No bladder seen", "Renal agenesis"],
+            ["Keyhole bladder in a boy", "Urethral valves"],
+            ["Double bubble", "Duodenal atresia, Down syndrome"],
+            ["No stomach bubble", "Oesophageal atresia"],
+            ["Fluid in fetal skin and belly", "Hydrops, anaemia"],
+          ],
+        },
+      ],
+      remember: [
+        "SDP rule: **2 to 8**.",
+        "Three questions in low liquor: **membranes, growth, kidneys**.",
+        "Three P's of high liquor: **Prolapse, Placental abruption, PPH**.",
+        "AFI 7 is not a reason for caesarean.",
+        "Small baby plus high liquor: think **trisomy 18**.",
+        "Liquor is baby's urine; coconut water does not cure a sick placenta.",
+        "Tube before feed after polyhydramnios.",
+      ],
+    },
+  },
 };
 
 export default revision;

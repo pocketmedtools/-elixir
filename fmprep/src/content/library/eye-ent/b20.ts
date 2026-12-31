@@ -2429,7 +2429,7 @@ topics.push({
         "**Whom**: gestation **under 34 weeks**, or birth weight **under 2000 g** (used when gestation is not known). [MoHFW ROP Operational Guidelines 2018]",
         "**Also** babies of **34-36 weeks** with risk factors such as prolonged oxygen, sepsis or an unstable course. [Standard teaching]",
         "**When**: first examination **before 30 days of life**. [Indian ROP Society 2020]",
-        "**Earlier, at 2-3 weeks**, for the smallest babies: under about 28-30 weeks or under 1200 g. [Indian ROP Society 2020]",
+        "**Earlier, at 2-3 weeks (by day 20)**, for the smallest babies: under 28 weeks (NNF 2020 says under 30) or under 1200 g. [Indian ROP Society 2020]",
         "**Rule for the ward**: \"Day 30 is the last day, not the target.\" Book it on the day of admission, and **screen before discharge** if possible. [Standard teaching]",
         "**How**: dilate with a combined **cyclopentolate 0.5% and phenylephrine 2.5%** drop, 1 drop 2-3 times at 10-15 minute intervals, wiping the excess. [Standard teaching]",
         "**Comfort and safety**: topical anaesthetic, sucrose, swaddling; watch for apnoea and slow heart rate; no feed for about an hour before. [Standard teaching]",

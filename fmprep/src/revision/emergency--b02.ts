@@ -397,7 +397,7 @@ const revision: RevisionSet = {
       "BNS, BNSS and BSA (2023) in force from 1 July 2024: all section numbers updated from IPC, CrPC and Evidence Act.",
       "BNS 116: grievous hurt incapacity period reduced from 20 to 15 days.",
       "BNSS 184: rape survivor's medical report to investigating officer within 7 days.",
-      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025 (Rs 1.5 lakh, 7 days).",
+      "MoRTH Cashless Treatment of Road Accident Victims Scheme 2025 (PM RAHAT since February 2026) (Rs 1.5 lakh, 7 days).",
       "NMC Professional Conduct Regulations 2023 held in abeyance; MCI 2002 regulations operative.",
     ],
     master: {
@@ -468,7 +468,7 @@ const revision: RevisionSet = {
             "The **attending doctor** decides; if in doubt, register it.",
             "An MLC **cannot be cancelled** once registered.",
             "From **1 July 2024**, BNS, BNSS and BSA replaced IPC, CrPC and Evidence Act.",
-            "India had about **1.73 lakh** road crash deaths in 2023.",
+            "India had about **1.73 lakh** road crash deaths in 2023 and 1.85 lakh in 2025.",
           ],
         },
         {
@@ -534,7 +534,7 @@ const revision: RevisionSet = {
             "Death by negligence is **BNS 106(1)**; doctors face up to 2 years.",
             "**BNSS 184**: survivor report to police within 7 days.",
             "Attempted suicide is no longer an offence under the BNS.",
-            "Cashless road accident scheme 2025: **Rs 1.5 lakh for 7 days**.",
+            "PM RAHAT (cashless road accident scheme): **Rs 1.5 lakh for 7 days**.",
           ],
         },
       ],

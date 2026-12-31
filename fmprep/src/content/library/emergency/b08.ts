@@ -217,7 +217,7 @@ topics.push({
         "Map in advance the nearest centre for **PCI, stroke, trauma, NICU, dialysis, antivenom and burns**, with phone numbers on the wall. [IPHS 2022]",
         "**JSSK** entitles pregnant women and sick infants to **free transport from home to facility, between facilities and drop back home**. [MoHFW JSSK]",
         "**Birth preparedness**: every antenatal family should know the danger signs, the chosen facility, the blood donor and the number **102 or 108**. [MoHFW]",
-        "**Cashless treatment scheme for road accident victims (2025)**: treatment cover of up to **Rs 1.5 lakh per victim for up to 7 days** from the accident at designated hospitals. [MoRTH 2025]",
+        "**Cashless treatment scheme for road accident victims (2025; PM RAHAT since February 2026)**: treatment cover of up to **Rs 1.5 lakh per victim for up to 7 days** from the accident at designated hospitals. [MoRTH 2025]",
         "**PM-JAY** beneficiaries should carry the Ayushman card; empanelled hospitals give cashless care for covered packages. [NHA]",
         "Teach the public: **call early, keep the airway open, press on bleeding, give nothing by mouth, and do not pull a trapped person out unless there is danger**. [WHO 2018]",
         "Train ASHAs, drivers, police and teachers as first responders, and rehearse the call and loading of a patient twice a year. [NDMA]",

@@ -3891,7 +3891,7 @@ topics.push({
         "**Refer for a Wells score, a D-dimer where appropriate, and imaging** - clinical suspicion alone cannot exclude thromboembolism. [NICE NG158 2020]",
         "**Pain control is regular paracetamol plus an NSAID where not contraindicated** - opioid-sparing analgesia avoids ileus and retention. [ERAS 2019]",
         "**Treat opioid constipation prophylactically** - straining after abdominal surgery is what disrupts a repair. [ERAS 2019]",
-        "**Suture removal: face 4-5 days, scalp and trunk 7-10, limbs 10-14, over a joint 12-14** - blood supply and skin tension set the interval. [Bailey and Love 28e]",
+        "**Suture removal: face 4-5 days, scalp, trunk and upper limb 7-10, lower limb 10-14, over a joint 12-14** - blood supply and skin tension set the interval. [Bailey and Love 28e]",
         "**Driving resumes when an emergency stop is possible without pain and sedating analgesia has stopped** - and the insurer is told. [DVLA 2023]",
         "**Sedentary work at 1 to 2 weeks after laparoscopic and 2 to 4 weeks after open repair** - the wound regains strength over that time. [Bailey and Love 28e]",
         "**Avoid heavy lifting for 4 to 6 weeks** - the fascial repair reaches only part of its final strength before then. [Bailey and Love 28e]",
@@ -7684,7 +7684,7 @@ const cases: ClinicalCase[] = [
       },
       {
         q: "When do you remove the sutures, and what if the wound looks infected at the 48-hour check?",
-        a: "Face 4-5 days, scalp and trunk 7-10, upper limb 10, lower limb 10-14, palm and sole 12-14 days; for this forearm wound, 10 days. If it is infected, remove one or two sutures over the most inflamed part to let pus drain, send a swab, start an antibiotic such as amoxicillin-clavulanate, dress daily and let it heal by secondary intention or close it later.",
+        a: "Face 4-5 days, scalp and trunk 7-10, upper limb 7-10, lower limb 10-14, palm and sole 12-14 days; for this forearm wound, 10 days. If it is infected, remove one or two sutures over the most inflamed part to let pus drain, send a swab, start an antibiotic such as amoxicillin-clavulanate, dress daily and let it heal by secondary intention or close it later.",
       },
       {
         q: "What is the tetanus prophylaxis for this patient?",

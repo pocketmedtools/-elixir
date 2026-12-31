@@ -107,7 +107,7 @@ const revision: RevisionSet = {
           points: [
             "Repeat the **PHQ-9 at 4 weeks**: response is a **50% fall**, remission a score **under 5**.",
             "Continue **6-9 months after remission**, or **2 years** after a second episode.",
-            "Taper over **at least 4 weeks**; fluoxetine 20 mg can usually stop abruptly.",
+            "Taper over **at least 4 weeks**, in proportional steps, longer after long use; fluoxetine 20 mg can usually stop abruptly.",
             "At suicide risk, give **1-2 weeks' supply** at a time or let a relative hold tablets.",
             "**MHCA section 115**: a person who attempts suicide shall not be tried or punished.",
             "Refer for high suicide risk, psychosis, bipolar features, two failed trials or a child under 12.",
@@ -796,7 +796,7 @@ const revision: RevisionSet = {
           heading: "Drugs in somatic symptom disorder",
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
-            ["Escitalopram (SSRI)", "5-10 mg oral OD, up to 20 mg", "6-12 months after response", "Early nausea and jitteriness; taper over 4 weeks"],
+            ["Escitalopram (SSRI)", "5-10 mg oral OD, up to 20 mg", "6-12 months after response", "Early nausea and jitteriness; taper over at least 4 weeks"],
             ["Sertraline (SSRI)", "25-50 mg oral OD, up to 200 mg", "6-12 months after response", "Loose stools; preferred in heart disease, pregnancy"],
             ["Fluoxetine (SSRI)", "20-40 mg oral OD", "6-12 months after response", "Evidence in illness anxiety; activating"],
             ["Amitriptyline (TCA)", "10 mg at night, up to 25-50 mg (max 75)", "Works in 1-2 weeks for pain", "Drowsiness, dry mouth; lethal in overdose"],

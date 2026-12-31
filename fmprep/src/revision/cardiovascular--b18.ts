@@ -53,7 +53,7 @@ const revision: RevisionSet = {
         ],
         [
           "Tolerance",
-          "24-48 hours; leave a 10-14 hour nitrate-free gap"
+          "24-48 hours; leave a 10-12 hour nitrate-free gap"
         ],
         [
           "Sublingual use",
@@ -229,7 +229,7 @@ const revision: RevisionSet = {
           points: [
             "Switch to **cilnidipine** or lercanidipine 10-20 mg if swelling continues.",
             "Cilnidipine evidence is mixed: a larger Indian record study found **no less oedema**.",
-            "Leave a nitrate-free gap of **10-14 hours** daily.",
+            "Leave a nitrate-free gap of **10-12 hours** daily.",
             "Never pair verapamil or diltiazem with a **beta-blocker**.",
             "Simvastatin limit: **20 mg** with amlodipine, **10 mg** with verapamil or diltiazem."
           ]

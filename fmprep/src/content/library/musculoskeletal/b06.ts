@@ -132,9 +132,9 @@ topics.push({
         "**Before biologics, JAK inhibitors or high-dose glucocorticoids**: **latent TB screening by IGRA or TST plus chest X-ray**, with TB preventive therapy if positive, and varicella zoster serology if no history of chickenpox or vaccination. [MoHFW TPT 2021]",
         "**Monitoring schedule (BSR 2025)**: **CBC, creatinine/eGFR, ALT/AST and albumin at week 2, then monthly for the first 3-6 months, then every 3 months**; the interval may be extended in stable low-risk patients and shortened for CKD 3 or worse, older age, liver disease or combination therapy. [BSR 2025]",
         "**After any dose increase**, add a test **2 weeks later** and resume the previous schedule; **sulfasalazine** monitoring may stop after 12 months of stable results, while methotrexate, leflunomide and azathioprine monitoring continue lifelong. [BSR 2025]",
-        "**Action thresholds - withhold and discuss with the specialist**: **WBC under 3.5, neutrophils under 1.6, lymphocytes under 0.5, platelets under 140 x 10^9/L, unexplained eosinophilia over 0.5**, **ALT or AST over 100 U/L**, unexplained **albumin under 35 g/L**, **MCV over 105 fL** or **creatinine rise over 30% in 12 months**. [BSR 2017; BSR 2025]",
+        "**Action thresholds - withhold and discuss with the specialist**: **WBC under 3.5, neutrophils under 1.6, lymphocytes under 0.5, platelets under 140 x 10^9/L, unexplained eosinophilia over 0.5**, **ALT or AST over 100 U/L**, unexplained **albumin under 35 g/L**, **MCV over 105 fL** or **creatinine rise over 30% in 12 months**. Many protocols use **over 3 times the upper limit** for ALT, which is about the same value. [BSR 2017; BSR 2025]",
         "**Trend matters**: a **consistent downward trend** in WBC, neutrophils or platelets over three tests, even within range, should prompt closer monitoring and a call to the specialist. [BSR 2017]",
-        "**Hydroxychloroquine retinal screening**: **baseline examination within the first year**, then **annual screening after 5 years** (after **1 year** if high risk) with **SD-OCT plus automated visual fields**; in Asian patients use a **wider field (24-2 or 30-2)** because damage is often **pericentral** rather than parafoveal. [AAO 2016]",
+        "**Hydroxychloroquine retinal screening**: **baseline examination within the first year**, then **annual screening after 5 years** (after **1 year** if high risk) with **SD-OCT plus wide-field autofluorescence** (AAO 2025), with **visual fields to confirm** (they were a main test in AAO 2016); in Asian patients use wide scans and a **24-2 or 30-2 field** because damage is often **pericentral** rather than parafoveal. [AAO 2025; AAO 2016]",
       ],
     },
     {
@@ -265,7 +265,7 @@ topics.push({
         ["Methotrexate", "CBC, creatinine/eGFR, ALT/AST, albumin, HBV/HCV/HIV, chest X-ray, FIB-4 if liver risk", "Week 2, monthly for 3-6 months, then every 3 months; extra test 2 weeks after dose rise", "Ask about cough and breathlessness; alcohol; contraception"],
         ["Leflunomide", "As methotrexate plus BP and weight", "As methotrexate", "BP and weight every visit; neuropathy"],
         ["Sulfasalazine", "CBC, LFT, creatinine, G6PD where relevant", "As methotrexate for first 12 months", "No routine blood tests needed after 12 months stable"],
-        ["Hydroxychloroquine", "Weight, creatinine, baseline eye exam in first year", "No routine blood tests", "SD-OCT and visual fields yearly after 5 years (after 1 year if high risk)"],
+        ["Hydroxychloroquine", "Weight, creatinine, baseline eye exam in first year", "No routine blood tests", "SD-OCT and autofluorescence yearly after 5 years (after 1 year if high risk); fields confirm"],
         ["Azathioprine", "TPMT (and NUDT15), CBC, LFT, creatinine, viral serology", "As methotrexate", "Check for allopurinol or febuxostat; skin cancer check"],
         ["Mycophenolate", "CBC, LFT, creatinine, viral serology, pregnancy test", "As methotrexate", "Contraception at every visit"],
         ["Long-term glucocorticoid", "BP, weight, HbA1c, FRAX or DXA, eye exam, TB and Strongyloides risk", "BP, glucose, weight every visit; DXA every 1-3 years", "Steroid card, sick-day rules, bone protection"],
@@ -280,7 +280,7 @@ topics.push({
         ["Lymphocytes", "Under 0.5 x 10^9/L", "SLE, steroid effect"],
         ["Platelets", "Under 140 x 10^9/L", "SLE, ITP, dengue, hypersplenism"],
         ["Eosinophils", "Unexplained rise over 0.5 x 10^9/L", "Parasites, drug hypersensitivity (DRESS)"],
-        ["ALT or AST", "Over 100 U/L", "MASLD, alcohol, viral hepatitis, ATT, statins"],
+        ["ALT or AST", "Over 100 U/L (or over 3 times the limit)", "MASLD, alcohol, viral hepatitis, ATT, statins"],
         ["Albumin", "Unexplained fall under 35 g/L", "Nephrotic syndrome, active disease, malnutrition"],
         ["MCV", "Over 105 fL", "B12 or folate deficiency, alcohol, hypothyroidism"],
         ["Creatinine", "Rise over 30% over 12 months or eGFR under 60", "NSAIDs, dehydration, ciclosporin, lupus nephritis"],
@@ -351,7 +351,7 @@ topics.push({
       ],
       answer: 0,
       explanation:
-        "400 mg in a 50 kg woman is 8 mg/kg, above the 5 mg/kg actual body weight ceiling, and she is past 5 years of use, so annual screening with SD-OCT plus automated visual fields is due (and the dose should be reduced). Retinopathy is asymptomatic until irreversible, so waiting for symptoms is wrong; fundus photography misses early damage; and normal renal function does not defer screening beyond 5 years.",
+        "400 mg in a 50 kg woman is 8 mg/kg, above the 5 mg/kg actual body weight ceiling, and she is past 5 years of use, so annual screening with SD-OCT plus automated visual fields is due (AAO 2025 now puts OCT with autofluorescence first; and the dose should be reduced). Retinopathy is asymptomatic until irreversible, so waiting for symptoms is wrong; fundus photography misses early damage; and normal renal function does not defer screening beyond 5 years.",
       difficulty: "moderate",
     },
     {

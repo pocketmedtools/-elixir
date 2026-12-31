@@ -197,7 +197,7 @@ topics.push({
         "**CLTI**: without revascularisation, about **25% need major amputation and 25% die within 1 year**. [GVG 2019]",
         "**Refer urgently** (same day): spreading infection or sepsis, wet gangrene, rest pain or **ABPI below 0.5**, suspected necrotising fasciitis, suspected Charcot foot, and any ulcer with features of malignancy. [IWGDF 2023]",
         "**Refer routinely**: ulcer **not healing (under 40-50% reduction) in 4-6 weeks** of good care, ABPI below 0.8 or above 1.40, need for venous ablation, suspected vasculitis or pyoderma, and recurrent ulcers. [ESVS 2022]",
-        "**Follow-up**: measure and photograph the ulcer **every 1-2 weeks**, review dressing choice every visit, reassess **ABPI every 3-6 months** in those on compression, and recheck the cause if no progress at 4 weeks. [ESVS 2022]",
+        "**Follow-up**: measure and photograph the ulcer **every 1-2 weeks**, review dressing choice every visit, reassess **ABPI every 6-12 months** in those on compression (6-monthly if under 1.0, at once if pain, colour or the ulcer worsens), and recheck the cause if no progress at 4 weeks. [Standard teaching]",
         "**Prevent recurrence of venous ulcers**: lifelong **class 2-3 compression stockings (about 20-40 mmHg)**, weight control, exercise and superficial venous ablation. [ESVS 2022]",
         "**Diabetic foot prevention**: annual foot screen under **NP-NCD**, risk stratification (IWGDF 0-3), daily self-inspection, never barefoot, **therapeutic footwear** for those with previous ulcer. [IWGDF 2023]",
         "**Leprosy self-care**: daily **soak, scrape, oil**, protective footwear and early reporting of new numbness through **NLEP** and the ASHA. [NLEP 2023]",

@@ -567,7 +567,7 @@ topics.push({
         "**India performs the third-highest number of transplants in the world** (after the USA and China), about **18,000 in 2023**, but roughly **85% are from living donors**. [NOTTO Annual Report 2023]",
         "India's **deceased donation rate is under 1 per million population (pmp)**, compared with about **48-49 pmp in Spain**, the world leader. [IRODaT 2023]",
         "An estimated **1.5-2 lakh** Indians develop end-stage kidney disease each year, and only a small fraction receive a transplant - most waitlisted patients die on dialysis or without a liver or heart. [MoHFW/NOTTO]",
-        "**Road traffic accidents** cause about 1.7 lakh deaths a year in India, and many head-injury deaths in ICUs are potential brainstem-dead donors that are never identified or declared. [MoRTH Road Accidents in India 2022]",
+        "**Road traffic accidents** cause about 1.7-1.85 lakh deaths a year in India (1.85 lakh in 2025), and many head-injury deaths in ICUs are potential brainstem-dead donors that are never identified or declared. [MoRTH Road Accidents in India 2022]",
         "**Tamil Nadu, Telangana, Karnataka, Maharashtra and Gujarat** lead deceased donation, driven by state transplant authorities and mandatory brain death declaration orders. [NOTTO Annual Report 2023]",
       ],
     },

@@ -140,7 +140,7 @@ topics.push({
         "**IOP monitoring on topical steroids**: at **2-4 weeks** after starting, then **every 4-6 weeks** while treatment continues; sooner in children and known responders. [Kanski 10e]",
         "**Corneal scraping** with Gram stain, **KOH 10% wet mount** (fungal hyphae) and culture before starting antimicrobials for a significant ulcer - KOH mount is the cheapest high-yield test in an Indian district hospital. [AAO PPP Bacterial Keratitis 2023]",
         "**Gonioscopy** to confirm an open angle and **disc OCT and automated perimetry** to stage steroid-induced glaucomatous damage. [AAO PPP 2020]",
-        "**Hydroxychloroquine screening**: **SD-OCT plus automated fields** (10-2 white; **24-2 or 30-2 in Asian patients**, whose damage is often **pericentral**), with fundus autofluorescence or multifocal ERG as supporting tests. [AAO 2016; ACR-AAO joint statement 2022]",
+        "**Hydroxychloroquine screening**: **SD-OCT plus wide-field autofluorescence** are the main tests since AAO 2025; **visual fields** and multifocal ERG now confirm (AAO 2016 used SD-OCT plus fields). In **Asian patients** damage is often **pericentral**, so use wide scans and a 24-2 or 30-2 field. [AAO 2025; AAO 2016]",
         "**Ethambutol**: baseline acuity and **colour vision (Ishihara)** then monthly checks; optic neuropathy risk rises with dose over 15 mg/kg and in CKD. [NTEP Guidelines 2021]",
         "**Blood glucose** if PSC cataract or steroid use in a diabetic, and **ECG/pulse** before timolol in the elderly. [Harrison 22e]",
       ],
@@ -206,7 +206,7 @@ topics.push({
         "**Refer the same day**: a red eye with **reduced vision, pain, photophobia, ciliary flush, corneal staining or opacity, irregular pupil or raised IOP** - before any steroid. [ICMR STW Ophthalmology]",
         "**Patients on topical steroid**: IOP at **2-4 weeks**, then **every 4-6 weeks**; children every 2-4 weeks; known responders more often. [Kanski 10e]",
         "**Long-term systemic steroid** (over 3 months, or high dose): annual eye examination for IOP and PSC; earlier if diabetic or glaucoma suspect. [AAO BCSC 2024]",
-        "**Hydroxychloroquine**: baseline fundus examination **within the first year**, then **annual screening after 5 years**, earlier and yearly if dose over 5 mg/kg, CKD, tamoxifen or pre-existing maculopathy. [AAO 2016; ACR-AAO joint statement 2022]",
+        "**Hydroxychloroquine**: baseline fundus examination **within the first year**, then **annual screening after 5 years**, earlier and yearly if dose over 5 mg/kg, CKD, tamoxifen or pre-existing maculopathy. [AAO 2016; AAO 2025]",
         "**Ethambutol** under NTEP: ask about vision at every visit and **stop the drug at the first sign of blurring or colour defect**, then refer. [NTEP Guidelines 2021]",
         "**Before cataract surgery**, tell the surgeon about **tamsulosin or other alpha-1 blockers** (intraoperative floppy iris syndrome) - stopping them does not remove the risk. [AAO BCSC 2024]",
         "Document drug, strength, frequency, **stop date** and taper on every eye prescription; review adherence and technique at each visit. [RCOphth]",
@@ -305,7 +305,7 @@ topics.push({
       heading: "Systemic drugs with ocular toxicity",
       columns: ["Drug", "Ocular effect", "Risk factor / threshold", "Screening or action"],
       rows: [
-        ["Hydroxychloroquine", "Bull's-eye (paracentral or pericentral) maculopathy", "Over 5 mg/kg real weight/day; over 5 years; CKD; tamoxifen", "Baseline within year 1, annual after 5 years; SD-OCT plus fields"],
+        ["Hydroxychloroquine", "Bull's-eye (paracentral or pericentral) maculopathy", "Over 5 mg/kg real weight/day; over 5 years; CKD; tamoxifen", "Baseline within year 1, annual after 5 years; SD-OCT plus autofluorescence, fields to confirm"],
         ["Ethambutol", "Retrobulbar optic neuropathy, central scotoma, red-green defect", "Over 15 mg/kg/day; CKD", "Monthly acuity and colour check; stop at first symptom"],
         ["Corticosteroids (any route)", "Ocular hypertension, glaucoma, PSC cataract", "Dose, duration, responder status", "IOP and lens check"],
         ["Topiramate, acetazolamide, hydrochlorothiazide", "Bilateral angle closure by ciliochoroidal effusion; myopic shift", "First 2 weeks of therapy", "Stop drug; cycloplegics, steroids; no iridotomy"],
@@ -407,7 +407,7 @@ topics.push({
       ],
       answer: 2,
       explanation:
-        "AAO (2016) and the 2022 ACR-AAO joint statement set the ceiling at 5 mg/kg real body weight per day; 400 mg in a 50 kg woman is 8 mg/kg, so her risk is high and she is already past the 5-year point at which annual screening must start. The objective tests are SD-OCT plus automated fields (24-2 or 30-2 as well in Asian patients, whose damage is often pericentral). The old 6.5 mg/kg ideal-weight rule was abandoned; symptoms appear only after irreversible damage; Amsler grid is too insensitive.",
+        "AAO (2016) and the 2022 ACR-AAO joint statement set the ceiling at 5 mg/kg real body weight per day; 400 mg in a 50 kg woman is 8 mg/kg, so her risk is high and she is already past the 5-year point at which annual screening must start. The objective tests in AAO 2016 are SD-OCT plus automated fields (24-2 or 30-2 as well in Asian patients, whose damage is often pericentral); AAO 2025 puts OCT with autofluorescence first and uses fields to confirm. The old 6.5 mg/kg ideal-weight rule was abandoned; symptoms appear only after irreversible damage; Amsler grid is too insensitive.",
       difficulty: "moderate",
     },
     {

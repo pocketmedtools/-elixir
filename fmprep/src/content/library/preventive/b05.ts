@@ -39,7 +39,7 @@ topics.push({
         "Globally injuries kill about **4.4 million people a year (about 8% of all deaths)**; unintentional injuries account for roughly 3.16 million and violence-related for 1.25 million. [WHO Injuries fact sheet 2024]",
         "**Road traffic deaths were about 1.19 million in 2021**, a **5% fall since 2010**, and road injury is the **leading cause of death for people aged 5-29 years**. [WHO Global Status Report on Road Safety 2023]",
         "**About 92% of road deaths occur in low- and middle-income countries**, which hold only about 60% of the world's vehicles, and **more than half of those killed are vulnerable road users** - pedestrians (23%), two- and three-wheeler riders (21%), cyclists (6%) and micromobility users (3%). [WHO GSRRS 2023]",
-        "**India**: MoRTH recorded **4,80,583 road accidents, 1,72,890 deaths and 4,62,825 injuries in 2023** - the highest absolute number of road deaths of any country, about 11% of the global total. [MoRTH Road Accidents in India 2023]",
+        "**India**: the latest MoRTH report gives **5,03,945 road accidents and 1,84,769 deaths in 2025** (1.85 lakh, the highest ever). The **2023** report gave 4,80,583 accidents, 1,72,890 deaths and 4,62,825 injuries. India has the highest absolute number of road deaths of any country. [MoRTH 2025 report; MoRTH 2023]",
         "In India **two-wheeler riders are the largest group of victims (about 44-45% of deaths)**, followed by **pedestrians (about 20%)**; **about two-thirds of victims are aged 18-45**, the economically productive group. [MoRTH 2022-2023]",
         "**Over-speeding accounts for about 70% of road deaths** in India, and non-use of helmets and seat belts was linked to about **50,000 and 16,700 deaths** respectively in 2022. [MoRTH Road Accidents in India 2022]",
         "**NCRB** recorded about **4.3 lakh accidental deaths in 2022** from all causes (traffic, drowning, falls, fire, electrocution, poisoning, snakebite); its traffic count differs slightly from MoRTH because the sources and definitions differ. [NCRB ADSI 2022]",
@@ -222,10 +222,10 @@ topics.push({
       points: [
         "**WHO Global Status Report on Road Safety 2023**: road deaths **1.19 million in 2021**, a 5% fall since 2010, with **10 countries cutting deaths by over 50%**; India's deaths rose over the same period. [WHO GSRRS 2023]",
         "**WHO Global Report on Drowning Prevention 2024**: about **300,000 drowning deaths in 2021**, a 38% fall in the age-standardised rate since 2000, but still a leading child killer. [WHO 2024]",
-        "**Cashless Treatment of Road Accident Victims Scheme 2025** (notified May 2025 under Section 162): treatment up to **Rs 1.5 lakh per victim for up to 7 days** from the accident at designated hospitals, implemented through the National Health Authority. [MoRTH 2025]",
+        "**PM RAHAT**, launched in **February 2026**, is the current name of the Cashless Treatment of Road Accident Victims Scheme (notified May 2025 under Section 162): treatment up to **Rs 1.5 lakh per victim for up to 7 days** from the accident at designated hospitals, implemented through the National Health Authority. [MoRTH 2025; PM RAHAT 2026]",
         "**Bharat NCAP** (launched August 2023, effective October 2023) gives **crash-test star ratings** for cars up to 3.5 tonnes, adding a vehicle-safety pillar to Indian prevention. [MoRTH 2023]",
         "**Bharatiya Nyaya Sanhita 2023** (in force 1 July 2024) replaced IPC 304A with **Section 106** for death by negligence; the stricter **hit-and-run clause 106(2) (up to 10 years) was held in abeyance** after the January 2024 transporters' protest. [BNS 2023]",
-        "**MoRTH Road Accidents in India 2023** (published 2025): **1,72,890 deaths**, a rise of about 2.6% over 2022, with two-wheelers and pedestrians still the main victims. [MoRTH 2025]",
+        "**MoRTH Road Accidents in India 2025**: **1,84,769 deaths**, up about 4.3% on 2024 and from 1,72,890 in 2023, with two-wheelers and pedestrians still the main victims. [MoRTH 2025 report]",
         "**USPSTF 2024 falls prevention**: exercise interventions for adults 65 and over at increased risk (grade B), multifactorial intervention offered selectively (grade C); NAP-SE 2024 adds snakebite as a national injury priority. [USPSTF 2024; MoHFW 2024]",
         "**The Rah-Veer (Good Samaritan) reward** for taking a victim to hospital within the golden hour was raised from Rs 5,000 to **Rs 25,000 in 2025**. [MoRTH 2025]",
       ],
@@ -234,7 +234,7 @@ topics.push({
       heading: "Exam and viva angle",
       points: [
         "The DNB FM PYQ asks **types of accidents, risk factors for RTA, the Haddon matrix and prevention** - draw the **3 x 4 matrix filled with road examples** and you have most of the marks. [DNB FM PYQ]",
-        "Always open with the **definition, the global (WHO 2023) and Indian (MoRTH 2023) figures**, and the phrase **injuries are predictable and preventable**. [Park 28e]",
+        "Always open with the **definition, the global (WHO 2023) and Indian (MoRTH 2025) figures**, and the phrase **injuries are predictable and preventable**. [Park 28e]",
         "**Common mistake**: listing only education - the evidence says **engineering and enforcement work better than education alone**; the Safe System approach accepts human error. [WHO Global Plan 2021-2030]",
         "**Viva**: legal blood alcohol limit in India - **30 mg/100 mL**; Good Samaritan section - **134A**; golden hour cashless - **Section 162**; helmet reduces head injury by **69%**; leading victim group - **two-wheeler riders**. [MV Act 2019]",
         "**Viva**: what is the agent of injury? - **energy** (Gibson and Haddon); name the five child killers - **road, drowning, burns, falls, poisoning**. [WHO 2008]",
@@ -326,7 +326,7 @@ topics.push({
       columns: ["Item", "Value", "Source"],
       rows: [
         ["Global road deaths", "1.19 million (2021); leading killer aged 5-29", "WHO GSRRS 2023"],
-        ["India road deaths", "1,72,890 (2023); 4,80,583 accidents", "MoRTH 2023"],
+        ["India road deaths", "1,84,769 (2025); 5,03,945 accidents. In 2023: 1,72,890", "MoRTH 2025 and 2023"],
         ["Legal blood alcohol (India)", "30 mg per 100 mL blood", "MV Act Section 185"],
         ["WHO recommended BAC limit", "0.05 g/dL general; 0.02 g/dL young/novice", "WHO GSRRS 2023"],
         ["Major trauma", "ISS above 15", "ATLS 11e"],
@@ -352,7 +352,7 @@ topics.push({
     "**Pre-event, event, post-event = primary, secondary, tertiary prevention** - one line that earns the mark.",
     "**4 Es**: Education, Enforcement, Engineering, Emergency care - engineering and enforcement beat education alone.",
     "**Safe System / Vision Zero**: people make mistakes, so design the system so that no mistake is fatal.",
-    "**India numbers to quote**: about 1.73 lakh road deaths (2023), two-wheelers about 45%, pedestrians about 20%, over-speeding about 70%.",
+    "**India numbers to quote**: about 1.85 lakh road deaths (2025; 1.73 lakh in 2023), two-wheelers about 45%, pedestrians about 20%, over-speeding about 70%.",
     "**Helmet 69/42**: cuts head injury 69% and death 42%; **seat belt 45-50%** front, 25% rear.",
     "**Section 134A** = Good Samaritan; **Section 162** = golden-hour cashless; **Section 185** = drink driving, 30 mg/100 mL.",
     "**Trimodal death** - minutes (prevention only), golden hour (trauma care), days (ICU and infection control).",
@@ -432,7 +432,7 @@ topics.push({
         "Classify accidents. Describe the epidemiology and risk factors of road traffic accidents in India. Explain the Haddon matrix and outline the measures for prevention of road traffic injuries.",
       openingLines: [
         "An accident is an unpremeditated event resulting in recognisable damage; an injury is tissue damage from acute exposure to energy beyond the body's tolerance - injuries are predictable and preventable.",
-        "Road traffic injury killed 1.19 million people worldwide in 2021 (WHO 2023) and 1,72,890 in India in 2023 (MoRTH), making it the leading cause of death at ages 5-29.",
+        "Road traffic injury killed 1.19 million people worldwide in 2021 (WHO 2023) and 1,84,769 in India in 2025 (MoRTH; 1,72,890 in 2023), making it the leading cause of death at ages 5-29.",
       ],
       answer: [
         {
@@ -446,7 +446,7 @@ topics.push({
         {
           heading: "Epidemiology in India",
           points: [
-            "2023: 4,80,583 accidents, 1,72,890 deaths, 4,62,825 injured (MoRTH); about 11% of global road deaths.",
+            "2025: 5,03,945 accidents, 1,84,769 deaths (MoRTH). 2023: 4,80,583 accidents, 1,72,890 deaths.",
             "Two-wheeler riders about 45% and pedestrians about 20% of deaths; two-thirds aged 18-45; men predominate.",
             "Over-speeding linked to about 70% of deaths; non-use of helmets about 50,000 deaths (2022).",
           ],
@@ -558,7 +558,7 @@ topics.push({
     "World Health Organization. Global Report on Drowning Prevention 2024",
     "Park K. Park's Textbook of Preventive and Social Medicine, 28th edition, 2025",
     "American College of Surgeons. Advanced Trauma Life Support (ATLS), 11th edition",
-    "Motor Vehicles (Amendment) Act 2019 and MoRTH Cashless Treatment of Road Accident Victims Scheme 2025",
+    "Motor Vehicles (Amendment) Act 2019 and MoRTH Cashless Treatment of Road Accident Victims Scheme 2025 (PM RAHAT since February 2026)",
     "Haddon W Jr. Advances in the epidemiology of injuries as a basis for public policy. Public Health Reports 1980;95:411-421",
   ],
 });

@@ -675,7 +675,7 @@ topics.push({
         "**Malignant hypertension**: add **haemoglobin, platelets, peripheral smear for schistocytes, LDH, haptoglobin** (thrombotic microangiopathy), **urinalysis**, troponin, chest X-ray, and **CT/MRI brain** if neurological signs (PRES, stroke). [ESH 2023]",
         "Screen for **secondary hypertension** in malignant hypertension, young onset (under 40) or resistant hypertension: **aldosterone-renin ratio, plasma or urine metanephrines, renal ultrasound and renal artery Doppler/CT angiography**, thyroid function. [ESH 2023]",
         "Other systemic retinopathies: **CBC and smear** (anaemia, leukaemia), **haemoglobin electrophoresis/HPLC** (sickle cell), **HIV serology and CD4 count**, **ANA/anti-dsDNA and antiphospholipid antibodies**, **serum protein electrophoresis and viscosity**, blood cultures and echocardiography for Roth spots. [Harrison 22e]",
-        "**Hydroxychloroquine screening**: **SD-OCT plus automated fields** - **10-2** in most patients and **24-2 or 30-2 in Asian patients** for the pericentral pattern; multifocal ERG and fundus autofluorescence if equivocal. [AAO 2016]",
+        "**Hydroxychloroquine screening**: **SD-OCT plus wide-field autofluorescence** first since AAO 2025; **visual fields** (24-2 or 30-2 in Asian patients for the pericentral pattern) and multifocal ERG confirm. AAO 2016 used SD-OCT plus fields. [AAO 2025; AAO 2016]",
       ],
     },
     {
@@ -750,7 +750,7 @@ topics.push({
         "**AHA/ACC 2025** guideline keeps stage 1 at 130-139/80-89 and target **under 130/80**, uses the **PREVENT** risk equations, and keeps the stepwise BP reduction for emergencies. [AHA/ACC 2025]",
         "**WHO 2021** pharmacological guideline: start drugs at **140/90** (130 systolic with CVD, diabetes or CKD), prefer **single-pill combinations**, and review monthly until controlled. [WHO 2021]",
         "**India**: IHCI state protocols and **ICMR Standard Treatment Workflows** standardise amlodipine-telmisartan-chlorthalidone; the '75 by 25' NP-NCD initiative launched in 2023. [IHCI; MoHFW 2023]",
-        "**AAO hydroxychloroquine recommendations** (revised 2016, still current): 5 mg/kg real weight, annual screening after 5 years, 24-2/30-2 fields for Asians. [AAO 2016]",
+        "**AAO hydroxychloroquine recommendations** were revised in **2025**: OCT with autofluorescence became the main tests and fields confirm. The 5-year start for yearly screening in low-risk patients stays; the 2016 version gave the 5 mg/kg real weight limit. [AAO 2025; AAO 2016]",
         "**Retinal imaging with AI** (vessel calibre, 'retinal age gap') is under study for cardiovascular risk; not yet guideline-endorsed for grading hypertensive retinopathy. [ESC 2024]",
       ],
     },
@@ -813,7 +813,7 @@ topics.push({
         ["Hyperviscosity", "Dilated sausage-shaped veins, CRVO-like haemorrhages", "Serum viscosity, SPEP; plasmapheresis"],
         ["SLE / antiphospholipid", "Cotton-wool spots, vaso-occlusion, choroidopathy", "Treat active lupus; anticoagulate APS occlusions"],
         ["Purtscher / Terson", "Cotton-wool spots and Purtscher flecken / vitreous haemorrhage with SAH", "Treat cause; ophthalmology review"],
-        ["Hydroxychloroquine", "Bull's eye (Asians pericentral) maculopathy", "Dose 5 mg/kg or less; OCT + fields annually after 5 years"],
+        ["Hydroxychloroquine", "Bull's eye (Asians pericentral) maculopathy", "Dose 5 mg/kg or less; OCT + autofluorescence annually after 5 years, fields to confirm"],
       ],
     },
     {
@@ -913,7 +913,7 @@ topics.push({
       ],
       answer: 1,
       explanation:
-        "AAO advises annual SD-OCT plus automated fields after 5 years of use, and in Asian patients the toxicity is often pericentral, so a 24-2 or 30-2 field is added to the usual 10-2. Colour plates are insensitive, angiography is not a screening test, and the safe-dose threshold is 5 mg/kg real body weight, not a fixed 400 mg/day, with screening still required.",
+        "AAO advises annual SD-OCT plus automated fields after 5 years of use, and in Asian patients the toxicity is often pericentral, so a 24-2 or 30-2 field is added to the usual 10-2. The 2025 revision puts OCT with autofluorescence first and keeps fields to confirm. Colour plates are insensitive, angiography is not a screening test, and the safe-dose threshold is 5 mg/kg real body weight, not a fixed 400 mg/day, with screening still required.",
       difficulty: "hard",
     },
   ],

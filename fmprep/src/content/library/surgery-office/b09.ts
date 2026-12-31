@@ -145,7 +145,7 @@ topics.push({
         "**Haemostasis** by pressure, **bipolar cautery** (preferred near pacemakers) or ligation; meticulous haemostasis prevents haematoma, the commonest early complication. [Rook's 10e]",
         "**Closure**: undermine in the correct plane, then **buried deep dermal absorbable sutures** (polyglactin 910, 3-0/4-0 trunk, 5-0 face) followed by skin sutures - **5-0/6-0 nylon on the face, 4-0 on limbs, 3-0/4-0 on trunk and back**, or a subcuticular suture. [Bailey and Love 28e]",
         "**Dog-ear correction**: extend the ellipse, or remove the cone as a **hockey-stick**, **M-plasty** (shortens the scar near eyelid or lip) or **rule of halves** for unequal edges. [Rook's 10e]",
-        "**Suture removal**: **face 5 days**, neck 5-7, scalp 7-10, upper limb 10-14, trunk 10-14, **back and lower limb 14 days**; support with adhesive strips afterwards. [Bailey and Love 28e]",
+        "**Suture removal**: **face 5 days**, neck 5-7, scalp 7-10, upper limb 7-10 (up to 14 over a joint or under tension), trunk 10-14, **back and lower limb 14 days**; support with adhesive strips afterwards. [Bailey and Love 28e]",
         "**Aftercare**: keep dry for **24-48 hours**, then gentle washing; **plain petrolatum** is as good as topical antibiotic ointment for clean wounds and avoids contact allergy; analgesia with paracetamol 1 g 6-hourly (max 4 g/day). [Rook's 10e]",
         "**Antibiotics are not routinely needed** for clean skin excision; consider prophylaxis only for excisions below the knee, groin, wedge excisions of ear or lip, extensive flaps or grafts, or in infected skin. [AAD Advisory 2008]",
       ],
@@ -322,7 +322,7 @@ topics.push({
     "**Biopsy the edge of an ulcer**, not the slough at the centre.",
     "**Every specimen goes to histology, and every report is read** - the results loop prevents missed melanoma.",
     "**Do not stop aspirin or warfarin** for skin surgery (CHEST 2022).",
-    "Suture removal: **face 5, scalp 7-10, trunk and arms 10-14, back and legs 14 days**.",
+    "Suture removal: **face 5, scalp 7-10, arms 7-10, trunk 10-14, back and legs 14 days**.",
   ],
   mcqs: [
     {

@@ -214,7 +214,7 @@ topics.push({
         "**ADA Standards of Care 2026** keep the diagnostic thresholds unchanged and reiterate that HbA1c must be interpreted against **red-cell turnover and haemoglobin variants**. [ADA 2026]",
         "**ADA 2025-2026** formalise **presymptomatic type 1 (stages 1 and 2)**, recommend antibody screening of relatives, and monitoring schedules for antibody-positive people. [ADA 2026]",
         "**IDF 2024 position statement**: 1-hour post-load glucose **155 mg/dL** (intermediate hyperglycaemia) and **209 mg/dL** (diabetes) as a cheaper, more sensitive test - not yet adopted by ADA or WHO. [IDF 2024]",
-        "**IDF 2025**: malnutrition-related diabetes named **type 5 diabetes**, with an international working group to define criteria - highly relevant to rural India. [IDF 2025]",
+        "**IDF 2025**: malnutrition-related diabetes named **type 5 diabetes**, with an international working group to define criteria - highly relevant to rural India. ADA 2027 also lists malnutrition-related diabetes as a distinct type. [IDF 2025; ADA 2027]",
         "**ICMR-INDIAB 2023** updated Indian prevalence to **11.4% diabetes, 15.3% prediabetes**; **NCD-RisC (Lancet 2024)** estimated over a quarter of the world's adults with diabetes live in India, with low treatment coverage. [ICMR-INDIAB 2023]",
         "**ADA/EASD 2021 consensus on type 1 in adults** gave the antibody-first, then C-peptide algorithm now used worldwide for unclear adult diabetes. [ADA/EASD 2021]",
         "**RSSDI-ESI 2022 clinical practice recommendations** endorse HbA1c for diagnosis in India only with an NGSP-certified method and after excluding anaemia and haemoglobinopathy. [RSSDI 2022]",
@@ -634,7 +634,7 @@ topics.push({
     {
       heading: "Investigations and monitoring targets",
       points: [
-        "**HbA1c** every **3 months**; target **under 7%** for most children and adults, **under 6.5%** if achievable without hypoglycaemia, and looser (under 7.5-8%) with unawareness or limited resources. [ISPAD 2022]",
+        "**HbA1c** every **3 months**; target **under 7%** for most adults. For children **ISPAD 2024** sets **6.5% or less** where sensors or automated insulin make it safe and not a burden, otherwise **7% or less** (the ISPAD 2022 target); looser (under 7.5-8%) with unawareness or limited resources. [ISPAD 2022; ISPAD 2024]",
         "**CGM targets**: time in range (70-180 mg/dL) **over 70%**, time below 70 **under 4%**, time below 54 **under 1%** (see the Glucose monitoring topic). [International TIR Consensus 2019]",
         "**SMBG**: at least **4-6 times a day** (before meals, bedtime) and more with exercise, illness or driving if no CGM. [ADA 2026]",
         "**Blood ketone (beta-hydroxybutyrate)**: under 0.6 mmol/L normal; **0.6-1.4 raised**; **1.5-2.9 high risk of DKA**; **3.0 or more** - DKA likely, urgent care. [ISPAD 2022]",
@@ -663,7 +663,7 @@ topics.push({
         "**Before exercise** aim for glucose **126-180 mg/dL**; if under 90, take **10-20 g carbohydrate** and delay; if over 270, check ketones and **do not exercise if blood ketone is 1.5 mmol/L or more**. [Exercise in T1D consensus 2017]",
         "**Reduce the pre-exercise meal bolus by 25-75%** if exercising within 90 minutes of eating, take **30-60 g carbohydrate per hour** during prolonged exercise, and reduce bedtime basal by about **20%** after afternoon or evening exercise to prevent **nocturnal hypoglycaemia**. [Exercise in T1D consensus 2017]",
         "**Sick-day rule 1: never stop basal insulin**, even if not eating - illness raises insulin needs. [ISPAD 2022]",
-        "**Rule 2**: check glucose every **2-3 hours** and **ketones** whenever glucose is over 250 mg/dL or the patient vomits. [ISPAD 2022]",
+        "**Rule 2**: check glucose every **1-2 hours** in a sick child (every 3-4 hours at the least, day and night) and **ketones every 2-4 hours**, always if glucose is over 250 mg/dL or there is vomiting. [Standard teaching]",
         "**Rule 3 - extra rapid insulin by ketones**: blood ketone **0.6-1.4** give **5-10% of TDD**; **1.5-2.9** give **10-20% of TDD**; repeat every 2-3 hours; **3.0 or more** - seek urgent care. [ISPAD 2022]",
         "**Rule 4**: fluids hourly - sugar-free if glucose is high, **sugar-containing (ORS, juice) if glucose is under 180** so insulin can continue without hypoglycaemia. [ISPAD 2022]",
         "**Rule 5 - go to hospital**: persistent vomiting, ketones rising or **3.0 or more**, deep breathing, abdominal pain, drowsiness, age under 2, or a carer unable to cope. [ISPAD 2022]",
@@ -724,7 +724,7 @@ topics.push({
       points: [
         "**ADA 2026**: **CGM from diagnosis** for everyone with type 1, and **AID offered to all with type 1** who can use it safely, including young children and pregnancy. [ADA 2026]",
         "**ADA 2025-2026**: consider **teplizumab** for stage 2 type 1 in those 8 and over; follow antibody-positive relatives with HbA1c or glucose every 6-12 months. [ADA 2026]",
-        "**ISPAD 2022**: HbA1c target **under 7%** for children (rather than 7.5%) with TIR over 70% as the CGM goal. [ISPAD 2022]",
+        "**ISPAD 2024**: HbA1c **6.5% or less** for children who can reach it safely with technology, otherwise **7% or less** as in ISPAD 2022, with TIR over 70% as the CGM goal. [ISPAD 2022; ISPAD 2024]",
         "**ICMR Guidelines for Management of Type 1 Diabetes 2022** give Indian-adapted carb exchanges, insulin storage without refrigeration, school care and low-cost regimens. [ICMR T1D Guidelines 2022]",
         "**ADA 2024 hyperglycaemic crises consensus**: DKA diagnosis now accepts **beta-hydroxybutyrate 3.0 mmol/L or more** and glucose 200 or more, or known diabetes, to catch euglycaemic DKA. [ADA 2024 hyperglycaemic crises consensus]",
         "**Weekly insulin icodec**: not recommended for type 1 (excess hypoglycaemia in ONWARDS 6). [ADA 2026]",
@@ -735,7 +735,7 @@ topics.push({
       heading: "Exam and viva angle",
       points: [
         "Viva: \"**Calculate the bolus**\" - know the **500 and 1800 rules** and do one worked example aloud.",
-        "Viva: \"**What are sick-day rules?**\" - never stop insulin, check glucose and ketones 2-3 hourly, extra 10-20% of TDD by ketones, fluids, when to come in.",
+        "Viva: \"**What are sick-day rules?**\" - never stop insulin, check glucose 1-2 hourly (3-4 hourly at the least) and ketones 2-4 hourly, extra 10-20% of TDD by ketones, fluids, when to come in.",
         "Common mistake: **stopping insulin when a child is vomiting and not eating** - the commonest preventable cause of DKA.",
         "Common mistake: increasing evening insulin for high fasting glucose **without excluding nocturnal hypoglycaemia**.",
         "Remember the **honeymoon**: needs fall below 0.5 units/kg/day in the first months - reduce doses, do not stop insulin.",
@@ -772,7 +772,7 @@ topics.push({
       heading: "Sick-day insulin by blood ketones (ISPAD 2022)",
       columns: ["Blood ketone (mmol/L)", "Meaning", "Extra rapid insulin", "Action"],
       rows: [
-        ["Under 0.6", "Normal", "Usual correction only", "Glucose 2-3 hourly"],
+        ["Under 0.6", "Normal", "Usual correction only", "Glucose 1-2 hourly"],
         ["0.6-1.4", "Raised", "5-10% of TDD", "Recheck glucose and ketones in 2 hours; fluids"],
         ["1.5-2.9", "High risk of DKA", "10-20% of TDD", "Recheck in 2 hours; call the team"],
         ["3.0 or more", "DKA likely", "10-20% of TDD while arranging transfer", "Hospital now"],
@@ -898,7 +898,7 @@ topics.push({
         "A 10-year-old boy is newly diagnosed with type 1 diabetes without ketoacidosis. Outline his management, including insulin regimen, carbohydrate counting, monitoring, sick-day rules and school care.",
       openingLines: [
         "Type 1 diabetes is autoimmune absolute insulin deficiency; management is lifelong physiological insulin replacement with education of the child and family as its foundation.",
-        "Goals (ISPAD 2022): HbA1c under 7%, time in range over 70%, normal growth and school life, no severe hypoglycaemia or DKA.",
+        "Goals (ISPAD 2024): HbA1c 6.5% or less with technology, otherwise 7% or less; time in range over 70%, normal growth and school life, no severe hypoglycaemia or DKA.",
       ],
       answer: [
         {
@@ -979,7 +979,7 @@ topics.push({
           heading: "Rules",
           points: [
             "Never stop basal insulin.",
-            "Glucose every 2-3 hours; ketones if glucose over 250 or vomiting.",
+            "Glucose every 1-2 hours (3-4 hourly at the least); ketones every 2-4 hours, always if glucose is over 250 or vomiting.",
             "Fluids hourly - sugar-containing if glucose under 180.",
             "Treat the illness (fever, infection).",
           ],
@@ -1125,7 +1125,7 @@ topics.push({
         "**HbA1c lower than GMI/SMBG** suggests haemolysis, recent bleeding or transfusion, CKD with ESA, pregnancy, G6PD deficiency or a haemoglobin variant. [ADA 2026]",
         "**Faulty SMBG technique**: unwashed fingers (fruit sugar gives falsely high), expired or heat-damaged strips, wrong code, and altitude or haematocrit effects. [ADA 2026]",
         "**Sensor error** vs real hypoglycaemia: confirm low CGM values with a **finger-prick** if symptoms do not match or before treating at night when compression is likely. [ADA 2026]",
-        "Use **fructosamine** (2-3 week average) or **glycated albumin** when HbA1c is unreliable; both are affected by low albumin and nephrotic syndrome. [Harrison 22e]",
+        "Use **fructosamine** (2-3 week average) or **glycated albumin** when HbA1c is unreliable; both are affected by low albumin and nephrotic syndrome. ADA 2027 also accepts the CGM-derived **GMI** as an alternative. [Harrison 22e; ADA 2027]",
       ],
     },
     {

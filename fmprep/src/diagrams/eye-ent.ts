@@ -560,7 +560,7 @@ const diagrams: DiagramSet = {
         },
         {
           label: "Preterm under 34 weeks or under 2000 g",
-          detail: "ROP screening at 4 weeks of age or 31 weeks post-menstrual age, whichever is later",
+          detail: "ROP screening by 4 weeks of age (day 30), or by day 20 if under 28 weeks or 1200 g",
           tone: "warn",
         },
         {

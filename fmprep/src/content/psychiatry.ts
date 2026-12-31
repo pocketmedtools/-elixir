@@ -94,7 +94,7 @@ topics.push({
         "Risk multipliers: **male sex**, age over 60 or under 25, living alone, recent loss or humiliation - men use more lethal methods. [NCRB 2022]",
         "Further multipliers: unemployment or debt, chronic pain, alcohol or substance use - **intoxication removes restraint on a plan**. [WHO mhGAP 2.0 2016]",
         "Further multipliers: psychosis, severe hopelessness and a family history of suicide - **hopelessness predicts better than sadness**. [WHO mhGAP 2.0 2016]",
-        "**Access to pesticides** in farming households is the one multiplier you can change - locking the store removes the commonest method. [WHO mhGAP 2.0 2016]",
+        "**Access to pesticides** in farming households is the one multiplier you can change - moving them out of the house removes the commonest method; a home lock box alone is not enough. [WHO mhGAP 2.0 2016; Pearson, Lancet 2017]",
         "Protective factors to elicit: **dependent children and religious belief against suicide** - naming them aloud strengthens them. [WHO mhGAP 2.0 2016]",
         "Also a spouse or parent who can stay with the patient - **supervision is the only protection that works tonight**. [WHO mhGAP 2.0 2016]",
         "Also protective: willingness to engage, and **a reason for living the patient can name** - one he states himself, not one you supply. [WHO mhGAP 2.0 2016]",
@@ -457,7 +457,7 @@ topics.push({
       ],
       answer: 1,
       explanation:
-        "For a first episode the antidepressant is continued for at least 6-9 months after remission - about 10-12 months of treatment in total - and then tapered over four weeks, so he needs a few more months. Abrupt stopping risks discontinuation symptoms and early relapse. Lifelong treatment is reserved for recurrent or severe episodes, not a single episode in remission. Halving and stopping within a week is too fast for sertraline. A switch to fluoxetine to ease tapering is sometimes used for venlafaxine or paroxetine withdrawal but is unnecessary here.",
+        "For a first episode the antidepressant is continued for at least 6-9 months after remission - about 10-12 months of treatment in total - and then tapered in steps over at least four weeks, so he needs a few more months. Abrupt stopping risks discontinuation symptoms and early relapse. Lifelong treatment is reserved for recurrent or severe episodes, not a single episode in remission. Halving and stopping within a week is too fast for sertraline. A switch to fluoxetine to ease tapering is sometimes used for venlafaxine or paroxetine withdrawal but is unnecessary here.",
       difficulty: "easy",
     },
     {
@@ -766,7 +766,7 @@ topics.push({
             "Judge the full effect at **8-12 weeks, not at 4** - switching early discards a drug that was never given its chance. [NICE CG113 2020]",
             "**Clonazepam 0.25 mg twice daily for a maximum of 2-4 weeks** as a bridge if attacks disable her - it covers the SSRI lag. [NICE CG113 2020]",
             "Give the benzodiazepine with a **written stop date** and a limited quantity - dependence begins with the repeat prescription. [NICE CG113 2020]",
-            "Continue the SSRI **at least 12 months after response**, then taper over 4-8 weeks - stopping early relapses about half. [NICE CG113 2020]",
+            "Continue the SSRI **at least 12 months after response**, then taper in steps over at least 4-8 weeks - stopping early relapses about half. [NICE CG113 2020]",
             "**Venlafaxine XR 75-225 mg** is second line if the SSRI fails - check the blood pressure at each visit once above 150 mg. [NICE CG113 2020]",
           ],
         },
@@ -3971,7 +3971,7 @@ const cases: ClinicalCase[] = [
         heading: "Follow-up schedule and referral criteria",
         points: [
           "Week 1: adherence, side effects, suicide enquiry, sugars; week 2: repeat the enquiry, check sodium if a thiazide has been added; week 4: PHQ-9 - expect at least a 20-30% fall; week 6-8: if less than a 50% fall, increase escitalopram to 15-20 mg; at 12 weeks, if not in remission, switch to sertraline or add mirtazapine 15 mg at night and refer.",
-          "Continue the antidepressant for 6-9 months after remission, then taper over four weeks, and screen with the PHQ-2 at every subsequent diabetes review for life.",
+          "Continue the antidepressant for 6-9 months after remission, then taper in proportional steps over at least four weeks, and screen with the PHQ-2 at every subsequent diabetes review for life.",
           "Refer the same day if active ideation, a plan or an attempt emerges, if psychotic symptoms or manic switch occur, or if he stops eating; link to the District Mental Health Programme for free medication if cost becomes a barrier.",
         ],
       },

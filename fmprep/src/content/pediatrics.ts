@@ -216,7 +216,7 @@ topics.push({
         "Discharge examination also covers the **femoral pulses**, the palate, the eyes and the spine - absent femorals are the only sign of coarctation. [Nelson 22e]",
         "A missed coarctation and a missed developmental dysplasia of the hip are classic examiner questions - both are **silent until too late**. [Nelson 22e]",
         "Follow up every low birth weight or preterm graduate for growth, hearing and development - **the deficits appear months after discharge**. [WHO 2022]",
-        "First ROP screen at **4 weeks of age or 30-31 weeks corrected, whichever is earlier** - retinal vessels can detach before the baby looks unwell. [NNF 2020]",
+        "First ROP screen by **4 weeks of age (day 30)**, or at 2-3 weeks if under 28 weeks or under 1200 g - retinal vessels can detach before the baby looks unwell. [NNF 2020]",
         "Screen for retinopathy of prematurity if **under 34 weeks or under 2000 g** - oxygen and immaturity together drive abnormal vessel growth. [NNF 2020]",
         "Use **corrected age until 2 years** when assessing preterm growth and development - judging by birth age labels a normal preterm as delayed. [WHO 2022]",
         "Register the birth, issue the MCP card and enrol the mother in a maternity benefit scheme - **an unregistered child has no claim**. [HBYC MoHFW 2018]",
