@@ -239,11 +239,11 @@ const scores: Record<string, NoteTable[]> = {
       ],
     },
     {
-      heading: "Heart failure classification by ejection fraction (ESC 2021/2023, ACC/AHA 2022)",
+      heading: "Heart failure by ejection fraction - older scheme (ESC 2021, ACC/AHA 2022); ESC 2026 uses HFrEF under 50% and HFpEF 50% or more",
       columns: ["Class", "LVEF", "Other requirement", "Treatment point"],
       rows: [
         ["HFrEF", "40% or less", "Symptoms with or without signs", "Four pillars: ARNI/ACEi, beta-blocker, MRA, SGLT2 inhibitor"],
-        ["HFmrEF", "41-49%", "Symptoms with or without signs", "SGLT2 inhibitor; consider HFrEF drugs"],
+        ["HFmrEF (dropped by ESC 2026)", "41-49%", "Symptoms with or without signs", "Now classed and treated as HFrEF"],
         ["HFpEF", "50% or more", "Structural or diastolic abnormality or raised natriuretic peptide", "SGLT2 inhibitor, diuretics, treat comorbidity"],
         ["HFimpEF", "Previously 40% or less, now over 40%", "Rise of 10 points or more on repeat imaging", "Continue GDMT; do not withdraw"],
       ],

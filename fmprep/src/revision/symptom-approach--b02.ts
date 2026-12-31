@@ -6,7 +6,7 @@ const revision: RevisionSet = {
     updated: [
       "ASH/ISTH/NHF/WFH VWD guideline 2021: VWF under 0.30 IU/mL diagnostic; 0.30-0.50 with bleeding is type 1; newer VWF activity assays",
       "WFH Guidelines 3rd edition 2020: prophylaxis for all severe haemophilia, low-dose prophylaxis where resources are limited, emicizumab",
-      "ASH ITP 2019 and International Consensus Report 2019: observe adults at 30 x 10^9/L or more; steroids no longer than 6 weeks",
+      "ASH ITP 2019 and International Consensus Report 2019: observe adults at 30 x 10^9/L or more; steroids no longer than 6 weeks; ASH 2026 suggests steroid plus rituximab or a TPO agent first line",
       "FDA 2023-2025: efanesoctocog alfa, marstacimab, concizumab, fitusiran and AAV gene therapies for haemophilia; rilzabrutinib 2025 for ITP",
     ],
     master: {
@@ -26,7 +26,7 @@ const revision: RevisionSet = {
         ["ITP treatment", "Adults: observe if 30 or more without bleeding; prednisolone 1 mg/kg up to 6 weeks or dexamethasone 40 mg x 4 days; IVIG 1 g/kg; second line TPO-RA, rituximab, splenectomy after 12 m"],
         ["Special groups", "Pregnancy targets VWF 0.50, platelets 50 for delivery, 70-80 for epidural; avoid ventouse; elderly acquired haemophilia; CKD dialysis and desmopressin"],
         ["Referral", "All suspected inherited disorders to haemophilia treatment centre; admit CNS, neck, iliopsoas bleeds, wet purpura, platelets under 20 with mucosal bleeding"],
-        ["Latest", "VWD 2021, WFH 2020, ASH ITP 2019; emicizumab, anti-TFPI, fitusiran, gene therapy 2022-2025"],
+        ["Latest", "VWD 2021, WFH 2020, ASH ITP 2026; emicizumab, anti-TFPI, fitusiran, gene therapy 2022-2025"],
       ],
     },
     flows: [
@@ -44,10 +44,10 @@ const revision: RevisionSet = {
       },
       {
         kind: "ladder",
-        heading: "Adult ITP - treatment ladder (ASH 2019)",
+        heading: "Adult ITP - treatment ladder (ASH 2019, updated 2026)",
         steps: [
           { label: "Platelets 30 or more, no bleeding: observe", detail: "Exclude HIV, HCV, H. pylori, drugs; repeat counts", tone: "good" },
-          { label: "Under 30 or bleeding: corticosteroid", detail: "Prednisolone 1 mg/kg (max 80 mg) up to 6 weeks, or dexamethasone 40 mg/day x 4 days" },
+          { label: "Under 30 or bleeding: corticosteroid", detail: "Prednisolone 1 mg/kg (max 80 mg) up to 6 weeks, or dexamethasone 40 mg/day x 4 days; ASH 2026 suggests adding rituximab or a TPO agent" },
           { label: "Rapid rise needed: IVIG", detail: "1 g/kg, repeat next day if needed; anti-D in Rh-positive" },
           { label: "Steroid-dependent or relapse: second line", detail: "TPO-RA (eltrombopag, romiplostim) or rituximab 375 mg/m2 weekly x 4" },
           { label: "Splenectomy after 12 months", detail: "Vaccinate 2 weeks before; fostamatinib, rilzabrutinib as further options" },

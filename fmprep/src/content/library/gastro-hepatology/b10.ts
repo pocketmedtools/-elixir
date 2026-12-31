@@ -1172,7 +1172,7 @@ topics.push({
         "**Thrombosed external haemorrhoid**: **excision under local anaesthetic within 72 hours** of onset; later, conservative care with topical **nifedipine 0.3% with lidocaine 1.5%**, sitz baths and analgesia. [ASCRS 2024]",
         "**Acute fissure**: fibre, **warm sitz baths** for 10-15 minutes two to three times daily, topical lidocaine 2-5% - about **50% heal** with these alone. [ASCRS 2023]",
         "**Chronic fissure first line**: topical **diltiazem 2% twice daily for 6-8 weeks** (as effective as GTN, fewer headaches) or **GTN 0.2-0.4% twice daily** (healing about 50-60%; **headache in 20-30%**). [ASCRS 2023]",
-        "**Second line**: **botulinum toxin injection (20-100 units)** into the internal sphincter - healing about 60-80%, transient minor incontinence; **lateral internal sphincterotomy** is the surgical gold standard (over **90% healing**, small risk of incontinence). [ASCRS 2023]",
+        "**Second line**: **botulinum toxin injection (20-100 units)** into the internal sphincter - healing about 60-80%, transient faecal incontinence in about 5% and flatus incontinence in up to about 10%; **lateral internal sphincterotomy** is the surgical gold standard (over **90% healing**, small risk of incontinence). [ASCRS 2023]",
       ],
     },
     {
@@ -1713,7 +1713,7 @@ topics.push({
         "**Re-investigate** (capsule, repeat endoscopy) if IDA **recurs** despite correction of causes and adequate iron. [BSG 2021]",
         "**Refer to haematology** if iron studies are discordant, thalassaemia or myelodysplasia is suspected, or there is no response to IV iron. [BSG 2021]",
         "**Refer to cardiology** for a murmur suggesting aortic stenosis in a patient with angioectasias. [ESC 2021 valve guideline]",
-        "**Anemia Mukt Bharat (2018)** - the **6x6x6 strategy**: six target groups, six interventions (prophylactic IFA, deworming, behaviour change, testing and treatment with digital Hb meters, fortified foods, addressing non-nutritional causes) and six institutional mechanisms. [Anemia Mukt Bharat 2018]",
+        "**Anemia Mukt Bharat (2018)** - the **6x6x6 strategy** (7x7x7 since June 2026): six target groups, six interventions (prophylactic IFA, deworming, behaviour change, testing and treatment with digital Hb meters, fortified foods, addressing non-nutritional causes) and six institutional mechanisms. [Anemia Mukt Bharat 2018]",
         "**Prophylaxis**: **weekly IFA** for adolescents (WIFS), **daily IFA for 180 days** in pregnancy and lactation; **biannual albendazole** through **National Deworming Day**. [Anemia Mukt Bharat 2018]",
         "**Food fortification**: **fortified rice** distributed through PDS, ICDS and PM POSHAN, and **double-fortified salt**. [MoHFW]",
         "**Diet counselling**: green leafy vegetables, pulses, jaggery, meat if acceptable; **vitamin C with meals; tea and coffee 1 hour away** from meals. [ICMR-NIN Dietary Guidelines 2024]",

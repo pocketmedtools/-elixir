@@ -84,7 +84,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Sepsis screen** (at facility): **total leucocyte count under 5000/mm3, absolute neutrophil count low, immature-to-total neutrophil ratio 0.2 or more, micro-ESR over 15 mm in first hour, CRP over 1 mg/dL** - two or more positive supports sepsis, but a negative screen does not exclude it in a sick baby. [NNF 2020]",
           "**Lumbar puncture** in every baby with culture-positive sepsis, suspected meningitis or seizures, once stable - meningitis changes the drug and duration to 21 days. [NNF 2020]",
           "**Newborn screening**: **TSH** on a heel prick after **48-72 hours** for congenital hypothyroidism (and G6PD where available), **otoacoustic emissions or AABR** for hearing, **pulse oximetry after 24 hours** for critical CHD, and **red reflex** for cataract - all under RBSK. [RBSK 2013]",
-          "**Pulse oximetry screen for critical CHD**: pass if **SpO2 is 95% or more in the right hand or a foot with a difference of 3% or less**; fail if under 90% in either; repeat once if 90-94% or difference over 3% - failure needs echocardiography. [AAP 2020]",
+          "**Pulse oximetry screen for critical CHD**: pass if **SpO2 is 95% or more in BOTH the right hand and a foot with a difference of 3% or less** (the older rule accepted either site); fail if under 90% in either; repeat once if 90-94% or difference over 3% - failure needs echocardiography. [AAP 2025]",
           "**Blood group and direct Coombs test** of the baby when the mother is **Rh negative or group O** and the baby is jaundiced early - haemolysis needs a lower phototherapy threshold. [AAP 2022]",
           "**Do not order routinely**: CRP or CBC in a well baby with risk factors only, blood culture from the cord, skull X-ray, or TSH before 48 hours (false positive from the physiological TSH surge). [NNF 2020]",
         ],
@@ -2013,7 +2013,7 @@ const rewrites: Record<string, TopicRewrite> = {
   },
   "pediatrics-anaemia-deworming": {
     oneLiner:
-      "Anaemia at 6-59 months is a **haemoglobin under 11 g/dL** (severe under 7), affects **two thirds of Indian under-fives (NFHS-5 67.1%)**, is mostly **iron deficiency** treated with **elemental iron 3 mg/kg once a day between meals for 3 months, continued 2-3 months after the haemoglobin normalises**, and is prevented by the **Anemia Mukt Bharat 6x6x6 package** - IFA syrup 1 mL twice weekly, biannual albendazole on **National Deworming Day (10 February and 10 August)**, fortified food and digital haemoglobin testing.",
+      "Anaemia at 6-59 months is a **haemoglobin under 11 g/dL** (severe under 7), affects **two thirds of Indian under-fives (NFHS-5 67.1%)**, is mostly **iron deficiency** treated with **elemental iron 3 mg/kg once a day between meals for 3 months, continued 2-3 months after the haemoglobin normalises**, and is prevented by the **Anemia Mukt Bharat 6x6x6 package (revised to 7x7x7 in June 2026)** - IFA syrup 1 mL twice weekly, biannual albendazole on **National Deworming Day (10 February and 10 August)**, fortified food and digital haemoglobin testing.",
     sections: [
       {
         heading: "Definition and the classification that matters",
@@ -2245,7 +2245,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "National Deworming Day: 10 February and 10 August; 200 mg at 1-2 years, 400 mg chewed at 2-19 years, mop-up within the week.",
       "Cow's milk before 1 year or over 500 mL a day is the commonest dietary cause of iron deficiency in a well-looking toddler.",
       "Never give folic acid alone to a child who may be B12 deficient - the blood improves while the nerves worsen.",
-      "6x6x6: six beneficiary groups, six interventions, six institutional mechanisms - with a target fall of 3 percentage points a year.",
+      "6x6x6 (7x7x7 since June 2026): six beneficiary groups, six interventions, six institutional mechanisms - with a target fall of 3 percentage points a year.",
     ],
     references: [
       "MoHFW. Anemia Mukt Bharat - Intensified National Iron Plus Initiative Operational Guidelines, 2018.",
@@ -2333,7 +2333,7 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "Minimal investigations",
         points: [
           "**Echocardiography** is the diagnostic test for every pathological murmur, cyanosis, failed oximetry screen, heart failure or syndromic child - **an innocent murmur in a thriving child needs none**. [Nelson 22e]",
-          "**Newborn pulse oximetry screening** at 24-48 hours: pass is **95% or more** in either limb with difference **3% or less**; 90-94% or difference over 3% is repeated once after 1 hour; **under 90% is a fail** - echo before discharge. [AAP 2020]",
+          "**Newborn pulse oximetry screening** at 24-48 hours: pass is **95% or more in both the right hand and a foot** with difference **3% or less** (older rule: either limb); 90-94% or difference over 3% is repeated once after 1 hour; **under 90% is a fail** - echo before discharge. [AAP 2025]",
           "**Chest X-ray**: cardiomegaly and plethora (large shunt), oligaemia with **boot-shaped heart** (Fallot), **egg on a string** (TGA), **snowman** (supracardiac TAPVC), **rib notching and figure-of-3** (coarctation) - useful where echo is not immediate. [Nelson 22e]",
           "**ECG**: RAD with rSR in V1 (secundum ASD), **left or superior axis (primum ASD, AVSD)**, biventricular hypertrophy (large VSD), RVH with upright T in V1 after week 1 (Fallot), LVH (PDA, AS, coarctation). [Nelson 22e]",
           "**Hyperoxia test**: failure of PaO2 to rise above 150 mmHg on 100% oxygen suggests a cyanotic cardiac shunt rather than lung disease. [Nelson 22e]",
@@ -2521,6 +2521,7 @@ const rewrites: Record<string, TopicRewrite> = {
     references: [
       "Kliegman RM et al. Nelson Textbook of Pediatrics, 22nd edition, 2024 - the cardiovascular system.",
       "Oster ME et al. Updated strategies for pulse oximetry screening for critical congenital heart disease, Pediatrics 2020 (AAP).",
+      "AAP. Newborn screening for critical congenital heart disease: a new algorithm and other updated recommendations, Pediatrics 2025.",
       "Wilson WR et al. Prevention of viridans group streptococcal infective endocarditis: AHA Scientific Statement, Circulation 2021.",
       "Delgado V et al. 2023 ESC Guidelines for the management of endocarditis, European Heart Journal 2023.",
       "Baumgartner H et al. 2020 ESC Guidelines for the management of adult congenital heart disease, European Heart Journal 2021.",

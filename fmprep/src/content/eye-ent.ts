@@ -161,7 +161,7 @@ topics.push({
         "**Mannitol 20% intravenously 1 to 2 g/kg over 30 to 45 minutes** if pressure stays high - it draws water out of the vitreous. [Khurana 8e]",
         "Use mannitol with caution in cardiac failure and renal disease, since the expanded plasma volume must then be excreted. [Khurana 8e]",
         "Definitive treatment is **laser peripheral iridotomy** - a hole in the iris bypasses the pupillary block that closed the angle. [Khurana 8e]",
-        "Do a **prophylactic iridotomy in the fellow eye** - it carries a 40 to 80% risk of a similar attack. [Khurana 8e]",
+        "Do a **prophylactic iridotomy in the fellow eye** - untreated, about half have an attack within 5 years (quoted range 40-80% over 5-10 years). [Khurana 8e; AAO PPP 2026]",
       ],
     },
   ],
@@ -225,7 +225,7 @@ topics.push({
     "Never send a patient home with a topical anaesthetic; it abolishes the warning symptom and dissolves the epithelium.",
     "Vomiting with a unilateral headache in an elderly patient - always look at the pupil before diagnosing gastritis or migraine.",
     "Do not pad an eye that is discharging, and never pad a contact lens wearer; both convert an abrasion into an ulcer.",
-    "In acute angle closure, treat the fellow eye too - prophylactic laser iridotomy converts a 40 to 80% risk of a second attack into almost none.",
+    "In acute angle closure, treat the fellow eye too - prophylactic laser iridotomy almost removes the risk, which is about half within 5 years (quoted range 40-80%).",
   ],
   theory: [
     {
@@ -377,7 +377,7 @@ topics.push({
           heading: "Definitive treatment and follow-up",
           points: [
             "**Laser peripheral iridotomy once the cornea clears** - it bypasses the pupillary block and is the definitive cure. [Khurana 8e]",
-            "**Prophylactic laser peripheral iridotomy to the fellow eye**, which otherwise carries a 40 to 80% risk of an attack - it shares the same crowded anatomy. [Khurana 8e]",
+            "**Prophylactic laser peripheral iridotomy to the fellow eye**, as about half have an attack within 5 years (quoted range 40-80% over 5-10 years) - it shares the same crowded anatomy. [Khurana 8e]",
             "**Lens extraction** is increasingly used where cataract coexists - removing the thick lens deepens the chamber and opens the angle permanently. [Kanski 9e]",
             "**Trabeculectomy** is needed if extensive peripheral anterior synechiae have formed - a scarred angle no longer drains even after iridotomy. [Khurana 8e]",
             "Long-term follow-up for **chronic angle closure glaucoma** with disc, pressure and field assessment - synechial closure keeps damaging the nerve silently. [Khurana 8e]",
@@ -4132,7 +4132,7 @@ const cases: ClinicalCase[] = [
       {
         heading: "What to say about the fellow eye, prognosis and follow-up",
         points: [
-          "The fellow eye has the same anatomy and carries a 40 to 80% risk of an attack within five to ten years, so prophylactic laser peripheral iridotomy is part of the treatment of this attack and not an optional extra.",
+          "The fellow eye has the same anatomy and carries about a 50% risk of an attack within five years (quoted range 40-80% over five to ten years), so prophylactic laser peripheral iridotomy is part of the treatment of this attack and not an optional extra.",
           "Visual prognosis depends on the duration of the attack: sustained pressure above 50 mmHg for more than a day or two damages the optic nerve irreversibly, so the family is told plainly that the eye is being saved, not restored, if the presentation has been delayed.",
           "After the attack, look for the signs the examiner may ask you to demonstrate later - glaukomflecken, which are grey-white anterior subcapsular lens opacities, sector iris atrophy with a spiral appearance, and a permanently semi-dilated pupil from sphincter damage.",
           "Long-term follow-up is for chronic angle closure and peripheral anterior synechiae: pressure, disc and field checks at each visit, and lens extraction where cataract coexists, which deepens the chamber and is increasingly the definitive treatment.",
@@ -4265,7 +4265,7 @@ const cases: ClinicalCase[] = [
       },
       {
         q: "What is the definitive treatment and why must the other eye be treated?",
-        a: "Laser peripheral iridotomy, which creates a bypass for aqueous between the posterior and anterior chambers and abolishes the pupillary block. The fellow eye has the same short, crowded anatomy and a 40 to 80% chance of an attack in the next five to ten years, so a prophylactic iridotomy to it is part of the treatment of the first attack.",
+        a: "Laser peripheral iridotomy, which creates a bypass for aqueous between the posterior and anterior chambers and abolishes the pupillary block. The fellow eye has the same short, crowded anatomy and about a 50% chance of an attack within five years (quoted range 40-80% over five to ten years), so a prophylactic iridotomy to it is part of the treatment of the first attack.",
       },
       {
         q: "What signs would tell you months later that this eye has had an attack?",

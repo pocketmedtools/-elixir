@@ -104,7 +104,7 @@ topics.push({
         "**Folic acid 400 microgram daily** is started preconceptionally and continued through the first trimester - the neural tube closes by day 28. [WHO ANC 2016]",
         "Folic acid dose is **5 mg daily** after a previous neural tube defect or on antiepileptics - both raise recurrence risk sharply. [FOGSI ANC 2019]",
         "Folic acid 5 mg daily also applies in **diabetes, obesity or a haemoglobinopathy** - each consumes folate or raises the defect risk. [FOGSI ANC 2019]",
-        "**Calcium 500 mg twice daily (1 g elemental calcium a day) with vitamin D from 14 weeks** - it cuts pre-eclampsia where intake is low. [WHO ANC 2016]",
+        "**Calcium 500 mg twice daily (1 g elemental calcium a day) with vitamin D from 14 weeks** is the Indian programme dose (WHO: 1.5-2 g a day) - it cuts pre-eclampsia where intake is low. [Standard teaching]",
         "Calcium runs **six months antenatally and six months postpartum** - it reduces pre-eclampsia and protects maternal bone. [WHO ANC 2016]",
         "**Take calcium and IFA at different times of day** - calcium blocks iron absorption. [AMB 2018]",
         "**Albendazole 400 mg as a single dose after the first trimester** in hookworm-endemic areas - hookworm keeps anaemia refractory to iron. [AMB 2018]",
@@ -649,6 +649,7 @@ topics.push({
       heading: "The Anemia Mukt Bharat strategy",
       points: [
         "**Anemia Mukt Bharat is a 6x6x6 strategy** - six beneficiary groups, six interventions, six institutional mechanisms. [AMB 2018]",
+        "The **June 2026 revision** (Anemia Mukt Bharat Abhiyaan) moves to **7x7x7** with Test, Treat, Talk and Track, stresses treatment and IV iron, and reportedly changes some doses; the doses here are the 2018 schedule, so check the current guideline. [AMB 2026]",
         "AMB targets a fall in anaemia prevalence of **three percentage points per year** - the previous programme achieved almost none. [AMB 2018]",
         "**Prophylaxis in pregnancy: one red IFA tablet daily = 60 mg elemental iron with 500 microgram folic acid** - this covers demand, not deficit. [AMB 2018]",
         "Prophylactic IFA starts in the **second trimester** and runs 180 days antenatally plus 180 days postpartum - lactation still drains stores. [AMB 2018]",
@@ -916,7 +917,7 @@ topics.push({
       frequency: "common",
       question: "Write short notes on Anemia Mukt Bharat.",
       openingLines: [
-        "Anemia Mukt Bharat, launched in 2018 by the Ministry of Health and Family Welfare, is India's national anaemia control strategy built on a 6x6x6 framework - six target beneficiary groups, six interventions and six institutional mechanisms.",
+        "Anemia Mukt Bharat, launched in 2018 by the Ministry of Health and Family Welfare, is India's national anaemia control strategy built on a 6x6x6 framework (7x7x7 since June 2026) - six target beneficiary groups, six interventions and six institutional mechanisms.",
         "Its stated goal is to reduce the prevalence of anaemia by three percentage points per year across the life cycle.",
       ],
       answer: [
@@ -1196,7 +1197,7 @@ topics.push({
         "Moderate risk also: **family history, interpregnancy interval over 10 years, and conception by assisted reproduction** - two of these earn aspirin. [NICE NG133 2019]",
         "**Aspirin 75-150 mg at night from 12-16 weeks until 36 weeks cuts preterm pre-eclampsia by about 60 per cent** - it must start before placentation ends. [NICE NG133 2019]",
         "Aspirin must start **before 16 weeks** - once placentation is complete it no longer prevents the disease. [NICE NG133 2019]",
-        "**Calcium 1.5-2 g daily reduces pre-eclampsia where dietary calcium is low** - which includes most of India. [WHO 2020]",
+        "**Calcium 1.5-2 g daily reduces pre-eclampsia where dietary calcium is low** - which includes most of India; the Indian programme gives 1 g daily (500 mg twice daily). [WHO 2020]",
         "**An sFlt-1 to PlGF ratio below 38 makes pre-eclampsia within one week very unlikely** - its negative predictive value avoids admission. [FOGSI 2022]",
       ],
     },
@@ -1771,7 +1772,7 @@ topics.push({
       points: [
         "**Start drugs when, after two weeks of nutrition therapy, the 2-hour postprandial stays 120 mg/dL or more or fasting 95 mg/dL or more** - diet has failed. [GoI GDM 2018]",
         "**Metformin is the first-line oral agent in the Indian national guideline** - cheap, oral, and it causes no maternal hypoglycaemia. [GoI GDM 2018]",
-        "**Metformin 500 mg once or twice daily with meals, increased weekly to a maximum of 2000-2500 mg per day** in divided doses - slow steps limit GI upset. [GoI GDM 2018]",
+        "**Metformin 500 mg once or twice daily with meals, increased weekly to a maximum of 2000-2500 mg per day** in divided doses, from 20 weeks in India - slow steps limit GI upset. [GoI GDM 2018]",
         "**Metformin crosses the placenta but showed no teratogenicity or fetal harm** in the MiG trial and its follow-up - so crossing is no reason to withhold it. [GoI GDM 2018]",
         "**Add insulin when targets are missed on the maximum tolerated dose of metformin** - do not simply wait another two weeks. [GoI GDM 2018]",
         "**Start insulin directly if fasting exceeds 110-120 mg/dL or the 2-hour exceeds 160-180 mg/dL at diagnosis** - metformin will not reach target. [GoI GDM 2018]",
@@ -1934,7 +1935,7 @@ topics.push({
           heading: "4. Glycaemic targets and drug therapy",
           points: [
             "**Targets: fasting below 95 mg/dL, 1-hour postprandial below 140 mg/dL, 2-hour below 120 mg/dL, HbA1c below 6 per cent** - above these macrosomia climbs. [GoI GDM 2018]",
-            "**If the 2-hour value stays 120 mg/dL or more after two weeks of nutrition therapy, start metformin** - two weeks is enough to show diet alone has failed. [GoI GDM 2018]",
+            "**If the 2-hour value stays 120 mg/dL or more after two weeks of nutrition therapy, start metformin (from 20 weeks in India) or insulin (any gestation)** - two weeks is enough to show diet alone has failed. [GoI GDM 2018]",
             "**Metformin 500 mg once or twice daily with meals, increasing weekly to a maximum of 2000-2500 mg per day** - it cuts hepatic glucose output safely. [GoI GDM 2018]",
             "**Add insulin if the target is unmet on maximum metformin** - do not keep escalating a drug that has failed. [GoI GDM 2018]",
             "**Start insulin directly if fasting exceeds 110-120 mg/dL or the 2-hour value exceeds 160-180 mg/dL at diagnosis** - metformin alone will not reach target. [GoI GDM 2018]",
@@ -3745,7 +3746,7 @@ topics.push({
         "**Postpartum sterilisation by minilaparotomy is done within seven days of delivery or after six weeks** - and at caesarean section. [MoHFW PPFP 2016]",
         "**She must be over 22 and under 49 with at least one living child** - the programme eligibility criteria, and they are checked. [MoHFW PPFP 2016]",
         "**Consent is taken from her alone, never from the husband or a family member** - spousal consent has no standing in Indian law. [MoHFW PPFP 2016]",
-        "**Progestogen-only methods (POP, implant, DMPA) are WHO MEC category 2 from delivery to 6 weeks and category 1 after in the breastfeeding woman** - they do not reduce milk volume. [WHO MEC 2025]",
+        "**Progestogen-only methods (POP, implant, DMPA) are WHO MEC category 2 from delivery to 6 weeks and category 1 after in the breastfeeding woman** - they do not reduce milk volume (for DMPA the 2015 edition said category 3 before 6 weeks; the 2025 move to 2 is as reported). [WHO MEC 2025]",
         "**Injectable DMPA 150 mg IM every three months (Antara) may start at delivery** - three-monthly dosing suits a woman who travels far. [MoHFW PPFP 2016]",
         "**The progestogen-only pill and the etonogestrel implant are the other safe choices** - the implant is now entering the national programme. [MoHFW PPFP 2016]",
         "**Centchroman (ormeloxifene, Chhaya) 30 mg twice weekly for three months then weekly** - non-hormonal, with no effect on lactation. [MoHFW PPFP 2016]",

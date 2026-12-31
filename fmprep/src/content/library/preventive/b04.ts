@@ -6,7 +6,7 @@ topics.push({
   id: "preventive-anaemia-mukt-bharat",
   title: "Anaemia Mukt Bharat and Community Anaemia Control",
   oneLiner:
-    "**Anaemia Mukt Bharat (AMB, 2018)** is MoHFW's intensified successor to the National Iron Plus Initiative that aims to cut anaemia by **3 percentage points a year** through the **6x6x6 strategy** - **six beneficiary groups, six interventions and six institutional mechanisms** - built on **prophylactic IFA for every age group, biannual deworming, year-round behaviour change, digital Hb test-and-treat, fortified foods and control of non-nutritional causes** (malaria, haemoglobinopathies, fluorosis).",
+    "**Anaemia Mukt Bharat (AMB, 2018)** is MoHFW's intensified successor to the National Iron Plus Initiative that aims to cut anaemia by **3 percentage points a year** through the **6x6x6 strategy** (2018; revised to 7x7x7 in June 2026) - **six beneficiary groups, six interventions and six institutional mechanisms** - built on **prophylactic IFA for every age group, biannual deworming, year-round behaviour change, digital Hb test-and-treat, fortified foods and control of non-nutritional causes** (malaria, haemoglobinopathies, fluorosis).",
   frequency: "common",
   keywords: [
     "AMB",
@@ -228,7 +228,7 @@ topics.push({
     {
       heading: "Exam and viva angle",
       points: [
-        "**Most asked**: 'Describe Anaemia Mukt Bharat' - write the **6x6x6 table**, the **dose chart by colour**, and the target of **3 percentage points a year**. [DNB PYQ]",
+        "**Most asked**: 'Describe Anaemia Mukt Bharat' - write the **6x6x6 table** (7x7x7 since June 2026), the **dose chart by colour**, and the target of **3 percentage points a year**. [DNB PYQ]",
         "**Colour code**: **syrup for under-fives, pink for 5-9, blue for 10-19, red for women and pregnancy** - examiners check the iron and folic acid content. [MoHFW 2018]",
         "**Common mistake**: writing **100 mg iron + 500 microgram FA** for pregnancy - that is the old NNACP dose; AMB uses **60 mg + 500 microgram**. [MoHFW 2018]",
         "**Common mistake**: giving daily IFA to adolescents - **prophylaxis for non-pregnant groups is weekly**; treatment is daily. [MoHFW 2018]",
@@ -404,7 +404,7 @@ topics.push({
         "Describe the burden of anaemia in India. Discuss the Anaemia Mukt Bharat strategy and the community measures for control of anaemia.",
       openingLines: [
         "Anaemia is a haemoglobin concentration below the WHO age-, sex- and pregnancy-specific cut-off; in India it affects 67.1% of children 6-59 months and 57.0% of women 15-49 (NFHS-5), a severe public health problem.",
-        "Anaemia Mukt Bharat (MoHFW, 2018) is the intensified National Iron Plus Initiative that aims to reduce anaemia by 3 percentage points a year through the 6x6x6 strategy.",
+        "Anaemia Mukt Bharat (MoHFW, 2018) is the intensified National Iron Plus Initiative that aims to reduce anaemia by 3 percentage points a year through the 6x6x6 strategy (7x7x7 since June 2026).",
       ],
       answer: [
         {

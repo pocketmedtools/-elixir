@@ -72,7 +72,7 @@ topics.push({
       heading: "Indications - anterior segment and glaucoma",
       points: [
         "**Nd:YAG posterior capsulotomy**: visually significant PCO (glare, reduced acuity, poor fundus view) months to years after cataract surgery; a **3-4 mm central opening** is made with **about 1-2 mJ per pulse** in a cruciate pattern. [Kanski 10e]",
-        "**Nd:YAG laser peripheral iridotomy (LPI)**: primary angle-closure (PAC), angle-closure glaucoma, **acute angle closure after IOP control** and the **fellow eye** (40-80% risk of attack without it), plus pupillary-block from other causes. [AAO PACD PPP 2020]",
+        "**Nd:YAG laser peripheral iridotomy (LPI)**: primary angle-closure (PAC), angle-closure glaucoma, **acute angle closure after IOP control** and the **fellow eye** (without it, about half have an attack within 5 years (quoted range 40-80% over 5-10 years)), plus pupillary-block from other causes. [AAO PACD PPP 2020]",
         "In **PAC suspects** the **ZAP trial (Lancet 2019)** showed LPI halved progression, but absolute risk was low (about 1 per 100 eye-years), so **routine prophylactic LPI for all PACS is not recommended**. [ZAP Trial 2019]",
         "**EAGLE trial (2016)**: in PAC with IOP 30 mmHg or more and in PACG, **clear lens extraction** gave better IOP control and quality of life than LPI - lens extraction now competes with iridotomy. [EAGLE Lancet 2016]",
         "**Selective laser trabeculoplasty (SLT)**: 532 nm, 400 micrometre spot, about 100 non-overlapping spots over 360 degrees, lowering IOP by about **20-30%** in open-angle glaucoma and ocular hypertension; repeatable. [LiGHT Trial 2019]",

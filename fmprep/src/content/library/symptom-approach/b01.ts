@@ -733,7 +733,7 @@ topics.push({
     {
       heading: "Prevention, counselling and national programme link",
       points: [
-        "**Anaemia Mukt Bharat (6x6x6)** delivers prophylactic IFA with folic acid through life stages - children 6-59 months, 5-9 years, adolescents (WIFS), women of reproductive age, pregnant and lactating women - with testing and treatment and fortified foods. [AMB 2018]",
+        "**Anaemia Mukt Bharat (6x6x6; 7x7x7 since June 2026)** delivers prophylactic IFA with folic acid through life stages - children 6-59 months, 5-9 years, adolescents (WIFS), women of reproductive age, pregnant and lactating women - with testing and treatment and fortified foods. [AMB 2018]",
         "**Rice fortified with iron, folic acid and vitamin B12** is distributed through PDS, PM-POSHAN and ICDS since full scale-up in 2024, and the Union Cabinet extended the scheme to **December 2028**. [MoHFW 2024]",
         "**FSSAI** permits fortification of wheat flour, rice and milk with B12 and folic acid; fortified packaged foods carry the **+F logo**. [FSSAI 2018]",
         "**ICMR-NIN Dietary Guidelines for Indians (2024)** advise vegetarians to take **milk and curd daily** and to consider B12-fortified foods or supplements, and set the adult RDA for folate around **300 micrograms per day**. [ICMR-NIN 2024]",

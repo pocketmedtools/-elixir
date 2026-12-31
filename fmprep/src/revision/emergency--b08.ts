@@ -432,7 +432,7 @@ const revision: RevisionSet = {
             "Naloxone **0.4 mg IV or IM**; use 0.04-0.1 mg steps if dependent.",
             "Aim for a respiratory rate of **12 or more**, not full waking.",
             "Benzodiazepine for seizures; phenytoin does not help.",
-            "Charcoal 50 g only within 1 hour and with a safe airway.",
+            "Charcoal 50 g within 1 hour (up to 6 hours for selected poisons) and with a safe airway.",
           ],
         },
         {

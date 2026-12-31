@@ -14,7 +14,7 @@ const revision: RevisionSet = {
       heading: "Master revision table - Anaemia Mukt Bharat",
       columns: ["Heading", "What to write"],
       rows: [
-        ["Definition", "**Anaemia** = Hb below WHO cut-off. **AMB (MoHFW 2018)** = intensified NIPI, target **3 percentage points fall a year** via **6x6x6**."],
+        ["Definition", "**Anaemia** = Hb below WHO cut-off. **AMB (MoHFW 2018)** = intensified NIPI, target **3 percentage points fall a year** via **6x6x6** (revised to 7x7x7, June 2026)."],
         ["Burden", "**NFHS-5**: children 6-59 months **67.1%**, women **57.0%**, pregnant **52.2%**, adolescent girls **59.1%**, men 25.0%. CNNS (venous) lower. Severe public health problem (40% or more)."],
         ["Causes", "**Iron deficiency** (diet, demand, hookworm, menorrhagia), folate/B12, **malaria, haemoglobinopathy, fluorosis**, infection, early cord clamping, short spacing."],
         ["Cut-offs (WHO 2024)", "6-23 months **under 10.5**; 24-59 months under 11; 5-11 years under 11.5; women under 12; men under 13; pregnancy under 11 (2nd trimester **under 10.5**)."],
@@ -123,7 +123,7 @@ const revision: RevisionSet = {
         {
           title: "Treatment - first line",
           points: [
-            "Six beneficiaries, **six interventions**, six institutional mechanisms: the 6x6x6 strategy.",
+            "Six beneficiaries, **six interventions**, six institutional mechanisms: the 6x6x6 strategy (7x7x7 since June 2026).",
             "Prophylaxis is **weekly** for non-pregnant groups and daily in pregnancy and lactation.",
             "Pregnancy: **red tablet daily from 4th month** for 180 days and 180 days postpartum.",
             "Treatment: **two IFA daily for 3 months**; children 3 mg/kg/day for 2 months.",
@@ -208,7 +208,7 @@ const revision: RevisionSet = {
         },
       ],
       remember: [
-        "**6x6x6**: six beneficiaries, six interventions, six institutional mechanisms.",
+        "**6x6x6** (7x7x7 since June 2026): six beneficiaries, six interventions, six institutional mechanisms.",
         "Colour code: **syrup under 5, pink 5-9, blue 10-19, red women**.",
         "Pregnancy IFA is **60 mg + 500 microgram**, not the old 100 mg.",
         "**Weekly** prophylaxis, **daily** treatment.",

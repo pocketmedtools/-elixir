@@ -135,7 +135,7 @@ topics.push({
     {
       heading: "Management in OPD - elderly",
       points: [
-        "Treat the elderly: **HYVET** (age 80 and above, indapamide SR 1.5 mg with or without perindopril, target 150/80) cut **stroke by 30%, heart failure by 64% and total mortality by 21%**. [HYVET, NEJM 2008]",
+        "Treat the elderly: **HYVET** (age 80 and above, indapamide SR 1.5 mg with or without perindopril, target 150/80) cut **total mortality by 21% and heart failure by 64%**; total stroke fell 30% but just missed significance (**P = 0.06**), though fatal stroke fell 39%. [HYVET, NEJM 2008]",
         "**SPRINT** (SBP under 120 versus under 140) benefited the **75-and-over subgroup**, and **STEP** (Chinese, 60-80 years) showed SBP **110-129** cut cardiovascular events by **26%** versus 130-149. [SPRINT 2015; STEP 2021]",
         "**First-line drugs**: a long-acting **dihydropyridine CCB (amlodipine 2.5-10 mg once daily)** or **thiazide-like diuretic (chlorthalidone 12.5-25 mg or indapamide SR 1.5 mg daily)**, adding an ACEi/ARB; a two-drug single pill is acceptable in the robust elderly. [ESC 2024]",
         "**Start with monotherapy at low dose** in those **85 or over, frail, or with orthostatic hypotension**, and titrate every **2-4 weeks** while checking standing BP. [ESC 2024]",
@@ -304,7 +304,7 @@ topics.push({
       heading: "Landmark trials for special groups",
       columns: ["Trial (year)", "Population", "Result", "Lesson"],
       rows: [
-        ["HYVET (2008)", "80 and over, SBP 160 or more", "Indapamide SR plus perindopril to 150/80: stroke down 30%, mortality down 21%", "Treat the very old"],
+        ["HYVET (2008)", "80 and over, SBP 160 or more", "Indapamide SR plus perindopril to 150/80: mortality down 21%, heart failure down 64%, stroke down 30% (P = 0.06)", "Treat the very old"],
         ["SPRINT (2015)", "50 and over, high CV risk, no diabetes", "SBP under 120 vs under 140: events down 25%, death down 27%; benefit at 75 and over", "Intensive control works in the elderly"],
         ["STEP (2021)", "60-80 years, China", "SBP 110-129 vs 130-149: events down 26%", "Intensive targets safe in older Asians"],
         ["ACCORD-BP (2010)", "Type 2 diabetes", "SBP under 120 vs under 140: primary outcome not reduced; stroke down", "Basis of the older 130/80 diabetes target"],
@@ -363,7 +363,7 @@ topics.push({
       ],
       answer: 0,
       explanation:
-        "ESC 2024 recommends the ALARA principle for people aged 85 or more, those with moderate-severe frailty, symptomatic orthostatic hypotension or limited life expectancy, with treatment started at 140/90 or more. The 120-129 target applies to most other adults including robust elderly. HYVET used 150/80 but predates the newer target framework, and HYVET itself proved that treating the very old reduces stroke and death, so withholding treatment is wrong.",
+        "ESC 2024 recommends the ALARA principle for people aged 85 or more, those with moderate-severe frailty, symptomatic orthostatic hypotension or limited life expectancy, with treatment started at 140/90 or more. The 120-129 target applies to most other adults including robust elderly. HYVET used 150/80 but predates the newer target framework, and HYVET itself proved that treating the very old reduces death and heart failure, so withholding treatment is wrong.",
       difficulty: "easy",
     },
     {

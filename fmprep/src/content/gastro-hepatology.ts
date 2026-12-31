@@ -129,7 +129,7 @@ topics.push({
         "Refer for endoscopy if relapse occurs immediately on stopping the PPI - it suggests erosive disease or Barrett, not simple reflux. [ACG GERD 2022]",
         "Refer before committing a patient over **50** with chronic reflux to long-term therapy - look for **Barrett oesophagus**. [ACG GERD 2022]",
         "Extra-oesophageal reflux: **chronic cough, hoarseness, non-cardiac chest pain, dental erosion, asthma worse at night** - refluxate reaches the larynx. [ACG GERD 2022]",
-        "Extra-oesophageal reflux needs a longer **twice-daily PPI** trial - laryngeal and airway mucosa settle far more slowly than oesophagus. [ACG GERD 2022]",
+        "Extra-oesophageal reflux: with typical reflux symptoms, a **once-daily PPI trial, stepped up to twice daily, for up to 12 weeks**; without them, **test for reflux before a PPI**. [AGA 2023]",
         "Never diagnose extra-oesophageal reflux until cardiac and respiratory causes are excluded - the miss that matters is ischaemia. [ACG GERD 2022]",
       ],
     },

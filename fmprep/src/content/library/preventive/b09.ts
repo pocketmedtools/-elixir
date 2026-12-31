@@ -606,7 +606,7 @@ topics.push({
         "**TFR**: **1.9 (SRS 2024)** and 2.0 (NFHS-6), both below the replacement level of 2.1. [NFHS-6 2026]",
         "**Antenatal care**: first-trimester check-up **76.2%**, four or more visits **65.2%**. [NFHS-6 2026]",
         "**Birth and after**: institutional delivery **90.6%**, skilled attendance 91.3%, postnatal check of the mother within 2 days **82.8%**. [NFHS-6 2026]",
-        "**Family planning**: any method **69.1%**, modern methods **52.7%** (down from 56.4%), unmet need **8.5%**. [NFHS-6 2026]",
+        "**Family planning**: any method **69.1%**, modern methods **52.7%** (down from about 56.5% in NFHS-5), unmet need **8.5%**. [NFHS-6 2026]",
         "**Adolescents**: **20.1%** of women aged 20-24 were married before 18 (NFHS-6), and **59.1%** of girls 15-19 were anaemic (NFHS-5). [NFHS-6 2026]",
       ],
     },

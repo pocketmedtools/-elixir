@@ -36,7 +36,7 @@ topics.push({
       points: [
         "**Sterilisation** is a permanent method of contraception achieved by surgical occlusion, division or removal of the **fallopian tubes** in women or the **vas deferens** in men; it should be chosen only by people who are sure they want no more children. [WHO FP Handbook 2022]",
         "**Female sterilisation** is the most widely used single modern contraceptive method in the world, used by about **219 million women** in 2019. [UN DESA Contraceptive Use 2019]",
-        "**India (NFHS-5, 2019-21)**: female sterilisation accounts for **37.9%** of currently married women aged 15-49, out of a modern contraceptive prevalence of **56.5%** - about two-thirds of all modern method use. [NFHS-5 2021]",
+        "**India (NFHS-5, 2019-21)**: female sterilisation accounts for **37.9%** of currently married women aged 15-49, out of a modern contraceptive prevalence of **56.5%** - about two-thirds of all modern method use. NFHS-6 (2023-24): female **36.5%**, male **0.5%**, modern methods **52.7%**. [NFHS-5 2021; NFHS-6 2026]",
         "**Male sterilisation** has stagnated at **0.3%** of couples in both NFHS-4 and NFHS-5, so in India over **95% of all sterilisations are done on women** even though vasectomy is simpler and safer. [NFHS-5 2021]",
         "Most Indian women are sterilised young, often after **2 children** and frequently in a public facility; sterilisation remains the main reason India's **total fertility rate fell to 2.0** in NFHS-5. [NFHS-5 2021]",
         "Indian service delivery has moved from **camps** to **fixed-day static services** in facilities after the **Supreme Court judgment in Devika Biswas v Union of India (2016)**, which ordered camps to be phased out. [Supreme Court of India 2016]",

@@ -112,7 +112,7 @@ const diagrams: DiagramSet = {
         },
         {
           label: "Refer for laser peripheral iridotomy",
-          detail: "The same night, and prophylactically to the fellow eye - it carries a 40 to 80% risk of an attack",
+          detail: "The same night, and prophylactically to the fellow eye - about half have an attack within 5 years (quoted range 40-80%)",
           tone: "good",
         },
       ],

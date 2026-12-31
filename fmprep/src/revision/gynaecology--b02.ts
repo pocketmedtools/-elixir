@@ -343,7 +343,7 @@ const revision: RevisionSet = {
             "COC breastfeeding: **category 4** under 6 weeks, 3 until 6 months, then 2.",
             "COC not breastfeeding: **4 under 21 days**, 2-3 from day 21, 1 after 6 weeks.",
             "POP and implant in breastfeeding: **category 2** before 6 weeks, then 1.",
-            "DMPA in breastfeeding before 6 weeks: **category 3** (WHO).",
+            "DMPA in breastfeeding before 6 weeks: **category 3** (WHO 2015), reportedly 2 in 2025.",
             "IUCD: 1 under 48 hours, **3 from 48 hours to 4 weeks**, 1 after; sepsis 4.",
           ],
         },

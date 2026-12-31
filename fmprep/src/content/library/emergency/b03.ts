@@ -129,7 +129,7 @@ topics.push({
       heading: "Management in OPD / primary care",
       points: [
         "This is an emergency: **refer every patient above the toxic threshold, with an unknown dose or time, or who is symptomatic, to a hospital with NAC and liver support**, by ambulance (108). [US-Canada Consensus 2023]",
-        "**Activated charcoal 1 g/kg (adult 50 g)** orally is useful **within 1-2 hours** of a significant ingestion in an alert, cooperative patient with a protected airway; it does not help late and is not forced if the airway is at risk. [AACT 2023]",
+        "**Activated charcoal 1 g/kg (adult 50 g)** orally is most useful **within 1 hour** of a significant ingestion in an alert, cooperative patient with a protected airway; 2026 advice allows up to 6 hours for selected poisons, and it is not forced if the airway is at risk. [CTRC 2026]",
         "**Do not induce vomiting** and do not give syrup of ipecac. [Tintinalli 9e]",
         "If transfer will take longer than 8 hours from ingestion, **start NAC before transfer** where available rather than wait for the level. [US-Canada Consensus 2023]",
         "Check and **correct hypoglycaemia** with IV dextrose, and keep the patient nil by mouth if drowsy. [Harrison 22e]",
@@ -456,7 +456,7 @@ topics.push({
       ],
       answer: 2,
       explanation:
-        "Beyond 8 hours or with uncertain timing, NAC should be started empirically because efficacy falls with delay and the antidote is safe. Waiting wastes the window, charcoal is past its 1-2 h usefulness, and prophylactic FFP masks the prognostic INR.",
+        "Beyond 8 hours or with uncertain timing, NAC should be started empirically because efficacy falls with delay and the antidote is safe. Waiting wastes the window, charcoal is past its useful window, and prophylactic FFP masks the prognostic INR.",
       difficulty: "moderate",
     },
     {

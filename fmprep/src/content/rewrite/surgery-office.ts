@@ -1083,7 +1083,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Refer same hour**: strangulated or obstructed hernia, irreducible tender hernia, or suspected Richter or obturator hernia. [Bailey and Love 28e]",
           "**Refer urgently (days)**: any femoral hernia, a recently irreducible non-tender hernia, and inguinal hernia in an infant (especially preterm) or a girl. [HerniaSurge 2018]",
           "**Refer electively**: symptomatic inguinal, adult umbilical and paraumbilical, epigastric and incisional hernias, and infant umbilical hernia persisting past 4-5 years. [HerniaSurge 2018]",
-          "**Post-operative advice**: walk the same day, **return to sedentary work in 1-2 weeks and to heavy lifting in about 4-6 weeks** (guided by comfort), drive when an emergency stop is painless; support the wound when coughing. [HerniaSurge 2018]",
+          "**Post-operative advice**: walk the same day, **return to sedentary work in 1-2 weeks**; there is **no agreed date for heavy lifting** - experts favour about 2 weeks without strain, while the NHS and many Indian surgeons advise **4-6 weeks**; drive when an emergency stop is painless; support the wound when coughing. [HerniaSurge 2018; NHS]",
           "**Report early**: fever, wound discharge (mesh infection), scrotal swelling (haematoma or seroma), urinary retention, or testicular pain and swelling (ischaemic orchitis). [HerniaSurge 2018]",
           "**Chronic post-herniorrhaphy groin pain** (over 3 months, 10-12%) from ilioinguinal, iliohypogastric or genitofemoral nerve entrapment - analgesics and nerve blocks first, then refer for neurectomy or mesh removal. [HerniaSurge 2018]",
           "**Recurrence** (1-5% after mesh) - repair by the approach not used before (laparoscopic after open, open after laparoscopic). [HerniaSurge 2018]",
@@ -1708,7 +1708,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**WHO Surgical Safety Checklist** (sign in, time out, sign out), **site marking** with the patient awake, confirmed consent and blood group and save or cross-match as planned. [WHO Checklist 2009]",
           "**Consent** in the patient's language covering nature, purpose, benefits, material risks (as numbers, not 'small'), alternatives including doing nothing; the adult with capacity consents, not the relative. [IMC Regulations 2002]",
           "**Day-case discharge criteria**: stable vital signs for 1 hour, orientated, walking unaided, tolerating oral fluids, pain controlled on oral analgesia, no active bleeding, passed urine where relevant, **adult escort and a responsible adult at home for 24 hours**, and written instructions with a contact number. [AAGBI 2019]",
-          "**Post-operative advice**: walk from day 0-1, breathing exercises, wound care, shower after 48 hours, **sedentary work 1-2 weeks (laparoscopic) or 2-4 weeks (open)**, avoid heavy lifting **4-6 weeks**, drive when an emergency stop is painless and sedating analgesia has stopped. [Bailey and Love 28e]",
+          "**Post-operative advice**: walk from day 0-1, breathing exercises, wound care, shower after 48 hours, **sedentary work 1-2 weeks (laparoscopic) or 2-4 weeks (open)**, after groin hernia repair there is no agreed lifting date (about 2 weeks by expert opinion, **4-6 weeks** in NHS advice), drive when an emergency stop is painless and sedating analgesia has stopped. [Bailey and Love 28e]",
         ],
       },
       {

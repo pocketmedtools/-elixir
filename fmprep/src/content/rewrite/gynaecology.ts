@@ -370,7 +370,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Simplified two-category rule** where clinical judgement is limited (ASHA, ANM): categories **1 and 2 = use**, **3 and 4 = do not use**. [WHO MEC 2025]",
           "**Initiation versus continuation**: some conditions have separate categories - for example an IUCD is **category 4 to insert with current PID but 2 to continue** if PID develops with the device in place. [WHO MEC 2025]",
           "**The national basket (India)**: free condoms (Nirodh), **Mala-N** combined pill, **Chhaya** (centchroman) weekly pill, **Antara** (DMPA 150 mg IM), Cu-IUCD 380A and 375 (including postpartum and post-abortion IUCD), emergency pill (Ezy Pill) and male and female sterilisation; the **subdermal implant and DMPA-SC** are being introduced in selected states. [MoHFW 2024]",
-          "**Indian burden**: NFHS-5 modern contraceptive prevalence **56.5%**, female sterilisation **37.9%** versus vasectomy **0.3%**, and **unmet need 9.4%** - the programme aim is more spacing methods and male participation. [NFHS-5 2021]"
+          "**Indian burden**: NFHS-5 modern contraceptive prevalence **56.5%**, female sterilisation **37.9%** versus vasectomy **0.3%**, and **unmet need 9.4%**; **NFHS-6 (2023-24)**: modern **52.7%**, female sterilisation **36.5%**, male **0.5%**, unmet need **8.5%** - the programme aim is more spacing methods and male participation. [NFHS-5 2021; NFHS-6 2026]"
         ]
       },
       {
@@ -504,7 +504,7 @@ const rewrites: Record<string, TopicRewrite> = {
       {
         "heading": "Special situations (postpartum, post-abortion, perimenopause) and sterilisation",
         "points": [
-          "**Postpartum**: copper IUCD within 48 hours or from 4-6 weeks; **POP, implant and now DMPA/NET-EN immediately** (breastfeeding under 6 weeks is **category 2 for all progestogen-only methods, DMPA raised from 3 to 2**); **COC not before 6 months if breastfeeding** (category 4 under 6 weeks, 3 at 6 weeks-6 months) or 21 days if not breastfeeding. [WHO MEC 2025]",
+          "**Postpartum**: copper IUCD within 48 hours or from 4-6 weeks; **POP, implant and now DMPA/NET-EN immediately** (breastfeeding under 6 weeks is **category 2 for all progestogen-only methods, DMPA reportedly moved from 3 to 2 in 2025**); **COC not before 6 months if breastfeeding** (category 4 under 6 weeks, 3 at 6 weeks-6 months) or 21 days if not breastfeeding. [WHO MEC 2025]",
           "**Post-abortion**: ovulation returns within **2 weeks**, so start any method (IUCD, implant, pills, injectable) **the same day** after uncomplicated first-trimester abortion; IUCD is category 4 after septic abortion. [WHO SPR 2016]",
           "**Perimenopause**: continue contraception until **2 years after the last period if under 50 or 1 year if over 50**, or until age 55; COC is suitable till 50 in a healthy non-smoker, DMPA is best stopped by 50 (bone). [FSRH 2023]",
           "**HIV**: all methods are category 1-2 except that IUCD insertion is **category 3 with severe or advanced clinical disease (WHO stage 3-4)**; efavirenz-based ART lowers implant and pill efficacy, whereas dolutegravir does not. [WHO MEC 2015]",
@@ -768,7 +768,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "Vasectomy needs 3 months of condoms and a semen analysis showing azoospermia before it can be relied upon.",
       "Spouse consent is not required for sterilisation in India; the woman must be 22-49 with at least one child over 1 year.",
       "Chhaya is the non-hormonal weekly pill for a breastfeeding woman; start twice weekly for 3 months, then weekly.",
-      "WHO MEC 6th edition (2025) reaffirmed the 2015 categories and changed about 112 - the exam one: **DMPA in a breastfeeding woman under 6 weeks postpartum is now category 2** (was 3)."
+      "WHO MEC 6th edition (2025) reaffirmed the 2015 categories and changed about 112 - the exam one: **DMPA in a breastfeeding woman under 6 weeks postpartum is reportedly category 2** (2015: 3)."
     ],
     "references": [
       "WHO. Medical eligibility criteria for contraceptive use, 6th edition, 2025.",

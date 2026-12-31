@@ -538,7 +538,7 @@ topics.push({
         "**Who**: HFrEF, stable, systolic BP **100 mmHg or more**, potassium **5.2 mmol/L or less** and eGFR 30 or more is the easiest group; it may also be started as first therapy. [Standard teaching]",
         "**From an ACE inhibitor**: stop it, **wait 36 hours**, then start. **From an ARB**: no washout; start when the next dose is due. [Standard teaching]",
         "**Usual start 49/51 mg twice daily**, doubled after **2-4 weeks** to the target of **97/103 mg twice daily**. [US label 2024]",
-        "**Start at half dose (24/26 mg twice daily)** if on no or low-dose ACE inhibitor or ARB, or with **severe renal impairment**. [US label 2024]",
+        "**Start at half dose (24/26 mg twice daily)** if on no or low-dose ACE inhibitor or ARB, or with **eGFR under 30**. UK and EU labels also advise considering it at eGFR 30-60. [US label; UK SmPC]",
         "Use the half dose also for moderate hepatic impairment, systolic BP 100-110 or frail elderly patients. [Standard teaching]",
         "**Indian strengths are labelled 50, 100 and 200 mg**, equal to 24/26, 49/51 and 97/103 mg. Write the total and '**twice daily**' to avoid error. [Standard teaching]",
         "**Stop the separate ARB** and check combination BP pills for hidden telmisartan or ramipril. [Standard teaching]",

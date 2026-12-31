@@ -134,7 +134,7 @@ topics.push({
       points: [
         "**First choose**: ordinary daily prevention if she has 4 or more disabling days a month; **short-term prevention** if cycles are regular and attacks fall in the menstrual window. [Standard teaching]",
         "**Naproxen 500 mg twice daily** from 2 days before the expected attack for 5-7 days; add stomach protection if at risk. It also helps cramps and heavy flow. [Standard teaching]",
-        "**Frovatriptan 2.5 mg twice daily** (with 5 mg twice on day 1) for 6 days is best studied; **naratriptan 1 mg twice daily** for 5-6 days or zolmitriptan 2.5 mg twice daily are alternatives. [Standard teaching]",
+        "**Frovatriptan 2.5 mg twice daily** (with 5 mg twice on day 1) for 6 days is best studied; **naratriptan 1 mg twice daily** for 5-6 days (SIGN lists 2.5 mg twice daily) or zolmitriptan 2.5 mg twice daily are alternatives. [Standard teaching]",
         "Count these triptan days toward the **10-day monthly limit**, and warn that an attack may be delayed until the course ends. [Standard teaching]",
         "**Transdermal oestradiol 1.5 mg gel daily** around menses can prevent the fall, but late rebound occurs; this is specialist care and is not for women trying to conceive. [Standard teaching]",
         "**Continuous or extended combined pills** remove the pill-free fall, **only when there is no aura and no vascular risk**. Desogestrel 75 micrograms daily is an oestrogen-free choice. [Standard teaching]",

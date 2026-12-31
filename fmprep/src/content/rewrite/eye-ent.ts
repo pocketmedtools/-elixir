@@ -150,7 +150,7 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "Acute presentation and emergency management",
         points: [
           "**Acute angle closure first aid while arranging transfer**: lie the patient supine, give analgesia and an **antiemetic**, **acetazolamide 500 mg IV or orally**, **timolol 0.5%** 1 drop, **brimonidine 0.2%** 1 drop and **prednisolone acetate 1%** 1 drop, then **pilocarpine 2%** once IOP starts to fall; add **IV mannitol** if IOP stays high. [Kanski 10e]",
-          "Definitive treatment is **laser peripheral iridotomy** in both eyes - the fellow eye has a **40-80% risk of a similar attack** within 5-10 years without it. [Kanski 10e]",
+          "Definitive treatment is **laser peripheral iridotomy** in both eyes - without it, **about half of fellow eyes have an attack within 5 years** (quoted range 40-80% over 5-10 years). [Kanski 10e]",
           "**Chemical injury**: irrigate at once with **at least 1-2 litres of saline, Ringer lactate or clean tap water for at least 30 minutes** after a topical anaesthetic drop, evert the lids and sweep the fornices, check pH until **7.0-7.2**, then refer - alkali (lime, cement) is worse than acid. [Kanski 10e]",
           "**Suspected endophthalmitis** after surgery or trauma: do not start drops; refer within hours for vitreous tap and **intravitreal vancomycin 1 mg and ceftazidime 2.25 mg**. [Kanski 10e]",
           "**Hyperacute neonatal conjunctivitis**: admit, swab for Gram stain, **ceftriaxone 25-50 mg/kg IM (maximum 250 mg)**, hourly saline lavage, and treat the mother and her partner. [CDC STI 2021]",
@@ -230,7 +230,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "Never send a patient home with a topical anaesthetic.",
       "Vomiting with a unilateral headache in an elderly patient - look at the pupil before diagnosing gastritis or migraine.",
       "One drop is enough - the conjunctival sac holds less than a quarter of a drop.",
-      "Treat the fellow eye in angle closure - prophylactic laser iridotomy removes a 40-80% risk.",
+      "Treat the fellow eye in angle closure - prophylactic laser iridotomy removes a risk of about half within 5 years (quoted range 40-80%).",
     ],
     references: [
       "AK Khurana, Comprehensive Ophthalmology, 8th edition, 2022",

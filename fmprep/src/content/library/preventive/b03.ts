@@ -156,7 +156,7 @@ topics.push({
       heading: "MCH indicators - where India stands and the targets",
       points: [
         "Core **MCH indicators**: MMR, IMR, NMR, PMR, stillbirth rate, U5MR, **low birth weight proportion**, ANC coverage (4+ visits), institutional delivery, full immunisation, contraceptive prevalence, unmet need, TFR, child stunting, wasting and anaemia. [Park 28e]",
-        "NFHS-5 service indicators: **institutional births 88.6%**, **4+ ANC visits 58.1%**, **full immunisation (12-23 months) 76.4%**, any modern contraceptive 56.5%, unmet need 9.4% and **TFR 2.0** (below replacement). [NFHS-5]",
+        "NFHS-5 service indicators: **institutional births 88.6%**, **4+ ANC visits 58.1%**, **full immunisation (12-23 months) 76.4%**, any modern contraceptive 56.5%, unmet need 9.4% and **TFR 2.0** (below replacement). NFHS-6 (2023-24): modern contraceptive 52.7%, unmet need 8.5%, TFR 2.0. [NFHS-5; NFHS-6]",
         "NFHS-5 nutrition indicators in under-fives: **stunting 35.5%, wasting 19.3%, underweight 32.1%**; anaemia in children 6-59 months 67.1% and in women 15-49 years 57.0%. [NFHS-5]",
         "**SDG 3 targets for 2030**: MMR **under 70 per 100,000 live births**, NMR **12 or less** and U5MR **25 or less per 1000 live births**. [UN SDG 2015]",
         "**National Health Policy 2017** targets: MMR 100 by 2020 (achieved), IMR 28 by 2019 (achieved in SRS 2020), NMR 16 and U5MR 23 by 2025, TFR 2.1 by 2025 (achieved). [NHP 2017]",

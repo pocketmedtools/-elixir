@@ -673,7 +673,7 @@ const revision: RevisionSet = {
         ["IV iron", "Oral failure, malabsorption, CKD, HF, late pregnancy; **FCM up to 1000 mg**; Ganzoni formula; hypophosphataemia."],
         ["Inpatient", "Transfuse at **Hb under 70** (80 in CVD); APC or octreotide for angioectasias; valve replacement for **Heyde**."],
         ["Follow-up", "Hb **3-monthly for 1 year**; re-investigate if recurrence."],
-        ["India", "**Anemia Mukt Bharat 6x6x6**, IFA, deworming, fortified rice; hookworm and intestinal TB."],
+        ["India", "**Anemia Mukt Bharat 6x6x6 (7x7x7 since June 2026)**, IFA, deworming, fortified rice; hookworm and intestinal TB."],
       ],
     },
     flows: [

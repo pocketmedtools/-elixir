@@ -215,7 +215,7 @@ topics.push({
     {
       heading: "Latest guideline updates",
       points: [
-        "**ESC 2023 focused HF update**: SGLT2 inhibitors (dapagliflozin, empagliflozin) are class I in HFmrEF and HFpEF as well as HFrEF, reducing congestion and hospitalisation. [ESC 2023]",
+        "**ESC 2023 focused HF update**: SGLT2 inhibitors (dapagliflozin, empagliflozin) are class I in HFmrEF and HFpEF as well as HFrEF, reducing congestion and hospitalisation. ESC 2026 has since merged HFmrEF (41-49%) into HFrEF (under 50%). [ESC 2023; ESC 2026]",
         "**ESC/ERS 2022 pulmonary hypertension guideline** lowered the haemodynamic threshold to **mean PAP over 20 mmHg**, so more right-sided oedema is now labelled pulmonary hypertension. [ESC/ERS 2022]",
         "**ESVS 2022 chronic venous disease guideline** adopted **CEAP 2020** (C4c corona phlebectatica, C2r and C6r recurrent) and endorses compression and venoactive drugs for symptoms and oedema. [ESVS 2022]",
         "**KDIGO 2021 glomerular disease** and **KDIGO 2024 CKD** guidelines guide nephrotic oedema (loop diuretic, salt restriction, ACEi/ARB) and recommend SGLT2 inhibitors for most CKD with eGFR 20 or more. [KDIGO 2024]",
@@ -1756,7 +1756,7 @@ topics.push({
         "**Hypokalaemic paralysis in PA**: IV potassium chloride (not in dextrose) with cardiac monitoring, then spironolactone. [Harrison 22e]",
         "**Phaeochromocytoma crisis**: IV phentolamine or nicardipine/nitroprusside, IV fluids; **never a beta-blocker before alpha-blockade**; avoid metoclopramide and glucagon (precipitate crises). [Endocrine Society 2014]",
         "**Perioperative phaeochromocytoma**: arterial line, magnesium and short-acting vasodilators during tumour handling; watch for **hypotension and hypoglycaemia after removal**. [Endocrine Society 2014]",
-        "**Hyperkalaemia on spironolactone**: potassium over 5.5 - halve or stop; over 6.0 or with ECG changes - emergency treatment (calcium gluconate, insulin-dextrose). [ESC 2024]",
+        "**Hyperkalaemia on spironolactone**: potassium 5.6-5.9 - halve; 6.0 or more - stop; 6.0 or more or with ECG changes - emergency treatment (calcium gluconate, insulin-dextrose). [ESC 2024]",
         "**Post-adrenalectomy for PA**: stop spironolactone and potassium supplements, watch for **hyperkalaemia from contralateral suppression** for weeks. [Endocrine Society 2025]",
       ],
     },

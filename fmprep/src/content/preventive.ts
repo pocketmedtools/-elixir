@@ -3468,7 +3468,7 @@ topics.push({
         "Primary level: **450 kcal and 12 g protein** per meal - about a third of the daily requirement for that age. [PM POSHAN 2021]",
         "Upper primary: **700 kcal and 20 g protein**, since requirements rise steeply with the adolescent growth spurt. [PM POSHAN 2021]",
         "PM POSHAN adds fortified rice, nutrition gardens and Tithi Bhojan, because fortification needs no change in what the child eats. [PM POSHAN 2021]",
-        "**Anaemia Mukt Bharat (2018)** runs a **6 x 6 x 6 strategy** - six groups, six interventions, six mechanisms, so nothing is left to local choice. [AMB 2018]",
+        "**Anaemia Mukt Bharat (2018)** runs a **6 x 6 x 6 strategy** (7x7x7 since June 2026) - six groups, six interventions, six mechanisms, so nothing is left to local choice. [AMB 2018]",
         "Six groups: children **6-59 months, 5-9 and 10-19 years, women 20-49**, pregnant and lactating - iron lost in childhood is never made up later. [AMB 2018]",
         "Intervention 1 is **prophylactic IFA**, 2 is **biannual deworming** - worms cause the blood loss that iron alone cannot outrun. [AMB 2018]",
         "Intervention 3 is communication including **delayed cord clamping** - it adds months of infant iron stores at no cost. [AMB 2018]",
@@ -3610,7 +3610,7 @@ topics.push({
           points: [
             "Anaemia in **67.1% of children 6-59 months** - the age at which birth iron stores run out and the diet does not replace them. [NFHS-5 2019-21]",
             "Anaemia in **57% of women 15-49** and **52.2% of pregnant women**, so a woman usually enters pregnancy already depleted. [NFHS-5 2019-21]",
-            "**Anaemia Mukt Bharat (2018)** runs a **6 x 6 x 6 strategy** - six groups, six interventions, six mechanisms, so nothing is left to local choice. [AMB 2018]",
+            "**Anaemia Mukt Bharat (2018)** runs a **6 x 6 x 6 strategy** (7x7x7 since June 2026) - six groups, six interventions, six mechanisms, so nothing is left to local choice. [AMB 2018]",
             "Prophylactic IFA by age group with **biannual deworming**, because worms keep causing the blood loss that iron is trying to replace. [AMB 2018]",
             "Fortification of staples plus digital haemoglobin testing, since prophylaxis alone never corrects anaemia that already exists. [AMB 2018]",
             "Control of malaria and haemoglobinopathies in endemic pockets - where these dominate, iron alone will not raise haemoglobin. [AMB 2018]",
@@ -3689,7 +3689,7 @@ topics.push({
       question: "Write a short note on Anaemia Mukt Bharat.",
       openingLines: [
         "Anaemia Mukt Bharat, launched in 2018 under the POSHAN Abhiyaan, is the national strategy to reduce anaemia by three percentage points a year among children, adolescents and women of reproductive age through a life-cycle approach.",
-        "It rests on the 6 x 6 x 6 strategy - six beneficiary groups, six interventions and six institutional mechanisms - and is monitored on a dedicated dashboard.",
+        "It rests on the 6 x 6 x 6 strategy (7x7x7 since June 2026) - six beneficiary groups, six interventions and six institutional mechanisms - and is monitored on a dedicated dashboard.",
       ],
       answer: [
         {

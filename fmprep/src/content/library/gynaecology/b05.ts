@@ -41,6 +41,7 @@ topics.push({
         "**Typical-use first-year failure**: COC and POP about **7%**, DMPA about **4%**, versus **0.3%** (pills) and **0.2%** (DMPA) with perfect use - the gap is adherence. [WHO FP Handbook 2022]",
         "Worldwide the pill is used by about **150 million women**, making it one of the most used reversible methods. [UN DESA World Contraceptive Use 2022]",
         "**India (NFHS-5, 2019-21)**: among currently married women 15-49, any-method use is **66.7%**, modern methods **56.5%**, but the **pill only 4.1%** and **injectables 0.6%**, against **female sterilisation 37.9%**. [NFHS-5 2021]",
+        "**NFHS-6 (2023-24):** any method 69.1%, modern methods 52.7%, female sterilisation 36.5%, male 0.5%, unmet need 8.5%. [NFHS-6 2026]",
         "**Unmet need for family planning** in India is **9.4%** (NFHS-5), highest among adolescents and young women who most need spacing methods like pills and injectables. [NFHS-5 2021]",
         "The national **'basket of choice'** was widened in **2016-17** by adding **Antara (DMPA)** and **Chhaya (centchroman)** to the free supply of **Mala-N**, condoms and IUCDs. [MoHFW FP 2016]",
         "**Non-contraceptive indications for COC**: heavy or painful periods, **PCOS** (cycle control, acne, hirsutism), premenstrual symptoms, functional ovarian cysts and endometriosis-associated pain. [Speroff 9e]",
@@ -70,7 +71,7 @@ topics.push({
         "**Newer oestrogens**: **estradiol valerate/dienogest** and **estetrol (E4)/drospirenone** (approved 2021) aim for lower hepatic and VTE effect; long-term VTE data are still awaited. [FSRH CHC 2023]",
         "**Progestin-only methods** divide into pills (traditional, desogestrel, drospirenone), **injectables** (DMPA-IM 150 mg every 3 months, **DMPA-SC 104 mg**, NET-EN 200 mg every 2 months), implants and the LNG-IUS. [WHO FP Handbook 2022]",
         "**Non-hormonal oral**: centchroman 30 mg, sold free as **Chhaya** and by social marketing as **Saheli/Novex**. [MoHFW Chhaya 2016]",
-        "**WHO MEC categories**: **1** no restriction, **2** benefits generally outweigh risks, **3** risks usually outweigh benefits (use only with clinical judgement), **4** unacceptable health risk - do not use. [WHO MEC 5e 2015]",
+        "**WHO MEC categories**: **1** no restriction, **2** benefits generally outweigh risks, **3** risks usually outweigh benefits (use only with clinical judgement), **4** unacceptable health risk - do not use. The **sixth edition (3 November 2025)** keeps these four categories; entries tagged 2015 here are from the fifth edition. [WHO MEC 2025]",
       ],
     },
     {
@@ -209,7 +210,8 @@ topics.push({
     {
       heading: "Latest guideline updates (2019-2026)",
       points: [
-        "**US MEC 2024** (CDC): added **chronic kidney disease** and other new conditions, revised postpartum/breastfeeding and several CHC categories; it remains the most current full MEC. [US MEC 2024]",
+        "**US MEC 2024** (CDC): added **chronic kidney disease** and other new conditions, revised postpartum/breastfeeding and several CHC categories; it applies to the USA. [US MEC 2024]",
+        "**WHO MEC sixth edition (3 November 2025)** replaces the 2015 edition: **DMPA and NET-EN in breastfeeding women under 6 weeks postpartum reportedly moved from category 3 to 2** (2015: category 3), and antiretroviral interactions were updated. [WHO MEC 2025]",
         "**US SPR 2024**: supports **self-administered subcutaneous DMPA** as an option, quick start of all methods, and up to a year's supply. [US SPR 2024]",
         "**WHO 2019 (after the ECHO trial)**: DMPA moved from **MEC 2 to MEC 1** for women at high risk of HIV; counsel that a small risk cannot be excluded. [WHO MEC 2019]",
         "**FSRH CHC guideline (2019, amended 2023)**: recommends offering **tailored/extended regimens** and keeps the '2 or more missed pills' rule. [FSRH CHC 2023]",
@@ -532,7 +534,7 @@ topics.push({
     },
   ],
   references: [
-    "World Health Organization. Medical Eligibility Criteria for Contraceptive Use, 5th edition, 2015 (with 2019 update on hormonal contraception and HIV)",
+    "World Health Organization. Medical Eligibility Criteria for Contraceptive Use, 5th edition, 2015 (with 2019 update on hormonal contraception and HIV); 6th edition, November 2025",
     "Centers for Disease Control and Prevention. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024; and U.S. Selected Practice Recommendations for Contraceptive Use, 2024",
     "WHO/Johns Hopkins CCP. Family Planning: A Global Handbook for Providers, 2022 edition",
     "Faculty of Sexual and Reproductive Healthcare (FSRH). Combined Hormonal Contraception guideline (2019, amended 2023); Progestogen-only Pills guideline 2022; Drug Interactions with Hormonal Contraception 2022",

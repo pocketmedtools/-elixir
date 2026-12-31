@@ -26,7 +26,7 @@ const revision: RevisionSet = {
         ["Digoxin dosing and level", "0.0625-0.25 mg daily (lower in elderly/CKD); level 6+ h post-dose; **0.5-0.9 ng/mL in HF**, under 1.2 in AF; half-life 36-48 h; not dialysable."],
         ["Digoxin toxicity features", "Nausea, vomiting, confusion, **xanthopsia**; ectopics/bigeminy, atrial tachycardia with block, junctional rhythm, regularised AF, **bidirectional VT**; acute = high K, chronic = low K."],
         ["Precipitants", "Old age, CKD, dehydration, **hypokalaemia**, hypomagnesaemia, hypercalcaemia, hypothyroidism; amiodarone, dronedarone, verapamil, macrolides."],
-        ["Emergency management", "Stop drug, monitor, charcoal 50 g within 1-2 h, correct K and Mg, atropine, lidocaine; **Fab** if life-threatening arrhythmia, K over 5.0, over 10 mg ingested; vials = level x weight / 100."],
+        ["Emergency management", "Stop drug, monitor, charcoal 50 g within 1 h (up to 6 h for selected poisons), correct K and Mg, atropine, lidocaine; **Fab** if life-threatening arrhythmia, K over 5.0, over 10 mg ingested; vials = level x weight / 100."],
         ["Special groups", "Pregnancy: avoid amiodarone, beta-blockers/digoxin/flecainide usable; elderly: Beers 2023 digoxin max 0.125 mg; CKD: dose digoxin, sotalol, dofetilide by CrCl; amiodarone + sofosbuvir = severe bradycardia."],
         ["Exam one-liners", "Lupus - procainamide; cinchonism - quinidine; blue-grey skin - amiodarone; phosphenes - ivabradine; reverse tick = effect not toxicity."],
       ],
@@ -145,7 +145,7 @@ const revision: RevisionSet = {
         {
           title: "Inpatient / emergency care",
           points: [
-            "Stop digoxin, monitor, and give **charcoal 50 g** within 1-2 hours of acute ingestion.",
+            "Stop digoxin, monitor, and give **charcoal 50 g** within 1 hour of acute ingestion, up to 6 hours for selected poisons.",
             "Keep potassium 4-5 mmol/L and give **magnesium 2 g IV** for ectopy.",
             "Bradycardia: **atropine 0.5-1 mg IV**; pace only if Fab is unavailable.",
             "Give **Fab** for life-threatening arrhythmia, potassium over 5.0 or over 10 mg ingested.",

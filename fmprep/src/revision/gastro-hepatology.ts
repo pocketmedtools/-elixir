@@ -91,7 +91,7 @@ const revision: RevisionSet = {
         {
           title: "Treatment - next steps",
           points: [
-            "Use **twice-daily PPI** for LA C-D oesophagitis, Barrett or extra-oesophageal reflux.",
+            "Use **twice-daily PPI** for LA C-D oesophagitis or Barrett; in extra-oesophageal reflux start once daily and step up, for up to 12 weeks.",
             "Vonoprazan 20 mg BD with amoxicillin 1 g TDS for 14 days is an alternative first line.",
             "After failed bismuth quadruple, give **levofloxacin triple for 14 days**.",
             "Functional dyspepsia resistant to PPI or prokinetic may respond to **amitriptyline 10-25 mg** at night.",
@@ -182,7 +182,7 @@ const revision: RevisionSet = {
         ["Investigations", "**UBT or stool antigen** (off PPI **2 weeks**, antibiotics/bismuth **4 weeks**); **no serology**; Hb +/- ferritin; **endoscopy for alarm features or new dyspepsia at 40-45+ (India)**; biopsy every GU; pH-impedance only for refractory/pre-surgery."],
         ["Diagnostic criteria", "GERD - typical symptoms 2+ days/week or **LA B-D** on endoscopy; functional dyspepsia - **3 months symptoms, onset 6 months earlier, normal endoscopy**; ulcer - endoscopic mucosal break 5 mm or more."],
         ["Treatment - first line", "**PPI 30-60 min before breakfast** (omeprazole 20, pantoprazole 40, esomeprazole 40 mg): DU 4 weeks, GU/GERD 8 weeks; **H. pylori - bismuth quadruple 14 days**: PPI BD + bismuth 120 mg QID + **tetracycline 500 mg QID + metronidazole 400-500 mg TDS**."],
-        ["Treatment - escalation", "Twice-daily PPI for LA C-D, Barrett, extra-oesophageal; **vonoprazan 20 mg** (erosive); **vonoprazan 20 mg BD + amoxicillin 1 g TDS 14 days** (ACG 2024); failed bismuth -> **levofloxacin 500 mg OD + amoxicillin 1 g BD + PPI BD 14 days**; 2 failures -> culture-guided."],
+        ["Treatment - escalation", "Twice-daily PPI for LA C-D or Barrett; extra-oesophageal - once daily stepped up to twice daily, up to 12 weeks; **vonoprazan 20 mg** (erosive); **vonoprazan 20 mg BD + amoxicillin 1 g TDS 14 days** (ACG 2024); failed bismuth -> **levofloxacin 500 mg OD + amoxicillin 1 g BD + PPI BD 14 days**; 2 failures -> culture-guided."],
         ["Devices / procedures", "Raise **head end of bed 15-20 cm on blocks**, left lateral sleep, no meal within 3 h of lying; endoscopic dual therapy for bleeding; dilatation for outlet obstruction; fundoplication for PPI-uncontrolled regurgitation."],
         ["Special groups", "**Pregnancy - alginate first**, then PPI (omeprazole); **no misoprostol or tetracycline**; child omeprazole **10 mg (10-19 kg), 20 mg (20 kg+)**; clopidogrel - **pantoprazole**; elderly on NSAID - PPI cover; famotidine halve dose if CrCl under 50."],
         ["Complications", "**Bleeding** (posterior DU -> gastroduodenal artery), **perforation** (free gas in 75%), **gastric outlet obstruction** (hypochloraemic hypokalaemic alkalosis, paradoxical aciduria), stricture, **Barrett -> adenocarcinoma**, long-term PPI harms (low Mg, B12, C. difficile, fractures)."],

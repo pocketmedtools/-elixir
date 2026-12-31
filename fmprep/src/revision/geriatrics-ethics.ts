@@ -565,7 +565,7 @@ const revision: RevisionSet = {
             ["Benzodiazepine taper", "Cut 5-10% of dose every 2-4 weeks (max 25% every 2 weeks)", "Slow, often many months", "Rebound insomnia 1-2 weeks; seizures if abrupt"],
             ["Melatonin prolonged-release", "2 mg oral 1-2 h before bed", "Up to 13 weeks", "Mild headache, daytime drowsiness"],
             ["PPI step-down (pantoprazole)", "20 mg daily, then alternate days", "2-4 weeks per step, then on demand", "Rebound dyspepsia; famotidine 20 mg at night"],
-            ["Cetirizine", "5-10 mg oral daily (5 mg if CrCl under 50)", "As needed", "Mild drowsiness"],
+            ["Cetirizine", "5-10 mg oral daily (5 mg at eGFR 30-59; less if lower)", "As needed", "Mild drowsiness"],
             ["Mirabegron", "25 mg oral daily, max 50 mg", "Long term", "Raised BP; avoid if BP 180/110 or higher"],
             ["Linagliptin", "5 mg oral daily", "Long term", "No renal adjustment; rare pancreatitis"],
             ["Apixaban", "5 mg BD; 2.5 mg BD if 2 of 3 criteria", "Long term", "Criteria: 80+, 60 kg or less, creatinine 1.5+"],

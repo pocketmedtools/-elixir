@@ -1941,7 +1941,7 @@ topics.push({
             "Pralidoxime is **renally cleared** - reduce the dose in renal failure or it accumulates. [Harrison 22e 2025]",
             "Give pralidoxime **only after atropine has started** - the oxime does nothing for the secretions that are drowning the patient. [Harrison 22e 2025]",
             "Always infuse pralidoxime - **rapid injection causes hypertension and laryngospasm**, which can lose the airway. [Harrison 22e 2025]",
-            "**Activated charcoal 50 g** once within one hour if the airway is protected - later than that little remains in the gut. [Harrison 22e 2025]",
+            "**Activated charcoal 50 g** once within one hour if the airway is protected - later doses, up to 6 hours, are only for selected poisons. [CTRC 2026]",
             "Gastric lavage is not routine and **induced emesis is forbidden** - both cause aspiration in a drowsy patient. [Harrison 22e 2025]",
             "Seizures: **lorazepam 4 mg IV** (child 0.1 mg/kg, maximum 4 mg) or diazepam 5-10 mg IV - seizures worsen hypoxia. [Harrison 22e 2025]",
             "Benzodiazepines also **reduce central toxicity** - they are given for agitation as well as for fits. [Harrison 22e 2025]",
@@ -2002,7 +2002,7 @@ topics.push({
         {
           heading: "Decontamination and the decision to treat",
           points: [
-            "**Activated charcoal 50 g** within 1 hour of a substantial ingestion with a protected airway - after that little is left to adsorb. [NICE/RCEM 2023]",
+            "**Activated charcoal 50 g** within 1 hour of a substantial ingestion with a protected airway - later doses, up to 6 hours, are only for selected poisons. [CTRC 2026]",
             "Plot the 4-hour level on the Rumack-Matthew nomogram - treatment line **150 microgram/mL at 4 hours to 37.5 microgram/mL at 12 hours**. [Rosen 10e 2022]",
             "Treat empirically without a level if the **time is unknown or the ingestion was staggered** - the nomogram cannot be used. [NICE/RCEM 2023]",
             "Treat empirically if presentation is **beyond 8 hours** or the level cannot be obtained in time - protection falls away. [NICE/RCEM 2023]",

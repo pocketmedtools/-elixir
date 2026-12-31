@@ -107,7 +107,7 @@ const revision: RevisionSet = {
           points: [
             "K and creatinine **1-2 weeks after each drug change**, then every 3-6 months.",
             "Accept a creatinine rise **up to 50%** if well and K is 5.5 or less.",
-            "MRA: halve at K over 5.5, stop at **over 6.0**.",
+            "MRA: halve at K over 5.5, stop at **6.0 or more**.",
             "Hb, ferritin and TSAT yearly; NT-proBNP if in doubt.",
           ],
         },

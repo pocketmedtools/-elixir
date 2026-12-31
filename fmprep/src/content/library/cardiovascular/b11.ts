@@ -185,7 +185,7 @@ topics.push({
       heading: "Emergency management of digoxin toxicity",
       points: [
         "**Admit** any patient on digoxin with an arrhythmia, abnormal potassium, a high level with symptoms, or a deliberate overdose; **stop digoxin and interacting drugs**, cardiac monitor, IV access. [Goldfrank 11e]",
-        "**Activated charcoal 50 g (1 g/kg in children)** within 1-2 hours of acute ingestion if the airway is safe; repeat doses may help with enterohepatic recirculation but did not reduce mortality in the large yellow-oleander trial. [Goldfrank 11e]",
+        "**Activated charcoal 50 g (1 g/kg in children)** within 1 hour of acute ingestion if the airway is safe (2026 advice: up to 6 hours for selected poisons); repeat doses may help with enterohepatic recirculation but did not reduce mortality in the large yellow-oleander trial. [Goldfrank 11e]",
         "**Correct potassium and magnesium**: keep potassium **4.0-5.0 mmol/L** in chronic toxicity; give **magnesium sulphate 2 g IV** for ventricular ectopy unless renal failure or hyperkalaemia. [Goldfrank 11e]",
         "**Hyperkalaemia**: insulin-dextrose (10 units with 25 g glucose), salbutamol nebulisation and bicarbonate if acidotic; **Fab is the definitive treatment**; IV calcium was traditionally avoided ('stone heart'), and newer data suggest it is less dangerous than taught. [Goldfrank 11e]",
         "**Bradycardia or AV block**: **atropine 0.5-1 mg IV**, repeated to 3 mg; temporary pacing only if Fab is unavailable and atropine fails - the irritable ventricle may fibrillate on pacing. [AHA 2025]",
@@ -472,7 +472,7 @@ topics.push({
         {
           heading: "Management",
           points: [
-            "Admit, monitor, **stop digoxin** and interacting drugs; activated charcoal 50 g within 1-2 hours of acute ingestion.",
+            "Admit, monitor, **stop digoxin** and interacting drugs; activated charcoal 50 g within 1 hour of acute ingestion, up to 6 hours for selected poisons.",
             "Correct potassium (keep 4-5) and magnesium; treat hyperkalaemia with insulin-dextrose.",
             "Atropine 0.5-1 mg for bradycardia; lidocaine for ventricular arrhythmia; avoid amiodarone and class Ia.",
             "**Fab** for life-threatening arrhythmia, K over 5.0 (acute), over 10 mg ingested, level over 10-15 ng/mL; vials = level x weight / 100; empiric 10 vials acute, 3-6 chronic.",

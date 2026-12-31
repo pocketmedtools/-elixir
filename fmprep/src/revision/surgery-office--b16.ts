@@ -162,7 +162,7 @@ const revision: RevisionSet = {
           { label: "Soft stool and sitz baths", detail: "Fibre 25-30 g, PEG 17 g OD, lidocaine", tone: "good" },
           { label: "Topical diltiazem 2%", detail: "Twice daily for 6-8 weeks" },
           { label: "Topical nitrate 0.2-0.4%", detail: "Alternative; headache; no sildenafil", tone: "warn" },
-          { label: "Botulinum toxin", detail: "Transient incontinence about 5%" },
+          { label: "Botulinum toxin", detail: "Transient faecal incontinence about 5%, flatus up to 10%" },
           { label: "Lateral internal sphincterotomy", detail: "Best healing; only if continence is normal", tone: "decision" },
         ],
       },

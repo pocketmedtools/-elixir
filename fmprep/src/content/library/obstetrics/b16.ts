@@ -1334,7 +1334,8 @@ topics.push({
       heading: "Antenatal steroids, timing of birth and labour",
       points: [
         "**Steroids before preterm birth** are still given, in hospital, with extra insulin and checks every 2-4 hours for 2-3 days. [Standard teaching]",
-        "**Birth timing**: the 2025 guideline suggests a **risk-based early birth rather than waiting**; risks may outweigh benefits beyond **38 weeks**. The press summary says before **39 weeks**. [Endocrine Society/ESE 2025]",
+        "**Pre-existing diabetes**: birth **before 39 weeks** by the 2025 Endocrine Society/ESE guideline (38+0 to 38+6), NICE **37+0 to 38+6**; older ACOG advice is 39+0 to 39+6 if well controlled without complications; earlier for poor control or vascular disease. [Endocrine Society/ESE 2025; NICE NG3 2020]",
+        "**Why early**: the 2025 guideline suggests a **risk-based early birth rather than waiting**; risks may outweigh benefits beyond **38 weeks**. The press summary says before **39 weeks**. [Endocrine Society/ESE 2025]",
         "**Earlier (36-37 weeks or sooner)** for vascular disease, poor control, pre-eclampsia, growth restriction or previous stillbirth. [Standard teaching]",
         "**Mode**: diabetes alone is not a reason for caesarean. Discuss it at an estimated weight of **4500 g or more**. [Standard teaching]",
         "**Labour glucose**: hourly checks, aim about **70-126 mg/dL**. Use 5% dextrose 100-125 mL/hour with regular insulin infusion, starting near **0.5-1 unit/hour**. [Standard teaching]",

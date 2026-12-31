@@ -195,7 +195,7 @@ topics.push({
     {
       heading: "Prevention, counselling and programme links",
       points: [
-        "**Anaemia Mukt Bharat (6x6x6 strategy)** provides weekly or daily iron-folic acid, deworming and digital haemoglobin testing for six age groups. [MoHFW AMB]",
+        "**Anaemia Mukt Bharat (6x6x6 strategy; 7x7x7 since June 2026)** provides weekly or daily iron-folic acid, deworming and digital haemoglobin testing for six age groups. [MoHFW AMB]",
         "**Teach people with periodic paralysis** to avoid heavy carbohydrate meals, alcohol and sudden rest after hard exercise, to carry oral potassium, and to complete thyroid treatment. [Harrison 22e]",
         "**Check potassium 1-2 weeks after starting a thiazide** and combine it with an ACE inhibitor or ARB where suitable. [Harrison 22e]",
         "**Never stop long-term steroid suddenly**; issue a steroid card and warn about unlabelled powders. [Harrison 22e]",
@@ -1579,7 +1579,7 @@ topics.push({
         "**Low-risk MDS**: transfusion, erythropoiesis-stimulating agent, **luspatercept**, lenalidomide for del(5q). **High-risk**: azacitidine **75 mg/m2/day for 7 days** every 28 days, or transplant. [NCCN]",
         "**HLH**: treat the trigger (kala-azar, TB, scrub typhus, lymphoma), dexamethasone **10 mg/m2/day**, with etoposide in severe disease. [HLH-2004]",
         "**Acute leukaemia**: refer the same day; hydration and tumour lysis prevention (allopurinol **300 mg/day**) can begin while transferring. [ELN 2022]",
-        "**Immune thrombocytopenia**: treat adults with platelets **under 30,000** or bleeding: prednisolone **1 mg/kg/day** or dexamethasone **40 mg/day for 4 days**; keep steroid courses to 6 weeks. See the Bleeding Patient topic. [ASH 2019]",
+        "**Immune thrombocytopenia**: treat adults with platelets **under 30,000** or bleeding: prednisolone **1 mg/kg/day** or dexamethasone **40 mg/day for 4 days**; keep steroid courses to 6 weeks. ASH 2026 suggests adding rituximab or a thrombopoietic agent where available. See the Bleeding Patient topic. [ASH 2019; ASH 2026]",
       ],
     },
     {

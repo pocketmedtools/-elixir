@@ -180,7 +180,7 @@ topics.push({
     {
       heading: "Special situations - women, pregnancy, lactation, children, elderly",
       points: [
-        "**Menstrual migraine**: treat with an NSAID plus triptan; for predictable cycles give **perimenstrual mini-prophylaxis** - **naproxen 500 mg twice daily or frovatriptan 2.5 mg twice daily / naratriptan 2.5 mg twice daily** from 2 days before menses for 5-6 days. [NICE CG150 2021]",
+        "**Menstrual migraine**: treat with an NSAID plus triptan; for predictable cycles give **perimenstrual mini-prophylaxis** - **naproxen 500 mg twice daily or frovatriptan 2.5 mg twice daily** from 2 days before menses for 5-6 days; **naratriptan 1 mg twice daily** is an alternative (SIGN lists 2.5 mg twice daily). [NICE CG150 2021; SIGN migraine]",
         "**Combined hormonal contraception is contraindicated in migraine with aura** (WHO MEC category 4) because aura plus oestrogen raises ischaemic stroke risk; offer **progestogen-only methods, Cu-IUD or LNG-IUS**. [WHO MEC 2015]",
         "In **migraine without aura**, CHC is MEC category 2 to start under 35 years and category 3 to continue (category 3-4 at 35 or older); new aura while on CHC means **stop it**. [WHO MEC 2015]",
         "In **pregnancy**, migraine improves in **50-80%** by the second and third trimesters, especially without aura, but often returns post-partum; migraine with aura is associated with **pre-eclampsia and stroke**, so check BP. [Harrison 22e]",
@@ -507,7 +507,7 @@ topics.push({
           heading: "Menstrual migraine",
           points: [
             "Pure menstrual (day -2 to +3 only) or menstrually related; attacks longer and more refractory.",
-            "Acute: NSAID plus triptan; mini-prophylaxis with naproxen 500 mg or frovatriptan/naratriptan 2.5 mg twice daily from 2 days before menses for 5-6 days.",
+            "Acute: NSAID plus triptan; mini-prophylaxis with naproxen 500 mg or frovatriptan 2.5 mg twice daily (or naratriptan 1 mg twice daily) from 2 days before menses for 5-6 days.",
           ],
         },
         {

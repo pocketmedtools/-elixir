@@ -559,7 +559,7 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "Treatment - drugs",
         points: [
           "**ACE inhibitor or ARB** for anyone with diabetes, hypertension and albuminuria (and for albuminuria even with normal BP), titrated to the **maximum tolerated dose**: **ramipril 2.5 mg OD to 10 mg**, **enalapril 5-20 mg BD**, **telmisartan 40-80 mg OD**, **losartan 50-100 mg OD**. [KDIGO 2024]",
-          "**ACEi/ARB monitoring**: check creatinine and potassium in **1-2 weeks**; accept a creatinine rise **up to 30%**; stop and investigate if more (volume depletion, renal artery stenosis) or K over 5.5; **never combine ACE inhibitor with ARB**; stop in pregnancy; ACE-inhibitor cough - switch to ARB. [KDIGO 2024]",
+          "**ACEi/ARB monitoring**: check creatinine and potassium in **1-2 weeks**; accept a creatinine rise **up to 30%**; investigate and reduce or pause if more (volume depletion, renal artery stenosis); K 5.6-5.9 - halve the dose, 6.0 or more - stop; **never combine ACE inhibitor with ARB**; stop in pregnancy; ACE-inhibitor cough - switch to ARB. [KDIGO 2024]",
           "**SGLT2 inhibitor for CKD with eGFR 20 or more**, regardless of HbA1c: **dapagliflozin 10 mg OD** or **empagliflozin 10 mg OD**, continued until dialysis - slows eGFR decline and reduces heart failure admissions (DAPA-CKD, EMPA-KIDNEY). [KDIGO 2024]",
           "**Finerenone** (non-steroidal MR antagonist) for persistent albuminuria (ACR 30 or more) on maximum RAS blockade with **K 5.0 or less** and **eGFR 25 or more**: **10 mg OD if eGFR 25-59, 20 mg OD if 60 or more**; check K at 4 weeks - continue if K 5.5 or less. [KDIGO 2024]",
           "**GLP-1 agonist with kidney benefit**: **semaglutide 1 mg weekly** reduced kidney failure, CV death and all-cause death in type 2 diabetes with CKD (FLOW) - add when further glucose lowering or cardio-renal risk reduction is needed. [ADA 2026]",
@@ -587,7 +587,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Acute Charcot foot** - a hot, red, swollen, often painless foot with intact skin in a neuropathic patient: **immobilise at once in a non-removable knee-high cast** and refer; confirm with X-ray and MRI (marrow oedema); do not treat as cellulitis or gout alone. [IWGDF 2023]",
           "**Sudden visual loss or new shower of floaters**: vitreous haemorrhage or detachment - same-day ophthalmology. [AAO PPP 2024]",
           "**Critical limb ischaemia** - rest pain, gangrene, non-healing ulcer with absent pulses - urgent vascular referral for revascularisation before any major debridement. [IWGDF 2023]",
-          "**Rapid eGFR fall or hyperkalaemia over 6.0 mmol/L** on RAS blockers or finerenone - stop the drug, treat potassium and look for volume depletion or obstruction. [KDIGO 2024]",
+          "**Rapid eGFR fall or hyperkalaemia of 6.0 mmol/L or more** on RAS blockers or finerenone - stop the drug, treat potassium and look for volume depletion or obstruction. [KDIGO 2024]",
         ],
       },
       {
@@ -649,7 +649,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "Hot, red, swollen, painless foot with intact skin in a neuropathic patient - acute Charcot; immobilise and refer immediately.",
       "Rest pain, absent pulses, dependent rubor or gangrenous toes - critical limb ischaemia; urgent vascular referral.",
       "Heavy proteinuria without retinopathy, haematuria or casts, or rapid creatinine rise - suspect non-diabetic kidney disease; refer to nephrology.",
-      "Potassium over 5.5 mmol/L or creatinine rise over 30% after starting ACEi, ARB or finerenone - stop and investigate.",
+      "After ACEi or ARB: potassium 5.6-5.9 mmol/L or creatinine rise over 30% - halve the dose and investigate; 6.0 or more - stop. Hold finerenone if potassium is over 5.5.",
       "Persistent vomiting with wide glucose swings - gastroparesis with risk of dehydration and ketosis; admit if fluids cannot be kept down.",
       "Postural syncope, resting tachycardia and hypoglycaemia unawareness - advanced autonomic neuropathy with sudden death risk.",
     ],

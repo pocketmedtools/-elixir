@@ -1349,7 +1349,7 @@ topics.push({
     {
       heading: "Programme link and latest evidence",
       points: [
-        "**Anemia Mukt Bharat (6x6x6)** includes IV iron sucrose or FCM for women found late, with poor adherence, or with severe anaemia, along with digital Hb testing. [AMB 2018]",
+        "**Anemia Mukt Bharat (6x6x6; 7x7x7 since June 2026)** includes IV iron sucrose or FCM for women found late, with poor adherence, or with severe anaemia, along with digital Hb testing. [AMB 2018]",
         "**RAPIDIRON (India, AJOG 2025)**: about 4370 women with Hb 7-9.9 g/dL at 14-17 weeks; a single dose of FCM lowered **low birth weight** compared with oral iron (**25.2%, relative risk 0.87**). [RAPIDIRON 2025]",
         "In the same trial **ferric derisomaltose did not lower low birth weight** (relative risk 0.98), and the main non-anaemia outcome was **not clearly better** with either IV iron. [RAPIDIRON 2025]",
         "**REVAMP (Malawi, Lancet 2023)** and **IVON (Nigeria, Lancet Global Health 2024)**: FCM improved iron stores, but anaemia near term was not clearly lower than with supervised oral iron. [Lancet 2023]",

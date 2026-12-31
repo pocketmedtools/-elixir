@@ -546,7 +546,7 @@ const diagrams: DiagramSet = {
       columns: ["Method", "Dose or window", "Never when"],
       rows: [
         ["Gastric lavage", "Within 1 hour of a life-threatening ingestion only, airway protected", "Corrosives, hydrocarbons such as kerosene, or a drowsy patient with no cuffed tube"],
-        ["Single-dose charcoal", "1 g/kg once within 1 hour (adult 50 g, child 25 g)", "Iron, lithium, alcohols, acids, alkalis, hydrocarbons - none adsorb"],
+        ["Single-dose charcoal", "1 g/kg once within 1 hour (adult 50 g, child 25 g); up to 6 hours for selected poisons", "Iron, lithium, alcohols, acids, alkalis, hydrocarbons - none adsorb"],
         ["Multiple-dose charcoal", "50 g then 25 g every 4-6 hours", "Only for poisons that recirculate: oleander, carbamazepine, dapsone, phenobarbitone, quinine, theophylline [de Silva 2003]"],
       ],
     },

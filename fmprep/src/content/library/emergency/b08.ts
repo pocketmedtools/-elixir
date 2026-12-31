@@ -1040,7 +1040,7 @@ topics.push({
             "Opioid: naloxone titrated to breathing; infusion for long-acting drugs.",
             "Tricyclic: sodium bicarbonate 1-2 mEq/kg.",
             "Methanol: fomepizole 15 mg/kg or ethanol 0.8 g/kg, folinic acid, bicarbonate, dialysis.",
-            "Charcoal 50 g only within 1 hour with a protected airway.",
+            "Charcoal 50 g within 1 hour (up to 6 hours for selected poisons) with a protected airway.",
           ],
         },
         {

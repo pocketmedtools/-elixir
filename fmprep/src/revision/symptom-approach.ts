@@ -1619,7 +1619,7 @@ const revision: RevisionSet = {
         {
           title: "Treatment - next steps",
           points: [
-            "Reflux cough: **pantoprazole 40 mg twice daily for 8-12 weeks**, only with reflux symptoms.",
+            "Reflux cough: **pantoprazole 40 mg once daily, stepped up to twice daily, for up to 12 weeks**, only with reflux symptoms.",
             "Eosinophilic bronchitis: inhaled budesonide 400 microgram twice daily for 4-8 weeks.",
             "Pertussis: **azithromycin** for 5 days, within 3 weeks of onset.",
             "Drug-sensitive TB: daily **2HRZE then 4HRE** by weight band, with pyridoxine 10 mg.",
@@ -2067,7 +2067,7 @@ const revision: RevisionSet = {
         {
           title: "Prevention and programmes",
           points: [
-            "**Anemia Mukt Bharat** uses a 6x6x6 strategy, including T4 camps (Test, Treat, Talk).",
+            "**Anemia Mukt Bharat** uses a 6x6x6 strategy (7x7x7 since June 2026), including T4 camps (Test, Treat, Talk).",
             "Women of reproductive age get **one IFA tablet weekly** (60 mg iron, 500 microgram folic acid).",
             "Pregnant women get one IFA tablet daily for **180 days**, continued 180 days postpartum.",
             "Fortified rice in PDS, deworming, footwear and bed nets complete prevention.",
@@ -2138,14 +2138,14 @@ const revision: RevisionSet = {
         ["Key examination", "Pallor (**palmar crease pallor ~Hb under 7**), postural BP, flow murmur, heart failure; **koilonychia, angular cheilitis**; beefy tongue, lemon-yellow tint; jaundice, purpura, spleen, nodes; **DRE**; **vibration, Romberg, absent ankle jerks with extensor plantars**."],
         ["Investigations", "**CBC with RDW, smear, reticulocytes, ferritin**; **ferritin under 15 diagnostic, under 30 in primary care, up to 100 with inflammation if TSAT under 20%**; B12 under 180 ng/L (180-350 indeterminate - MMA); HPLC **HbA2 over 3.5%** = beta-thal trait; **draw haematinics before transfusion**."],
         ["Diagnostic criteria", "IDA: microcytic, high RDW, low ferritin; **thal trait: RBC over 5 million, normal RDW, Mentzer under 13, normal ferritin**; anaemia of inflammation: low iron, **normal or high ferritin**; megaloblastic: macro-ovalocytes, **hypersegmented neutrophils**."],
-        ["Treatment - first line", "**Ferrous sulphate 200 mg (65 mg elemental) once daily or alternate days**, empty stomach, no tea or milk, **3 months after Hb normalises** (ferritin over 50); AMB - **2 IFA tablets daily for 3 months** in mild-moderate anaemia in women; treat cause (menorrhagia - tranexamic acid 1 g TDS, H. pylori, worms - albendazole 400 mg)."],
+        ["Treatment - first line", "**Ferrous sulphate 200 mg (65 mg elemental) once daily or alternate days**, empty stomach, no tea or milk, **3 months after Hb normalises** (ferritin over 50); AMB 2018 - **2 IFA tablets daily for 3 months** in mild-moderate anaemia in women; treat cause (menorrhagia - tranexamic acid 1 g TDS, H. pylori, worms - albendazole 400 mg)."],
         ["Treatment - escalation", "**IV iron** if oral fails or intolerant, malabsorption, CKD, IBD, HF, 2nd/3rd trimester: **ferric carboxymaltose 20 mg/kg up to 1000 mg over 15 min** or **iron sucrose 200 mg up to 3 times a week**; deficit = **wt x (target - actual Hb) x 2.4 + 500 mg**."],
         ["Devices / procedures", "B12: **hydroxocobalamin 1 mg IM 3 times a week for 2 weeks then every 2-3 months for life**; with neurology - **alternate days until no further improvement, start same day**; **folic acid 5 mg OD for 4 months only after B12**; restrictive transfusion **Hb under 7 (8 with CVD)**, one unit at a time."],
         ["Special groups", "**Pregnancy** - IFA daily from 2nd trimester 180 days plus 180 postpartum, IV iron after 1st trimester; **CKD (KDIGO 2026)** - correct iron first (**TSAT 30% or less and ferritin 500 or less**), **ESA by symptoms at Hb about 9-10**, **no ESA to keep Hb 11.5 or more**, HIF-PHI (desidustat) alternative; elderly and metformin users - check B12."],
         ["Complications", "High-output heart failure, angina; **subacute combined degeneration** (folate first worsens it); **hypokalaemia in first 48 h of B12 therapy**; IV iron hypophosphataemia; transfusion overload."],
         ["Red flags & referral", "**IDA in a man or postmenopausal woman - urgent OGD plus colonoscopy (NICE NG12 2025)** and coeliac serology; melaena; **pancytopenia or blasts**; haemolysis after a drug; high ESR with bone pain (myeloma); **B12 with neurology - inject today**."],
         ["Follow-up & monitoring", "**Hb at 2-4 weeks (rise 1-2 g/dL)**; ferritin 3 months after Hb normal, then 3-monthly for a year; B12 - Hb and MCV at 4-8 weeks; **no rise in 4 weeks = adherence, ongoing loss, malabsorption or wrong diagnosis**."],
-        ["Prevention / programme", "**Anemia Mukt Bharat 6x6x6**: weekly IFA (60 mg iron + 500 microgram folic acid) for WRA, daily in pregnancy, biannual deworming, **T4 camps (Test, Treat, Talk)**, **fortified rice in PDS, PM-POSHAN, ICDS**, double-fortified salt."],
+        ["Prevention / programme", "**Anemia Mukt Bharat 6x6x6 (7x7x7 since June 2026)**: weekly IFA (60 mg iron + 500 microgram folic acid) for WRA, daily in pregnancy, biannual deworming, **T4 camps (Test, Treat, Talk)**, **fortified rice in PDS, PM-POSHAN, ICDS**, double-fortified salt."],
         ["Latest guideline change", "**KDIGO 2026** anaemia in CKD replaces 2012: individualised ESA start (Hb about 9-10), **no ESA to Hb 11.5 or more**, iron when TSAT 30% or less and ferritin 500 or less, HIF-PHI as alternative."],
         ["Exam one-liners", "**One tablet daily or alternate days**; **ferritin under 30 is iron deficiency**; **never folate alone before B12**; Mentzer under 13 with normal ferritin - stop blind iron; **every man with IDA gets both-end endoscopy**."],
       ],

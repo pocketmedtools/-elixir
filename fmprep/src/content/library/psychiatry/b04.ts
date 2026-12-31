@@ -163,7 +163,7 @@ topics.push({
         "**Antipyretics do not work** - the heat is from muscle activity, not a hypothalamic set point; **avoid bromocriptine and dantrolene**, which can worsen serotonin toxicity. [NEJM 2005]",
         "Most cases **resolve within 24 hours** of stopping the drug; longer with fluoxetine or irreversible MAOIs. [Harrison 22e]",
         "**TCA overdose**: coma, seizures, **anticholinergic signs** and arrhythmia; **QRS over 100 ms** predicts seizures and over 160 ms ventricular arrhythmia - give **sodium bicarbonate 8.4% 1-2 mEq/kg IV bolus** to a pH of 7.45-7.55. [Goldfrank 11e]",
-        "**Activated charcoal 50 g** within 1-2 hours of a significant overdose if the airway is protected; **avoid flumazenil and physostigmine** in TCA overdose (seizures, asystole). [Goldfrank 11e]",
+        "**Activated charcoal 50 g** within 1 hour of a significant overdose if the airway is protected (2026 advice: up to 6 hours for selected poisons); **avoid flumazenil and physostigmine** in TCA overdose (seizures, asystole). [Goldfrank 11e]",
         "**Venlafaxine overdose** causes seizures and QRS/QT prolongation; **SSRI overdose** is usually benign apart from **citalopram/escitalopram QT prolongation** - monitor ECG for 12-24 hours. [Goldfrank 11e]",
       ],
     },

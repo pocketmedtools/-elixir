@@ -151,7 +151,7 @@ topics.push({
       heading: "The fellow eye",
       points: [
         "In primary disease **both eyes share the anatomy**; the second eye is examined and protected at the same episode. [Standard teaching]",
-        "About **half of untreated fellow eyes** may have an acute attack **within five years**, so prophylactic iridotomy is considered. [AAO PPP 2026]",
+        "About **half of untreated fellow eyes** may have an acute attack **within five years** (quoted range 40-80% over 5-10 years), so prophylactic iridotomy is considered. [AAO PPP 2026]",
         "Do the laser **promptly**, and keep mydriatics and strong anticholinergics away until it is done. [Standard teaching]",
         "**A narrow angle found by chance is different**. In ZAP, over 14 years, **33 laser-treated and 105 untreated eyes** reached an endpoint, but only **1 and 5** had an acute attack. [ZAP 14-year 2023]",
         "Therefore suspects are **not all lasered**. It is considered with symptoms, a family history, need for repeated dilation, needed high-risk drugs, or poor access to eye care. [Standard teaching]",

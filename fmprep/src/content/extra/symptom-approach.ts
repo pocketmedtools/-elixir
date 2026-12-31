@@ -39,7 +39,7 @@ const topics: Topic[] = [
           "NFHS-5: **57 per cent of women aged 15-49 and 25 per cent of men** are anaemic - women's anaemia rose from 53 per cent in NFHS-4. [NFHS-5 2019-21]",
           "NFHS-5: **52 per cent of pregnant women** and 59 per cent of adolescent girls are anaemic. [NFHS-5 2019-21]",
           "About half of Indian anaemia is due to **iron deficiency**; the rest comes from B12 and folate deficiency, infection, haemoglobinopathies and inflammation. [ICMR-NIN 2023]",
-          "**Anemia Mukt Bharat (2018)** uses a 6x6x6 strategy - six target groups, six interventions and six institutional mechanisms - with Test, Treat and Talk (T4) camps. [AMB 2018]",
+          "**Anemia Mukt Bharat (2018)** uses a 6x6x6 strategy (7x7x7 since June 2026) - six target groups, six interventions and six institutional mechanisms - with Test, Treat and Talk (T4) camps. [AMB 2018]",
           "For women of reproductive age, AMB gives **one IFA tablet (60 mg iron, 500 microgram folic acid) weekly** as prophylaxis. [AMB 2018]",
           "Anaemia is a **sign, not a diagnosis** - every anaemic adult needs a cause, especially men and postmenopausal women. [BSG 2021]",
         ],

@@ -485,7 +485,7 @@ const topics: Topic[] = [
           "**First-line for all grades:** dietary fibre 25-30 g a day, 2-3 L of fluid, **ispaghula husk 3.5 g once or twice daily**, avoiding straining and limiting toilet time to 3-5 minutes. [ASCRS 2024]",
           "**Warm sitz baths** for 10-15 minutes two or three times a day relax the sphincter and ease pain. [Bailey and Love 28e]",
           "**Micronised purified flavonoid fraction 1000 mg (diosmin 900 mg + hesperidin 100 mg)** - three tablets daily for 4 days then two daily for 3 days in an acute attack - reduces bleeding and pain. [ESCP 2020]",
-          "Topical **local anaesthetic-steroid creams** give short relief but should be limited to **7 days** because steroids thin the perianal skin. [NICE CKS 2024]",
+          "Topical **local anaesthetic-steroid creams** give short relief but should be limited to **7 days** (AGA outer limit 2 weeks) because steroids thin the perianal skin. [UK SmPC; AGA 2026]",
           "**Rubber band ligation** is the office procedure of choice for grade I-III internal haemorrhoids, applied above the dentate line so it is painless. [ASCRS 2024]",
           "**Injection sclerotherapy** with **5 per cent phenol in almond oil, 3-5 mL submucosally** at the base of each pile, suits grade I-II bleeding haemorrhoids. [Bailey and Love 28e]",
           "**Excisional haemorrhoidectomy** (Milligan-Morgan open or Ferguson closed) is reserved for grade III-IV, mixed or failed office treatment, with the lowest recurrence. [ASCRS 2024]",

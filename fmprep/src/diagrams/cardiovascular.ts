@@ -541,7 +541,7 @@ const diagrams: DiagramSet = {
         {
           label: "Foundational 3: mineralocorticoid antagonist",
           detail:
-            "Spironolactone 25 mg daily, or eplerenone if gynaecomastia; potassium and creatinine at 1 week, 4 weeks then 3-monthly, and stop if potassium exceeds 5.5 mmol/L or eGFR falls below 30",
+            "Spironolactone 25 mg daily, or eplerenone if gynaecomastia; potassium and creatinine at 1 week, 4 weeks then 3-monthly, halve if potassium exceeds 5.5 mmol/L and stop at 6.0 or more",
         },
         {
           label: "Foundational 4: SGLT2 inhibitor",

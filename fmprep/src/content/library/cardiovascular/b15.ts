@@ -116,7 +116,7 @@ topics.push({
       points: [
         "**Creatinine, eGFR, sodium and potassium**: **1-2 weeks after starting or changing** an ACE inhibitor, ARB, ARNI, MRA or diuretic dose, then every **3-6 months** when stable. [ESC 2021]",
         "**Accept a creatinine rise up to 50%** over baseline after a RAAS drug if the patient is well and potassium is **5.5 mmol/L or less**. [ESC 2021]",
-        "**MRA**: halve at potassium **over 5.5**, stop at **over 6.0 mmol/L** or eGFR under 20. [ESC 2021]",
+        "**MRA**: halve at potassium **over 5.5**, stop at **6.0 mmol/L or more** or eGFR under 20. [ESC 2021]",
         "**Haemoglobin, ferritin and transferrin saturation** at diagnosis and yearly; iron deficiency is treatable even without anaemia. [ESC 2021]",
         "**NT-proBNP** when the picture is unclear: compare with the patient's own stable value; on ARNI use **NT-proBNP, not BNP**. [ESC 2021]",
         "**ECG** for new irregular pulse or change in rhythm; **echo** after 3 months of full therapy to decide on a device, or when status changes. [ESC 2021]",

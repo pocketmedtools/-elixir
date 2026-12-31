@@ -112,7 +112,7 @@ topics.push({
         "Add **polyethylene glycol 17 g daily or lactulose 15 mL twice daily** if stools stay hard. [Standard teaching]",
         "Give the **toilet rule**: go when the urge comes, feet on a low stool, no phone, finish in about 5 minutes, never strain. [Standard teaching]",
         "**Sitz baths** in plain warm water for 10-15 minutes, 2-3 times daily, may ease symptoms, although supporting data are limited. [AGA 2026]",
-        "**Topical steroid creams must not be used for more than 2 weeks** because the skin thins and becomes irritated. [AGA 2026]",
+        "**Topical steroid creams are limited to 7 days on UK product labels, and never more than 2 weeks** (AGA), because the skin thins and becomes irritated. [UK SmPC; AGA 2026]",
         "**Venotonics** such as MPFF 1000 mg daily reduce bleeding and itch but do not cure prolapse; use them for short flares or as a bridge to a procedure. [Standard teaching]",
       ],
     },
@@ -342,7 +342,7 @@ topics.push({
       answer: [
         { heading: "Classification", points: ["**Site**: internal, external, mixed.", "**Goligher**: I bleeds; II reduces itself; III needs manual reduction; IV irreducible.", "Positions 3, 7 and 11 o'clock in lithotomy."] },
         { heading: "Assessment", points: ["History of bleeding, prolapse, pain, bowel habit, drugs and red flags.", "Inspection, digital examination and **anoscopy**.", "Haemoglobin; colonoscopy for red flags, anaemia or persistent bleeding."] },
-        { heading: "Conservative treatment", points: ["Fibre 25-30 g a day, fluids, no straining, short toilet time.", "Ispaghula 3.5 g once or twice daily; polyethylene glycol 17 g daily if needed.", "Sitz baths; topical lidocaine; steroid under 2 weeks; MPFF for a flare."] },
+        { heading: "Conservative treatment", points: ["Fibre 25-30 g a day, fluids, no straining, short toilet time.", "Ispaghula 3.5 g once or twice daily; polyethylene glycol 17 g daily if needed.", "Sitz baths; topical lidocaine; steroid 7 days, never over 2 weeks; MPFF for a flare."] },
         { heading: "Office procedures", points: ["**Rubber band ligation** for grade I-III, 1-2 cm above the dentate line.", "Infrared coagulation or sclerotherapy for small bleeding piles.", "Warn about delayed bleeding and the sepsis triad: pain, fever, retention."] },
         { heading: "Surgery", points: ["Grade IV, failed banding or large external component.", "**Excision**: lowest recurrence, most pain.", "**Stapling and artery ligation**: less tissue injury, more recurrence than excision."] },
         { heading: "Follow-up", points: ["Review at 4-6 weeks; laxatives and sitz baths after surgery.", "Secondary haemorrhage at 7-10 days needs hospital care.", "Continue fibre for life."] },
@@ -537,7 +537,7 @@ topics.push({
       heading: "Botulinum toxin and surgery",
       points: [
         "**Botulinum toxin** gives results similar to topical treatment as first-line therapy and a modest added benefit after topical failure. [ASCRS 2023]",
-        "It is injected by a trained surgeon; tone returns in about 3 months, and **transient incontinence occurs in about 5%**. [ASCRS 2023]",
+        "It is injected by a trained surgeon; tone returns in about 3 months, and **transient faecal incontinence occurs in about 5%** (flatus in up to about 10%). [ASCRS 2023; NICE ESUOM14]",
         "**Lateral internal sphincterotomy (LIS)** is the treatment of choice for chronic fissure in selected patients **without baseline incontinence**. [ASCRS 2023]",
         "LIS may also be offered to selected patients **who have not first tried drugs**, after proper counselling. [ASCRS 2023]",
         "In LIS the surgeon divides the **lower internal sphincter at the side**, not in the posterior midline, where a keyhole deformity can cause soiling. [Standard teaching]",

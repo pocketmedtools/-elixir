@@ -4,7 +4,7 @@ const revision: RevisionSet = {
   "emergency-poisoning-general-approach": {
     checked: "2026-12",
     updated: [
-      "Clinical Toxicology Recommendations Collaborative 2025: charcoal may be given beyond 1 hour for selected poisons; adult dose 50 g.",
+      "Clinical Toxicology Recommendations Collaborative 2026: charcoal may be given up to 6 hours for selected poisons; adult dose 50 g.",
       "AHA 2023 focused update: dedicated advice for cardiac arrest and life-threatening poisoning.",
       "AACT/EAPCCT 2013: gastric lavage is still not a routine treatment.",
     ],
@@ -76,7 +76,7 @@ const revision: RevisionSet = {
         { title: "Treatment - first line", points: ["Protect staff, clear the airway, give oxygen and **ventilate**.", "Correct low glucose at once.", "Titrate **naloxone** to breathing, not waking.", "Use a **benzodiazepine** for seizures and severe agitation.", "Give **bicarbonate 1-2 mmol/kg** for toxic QRS widening."] },
         { title: "Treatment - next steps", points: ["Charcoal is **50 g for adults** and 1 g/kg for children.", "Give charcoal only with a **safe airway**.", "Do not use charcoal for corrosives, hydrocarbons, iron, lithium or toxic alcohols.", "**Lavage is not routine** and vomiting is never induced.", "Dialysis helps methanol, lithium and severe salicylate poisoning."] },
         { title: "Referral and follow-up", points: ["Call the poison centre on **1800 116 117**.", "Send containers, doses and clock times with a trained escort.", "Do not delay treatment for **medico-legal** paperwork.", "Assess suicide risk and agree a **safety plan** before discharge."] },
-        { title: "Latest updates", points: ["2025 advice allows **charcoal after 1 hour** for selected poisons.", "The 2013 paper still advises **against routine lavage**.", "Quote the **AHA 2023** update for toxic cardiac arrest."] },
+        { title: "Latest updates", points: ["2026 advice allows **charcoal up to 6 hours** for selected poisons; classic teaching is 1 hour.", "The 2013 paper still advises **against routine lavage**.", "Quote the **AHA 2023** update for toxic cardiac arrest."] },
       ],
       tables: [
         {
@@ -243,7 +243,7 @@ const revision: RevisionSet = {
   "emergency-antivenom-in-practice": {
     checked: "2026-12",
     updated: [
-      "NAPSE 2024: start with 10 vials; 6 vials 6-hourly for haemotoxic illness; neurotoxic maximum 20; rethink at 30 vials.",
+      "NAPSE 2024 and Indian protocols: start with 8-10 vials; 5-10 vials (reportedly 6 in NAPSE) 6-hourly for haemotoxic illness; neurotoxic maximum 20; rethink at 30 vials.",
       "MoHFW STG 2017: low-dose SC adrenaline before ASV except in hypertension or suspected heart disease.",
       "Sagar 2020 trial: a lower-dose haemotoxic protocol had similar mortality and morbidity.",
     ],
@@ -259,7 +259,7 @@ const revision: RevisionSet = {
         ["Prevention", "Adrenaline 0.25 mg SC by protocol; avoid in hypertension or heart disease"],
         ["Start", "10 vials IV over 30-90 min, usually about 1 h; same in children"],
         ["Reaction", "Stop, adrenaline 0.5 mg IM, oxygen, fluids, restart slowly"],
-        ["Haemotoxic repeat", "20WBCT at 6 h; 6 vials 6-hourly until clotting"],
+        ["Haemotoxic repeat", "20WBCT at 6 h; 5-10 vials (6 in some protocols) 6-hourly until clotting"],
         ["Neurotoxic repeat", "Second 10 vials if no improvement at 1-2 h; maximum 20"],
         ["Neostigmine", "1.5 mg IV after atropine 0.6 mg; stop if no response after 3 doses"],
         ["Transfer", "After first dose for ventilation, dialysis, shock or severe bleeding"],
@@ -296,7 +296,7 @@ const revision: RevisionSet = {
         heading: "Repeat decision after 10 vials",
         root: "First 10 vials completed",
         arms: [
-          { label: "Haemotoxic", tone: "decision", steps: ["20WBCT at 6 hours", "Not clotted: 6 vials", "Repeat 6-hourly", "Rethink at 30 vials"] },
+          { label: "Haemotoxic", tone: "decision", steps: ["20WBCT at 6 hours", "Not clotted: 5-10 vials", "Repeat 6-hourly", "Rethink at 30 vials"] },
           { label: "Neurotoxic", tone: "decision", steps: ["Check at 1-2 hours", "No improvement: 10 vials", "Maximum 20 vials", "Ventilate"] },
           { label: "Improving", tone: "good", steps: ["No more ASV", "Keep monitoring for 24 hours", "Warn about serum sickness"] },
         ],
@@ -309,18 +309,18 @@ const revision: RevisionSet = {
         { title: "Clinical features", points: ["Give ASV for **bleeding, paralysis, shock or kidney injury** due to venom.", "Swelling beyond half the bitten limb is a local indication.", "Fang marks and fear alone need observation.", "Late arrival is not a reason to refuse ASV."] },
         { title: "Differential diagnosis", points: ["**Panic** causes tingling but not true ptosis.", "Early collapse with rash or wheeze is **anaphylaxis**.", "Rigors and fever at 1-2 hours suggest a **pyrogenic reaction**.", "Weak breathing with ptosis is **venom paralysis**."] },
         { title: "Investigations", points: ["Use 2 mL blood in a **new, dry glass tube**.", "Leave still for **20 minutes**, then tilt once.", "If clotted, repeat hourly for 3 hours, then 4-6 hourly.", "After ASV, retest at **6 hours**.", "Normal clotting does not exclude cobra or krait bite."] },
-        { title: "Treatment - first line", points: ["Do not do a **skin test**.", "Draw up **adrenaline** and prepare airway equipment.", "Preventive adrenaline is **0.25 mg SC** by protocol, avoided in hypertension or heart disease.", "Start **10 vials IV**, usually over about 1 hour.", "Watch closely during the first 30 minutes."] },
+        { title: "Treatment - first line", points: ["Do not do a **skin test**.", "Draw up **adrenaline** and prepare airway equipment.", "Preventive adrenaline is **0.25 mg SC (0.25 mL of 1:1000)**, avoided in hypertension or heart disease.", "Start **8-10 vials IV**, usually over about 1 hour.", "Watch closely during the first 30 minutes."] },
         { title: "Inpatient / emergency care", points: ["For a reaction, **stop ASV** and give adrenaline 0.5 mg IM.", "Child dose is **0.01 mg/kg**, up to 0.5 mg.", "Repeat every 5 minutes if needed, with oxygen and fluid.", "Restart slowly when signs settle.", "Antihistamine and steroid are **secondary**."] },
-        { title: "Treatment - next steps", points: ["Haemotoxic: **6 vials 6-hourly** until blood clots under NAPSE.", "Neurotoxic: second **10 vials**, with a maximum of 20.", "Rethink more ASV at **30 vials**.", "Neostigmine is **1.5 mg IV** after atropine 0.6 mg.", "No response after 3 doses suggests **krait**."] },
+        { title: "Treatment - next steps", points: ["Haemotoxic: **5-10 vials 6-hourly** (6 in some protocols) until blood clots.", "Neurotoxic: second **10 vials**, with a maximum of 20.", "Rethink more ASV at **30 vials**.", "Neostigmine is **1.5 mg IV** after atropine 0.6 mg.", "No response after 3 doses suggests **krait**."] },
         { title: "Referral and follow-up", points: ["Give the **first dose before transfer** when possible.", "Transfer for weak breathing, shock, low urine output or serious bleeding.", "Record vials, batch, reactions and test times.", "Warn about **serum sickness** at 5-24 days.", "Review wound, creatinine and strength at 1-2 weeks."] },
-        { title: "Latest updates", points: ["**NAPSE 2024** aims to halve snakebite deaths by 2030.", "Trials suggest **lower doses** may be enough, but national advice still starts with 10 vials.", "Repeat-dose numbers differ, so use **one protocol** throughout."] },
+        { title: "Latest updates", points: ["**NAPSE 2024** aims to halve snakebite deaths by 2030.", "Trials suggest **lower doses** may be enough, but national advice still starts with 8-10 vials.", "Repeat-dose numbers differ, so use **one protocol** throughout."] },
       ],
       tables: [
         {
           heading: "Drugs",
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
-            ["Polyvalent ASV", "10 vials IV", "30-90 min", "Anaphylaxis, fever, serum sickness"],
+            ["Polyvalent ASV", "8-10 vials IV", "30-90 min", "Anaphylaxis, fever, serum sickness"],
             ["Preventive adrenaline", "0.25 mg SC; child 0.005 mg/kg", "Once before ASV", "Avoid in hypertension or heart disease"],
             ["Treatment adrenaline", "0.5 mg IM; child 0.01 mg/kg", "Repeat every 5 min if needed", "Fast pulse, tremor"],
             ["Neostigmine", "1.5 mg IV after atropine 0.6 mg", "0.5 mg every 30 min for 5 doses if response", "Slow pulse, secretions; not for krait"],
@@ -330,7 +330,7 @@ const revision: RevisionSet = {
           heading: "Repeat rules",
           columns: ["Type", "Check", "Repeat", "Limit"],
           rows: [
-            ["Haemotoxic", "20WBCT at 6 h", "6 vials 6-hourly", "Rethink at 30 vials"],
+            ["Haemotoxic", "20WBCT at 6 h", "5-10 vials 6-hourly", "Rethink at 30 vials"],
             ["Neurotoxic", "Power at 1-2 h", "10 vials once", "20 vials"],
             ["AKI alone", "Urine and potassium", "None", "Dialysis assessment"],
           ],

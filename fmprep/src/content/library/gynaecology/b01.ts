@@ -39,7 +39,7 @@ topics.push({
         "**Implantation** begins about **6-7 days after ovulation**, so the window for EC is defined by the timing of ovulation, not simply by the timing of sex. [Speroff 9e]",
         "**Global burden**: about **121 million unintended pregnancies** occur each year worldwide (2015-2019), and about 61% of them end in abortion. [Guttmacher/Lancet Glob Health 2020]",
         "**India**: an estimated **48.1 million pregnancies** occurred in 2015, almost **half unintended**, with **15.6 million abortions**, most of them medical abortions outside facilities. [Lancet Glob Health 2018]",
-        "**Unmet need for family planning** among currently married Indian women is **9.4%** in NFHS-5, and is highest in young women aged 15-24 - the group most likely to need EC. [NFHS-5 2021]",
+        "**Unmet need for family planning** among currently married Indian women is **9.4%** in NFHS-5 (**8.5%** in NFHS-6), and is highest in young women aged 15-24 - the group most likely to need EC. [NFHS-5 2021]",
         "**LNG 1.5 mg** has been sold **over the counter (OTC) in India since 2005** and is supplied free in the public sector as the **E-pill** under the national family planning programme. [MoHFW FP 2005]",
         "Oral EC is a **backup method**, not a regular method: it is less effective than any ongoing modern method and every EC visit is a chance to start one. [WHO FP Handbook 2022]",
       ],
@@ -552,7 +552,7 @@ topics.push({
       points: [
         "An **IUCD** is a small device placed in the uterine cavity that provides **long-acting reversible contraception (LARC)**; fertility returns promptly after removal. [WHO FP Handbook 2022]",
         "**Global use**: the IUD is one of the most widely used reversible methods, relied on by about **160 million women** worldwide, with very high use in China. [UN DESA 2019]",
-        "**India**: NFHS-5 reports **2.1% of currently married women** using an IUD or PPIUD, against **37.9% female sterilisation** - the method mix remains heavily skewed to sterilisation. [NFHS-5 2021]",
+        "**India**: NFHS-5 reports **2.1% of currently married women** using an IUD or PPIUD, against **37.9% female sterilisation** (36.5% in NFHS-6) - the method mix remains heavily skewed to sterilisation. [NFHS-5 2021]",
         "**PPIUCD** was introduced in the national programme in **2010** to use the facility-delivery contact created by Janani Suraksha Yojana; post-abortion IUCD (**PAIUCD**) followed. [MoHFW PPFP 2018]",
         "**Typical-use first-year failure**: **Cu-T 380A about 0.8%** and **LNG-IUS about 0.1-0.2%** - comparable to sterilisation and far lower than pills (7%) or condoms (13%). [Contraceptive Technology 21e]",
         "**Continuation**: IUDs have the highest 1-year continuation of any reversible method (about 80%); the commonest reasons for removal are **bleeding and pain**. [Contraceptive Technology 21e]",

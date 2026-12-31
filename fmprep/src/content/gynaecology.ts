@@ -541,7 +541,8 @@ topics.push({
         "Typical-use failure: **condoms 13, pill 7, DMPA 4**, copper IUCD 0.8, sterilisation and LNG-IUS under 0.5 - user error explains the spread. [Shaw 17e]",
         "Perfect-use failure: condoms 2, pill 0.3, DMPA 0.2, copper IUCD 0.6 - the gap from typical use is **entirely user error**. [Shaw 17e]",
         "**LARC (IUCD, LNG-IUS, implant, DMPA) is the most effective reversible group** - typical and perfect use are near identical, nothing to forget. [Shaw 17e]",
-        "NFHS-5: modern contraceptive prevalence is **56.5%**, but female sterilisation alone is 37.9% - unmet need still stands at 9.4%. [NFHS-5 2021]",
+        "NFHS-5: modern contraceptive prevalence is **56.5%**, but female sterilisation alone is 37.9% - unmet need was 9.4%. [NFHS-5 2021]",
+        "**NFHS-6 (2023-24):** any method 69.1%, modern methods 52.7%, female sterilisation 36.5%, male 0.5%, unmet need 8.5%. [NFHS-6 2026]",
         "The programme aim is to shift the method mix **towards spacing and male participation** - sterilisation still dominates at 37.9%. [NFHS-5 2021]",
         "**Dual protection** - no hormonal method or IUCD protects against HIV or STIs, so add a condom whenever there is infection risk. [NACO 2021]",
       ],
@@ -549,7 +550,7 @@ topics.push({
     {
       heading: "WHO Medical Eligibility Criteria - the four categories",
       points: [
-        "**Category 1: no restriction on use** - the condition does not affect eligibility. [WHO MEC 2015]",
+        "**Category 1: no restriction on use** - the condition does not affect eligibility. The sixth edition (November 2025) keeps the four categories; tags below marked 2015 are from the fifth edition. [WHO MEC 2025]",
         "**Category 2: advantages generally outweigh risks** - use the method, with routine follow-up. [WHO MEC 2015]",
         "**Category 3: risks usually outweigh advantages** - not usually recommended unless nothing better is available, with close follow-up. [WHO MEC 2015]",
         "**Category 4: unacceptable health risk** - the method must not be used. [WHO MEC 2015]",
@@ -595,7 +596,7 @@ topics.push({
         "Desogestrel and drospirenone POPs allow **12 hours** - they inhibit ovulation as well as thickening cervical mucus. [WHO SPR 2016]",
         "**Injectable DMPA (Antara) 150 mg IM every 3 months** into deltoid or gluteus - the grace period runs 2 weeks early to 4 weeks late. [Antara 2016]",
         "The subcutaneous 104 mg DMPA is an alternative - it can be **self-administered**, which removes one clinic visit every 3 months. [WHO SPR 2016]",
-        "First DMPA injection: **day 1-7 of the cycle, immediately after abortion, or 6 weeks postpartum** if breastfeeding (Antara programme) - no back-up needed; WHO MEC 2025 now rates DMPA **category 2 under 6 weeks** in breastfeeding women, so earlier use is acceptable. [Antara 2016; WHO MEC 2025]",
+        "First DMPA injection: **day 1-7 of the cycle, immediately after abortion, or 6 weeks postpartum** if breastfeeding (Antara programme) - no back-up needed; WHO MEC 2025 reportedly rates DMPA **category 2 under 6 weeks** in breastfeeding women (2015 edition: category 3). [Antara 2016; WHO MEC 2025]",
         "Counsel every DMPA user about **menstrual change** - spotting early, amenorrhoea in about half by one year - the main reason for stopping. [Antara 2016]",
         "Warn also of **weight gain 1-2 kg a year** and delayed return of fertility for 9-12 months - the depot clears slowly. [Antara 2016]",
         "DMPA causes a reversible fall in bone mineral density - it is **MEC 2 under 18 and over 45**, but not duration-restricted for most women. [WHO MEC 2015]",

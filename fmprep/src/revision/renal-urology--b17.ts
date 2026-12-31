@@ -168,7 +168,7 @@ const revision: RevisionSet = {
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
             ["Sodium bicarbonate", "500 mg-1 g orally 2-3 times daily", "While bicarbonate is low", "Bloating, sodium load, oedema"],
-            ["Calcium polystyrene sulfonate", "15 g orally 1-3 times daily", "Short course by potassium", "Constipation; avoid in bowel obstruction"],
+            ["Calcium polystyrene sulfonate", "15 g orally 3-4 times daily", "Short course by potassium", "Constipation; avoid in bowel obstruction"],
             ["Sodium zirconium cyclosilicate", "10 g orally three times daily, then 5 g daily", "Loading up to 48-72 hours", "Oedema, low potassium"],
             ["Calcium acetate", "667 mg, 1-2 tablets with meals", "Long term", "High calcium, constipation"],
             ["Sevelamer carbonate", "800 mg, 1-2 tablets with each meal", "Long term", "Bloating, constipation"],

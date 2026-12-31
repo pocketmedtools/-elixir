@@ -1279,7 +1279,7 @@ topics.push({
         ["Morphine", "2.5-5 mg IV titrated (0.1 mg/kg in children)", "Reassess pain; rising need is itself a warning sign", "Respiratory depression, hypotension, masks ischaemic pain"],
         ["Sodium bicarbonate 8.4%", "50 mL IV for severe acidosis or hyperkalaemia only", "Guided by ABG", "Not routine for myoglobinuria; hypernatraemia, hypocalcaemia"],
         ["Cefazolin (open fracture / fasciotomy)", "2 g IV within 1 hour, then 8-hourly", "Up to 72 hours or 24 hours after wound closure", "Beta-lactam allergy - use clindamycin"],
-        ["Anti-snake venom (polyvalent)", "10 vials IV infusion initially in haemotoxic bite", "Repeat per 20-minute whole blood clotting test at 6 hours", "Anaphylaxis - adrenaline 0.5 mg IM ready"],
+        ["Anti-snake venom (polyvalent)", "8-10 vials IV infusion initially in haemotoxic bite", "Repeat per 20-minute whole blood clotting test at 6 hours", "Anaphylaxis - adrenaline 0.5 mg IM ready"],
       ],
     },
     {

@@ -1241,7 +1241,7 @@ const diagrams: DiagramSet = {
       kind: "compare",
       heading: "Anemia Mukt Bharat: prophylaxis and deworming",
       caption:
-        "The 6x6x6 strategy - six beneficiaries, six interventions and six institutional mechanisms - aiming to cut anaemia prevalence by 3 percentage points a year.",
+        "The 6x6x6 strategy (7x7x7 since June 2026) - six beneficiaries, six interventions and six institutional mechanisms - aiming to cut anaemia prevalence by 3 percentage points a year.",
       columns: ["Beneficiary", "Iron and folic acid", "Deworming"],
       rows: [
         [
@@ -1432,7 +1432,7 @@ const diagrams: DiagramSet = {
         {
           label: "Pass",
           detail:
-            "Saturation 95% or more in either limb with a right hand to foot difference of 3% or less",
+            "Saturation 95% or more in both limbs with a right hand to foot difference of 3% or less",
           tone: "good",
         },
         {

@@ -231,7 +231,7 @@ topics.push({
     "Breathlessness at rest with basal crepitations and a raised JVP in a patient who cannot pass urine - fluid overload; give oxygen, sit up, intravenous furosemide and refer for dialysis.",
     "Hydronephrosis on ultrasound, or a palpable bladder with a rising creatinine - obstructive uropathy; catheterise and refer the same day.",
     "Haemoptysis with haematuria and a rapidly rising creatinine - pulmonary-renal syndrome (anti-GBM or ANCA vasculitis); this is a same-day nephrology emergency.",
-    "A creatinine rise of more than 30% or potassium above 5.5 mmol/L within 4 weeks of starting an ACE inhibitor or ARB - stop it and investigate for renal artery stenosis.",
+    "A creatinine rise of more than 30% within 4 weeks of starting an ACE inhibitor or ARB - reduce or pause it and investigate for renal artery stenosis; potassium 5.6-5.9 mmol/L - halve the dose, 6.0 or more - stop.",
   ],
   pearls: [
     "Always stage on two axes: G category from eGFR and A category from ACR. G3a A3 carries a worse prognosis than G3b A1.",

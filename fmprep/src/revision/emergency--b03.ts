@@ -125,7 +125,7 @@ const revision: RevisionSet = {
             "**N-acetylcysteine** is the antidote; give within **8 hours**.",
             "**SNAP two-bag**: 200 mg/kg over 4 h, then 100 mg/kg over 16 h.",
             "**Three-bag**: 150, 50 then 100 mg/kg - total **300 mg/kg**.",
-            "Give **activated charcoal 1 g/kg** only within 1-2 h if airway is safe.",
+            "Give **activated charcoal 1 g/kg** within 1 h (up to 6 h for selected poisons) if airway is safe.",
             "Correct **hypoglycaemia** with IV dextrose.",
           ],
         },

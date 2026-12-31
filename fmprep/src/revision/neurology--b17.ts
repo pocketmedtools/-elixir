@@ -211,6 +211,424 @@ const revision: RevisionSet = {
       ],
     },
   },
+"neurology-stroke-young": {
+    checked: "2026-12",
+    updated: [
+      "AHA scientific statement 2024: antithrombotic for at least 3-6 months in cervical dissection",
+      "ACR/EULAR 2023: new antiphospholipid syndrome classification criteria",
+      "SCOPE pooled analysis: PASCAL grade decides who gains from PFO closure",
+    ],
+    master: {
+      heading: "Stroke in the young in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Stroke at about 18-45 years; state your cut-off"],
+        ["Indian share", "About 10-30% of hospital strokes, not a national figure"],
+        ["Five boxes", "Heart, artery, blood, veins, genes; drugs in all"],
+        ["Ask", "Neck pain, fever, breathlessness, miscarriage, puerperium, pill, drugs"],
+        ["Examine", "All pulses, both arm BP, murmur, Horner, livedo, fundus"],
+        ["Tier 1", "CT with CTA, MRI, ECG, echo, CBC, ESR, HIV, VDRL"],
+        ["Tier 2", "Bubble echo, APLA, homocysteine with B12, ANA"],
+        ["Tier 3", "CSF, angiography, gene tests, thrombophilia on a clue"],
+        ["Rheumatic MS", "Warfarin INR 2-3, penicillin, valvotomy; no DOAC"],
+        ["Dissection", "Antiplatelet or anticoagulant for 3-6 months, re-image"],
+        ["APS", "Repeat antibodies at 12 weeks; warfarin INR 2-3"],
+        ["PFO", "Close if probable or possible cause, not if unlikely"],
+        ["After", "No oestrogen, plan pregnancy, work, mood, UDID"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Finding the cause",
+        steps: [
+          { label: "Young adult with focal deficit", detail: "Glucose, CT with CTA; treat as any acute stroke" },
+          { label: "Headache, seizure, puerperium or pill?", detail: "Yes: MR or CT venography now", tone: "decision" },
+          { label: "Fever or murmur?", detail: "Blood cultures and echo; no lysis if endocarditis", tone: "warn" },
+          { label: "Tier 1 for all", detail: "MRI, ECG, echo, ESR, lipids, HbA1c, HIV, VDRL" },
+          { label: "Cause found?", detail: "Yes: treat it. No: go to tier 2", tone: "decision" },
+          { label: "Tier 2", detail: "Bubble echo, APLA, homocysteine with B12, ANA" },
+          { label: "Tier 3 on a clue only", detail: "CSF, angiography, gene tests, thrombophilia" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Treatment by cause",
+        root: "Young stroke with a cause",
+        arms: [
+          { label: "Heart", steps: ["Rheumatic MS: warfarin INR 2-3", "Endocarditis: antibiotics, surgery", "PFO: closure if probable or possible"] },
+          { label: "Artery", steps: ["Dissection: antithrombotic 3-6 months", "Vasculitis: exclude TB, then steroid", "Moyamoya: bypass surgery"] },
+          { label: "Blood", steps: ["APS: warfarin INR 2-3", "Sickle: exchange transfusion, HbS under 30%", "B12 deficiency: B12 plus folic acid"] },
+          { label: "Veins", steps: ["Enoxaparin 1 mg/kg twice daily", "Then an oral anticoagulant", "Avoid oestrogen"] },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Four causes that present with headache",
+        columns: ["Feature", "Dissection", "Venous clot", "RCVS"],
+        rows: [
+          ["Headache", "One-sided neck or eye pain", "Progressive over days", "Repeated thunderclap"],
+          ["Clue", "Partial Horner", "Papilloedema, seizure", "Postpartum, vasoactive drug"],
+          ["Test", "CTA or fat-suppressed MRI", "MR or CT venography", "CTA, repeat at 12 weeks"],
+          ["Treatment", "Antithrombotic 3-6 months", "Enoxaparin", "Stop trigger, nimodipine"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Stroke at about **18-45 years**; some studies use 50.",
+            "About **10-30%** of strokes in Indian hospital series are in the young.",
+            "**No cause is found** in about one-third.",
+            "Ordinary risk factors such as **hypertension and smoking** are still common.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Heart**: rheumatic mitral stenosis, endocarditis, cardiomyopathy, PFO.",
+            "**Artery**: dissection, vasculitis, TB or syphilis, moyamoya, RCVS.",
+            "**Blood**: antiphospholipid syndrome, sickle cell disease.",
+            "**Veins**: cerebral venous thrombosis after delivery or on the pill.",
+            "**Genes and metabolism**: homocystinuria, Fabry disease, CADASIL, MELAS.",
+            "**Drugs**: tobacco, alcohol binge, cocaine, amphetamine, cannabis.",
+          ],
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "**Neck pain** in recent days suggests dissection.",
+            "**Miscarriage or low platelets** suggests antiphospholipid syndrome.",
+            "**Headache with seizure** suggests venous thrombosis.",
+            "**Fever with a murmur** suggests endocarditis.",
+            "**Repeated thunderclap headache** suggests RCVS.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Feel **all pulses** and measure BP in **both arms**.",
+            "**Partial Horner** with neck pain is carotid dissection.",
+            "Listen for the **mid-diastolic murmur** with the patient on the left side.",
+            "Look for **livedo, splinters, oral ulcers and angiokeratoma**.",
+            "Check the fundus for **papilloedema**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**Tier 1**: CT with CTA, MRI, ECG, echo, ESR, lipids, HbA1c, HIV, VDRL.",
+            "**Tier 2**: bubble echo, antiphospholipid antibodies, homocysteine with B12, ANA.",
+            "**Tier 3**: CSF, angiography and gene tests only with a clue.",
+            "Repeat positive antiphospholipid tests after **12 weeks**.",
+            "Protein C and S on day 1 are **often falsely low**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Lysis and thrombectomy follow the **usual adult criteria**.",
+            "Give **aspirin** until the cause is known, if there is no bleed.",
+            "Rheumatic mitral stenosis with AF: **warfarin INR 2-3**, never a DOAC.",
+            "Dissection: antiplatelet or anticoagulant for **3-6 months**.",
+            "Venous thrombosis: **enoxaparin 1 mg/kg twice daily**.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Arterial antiphospholipid syndrome: **warfarin**, and avoid DOACs.",
+            "**PFO closure** cuts recurrent stroke when the PFO is a probable or possible cause.",
+            "Do not close a PFO graded **unlikely**; it adds atrial fibrillation.",
+            "Vasculitis: exclude **TB and syphilis**, then steroid with cyclophosphamide.",
+            "High homocysteine: give **B12 with folic acid**; proof of fewer strokes is weak.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**Pregnancy**: think of eclampsia, venous clot, RCVS and cardiomyopathy.",
+            "**Contraception**: no oestrogen; use copper IUD or a progestogen-only method.",
+            "**Sickle disease**: exchange transfusion to HbS under 30%.",
+            "**Children**: heart disease, moyamoya, varicella, TB meningitis.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Young brains swell with no spare space: watch for **malignant MCA oedema**.",
+            "**Absent pulse with deficit**: aortic dissection or Takayasu arteritis.",
+            "Endocarditis with stroke: **no lysis**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Admit **every** young stroke or TIA.",
+            "Review at 2 weeks, 6 weeks and 3 months, then every 6 months.",
+            "Ask about **work, driving, mood, sex and money**.",
+            "Prevent it: rheumatic prophylaxis, tobacco control, BP checks from **age 18**.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Aspirin", "75-150 mg oral daily", "Long term; 3-6 months or more in dissection", "GI bleeding"],
+            ["Warfarin", "5 mg oral start, INR 2-3", "Lifelong in rheumatic AF or APS", "Bleeding, teratogenic"],
+            ["Enoxaparin", "1 mg/kg SC twice daily", "Until oral drug is stable", "Reduce in CKD"],
+            ["Benzathine penicillin", "1.2 million units IM", "Every 3-4 weeks", "Anaphylaxis"],
+            ["Folic acid plus B12", "5 mg oral plus 1000 micrograms", "Load, then maintain", "Never folic acid alone"],
+          ],
+        },
+        {
+          heading: "Clue, cause, test",
+          columns: ["Clue", "Cause", "Test"],
+          rows: [
+            ["Neck pain, partial Horner", "Dissection", "CTA or fat-suppressed MRI"],
+            ["Breathless, murmur, AF", "Rheumatic mitral stenosis", "Echo"],
+            ["Miscarriage, long aPTT", "Antiphospholipid syndrome", "Three antibodies, twice"],
+            ["Seizure, puerperium", "Venous thrombosis", "MR venography"],
+            ["Missing pulse, high ESR", "Takayasu arteritis", "CT or MR angiography"],
+            ["TIA on hyperventilation", "Moyamoya", "MRA"],
+          ],
+        },
+        {
+          heading: "PFO by PASCAL grade",
+          columns: ["Grade", "Closure"],
+          rows: [
+            ["Probable", "Yes, net benefit"],
+            ["Possible", "Yes, net benefit in most"],
+            ["Unlikely", "No, more AF without fewer strokes"],
+          ],
+        },
+      ],
+      remember: [
+        "**Heart, artery, blood, veins, genes** - five boxes.",
+        "**Painful Horner** is carotid dissection.",
+        "**Long aPTT with clots** is antiphospholipid syndrome.",
+        "**No DOAC** in rheumatic mitral stenosis or arterial APS.",
+        "**One in four** healthy people has a PFO.",
+        "**TB and syphilis before steroids.**",
+        "**Echo and pulses** find the Indian causes.",
+      ],
+    },
+  },
+"neurology-dysphagia-spasticity-stroke": {
+    checked: "2026-12",
+    updated: [
+      "ESO/ESSD 2021: screen every stroke patient before any food, fluid or tablet",
+      "NICE NG236 2023: new recommendations on shoulder pain and spasticity",
+      "Cochrane 2021: SSRIs do not improve recovery in people without depression",
+      "Journal of Pain 2025: amitriptyline and duloxetine best supported in central post-stroke pain",
+    ],
+    master: {
+      heading: "After stroke: the six S check",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Six S", "Swallow, spasm, shoulder, sensation, sadness, sphincter"],
+        ["Swallow screen", "Upright and alert: teaspoons, then 90 mL water"],
+        ["Fail signs", "Cough, wet voice, drooling, breathlessness"],
+        ["Feeding", "Upright, IDDSI texture, mouth care, stay up 30 min"],
+        ["Tube", "Nasogastric if unsafe; PEG beyond about 4 weeks"],
+        ["Spasticity grade", "Modified Ashworth 0, 1, 1+, 2, 3, 4"],
+        ["Focal spasticity", "Botulinum toxin, max 400 units in 3 months"],
+        ["General spasticity", "Baclofen 5 mg three times daily, max 80 mg/day"],
+        ["Shoulder", "Support arm, never pull, treat the cause"],
+        ["Central pain", "Amitriptyline 10 mg at night or duloxetine 30-60 mg"],
+        ["Depression", "PHQ-9 of 10 or more: sertraline plus talking therapy"],
+        ["Bladder", "Catheter out early, residual, timed voiding"],
+        ["Caregiver", "Teach by showing; check their own stress"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Swallow screen before anything by mouth",
+        steps: [
+          { label: "New stroke: nil by mouth", detail: "Includes tablets", tone: "warn" },
+          { label: "Alert and able to sit up?", detail: "No: keep nil by mouth and recheck", tone: "decision" },
+          { label: "3 teaspoons, then 90 mL water", detail: "Ask the patient to speak after one minute" },
+          { label: "Cough, wet voice or drooling?", detail: "Any sign is a fail; stop", tone: "decision" },
+          { label: "Pass: normal or soft diet", detail: "Watch the first meal", tone: "good" },
+          { label: "Fail: therapist, FEES or videofluoroscopy", detail: "Nasogastric tube; repeat screen daily", tone: "warn" },
+          { label: "Still unsafe beyond 4 weeks", detail: "Discuss PEG and goals of care" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Spasticity ladder",
+        steps: [
+          { label: "Find triggers", detail: "Urine infection, constipation, sore, pain, tight splint" },
+          { label: "Position, stretch, splint", detail: "Daily, taught to the caregiver" },
+          { label: "Focal: botulinum toxin A", detail: "Up to 400 units in 3 months, then stretch", tone: "good" },
+          { label: "General: baclofen or tizanidine", detail: "5 mg three times daily, or 2 mg at night" },
+          { label: "Resistant: specialist centre", detail: "Phenol block, intrathecal baclofen, tendon release" },
+          { label: "Never stop baclofen suddenly", detail: "Fever, rigidity, hallucinations, seizures", tone: "warn" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Painful arm after stroke",
+        root: "Examine passive movement, tone, skin and sensation",
+        arms: [
+          { label: "Flaccid with a gap", steps: ["Subluxation", "Support arm and stimulate muscle"] },
+          { label: "Stiff external rotation", steps: ["Capsulitis", "Gentle movement, steroid injection"] },
+          { label: "Tight and pulled in", steps: ["Spasticity", "Botulinum toxin, stretching"] },
+          { label: "Swollen, sweaty hand", steps: ["Complex regional pain syndrome", "Early movement, short prednisolone course"] },
+          { label: "Burning, cold hurts", steps: ["Central post-stroke pain", "Amitriptyline or duloxetine"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "**Dysphagia** affects more than half of acute stroke patients.",
+            "**Shoulder pain** affects 22-47%.",
+            "**Depression** affects about one in three in the first year.",
+            "Use the **six S check**: swallow, spasm, shoulder, sensation, sadness, sphincter.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "**Silent aspiration**: throat sensation is lost, so there is no cough.",
+            "**Spasticity**: lost inhibition from the brain leaves the stretch reflex overactive.",
+            "**Contracture**: the muscle itself shortens, and drugs cannot reverse it.",
+            "**Central pain**: damage to the spinothalamic pathway.",
+          ],
+        },
+        {
+          title: "Examination",
+          points: [
+            "Sit the patient up; give teaspoons, then **90 mL water**.",
+            "Cough, **wet voice** or drooling means fail.",
+            "The **gag reflex** does not prove a safe swallow.",
+            "**Fast stretch** finds spasticity; slow stretch finds contracture.",
+            "Check the shoulder for a gap, stiffness, swelling and **sensory loss**.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "**FEES or videofluoroscopy** after a failed screen.",
+            "Confirm tube position by **pH 5.5 or below** or X-ray.",
+            "Measure **post-void residual**; over 100-150 mL is high.",
+            "**PHQ-9 of 10 or more** needs full assessment.",
+            "X-ray a very painful shoulder after a **fall**.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "**Swallowing**: upright, right texture, small spoonfuls, mouth care, upright for 30 minutes.",
+            "**Thickened fluids** may cut aspiration but leave residue and reduce drinking.",
+            "**Spasticity**: remove triggers, stretch and splint.",
+            "**Shoulder**: support the arm and never pull it; give paracetamol.",
+            "**Central pain**: amitriptyline 10 mg at night or duloxetine 30 mg daily.",
+            "**Depression**: sertraline 25-50 mg daily plus talking therapy.",
+            "**Bladder**: timed toilet visits every 2-3 hours.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "**Nasogastric tube** if swallowing is unsafe; PEG beyond about 4 weeks.",
+            "**Focal spasticity**: botulinum toxin, up to 400 units in 3 months.",
+            "**General spasticity**: baclofen 5 mg three times daily, maximum 80 mg a day.",
+            "**Spastic shoulder**: botulinum toxin; capsulitis: steroid injection.",
+            "**Retention**: clean intermittent catheterisation every 4-6 hours.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**CKD**: baclofen can cause coma; reduce or avoid.",
+            "**Elderly**: half doses, one sedating drug at a time.",
+            "**Aphasia**: use an observer mood scale and watch the face for pain.",
+            "**Diabetes**: stop short-acting insulin if the tube feed stops.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Fever and fast breathing after feeds: **aspiration pneumonia**.",
+            "Fever, rigidity and seizure after missed tablets: **baclofen withdrawal**.",
+            "Ask about **suicidal thoughts** every time mood is low.",
+            "Swollen arm or calf: exclude **DVT**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Review at **2 weeks, 6 weeks, 3 months and 6 months**.",
+            "Refer for repeated pneumonia, focal spasticity, resistant pain or **suicidal thoughts**.",
+            "Teach the caregiver by **showing**, then ask them to repeat it.",
+            "Help with the **UDID** certificate; give Tele-MANAS 14416 for distress.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ESO/ESSD 2021**: nothing by mouth until the swallow screen is passed.",
+            "**Cochrane 2021**: do not give SSRIs just to help recovery.",
+            "**NICE NG236 2023** updated shoulder pain and spasticity care.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Baclofen", "5 mg oral three times daily, max 80 mg/day", "Titrate every 3 days; taper to stop", "Drowsiness; CKD; withdrawal seizures"],
+            ["Tizanidine", "2 mg oral at night, max 36 mg/day", "Titrate slowly", "Low BP, liver; no ciprofloxacin"],
+            ["OnabotulinumtoxinA", "IM, up to 400 units in total", "Repeat after 3 months or more", "Weakness, dysphagia"],
+            ["Amitriptyline", "10-75 mg oral at night", "Review at 8 weeks", "Retention, falls, arrhythmia"],
+            ["Duloxetine", "30-60 mg oral daily", "Review at 8 weeks", "Nausea, BP rise"],
+            ["Sertraline", "25-50 mg oral daily, max 200 mg", "About 6 months after recovery", "Low sodium, bleeding"],
+          ],
+        },
+        {
+          heading: "Modified Ashworth scale",
+          columns: ["Grade", "Finding"],
+          rows: [
+            ["0", "Normal tone"],
+            ["1", "Catch, or resistance at end of range"],
+            ["1+", "Catch, then resistance in under half the range"],
+            ["2", "Resistance through most of the range"],
+            ["3", "Passive movement difficult"],
+            ["4", "Rigid"],
+          ],
+        },
+        {
+          heading: "Low mood look-alikes",
+          columns: ["Condition", "Clue", "Action"],
+          rows: [
+            ["Depression", "Sad or no interest for 2 weeks", "PHQ-9, SSRI, talking therapy"],
+            ["Apathy", "No drive, not sad", "Structured activity"],
+            ["Emotionalism", "Sudden crying, mood normal between", "Explain; low-dose SSRI"],
+            ["Delirium", "Sudden and fluctuating", "Find the cause"],
+          ],
+        },
+      ],
+      remember: [
+        "**Six S**: swallow, spasm, shoulder, sensation, sadness, sphincter.",
+        "**Tablets are food** until the swallow screen is passed.",
+        "**Focal is botulinum, general is baclofen.**",
+        "**Never pull the arm; never stop baclofen suddenly.**",
+        "**Worse spasm**: check bladder, bowel and skin.",
+        "**Burning where numb** is central pain.",
+        "**SSRI for mood, not for movement.**",
+      ],
+    },
+  },
 };
 
 export default revision;

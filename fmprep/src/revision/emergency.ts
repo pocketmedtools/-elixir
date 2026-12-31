@@ -763,7 +763,7 @@ const revision: RevisionSet = {
           title: "Treatment - first line",
           points: [
             "Resuscitate first: airway, oxygen to SpO2 94-98%, IV access, fluids.",
-            "**Activated charcoal 1 g/kg** within 1 hour, only with a protected airway.",
+            "**Activated charcoal 1 g/kg** within 1 hour (up to 6 hours for selected poisons), only with a protected airway.",
             "Gastric lavage is not routine; ipecac is abandoned.",
             "Corrosives: **no emesis, no lavage, no charcoal, no neutralisation**.",
             "Kerosene: no emesis or lavage; observe at least 6 hours.",
@@ -2449,7 +2449,7 @@ const revision: RevisionSet = {
         ["Diagnostic criteria", "**Envenoming (= ASV indication)**: incoagulable 20WBCT or coagulopathy, spontaneous bleeding, neurotoxic signs (ptosis), shock/arrhythmia, AKI, haemo/myoglobinuria; **local**: swelling over **half the limb within 48 h**, rapid extension, digit bites, tender nodes. No signs = dry bite - observe 24 h, no ASV."],
         ["Investigations", "**20WBCT**: 2 mL in new clean dry glass tube, 20 min, tilt - runs = incoagulable; normal -> hourly x 3 then 4-6 hourly to 24 h; after ASV **6 h after each dose**; observe **24 h**; PT/INR, creatinine, K+, CK, urine, ECG, hourly urine output."],
         ["Treatment - first aid", "**Do it RIGHT**: Reassure, Immobilise, Go to Hospital (108), Tell doctor; remove rings; **no tourniquet, cut, suck, ice, herbs**; pressure bandage not routine; release existing tourniquet only with ASV running and adrenaline ready."],
-        ["Treatment - first line", "**Polyvalent ASV 8-10 vials IV over 1 h** (in 5-10 mL/kg saline, or push 2 mL/min); **same dose in children**; **no skin test**, no routine premedication; **adrenaline 0.5 mg IM drawn up**; give the **first dose before referral**; never prophylactic for a dry bite."],
+        ["Treatment - first line", "**Polyvalent ASV 8-10 vials IV over 1 h** (in 5-10 mL/kg saline, or push 2 mL/min); **same dose in children**; **no skin test**; preventive **adrenaline 0.25 mg SC** unless hypertension or heart disease; **0.5 mg IM drawn up** for a reaction; give the **first dose before referral**; never prophylactic for a dry bite."],
         ["Treatment - escalation", "**Haemotoxic**: 20WBCT at 6 h, if incoagulable 5-10 vials 6-hourly until clotting (usually under 25-30). **Neurotoxic**: no better at **1-2 h** -> second 10 vials; **max 20**, then ventilate."],
         ["Treatment - adjuncts", "**Neostigmine trial**: atropine 0.6 mg then neostigmine 1.5 mg IV (child atropine 0.05 + neostigmine 0.04 mg/kg); response in 1 h -> 0.5 mg every 30 min x 5. BVM/intubation for paralysis; FFP only after ASV for serious bleeding; no heparin/TXA; dialysis for AKI."],
         ["Complications - ASV reactions", "Early (10-20%): stop, **adrenaline 0.5 mg IM**, hydrocortisone, chlorpheniramine, **restart slowly**; pyrogenic: paracetamol, fluids; serum sickness 5-24 days: prednisolone 5 mg 6-hourly 5-7 days."],

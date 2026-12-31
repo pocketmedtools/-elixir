@@ -180,7 +180,7 @@ topics.push({
         "**Children**: weigh a viral exanthem first; cetirizine 2.5 mg twice daily (2-6 years) or 5 mg twice daily (over 6 years) and hydrocortisone 1% are enough for a mild rash. [IAP]",
         "**Amoxicillin rash in a child with a viral illness** should not lead to a lifelong penicillin-allergy label without testing. [Harrison 22e]",
         "**Elderly**: polypharmacy hides the culprit, GBFDE is mainly a disease of older people, and sedating antihistamines cause falls and retention - use cetirizine 5 mg. [Medicina 2021 review]",
-        "**CKD**: halve cetirizine (5 mg daily) when eGFR is low, avoid NSAIDs, and be strict with allopurinol starting dose. [ACR 2020]",
+        "**CKD**: cetirizine 5 mg daily at eGFR 30-59, 5 mg on alternate days at 15-29, avoid below 15; avoid NSAIDs, and be strict with allopurinol starting dose. [ACR 2020]",
         "**Tuberculosis treatment**: itch alone - continue with an antihistamine; rash with fever or mucosal lesions - stop all drugs, then **reintroduce one at a time** under the NTEP centre. [NTEP]",
         "**HIV**: for mild nevirapine or cotrimoxazole rash continue under close watch; stop for fever, mucosal lesions, blisters or raised ALT. Cotrimoxazole can often be desensitised after a mild rash. [NACO 2021]",
         "**Leprosy**: **dapsone syndrome** (fever, rash, nodes, hepatitis) appears about 4-6 weeks after MDT is started; stop dapsone at once and tell the NLEP unit. [NLEP]",

@@ -114,9 +114,10 @@ topics.push({
       heading: "Decontamination and its limits",
       points: [
         "**Skin**: remove clothes and wash with soap and water. **Eyes**: irrigate at once with water or saline for at least **15 minutes**, longer for chemicals. [Standard teaching]",
-        "**Single-dose activated charcoal** is **50 g in adults or 1 g/kg in children up to the adult dose**. [CTRC 2025]",
-        "The 2025 recommendations support charcoal **beyond the old 1-hour limit for selected poisons**, with an optional additional dose, so ask the poison centre when a patient arrives later. [CTRC 2025]",
-        "Charcoal is recommended **against in toxic alcohol ingestion**. [CTRC 2025]",
+        "**Single-dose activated charcoal** is **50 g in adults or 1 g/kg in children up to the adult dose**. [CTRC 2026]",
+        "The classic window is **within 1 hour**. The 2026 international recommendations accept a dose **up to 6 hours** for selected poisons after a risk assessment; the 1-hour rule remains the classic exam answer. [CTRC 2026]",
+        "An additional dose is advised for selected poisons, so ask the poison centre. [CTRC 2026]",
+        "Charcoal is recommended **against in toxic alcohol ingestion**. [CTRC 2026]",
         "Charcoal also has no useful role in **iron, lithium, acids, alkalis or hydrocarbons**; ileus and an **unprotected airway** are contraindications. [Standard teaching]",
         "Never intubate **solely to give charcoal**, and never force it on a refusing or drowsy patient; aspiration can be worse than the poison. [Standard teaching]",
         "**Gastric lavage should not be performed routinely**, if at all; aspiration, laryngospasm and perforation are recognised harms. [AACT/EAPCCT 2013]",
@@ -186,7 +187,7 @@ topics.push({
     {
       heading: "Latest updates and exam angle",
       points: [
-        "**Charcoal timing has changed**: the 2025 collaborative recommendations extend single-dose charcoal beyond 1 hour for selected poisons and stress airway protection. [CTRC 2025]",
+        "**Charcoal timing has changed**: the 2026 collaborative recommendations extend single-dose charcoal beyond 1 hour (up to 6 hours) for selected poisons and stress airway protection. [CTRC 2026]",
         "**Lavage has not returned**: the 2013 position paper kept the advice against routine use, and suggests charcoal or observation with supportive care instead. [AACT/EAPCCT 2013]",
         "The **AHA 2023 focused update** covers cardiac arrest and life-threatening toxicity from poisoning, and is the resuscitation reference to quote. [AHA 2023]",
         "In a long answer, write **resuscitate, recognise, reduce absorption, reverse, remove, refer and record** in that order. [Standard teaching]",
@@ -368,7 +369,7 @@ topics.push({
         "It is selective: the poison, time and airway decide whether benefit exceeds aspiration risk.",
       ],
       answer: [
-        { heading: "Activated charcoal", points: ["Adult 50 g, child 1 g/kg up to the adult dose.", "Traditionally within 1 hour; 2025 recommendations extend the time for selected poisons."] },
+        { heading: "Activated charcoal", points: ["Adult 50 g, child 1 g/kg up to the adult dose.", "Classically within 1 hour; 2026 recommendations allow up to 6 hours for selected poisons."] },
         { heading: "When charcoal is unsuitable", points: ["Unprotected airway or ileus.", "Corrosives, hydrocarbons, iron, lithium and toxic alcohols."] },
         { heading: "Gastric lavage", points: ["Not routine; exceptional use with expert advice and airway protection.", "Aspiration, laryngospasm and perforation."] },
         { heading: "Other methods", points: ["Whole bowel irrigation for selected slow-release or enteric-coated drugs.", "Induced vomiting is abandoned."] },
@@ -380,7 +381,7 @@ topics.push({
   ],
   references: [
     "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
-    "Clinical Toxicology Recommendations Collaborative. Recommendations on the administration of activated charcoal in acute oral overdose. Clinical Toxicology, 2025",
+    "Clinical Toxicology Recommendations Collaborative. Recommendations on the administration of activated charcoal in acute oral overdose. Clinical Toxicology, 2026",
     "AACT/EAPCCT Position paper update: gastric lavage for gastrointestinal decontamination. Clinical Toxicology, 2013",
     "AACT/EAPCCT Position paper update: whole bowel irrigation. Clinical Toxicology, 2015",
     "American Heart Association focused update on cardiac arrest or life-threatening toxicity due to poisoning. Circulation, 2023",
@@ -796,7 +797,7 @@ topics.push({
   title: "Giving Antivenom: Dose, Reactions and Repeat Decisions",
   frequency: "core",
   oneLiner:
-    "Antivenom is given for **signs of envenoming, not for the bite alone**: start **10 vials of polyvalent antivenom IV**, with the **same dose in children**, keep **adrenaline ready**, treat reactions with **IM adrenaline 0.5 mg (child 0.01 mg/kg)** and restart, then repeat by **6-hourly 20WBCT** in bleeding or by **neurological review at 1-2 hours** in paralysis.",
+    "Antivenom is given for **signs of envenoming, not for the bite alone**: start **8-10 vials of polyvalent antivenom IV**, with the **same dose in children**, keep **adrenaline ready**, treat reactions with **IM adrenaline 0.5 mg (child 0.01 mg/kg)** and restart, then repeat by **6-hourly 20WBCT** in bleeding or by **neurological review at 1-2 hours** in paralysis.",
   keywords: [
     "antivenom", "anti-snake venom", "ASV", "20WBCT", "20-minute whole blood clotting test", "10 vials", "premedication", "adrenaline",
     "anaphylaxis", "pyrogenic reaction", "serum sickness", "neostigmine", "atropine", "polyvalent antivenom", "VICC", "NAPSE",
@@ -889,16 +890,17 @@ topics.push({
       points: [
         "In a factorial trial in Sri Lanka, adrenaline **0.25 mg subcutaneously** before ASV reduced severe reactions by **43% in the first hour**. [de Silva 2011]",
         "The trial tested **promethazine and hydrocortisone** as well; antihistamine or steroid should not be relied on to prevent anaphylaxis. [Standard teaching]",
-        "India's 2016-2017 treatment guidelines advise preventive adrenaline **0.25 mg SC of 0.1% solution**; the child dose is **0.005 mg/kg**. [MoHFW STG 2017]",
-        "The guideline excludes known **hypertension, BP above 140/90 mmHg or suspected cardiovascular disease** from routine preventive adrenaline. [MoHFW STG 2017]",
-        "Older national material advised prophylaxis only for high-risk patients, so **follow the current local protocol** and state this difference in an exam. [Standard teaching]",
+        "Indian guidance advises preventive adrenaline **0.25 mg SC (0.25 mL of 1:1000)** with ASV. [MoHFW snakebite quick reference 2016]",
+        "The child dose is reported as **0.005 mg/kg**. [Standard teaching]",
+        "It is reportedly avoided in known **hypertension, BP above 140/90 mmHg or suspected heart disease**. [Standard teaching]",
+        "Older teaching did not make prophylaxis routine, so **follow the current local protocol** and state this difference in an exam. [Standard teaching]",
         "Preventive SC adrenaline **does not replace IM adrenaline** for a reaction, and premedication must not delay ASV in a critically ill patient. [Standard teaching]",
       ],
     },
     {
       heading: "Starting dose and infusion",
       points: [
-        "Start with **10 vials of polyvalent ASV** by IV infusion; NAPSE gives a range of **30-90 minutes** for the first dose. [NAPSE 2024]",
+        "Start with **8-10 vials of polyvalent ASV** (many protocols round to 10) by IV infusion; NAPSE gives a range of **30-90 minutes** for the first dose. [NAPSE 2024]",
         "In practice, dilute in about **500 mL normal saline for an adult or 5-10 mL/kg for a child** and aim for about 1 hour. [Standard teaching]",
         "Use **smaller fluid volume** in heart failure, oliguria or a small child, without reducing the vials. [Standard teaching]",
         "Begin slowly for the first **10-15 minutes** with a clinician at the bedside, then increase if there is no reaction. [Standard teaching]",
@@ -935,8 +937,8 @@ topics.push({
     {
       heading: "Repeat, stop or rethink",
       points: [
-        "**Bleeding or non-clotting blood**: repeat 20WBCT at **6 hours**. NAPSE gives **6 vials every 6 hours** until clotting returns or local swelling settles. [NAPSE 2024]",
-        "Other Indian teaching uses **5-10 vials** for each haemotoxic repeat dose; use one protocol throughout an admission. [Standard teaching]",
+        "**Bleeding or non-clotting blood**: repeat 20WBCT at **6 hours**; if still not clotting give a further **5-10 vials** and repeat 6-hourly until clotting returns. [Indian snakebite protocol]",
+        "Some protocols, reportedly including NAPSE, use a fixed **6 vials** for each haemotoxic repeat dose; use one protocol throughout an admission. [Standard teaching]",
         "**Paralysis**: if there is no improvement after 1 hour, a **second 10 vials** can be given; the neurotoxic maximum is **20 vials**. [NAPSE 2024]",
         "After 20 vials for paralysis, continue **ventilation, not more ASV**. [Standard teaching]",
         "When **30 vials** have been given for coagulopathy, reconsider the value of more ASV, particularly without proven systemic bleeding. [NAPSE 2024]",
@@ -983,7 +985,7 @@ topics.push({
     {
       heading: "Latest updates and exam angle",
       points: [
-        "**NAPSE 2024** sets out 10 vials to start, 6 vials 6-hourly for haemotoxic illness, a 20-vial neurotoxic limit and review at 30 vials. [NAPSE 2024]",
+        "**NAPSE 2024** reportedly sets out 10 vials to start, 6 vials 6-hourly for haemotoxic illness, a 20-vial neurotoxic limit and review at 30 vials; other Indian protocols give 8-10 vials, then 5-10 vials 6-hourly. [Standard teaching]",
         "Trials increasingly question high doses. In a 2020 trial, average use was **106 mL versus 246 mL** with no mortality difference. [Sagar 2020]",
         "A Nepal trial of neurotoxic bites found that a **high initial dose was not more effective** than a low one, although a single dose was practical. [Nepal RCT 2017]",
         "Long-answer order: **indication, preparation, 10 vials, monitoring, reaction, repeat rule, stopping rule, transfer**. [Standard teaching]",
@@ -997,7 +999,7 @@ topics.push({
       heading: "Drug table for the antivenom trolley",
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
-        ["Polyvalent ASV", "10 vials IV; same vials in children", "30-90 min; commonly about 1 h", "Anaphylaxis, fever, serum sickness; no absolute contraindication in severe envenoming"],
+        ["Polyvalent ASV", "8-10 vials IV; same vials in children", "30-90 min; commonly about 1 h", "Anaphylaxis, fever, serum sickness; no absolute contraindication in severe envenoming"],
         ["Preventive adrenaline", "Adult 0.25 mg SC; child 0.005 mg/kg", "Once before ASV under local protocol", "Avoid routine use in hypertension or cardiovascular disease"],
         ["Treatment adrenaline 1:1000", "Adult 0.5 mg IM; child 0.01 mg/kg, maximum 0.5 mg", "Repeat every 5 min if needed", "Tremor, fast pulse; do not withhold in anaphylaxis"],
         ["Atropine before neostigmine", "Adult 0.6 mg IV; child 0.05 mg/kg", "With repeat neostigmine as protocol", "Fast pulse, dry mouth, retention"],
@@ -1009,7 +1011,7 @@ topics.push({
       heading: "Repeat and stop rules",
       columns: ["Syndrome", "First check", "Repeat", "Stop or rethink"],
       rows: [
-        ["Haemotoxic", "20WBCT 6 h after dose", "NAPSE: 6 vials 6-hourly while not clotting", "Clotting restored; rethink at 30 vials"],
+        ["Haemotoxic", "20WBCT 6 h after dose", "5-10 vials (6 in some protocols) 6-hourly while not clotting", "Clotting restored; rethink at 30 vials"],
         ["Neurotoxic", "Power and breathing at 1-2 h", "Second 10 vials if no improvement", "Maximum 20 vials; ventilate"],
         ["Local swelling", "Edge and girth every 1-2 h", "Only if envenoming continues to progress", "No progression; reassess for compartment syndrome"],
         ["Kidney injury alone", "Urine output, potassium, creatinine", "No repeat for creatinine alone", "Dialysis assessment"],
@@ -1029,7 +1031,7 @@ topics.push({
       columns: ["Situation", "Result", "Meaning", "Next step"],
       rows: [
         ["Before ASV, no signs", "Clotted", "No major coagulopathy now", "Repeat hourly for 3 h, then 4-6 hourly to 24 h"],
-        ["Before ASV", "Not clotted", "Venom coagulopathy likely", "Start 10 vials"],
+        ["Before ASV", "Not clotted", "Venom coagulopathy likely", "Start 8-10 vials"],
         ["6 h after ASV", "Clotted", "Response", "Stop repeats; test again over about 24 h"],
         ["6 h after ASV", "Not clotted", "Continuing coagulopathy", "Repeat ASV by protocol; check tube and species"],
         ["Ptosis with clotted blood", "Clotted", "Neurotoxicity not excluded", "Treat paralysis with ASV"],
@@ -1129,11 +1131,11 @@ topics.push({
       ],
       answer: [
         { heading: "Indications", points: ["Non-clotting 20WBCT, bleeding, paralysis, shock, kidney injury or progressive severe swelling.", "No ASV for fang marks or fear alone."] },
-        { heading: "Preparation", points: ["ABC, two IV lines, blood for 20WBCT, monitor and airway equipment.", "No skin test; draw up adrenaline. Consider 0.25 mg SC prevention under local protocol, excluding hypertension and heart disease."] },
-        { heading: "Administration", points: ["10 vials diluted IV over 30-90 minutes, commonly 1 hour.", "Same vial number in children and pregnancy; bedside observation."] },
+        { heading: "Preparation", points: ["ABC, two IV lines, blood for 20WBCT, monitor and airway equipment.", "No skin test; draw up adrenaline. Preventive 0.25 mg SC (0.25 mL of 1:1000) unless hypertension or heart disease."] },
+        { heading: "Administration", points: ["8-10 vials diluted IV over 30-90 minutes, commonly 1 hour.", "Same vial number in children and pregnancy; bedside observation."] },
         { heading: "Reaction", points: ["Stop, adrenaline 0.5 mg IM, oxygen, position and fluids; child 0.01 mg/kg.", "Repeat every 5 minutes if needed; restart slowly after recovery."] },
         { heading: "Neurotoxic pathway", points: ["Neostigmine 1.5 mg after atropine 0.6 mg if cobra or uncertain bite.", "Second 10 vials if no improvement; maximum 20; ventilate early."] },
-        { heading: "Haemotoxic pathway", points: ["20WBCT at 6 hours.", "NAPSE: 6 vials 6-hourly until clotting; rethink at 30 vials."] },
+        { heading: "Haemotoxic pathway", points: ["20WBCT at 6 hours.", "5-10 vials (6 in some protocols) 6-hourly until clotting; rethink at 30 vials."] },
         { heading: "Referral and follow-up", points: ["Transfer after first dose for ventilation, dialysis, shock or serious bleeding.", "Record vials and times; warn about serum sickness at 5-24 days."] },
       ],
       mustDraw: ["Flow chart of 10-vial start and separate repeat arms for blood and nerve toxicity"],

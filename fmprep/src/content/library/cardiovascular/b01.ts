@@ -226,7 +226,7 @@ topics.push({
         "**MS unmasked by pregnancy** is the classic Indian presentation - breathlessness or pulmonary oedema in the second trimester with a previously missed diastolic rumble. [Braunwald 12e]",
         "**Elderly**: **aortic sclerosis** is present in about a quarter of people over 65; stiff arteries can mask a slow-rising pulse, and an **S4** and wide pulse pressure are common. [Braunwald 12e]",
         "**Children**: innocent murmurs are very common - **Still's murmur** (vibratory, musical, left lower sternal edge, pre-school and school age), pulmonary flow murmur and venous hum; always feel the **femoral pulses**. [Braunwald 12e]",
-        "**Newborn screening**: pulse oximetry after 24 hours - **pass** if SpO2 is **95% or more** in the right hand or a foot with a difference of **3% or less**; **under 90%** in either is a fail needing echo. [AAP 2020 CCHD]",
+        "**Newborn screening**: pulse oximetry after 24 hours - **pass** if SpO2 is **95% or more** in both the right hand and a foot with a difference of **3% or less** (older rule: either site); **under 90%** in either is a fail needing echo. [AAP 2025 CCHD]",
         "**Athletes**: sinus bradycardia, an S3 and a soft flow murmur can be physiological; a murmur that gets **louder on Valsalva** needs echo to exclude **HCM**. [ESC 2020 sports cardiology]",
         "**Obesity, COPD and emphysema**: apex impalpable and sounds distant - listen in the **subxiphoid** area and lean on JVP, oedema and liver size. [Hutchison 25e]",
         "**Atrial fibrillation**: S4 absent and S1 variable; judge murmurs after long cycles and report the **apical rate** and pulse deficit. [Harrison 22e]",
@@ -695,7 +695,7 @@ topics.push({
     {
       heading: "Echocardiography: what the report tells you",
       points: [
-        "**LVEF** (Simpson biplane) classifies heart failure: **HFrEF 40% or less**, **HFmrEF 41-49%**, **HFpEF 50% or more**; normal LVEF is about **52% or more in men and 54% or more in women**. [ESC 2021 HF]",
+        "**LVEF** (Simpson biplane) classifies heart failure. ESC 2026: **HFrEF under 50%**, **HFpEF 50% or more**. Older scheme (ESC 2021, ACC/AHA 2022): **HFrEF 40% or less**, **HFmrEF 41-49%**, **HFpEF 50% or more**. Normal LVEF is about **52% or more in men and 54% or more in women**. [ESC 2026; ESC 2021 HF]",
         "**Diastolic dysfunction and raised filling pressure**: average **E/e' over 14**, septal e' under 7 or lateral e' under 10 cm/s, **LA volume index over 34 mL/m2** and **TR velocity over 2.8 m/s**. [ASE/EACVI 2016]",
         "**PASP = 4 x (peak TR velocity) squared + right atrial pressure**; RAP is about **3 mmHg** if the IVC is 2.1 cm or less and collapses over 50% on sniff, and about **15 mmHg** if it is wider and collapses less. [ASE 2015]",
         "**Pulmonary hypertension probability** by echo: TR velocity **2.8 m/s or less** low, **2.9-3.4** intermediate, **over 3.4 m/s** high - confirmation needs right heart catheterisation. [ESC 2022 PH]",
@@ -856,7 +856,7 @@ topics.push({
       rows: [
         ["hs-cTnT (Elecsys) 0/1 h", "Under 5 ng/L at 0 h (pain over 3 h)", "52 ng/L or more, or 1-h rise of 5 or more", "Rule in NSTEMI with clinical context"],
         ["NT-proBNP", "Under 125 (chronic), under 300 pg/mL (acute)", "Over 450 / 900 / 1800 by age band", "Heart failure likely"],
-        ["LVEF", "About 52-54% or more", "40% or less", "HFrEF; 41-49% mildly reduced"],
+        ["LVEF", "About 52-54% or more", "Under 50% (older cut-off 40% or less)", "HFrEF; 41-49% was called mildly reduced before ESC 2026"],
         ["E/e' average", "14 or less", "Over 14", "Raised LV filling pressure"],
         ["LA volume index", "34 mL/m2 or less", "Over 34 mL/m2", "Chronic raised LA pressure"],
         ["TR velocity", "2.8 m/s or less", "Over 3.4 m/s", "High probability of pulmonary hypertension"],
@@ -1091,7 +1091,7 @@ topics.push({
         {
           heading: "LV size and systolic function",
           points: [
-            "LVEF by Simpson biplane: **40% or less HFrEF**, 41-49% HFmrEF, **50% or more** preserved.",
+            "LVEF by Simpson biplane: **ESC 2026 - under 50% HFrEF, 50% or more HFpEF**; older scheme 40% or less HFrEF, 41-49% HFmrEF, 50% or more HFpEF.",
             "Regional wall-motion abnormality suggests ischaemia or infarction; LVH and wall thickness 15 mm or more suggest HCM.",
           ],
         },

@@ -4001,7 +4001,7 @@ topics.push({
   id: "pediatrics-anaemia-deworming",
   title: "Childhood anaemia, Anemia Mukt Bharat and deworming",
   oneLiner:
-    "Anaemia in a child of 6-59 months is a **haemoglobin under 11 g/dL**, is iron deficiency in most Indian children, is treated with **elemental iron 3 mg/kg/day** for 2-3 months beyond normalisation, and is prevented by the **Anemia Mukt Bharat 6x6x6 package** of prophylactic iron-folic acid, biannual albendazole, fortified food and testing.",
+    "Anaemia in a child of 6-59 months is a **haemoglobin under 11 g/dL**, is iron deficiency in most Indian children, is treated with **elemental iron 3 mg/kg/day** for 2-3 months beyond normalisation, and is prevented by the **Anemia Mukt Bharat 6x6x6 package (revised to 7x7x7 in June 2026)** of prophylactic iron-folic acid, biannual albendazole, fortified food and testing.",
   frequency: "common",
   keywords: [
     "iron deficiency anaemia",
@@ -4099,7 +4099,7 @@ topics.push({
     {
       heading: "Anemia Mukt Bharat: the 6x6x6 strategy",
       points: [
-        "**Anemia Mukt Bharat (2018) is a 6x6x6 strategy: six groups, six interventions, six mechanisms** - anaemia recurs lifelong. [Anemia Mukt Bharat 2018]",
+        "**Anemia Mukt Bharat (2018) is a 6x6x6 strategy (7x7x7 since June 2026): six groups, six interventions, six mechanisms** - anaemia recurs lifelong. [Anemia Mukt Bharat 2018]",
         "**Its target is a fall of 3 percentage points in anaemia prevalence every year** - a rate set to meet the national nutrition goals. [Anemia Mukt Bharat 2018]",
         "Six beneficiaries: **6-59 months, 5-9 years, 10-19 years, women 20-49, pregnant and lactating** - the deficit passes down. [Anemia Mukt Bharat 2018]",
         "Intervention 1 at 6-59 months: **1 mL IFA syrup, 20 mg iron with 100 micrograms folic acid, twice weekly** - better tolerated. [Anemia Mukt Bharat 2018]",
@@ -4215,7 +4215,7 @@ topics.push({
     "Under 11 g/dL at 6-59 months; under 11.5 at 5-11 years; under 12 at 12-14 years. Two thirds of Indian under-fives are below the first line.",
     "Iron 3 mg/kg/day of elemental iron, reticulocytes at a week, a gram of haemoglobin a month, and continue for 2-3 months after normal - that is a complete prescription.",
     "Mentzer index below 13 in a microcytic child is thalassaemia trait until HPLC says otherwise; iron will not help and the family needs counselling.",
-    "6x6x6: six beneficiaries, six interventions, six institutional mechanisms. The dose to memorise is 1 mL of IFA syrup twice a week from 6 to 59 months.",
+    "6x6x6 (7x7x7 since June 2026): six beneficiaries, six interventions, six institutional mechanisms. The dose to memorise is 1 mL of IFA syrup twice a week from 6 to 59 months.",
     "National Deworming Day is 10 February and 10 August: half a tablet (200 mg) at 1-2 years, a whole 400 mg tablet at 2-19 years, chewed, with a mop-up within the week.",
     "Cow's milk before 1 year, or more than 500 mL a day after it, is the commonest dietary cause of iron deficiency in a well-fed-looking toddler.",
   ],
@@ -4293,7 +4293,7 @@ topics.push({
         {
           heading: "6. The programme: Anemia Mukt Bharat",
           points: [
-            "**The 6x6x6 strategy: six beneficiaries, six interventions, six mechanisms** - anaemia needs action at every stage. [Anemia Mukt Bharat 2018]",
+            "**The 6x6x6 strategy (7x7x7 since June 2026): six beneficiaries, six interventions, six mechanisms** - anaemia needs action at every stage. [Anemia Mukt Bharat 2018]",
             "Six beneficiaries: **6-59 months, 5-9 years, 10-19 years, women 20-49, pregnant and lactating** - the cycle repeats. [Anemia Mukt Bharat 2018]",
             "Six interventions: **IFA, deworming, behaviour change, digital testing, fortified food, other causes** - not iron alone. [Anemia Mukt Bharat 2018]",
             "**Digital testing counts only when paired with point-of-care treatment** - a reading with no tablet changes nothing. [Anemia Mukt Bharat 2018]",

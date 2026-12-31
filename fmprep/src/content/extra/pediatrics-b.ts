@@ -1331,7 +1331,7 @@ const topics: Topic[] = [
         points: [
           "**WIFS (2012), now under Anemia Mukt Bharat (2018):** **one blue IFA tablet (60 mg elemental iron + 500 mcg folic acid) once weekly** for all adolescents 10-19, supervised in school or at the anganwadi. [MoHFW AMB 2018]",
           "Add **albendazole 400 mg biannually** on National Deworming Days (**10 February and 10 August**). [MoHFW 2024]",
-          "Anemia Mukt Bharat uses the **6x6x6 strategy** - six beneficiary groups, six interventions and six institutional mechanisms. [MoHFW AMB 2018]",
+          "Anemia Mukt Bharat uses the **6x6x6 strategy** (7x7x7 since June 2026) - six beneficiary groups, six interventions and six institutional mechanisms. [MoHFW AMB 2018]",
           "**Menstrual Hygiene Scheme (2011)** supplies subsidised sanitary napkins to rural adolescent girls through ASHAs, alongside **Jan Aushadhi Suvidha pads at Re 1 each**. [MoHFW 2024]",
           "The **Scheme for Adolescent Girls (formerly SABLA, 2010)** under Mission Saksham Anganwadi and Poshan 2.0 gives out-of-school girls **supplementary nutrition, IFA, health check-ups and life skills** via anganwadis. [MWCD 2022]",
           "The **School Health and Wellness Programme (2020)** under Ayushman Bharat trains **two Health and Wellness Ambassadors per school** to deliver 11 themes including emotional well-being and safe internet use. [MoHFW 2020]",

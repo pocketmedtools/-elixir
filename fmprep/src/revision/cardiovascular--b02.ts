@@ -673,7 +673,7 @@ const revision: RevisionSet = {
         ["Other screens", "OSA - STOP-BANG, PSG, CPAP; Cushing - 1 mg dexamethasone test; coarctation - arm-leg gradient, echo; TSH."],
         ["Stepwise drugs", "Salt under 5 g; RAS blocker + CCB + **chlorthalidone** single pill; **spironolactone 25-50 mg** (PATHWAY-2); then amiloride, eplerenone, doxazosin, bisoprolol."],
         ["Beyond drugs", "**Renal denervation** (ESC 2024 IIb, about 5 mmHg); **aprocitentan 12.5 mg**; aldosterone synthase inhibitors emerging."],
-        ["Monitoring", "K and creatinine at **1-2 and 4 weeks** after MRA; stop or halve if K over 5.5; ABPM after changes."],
+        ["Monitoring", "K and creatinine at **1-2 and 4 weeks** after MRA; halve if K over 5.5, stop at 6.0 or more; ABPM after changes."],
         ["Exam traps", "Normal K does not exclude PA; stenting every RAS; beta-blocker before alpha in phaeo; fifth drug without ABPM."],
       ],
     },

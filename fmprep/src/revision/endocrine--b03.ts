@@ -147,7 +147,7 @@ const revision: RevisionSet = {
           title: "Special groups",
           points: [
             "**Pregnancy**: stop ACEi/ARB, SGLT2i and finerenone; use labetalol or nifedipine.",
-            "**Type 1**: ACEi/ARB yes; SGLT2i and finerenone not licensed.",
+            "**Type 1**: ACEi/ARB yes; finerenone US FDA-approved September 2026; SGLT2i not licensed.",
             "**Elderly**: looser HbA1c and BP targets; watch hyperkalaemia.",
           ],
         },

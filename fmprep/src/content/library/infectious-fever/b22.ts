@@ -174,7 +174,7 @@ topics.push({
     {
       heading: "Special situations",
       points: [
-        "**Breastfeeding**: chloroquine, quinine, ACTs and SP are compatible; primaquine is given only once the **infant is 6 months old or its G6PD status is normal** (WHO). [WHO Malaria Guidelines 2025]",
+        "**Breastfeeding**: chloroquine, quinine, ACTs and SP are compatible; for primaquine, WHO now withholds it only if the **infant is under 1 month old**; Indian teaching is more cautious and waits until the **infant is 6 months old or G6PD normal**. [WHO Malaria Guidelines 2025]",
         "**Mefloquine, doxycycline and tetracycline** are avoided in pregnancy and children under 8 for treatment; **doxycycline is contraindicated** for prophylaxis in pregnancy. [WHO Malaria Guidelines 2025]",
         "**HIV in pregnancy**: women on **co-trimoxazole prophylaxis must not receive SP** (additive antifolate toxicity, sulfa reactions); efavirenz lowers lumefantrine levels. [WHO Malaria Guidelines 2025]",
         "**Severe malnutrition**: ACTs may underperform due to poor absorption; monitor response closely and manage hypoglycaemia and hypothermia. [WHO Malaria Guidelines 2025]",
@@ -211,7 +211,7 @@ topics.push({
       heading: "Latest guideline updates",
       points: [
         "**WHO Guidelines for Malaria (2022 update, consolidated through 2025)**: artemether-lumefantrine recommended for falciparum in the **first trimester**; previously quinine plus clindamycin. [WHO Malaria Guidelines 2022]",
-        "**WHO 2022-2024**: primaquine can be given to **breastfeeding women** when the infant is G6PD-normal or over 6 months, and to infants from 6 months; earlier advice excluded all breastfeeding women and infants. [WHO Malaria Guidelines 2024]",
+        "**WHO, November 2024 onwards**: primaquine is excluded only for **infants under 1 month and women breastfeeding them**; the earlier text used 6 months unless the infant was G6PD-normal. [WHO Malaria Guidelines 2025]",
         "**WHO 2023 rectal artesunate information note**: use only as pre-referral with assured onward care and follow-on injectable artesunate. [WHO 2023]",
         "**WHO prequalification 2023 of R21/Matrix-M** and its rollout in Africa from 2024 - relevant for exam context, not Indian practice. [WHO 2023]",
         "**NCVBDC National Strategic Plan 2023-2027** keeps ACT-SP (AL in North-East), chloroquine plus 14-day primaquine, and IV artesunate as the Indian standards, and stresses G6PD testing before radical cure. [NSP 2023-27]",
@@ -254,7 +254,7 @@ topics.push({
         ["Clindamycin", "10 mg/kg twice daily orally", "7 days with quinine", "Diarrhoea, C. difficile colitis"],
         ["IV/IM artesunate", "2.4 mg/kg (3 mg/kg if under 20 kg) at 0, 12, 24 h then daily", "At least 24 h, then full oral ACT", "Delayed haemolysis day 7-21; safe in all trimesters"],
         ["Rectal artesunate", "10 mg/kg single dose (children under 6 y)", "Pre-referral only", "Must be followed by referral and injectable treatment"],
-        ["Primaquine", "0.25 mg/kg daily (vivax) or 0.75 mg/kg weekly x 8 weeks if G6PD deficient", "14 days", "Haemolysis in G6PD deficiency; contraindicated in pregnancy and infants"],
+        ["Primaquine", "0.25 mg/kg daily (vivax) or 0.75 mg/kg weekly x 8 weeks if G6PD deficient", "14 days", "Haemolysis in G6PD deficiency; contraindicated in pregnancy; not under 1 year in India (WHO: under 1 month)"],
       ],
     },
     {
@@ -262,8 +262,8 @@ topics.push({
       columns: ["Group", "Primaquine 14-day (vivax)", "Single dose (falciparum)", "Reason"],
       rows: [
         ["Pregnant women", "Contraindicated", "Contraindicated", "Fetal G6PD unknown; fetal haemolysis"],
-        ["Infants", "Not under 1 y (India); WHO from 6 months", "Not under 1 y (India); WHO from 6 months", "G6PD status unknown, immature methaemoglobin reductase"],
-        ["Breastfeeding woman", "Only if infant over 6 months or G6PD normal", "Allowed (WHO low dose)", "Drug enters milk in small amounts"],
+        ["Infants", "Not under 1 y (India); WHO from 1 month", "Not under 1 y (India); follow WHO dosing advice if younger", "G6PD status unknown, immature methaemoglobin reductase"],
+        ["Breastfeeding woman", "India: infant over 6 months or G6PD normal; WHO: infant 1 month or older", "Allowed (WHO low dose)", "Drug enters milk in small amounts"],
         ["G6PD deficient (under 30%)", "Not daily; 0.75 mg/kg weekly for 8 weeks under supervision", "0.25 mg/kg allowed (WHO)", "Oxidant haemolysis is dose-related"],
         ["Intermediate (30-70%) females", "Daily 0.25 mg/kg with Hb monitoring on day 3, 8", "Allowed", "Partial deficiency - tafenoquine not allowed"],
         ["On quinacrine or other haemolytic drugs", "Avoid", "Avoid", "Additive toxicity"],
@@ -305,7 +305,7 @@ topics.push({
   ],
   pearls: [
     "**IV artesunate in all trimesters** for severe malaria - the first trimester is no exception.",
-    "**No primaquine in pregnancy or infancy** - weekly chloroquine bridges vivax pregnancies until radical cure is possible.",
+    "**No primaquine in pregnancy, or under 1 year in India (WHO: under 1 month)** - weekly chloroquine bridges vivax pregnancies until radical cure is possible.",
     "**IPTp is not used in India**; test every fever and treat.",
     "**VAR2CSA binding to chondroitin sulphate A** explains placental sequestration and why primigravidae suffer most.",
     "**Pulmonary oedema strikes after delivery** - autotransfusion from the contracting uterus.",

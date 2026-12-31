@@ -101,7 +101,7 @@ const revision: RevisionSet = {
             "A painful red eye in a lens wearer is **Pseudomonas or Acanthamoeba** until proved otherwise.",
             "Hypopyon, hyphaema or loss of red reflex needs immediate referral.",
             "Red painful eye within 6 weeks of surgery is **endophthalmitis**.",
-            "The fellow eye in angle closure has a **40-80% risk** without laser iridotomy.",
+            "The fellow eye in angle closure has about a **50% risk within 5 years** (quoted range 40-80%) without laser iridotomy.",
           ],
         },
         {
@@ -225,7 +225,7 @@ const revision: RevisionSet = {
           { label: "Timolol 0.5% + brimonidine 0.2% + prednisolone 1%", detail: "One drop each; timolol not in asthma, COPD, heart block", tone: "warn" },
           { label: "Pilocarpine 2% once IOP starts to fall", detail: "Ischaemic sphincter will not respond above 40-50 mmHg" },
           { label: "Mannitol 20% 1-2 g/kg IV if IOP stays high", detail: "Over 30-45 min; caution heart and renal failure" },
-          { label: "Laser peripheral iridotomy both eyes", detail: "Fellow eye has 40-80% risk without it", tone: "good" },
+          { label: "Laser peripheral iridotomy both eyes", detail: "Fellow eye: about half within 5 years without it (range 40-80%)", tone: "good" },
         ],
       },
     ],

@@ -159,7 +159,7 @@ topics.push({
       heading: "Special situations",
       points: [
         "**Pregnancy**: stop ACEi/ARB, SGLT2i, finerenone and GLP-1RA before conception; use **labetalol, nifedipine or methyldopa** and insulin; DKD raises **pre-eclampsia** risk - start **aspirin 150 mg at night from 12 weeks**. [FOGSI 2023]",
-        "**Type 1 diabetes**: ACEi/ARB for albuminuria; SGLT2i and finerenone are **not licensed** in type 1 (DKA risk; trials ongoing). [ADA 2026]",
+        "**Type 1 diabetes**: ACEi/ARB for albuminuria; **finerenone** was approved by the US FDA in **September 2026** for CKD with type 1 diabetes, on UACR reduction (FINE-ONE); check Indian labelling. SGLT2i are still **not licensed** for this in type 1 (DKA risk). [US FDA 2026]",
         "**Children and adolescents with type 1**: start UACR screening at **puberty or age 10, after 5 years of diabetes**, then yearly. [ISPAD 2022]",
         "**Elderly and frail**: relax HbA1c (under 8.0%) and SBP targets, watch orthostatic hypotension and hyperkalaemia, and stop drugs that only treat numbers. [ADA 2026]",
         "**Dialysis**: stop SGLT2i, metformin, finerenone; insulin (reduced doses), linagliptin, GLP-1RA (with caution) and short-acting glipizide are options. [KDIGO 2022]",
@@ -245,7 +245,7 @@ topics.push({
         ["Ramipril (ACEi)", "2.5 mg OD oral, up to 10 mg OD", "Double every 2-4 weeks to maximum tolerated; lifelong", "Cough, angioedema, hyperkalaemia, AKI; contraindicated in pregnancy and bilateral RAS"],
         ["Telmisartan / losartan (ARB)", "Telmisartan 40-80 mg OD; losartan 50-100 mg OD oral", "Titrate to maximum tolerated; lifelong", "Hyperkalaemia, AKI, hypotension; teratogenic; never with ACEi"],
         ["Dapagliflozin / empagliflozin (SGLT2i)", "10 mg OD oral, no titration", "Start if eGFR 20 or more; continue until dialysis", "Genital mycosis, volume depletion, euglycaemic DKA; hold 3 days before surgery and when acutely ill"],
-        ["Finerenone (ns-MRA)", "10 mg OD if eGFR 25-59; 20 mg OD if 60 or more", "Up to 20 mg at 4 weeks if K 4.8 or less; hold if K over 5.5", "Hyperkalaemia; avoid with strong CYP3A4 inhibitors (ketoconazole, clarithromycin); not in type 1"],
+        ["Finerenone (ns-MRA)", "10 mg OD if eGFR 25-59; 20 mg OD if 60 or more", "Up to 20 mg at 4 weeks if K 4.8 or less; hold if K over 5.5", "Hyperkalaemia; avoid with strong CYP3A4 inhibitors (ketoconazole, clarithromycin); type 1 use approved by US FDA in September 2026"],
         ["Semaglutide (GLP-1RA)", "0.25 mg SC weekly x 4 weeks, then 0.5 mg, then 1 mg", "Step up every 4 weeks; long-term", "Nausea, vomiting, gallstones, rapid retinopathy worsening; avoid with MTC/MEN2 history"],
         ["Atorvastatin", "10-40 mg OD oral", "Lifelong; no renal adjustment", "Myalgia, raised transaminases; do not start de novo on dialysis"],
       ],

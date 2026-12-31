@@ -1750,7 +1750,7 @@ topics.push({
         "**Thyrotoxic AF**: **propranolol 40-80 mg three to four times daily** (or metoprolol, bisoprolol) for rate, **carbimazole** to make the patient euthyroid; most revert to sinus within **8-12 weeks** of euthyroidism; cardiovert only after the patient is euthyroid. [ESC 2024 AF]",
         "**Anticoagulation in thyrotoxic AF** follows the usual **CHA2DS2-VA** score, not the thyroid state. [ESC 2024 AF]",
         "**Hypothyroidism with heart disease**: start **levothyroxine 12.5-25 mcg daily** in the elderly or those with CAD, increase by 12.5-25 mcg every 4-6 weeks; young healthy adults can start at about **1.6 mcg/kg/day**. [ATA 2014]",
-        "**Anaemia**: treat the cause; oral iron (about 60 mg elemental iron daily or alternate days) or IV iron; in **HFrEF or HFmrEF with iron deficiency**, **IV ferric carboxymaltose or ferric derisomaltose** improves symptoms and reduces HF hospitalisation. [ESC 2023 HF update]",
+        "**Anaemia**: treat the cause; oral iron (about 60 mg elemental iron daily or alternate days) or IV iron; in **heart failure with LVEF under 50% (formerly HFrEF or HFmrEF) and iron deficiency**, **IV ferric carboxymaltose or ferric derisomaltose** improves symptoms and reduces HF hospitalisation. [ESC 2023 HF update]",
         "**Beriberi in OPD (mild)**: thiamine **100 mg orally daily** plus a balanced diet, B-complex, stopping alcohol; give thiamine to every alcohol-dependent and malnourished patient. [Harrison 22e]",
         "**HIV**: continue **dolutegravir-based ART (TLD)**, which has few lipid and statin interactions; start a statin - **pitavastatin 4 mg** reduced MACE by about a third in PLHIV aged 40-75 at low-moderate risk (REPRIEVE); avoid simvastatin and lovastatin with boosted protease inhibitors. [REPRIEVE NEJM 2023]",
         "**CKD**: BP control, **ACEi or ARB at maximum tolerated dose** for albuminuria, **SGLT2 inhibitor** for eGFR 20 or more, **finerenone** for type 2 diabetes with albuminuria, statin or statin-ezetimibe for age 50 or more not on dialysis. [KDIGO 2024]",
@@ -1810,7 +1810,7 @@ topics.push({
     {
       heading: "Prevention, counselling and programme link",
       points: [
-        "**Anemia Mukt Bharat** (6x6x6 strategy): prophylactic IFA, deworming, testing with digital haemoglobinometers and treatment - prevents anaemic heart failure. [Anemia Mukt Bharat]",
+        "**Anemia Mukt Bharat** (6x6x6 strategy; 7x7x7 since June 2026): prophylactic IFA, deworming, testing with digital haemoglobinometers and treatment - prevents anaemic heart failure. [Anemia Mukt Bharat]",
         "**Thiamine-rich diet and supplementation**: parboiled rather than polished rice, pulses; thiamine for alcohol users, hyperemesis, bariatric and dialysis patients. [Harrison 22e]",
         "**Iodised salt** (National Iodine Deficiency Disorders Control Programme) and thyroid screening of high-risk groups. [NIDDCP]",
         "**NACO** free ART (TLD) and integration of NCD screening (BP, diabetes, tobacco) into ART centres. [NACO 2021]",
@@ -1823,7 +1823,7 @@ topics.push({
       heading: "Latest guideline updates (2022-2025)",
       points: [
         "**ESC 2022 cardio-oncology guideline** (first ESC guideline in the field) introduced **HFA-ICOS baseline risk**, the **CTRCD definitions using LVEF, GLS and biomarkers**, and protocols for anthracyclines, HER2 agents, ICIs and radiation. [ESC 2022 cardio-oncology]",
-        "**ESC 2023 HF focused update**: **IV iron (ferric carboxymaltose or derisomaltose)** is class I for symptoms and quality of life in HFrEF/HFmrEF with iron deficiency, and IIa to reduce HF hospitalisation. [ESC 2023 HF update]",
+        "**ESC 2023 HF focused update**: **IV iron (ferric carboxymaltose or derisomaltose)** is class I for symptoms and quality of life in HFrEF/HFmrEF (both now HFrEF under ESC 2026) with iron deficiency, and IIa to reduce HF hospitalisation. [ESC 2023 HF update]",
         "**ESC 2024 AF guideline** replaced CHA2DS2-VASc with **CHA2DS2-VA** (sex removed) - applies equally to thyrotoxic AF. [ESC 2024 AF]",
         "**REPRIEVE (2023)**: pitavastatin 4 mg in PLHIV at low-moderate risk reduced MACE by about 35%; US HIV guidance (2024) now recommends statins for PLHIV aged 40-75. [REPRIEVE NEJM 2023]",
         "**KDIGO 2024 CKD guideline**: **SGLT2 inhibitors for eGFR 20 or more** in CKD with albuminuria or HF regardless of diabetes, finerenone in T2D, and GLP-1 RA (semaglutide, FLOW 2024) for cardiorenal protection in T2D. [KDIGO 2024]",

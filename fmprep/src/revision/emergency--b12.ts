@@ -207,6 +207,198 @@ const revision: RevisionSet = {
       ],
     },
   },
+"emergency-choking-adult-child": {
+    checked: "2026-12",
+    updated: [
+      "AHA 2025: adults and children now get 5 back blows, then 5 abdominal thrusts, in cycles",
+      "AHA 2025: infant chest thrusts use the heel of one hand; no abdominal thrusts",
+      "ERC 2025 First Aid: medical check for anyone treated with abdominal thrusts or compressions",
+      "US FDA 2026: one suction device authorised, but standard manoeuvres still come first",
+    ],
+    master: {
+      heading: "Choking in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Sudden blockage of the upper airway by a foreign body, usually food"],
+        ["At risk", "Under 5 years; over 65 years; stroke, Parkinson disease, dementia, sedatives, alcohol"],
+        ["Mild", "Speaks and coughs loudly: encourage cough and watch"],
+        ["Severe", "No voice, silent cough, cyanosis: 5 and 5, call 112/108"],
+        ["Adult and child over 1", "5 back blows, then 5 abdominal thrusts, repeat"],
+        ["Infant", "5 back blows head low, then 5 chest thrusts with heel of one hand"],
+        ["Late pregnancy, obesity", "5 back blows, then 5 chest thrusts"],
+        ["Unresponsive", "CPR 30:2, look in mouth before breaths, remove only a visible object"],
+        ["Doctor adds", "Laryngoscope and Magill forceps, suction, cricothyrotomy"],
+        ["After relief", "Examine all who had thrusts; persistent cough needs bronchoscopy referral"],
+        ["Prevention", "No whole nuts or grapes under 5 years; sit, supervise, teach parents"],
+      ],
+    },
+    flows: [
+      {
+        kind: "branch",
+        heading: "Choking: act on the cough",
+        root: "Ask: are you choking?",
+        arms: [
+          { label: "Effective cough", tone: "good", steps: ["Encourage coughing", "Stay and re-check", "No blows, no water"] },
+          { label: "Ineffective cough", tone: "warn", steps: ["Call 112 or 108", "5 back blows", "5 abdominal thrusts (chest in infant or late pregnancy)", "Repeat until clear"] },
+          { label: "Unresponsive", tone: "decision", steps: ["Lower to floor", "CPR 30:2", "Look before breaths", "Remove only a visible object"] },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "When basic measures fail (doctor)",
+        steps: [
+          { label: "CPR and oxygen", detail: "Look in the mouth before each set of breaths" },
+          { label: "Laryngoscopy", detail: "Remove with Magill forceps or wide-bore suction" },
+          { label: "Intubate", detail: "Push object into one main bronchus if it lies below the cords", tone: "warn" },
+          { label: "Cricothyrotomy", detail: "Only if the block is above the membrane", tone: "warn" },
+          { label: "Bronchoscopy", detail: "Definitive removal in hospital", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Which thrust for whom?",
+        columns: ["Victim", "Thrust", "Where"],
+        rows: [
+          ["Infant", "Chest, heel of one hand", "Lower half of breastbone"],
+          ["Child and adult", "Abdominal", "Between navel and breastbone tip"],
+          ["Late pregnancy", "Chest", "Middle of breastbone, straight back"],
+          ["Marked obesity", "Chest", "Middle of breastbone, straight back"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Choking is sudden blockage of the upper airway by a foreign body.",
+            "Peaks: children under 5 years and adults over 65 years.",
+            "**Food** is the commonest object at every age.",
+            "Cafe coronary is choking at a meal mistaken for a heart attack.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Children: no molars, small airway, eating while running or laughing.",
+            "Most lethal shapes are round and firm: nuts, grapes, sweets, balloon pieces.",
+            "Older adults: stroke, Parkinson disease, dementia, loose dentures.",
+            "Alcohol, sedatives and antipsychotics weaken the swallow.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Mild**: speaks, cries, coughs loudly.",
+            "**Severe**: no voice, silent cough, blue, hand at the neck.",
+            "**Unresponsive**: limp and not breathing normally.",
+            "Infants do not clutch the neck; look for a weak cry and colour change.",
+          ],
+        },
+        {
+          title: "Differential diagnosis",
+          points: [
+            "Anaphylaxis has hives, swelling and wheeze: give **adrenaline IM**.",
+            "Epiglottitis has fever and drooling: do not examine the throat.",
+            "Oesophageal bolus: drools but can speak and breathe.",
+            "Gagging is noisy; choking is quiet.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Good cough: encourage it and watch. Do nothing else.",
+            "Bad cough, over 1 year: **5 back blows, then 5 abdominal thrusts**, repeat.",
+            "Bend the victim well forward and check after each blow.",
+            "Infant: head low, **5 back blows, then 5 chest thrusts**.",
+            "Someone else calls **112 or 108** while you act.",
+          ],
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Unresponsive: lower to the floor and start **CPR 30:2**.",
+            "Look in the mouth before breaths and remove only what you see.",
+            "Trained staff use a laryngoscope and **Magill forceps**.",
+            "Last resort is scalpel cricothyrotomy, if the block is above the membrane.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Late pregnancy and marked obesity: **chest thrusts** replace abdominal thrusts.",
+            "Unresponsive in pregnancy: CPR with left uterine displacement.",
+            "Wheelchair: lock wheels, lean forward, thrust from behind.",
+            "Alone: call on speaker and push the upper abdomen onto a chair back.",
+          ],
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "Thrusts can injure ribs, stomach, liver or spleen.",
+            "Persistent cough or wheeze means a possible retained fragment.",
+            "Pink froth after relief suggests negative-pressure pulmonary oedema.",
+            "Button battery or magnet needs same-hour referral.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Examine everyone who had thrusts or CPR.",
+            "A normal chest X-ray does not exclude a retained object.",
+            "Teach parents at the 6-month and 9-month visits.",
+            "Under 5 years: no whole nuts, hard sweets or whole grapes.",
+            "Older adults: sit upright, small moist mouthfuls, swallow assessment.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "AHA 2025 added **back blows first** for adults and children.",
+            "AHA 2025: infant chest thrusts with the heel of one hand.",
+            "Suction devices must not delay back blows and thrusts.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs around a choking event",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Oxygen", "10-15 L/min by non-rebreather mask", "Until SpO2 94-98%", "Never delays relief"],
+            ["Adrenaline in arrest", "1 mg IV; child 10 microgram/kg", "Every 3-5 min", "Not for conscious choking"],
+            ["Adrenaline in anaphylaxis", "0.01 mg/kg IM, max 0.5 mg", "Repeat after 5 min", "Tremor, palpitations"],
+          ],
+        },
+        {
+          heading: "Three states",
+          columns: ["State", "Signs", "Action"],
+          rows: [
+            ["Mild", "Voice and loud cough", "Encourage cough"],
+            ["Severe", "No voice, silent cough", "5 back blows, 5 thrusts"],
+            ["Unresponsive", "Limp, not breathing", "CPR"],
+          ],
+        },
+        {
+          heading: "Technique by victim",
+          columns: ["Victim", "Back blows", "Thrusts"],
+          rows: [
+            ["Infant", "5, head low", "5 chest"],
+            ["Child, adult", "5, leaning forward", "5 abdominal"],
+            ["Late pregnancy, obese", "5, leaning forward", "5 chest"],
+          ],
+        },
+      ],
+      remember: [
+        "**Good cough, leave. Bad cough, 5 and 5. No response, CPR.**",
+        "Back blows first at every age.",
+        "Baby and bump: thrust on the **chest**.",
+        "See it, take it. Cannot see it, leave it.",
+        "Choking is quiet; gagging is noisy.",
+        "Thrusts given means examination needed.",
+      ],
+    },
+  },
 };
 
 export default revision;

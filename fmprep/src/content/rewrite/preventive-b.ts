@@ -1279,7 +1279,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Rashtriya Bal Swasthya Karyakram (RBSK, February 2013)** screens children **0-18 years** for the **4Ds - Defects at birth, Deficiencies, Diseases, Developmental delays including disability** - covering **32 conditions** (30 in the 2013 guidelines; **RBSK 2.0**, May 2026, widens the scope to mental health and NCD risk, reportedly 38) with free management including surgery. [RBSK 2013; RBSK 2.0 2026]",
           "**RBSK mobile health teams** per block: **two AYUSH doctors (one male, one female), one ANM/staff nurse and one pharmacist**; schools screened **once a year**, anganwadis **twice a year**. [RBSK 2013]",
           "Positives go to the **District Early Intervention Centre (DEIC)** - paediatrics, audiology, optometry, physiotherapy, psychology, dental. [RBSK 2013]",
-          "**Anemia Mukt Bharat (2018)** - **6x6x6 strategy**: **pink IFA (45 mg iron + 400 mcg folic acid) weekly for 5-9 years** and **blue IFA (60 mg + 500 mcg) weekly for 10-19 years (WIFS)**, supervised in school; target to cut anaemia by **3 percentage points a year**. [MoHFW AMB 2018]",
+          "**Anemia Mukt Bharat (2018)** - **6x6x6 strategy** (7x7x7 since June 2026): **pink IFA (45 mg iron + 400 mcg folic acid) weekly for 5-9 years** and **blue IFA (60 mg + 500 mcg) weekly for 10-19 years (WIFS)**, supervised in school; target to cut anaemia by **3 percentage points a year**. [MoHFW AMB 2018]",
           "**National Deworming Day** on **10 February and 10 August**: albendazole for all children **1-19 years** with mop-up days. [MoHFW NDD 2015]",
           "**Ayushman Bharat School Health and Wellness Programme (February 2020)** - MoHFW and Ministry of Education - **two teachers per school (preferably a man and a woman) as Health and Wellness Ambassadors**, weekly sessions on a **Health and Wellness Day**, student **Health and Wellness Messengers**. [MoHFW-MoE 2020]",
           "**11 SHWP themes**: growing up healthy; emotional well-being and mental health; interpersonal relationships; values and citizenship; gender equality; nutrition, health and sanitation; substance misuse; healthy lifestyle; reproductive health and HIV prevention; safety against violence and injuries; **safe use of internet and social media**. [MoHFW-MoE 2020]",
@@ -1878,7 +1878,7 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "Monitoring and indicators",
         points: [
           "**Couple protection rate** = percentage of eligible couples effectively protected by an approved method; **NRR 1 needs CPR above 60%**. [Park 28e]",
-          "**Unmet need** = fecund, sexually active women who want to stop or delay childbearing but use no method - **9.4% in NFHS-5**. [NFHS-5 2021]",
+          "**Unmet need** = fecund, sexually active women who want to stop or delay childbearing but use no method - **9.4% in NFHS-5, 8.5% in NFHS-6**. [NFHS-5 2021; NFHS-6 2026]",
           "**Output indicators**: new acceptors by method, **PPIUCD acceptance rate**, **12-month continuation** of spacing methods. [MoHFW 2024]",
           "**Outcome indicators**: CPR, modern CPR, unmet need, **method mix**, TFR, birth order and **higher-order births (3+)**. [Park 28e]",
           "**Quality indicators**: sterilisation failure, complications and deaths, consent documentation, stock-outs on FP-LMIS and client satisfaction. [MoHFW 2014]",
@@ -1937,7 +1937,7 @@ const rewrites: Record<string, TopicRewrite> = {
       "NPP 2000: TFR 2.1 by 2010 (medium-term), stable population by 2045 (long-term).",
       "Chhaya twice weekly for 3 months then weekly; Antara 150 mg IM every 3 months.",
       "Mission Parivar Vikas 2016: 146 districts in 7 states with TFR 3 or more.",
-      "Unmet need 9.4% and female sterilisation 37.9% vs male 0.3% (NFHS-5); NFHS-6 modern CPR fell to 52.7%.",
+      "Unmet need 9.4% and female sterilisation 37.9% vs male 0.3% (NFHS-5); NFHS-6: unmet need 8.5%, female 36.5% vs male 0.5%, modern CPR fell to 52.7%.",
       "India launched the world's first national family planning programme in 1952.",
     ],
     references: [

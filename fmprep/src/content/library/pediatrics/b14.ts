@@ -523,7 +523,7 @@ topics.push({
     {
       heading: "Screening tests and cut-offs",
       points: [
-        "**Critical congenital heart disease**: pulse oximetry in the right hand and one foot after **24 hours**; pass is **95% or more with a difference of 3% or less**; under 90% is an immediate fail. [Nelson 22e]",
+        "**Critical congenital heart disease**: pulse oximetry in the right hand and one foot after **24 hours**; pass is **95% or more in both with a difference of 3% or less**; under 90% is an immediate fail. [AAP 2025]",
         "**Hearing, the 1-3-6 rule**: screen by **1 month**, confirm by **3 months**, start intervention by **6 months**. OAE is used first; **AABR for NICU graduates**, because OAE misses auditory neuropathy. [JCIH 2019]",
         "**ROP**: examine babies **under 34 weeks or under 2000 g**, and 34-36 weeks if they had a stormy course; first examination by **4 weeks of age**, and at 2-3 weeks if under 28 weeks or under 1200 g. [NNF India]",
         "**Congenital hypothyroidism**: heel-prick TSH after 48 hours, ideally at 48-72 hours; treat by 2 weeks (see the Congenital Hypothyroidism topic). [ISPAE 2018]",

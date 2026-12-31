@@ -933,7 +933,7 @@ const revision: RevisionSet = {
           points: [
             "Refer the same hour for a strangulated, obstructed or tender irreducible hernia.",
             "Refer within days for femoral hernias and inguinal hernias in infants or girls.",
-            "After repair, sedentary work in 1-2 weeks and heavy lifting at about 4-6 weeks.",
+            "After repair, sedentary work in 1-2 weeks; heavy lifting by comfort - about 2 weeks (experts) to 4-6 weeks (NHS).",
             "Repair a recurrence by the approach not used before.",
           ],
         },
@@ -1005,7 +1005,7 @@ const revision: RevisionSet = {
         ["Special groups", "**Child - herniotomy alone**, prompt (preterm, girls sooner); infant umbilical hernia closes by 4-5 years - no strapping; women - laparoscopic (many are femoral); divarication is not a hernia."],
         ["Complications", "Strangulation, obstruction, reduction en masse; post-op haematoma, mesh infection, ischaemic orchitis, **chronic groin pain 10-12%**, recurrence 1-5%."],
         ["Red flags & referral", "Tense tender irreducible lump, **no cough impulse**, obstruction - same hour, **never taxis**; any femoral hernia; elderly woman with obstruction and Howship-Romberg (obturator)."],
-        ["Follow-up & monitoring", "Walk same day, sedentary work 1-2 weeks, heavy lifting 4-6 weeks; report fever, scrotal swelling, retention, testicular pain."],
+        ["Follow-up & monitoring", "Walk same day, sedentary work 1-2 weeks, heavy lifting by comfort, 2 to 4-6 weeks; report fever, scrotal swelling, retention, testicular pain."],
         ["Latest guideline change", "**HerniaSurge 2023**: antibiotic prophylaxis tiered by patient risk and setting (**recommended for all in high-infection-risk environments** - cefazolin 2 g within 60 min); laparo-endoscopic repair for primary unilateral hernia where expertise exists."],
         ["Exam one-liners", "Judge the neck not the fundus; loss of cough impulse in a tender lump = strangulation; Richter does not obstruct; children herniotomy, adults mesh."],
       ],
