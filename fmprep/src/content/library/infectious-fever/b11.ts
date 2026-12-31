@@ -1658,7 +1658,7 @@ topics.push({
         "**NICE NG240 (2024)**: meningitis and meningococcal disease - pre-hospital benzylpenicillin or ceftriaxone, ceftriaxone in hospital, recognition of non-blanching rash. [NICE NG240 2024]",
         "**WHO 2025 arboviral guideline** (dengue, chikungunya, Zika, yellow fever): unified clinical management; paracetamol, avoid NSAIDs and steroids; dengue fluid protocols. [WHO 2025]",
         "**Mpox**: WHO declared a PHEIC again in **August 2024** for clade Ib; **MVA-BN vaccine** prequalified by WHO in 2024; PHEIC ended in 2025. [WHO 2024-2025]",
-        "**Measles resurgence** in 2024-2025 worldwide; India revised its **MR elimination target to 2026**. [WHO 2025; MoHFW MR Elimination 2023]",
+        "**Measles resurgence** in 2024-2025 worldwide; India revised its **MR elimination target to 2026**, which WHO experts now think unlikely to be met. [WHO 2025; MoHFW MR Elimination 2023]",
         "**SSC 2026**: screen sepsis with NEWS2/MEWS/SIRS rather than qSOFA alone and give antibiotics within 1 hour in probable septic shock - applies to the febrile purpuric patient. [SSC 2026]",
       ],
     },

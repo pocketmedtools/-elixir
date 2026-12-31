@@ -158,7 +158,7 @@ topics.push({
       points: [
         "**Hunter criteria** (with a serotonergic drug, any one): **spontaneous clonus**; **inducible clonus with agitation or sweating**; **ocular clonus with agitation or sweating**; **tremor with hyperreflexia**; **hypertonia with temperature above 38 °C plus ocular or inducible clonus** - sensitivity 84%, specificity 97%. [QJM 2003]",
         "**Mild** (tremor, hyperreflexia, mild tachycardia): **stop all serotonergic drugs**, observe for **at least 6 hours** (24 h if severe), and give **benzodiazepines** (lorazepam 1-2 mg or diazepam 5-10 mg) for agitation. [Harrison 22e]",
-        "**Moderate** (clonus, temperature up to 40 °C, agitation): admit, IV fluids, cardiac monitoring and **cyproheptadine 12 mg orally or via NG tube, then 2 mg every 2 hours** while symptoms persist, maintenance **8 mg every 6 hours** (max about 32 mg/day). [NEJM 2005]",
+        "**Moderate** (clonus, temperature up to 40 °C, agitation): admit, IV fluids, cardiac monitoring and **cyproheptadine 12 mg orally or via NG tube, then 2 mg every 2 hours** while symptoms persist, up to **32 mg in 24 hours**; once stable, some protocols continue **8 mg every 6 hours**. [NEJM 2005]",
         "**Severe** (temperature above **41.1 °C**, rigidity, falling consciousness): ICU, **sedation, non-depolarising paralysis and intubation**, external cooling; **avoid suxamethonium** (hyperkalaemia) and physical restraints (lactic acidosis, hyperthermia). [Harrison 22e]",
         "**Antipyretics do not work** - the heat is from muscle activity, not a hypothalamic set point; **avoid bromocriptine and dantrolene**, which can worsen serotonin toxicity. [NEJM 2005]",
         "Most cases **resolve within 24 hours** of stopping the drug; longer with fluoxetine or irreversible MAOIs. [Harrison 22e]",
@@ -519,7 +519,7 @@ topics.push({
           heading: "Management",
           points: [
             "Stop all serotonergic drugs; IV fluids; **benzodiazepines** for agitation.",
-            "**Cyproheptadine 12 mg** orally/NG, then 2 mg every 2 hours, maintenance 8 mg 6-hourly.",
+            "**Cyproheptadine 12 mg** orally/NG, then 2 mg every 2 hours; once stable 8 mg 6-hourly in some protocols; maximum 32 mg a day.",
             "Temperature above 41.1 °C: ICU, sedation, **non-depolarising paralysis**, intubation; antipyretics ineffective; avoid restraints and suxamethonium.",
           ],
         },

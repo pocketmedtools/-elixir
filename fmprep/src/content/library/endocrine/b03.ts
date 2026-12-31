@@ -147,8 +147,8 @@ topics.push({
       heading: "Management in IPD and emergency",
       points: [
         "**Admit** for AKI on CKD, K over 6.0 mmol/L or ECG changes, fluid overload/pulmonary oedema, uraemic encephalopathy or pericarditis, severe metabolic acidosis, or recurrent hypoglycaemia. [ICMR STW 2023]",
-        "**Hyperkalaemia**: ECG; **calcium gluconate 10% 10 mL IV over 5-10 min** if ECG changes; **regular insulin 10 units IV with 25 g glucose** (50 mL of 50% dextrose); salbutamol 10-20 mg nebulised; then a binder and stop culprits. [UK Kidney Association 2023]",
-        "Potassium binders: **sodium zirconium cyclosilicate** or **patiromer** enable continuation of RAS blockade/finerenone where available; **calcium polystyrene sulfonate 15 g 3-4 times daily** is the widely available Indian option. [KDIGO 2024]",
+        "**Hyperkalaemia**: ECG; **calcium gluconate 10% 30 mL IV over 10 min** if ECG changes; **regular insulin 10 units IV with 25 g glucose** (50 mL of 50% dextrose); salbutamol 10-20 mg nebulised; then a binder and stop culprits. [UK Kidney Association 2023]",
+        "Potassium binders: **sodium zirconium cyclosilicate** or **patiromer** enable continuation of RAS blockade/finerenone where available; **calcium polystyrene sulfonate 15 g 3-4 times daily** is widely available in India but slow, with no acute role, and UKKA no longer recommends it. [KDIGO 2024; UKKA 2026]",
         "**AKI**: stop metformin, SGLT2i, ACEi/ARB, finerenone, diuretics and NSAIDs while acutely ill (sick-day rules); restart once eating and creatinine is stable. [KDIGO 2022]",
         "**Insulin in hospital**: reduce doses by about **25%** when eGFR falls sharply; prefer basal-bolus over sliding scale; watch for prolonged hypoglycaemia with sulfonylureas (needs dextrose infusion and observation). [ADA 2026]",
         "**Emergency dialysis indications (AEIOU)**: refractory **A**cidosis, **E**lectrolytes (K), **I**ntoxication, refractory **O**verload, **U**raemic complications (pericarditis, encephalopathy, bleeding). [Harrison 22e]",

@@ -3432,7 +3432,7 @@ topics.push({
         "**Hyperkalaemia at 5.5-6.5 mmol/L: tall peaked narrow-based T waves** - the earliest change, best seen precordially. [Harrison 21e]",
         "**At 6.5-7.5 mmol/L the P wave flattens and is lost and the PR interval lengthens** - atrial myocytes are the most sensitive to potassium. [Harrison 21e]",
         "**At 7.5-8.5 mmol/L the QRS widens**, ending as a sine wave and asystole once it merges with the T wave - conduction slows as myocytes depolarise. [Harrison 21e]",
-        "**Any ECG change in hyperkalaemia demands immediate IV calcium gluconate, 10 mL of 10% over 2-3 minutes** - calcium restores the membrane threshold. [Harrison 21e]",
+        "**Any ECG change in hyperkalaemia demands immediate IV calcium gluconate, 30 mL of 10% over 10 minutes** (or 10 mL of 10% calcium chloride) - calcium restores the membrane threshold. [UKKA 2026]",
         "**Calcium stabilises the myocyte membrane within minutes but does not lower the potassium at all** - it buys time for shifting and removal. [Harrison 21e]",
         "**Follow with insulin-dextrose and salbutamol nebulisation, then definitive potassium removal** - shifts last only hours; removal is the cure. [Harrison 21e]",
         "**Hypokalaemia: ST depression, flat T waves and prominent U waves** with an apparent long QT that is really a QU interval - the U wave fuses with the T. [Harrison 21e]",
@@ -3659,7 +3659,7 @@ topics.push({
           heading: "Management",
           points: [
             "**Stop all potassium-raising drugs and potassium-containing fluids, and attach a cardiac monitor** - the rhythm can change without warning. [Harrison 21e]",
-            "**Calcium gluconate 10 mL of 10% intravenously over 2-3 minutes, repeated at 5 minutes if the ECG has not improved** - the first dose may not hold. [Harrison 21e]",
+            "**Calcium gluconate 30 mL of 10% intravenously over 10 minutes, repeated if the ECG has not improved** - the first dose may not hold. [UKKA 2026]",
             "**Calcium acts in 1-3 minutes and lasts 30-60 minutes but does not lower potassium** - it only stabilises the membrane. [Harrison 21e]",
             "**Shift potassium into cells with 10 units of regular insulin in 25 g of dextrose (50 mL of 50%) IV** - insulin drives the sodium pump. [Harrison 21e]",
             "**Monitor the glucose for 6 hours afterwards** - delayed hypoglycaemia is the commonest complication of treatment. [Harrison 21e]",
@@ -3701,7 +3701,7 @@ topics.push({
       options: [
         "Regular insulin 10 units with 25 g dextrose intravenously",
         "Salbutamol 10 mg by nebulisation",
-        "Calcium gluconate 10 mL of 10% intravenously over 2-3 minutes",
+        "Calcium gluconate 30 mL of 10% intravenously over 10 minutes",
         "Sodium bicarbonate 50 mmol intravenously",
         "Atropine 0.6 mg intravenously",
       ],

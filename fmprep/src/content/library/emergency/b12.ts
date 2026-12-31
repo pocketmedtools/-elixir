@@ -151,7 +151,7 @@ topics.push({
     {
       heading: "Special situations",
       points: [
-        "**Hyperkalaemia**: broad slow rhythm in a dialysis patient. Give **10% calcium gluconate 30 mL IV over 5-10 minutes**, then insulin with glucose and salbutamol; repeat calcium if the ECG stays abnormal. [Standard teaching]",
+        "**Hyperkalaemia**: broad slow rhythm in a dialysis patient. Give **10% calcium gluconate 30 mL IV over 10 minutes**, then insulin with glucose and salbutamol; repeat calcium if the ECG stays abnormal. [Standard teaching]",
         "**BRASH syndrome** (Bradycardia, Renal failure, AV-node blocker, Shock, Hyperkalaemia): mild hyperkalaemia and an ordinary beta-blocker dose together cause collapse. Treat potassium and support the rate together. [Standard teaching]",
         "**Pre-excited AF**: adenosine, verapamil, diltiazem, beta-blockers, digoxin and IV amiodarone can speed conduction down the pathway into VF. **Cardiovert**; procainamide if stable. [Standard teaching]",
         "**Pregnancy**: cardioversion is **safe at every stage** with the usual energy; use left uterine displacement and monitor the fetus. **Adenosine is safe**; avoid amiodarone unless life-threatening. [Standard teaching]",
@@ -219,7 +219,7 @@ topics.push({
         ["Amiodarone", "Stable VT 150 mg IV over 10 min; after failed shocks 300 mg over 10-20 min", "Then 1 mg/min for 6 h, 0.5 mg/min for 18 h", "Hypotension, phlebitis, bradycardia; avoid in long QT and pre-excited AF"],
         ["Verapamil", "2.5-5 mg IV over 2 min", "May repeat 5-10 mg after 15-30 min", "Never in broad-complex tachycardia, heart failure or with IV beta-blocker"],
         ["Magnesium sulphate", "2 g IV over 10 min", "Then infusion if torsades recurs", "Flushing, hypotension, loss of reflexes in renal failure"],
-        ["Calcium gluconate 10%", "30 mL IV over 5-10 min", "Repeat if ECG changes persist", "Extravasation injury; bradycardia if pushed fast"],
+        ["Calcium gluconate 10%", "30 mL IV over 10 min", "Repeat if ECG changes persist", "Extravasation injury; bradycardia if pushed fast"],
       ],
     },
     {

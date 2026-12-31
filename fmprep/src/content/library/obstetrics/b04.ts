@@ -648,7 +648,7 @@ topics.push({
         "**Sodium valproate**: major malformations about **10%** (neural tube defects 1-2%, cardiac, cleft, hypospadias) and **neurodevelopmental disorders in up to 30-40%** of exposed children - avoid in girls and women of childbearing potential unless no alternative works. [MHRA 2024]",
         "**Other antiepileptics**: carbamazepine (neural tube defects about 1%), phenytoin (fetal hydantoin syndrome), phenobarbitone and **topiramate (oral clefts, low birth weight)**; **lamotrigine and levetiracetam** carry the lowest risk (about 2-3%, near baseline). [NICE NG217 2022]",
         "**Warfarin**: **embryopathy (about 5%) at 6-12 weeks**, CNS anomalies and fetal haemorrhage later - switch to LMWH before 6 weeks; women with mechanical valves need an individual specialist plan. [ESC 2018]",
-        "**Retinoids**: **isotretinoin** (retinoid embryopathy - CNS, craniofacial, cardiac, thymic - in about 20-35%) needs two forms of contraception from 1 month before to **1 month after** treatment; **acitretin** needs contraception for **3 years** after stopping. [BNF 2025]",
+        "**Retinoids**: **isotretinoin** (retinoid embryopathy - CNS, craniofacial, cardiac, thymic - in about 20-35%) needs two forms of contraception from 1 month before to **1 month after** treatment (**6 months after** on the 2018 Indian CDSCO warning); **acitretin** needs contraception for **3 years** after stopping. [BNF 2025; CDSCO 2018]",
         "**Immunosuppressants and cytotoxics**: **methotrexate** (stop at least 1-3 months before conception), **mycophenolate** (ear, facial and cleft anomalies; stop **6 weeks** before conception), leflunomide (washout with cholestyramine), cyclophosphamide and thalidomide/lenalidomide (phocomelia). [ACR 2020]",
         "**ACE inhibitors, ARBs, aliskiren**: fetopathy in the second and third trimesters; stop when pregnancy is planned or detected - first-trimester exposure is not an indication for termination. [NICE NG133 2019]",
         "**Antimicrobials**: **tetracyclines** after 15 weeks (tooth staining, bone), **streptomycin/aminoglycosides** (eighth-nerve deafness), **chloramphenicol** near term (grey baby), **trimethoprim** in the first trimester (folate antagonist), **sulfonamides near term** (kernicterus), **ribavirin** (both partners avoid pregnancy for 6 months) and **high-dose fluconazole** (craniofacial anomalies). [BNF 2025]",
@@ -675,7 +675,7 @@ topics.push({
       points: [
         "**Hypertension**: **labetalol, nifedipine (extended release) and methyldopa**; switch from ACE inhibitors, ARBs and diuretics (see the Hypertensive Disorders topic). [NICE NG133 2019]",
         "**Diabetes**: **insulin** (human, aspart, lispro, detemir, glargine) is preferred; **metformin** crosses the placenta but is widely used in India (DIPSI/FOGSI) as an alternative or add-on; glibenclamide is least preferred (neonatal hypoglycaemia). [ADA 2025]",
-        "**Hypothyroidism**: **levothyroxine**, increase by 25-30% (2 extra doses a week) once pregnancy is confirmed; **hyperthyroidism**: **propylthiouracil in the first trimester**, switching to carbimazole from the second trimester (PTU hepatotoxicity). [ATA 2017]",
+        "**Hypothyroidism**: **levothyroxine**, increase by 25-30% (2 extra doses a week) once pregnancy is confirmed; **hyperthyroidism**: **propylthiouracil in the first trimester**; after that, **continue PTU or change to carbimazole** case by case (ATA 2026 gives no routine advice to switch back). [ATA 2026]",
         "**Epilepsy**: **lamotrigine or levetiracetam** at the lowest effective dose with level monitoring; **folic acid 5 mg daily** from before conception; never stop antiepileptics abruptly. [NICE NG217 2022]",
         "**Asthma**: continue **inhaled budesonide** (most data) and salbutamol; LABA, montelukast and oral prednisolone are acceptable when needed - an asthma attack is far more dangerous than the drugs. [GINA 2024]",
         "**Thromboembolism and thrombophilia**: **LMWH (enoxaparin)** for prophylaxis and treatment; warfarin and DOACs are avoided (see the Medical Disorders topic). [RCOG GTG 37a 2015]",
@@ -777,7 +777,7 @@ topics.push({
       heading: "Exam and viva angle",
       points: [
         "**Classic viva**: 'Name five drugs contraindicated in pregnancy and their effects' - valproate (NTD), warfarin (nasal hypoplasia), ACE inhibitors (oligohydramnios), isotretinoin (retinoid embryopathy), tetracycline (teeth). [Williams 26e]",
-        "**Classic viva**: 'Antithyroid drug of choice in the first trimester?' - **propylthiouracil**, then carbimazole from the second trimester. [ATA 2017]",
+        "**Classic viva**: 'Antithyroid drug of choice in the first trimester?' - **propylthiouracil**. Older books switch to carbimazole from the second trimester; ATA 2026 gives no routine advice to switch back. [ATA 2026]",
         "**Classic viva**: 'Anticoagulant of choice in pregnancy?' - **LMWH** (does not cross the placenta); 'Is warfarin safe in breastfeeding?' - **yes**. [ESC 2018]",
         "**Classic viva**: 'Which analgesic to avoid in a breastfeeding mother?' - **codeine and tramadol**. [FDA 2017]",
         "**Common mistakes**: quoting FDA letters as current (they were replaced by PLLR in 2015), stopping breastfeeding for compatible drugs, stopping antiepileptics abruptly, and giving NSAIDs after 20 weeks. [FDA PLLR 2015]",
@@ -877,7 +877,7 @@ topics.push({
     "**All-or-none in the first 2 weeks after conception; organogenesis 3-8 weeks after conception (5-10 weeks from LMP).**",
     "**FDA letter categories were replaced by the PLLR in 2015** - sections 8.1 pregnancy, 8.2 lactation, 8.3 reproductive potential.",
     "**Heparin and insulin do not cross the placenta** - that is why they are the drugs of choice.",
-    "**PTU in the first trimester, carbimazole thereafter.**",
+    "**PTU in the first trimester; no routine switch to carbimazole afterwards (ATA 2026).**",
     "**Warfarin: teratogenic in pregnancy (6-12 weeks) but safe in breastfeeding.**",
     "**RID under 10% is usually compatible with breastfeeding.**",
     "**No codeine or tramadol for breastfeeding mothers; no NSAIDs after 20 weeks of pregnancy.**",
@@ -910,7 +910,7 @@ topics.push({
       ],
       answer: 1,
       explanation:
-        "Propylthiouracil is preferred in the first trimester because carbimazole/methimazole causes aplasia cutis and choanal and oesophageal atresia during organogenesis; carbimazole is used from the second trimester to avoid PTU hepatotoxicity. Radioactive iodine is contraindicated (fetal thyroid ablation), and iodide alone causes fetal goitre and escape.",
+        "Propylthiouracil is preferred in the first trimester because carbimazole/methimazole causes aplasia cutis and choanal and oesophageal atresia during organogenesis; a later change to carbimazole is optional and no longer routine (ATA 2026). Radioactive iodine is contraindicated (fetal thyroid ablation), and iodide alone causes fetal goitre and escape.",
       difficulty: "moderate",
     },
     {

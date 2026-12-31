@@ -85,8 +85,8 @@ const topics: Topic[] = [
       {
         heading: "Solitary nodule: TSH, ultrasound TI-RADS and FNAC Bethesda",
         points: [
-          "Palpable nodules occur in about 5 per cent of adults but **ultrasound detects nodules in up to 50-60 per cent**, and only 5-10 per cent are malignant. [ATA 2025]",
-          "**Step 1 is serum TSH** - a suppressed TSH needs a technetium or radioiodine scan, because a hot (autonomous) nodule is almost never malignant and is not needled. [ATA 2025]",
+          "Palpable nodules occur in about 5 per cent of adults but **ultrasound detects nodules in up to 50-60 per cent**, and only 5-10 per cent are malignant. [ATA 2015]",
+          "**Step 1 is serum TSH** - a suppressed TSH needs a technetium or radioiodine scan, because a hot (autonomous) nodule is almost never malignant and is not needled. [ATA 2015]",
           "**Step 2 is ultrasound of the thyroid and neck nodes** in every nodule, whatever the TSH, graded by ACR TI-RADS. [ACR TI-RADS 2017]",
           "TI-RADS scores **composition, echogenicity, shape, margin and echogenic foci**, and adds the points into TR1 to TR5. [ACR TI-RADS 2017]",
           "**Suspicious features:** solid hypoechoic nodule, taller-than-wide shape, irregular or lobulated margin, microcalcification and extrathyroidal extension. [ACR TI-RADS 2017]",
@@ -95,8 +95,8 @@ const topics: Topic[] = [
           "Report cytology in the **Bethesda System (3rd edition 2023)** - six categories each with a defined risk of malignancy and action. [Bethesda 2023]",
           "**Bethesda III and IV** (AUS and follicular neoplasm) are the grey zone - repeat FNA, molecular testing where available, or diagnostic hemithyroidectomy. [Bethesda 2023]",
           "Follicular carcinoma **cannot be diagnosed on FNAC**, because capsular or vascular invasion needs histology of the whole nodule. [Sabiston 22e]",
-          "Benign (Bethesda II) nodules are followed by **repeat ultrasound at 12-24 months**, and re-aspirated only if they grow by 20 per cent in two dimensions or 50 per cent in volume. [ATA 2025]",
-          "**Levothyroxine suppression of benign nodules is not recommended** - it shrinks few nodules and causes atrial fibrillation and bone loss. [ATA 2025]",
+          "Benign (Bethesda II) nodules are followed by **repeat ultrasound at 12-24 months**, and re-aspirated only if they grow by 20 per cent in two dimensions or 50 per cent in volume. [ATA 2015]",
+          "**Levothyroxine suppression of benign nodules is not recommended** - it shrinks few nodules and causes atrial fibrillation and bone loss. [ATA 2015]",
           "Symptomatic benign solid nodules may be treated with **radiofrequency ablation** where available as an alternative to lobectomy. [ETA 2020]",
         ],
       },
@@ -169,7 +169,7 @@ const topics: Topic[] = [
         points: [
           "Every neck lump gets a **written differential by triangle and age**, a TSH if thyroid, an ultrasound and targeted FNAC - that sequence settles most. [NICE NG145 2019]",
           "Refer a nodule **urgently (2-week pathway)** if there is stridor, rapid growth, a child, a hard fixed mass or cervical nodes. [NICE NG12 2015 updated 2023]",
-          "Refer non-urgently for **TR4-TR5 or Bethesda III-VI** reports, compressive symptoms, retrosternal goitre or cosmetic concern. [ATA 2025]",
+          "Refer non-urgently for **TR4-TR5 or Bethesda III-VI** reports, compressive symptoms, retrosternal goitre or cosmetic concern. [Standard teaching]",
           "**Do not start antibiotics repeatedly for a persistent node** - after one course and 2-6 weeks of observation it needs FNAC. [Scott-Brown 8e]",
           "**Do not start empirical ATT without microbiological or cytological proof**, because lymphoma and metastasis are the cost of a missed diagnosis. [NTEP 2022]",
           "Counsel every family on **iodised salt stored in a closed container** and added after cooking, since iodine is lost with heat and humidity. [Park 28e]",
@@ -183,7 +183,7 @@ const topics: Topic[] = [
         heading: "Bethesda System for Reporting Thyroid Cytopathology - classification (3rd edition 2023)",
         columns: ["Category", "Diagnosis", "Risk of malignancy", "Usual action"],
         rows: [
-          ["I", "Nondiagnostic", "About 13 per cent", "Repeat FNA under ultrasound after 4 weeks"],
+          ["I", "Nondiagnostic", "About 13 per cent", "Repeat FNA under ultrasound; no fixed wait (older advice 3 months)"],
           ["II", "Benign", "About 4 per cent", "Clinical and ultrasound follow-up"],
           ["III", "Atypia of undetermined significance (AUS)", "About 22 per cent", "Repeat FNA, molecular testing, lobectomy or surveillance"],
           ["IV", "Follicular neoplasm", "About 30 per cent", "Molecular testing or diagnostic lobectomy"],

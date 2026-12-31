@@ -1200,7 +1200,7 @@ topics.push({
       points: [
         "Admit all **high-risk fractures** for **hourly neurovascular observations for at least 24 hours** (pain score, passive stretch, sensation, analgesic use), documented on a chart. [BOAST 2016]",
         "**Crush syndrome**: start **IV isotonic saline early, ideally before extrication**, about **1-1.5 L per hour initially**, then titrate to a **urine output of about 200-300 mL per hour** in adults until myoglobinuria clears. [Harrison 22e]",
-        "**Hyperkalaemia**: ECG monitoring, **10 mL of 10% calcium gluconate IV** for membrane stabilisation, insulin-dextrose (10 units regular insulin in 50 mL of 50% dextrose), and dialysis if refractory. [Harrison 22e]",
+        "**Hyperkalaemia**: ECG monitoring, **30 mL of 10% calcium gluconate IV over 10 minutes** if the ECG has changed, insulin-dextrose (10 units regular insulin in 50 mL of 50% dextrose), and dialysis if refractory. [Harrison 22e]",
         "**Bicarbonate and mannitol** for myoglobinuria are no longer routinely recommended - volume is what protects the kidney; use bicarbonate only for severe acidosis or hyperkalaemia. [KDIGO AKI]",
         "**Haemodialysis** for refractory hyperkalaemia, fluid overload, severe acidosis or oliguric AKI; in disasters, plan dialysis capacity early (renal disaster relief). [Harrison 22e]",
         "**Avoid** regional nerve blocks and high-dose patient-controlled opioids in high-risk limbs without close monitoring, as they may mask ischaemic pain; if a block is used, measure compartment pressures. [BOAST 2016]",
@@ -1274,7 +1274,7 @@ topics.push({
       columns: ["Drug", "Dose and route", "Duration / titration", "Key adverse effects / contraindications"],
       rows: [
         ["0.9% sodium chloride (crush syndrome)", "1-1.5 L/hour IV initially, ideally started before extrication", "Titrate to urine output about 200-300 mL/hour until myoglobinuria clears", "Fluid overload in oliguric AKI or heart failure; monitor closely"],
-        ["Calcium gluconate 10%", "10 mL IV over 5-10 minutes", "Repeat if ECG changes persist", "Tissue necrosis on extravasation; caution with digoxin"],
+        ["Calcium gluconate 10%", "30 mL IV over 10 minutes", "Repeat if ECG changes persist", "Tissue necrosis on extravasation; caution with digoxin"],
         ["Regular insulin with dextrose", "10 units IV in 50 mL of 50% dextrose", "Recheck potassium in 1 hour; repeat as needed", "Hypoglycaemia - monitor blood glucose"],
         ["Morphine", "2.5-5 mg IV titrated (0.1 mg/kg in children)", "Reassess pain; rising need is itself a warning sign", "Respiratory depression, hypotension, masks ischaemic pain"],
         ["Sodium bicarbonate 8.4%", "50 mL IV for severe acidosis or hyperkalaemia only", "Guided by ABG", "Not routine for myoglobinuria; hypernatraemia, hypocalcaemia"],

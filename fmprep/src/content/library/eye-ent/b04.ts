@@ -672,7 +672,7 @@ topics.push({
     {
       heading: "Special situations",
       points: [
-        "**Pregnancy**: TED often improves in pregnancy and may flare postpartum; **teprotumumab and mycophenolate are contraindicated**, propylthiouracil is preferred in the first trimester and then methimazole/carbimazole. [ATA 2017 pregnancy thyroid guideline]",
+        "**Pregnancy**: TED often improves in pregnancy and may flare postpartum; **teprotumumab and mycophenolate are contraindicated**, propylthiouracil is preferred in the first trimester, with no routine switch to methimazole/carbimazole later. [ATA 2026 pregnancy guideline]",
         "**Diabetes**: orbital radiotherapy is avoided in **diabetic retinopathy**, IV steroids worsen glycaemic control and teprotumumab causes hyperglycaemia - monitor glucose closely. [EUGOGO 2021]",
         "**Children and adolescents**: TED is usually mild and self-limiting; steroids and radiotherapy are used sparingly, and growth and bone health are protected. [EUGOGO 2021]",
         "**Elderly men and smokers** tend to have more severe disease and DON; keep a low threshold for checking optic nerve function. [EUGOGO 2021]",

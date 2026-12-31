@@ -1184,7 +1184,7 @@ topics.push({
     {
       heading: "Special situations",
       points: [
-        "**Pregnancy**: hyperthyroidism in the first trimester uses **PTU**, then switch to carbimazole; sickle cell crises and cholestasis worsen in pregnancy; see the Liver disease in pregnancy topic. [ATA Thyroid in Pregnancy 2017]",
+        "**Pregnancy**: hyperthyroidism in the first trimester uses **PTU**, with no routine switch to carbimazole afterwards; sickle cell crises and cholestasis worsen in pregnancy; see the Liver disease in pregnancy topic. [ATA 2026]",
         "**Children with sickle cell**: splenic sequestration (falling Hb, enlarging spleen) is a killer under 5 years; teach parents to palpate the spleen; **penicillin prophylaxis** and vaccination. [National Sickle Cell Anaemia Elimination Mission 2023]",
         "**Elderly**: occult GI bleeding with aortic stenosis (Heyde), amyloidosis (AL and wild-type ATTR) and drug-induced dysmotility are under-recognised. [Braunwald 12e]",
         "**CKD**: uraemic gastritis, angiodysplasia bleeding, constipation from binders, and AA amyloid; avoid metoclopramide accumulation (halve dose). [Harrison 22e]",

@@ -184,7 +184,7 @@ const revision: RevisionSet = {
         ["Definition", "Infection at the operated site within 30 days; 90 days for deep infection after listed implant-type operations"],
         ["Indian data", "5.2% in a three-hospital cohort; 66% found after discharge (IJMR 2024)"],
         ["Depth", "Superficial incisional, deep incisional, organ or space"],
-        ["Wound class", "Clean 1-2%, clean-contaminated 3-10%, contaminated 10-20%, dirty 30% or more"],
+        ["Wound class", "Clean 1-5%, clean-contaminated 3-11%, contaminated 10-17%, dirty over 27%"],
         ["Risk index", "ASA 3 or more, contaminated or dirty, long operation"],
         ["Organisms", "S. aureus in clean surgery; gut bacteria and anaerobes in bowel surgery"],
         ["Prophylaxis", "Cefazolin 2 g IV 30-60 min before incision; metronidazole 500 mg added for bowel"],
@@ -250,7 +250,7 @@ const revision: RevisionSet = {
           "Cold and high glucose weaken neutrophils.",
         ] },
         { title: "Classification that matters", points: [
-          "**Clean 1-2%, clean-contaminated 3-10%, contaminated 10-20%, dirty 30% or more**.",
+          "**Clean 1-5%, clean-contaminated 3-11%, contaminated 10-17%, dirty over 27%**.",
           "Depth: superficial, deep, organ or space.",
           "**NNIS index**: ASA 3 or more, contaminated wound, long operation.",
           "In a dirty wound, antibiotics are treatment, not prophylaxis.",
@@ -309,10 +309,10 @@ const revision: RevisionSet = {
           heading: "Wound classes",
           columns: ["Class", "Example", "SSI rate"],
           rows: [
-            ["I Clean", "Hernia, thyroid", "1-2%"],
-            ["II Clean-contaminated", "Cholecystectomy, caesarean", "3-10%"],
-            ["III Contaminated", "Fresh trauma, bowel spill", "10-20%"],
-            ["IV Dirty", "Abscess, perforation", "30% or more"],
+            ["I Clean", "Hernia, thyroid", "1-5%"],
+            ["II Clean-contaminated", "Cholecystectomy, caesarean", "3-11%"],
+            ["III Contaminated", "Fresh trauma, bowel spill", "10-17%"],
+            ["IV Dirty", "Abscess, perforation", "Over 27%"],
           ],
         },
         {

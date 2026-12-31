@@ -600,7 +600,7 @@ topics.push({
       heading: "Special situations",
       points: [
         "**Pregnancy:** topical metronidazole or azelaic acid; oral erythromycin (not the estolate salt) if needed. **No doxycycline or isotretinoin.** [BAD 2021]",
-        "**Women of child-bearing age on isotretinoin:** pregnancy test before, reliable contraception during and for **1 month after**. [CDSCO; BAD 2021]",
+        "**Women of child-bearing age on isotretinoin:** pregnancy test before, reliable contraception during and for **1 month after** (UK and US advice); the 2018 Indian (CDSCO) warning asks for **6 months after**, so follow the longer Indian figure. [CDSCO 2018; BAD 2021]",
         "**Children:** first exclude steroid use; ocular rosacea with repeated styes is easily missed. [Rook 10e 2024]",
         "**Elderly:** check for basal cell carcinoma, and avoid beta-blockers for flushing with bradycardia or asthma. [Rook 10e 2024]",
         "**CKD:** doxycycline needs no dose change. **Liver disease:** avoid isotretinoin. [Harrison 22e]",
@@ -987,7 +987,7 @@ topics.push({
         "**Topical retinoid** (tazarotene 0.05-0.1% or adapalene) on limited thick plaques; irritant, avoid in pregnancy. [Pediatric Dermatology Research Alliance 2021]",
         "**Oral retinoid for severe disease only (specialist):** acitretin about **0.5 mg/kg/day**, lowest dose that works; best in lamellar and harlequin, may increase fragility in epidermolytic type. [Pediatric Dermatology Research Alliance 2021]",
         "**Acitretin is teratogenic:** no pregnancy during and for **3 years after** stopping, no alcohol, no blood donation. Avoid it in women who may become pregnant. [Acitretin product information]",
-        "**Isotretinoin** (0.5-1 mg/kg/day) is preferred in a woman of child-bearing age because contraception is needed for only 1 month after. [Pediatric Dermatology Research Alliance 2021]",
+        "**Isotretinoin** (0.5-1 mg/kg/day) is preferred in a woman of child-bearing age because contraception is needed for only 1 month after (6 months on the Indian CDSCO warning), against 3 years for acitretin. [Pediatric Dermatology Research Alliance 2021]",
         "**Ears and eyes:** remove ear scale every few months; lubricate the eyes day and night if ectropion is present. [European ichthyosis guideline 2024 update]",
         "**Acquired type:** treat the cause - scale often clears when lymphoma, hypothyroidism or malnutrition is treated. [Harrison 22e]",
       ],
@@ -1138,7 +1138,7 @@ topics.push({
     "**Senile itch is a diagnosis after scabies**, not before it.",
     "**Humectant needs a lid** - follow glycerol or urea with petrolatum.",
     "**No salicylic acid on babies.**",
-    "**Acitretin 3 years, isotretinoin 1 month** - contraception after stopping.",
+    "**Acitretin 3 years, isotretinoin 1 month (UK, US) or 6 months (Indian CDSCO warning)** - contraception after stopping.",
   ],
   mcqs: [
     {

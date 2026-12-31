@@ -1774,7 +1774,7 @@ topics.push({
     {
       heading: "Special situations",
       points: [
-        "**Pregnancy**: hyperemesis can cause beriberi and Wernicke's - give thiamine with IV fluids; thyrotoxicosis in the first trimester is treated with **PTU** (carbimazole embryopathy), switching to carbimazole later. [ATA 2017 pregnancy]",
+        "**Pregnancy**: hyperemesis can cause beriberi and Wernicke's - give thiamine with IV fluids; thyrotoxicosis in the first trimester is treated with **PTU** (carbimazole embryopathy), with no routine switch to carbimazole later. [ATA 2026]",
         "**Elderly**: apathetic hyperthyroidism presenting as AF; subclinical hyperthyroidism (TSH under 0.1) in over-65s should be treated to protect against AF and bone loss. [Harrison 22e]",
         "**Amiodarone**: contains about **37% iodine by weight**; check TSH before and **every 6 months**; type 2 thyrotoxicosis responds to **prednisolone 40 mg/day**. [ETA 2018]",
         "**Dialysis patients**: high-flow fistulae may need **banding or ligation**; volume control through dry weight; avoid starting statins de novo in dialysis (no benefit in 4D and AURORA) but continue if already taking. [KDIGO 2024]",

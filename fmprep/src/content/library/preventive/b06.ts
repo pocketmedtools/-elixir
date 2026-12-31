@@ -158,7 +158,7 @@ topics.push({
       heading: "Other disease-specific surveillance in India",
       points: [
         "**AFP surveillance**: all acute flaccid paralysis in children **under 15 years** is investigated with **2 stool samples 24 hours apart within 14 days of onset**; target **non-polio AFP rate at least 2 per 100,000 children under 15** and adequate stool collection at least 80%. [WHO-NPSP 2023]",
-        "**Measles-rubella** case-based surveillance with laboratory confirmation supports the measles-rubella elimination goal (target revised to 2026). [MoHFW 2023]",
+        "**Measles-rubella** case-based surveillance with laboratory confirmation supports the measles-rubella elimination goal (target revised to 2026, now unlikely to be met). [MoHFW 2023]",
         "**HIV sentinel surveillance (HSS)** by NACO is conducted at ANC and high-risk group sites and underpins HIV estimates. [NACO 2023]",
         "**Malaria** (NCVBDC): **active** fortnightly house-to-house fever surveillance by MPW/ASHA plus **passive** reporting; the **Annual Blood Examination Rate (ABER)** should be **above 10%**. [NCVBDC 2023]",
         "**TB** has been a **notifiable disease since May 2012**; public and private notification is through **Ni-kshay**, and private notification earns incentives. [NTEP 2024]",

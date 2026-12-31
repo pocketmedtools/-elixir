@@ -552,7 +552,7 @@ topics.push({
         "**Dengue shock**: **5-10 mL/kg over 1 hour** if compensated, **20 mL/kg over 15-30 minutes** if hypotensive, then taper by haematocrit; stop at 24-48 hours, when fluid returns to the vessels. [WHO 2025]",
         "**Haemolysis or rhabdomyolysis**: isotonic saline or Ringer lactate for a urine output of about **200-300 mL/h in adults**, only while urine is being made; stop if anuric. [Harrison 22e]",
         "**Furosemide** is only for fluid overload in a patient who still passes urine; it does **not** treat AKI. **Low-dose dopamine and mannitol** have no role. [KDIGO AKI 2012]",
-        "**Hyperkalaemia with ECG change**: 10% calcium gluconate 10-30 mL IV over 5-10 minutes, then regular insulin 10 units with 25 g glucose, plus nebulised salbutamol 10-20 mg (see the Hyperkalaemia topic). [Harrison 22e]",
+        "**Hyperkalaemia with ECG change**: 10% calcium gluconate 30 mL IV over 10 minutes, then regular insulin 10 units with 25 g glucose, plus nebulised salbutamol 10-20 mg (see the Hyperkalaemia topic). [UKKA 2026]",
         "**Nutrition**: 20-30 kcal/kg/day, no protein restriction to delay dialysis; adjust every drug dose but always give a **full first antibiotic dose**. [KDIGO AKI 2012]",
       ],
     },
@@ -676,7 +676,7 @@ topics.push({
         ["Doxycycline", "100 mg oral or IV twice daily", "7 days; no renal adjustment", "Oesophagitis, photosensitivity; avoid in pregnancy"],
         ["Polyvalent ASV", "8-10 vials IV over 1 h", "Repeat 6-hourly by 20WBCT; usual maximum 25-30 vials", "Anaphylaxis: keep adrenaline 0.5 mg IM ready; serum sickness"],
         ["Noradrenaline", "0.05-0.1 microgram/kg/min IV, titrate", "To MAP about 65 mmHg", "Ischaemia, extravasation"],
-        ["Calcium gluconate 10%", "10-30 mL IV over 5-10 min", "Repeat if ECG change persists", "Tissue necrosis if extravasated; caution with digoxin"],
+        ["Calcium gluconate 10%", "30 mL IV over 10 min", "Repeat if ECG change persists", "Tissue necrosis if extravasated; caution with digoxin"],
       ],
     },
     {

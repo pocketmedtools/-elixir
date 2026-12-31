@@ -533,7 +533,7 @@ topics.push({
   id: "infectious-fever-measles-mumps-rubella-adult",
   title: "Exanthematous fevers in adults and children: measles, rubella, mumps, varicella, HFMD, mpox",
   oneLiner:
-    "**Exanthematous fevers** are systemic viral infections announced by a **rash whose timing, distribution and morphology identify the virus** - **measles** (day-4 rash after the 3 Cs and **Koplik spots**), **rubella** (mild rash with postauricular nodes, dangerous only in pregnancy - **congenital rubella syndrome**), **mumps** (parotitis, orchitis), **varicella** (pleomorphic crops), **HFMD** and **mpox** (monomorphic deep pustules with lymphadenopathy); most are vaccine-preventable and **notifiable**, and India targets **measles-rubella elimination by 2026**.",
+    "**Exanthematous fevers** are systemic viral infections announced by a **rash whose timing, distribution and morphology identify the virus** - **measles** (day-4 rash after the 3 Cs and **Koplik spots**), **rubella** (mild rash with postauricular nodes, dangerous only in pregnancy - **congenital rubella syndrome**), **mumps** (parotitis, orchitis), **varicella** (pleomorphic crops), **HFMD** and **mpox** (monomorphic deep pustules with lymphadenopathy); most are vaccine-preventable and **notifiable**, and India set a **measles-rubella elimination target of 2026** (now unlikely to be met).",
   frequency: "common",
   keywords: [
     "measles", "rubeola", "Koplik spots", "vitamin A", "SSPE", "rubella", "German measles", "congenital rubella syndrome",
@@ -548,7 +548,7 @@ topics.push({
         "**Measles** is the most contagious human infection - **basic reproduction number 12-18**, secondary attack rate over 90% in susceptible contacts - so **95% two-dose coverage** is needed for herd immunity. [WHO 2024]",
         "Globally measles caused an estimated **10.3 million cases and about 107,500 deaths in 2023**, mostly in unvaccinated children under 5, with a resurgence after pandemic-era immunisation gaps. [WHO/CDC 2024]",
         "In India, first-dose measles-containing vaccine coverage was about **88% in NFHS-5 (2019-21)**; outbreaks (for example **Mumbai 2022**) cluster in pockets of unvaccinated and malnourished children. [NFHS-5 2021]",
-        "India adopted a goal of **measles and rubella elimination by 2026** (after missing the 2023 SEARO target) and received the **Measles and Rubella Champion award (2024)** for progress; elimination means no endemic transmission for 12 months or more with high-quality surveillance. [MoHFW 2024]",
+        "India adopted a goal of **measles and rubella elimination by 2026** (after missing the 2023 SEARO target) and received the **Measles and Rubella Champion award (2024)** for progress; elimination means no endemic transmission for 12 months or more with high-quality surveillance. WHO experts consider India unlikely to meet it, with transmission interrupted perhaps by **2029** and verification by **2032**. [MoHFW 2024; WHO expert view reported 2026]",
         "**Mumps** is not in India's UIP (which gives MR, not MMR), so outbreaks continue - Kerala reported over **11,000 cases in early 2024** - mainly in school children and young adults. [IDSP 2024]",
         "**Hand-foot-mouth disease (HFMD)** causes large summer-monsoon outbreaks in children under 5 across Asia; the 2022 **'tomato flu'** cluster in Kerala was HFMD due to **coxsackievirus A16**. [Lancet Resp Med 2022]",
         "**Mpox** caused a WHO **Public Health Emergency of International Concern (PHEIC)** twice: **clade IIb (July 2022-May 2023)** in sexual networks worldwide, and **clade I, especially the new clade Ib (14 August 2024 - 5 September 2025)** spreading from the DRC; India confirmed its first **clade Ib** case in Kerala in **September 2024**. [WHO 2025]",
@@ -646,7 +646,7 @@ topics.push({
         "**Antibiotics in measles** only for a bacterial complication - pneumonia (amoxicillin per IMNCI), otitis media, or **corneal ulcer**; never routinely. [IMNCI 2023]",
         "**Rubella**: symptomatic treatment, NSAID for arthritis, exclusion for **7 days after rash**, and **stay away from pregnant women**; any pregnant contact needs serology. [Red Book 2024]",
         "**Mumps**: paracetamol or ibuprofen, soft diet, avoid sour foods, warm or cold compresses, exclusion for **5 days after parotid swelling**; **orchitis** - bed rest, scrotal support, ice packs, NSAIDs (steroids have no proven benefit). [Red Book 2024]",
-        "**HFMD**: paracetamol, cold fluids and soft food, topical oral analgesic gel; watch for dehydration; keep the child home **until fever settles and blisters are dry**; hand-washing after nappy changes. [WHO WPRO 2011]",
+        "**HFMD**: paracetamol, cold fluids and soft food; **no viscous lignocaine or lignocaine gel in infants and toddlers** (seizures, arrhythmia); watch for dehydration; keep the child home **until fever settles and blisters are dry**; hand-washing after nappy changes. [WHO WPRO 2011; US FDA 2014]",
         "**Mpox (mild)**: home isolation in a separate room until **all crusts have fallen off and new skin has formed** (usually 2-4 weeks); cover lesions; analgesia, antihistamines, saline sitz baths for anogenital lesions, stool softeners for proctitis; no sex during illness and **condoms for 12 weeks** after recovery. [MoHFW mpox 2024]",
         "**Varicella in OPD** is covered in detail in the Herpes viruses topic - acyclovir within 24 hours for adults and adolescents, paracetamol not aspirin. [Red Book 2024]",
       ],
@@ -714,7 +714,7 @@ topics.push({
         "**WHO mpox PHEIC (14 August 2024 to 5 September 2025)** over clade Ib; WHO standing recommendations continue for surveillance, contact tracing and vaccination of high-risk groups after the emergency ended. [WHO 2025]",
         "**WHO 2024**: **MVA-BN prequalified** (September 2024) and later extended to adolescents 12-17 years; **LC16m8** given EUL; dose-sparing intradermal MVA-BN accepted in supply shortages. [WHO 2024]",
         "**PALM007 (NEJM 2025) and STOMP (2024-25)** RCTs showed **tecovirimat did not shorten lesion resolution** in clade I or clade II mpox; WHO 2025 clinical guidance advises against routine tecovirimat outside trials or compassionate use. [WHO 2025]",
-        "**MoHFW measles-rubella elimination goal 2026**, with **'fever and rash' case-based surveillance** and intensified MR campaigns in 2023-24; India received the Measles and Rubella Champion award in 2024. [MoHFW 2024]",
+        "**MoHFW measles-rubella elimination goal 2026** (now considered unlikely to be met; see above), with **'fever and rash' case-based surveillance** and intensified MR campaigns in 2023-24; India received the Measles and Rubella Champion award in 2024. [MoHFW 2024]",
         "**WHO 2024 measles position**: the global measles resurgence (10.3 million cases in 2023) prompted renewed calls for **two-dose coverage of 95% or more** and outbreak-response immunisation from 6 months of age. [WHO/CDC 2024]",
         "**NICE NG240 (2024)** on suspected meningitis and meningococcal disease reinforces **immediate parenteral antibiotic in primary care** for a febrile child with a non-blanching rash and signs of illness. [NICE NG240 2024]",
       ],
@@ -806,7 +806,7 @@ topics.push({
     "**Mumps lifts the ear lobe**; cervical nodes do not.",
     "**Mpox = monomorphic, deep, palms and soles, with lymphadenopathy**; varicella is pleomorphic without big nodes.",
     "**Clade Ib** caused the 2024-25 mpox PHEIC; tecovirimat failed in PALM007 and STOMP.",
-    "**India's MR elimination target is 2026**; surveillance definition is **'fever and rash'**.",
+    "**India's MR elimination target is 2026**, unlikely to be met; surveillance definition is **'fever and rash'**.",
   ],
   mcqs: [
     {
@@ -892,7 +892,7 @@ topics.push({
         "Describe the clinical features, complications, diagnosis and management of measles. Add a note on the measles-rubella elimination strategy in India.",
       openingLines: [
         "Measles is an acute, highly contagious (R0 12-18) airborne infection caused by a Morbillivirus, characterised by a prodrome of fever with cough, coryza and conjunctivitis, Koplik spots and a maculopapular rash on day 4.",
-        "It kills through pneumonia, diarrhoea and malnutrition aggravated by vitamin A deficiency and immune amnesia, and India aims to eliminate measles and rubella by 2026.",
+        "It kills through pneumonia, diarrhoea and malnutrition aggravated by vitamin A deficiency and immune amnesia, and India set 2026 as its measles-rubella elimination target, which is unlikely to be met.",
       ],
       answer: [
         {
@@ -937,7 +937,7 @@ topics.push({
           points: [
             "UIP MR at 9-12 and 16-24 months with vitamin A; MR campaigns 2017-19 and 2023-24 drives.",
             "Case-based 'fever and rash' surveillance on IHIP with lab confirmation; CRS sentinel surveillance; outbreak response immunisation.",
-            "Target: elimination by 2026, needing 95% two-dose coverage.",
+            "Target: elimination by 2026 (unlikely to be met), needing 95% two-dose coverage.",
           ],
         },
       ],

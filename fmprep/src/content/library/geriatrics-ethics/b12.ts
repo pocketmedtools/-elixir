@@ -91,7 +91,7 @@ topics.push({
         "The box covers **four needs**: pain or breathlessness, agitation, nausea or delirium, and respiratory secretions. [Standard teaching]",
         "A simple Indian set is **morphine, midazolam, haloperidol and glycopyrrolate (or hyoscine butylbromide)**, with saline, syringes and butterfly needles. [Standard teaching]",
         "The National Cancer Grid advises **anticipatory prescriptions** and names continuous subcutaneous infusion as useful when the oral route is lost. [NCG India 2021]",
-        "**Opioid-naive starting dose** is low: an Indian anticipatory table uses morphine 1-2 mg and midazolam 1-2 mg subcutaneously; Scottish guidance starts morphine at 2 mg. [Indian J Med Sci 2020]",
+        "**Opioid-naive starting dose** is low: an Indian anticipatory table uses morphine 1-2 mg and midazolam 1-2 mg subcutaneously; Scottish guidance starts morphine at 2 mg. UK palliative guides allow 2.5-5 mg in fitter adults, so keep **1-2.5 mg for the frail or elderly**. [Indian J Med Sci 2020; Standard teaching]",
         "**Midazolam 2-5 mg SC up to hourly** is used for anxiety and agitation; three or more doses in 4 hours without benefit means call for advice. [Scottish Palliative Care Guidelines]",
         "For each drug write the **indication, dose, minimum gap, maximum in 24 hours and whom to call**; an ampoule without this order is unsafe. [Standard teaching]",
         "**Morphine is controlled** under the NDPS rules: prescribe a small quantity, record it, lock it away, and collect the unused ampoules. [Standard teaching]",
@@ -214,7 +214,7 @@ topics.push({
       heading: "Anticipatory medicines for the last days (opioid-naive adult)",
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
-        ["Morphine", "1-2.5 mg SC for pain or breathlessness", "Every 4 h or as needed (up to hourly with review); if on oral morphine, halve the daily oral dose for SC", "Drowsiness, nausea, myoclonus; avoid regular doses if eGFR below 30"],
+        ["Morphine", "Frail or elderly 1-2.5 mg SC; fitter opioid-naive adult 2.5-5 mg", "Every 4 h or as needed (up to hourly with review); if on oral morphine, halve the daily oral dose for SC", "Drowsiness, nausea, myoclonus; avoid regular doses if eGFR below 30"],
         ["Fentanyl", "12.5-25 microgram SC", "As needed; preferred in renal failure", "Short action; respiratory depression with excess"],
         ["Midazolam", "2-5 mg SC; start 1-2 mg if frail", "Up to hourly as needed; 10 mg over 24 h by pump, then titrate", "Sedation, paradoxical agitation; accumulates in renal failure"],
         ["Haloperidol", "0.5-1.5 mg SC", "Repeat after 2 h if needed; usual maximum 5 mg in 24 h", "Rigidity, QT prolongation; avoid in Parkinson's and Lewy body disease"],
@@ -363,7 +363,7 @@ topics.push({
       answer: [
         { heading: "Recognise dying", points: ["Trend over days: bed-bound, drowsy, sips only, cannot take tablets.", "Late signs: absent radial pulse, jaw breathing, Cheyne-Stokes, mottling, death rattle.", "Exclude opioid toxicity, hypoglycaemia, hypercalcaemia, infection, retention."] },
         { heading: "Review treatment", points: ["Stop long-term preventive drugs, routine tests and observations.", "Switch opioids and other comfort drugs to the subcutaneous route."] },
-        { heading: "Anticipatory medicines", points: ["Morphine 1-2.5 mg SC 4-hourly or as needed; if on oral morphine, give half the daily dose SC.", "Midazolam 2-5 mg SC as needed for agitation.", "Haloperidol 0.5-1.5 mg SC for nausea or delirium.", "Hyoscine butylbromide 20 mg or glycopyrronium 200 microgram SC for secretions.", "Write the indication, gap, maximum and contact number."] },
+        { heading: "Anticipatory medicines", points: ["Morphine 1-2.5 mg SC 4-hourly or as needed (2.5-5 mg in a fitter adult); if on oral morphine, give half the daily dose SC.", "Midazolam 2-5 mg SC as needed for agitation.", "Haloperidol 0.5-1.5 mg SC for nausea or delirium.", "Hyoscine butylbromide 20 mg or glycopyrronium 200 microgram SC for secretions.", "Write the indication, gap, maximum and contact number."] },
         { heading: "Comfort care", points: ["Mouth care every 1-2 hours, positioning, bladder check, skin care.", "Food for pleasure; subcutaneous fluid only as a reviewed trial."] },
         { heading: "Prepare the family", points: ["Use the word 'dying' and describe the changes expected.", "Teach dosing and give a list of reasons to call.", "No ambulance or CPR for the expected death; support the carer."] },
         { heading: "After death", points: ["Verify death and record the time.", "Form 4A; register within 21 days.", "Offer eye donation; remove a pacemaker before cremation.", "Dispose of opioids; bereavement follow-up."] },

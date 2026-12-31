@@ -3042,7 +3042,7 @@ topics.push({
         "**Gestational transient thyrotoxicosis is hCG cross-stimulation in the first trimester**, no goitre or eye signs - it settles as hCG falls, no drug needed. [ATA 2016]",
         "**It settles by 18-20 weeks with supportive care alone** - starting an antithyroid drug for it exposes the fetus for nothing. [ATA 2016]",
         "**Treat true Graves disease in the first trimester with propylthiouracil** - carbimazole causes aplasia cutis and choanal and oesophageal atresia. [ATA 2016]",
-        "**Switch to carbimazole from the second trimester** - organogenesis is complete, so propylthiouracil hepatotoxicity now outweighs carbimazole teratogenicity. [ATA 2016]",
+        "**After the first trimester a switch back to carbimazole is no longer routine** - older guidance advised it to limit propylthiouracil hepatotoxicity, but each switch risks poor control; decide case by case. [ATA 2026]",
         "**Use the lowest dose that keeps free T4 in the upper third of the normal range** - normalising it fully makes the fetus hypothyroid. [ATA 2016]",
         "**Measure TRAb at 18-22 weeks in any woman with current or past Graves disease** - a high titre crosses the placenta. [ATA 2016]",
         "**A high maternal TRAb needs fetal heart rate and growth monitoring and a paediatric alert at delivery** - neonatal thyrotoxicosis can be fatal. [ATA 2016]",

@@ -697,8 +697,8 @@ topics.push({
     {
       heading: "Special situations",
       points: [
-        "**Pregnancy**: **PTU in the first trimester**, then methimazole may be used; lowest dose to keep FT4 at or just above the upper limit; measure **TRAb early and at 18-22 weeks** (fetal monitoring if over 3 times the upper limit); details in the Thyroid disease in pregnancy topic. [ATA 2017]",
-        "**Women planning pregnancy**: discuss definitive therapy before conception, or switch to PTU before conception or as soon as pregnancy is confirmed; delay conception **6 months after RAI**. [ATA 2017]",
+        "**Pregnancy**: **PTU in the first trimester**, then continue PTU or change to methimazole case by case (no routine switch); lowest dose to keep FT4 at or just above the upper limit; measure **TRAb early and at 18-22 weeks** (fetal monitoring if over 3 times the upper limit); details in the Thyroid disease in pregnancy topic. [ATA 2026; ATA 2017]",
+        "**Women planning pregnancy**: discuss definitive therapy before conception, or **switch to PTU before conception** if a drug is still needed; delay conception **6 months after RAI**. [ATA 2026]",
         "**Breastfeeding**: methimazole up to **20 mg/day** or PTU up to **450 mg/day** is safe. [ATA 2017]",
         "**Children**: methimazole only (**PTU is avoided**), about **0.2-0.5 mg/kg/day**; remission is lower, so long courses or definitive therapy are often needed. [ETA 2022 paediatric Graves]",
         "**Elderly and cardiac disease**: beta-blocker plus anticoagulation by CHA2DS2-VA score for AF; **radioiodine** is often preferred as definitive therapy after pre-treatment with thionamide. [ATA 2016]",

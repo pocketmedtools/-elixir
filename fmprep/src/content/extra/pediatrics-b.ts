@@ -539,7 +539,7 @@ const topics: Topic[] = [
         points: [
           "India gives **MR vaccine at 9-12 months and 16-24 months** under UIP; the **MR catch-up campaign (2017-2019) covered over 320 million children** aged 9 months to 15 years. [MoHFW 2024]",
           "**NFHS-5 (2019-21)** shows first-dose measles coverage of about **88 percent** in children aged 12-23 months - still short of the **95 percent** needed for herd immunity. [NFHS-5]",
-          "The goal is **measles and rubella elimination** - no endemic transmission for 12 months under high-quality surveillance; India's 2023 target slipped and the regional SEAR target is **2026**. [WHO SEARO 2024]",
+          "The goal is **measles and rubella elimination** - no endemic transmission for 12 months under high-quality surveillance; India's 2023 target slipped to **2026**. WHO experts consider India unlikely to meet it, with transmission interrupted perhaps by **2029** and verification by **2032**. [WHO SEARO 2024; WHO expert view reported 2026]",
           "India's **MR Elimination Campaign 2023-2025** targets **zero-dose and missed children** through Intensified Mission Indradhanush and U-WIN tracking. [MoHFW 2024]",
           "The family physician's first duty is to **suspect, notify and sample** each febrile rash, give vitamin A, and trace unvaccinated contacts. [MoHFW 2024]",
           "Check **rubella immunity before pregnancy** in women of reproductive age and offer vaccine with 1 month of contraception afterwards. [Williams 26e]",
@@ -726,7 +726,7 @@ const topics: Topic[] = [
               "Supportive: antipyretic, fluids, continued feeding, eye care; antibiotics for secondary infection.",
               "Airborne isolation for 4 days after rash; notify; serum IgM and throat swab.",
               "Contacts: vaccine within 72 hours or immunoglobulin within 6 days.",
-              "MR vaccine at 9-12 and 16-24 months; elimination target 2026.",
+              "MR vaccine at 9-12 and 16-24 months; elimination target 2026, unlikely to be met.",
             ],
           },
         ],

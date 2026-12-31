@@ -174,7 +174,7 @@ topics.push({
         "**Observe at least 24 hours** after mass stings even if well; **organ failure has appeared up to 48 hours later**, so repeat bloods after discharge. [Standard teaching]",
         "**No antivenom is available in routine care**; snake or scorpion antivenom has **no role**. [Standard teaching]",
         "**Fluids**: isotonic saline early, aiming for urine output about **200-300 mL/h in adult rhabdomyolysis**, slowed at once if there is overload or anuria. [Standard teaching]",
-        "**Hyperkalaemia with ECG change**: calcium gluconate 10% 10-30 mL IV over 5-10 minutes, insulin 10 units with 25 g dextrose, nebulised salbutamol. [Standard teaching]",
+        "**Hyperkalaemia with ECG change**: calcium gluconate 10% 30 mL IV over 10 minutes, insulin 10 units with 25 g dextrose, nebulised salbutamol. [Standard teaching]",
         "**Avoid nephrotoxins**: NSAIDs, aminoglycosides and avoidable contrast. [Standard teaching]",
         "**Dialysis**: refractory hyperkalaemia, acidosis, fluid overload or uraemia; **timely dialysis improves kidney survival**. [Dhanapriya 2016]",
         "**Biopsy if AKI fails to improve**: steroids help when it shows **acute interstitial nephritis**. [Dhanapriya 2016]",

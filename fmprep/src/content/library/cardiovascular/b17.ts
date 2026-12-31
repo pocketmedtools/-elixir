@@ -582,7 +582,7 @@ topics.push({
         "**Stop-or-Not trial** (major non-cardiac surgery): 28-day complications were **22% in both groups**, but intraoperative hypotension was **54% if continued versus 41% if stopped 48 hours before**. [JAMA 2024]",
         "**Practice**: omit for 24-48 hours if hypotension is a particular worry; continuing is also acceptable, and preferable in unstable heart failure. Agree with the anaesthetist. [Standard teaching]",
         "**Contrast**: routine stopping is not needed at eGFR 30 or more in a stable, hydrated patient. [Standard teaching]",
-        "**Hyperkalaemia with ECG changes**: calcium gluconate 10% **30 mL IV over 5-10 minutes**, insulin 10 units with 25 g glucose, salbutamol 10-20 mg nebulised, and early dialysis if refractory. [Standard teaching]",
+        "**Hyperkalaemia with ECG changes**: calcium gluconate 10% **30 mL IV over 10 minutes**, insulin 10 units with 25 g glucose, salbutamol 10-20 mg nebulised, and early dialysis if refractory. [Standard teaching]",
       ],
     },
     {

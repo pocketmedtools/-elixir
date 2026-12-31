@@ -40,7 +40,7 @@ topics.push({
         "Before vaccination India was estimated to have **the largest number of CRS births of any country** - tens of thousands a year - and seroprevalence studies showed **10-30% of women of child-bearing age were rubella-susceptible**. [WHO SEARO 2019]",
         "The **MR catch-up campaign (2017-2019)** vaccinated over **300 million children aged 9 months-15 years**, and MR replaced measles vaccine in the **Universal Immunisation Programme (UIP)** at 9-12 and 16-24 months. [MoHFW 2019]",
         "**Mumps vaccine is not in the UIP**, so mumps remains endemic in India with seasonal outbreaks (late winter-spring), such as the large **2024 surge in Kerala and other states** with thousands of cases in schoolchildren. [IDSP 2024]",
-        "India (and WHO South-East Asia Region) now targets **measles and rubella elimination by 2026**, supported by case-based **fever-rash surveillance** with IgM testing of every suspected case. [MoHFW 2025]",
+        "India (and WHO South-East Asia Region) set a target of **measles and rubella elimination by 2026** (now unlikely to be met), supported by case-based **fever-rash surveillance** with IgM testing of every suspected case. [MoHFW 2025]",
       ],
     },
     {
@@ -194,7 +194,7 @@ topics.push({
     {
       heading: "Latest guideline updates",
       points: [
-        "**India measles-rubella elimination target 2026** (MoHFW, with WHO SEARO), with intensified MR campaigns and case-based surveillance after the earlier 2023 target was missed. [MoHFW 2025]",
+        "**India measles-rubella elimination target 2026** (MoHFW, with WHO SEARO), with intensified MR campaigns and case-based surveillance after the earlier 2023 target was missed. WHO experts consider India unlikely to meet it, with transmission interrupted perhaps by **2029** and verification by **2032**. [MoHFW 2025; WHO expert view reported 2026]",
         "**WHO rubella vaccine position paper (2020)**: a single dose of rubella-containing vaccine is sufficient for protection, but it is delivered as MR/MMR in a two-dose measles schedule; introduce only when measles coverage is at least 80%. [WHO 2020]",
         "**WHO Immunization Agenda 2030** lists rubella elimination in at least 5 of 6 WHO regions; India received the **Measles and Rubella Champion Award (2024)** for progress. [WHO 2024]",
         "**ACIP third-dose MMR in outbreaks (2018)** remains current guidance for groups at increased risk during mumps outbreaks. [ACIP 2018]",

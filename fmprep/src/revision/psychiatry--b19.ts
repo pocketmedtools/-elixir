@@ -1,6 +1,333 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
+  "psychiatry-metabolic-care-severe-mental-illness": {
+    checked: "2026-12",
+    updated: [
+      "Metformin guideline (Schizophrenia Bulletin 2024): start with olanzapine or clozapine; start with any antipsychotic if weight rises over 3%.",
+      "HISTORI trial (JAMA Psychiatry 2025): semaglutide normalised glucose in 81% of adults with schizophrenia, prediabetes and obesity.",
+      "NICE severe and enduring mental illness guideline: committee first met March 2026; not yet published.",
+    ],
+    master: {
+      heading: "Physical health in SMI: the whole answer",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Schizophrenia, bipolar disorder and other psychoses with lasting loss of function"],
+        ["Mortality gap", "10-20 years; most lost to heart, lung, metabolic and infective disease"],
+        ["Why", "Tobacco, inactivity, drug effects, self-neglect, diagnostic overshadowing, split care"],
+        ["Mechanism", "H1 and 5-HT2C blockade cause hunger; M3 blockade lowers insulin"],
+        ["Yearly six", "BP, alcohol, glucose, lipids, BMI, smoking"],
+        ["Schedule", "Weight weekly to 6 weeks, 12 weeks, 1 year, yearly; glucose and lipids at 0, 12 weeks, 1 year, yearly"],
+        ["Lifestyle", "Water for sweet drinks, planned meals, 150 minutes of activity a week"],
+        ["Metformin", "With olanzapine or clozapine; or gain over 3%; 500 mg daily to 1 g twice daily by week 6"],
+        ["Smoking", "NRT combination or varenicline; lower clozapine or olanzapine on quitting"],
+        ["Vaccines", "Influenza, pneumococcal by risk, hepatitis B, tetanus, COVID-19 as advised"],
+        ["Emergencies", "Clozapine fever, ileus, DKA, lithium toxicity, QTc over 500 ms"],
+        ["Shared care", "One record, named tasks, recall; NP-NCD, DMHP, PM-JAY, Tele-MANAS"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Physical health visit in SMI",
+        steps: [
+          { label: "Find the pre-drug weight and drug list", detail: "Include depot, over-the-counter and herbal drugs" },
+          { label: "Do the six checks", detail: "BP, BMI and waist, glucose, lipids, smoking, alcohol" },
+          { label: "Any emergency sign?", detail: "Fever or ileus on clozapine, chest pain, ketosis, lithium toxicity", tone: "decision" },
+          { label: "Yes: same-day hospital referral", detail: "Send the drug chart; inform psychiatry", tone: "warn" },
+          { label: "No: act on each abnormal result", detail: "Lifestyle, metformin, cessation, BP and lipid treatment" },
+          { label: "Update shared record and next date", detail: "Name who does what", tone: "good" },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Antipsychotic weight gain: step up",
+        steps: [
+          { label: "Prevent", detail: "Lower-risk drug if suitable; weigh weekly for 6 weeks" },
+          { label: "Diet and activity from day 1", detail: "Water for sweet drinks; 150 minutes a week" },
+          { label: "Metformin", detail: "With olanzapine or clozapine, or gain over 3%; to 1 g twice daily by week 6" },
+          { label: "Psychiatrist reviews a switch", detail: "Slow cross-taper; watch for relapse", tone: "decision" },
+          { label: "GLP-1 drug", detail: "Obesity or diabetes and metformin not enough" },
+        ],
+      },
+      {
+        kind: "branch",
+        heading: "Patient on clozapine or olanzapine stops tobacco",
+        root: "Which product was used?",
+        arms: [
+          { label: "Smoked: cigarette or bidi", tone: "warn", steps: ["CYP1A2 induction is lost", "Drug level rises within days", "Cut dose by about 25% with psychiatry"] },
+          { label: "Chewed: gutkha or khaini", tone: "good", steps: ["No CYP1A2 induction", "No dose change needed", "Offer NRT and mouth check"] },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["**SMI** means schizophrenia, bipolar disorder and other psychoses with lasting disability.", "Life is shortened by about **10-20 years**.", "**Physical disease** causes most lost years; suicide dominates early in the illness.", "Metabolic syndrome is common, especially on **second-generation antipsychotics**."] },
+        { title: "Causes and risk factors", points: ["**Tobacco** is the largest modifiable cause.", "Drugs raise weight, glucose and lipids: **olanzapine and clozapine** most.", "Low motivation, poor diet, inactivity and alcohol add risk.", "**Diagnostic overshadowing** means blaming physical symptoms on the mind."] },
+        { title: "Pathophysiology", points: ["**H1 and 5-HT2C blockade** switch off satiety.", "**M3 blockade** lowers insulin release.", "Glucose can rise **before weight** does.", "Smoke, not nicotine, induces **CYP1A2** and lowers clozapine levels."] },
+        { title: "Examination", points: ["Compare weight with the **pre-drug baseline**.", "Waist limits in Indians: **90 cm men, 80 cm women**.", "Take BP sitting and **standing**.", "Look for acanthosis, oral lesions, wheeze, faecal loading and abnormal movements."] },
+        { title: "Investigations", points: ["**Weight**: weekly to 6 weeks, 12 weeks, 1 year, then yearly.", "**Glucose and lipids**: baseline, 12 weeks, 1 year, then yearly.", "ECG if there is cardiac risk, inpatient start or a **QT-prolonging drug**.", "Lithium needs creatinine, **TSH, calcium** and levels.", "Restart the schedule after every **drug change**."] },
+        { title: "Treatment - first line", points: ["Start diet and activity advice on **day 1**.", "Start **metformin with olanzapine or clozapine**.", "Start it with any antipsychotic if weight rises **over 3%**.", "Reach **1 g twice daily by week 6** if tolerated.", "Offer **combination NRT or varenicline** to every tobacco user.", "Treat BP, diabetes and lipids to **ordinary targets**."] },
+        { title: "Treatment - next steps", points: ["Ask the psychiatrist about a **slow switch** to a lower-risk drug.", "Never stop an antipsychotic for **weight alone**.", "Consider **semaglutide** when obesity or diabetes persists.", "Cut clozapine or olanzapine by about **25%** when smoking stops."] },
+        { title: "Special groups", points: ["**Pregnancy**: test glucose early and again at 24-28 weeks.", "**CKD**: no metformin if eGFR is under 30.", "**TB**: rifampicin lowers many antipsychotic levels.", "**Older adults**: avoid harmful weight loss; prevent falls."] },
+        { title: "Complications and red flags", points: ["**Clozapine and fever**: same-day neutrophil count, troponin and CRP.", "**Clozapine and distension**: treat as ileus.", "High glucose with vomiting or drowsiness: **DKA or HHS**.", "Lithium with coarse tremor or ataxia: **toxicity**.", "Clozapine missed **over 48 hours**: restart at 12.5 mg."] },
+        { title: "Referral and follow-up", points: ["Keep **one shared record** with named tasks and dates.", "Psychiatry usually leads year 1; the **family physician leads the yearly check**.", "Give influenza, pneumococcal by risk, **hepatitis B** and tetanus vaccines.", "Use **NP-NCD, DMHP, PM-JAY and Tele-MANAS 14416**."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs to know",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Metformin", "500 mg oral daily, to 1 g twice daily", "While the antipsychotic continues", "Diarrhoea, low B12; not if eGFR under 30"],
+            ["Semaglutide", "0.25 mg SC weekly, raised 4-weekly", "Long term", "Vomiting, gallstones, pancreatitis"],
+            ["Nicotine patch plus gum", "21 mg/24 h with 2-4 mg gum", "8-12 weeks or longer", "Rash, hiccups"],
+            ["Varenicline", "Up to 1 mg oral twice daily", "12 weeks", "Nausea, vivid dreams; adjust in CKD"],
+          ],
+        },
+        {
+          heading: "Metformin timing by drug risk",
+          columns: ["Risk", "Drugs", "Start metformin"],
+          rows: [
+            ["High", "Olanzapine, clozapine", "Same day"],
+            ["Medium", "Quetiapine, risperidone, paliperidone", "Same day if a risk factor or age 10-25"],
+            ["Low", "Aripiprazole, lurasidone, ziprasidone", "If gain is over 3%"],
+          ],
+        },
+        {
+          heading: "Do not overshadow",
+          columns: ["Symptom", "Think of", "Test"],
+          rows: [
+            ["Chest pain", "Infarction, myocarditis", "ECG, troponin"],
+            ["Constipation", "Clozapine ileus", "Abdominal X-ray"],
+            ["Thirst", "Diabetes, lithium, low sodium", "Glucose, sodium"],
+            ["Weight loss", "TB, diabetes, cancer", "NAAT, X-ray, glucose"],
+          ],
+        },
+      ],
+      remember: [
+        "**BAGLES**: BP, Alcohol, Glucose, Lipids, Excess weight, Smoking.",
+        "Weigh before the first tablet.",
+        "Prevent weight gain; do not wait for 7%.",
+        "Smoke induces, nicotine does not.",
+        "Do not just screen, intervene.",
+        "Weight loss in SMI is disease until excluded.",
+      ],
+    },
+  },
+  "psychiatry-cbt-insomnia": {
+    checked: "2026-12",
+    updated: [
+      "European Insomnia Guideline 2023: CBT-I first line at any age, in person or digital; hypnotics short term only.",
+      "VA/DoD 2025: recommends CBT-I and suggests brief behavioural therapy.",
+      "JAMA Internal Medicine 2024: masked taper with augmented CBT-I improved long-term hypnotic discontinuation in adults aged 55 or more.",
+    ],
+    master: {
+      heading: "CBT-I: the whole answer",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Diary-guided, 4-8 sessions; first line for chronic insomnia at any age"],
+        ["Target", "Perpetuating factors of the 3P model"],
+        ["Exclude", "Apnoea, restless legs, delayed phase, mania, depression, alcohol"],
+        ["Measure", "Sleep diary 1-2 weeks, sleep efficiency, ISI"],
+        ["Stimulus control", "Bed only when sleepy; out if awake 20 minutes; fixed rising; no naps"],
+        ["Sleep restriction", "Window equals average sleep, minimum 5 hours"],
+        ["Weekly change", "85% or more add 15 min; 80-84% hold; under 80% cut 15 min"],
+        ["Cognitive and relaxation", "Worry time, belief testing, slow breathing"],
+        ["Hygiene", "Caffeine, alcohol, light, noise; never the only treatment"],
+        ["Digital", "Needs a diary, window, safety checks; add human support"],
+        ["Taper", "Cut 5-10% every 2-4 weeks with CBT-I; never abrupt"],
+        ["Shift work", "Pre-shift nap, early light, anchor sleep, forward rotation"],
+        ["Refer", "No gain in 6-8 weeks, apnoea, parasomnia, bipolar disorder"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "Is this patient ready for CBT-I?",
+        steps: [
+          { label: "Poor sleep 3 nights a week for 3 months", detail: "With enough opportunity and a daytime effect" },
+          { label: "Another sleep disorder?", detail: "Snoring, leg urge, late phase, shifts, mania", tone: "decision" },
+          { label: "Yes: investigate or treat that too", detail: "Sleep study, ferritin, psychiatric review", tone: "warn" },
+          { label: "Diary for 1-2 weeks and ISI", detail: "Efficiency = sleep divided by time in bed" },
+          { label: "Safe to restrict sleep?", detail: "Not in bipolar disorder, epilepsy or untreated apnoea", tone: "decision" },
+          { label: "Start CBT-I", detail: "Use compression if older, frail or a driver", tone: "good" },
+        ],
+      },
+      {
+        kind: "cycle",
+        heading: "Weekly sleep window cycle",
+        steps: [
+          { label: "Set window from the diary", detail: "Minimum 5 hours; fixed rising time" },
+          { label: "Patient keeps window and diary", detail: "Out of bed if awake about 20 minutes" },
+          { label: "Calculate efficiency", detail: "Average sleep divided by time in bed", tone: "decision" },
+          { label: "Adjust by 15 minutes", detail: "85% or more add; 80-84% hold; under 80% cut" },
+          { label: "Feels well by day: stop extending", detail: "Write a relapse plan", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "CBT-I versus hypnotic tablets",
+        columns: ["Feature", "CBT-I", "Hypnotic"],
+        rows: [
+          ["Onset", "2-4 weeks", "First night"],
+          ["After stopping", "Benefit lasts", "Rebound is common"],
+          ["Main harm", "Sleepiness in weeks 1-2", "Falls, dependence, amnesia"],
+          ["Place", "First line", "Short term, up to 4 weeks"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["**CBT-I** is first line for chronic insomnia at any age.", "It takes **4-8 sessions**; the brief form takes 1-4.", "**Sleep hygiene alone** is not a treatment for chronic insomnia.", "Its benefit **lasts after treatment** ends."] },
+        { title: "Causes and risk factors", points: ["Use the **3P model**: predisposing, precipitating, perpetuating.", "CBT-I removes **perpetuating** habits.", "Main habits are **long time in bed**, lie-ins, naps, phone and clock-watching.", "Evening alcohol and late caffeine add to it."] },
+        { title: "Pathophysiology", points: ["Sleep restriction raises **sleep pressure**.", "Fixed rising and morning light set the **body clock**.", "Stimulus control breaks **conditioned arousal**.", "Cognitive work and relaxation lower **hyperarousal**."] },
+        { title: "Differential diagnosis", points: ["**Apnoea**: snoring, pauses and dozing.", "**Restless legs**: evening urge to move.", "**Delayed phase**: normal sleep at a late hour.", "**Mania**: little sleep with high energy."] },
+        { title: "Investigations", points: ["Keep a **sleep diary** for 1-2 weeks.", "**Efficiency** is sleep time divided by time in bed, times 100.", "**ISI** of 15 or more is moderate or worse.", "Sleep study only for apnoea, parasomnia or **failed treatment**."] },
+        { title: "Treatment - first line", points: ["Go to bed **only when sleepy**.", "Leave the bed if awake for about **20 minutes**.", "Rise at the **same time** daily; avoid naps.", "Set time in bed to average sleep, **minimum 5 hours**.", "**85% or more**: add 15 minutes; **under 80%**: cut 15 minutes.", "Add worry time, relaxation and less **caffeine**."] },
+        { title: "Treatment - next steps", points: ["**Digital CBT-I** helps if it has a diary, window and safety checks.", "Use hypnotics for **up to 4 weeks** only.", "Taper long-term users by **5-10% every 2-4 weeks**.", "**Rebound** for a few nights is expected.", "Step up from brief to **full CBT-I** if needed."] },
+        { title: "Special groups", points: ["**Older adults**: use sleep compression.", "**Pregnancy**: CBT-I is preferred to tablets.", "**Shift work**: pre-shift nap, early light and 4 hours of anchor sleep.", "**Drivers**: no driving when drowsy."] },
+        { title: "Complications and red flags", points: ["**Suicidal thoughts** or mania need same-day review.", "**Seizure or confusion** after stopping a sedative needs admission.", "**Sleepwalking on a Z-drug**: stop it permanently.", "Dozing at the wheel: **stop driving** and investigate."] },
+        { title: "Referral and follow-up", points: ["Review every **1-2 weeks** for 4-6 weeks.", "Repeat **ISI**; under 8 is remission.", "Refer if there is no gain after **6-8 weeks**.", "After relapse, restart the **narrow window** for 1-2 weeks."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs around CBT-I",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Zolpidem", "5-10 mg oral at bedtime", "Up to 4 weeks, then taper", "Falls, amnesia, sleepwalking"],
+            ["Zopiclone", "3.75-7.5 mg oral at bedtime", "Up to 4 weeks", "Metallic taste, sedation"],
+            ["Melatonin PR", "2 mg oral 1-2 h before bed", "Up to 13 weeks", "Headache; small effect"],
+            ["Modafinil (specialist)", "200 mg oral 1 h before night shift", "Work nights only", "Rash; weakens hormonal contraception"],
+          ],
+        },
+        {
+          heading: "Sleep window decisions",
+          columns: ["Efficiency", "Action"],
+          rows: [["85% or more", "Add 15 minutes"], ["80-84%", "Hold"], ["Under 80%", "Cut 15 minutes, not below 5 hours"], ["Unsafe sleepiness", "Widen window; stop driving"]],
+        },
+        {
+          heading: "Insomnia mimics",
+          columns: ["Condition", "Clue", "Step"],
+          rows: [["Apnoea", "Snoring, dozing", "Sleep study"], ["Restless legs", "Evening leg urge", "Ferritin"], ["Delayed phase", "Sleeps well but late", "Morning light"], ["Mania", "Energy without sleep", "Psychiatry now"]],
+        },
+      ],
+      remember: [
+        "**SCREW**: Stimulus control, Cognitive work, Restriction, Education, Winding down.",
+        "Fix the rising time, then count back.",
+        "Never under 5 hours in bed.",
+        "80 and 85 are the decision numbers.",
+        "Worse before better.",
+        "Rebound is not relapse.",
+      ],
+    },
+  },
+  "psychiatry-social-anxiety-phobias": {
+    checked: "2026-12",
+    updated: [
+      "Archer et al, Journal of Affective Disorders 2025: no evidence that beta-blockers beat placebo in social phobia.",
+      "NICE CG159 (2013) is still the main social anxiety guideline: individual CBT first; escitalopram or sertraline if a drug is wanted.",
+    ],
+    master: {
+      heading: "Social anxiety and phobias: the whole answer",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Social anxiety", "Fear of scrutiny and embarrassment for 6 months or more, with avoidance"],
+        ["Specific phobia", "Fear of one object or situation; five types"],
+        ["Agoraphobia", "Fear of 2 or more of 5 settings; escape or help seems hard"],
+        ["Mechanism", "Avoidance gives relief and keeps fear alive"],
+        ["Needle phobia", "Brief BP rise, then vasovagal fall and faint"],
+        ["Differential", "Shyness, panic, autism, psychosis, depression, thyrotoxicosis"],
+        ["Tools", "Mini-SPIN 6 or more; SPIN 19 or more; PHQ-9; AUDIT-C"],
+        ["Exposure", "Ladder, stay, repeat, vary, drop safety behaviours"],
+        ["Social anxiety care", "Individual CBT; escitalopram or sertraline for 10-12 weeks"],
+        ["Performance", "Mock viva, breathing; propranolol 10-40 mg once if no asthma"],
+        ["Needle care", "Applied tension, lie flat, numbing cream, observe"],
+        ["Avoid", "Benzodiazepines, daily propranolol, forced exposure"],
+        ["Refer", "Suicidal risk, two failures, housebound, psychosis, alcohol dependence"],
+      ],
+    },
+    flows: [
+      {
+        kind: "branch",
+        heading: "What is the patient afraid will happen?",
+        root: "Fear with avoidance for 6 months or more",
+        arms: [
+          { label: "Being judged", steps: ["Social anxiety disorder", "Individual CBT with exposure", "SSRI if preferred"] },
+          { label: "Trapped without help", steps: ["Agoraphobia", "Graded exposure", "SSRI if panic coexists"] },
+          { label: "Harm from one thing", steps: ["Specific phobia", "Exposure", "Drugs rarely help"] },
+          { label: "Blood or needle and fainting", tone: "warn", steps: ["Blood-injection-injury phobia", "Applied tension", "Exposure lying flat"] },
+        ],
+      },
+      {
+        kind: "ladder",
+        heading: "Social anxiety: treatment steps",
+        steps: [
+          { label: "Explain the fear loop; screen for risk", detail: "SPIN, PHQ-9, AUDIT-C, suicide question" },
+          { label: "Individual CBT with exposure", detail: "Or supported self-help, up to 9 sessions" },
+          { label: "SSRI if preferred or CBT not enough", detail: "Escitalopram 5-20 mg or sertraline 25-200 mg daily" },
+          { label: "Review at 12 weeks", detail: "Check adherence, dose and alcohol", tone: "decision" },
+          { label: "Combine, or change drug", detail: "Another SSRI or venlafaxine XR 75-225 mg" },
+          { label: "Refer after two failures or any high risk", tone: "warn" },
+        ],
+      },
+      {
+        kind: "flow",
+        heading: "Safe injection in a needle-phobic patient",
+        steps: [
+          { label: "Do you faint or panic?", tone: "decision" },
+          { label: "Numb, hide the needle, distract", detail: "Lidocaine-prilocaine cream 60 minutes before" },
+          { label: "Fainter: lie flat and tense", detail: "10-15 s tense, 20-30 s release, 5 rounds; arm loose" },
+          { label: "Non-fainter: slow breathing", detail: "In 4, out 6" },
+          { label: "Inject quickly; observe 15 minutes", detail: "Praise, then book the next practice", tone: "good" },
+          { label: "Slow recovery, wheeze or urticaria", detail: "Think arrhythmia or anaphylaxis", tone: "warn" },
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        { title: "Definition and key facts", points: ["**Social anxiety**: fear of being judged in social situations.", "**Specific phobia**: fear of one object or situation.", "**Agoraphobia**: fear of 2 or more of 5 settings where escape is hard.", "All usually last **6 months or more** and impair function.", "In the NMHS 2015-16, agoraphobia affected about **1.6%**."] },
+        { title: "Causes and risk factors", points: ["Shy **temperament** and family history raise risk.", "**Bullying**, shaming or a painful event may start it.", "**Avoidance and safety behaviours** keep it going.", "Alcohol before events is a common trap."] },
+        { title: "Pathophysiology", points: ["The **amygdala** signals threat; sympathetic drive causes tremor and palpitations.", "Avoidance gives relief, so the fear is **never tested**.", "Needle phobia causes a **vasovagal faint** after a brief BP rise.", "Exposure builds **new safety learning**."] },
+        { title: "Clinical features", points: ["Ask: **what are you afraid will happen?**", "List avoided situations: viva, meetings, eating out, lifts, buses, needles.", "Ask about **fainting**, missed vaccines and refused insulin.", "Screen for depression, alcohol and **suicidal thoughts**.", "Children must fear **peers**, not only adults."] },
+        { title: "Differential diagnosis", points: ["**Panic disorder**: attacks come unexpectedly.", "**Autism**: early social difficulty with restricted interests.", "**Psychosis**: fixed belief of being watched.", "**Thyrotoxicosis and arrhythmia** can mimic anxiety."] },
+        { title: "Investigations", points: ["The diagnosis is **clinical**.", "**Mini-SPIN** 6 or more, or **SPIN** 19 or more, suggests social anxiety.", "TSH, ECG or glucose only if **symptoms suggest**.", "Rate fear **0-100** for each ladder step."] },
+        { title: "Treatment - first line", points: ["**Exposure**: small steps, stay, repeat, vary, drop safety behaviours.", "Social anxiety: **individual CBT** first.", "If a drug is wanted: **escitalopram or sertraline**.", "Needle fainters: **applied tension**, 10-15 seconds, 5 rounds.", "Performance fear: mock practice and **slow breathing**."] },
+        { title: "Treatment - next steps", points: ["Allow **10-12 weeks**, then change SSRI or use venlafaxine XR.", "Continue at least **6 months** after response.", "**Propranolol 10-40 mg** once before a single event only.", "Never give propranolol in **asthma** or heart block.", "Avoid **benzodiazepines**, especially before exposure."] },
+        { title: "Special groups", points: ["**Children**: involve parents and plan return to school.", "**Pregnancy**: exposure first; sertraline if a drug is needed.", "**Older adults**: consider fear of falling and dementia.", "**Diabetes**: look for hidden needle fear."] },
+        { title: "Referral and follow-up", points: ["Review SSRI at **1-2 weeks**, then every 2-4 weeks.", "Refer for **suicidal risk**, psychosis, dependence or two failed treatments.", "**Exertional syncope** needs a cardiac work-up.", "Give **Tele-MANAS 14416**."] },
+      ],
+      tables: [
+        {
+          heading: "Drugs to know",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Escitalopram", "5-20 mg oral daily", "10-12 week trial, then 6 months or more", "Nausea, low sodium, QTc"],
+            ["Sertraline", "25-200 mg oral daily", "Same", "Loose stools, bleeding with NSAIDs"],
+            ["Venlafaxine XR", "75-225 mg oral daily", "Second line", "Raised BP; taper slowly"],
+            ["Propranolol", "10-40 mg oral, 30-60 min before", "Single event", "Not in asthma or heart block"],
+          ],
+        },
+        {
+          heading: "Name the fear",
+          columns: ["Disorder", "Core fear", "Treatment"],
+          rows: [["Social anxiety", "Judged", "CBT, SSRI"], ["Agoraphobia", "Trapped", "Exposure, SSRI if panic"], ["Specific phobia", "Harm from one thing", "Exposure"], ["Panic disorder", "Dying, next attack", "CBT, SSRI"]],
+        },
+        {
+          heading: "Needle: panic or faint",
+          columns: ["Feature", "Panic", "Faint"],
+          rows: [["BP", "Stays up", "Rises, then falls"], ["Skin", "Flushed", "Pale"], ["Technique", "Slow breathing", "Applied tension"]],
+        },
+      ],
+      remember: [
+        "**GRIP**: Graded, Repeated, In long enough, Props dropped.",
+        "Fainters tense, non-fainters breathe.",
+        "Avoidance feeds fear.",
+        "Propranolol steadies the hand, not the thought.",
+        "Judged, trapped, harmed, dying: four fears, four diagnoses.",
+        "No tablet before exposure practice.",
+      ],
+    },
+  },
 };
 
 export default revision;

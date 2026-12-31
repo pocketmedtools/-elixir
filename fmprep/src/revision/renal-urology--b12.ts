@@ -333,7 +333,7 @@ const revision: RevisionSet = {
             ["Ceftriaxone", "1-2 g IV OD", "7 days", "Allergy; no renal change"],
             ["Doxycycline", "100 mg oral or IV BD", "7 days", "Oesophagitis; avoid in pregnancy"],
             ["Polyvalent ASV", "8-10 vials IV over 1 h", "Repeat 6-hourly by 20WBCT", "Anaphylaxis; adrenaline 0.5 mg IM ready"],
-            ["Calcium gluconate 10%", "10-30 mL IV over 5-10 min", "Repeat if ECG change persists", "Extravasation; caution with digoxin"],
+            ["Calcium gluconate 10%", "30 mL IV over 10 min", "Repeat if ECG change persists", "Extravasation; caution with digoxin"],
           ],
         },
         {

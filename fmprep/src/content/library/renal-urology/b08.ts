@@ -147,7 +147,7 @@ topics.push({
     {
       heading: "Management in IPD / emergency",
       points: [
-        "**Hyperkalaemia with ECG change**: calcium gluconate 10% **30 mL IV over 5-10 minutes** (repeat if ECG persists), **insulin 10 units with 25 g glucose IV**, salbutamol 10-20 mg nebulised, then **urgent dialysis** - the only definitive treatment. [UK Kidney Association 2023]",
+        "**Hyperkalaemia with ECG change**: calcium gluconate 10% **30 mL IV over 10 minutes** (repeat if ECG persists), **insulin 10 units with 25 g glucose IV**, salbutamol 10-20 mg nebulised, then **urgent dialysis** - the only definitive treatment. [UK Kidney Association 2023]",
         "In anuric patients **binders** (sodium zirconium cyclosilicate 10 g TDS, patiromer) bridge to dialysis; **bicarbonate is of little use** and adds sodium. [UK Kidney Association 2023]",
         "**Pulmonary oedema** after a missed session: sit up, **oxygen**, **IV or sublingual nitrate**, CPAP if needed; furosemide only if there is residual function; **urgent ultrafiltration** is the treatment. [Harrison 22e]",
         "**Catheter-related bloodstream infection**: blood cultures, empirical **vancomycin (loading 20-25 mg/kg after HD)** plus gram-negative cover (ceftazidime or gentamicin dosed after HD), then by culture; remove the catheter for S. aureus, Pseudomonas, fungi or persistent fever. [KDOQI Vascular Access 2019]",

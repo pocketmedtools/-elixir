@@ -1045,7 +1045,7 @@ const diagrams: DiagramSet = {
       kind: "ladder",
       heading: "Hyperkalaemia on the ECG",
       caption:
-        "Any ECG change is an indication for immediate calcium gluconate 10 mL of 10 percent IV over 2-3 minutes, repeated at 5 minutes, then insulin 10 units in 25 g dextrose and salbutamol 10-20 mg nebulised, then definitive removal.",
+        "Any ECG change is an indication for immediate calcium gluconate 30 mL of 10 percent IV over 10 minutes, repeated if the ECG is unchanged, then insulin 10 units in 25 g dextrose and salbutamol 10-20 mg nebulised, then definitive removal.",
       steps: [
         {
           label: "5.5-6.5 mmol/L: tall peaked T waves",

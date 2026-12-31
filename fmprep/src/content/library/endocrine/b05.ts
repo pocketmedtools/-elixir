@@ -81,7 +81,7 @@ topics.push({
       heading: "Clinical features - history",
       points: [
         "Most present as an **asymptomatic thyroid nodule** found by the patient, at a check-up or as an **incidentaloma** on carotid Doppler, CT or PET. [Harrison 22e]",
-        "Suspicious history: **rapid growth**, **new hoarseness** (recurrent laryngeal nerve invasion), **dysphagia, stridor**, neck node swelling, childhood neck irradiation, and family history of thyroid cancer or MEN2. [ATA 2025]",
+        "Suspicious history: **rapid growth**, **new hoarseness** (recurrent laryngeal nerve invasion), **dysphagia, stridor**, neck node swelling, childhood neck irradiation, and family history of thyroid cancer or MEN2. [ATA 2015]",
         "**Follicular cancer** may first present with a **pathological fracture or a pulsatile bony metastasis** (skull, spine, pelvis), or lung nodules. [Bailey and Love 28e]",
         "**MTC** presents as a nodule with lateral nodes, or with **diarrhoea and flushing** in advanced disease; ask about **headache-palpitation-sweating** (phaeo) and **renal stones** (hyperparathyroidism) in the patient and family. [ATA MTC 2015]",
         "**Anaplastic carcinoma**: an elderly person with a long-standing goitre that **enlarges over weeks**, with pain, hoarseness, dysphagia and breathlessness - an emergency. [ATA anaplastic 2021]",
@@ -102,7 +102,7 @@ topics.push({
     {
       heading: "Differential diagnosis",
       points: [
-        "**Benign colloid nodule or multinodular goitre** - soft, mobile, spongiform or purely cystic on ultrasound, Bethesda II on FNAC (see the Goitre and iodine deficiency topic). [ATA 2025]",
+        "**Benign colloid nodule or multinodular goitre** - soft, mobile, spongiform or purely cystic on ultrasound, Bethesda II on FNAC (see the Goitre and iodine deficiency topic). [ATA 2015]",
         "**Follicular adenoma** - cytology identical to follicular carcinoma; only the excised capsule tells them apart. [Robbins 10e]",
         "**Hashimoto nodule (pseudonodule)** - heterogeneous gland, high anti-TPO; FNAC shows lymphocytes and oncocytes. [Williams Endocrinology 15e]",
         "**Primary thyroid lymphoma** - rapidly enlarging mass on Hashimoto background in an elderly woman, like anaplastic cancer; needs **core biopsy with flow cytometry** because it is treated by chemotherapy, not surgery. [Harrison 22e]",
@@ -113,7 +113,7 @@ topics.push({
     {
       heading: "Investigations",
       points: [
-        "**TSH first**: a low TSH suggests a hyperfunctioning nodule - do a **radionuclide scan**; a 'hot' nodule rarely needs FNAC. Normal or high TSH goes to ultrasound and FNAC. [ATA 2025]",
+        "**TSH first**: a low TSH suggests a hyperfunctioning nodule - do a **radionuclide scan**; a 'hot' nodule rarely needs FNAC. Normal or high TSH goes to ultrasound and FNAC. [ATA 2015]",
         "**Neck ultrasound** grades the nodule (ACR TI-RADS or ATA patterns) and maps the lateral nodes; suspicious features are **solid hypoechoic, taller-than-wide, irregular margins, microcalcification and extrathyroidal extension** (details in the Hyperthyroidism and nodule topic). [ACR TI-RADS 2017]",
         "**US-guided FNAC** reported by **Bethesda 2023 (3rd edition)**: I non-diagnostic (risk of malignancy about 13%), II benign (about 4%), III **AUS** (about 22%), IV **follicular neoplasm** (about 30%), V suspicious for malignancy (about 74%), VI malignant (about 97%). [Bethesda 2023]",
         "**Molecular testing** on Bethesda III-IV aspirates (gene panels such as ThyroSeq or Afirma; BRAF, RAS, RET/PTC, TERT) can avoid diagnostic surgery where available - largely in tertiary centres in India. [Bethesda 2023]",
@@ -128,7 +128,7 @@ topics.push({
       heading: "Management in OPD / primary care",
       points: [
         "The family physician's role: **TSH, ultrasound and FNAC** for any suspicious nodule, prompt referral of Bethesda IV-VI to a thyroid or ENT/endocrine surgeon, and lifelong follow-up after treatment. [ICMR STW 2023]",
-        "**Bethesda II**: repeat ultrasound at 12-24 months by TI-RADS; **Bethesda I**: repeat US-guided FNAC after about 3 months; **Bethesda III**: repeat FNAC or molecular test, or diagnostic lobectomy. [Bethesda 2023]",
+        "**Bethesda II**: repeat ultrasound at 12-24 months by TI-RADS; **Bethesda I**: repeat US-guided FNAC (no fixed wait; the older 3-month gap is no longer essential); **Bethesda III**: repeat FNAC or molecular test, or diagnostic lobectomy. [Bethesda 2023]",
         "**Papillary microcarcinoma (1 cm or less)** without nodes, extrathyroidal extension or high-risk location (near trachea or nerve) may be offered **active surveillance** with ultrasound every 6-12 months instead of surgery. [ATA 2025]",
         "**Levothyroxine after total thyroidectomy** about **1.6-2 microgram/kg/day** orally on an empty stomach, adjusted to the TSH target; after lobectomy many need no thyroxine if TSH stays within target. [ATA 2025]",
         "Check **TSH 6-8 weeks** after any dose change; ask about palpitations and bone health when TSH is suppressed (AF and osteoporosis risk), especially in postmenopausal women. [ATA 2025]",
@@ -210,7 +210,7 @@ topics.push({
       points: [
         "Classic viva: 'Why can FNAC not diagnose follicular carcinoma?' - because it needs **capsular or vascular invasion** seen only on histology. [Robbins 10e]",
         "'Why is RAI useless in MTC?' - C cells lack the **sodium-iodide symporter**; 'Why is Tg the marker after total thyroidectomy?' - only thyroid tissue makes it. [Harrison 22e]",
-        "Common mistake: **ordering serum thyroglobulin to diagnose a nodule** - it has no diagnostic value. [ATA 2025]",
+        "Common mistake: **ordering serum thyroglobulin to diagnose a nodule** - it has no diagnostic value. [ATA 2015]",
         "Common mistake: **operating on MTC without excluding phaeochromocytoma** - hypertensive crisis under anaesthesia. [ATA MTC 2015]",
         "Remember the **age cut-off 55** in AJCC 8 and that a patient under 55 with distant metastases is only **stage II**. [AJCC 8e]",
         "Lymph node metastasis is common in papillary cancer but **affects recurrence more than survival** in the young. [ATA 2025]",
@@ -222,7 +222,7 @@ topics.push({
       heading: "Bethesda System for Reporting Thyroid Cytopathology, 2023",
       columns: ["Category", "Name", "Average risk of malignancy", "Usual management"],
       rows: [
-        ["I", "Non-diagnostic", "About 13%", "Repeat US-guided FNAC after about 3 months"],
+        ["I", "Non-diagnostic", "About 13%", "Repeat US-guided FNAC; no fixed wait (older advice 3 months)"],
         ["II", "Benign", "About 4%", "Clinical and ultrasound follow-up"],
         ["III", "Atypia of undetermined significance (AUS)", "About 22%", "Repeat FNAC, molecular testing, diagnostic lobectomy or surveillance"],
         ["IV", "Follicular neoplasm", "About 30%", "Molecular testing or diagnostic lobectomy"],
@@ -309,7 +309,7 @@ topics.push({
       options: [
         "It confirms follicular carcinoma and needs total thyroidectomy plus radioiodine",
         "It cannot distinguish follicular adenoma from carcinoma, so molecular testing or diagnostic lobectomy is advised",
-        "It is a non-diagnostic sample and should simply be repeated after 3 months",
+        "It is a non-diagnostic sample and should simply be repeated",
         "It carries a risk of malignancy above 90% and is treated as papillary carcinoma",
       ],
       answer: 1,
@@ -510,7 +510,7 @@ topics.push({
   title: "Thyroid disease in pregnancy and postpartum",
   frequency: "core",
   oneLiner:
-    "Pregnancy changes thyroid physiology (**hCG stimulates the TSH receptor**, **TBG doubles**, iodine need rises to **250 microgram/day**), so thyroid status is judged against **trimester-specific TSH ranges**; **overt hypothyroidism and Graves disease must be treated** because both harm mother and fetus - **levothyroxine dose is raised by 25-30% as soon as pregnancy is confirmed**, **PTU is used in the first trimester and methimazole/carbimazole thereafter**, and **postpartum thyroiditis** is screened for in the year after delivery.",
+    "Pregnancy changes thyroid physiology (**hCG stimulates the TSH receptor**, **TBG doubles**, iodine need rises to **250 microgram/day**), so thyroid status is judged against **trimester-specific TSH ranges**; **overt hypothyroidism and Graves disease must be treated** because both harm mother and fetus - **levothyroxine dose is raised by 25-30% as soon as pregnancy is confirmed**, **PTU is used in the first trimester, with no routine switch to methimazole/carbimazole afterwards**, and **postpartum thyroiditis** is screened for in the year after delivery.",
   keywords: [
     "gestational hypothyroidism",
     "subclinical hypothyroidism in pregnancy",
@@ -642,7 +642,7 @@ topics.push({
       points: [
         "**Gestational transient thyrotoxicosis**: supportive - antiemetics, IV fluids and thiamine for hyperemesis, **propranolol 10-20 mg every 6-8 hours** briefly for symptoms; **antithyroid drugs are not indicated**. [ATA 2017]",
         "**Graves in the first trimester (to 16 weeks)**: **propylthiouracil 50-150 mg three times daily** because methimazole/carbimazole cause **embryopathy** in weeks 6-10 (aplasia cutis, choanal and oesophageal atresia, omphalocele). [ATA 2017]",
-        "**After 16 weeks**: PTU can be continued or switched to **methimazole 5-15 mg/day** (or **carbimazole 10-20 mg/day**) - PTU carries a small risk of **fulminant hepatitis**; dose ratio **methimazole to PTU about 1:20**. [ATA 2017]",
+        "**After 16 weeks**: PTU can be continued or switched to **methimazole 5-15 mg/day** (or **carbimazole 10-20 mg/day**) - PTU carries a small risk of **fulminant hepatitis**; dose ratio **methimazole to PTU about 1:20**. ATA 2026 also leaves the choice open. [ATA 2017; ATA 2026]",
         "Use the **lowest dose that keeps free T4 at or just above the upper limit**; over-treatment causes **fetal goitre and hypothyroidism**; **block-and-replace is contraindicated** (levothyroxine crosses poorly, ATD crosses well). [ATA 2017]",
         "A woman on methimazole with a positive test who is **euthyroid on a low dose** may stop the drug with **TSH and free T4 every 1-2 weeks**; otherwise switch to PTU straight away. [ATA 2017]",
         "**Thyroidectomy in the second trimester** if drugs fail, cause major adverse effects or are refused; **radioiodine is absolutely contraindicated** in pregnancy. [ATA 2017]",
@@ -697,7 +697,7 @@ topics.push({
         "**ATA 2026** is the current pregnancy guideline and replaces ATA 2017: **timing of diagnosis, not TPO status**, guides treatment of mild subclinical hypothyroidism, a repeat test comes first, and euthyroid TPO-positive women are not treated. [ATA 2026]",
         "**ATA 2017 (previous)** dropped the fixed 2.5/3.0 upper limits for a **local range or about 4.0 mIU/L**, which still stands, and graded subclinical treatment by **TPO status**, which does not. [ATA 2017]",
         "**RCOG 2025** (Green-top Guideline 76) agrees on TSH over 10 and on not treating euthyroid TPO-positive women, but **still gives TPO weight** in milder subclinical disease. [RCOG 2025]",
-        "**Graves disease**: ATA 2026 is reported to keep PTU as the choice in early pregnancy and to allow stopping the drug early in low-risk women; the details here remain those of ATA 2017. [ATA 2026, reported; ATA 2017]",
+        "**Graves disease**: ATA 2026 prefers PTU **before conception and in the first trimester**, gives no routine advice to switch back to methimazole later, and allows stopping the drug early in low-risk women; doses here remain those of ATA 2017. [ATA 2026, reported; ATA 2017]",
         "**ESHRE 2022 recurrent pregnancy loss guideline** does not recommend levothyroxine for **euthyroid TPO-positive** women; **T4LIFE (2022)** confirmed no benefit on live birth. [ESHRE 2022]",
         "**ACOG Practice Bulletin 223 (2020)** does not treat subclinical disease in pregnancy, which is more conservative than ATA, RCOG and MoHFW - name the conflict in the exam. [ACOG PB 223, 2020]",
         "**ATA 2016 hyperthyroidism guideline**: PTU to 16 weeks, then PTU or methimazole; switching is no longer mandatory. [ATA 2016 hyperthyroidism]",
@@ -805,7 +805,7 @@ topics.push({
   pearls: [
     "**hCG is a weak TSH** - low first-trimester TSH is often normal.",
     "**Nine tablets a week**: raise levothyroxine 25-30% the day the test is positive.",
-    "**PTU in the first trimester, methimazole or carbimazole after** - 'P for Pregnancy's first part'.",
+    "**PTU before conception and in the first trimester; later, either drug** - 'P for Pregnancy's first part'.",
     "**No block-and-replace in pregnancy** - ATD crosses the placenta, levothyroxine barely does.",
     "**Gestational transient thyrotoxicosis**: no goitre, no eyes, no TRAb - no antithyroid drug.",
     "**TRAb crosses the placenta** - measure it even if Graves was treated by RAI or surgery.",

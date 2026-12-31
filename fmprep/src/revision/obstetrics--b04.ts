@@ -249,7 +249,7 @@ const revision: RevisionSet = {
         ["Lactation - avoid", "**Codeine, tramadol**, cytotoxics, **radioactive iodine**, amiodarone, ergotamine, retinoids, chloramphenicol, atenolol, DOACs, **combined pill before 6 weeks**; caution lithium, clozapine."],
         ["Vaccines", "Safe: **Td, Tdap 27-36 weeks, inactivated influenza, COVID-19, hepatitis B, rabies, anti-D**; contraindicated: **MMR, varicella, BCG, live typhoid**; avoid pregnancy 1 month after MMR."],
         ["Monitoring and referral", "Preconception referral for valproate, warfarin, mycophenolate, isotretinoin, lithium; levels each trimester; **anomaly scan 18-20 weeks, fetal echo**; neonatal review for SSRIs, opioids, benzodiazepines."],
-        ["Exam one-liners", "**PTU then carbimazole**; **LMWH, not warfarin** in pregnancy but warfarin fine in lactation; **no codeine in lactation**; **no NSAIDs after 20 weeks**; PLLR replaced letters in 2015."],
+        ["Exam one-liners", "**PTU in the first trimester, no routine switch after**; **LMWH, not warfarin** in pregnancy but warfarin fine in lactation; **no codeine in lactation**; **no NSAIDs after 20 weeks**; PLLR replaced letters in 2015."],
       ],
     },
     flows: [
@@ -337,7 +337,7 @@ const revision: RevisionSet = {
           points: [
             "Hypertension: **labetalol, nifedipine, methyldopa**.",
             "Diabetes: **insulin** preferred; metformin accepted in India.",
-            "Thyroid: **levothyroxine up 25-30%**; PTU in first trimester, then carbimazole.",
+            "Thyroid: **levothyroxine up 25-30%**; PTU in first trimester; later switch optional.",
             "Epilepsy: **lamotrigine or levetiracetam** with folic acid 5 mg.",
             "Clots: **LMWH**; asthma: budesonide; depression: sertraline.",
           ],
@@ -349,7 +349,7 @@ const revision: RevisionSet = {
             "**Warfarin**: nasal hypoplasia and stippled epiphyses at 6-12 weeks.",
             "**ACE inhibitors and NSAIDs**: oligohydramnios in later pregnancy.",
             "**Tetracycline** stains teeth; **streptomycin** causes deafness.",
-            "**Isotretinoin** causes retinoid embryopathy; contraception 1 month after stopping.",
+            "**Isotretinoin** causes retinoid embryopathy; contraception 1 month after stopping (India, CDSCO: 6 months).",
           ],
         },
         {
@@ -427,7 +427,7 @@ const revision: RevisionSet = {
         "**3% baseline** - every drug risk is counselled on top of it.",
         "**All-or-none, organogenesis, fetal** - write the timing table every time.",
         "**PLLR 2015 replaced the FDA letters.**",
-        "**PTU first trimester, carbimazole after.**",
+        "**PTU first trimester; no routine switch after (ATA 2026).**",
         "**Warfarin: bad in pregnancy, fine in breastfeeding.**",
         "**No codeine in lactation; no NSAIDs after 20 weeks.**",
         "**RID under 10% = usually compatible.**",

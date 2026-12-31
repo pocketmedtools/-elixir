@@ -187,7 +187,7 @@ const revision: RevisionSet = {
             ["Linagliptin", "5 mg oral OD", "Ongoing", "No renal adjustment; metformin contraindicated"],
             ["Vancomycin", "20-25 mg/kg IV load after HD; IP 15-30 mg/kg every 5-7 days in PD", "2-3 weeks or by organism", "Ototoxicity; guide by levels"],
             ["Hepatitis B vaccine", "40 microgram IM at 0, 1, 2, 6 months", "Booster if anti-HBs under 10", "Poor response in dialysis"],
-            ["Calcium gluconate 10%", "30 mL IV over 5-10 min", "Repeat if ECG unchanged", "Only stabilises the heart; dialyse"],
+            ["Calcium gluconate 10%", "30 mL IV over 10 min", "Repeat if ECG unchanged", "Only stabilises the heart; dialyse"],
           ],
         },
         {

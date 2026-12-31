@@ -1727,7 +1727,7 @@ topics.push({
             "Alternatively add brief oral prednisolone to cover the initial flare - it is driven by antigen released from collapsing sebaceous glands. [AAD 2024]",
             "**Intralesional triamcinolone 2.5 to 5 mg per millilitre** for painful nodules and early keloids - stronger solutions cause atrophy. [IAA-IADVL 2021]",
             "After clearance, maintain with a **topical retinoid for 6 to 12 months** - microcomedones reform as soon as treatment is stopped. [AAD 2024]",
-            "Defer scar revision - microneedling, subcision, TCA CROSS, fractional laser - for **6 months** after isotretinoin. [AAD 2024]",
+            "Microneedling, fractional laser and superficial or medium peels **need not wait** after isotretinoin; defer only **full dermabrasion, fully ablative laser and deep peels**, usually about 6 months. [ACS(I) 2017; Standard teaching]",
           ],
         },
         {

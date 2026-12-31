@@ -299,7 +299,7 @@ const revision: RevisionSet = {
           points: [
             "An **exanthem** is a rash with a systemic viral infection; timing and pattern name the virus.",
             "**Measles** has R0 of 12-18, so herd immunity needs **95%** two-dose coverage.",
-            "India aims to **eliminate measles and rubella by 2026**.",
+            "India's **measles-rubella elimination target is 2026**, now unlikely to be met.",
             "Mumps is not in the UIP, which gives **MR**, so mumps outbreaks continue.",
             "**Clade Ib mpox** caused a WHO emergency from August 2024 to September 2025.",
           ],
@@ -437,7 +437,7 @@ const revision: RevisionSet = {
         "**Gregg triad**: cataract, PDA, deafness.",
         "Mumps **lifts the ear lobe**.",
         "Mpox = **nodes plus monomorphic** lesions; varicella = pleomorphic.",
-        "India MR elimination target: **2026**.",
+        "India MR elimination target: **2026** (unlikely to be met).",
       ],
     },
   },

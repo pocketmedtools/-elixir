@@ -446,10 +446,10 @@ topics.push({
     {
       heading: "Classification: wound class, depth and scores",
       points: [
-        "**Class I, clean**: no inflammation; respiratory, gut, genital and urinary tracts not entered - hernia, breast, thyroid. Expected SSI about **1-2%**. [Standard teaching]",
-        "**Class II, clean-contaminated**: a tract entered under control without spill - elective cholecystectomy, caesarean. About **3-10%**. [Standard teaching]",
-        "**Class III, contaminated**: fresh open trauma, gross spill, or acute inflammation without pus. About **10-20%**. [Standard teaching]",
-        "**Class IV, dirty**: pus, perforated viscus, old trauma with dead tissue. About **30% or more**; here antibiotics are **treatment, not prophylaxis**. [Standard teaching]",
+        "**Class I, clean**: no inflammation; respiratory, gut, genital and urinary tracts not entered - hernia, breast, thyroid. Expected SSI about **1-5%** (older books: under 2%). [CDC wound class]",
+        "**Class II, clean-contaminated**: a tract entered under control without spill - elective cholecystectomy, caesarean. About **3-11%**. [CDC wound class]",
+        "**Class III, contaminated**: fresh open trauma, gross spill, or acute inflammation without pus. About **10-17%**. [CDC wound class]",
+        "**Class IV, dirty**: pus, perforated viscus, old trauma with dead tissue. About **over 27%**; here antibiotics are **treatment, not prophylaxis**. These are traditional figures and modern rates are often lower. [CDC wound class]",
         "**Depth**: **superficial incisional** (skin and fat), **deep incisional** (fascia and muscle), **organ or space** (for example subphrenic abscess, joint infection). [Standard teaching]",
         "**NNIS risk index, 0-3**: one point each for **ASA 3 or more, contaminated or dirty wound, and operation longer than the 75th percentile** for that procedure. [Standard teaching]",
         "**Southampton grade 0-V**: normal, bruising, erythema, clear or bloody discharge, pus, deep or severe infection. Handy for a follow-up card. [Standard teaching]",
@@ -617,8 +617,8 @@ topics.push({
       rows: [
         ["I Clean", "Hernia, thyroid, breast, joint replacement", "1-2%", "None, or one dose if implant or high risk"],
         ["II Clean-contaminated", "Elective cholecystectomy, caesarean, elective bowel", "3-10%", "One dose before incision"],
-        ["III Contaminated", "Fresh open trauma, bowel spill, inflamed appendix", "10-20%", "One dose before incision; short treatment if indicated"],
-        ["IV Dirty", "Abscess, perforated bowel, old dirty wound", "30% or more", "Treatment course, with source control"],
+        ["III Contaminated", "Fresh open trauma, bowel spill, inflamed appendix", "10-17%", "One dose before incision; short treatment if indicated"],
+        ["IV Dirty", "Abscess, perforated bowel, old dirty wound", "Over 27%", "Treatment course, with source control"],
       ],
     },
     {
@@ -758,7 +758,7 @@ topics.push({
         "It is largely preventable by a bundle of measures before, during and after surgery.",
       ],
       answer: [
-        { heading: "Classification", points: ["**By depth**: superficial incisional, deep incisional, organ or space.", "**By wound class**: I clean 1-2%, II clean-contaminated 3-10%, III contaminated 10-20%, IV dirty 30% or more."] },
+        { heading: "Classification", points: ["**By depth**: superficial incisional, deep incisional, organ or space.", "**By wound class**: I clean 1-5%, II clean-contaminated 3-11%, III contaminated 10-17%, IV dirty over 27%."] },
         { heading: "Risk factors", points: ["Patient: diabetes, smoking, obesity, malnutrition, steroids, S. aureus carriage.", "Operation: contamination, long duration, emergency, hypothermia, shaving, implant."] },
         { heading: "Antibiotic prophylaxis", points: ["**Cefazolin 2 g IV 30-60 minutes before incision**; add metronidazole 500 mg for bowel surgery.", "Repeat at 4 hours or 1,500 mL blood loss.", "**Stop at closure**, even with a drain (SHEA/IDSA/APIC 2022)."] },
         { heading: "Other prevention", points: ["Before: bath, clip not shave, glucose control, decolonise carriers.", "During: alcohol-based skin preparation, warmth, glucose under 180 mg/dL, asepsis.", "After: dressing 24-48 hours, early drain removal, surveillance."] },

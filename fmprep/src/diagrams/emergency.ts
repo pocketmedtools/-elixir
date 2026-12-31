@@ -109,7 +109,7 @@ const diagrams: DiagramSet = {
           steps: [
             "Hypoxia - oxygenate and confirm the airway; the commonest cause in children",
             "Hypovolaemia - fluid, blood, and stop the bleeding",
-            "Hyperkalaemia and metabolic causes - calcium gluconate 10% 10-30 mL IV, insulin 10 units with 25 g dextrose, bicarbonate 50 mmol",
+            "Hyperkalaemia and metabolic causes - calcium gluconate 10% 30 mL IV, insulin 10 units with 25 g dextrose, bicarbonate 50 mmol",
             "Hypoglycaemia - 25 g of dextrose; check capillary glucose in every arrest",
             "Hypothermia - active rewarming; no one is dead until warm and dead",
           ],

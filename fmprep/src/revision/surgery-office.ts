@@ -166,7 +166,7 @@ const revision: RevisionSet = {
       columns: ["Aspect", "High-yield points"],
       rows: [
         ["Definition", "Break in continuity of skin or mucosa; type by mechanism - **incised, lacerated, abrasion, puncture, crush, avulsion, bite** - predicts contamination and dead tissue."],
-        ["Relevant classification", "**CDC wound class I-IV** (clean under 2% SSI to dirty over 27%; any fresh traumatic wound = III); healing by **primary, secondary, tertiary (delayed primary) intention**; **WHO rabies category I-III**; tetanus-prone vs clean."],
+        ["Relevant classification", "**CDC wound class I-IV** (clean 1-5% SSI to dirty over 27%; any fresh traumatic wound = III); healing by **primary, secondary, tertiary (delayed primary) intention**; **WHO rabies category I-III**; tetanus-prone vs clean."],
         ["Aetiology & risk factors", "Road, farm, glass, knife, animal and human bites; delayed healing with **diabetes, steroids, PAD, smoking**, retained foreign body, dead tissue."],
         ["Pathophysiology", "Haemostasis -> inflammation (days 1-4, macrophage key) -> proliferation (type III collagen, granulation, epithelial seal 48 h) -> remodelling (type I collagen; **20% strength at 3 weeks, max 80%**)."],
         ["Key history", "**Exact time of injury**, mechanism (high-pressure injection = emergency), foreign body, animal status, clenched-fist, numbness or weakness, **tetanus doses**, diabetes, anticoagulants, keloid, MLC."],

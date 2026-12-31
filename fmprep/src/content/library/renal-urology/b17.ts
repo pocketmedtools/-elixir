@@ -249,7 +249,7 @@ topics.push({
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
         ["Sodium bicarbonate", "500 mg-1 g orally two or three times daily", "Consider when bicarbonate is under 18 mmol/L; recheck in 2-4 weeks", "Bloating, sodium load, oedema; do not overcorrect"],
-        ["Calcium polystyrene sulfonate", "15 g orally three or four times daily", "Short courses, guided by potassium", "Constipation, rare bowel necrosis; avoid in ileus or obstruction; separate other drugs by 3 hours"],
+        ["Calcium polystyrene sulfonate", "15 g orally three or four times daily", "Short courses, guided by potassium; not for emergencies, and only if SZC or patiromer is unavailable", "Constipation, rare bowel necrosis; avoid in ileus or obstruction; separate other drugs by 3 hours"],
         ["Sodium zirconium cyclosilicate", "10 g orally three times daily", "Up to 48-72 hours, then 5 g once daily and adjust", "Oedema from sodium content, hypokalaemia"],
         ["Calcium acetate", "667 mg, 1-2 tablets with each meal", "Titrate to phosphate; check calcium", "Hypercalcaemia, constipation, vascular calcification"],
         ["Sevelamer carbonate", "800 mg, 1-2 tablets three times daily with meals", "Titrate every 2-4 weeks", "Bloating, constipation; avoid in bowel obstruction"],

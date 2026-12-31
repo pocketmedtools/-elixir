@@ -732,7 +732,7 @@ const revision: RevisionSet = {
         {
           title: "Special groups",
           points: [
-            "**Isotretinoin is a potent teratogen** - two contraceptives from 1 month before to 1 month after.",
+            "**Isotretinoin is a potent teratogen** - two contraceptives from 1 month before to 1 month after (India, CDSCO 2018: 6 months after).",
             "In pregnancy use azelaic acid, benzoyl peroxide, clindamycin with BPO, or azithromycin.",
             "All retinoids, tetracyclines and spironolactone are **avoided in pregnancy**.",
             "Tetracyclines are contraindicated **under 8 years** because of tooth staining.",
@@ -814,7 +814,7 @@ const revision: RevisionSet = {
         ["Minimal investigations", "None for ordinary acne; women with hyperandrogenism - **testosterone, DHEAS, LH/FSH, prolactin, TSH, 17-OHP**, pelvic USG; pre-isotretinoin **fasting lipids, ALT, pregnancy test**, repeat at **4-8 weeks**; no routine K+ on spironolactone."],
         ["Treatment - first line", "**Topical retinoid for every grade** (adapalene 0.1% pea-size at night); **BPO 2.5-5%** (no resistance); grade 2-3 **adapalene + BPO fixed combination**; topical clindamycin **only with BPO**; azelaic acid 15-20% (pregnancy, PIH)."],
         ["Escalation / second line", "Grade 3/truncal: **doxycycline 100 mg daily 8-12 weeks (max 3-4 months)** with retinoid + BPO; azithromycin if tetracycline contraindicated; women - **COC (drospirenone/cyproterone)** or **spironolactone 50-100 mg**; clascoterone 1%."],
-        ["Treatment - isotretinoin", "Grade 4, scarring, resistant, severe distress: **0.5 mg/kg/day then up to 1 mg/kg/day to 120-150 mg/kg cumulative** (or low dose 0.25-0.4 mg/kg); **with fatty meal**; **2 contraceptives 1 month before to 1 month after, monthly pregnancy test**; never with tetracycline."],
+        ["Treatment - isotretinoin", "Grade 4, scarring, resistant, severe distress: **0.5 mg/kg/day then up to 1 mg/kg/day to 120-150 mg/kg cumulative** (or low dose 0.25-0.4 mg/kg); **with fatty meal**; **2 contraceptives 1 month before to 1 month after (CDSCO: 6 months after), monthly pregnancy test**; never with tetracycline."],
         ["How to use", "Retinoid 20 min after washing, pea-size for whole face, alternate nights initially; BPO morning if tretinoin at night; doxycycline upright with water and food, away from iron/calcium/milk, sunscreen."],
         ["Special groups", "**Pregnancy**: azelaic acid, BPO, clindamycin + BPO, erythromycin/azithromycin; **avoid all retinoids, tetracyclines, spironolactone**; under 8 years no tetracycline; PCOS - weight loss 5-10%."],
         ["Complications", "Scarring, keloids, PIH, psychological harm; isotretinoin - cheilitis, dry eyes, **TG over 500 mg/dL (stop - pancreatitis)**, ALT over 3x, benign intracranial hypertension, teratogenicity, mood change."],

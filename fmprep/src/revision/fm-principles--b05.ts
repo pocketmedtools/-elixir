@@ -183,7 +183,7 @@ const revision: RevisionSet = {
             ["Midazolam buccal", "10 mg (adult)", "Repeat once at 10 min", "Respiratory depression"],
             ["Benzylpenicillin", "1.2 g IM/IV (600 mg 1-9 y; 300 mg under 1 y)", "Single pre-transfer dose", "Penicillin anaphylaxis: use ceftriaxone"],
             ["Naloxone", "400 mcg IM/IV", "Repeat every 2-3 min", "Short-acting; withdrawal"],
-            ["Morphine", "2.5-5 mg SC (opioid-naive)", "Every 2-4 h as needed", "Respiratory depression; NDPS register"],
+            ["Morphine", "Naive adult 2.5-5 mg SC; frail or elderly 1-2.5 mg", "Every 2-4 h as needed", "Respiratory depression; NDPS register"],
           ],
         },
         {

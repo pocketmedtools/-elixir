@@ -597,7 +597,7 @@ const diagrams: DiagramSet = {
         {
           label: "Maintenance and deferred scar work",
           detail:
-            "Topical retinoid for 6 to 12 months; microneedling, subcision, TCA CROSS and fractional laser deferred six months after isotretinoin",
+            "Topical retinoid for 6 to 12 months; microneedling and fractional laser need not wait after isotretinoin; defer full dermabrasion and ablative laser about six months",
         },
       ],
     },

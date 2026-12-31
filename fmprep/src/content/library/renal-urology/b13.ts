@@ -739,7 +739,7 @@ topics.push({
         "**Admit** for AKI stage 2-3, potassium 6.0 mmol/L or more or any ECG change, new confusion, inability to drink, sepsis, or bleeding on an anticoagulant. [Standard teaching]",
         "**First hour**: stop the culprit, check volume, bladder scan or catheter if retention, ECG, potassium, glucose, bicarbonate and urine microscopy. [Standard teaching]",
         "**Fluids**: 250 mL boluses of balanced crystalloid with re-examination after each; the old heart is easily overloaded. [Standard teaching]",
-        "**Hyperkalaemia with ECG change**: calcium gluconate 10% **30 mL IV over 5-10 minutes**, insulin 10 units (5 units if frail or under 50 kg) with 25 g glucose, salbutamol nebuliser, and hourly glucose checks. [Standard teaching]",
+        "**Hyperkalaemia with ECG change**: calcium gluconate 10% **30 mL IV over 10 minutes**, insulin 10 units (5 units if frail or under 50 kg) with 25 g glucose, salbutamol nebuliser, and hourly glucose checks. [Standard teaching]",
         "**Digoxin toxicity**: stop the drug, correct potassium and magnesium, atropine for slow pulse, antibody fragments where available. [Standard teaching]",
         "**Sulfonylurea hypoglycaemia** in reduced GFR recurs for 24-72 hours: admit, glucose infusion, and **octreotide 50 micrograms SC** if it returns. [Standard teaching]",
         "**Metformin-associated lactic acidosis, lithium and dabigatran** toxicity can be treated with haemodialysis; idarucizumab reverses dabigatran where stocked. [Standard teaching]",

@@ -231,7 +231,7 @@ topics.push({
         ["Benzylpenicillin", "1.2 g IM/IV if 10 y or older; 600 mg 1-9 y; 300 mg under 1 y", "Single pre-transfer dose", "Avoid only in anaphylaxis to penicillin; ceftriaxone is the alternative [NICE NG240 2024]"],
         ["Furosemide", "40-80 mg IV slowly", "Single dose before transfer in acute LVF", "Hypotension, hypokalaemia [ESC HF 2021]"],
         ["Naloxone", "400 mcg IM/IV", "Repeat every 2-3 min; short-acting, so observe or transfer", "Precipitated withdrawal, pain crisis in palliative patients [BNF 2024]"],
-        ["Morphine (NDPS-controlled)", "2.5-5 mg SC in opioid-naive patient for pain or breathlessness", "Every 2-4 h as needed; titrate", "Respiratory depression, constipation; NDPS register [NPPC 2017]"],
+        ["Morphine (NDPS-controlled)", "Opioid-naive adult 2.5 mg SC (range 2.5-5 mg); frail, elderly or low eGFR 1-2.5 mg", "Every 2-4 h as needed; titrate", "Respiratory depression, constipation; NDPS register [NPPC 2017]"],
         ["Midazolam / haloperidol / glycopyrronium (end of life)", "Midazolam 2.5-5 mg SC; haloperidol 0.5-1.5 mg SC; glycopyrronium 200 mcg SC", "Anticipatory doses every 1-4 h as needed", "Sedation; extrapyramidal effects with haloperidol [NPPC 2017]"],
       ],
     },

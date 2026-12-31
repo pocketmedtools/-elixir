@@ -51,7 +51,7 @@ const revision: RevisionSet = {
         steps: [
           { label: "IV Ringer's lactate", detail: "4 mL/kg/%TBSA; visible TBSA underestimates injury" },
           { label: "Catheter and hourly urine", detail: "1-1.5 mL/kg/h until pigment clears, then 0.5 mL/kg/h" },
-          { label: "Correct hyperkalaemia", detail: "Calcium gluconate 10% 10 mL IV; insulin-dextrose", tone: "warn" },
+          { label: "Correct hyperkalaemia", detail: "Calcium gluconate 10% 30 mL IV; insulin-dextrose", tone: "warn" },
           { label: "Hourly limb checks", detail: "Escharotomy, fasciotomy if delta pressure under 30 mmHg", tone: "decision" },
           { label: "Serial debridement at 48-72 h", detail: "Necrosis declares itself late" },
           { label: "Burn centre referral", detail: "All high-voltage and lightning injuries (ABA 2022)", tone: "good" },
@@ -183,7 +183,7 @@ const revision: RevisionSet = {
             ["Ringer's lactate", "4 mL/kg/%TBSA IV in 24 h", "Titrate to urine 1-1.5 mL/kg/h", "Fluid overload in elderly and CKD"],
             ["Adrenaline", "1 mg IV/IO in arrest", "Every 3-5 min", "Post-ROSC arrhythmia"],
             ["Amiodarone", "300 mg IV, then 150 mg", "After 3rd and 5th shock", "Hypotension, bradycardia"],
-            ["Calcium gluconate 10%", "10 mL IV over 5-10 min", "Repeat if ECG changes persist", "Extravasation necrosis"],
+            ["Calcium gluconate 10%", "30 mL IV over 10 min", "Repeat if ECG changes persist", "Extravasation necrosis"],
             ["Td and TIG", "Td 0.5 mL IM; TIG 250 IU IM", "Single dose", "TIG at a separate site"],
           ],
         },

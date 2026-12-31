@@ -568,7 +568,7 @@ const revision: RevisionSet = {
           columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
           rows: [
             ["0.9% saline", "1-1.5 L/hour IV early in crush", "Until myoglobinuria clears", "Overload in oliguric AKI"],
-            ["Calcium gluconate 10%", "10 mL IV over 5-10 minutes", "Repeat if ECG changes", "Extravasation necrosis"],
+            ["Calcium gluconate 10%", "30 mL IV over 10 minutes", "Repeat if ECG changes", "Extravasation necrosis"],
             ["Insulin with dextrose", "10 units in 50 mL 50% dextrose IV", "Recheck K in 1 hour", "Hypoglycaemia"],
             ["Morphine", "2.5-5 mg IV titrated", "As needed", "Masks pain, respiratory depression"],
             ["Cefazolin", "2 g IV within 1 hour (open fracture)", "Up to 72 hours", "Allergy"],

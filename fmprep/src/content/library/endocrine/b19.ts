@@ -518,7 +518,7 @@ topics.push({
     {
       heading: "Management by Bethesda report",
       points: [
-        "**Bethesda I**: repeat FNAC **under ultrasound guidance**, with on-site adequacy check if possible. Two failures with suspicious ultrasound: core biopsy or lobectomy. [Bethesda 2023; Standard teaching]",
+        "**Bethesda I**: repeat FNAC **under ultrasound guidance**, with on-site adequacy check if possible. There is **no fixed wait; the older 3-month gap is no longer essential**. Two failures with suspicious ultrasound: core biopsy or lobectomy. [Bethesda 2023; Standard teaching]",
         "**Bethesda II**: clinical and ultrasound follow-up. If the ultrasound was **TR5, do not trust one benign smear**; repeat within 12 months. [Bethesda 2023; Standard teaching]",
         "**Bethesda III**: choices are **repeat FNAC, molecular testing, lobectomy or surveillance**; the ultrasound pattern and patient preference decide. [Bethesda 2023]",
         "**Bethesda IV**: **molecular testing or diagnostic lobectomy**, not repeated FNAC. [Bethesda 2023]",
@@ -929,7 +929,7 @@ topics.push({
       points: [
         "**Only bisphosphonates** have a holiday. Denosumab, teriparatide, romosozumab and raloxifene do **not**. [Standard teaching]",
         "**Review** after **5 years of oral** or **3 years of IV** bisphosphonate. [NOGG 2024]",
-        "**Keep treating** if aged **70 or over**, past hip or vertebral fracture, or on high-dose oral steroid; also if hip T-score is still -2.5 or below. [NOGG 2024; Standard teaching]",
+        "**Keep treating** if aged **70 or over when treatment started**, past hip or vertebral fracture, or on high-dose oral steroid; also if hip T-score is still -2.5 or below. [NOGG 2024; Standard teaching]",
         "**Upper limit** in usual practice: about 10 years oral or 6 years IV, then specialist review. [Standard teaching]",
         "**If paused**, reassess fracture risk after **18 months to 3 years**; earlier for risedronate, later for zoledronate. [NOGG 2024; Standard teaching]",
         "**Restart early** for a new fracture, a new steroid course or clear BMD loss. [Standard teaching]",

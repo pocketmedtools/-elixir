@@ -23,7 +23,7 @@ const revision: RevisionSet = {
         ["Four pillars", "**ACEi/ARB** maximum tolerated; **SGLT2i** 10 mg if eGFR 20 or more; **finerenone** 10-20 mg if UACR 30 or more and K 4.8 or less; **semaglutide** up to 1 mg weekly."],
         ["Targets", "HbA1c **6.5% to under 8%** individualised; BP under 130/80 (ADA) or SBP under 120 (KDIGO); statin for all; salt under 5 g, protein 0.8 g/kg."],
         ["Drug dosing", "**Metformin**: full above 45, 1 g max at 30-44, stop under 30; avoid glibenclamide; sitagliptin 50/25 mg; linagliptin no change; insulin reduce."],
-        ["Emergencies", "Hyperkalaemia: **calcium gluconate 10 mL 10%**, insulin 10 U with 25 g glucose, salbutamol, binder; AEIOU dialysis indications; hold sick-day drugs in AKI."],
+        ["Emergencies", "Hyperkalaemia: **calcium gluconate 10% 30 mL over 10 min**, insulin 10 U with 25 g glucose, salbutamol, binder; AEIOU dialysis indications; hold sick-day drugs in AKI."],
         ["Referral", "eGFR **under 30**, UACR **300 or more**, fall over 25% or 5 mL/min/year, unclear cause, K problems, resistant BP, **KFRE 5-year 3-5%**."],
         ["Programme", "NP-NCD screening at Ayushman Arogya Mandir; **PM National Dialysis Programme**; Jan Aushadhi generics."],
         ["Exam one-liners", "**eGFR dip up to 30% is protective**; never ACEi plus ARB; UACR not dipstick; no retinopathy in type 1 means biopsy."],

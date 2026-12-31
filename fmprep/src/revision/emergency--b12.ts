@@ -171,7 +171,7 @@ const revision: RevisionSet = {
             ["Adrenaline", "2-10 microgram/min IV", "Until paced", "Ischaemia, ectopics"],
             ["Dopamine", "5-20 microgram/kg/min IV", "Until paced", "Tachycardia, extravasation"],
             ["Magnesium sulphate", "2 g IV over 10 min", "Repeat or infuse if recurrent", "Hypotension; care in renal failure"],
-            ["Calcium gluconate 10%", "30 mL IV over 5-10 min", "Repeat if ECG abnormal", "Tissue injury if it leaks"],
+            ["Calcium gluconate 10%", "30 mL IV over 10 min", "Repeat if ECG abnormal", "Tissue injury if it leaks"],
           ],
         },
         {

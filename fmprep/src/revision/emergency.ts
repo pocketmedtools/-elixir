@@ -2622,7 +2622,7 @@ const revision: RevisionSet = {
             ["Midazolam or lorazepam", "Midazolam 2-5 mg IV; lorazepam 2-4 mg IV", "Repeat once", "Respiratory depression, hypotension"],
             ["Saline or Ringer lactate", "1-2 L IV in first hour; child 10-20 mL/kg", "Guided by urine and lungs", "Pulmonary oedema in elderly"],
             ["Noradrenaline", "0.05-0.5 microgram/kg/min IV", "After fluids and cooling", "Arrhythmia, extravasation"],
-            ["Calcium gluconate 10%", "10 mL IV over 10 min", "Repeat if ECG changes persist", "For hyperkalaemia"],
+            ["Calcium gluconate 10%", "30 mL IV over 10 min", "Repeat if ECG changes persist", "For hyperkalaemia"],
             ["Dextrose 25%", "100 mL IV; child 10% 2-5 mL/kg", "Once, recheck", "Check glucose in all confused"],
             ["ORS", "200-400 mL sips at a time", "Through recovery", "Not for the confused patient"],
             ["Paracetamol, NSAIDs", "Do not use", "Not applicable", "No effect; worsen liver or kidney"],

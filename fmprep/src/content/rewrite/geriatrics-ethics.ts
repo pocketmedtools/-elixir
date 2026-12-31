@@ -347,7 +347,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Alendronate** (bisphosphonate - binds hydroxyapatite and inhibits osteoclast farnesyl pyrophosphate synthase) **70 mg once weekly**: on waking, with a **full glass (200 mL) of plain water**, empty stomach, **stay upright and take nothing for 30 minutes**; avoid if CrCl under 35 mL/min or oesophageal stricture. [NOGG 2021]",
           "**Zoledronic acid 5 mg IV once a year** (infused over at least 15 minutes, after checking calcium, vitamin D and creatinine; CrCl 35 or more) suits those who cannot take oral bisphosphonates - warn of **flu-like acute-phase reaction** for 1-3 days (paracetamol), and rare osteonecrosis of jaw and atypical femur fracture. [NOGG 2021]",
           "**Denosumab 60 mg subcutaneously every 6 months** (anti-RANKL antibody) works in renal impairment but causes **hypocalcaemia** (correct vitamin D first) and **rebound vertebral fractures if stopped** - never stop without a follow-on bisphosphonate. [NOGG 2021]",
-          "Review bisphosphonate after **5 years oral or 3 years IV** - continue if high risk (age 75 or over, previous hip or vertebral fracture, steroid use), otherwise consider a drug holiday. [NOGG 2021]",
+          "Review bisphosphonate after **5 years oral or 3 years IV** - continue if high risk (age 70 or over when treatment started, previous hip or vertebral fracture, steroid use), otherwise consider a drug holiday. [NOGG 2024]",
           "**Anticoagulation in AF is not stopped because of falls** - a patient would need to fall about **295 times a year** for the subdural risk to outweigh the stroke benefit; treat the fall risk instead and prefer a DOAC over warfarin. [ESC 2024]",
           "**Pain after a fall or fracture**: **paracetamol 1 g every 6 hours** (3 g a day in frail or under 50 kg), short courses of low-dose opioid with a laxative for fractures, and fascia iliaca block for hip fracture; avoid NSAIDs in renal impairment or on anticoagulants. [NICE CG124 2023]",
         ],
@@ -817,7 +817,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Hypercalcaemia** (corrected calcium over 2.6 mmol/L or 10.5 mg/dL with symptoms): rehydrate with IV saline and give zoledronic acid 4 mg IV, if consistent with goals of care. [Oxford Palliative 6e]",
           "**Catastrophic bleed** (erosion of a major vessel): stay with the patient, use **dark green or red towels**, give **midazolam 10 mg SC or IM (or buccal)** as a crisis dose, and prepare the family in advance. [PCF 8e]",
           "**Opioid toxicity**: hold opioid, check renal function, stimulate, and titrate dilute naloxone in 20 microgram steps only for life-threatening respiratory depression. [PCF 8e]",
-          "**Pain crisis**: give SC morphine one-sixth of the 24-hour dose (or 2.5-5 mg if naive) and repeat every 30-60 minutes, reassess the mechanism and seek specialist help. [PCF 8e]",
+          "**Pain crisis**: give SC morphine one-sixth of the 24-hour dose (or 2.5-5 mg if naive, 1-2.5 mg if frail or elderly) and repeat every 30-60 minutes, reassess the mechanism and seek specialist help. [PCF 8e]",
         ],
       },
       {

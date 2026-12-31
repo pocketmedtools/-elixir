@@ -232,7 +232,7 @@ topics.push({
       heading: "Surgical wound classification (CDC) and expected infection rate",
       columns: ["Class", "Definition", "Examples", "Infection rate"],
       rows: [
-        ["I Clean", "Uninfected, no inflammation, respiratory, alimentary and genitourinary tracts not entered, closed primarily", "Thyroidectomy, hernia repair, clean incised wound sutured within 6 hours", "Under 2%"],
+        ["I Clean", "Uninfected, no inflammation, respiratory, alimentary and genitourinary tracts not entered, closed primarily", "Thyroidectomy, hernia repair, clean incised wound sutured within 6 hours", "1-5%"],
         ["II Clean-contaminated", "Respiratory, alimentary or genitourinary tract entered under controlled conditions without unusual contamination", "Elective cholecystectomy, appendicectomy without perforation", "3-11%"],
         ["III Contaminated", "Open fresh accidental wound, major break in sterile technique, gross spillage from the gut, acute non-purulent inflammation", "Road traffic laceration presenting at 8 hours, gross faecal spill", "10-17%"],
         ["IV Dirty or infected", "Old traumatic wound with devitalised tissue, existing clinical infection or perforated viscus", "Neglected wound, abscess, faecal peritonitis", "Over 27%"],

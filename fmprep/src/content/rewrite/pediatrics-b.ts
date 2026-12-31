@@ -1304,7 +1304,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Distribution**: **cephalocaudal** spread in measles and rubella, **centripetal** in varicella, and **palms and soles** in HFMD, rickettsia, secondary syphilis, Kawasaki and meningococcaemia. [Nelson 22e]",
           "A **non-blanching rash with fever is meningococcaemia until proved otherwise** - press a glass tumbler on the lesion; if it does not fade, give antibiotics and transfer. [NICE NG240 2024]",
           "**Measles** (Morbillivirus) spreads by airborne droplets with a **secondary attack rate over 90%**, incubation **10-14 days** and infectivity from **4 days before to 4 days after rash**; **rubella** is infectious 7 days either side of the rash; **varicella** from 1-2 days before rash until **all lesions crust**. [Park 28e]",
-          "**Burden and programme**: India gives **MR vaccine at 9-12 and 16-24 months**; NFHS-5 first-dose measles coverage was about **88%**, short of the **95%** needed for herd immunity, and the regional elimination target is **2026**. [MoHFW 2024]",
+          "**Burden and programme**: India gives **MR vaccine at 9-12 and 16-24 months**; NFHS-5 first-dose measles coverage was about **88%**, short of the **95%** needed for herd immunity, and the elimination target is **2026**, which WHO experts consider unlikely to be met. [MoHFW 2024; WHO expert view reported 2026]",
         ],
       },
       {
@@ -1401,7 +1401,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Suspected meningococcaemia before transfer**: **benzylpenicillin IM or IV - 300 mg under 1 year, 600 mg at 1-9 years, 1.2 g at 10 years and over** - or **ceftriaxone 100 mg/kg (maximum 2 g)** IV or IM; give it in the clinic, not after the ambulance. [NICE NG240 2024]",
           "**Kawasaki disease**: **IVIG 2 g/kg as a single infusion over 10-12 hours, within 10 days of fever onset** (and after day 10 if still febrile or inflamed), plus **aspirin 30-50 mg/kg/day in 4 doses** until afebrile 48-72 hours, then **3-5 mg/kg once daily for 6-8 weeks** (longer if aneurysms). [AHA 2024]",
           "**Kawasaki cautions**: defer **live vaccines (MR, varicella) for 11 months after IVIG**, give influenza vaccine to children on aspirin, and stop aspirin if the child develops influenza or varicella (Reye syndrome); IVIG-resistant cases need a second IVIG dose, steroids or infliximab, and **high-risk children (young infants, early coronary dilatation) get adjunctive steroids with the first IVIG**. [AHA 2024]",
-          "**HFMD, roseola and erythema infectiosum** need only paracetamol, fluids and oral care (**cold fluids, soft food, topical lignocaine gel 2%** before feeds in older children for painful ulcers); parvovirus aplastic crisis needs **red cell transfusion**. [Nelson 22e]",
+          "**HFMD, roseola and erythema infectiosum** need only paracetamol, fluids and oral care (**cold fluids, soft food**; **no lignocaine gel or viscous lignocaine in infants and toddlers** - swallowed drug can cause seizures and arrhythmia); parvovirus aplastic crisis needs **red cell transfusion**. [Nelson 22e; US FDA 2014]",
         ],
       },
       {
