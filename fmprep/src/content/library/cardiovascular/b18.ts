@@ -1629,7 +1629,7 @@ topics.push({
         "These age values are **not rule-out limits**. If suspicion is strong, especially in obesity or possible HFpEF, arrange an echo below them. [ESC HF 2026]",
         "**Emergency, rule out decompensated failure**: NT-proBNP under **300** or BNP under **100 pg/mL**. [ESC HF 2026]",
         "**Emergency, failure likely**: NT-proBNP over **450 under 50 years, over 900 at 50-74, over 1800 at 75 and over**. [ESC HF 2026]",
-        "**BNP has no agreed age cut-offs**, because data are insufficient. BNP 100-400 pg/mL is a grey zone; over 400 makes acute failure likely. [ESC HF 2026]",
+        "**BNP has no agreed age cut-offs**, because data are insufficient. [ESC HF 2026] BNP 100-400 pg/mL is a grey zone in casualty; over 400 makes acute failure likely. [Standard teaching]",
         "An English study of the 2023 age bands found sensitivity of **83-89%** and specificity of **64-78%**. Age bands reduce needless referrals but miss some cases. [HFA cut-off study 2025]",
         "Never mix OPD and emergency limits. **125 is for the clinic; 300 is for casualty.** [Standard teaching]"
       ]
@@ -2207,6 +2207,749 @@ topics.push({
     "Age-adjusted natriuretic peptide thresholds for a diagnosis of heart failure in the community: diagnostic accuracy study, 2025",
     "Harrison's Principles of Internal Medicine, 22nd edition, 2025",
     "Braunwald's Heart Disease, 12th edition, 2022"
+  ]
+});
+
+topics.push({
+  id: "cardiovascular-young-hypertension",
+  title: "Hypertension in Adults Under 40",
+  oneLiner: "**Young-onset hypertension** is confirmed hypertension in an adult **under 40 years**; most cases are primary and linked to **obesity, salt, alcohol and drugs**, but **secondary causes are commoner** than in older people, 10-year risk scores **underestimate lifetime risk**, and **pregnancy plans** decide the drug in women.",
+  frequency: "core",
+  keywords: [
+    "young hypertension",
+    "hypertension under 40",
+    "early-onset hypertension",
+    "isolated systolic hypertension of the young",
+    "spurious hypertension",
+    "central blood pressure",
+    "secondary hypertension",
+    "primary aldosteronism",
+    "obstructive sleep apnoea",
+    "oral contraceptive hypertension",
+    "NSAID",
+    "energy drinks",
+    "anabolic steroids",
+    "lifetime risk",
+    "PREVENT",
+    "pre-conception",
+    "labetalol",
+    "nifedipine",
+    "white-coat hypertension"
+  ],
+  sections: [
+    {
+      heading: "Definition and epidemiology",
+      points: [
+        "**Young hypertension** usually means onset at **18-39 years**. The BP cut-offs are the same as for older adults. [Standard teaching]",
+        "**ICMR 2026**: diagnose at **140/90 mmHg or more on two clinic visits**, or at one visit if BP is **160/100 or more**. [ICMR STW 2026]",
+        "An NFHS-4 analysis found hypertension in **more than 1 in 10 younger Indian adults**. Only about **half knew** and about **one-fifth sought treatment**. [NFHS-4 2015-16]",
+        "NFHS-5 put prevalence at **22.6%** in all adults, higher in men (**24.1%**) than women (**21.2%**). [NFHS-5 2019-21]",
+        "Many young patients are found by chance: a **job medical, blood donation, contraception visit, dental clinic** or a home device. [Standard teaching]",
+        "ESC 2024 suggests checking BP at least **every 3 years under age 40**, and at least **yearly from 40**. [ESC 2024]",
+        "The special-groups topic covers age, CKD and diabetes together. This topic gives the **full work-up and treatment decision for a person under 40**. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Causes and risk factors: lifestyle",
+      points: [
+        "**Obesity**, especially abdominal, is the leading driver. Use Indian limits: overweight from **BMI 23**, obesity from **25**, waist **90 cm in men and 80 cm in women**. [Standard teaching]",
+        "**Salt**: packaged snacks, instant noodles, pickle, papad and restaurant food. The goal is under **5 g salt (2 g sodium) a day**. [Standard teaching]",
+        "**Alcohol**: regular or binge drinking raises BP in proportion to intake. It is often not volunteered by young patients. [Standard teaching]",
+        "**Short sleep, night shifts, stress and inactivity** act through sympathetic drive and weight gain. [Standard teaching]",
+        "**Tobacco** in any form raises BP briefly and multiplies vascular risk. Include **vapes, hookah and gutkha** in the question. [Standard teaching]",
+        "**Family history**: onset before 60 in a parent makes primary hypertension more likely. It does **not** exclude a secondary cause. [Standard teaching]",
+        "**Early life**: low birth weight, prematurity, childhood obesity and childhood kidney infection. [Standard teaching]",
+        "**Pregnancy history**: past **pre-eclampsia or gestational hypertension** predicts early chronic hypertension. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Causes: drugs and substances to ask by name",
+      points: [
+        "**Combined oral contraceptive** and other oestrogen: BP usually falls over weeks to months after stopping. [Standard teaching]",
+        "**NSAIDs**, including shop-bought diclofenac and ibuprofen: they retain sodium and blunt ACE inhibitors, ARBs and diuretics. [Standard teaching]",
+        "**Decongestants**: pseudoephedrine and phenylephrine in cold tablets; overused xylometazoline nasal drops. [Standard teaching]",
+        "**Steroids**: tablets, joint injections, strong skin-lightening creams and unlabelled **\"herbal\" arthritis or asthma powders**. [Standard teaching]",
+        "**Gym products**: anabolic steroids, pre-workout stimulants and high-caffeine **energy drinks**. [Standard teaching]",
+        "**Psychiatric and neurological drugs**: venlafaxine, methylphenidate, atomoxetine and some migraine drugs. [Standard teaching]",
+        "**Illicit stimulants**: cocaine, amphetamine, MDMA. Think of them in sudden severe BP with agitation. [Standard teaching]",
+        "**Others**: ciclosporin, tacrolimus, erythropoietin, and **liquorice (mulethi)**, which mimics aldosterone excess with low potassium. [Standard teaching]",
+        "Stop or change the culprit when safe, and **recheck in 4-8 weeks** before starting lifelong tablets. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Pathophysiology: why young hypertension looks different",
+      points: [
+        "**Early primary hypertension** often has **raised cardiac output and fast pulse** from sympathetic drive, with near-normal vascular resistance. Resistance rises later. [Standard teaching]",
+        "This gives **diastolic or combined** hypertension in obese adults in their 30s, driven by insulin resistance, sodium retention and renin activity. [Standard teaching]",
+        "**Isolated systolic hypertension (ISH) in youth** has two routes: high stroke volume, or **stiffer aorta** than expected for age. [Standard teaching]",
+        "In healthy tall young people the pressure wave is **amplified** as it travels to the arm. Brachial systolic can be high while **central aortic pressure is normal**. This is called spurious or pseudo-systolic hypertension. [Standard teaching]",
+        "This differs from ISH in older people, in whom a **stiff aorta** raises central pressure and lowers diastolic. [Standard teaching]",
+        "**Obesity** adds leptin-driven sympathetic activity, kidney compression by fat, and aldosterone release. [Standard teaching]",
+        "**Long exposure matters**: a small rise carried for 40 years thickens the ventricle and damages kidney and brain vessels, even when 10-year risk looks low. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Classification and thresholds",
+      points: [
+        "**ESC 2024**: non-elevated under **120/70**, elevated **120-139/70-89**, hypertension **140/90 or more**. [Standard teaching]",
+        "**AHA/ACC 2025**: stage 1 is **130-139 or 80-89**; stage 2 is **140/90 or more**. [AHA/ACC 2025]",
+        "India uses **140/90** to diagnose. State which system you are using in an answer. [Standard teaching]",
+        "**Home BP 135/85 or more**, daytime ambulatory **135/85 or more**, or 24-hour ambulatory **130/80 or more** confirms hypertension. [Standard teaching]",
+        "**ISH of the young**: systolic **140 or more with diastolic under 90** in a young adult. [Standard teaching]",
+        "**White-coat hypertension**: high in clinic, normal at home. **Masked hypertension**: normal in clinic, high at home; suspect it in smokers, heavy drinkers and shift workers. [Standard teaching]",
+        "**By cause**: primary, drug or lifestyle induced, and secondary. Secondary disease was estimated at **15-30%** in hypertensive young adults in one 2025 commentary. [Rev Esp Cardiol 2025]"
+      ]
+    },
+    {
+      heading: "History in the OPD",
+      points: [
+        "Most have **no symptoms**. Do not ask only about headache. [Standard teaching]",
+        "**Confirm the reading**: caffeine, exercise, smoking, pain, full bladder, anxiety and wrong cuff size. A large arm needs a **large cuff**. [Standard teaching]",
+        "**Secondary clues**: cramps or weakness (aldosteronism), spells of headache, sweating and palpitations (phaeochromocytoma), snoring and sleepiness (OSA), frothy urine or childhood swelling (kidney). [Standard teaching]",
+        "**Women**: last period, contraception, **plan for pregnancy**, past pre-eclampsia, irregular periods and hirsutism (PCOS or Cushing). [Standard teaching]",
+        "**Men**: gym supplements, alcohol, energy drinks and **erectile dysfunction**, which may be blamed on tablets later. [Standard teaching]",
+        "**Family**: early stroke, kidney failure, polycystic kidneys, sudden death, adrenal or thyroid tumours. [Standard teaching]",
+        "**Work and money**: driver, soldier, shift worker, no regular meals, unable to buy tablets. These decide adherence. [Standard teaching]",
+        "**Mood**: anxiety about a lifelong label is common. Ask, and correct the myth that starting tablets makes the body \"addicted\". [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Examination",
+      points: [
+        "Take **three readings, one minute apart**, seated and rested, and average the last two. Measure **both arms** at the first visit. [Standard teaching]",
+        "Measure **one leg BP** if arm BP is high in anyone under 40. Leg systolic **lower than the arm** or **radio-femoral delay** suggests **coarctation**. [Standard teaching]",
+        "**Unequal arm pulses, subclavian or carotid bruit** in a young woman: **Takayasu arteritis**. [Standard teaching]",
+        "**Abdominal bruit**: renal artery stenosis, usually **fibromuscular dysplasia** in young women and Takayasu arteritis in Indian patients. [Standard teaching]",
+        "**Bilateral flank masses**: polycystic kidney disease. [Standard teaching]",
+        "**Cushing features** that discriminate: easy bruising, wide purple striae, proximal weakness. Simple obesity does not cause these. [Standard teaching]",
+        "**OSA**: neck over **40 cm**, crowded throat, sleepiness. **Thyroid**: goitre, tremor, slow reflexes. [Standard teaching]",
+        "**Fundus and heart**: haemorrhages, cotton-wool spots, papilloedema or a heaving apex show that the BP is real and long-standing. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Differential diagnosis: is it real, and what drives it?",
+      points: [
+        "**White-coat effect**: anxious, organ tests normal, home average under 135/85. [Standard teaching]",
+        "**Spurious ISH**: tall, thin, active, often male and a non-smoker; diastolic low, slow pulse, home BP normal or near normal. [Standard teaching]",
+        "**True ISH**: overweight, smoker or fast pulse, home systolic high, albuminuria or LVH. [Standard teaching]",
+        "**Primary hypertension**: gradual, family history, raised BMI, normal potassium and urine. [Standard teaching]",
+        "**Drug or substance induced**: recent onset, clear exposure, improves after stopping. [Standard teaching]",
+        "**Secondary**: sudden, severe or resistant BP, **low potassium**, abnormal urine, bruit or paroxysms. [Standard teaching]",
+        "**Hyperthyroidism, anaemia, aortic regurgitation, fever and pregnancy**: wide pulse pressure from high output, mistaken for ISH. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Investigations: for everyone under 40",
+      points: [
+        "**Confirm first** with 7-day home BP or 24-hour ambulatory BP, unless BP is severe or organs are damaged. [Standard teaching]",
+        "**Basic set**: urine dipstick and **urine albumin-creatinine ratio**, creatinine with eGFR, **sodium and potassium**, HbA1c, lipids, TSH, ECG. Add a **pregnancy test** when relevant. [Standard teaching]",
+        "**ESC 2024 advises screening for secondary causes when hypertension is diagnosed before 40**. In an **obese** young adult, start with **sleep apnoea**. [ESC 2024]",
+        "**Aldosterone-renin ratio**: now offered widely in confirmed hypertension, and most useful with low potassium, resistant BP or a strong family history. [ESC 2024]",
+        "**Renal ultrasound**: reasonable in all under 40, since kidney disease is a common cause. Add **renal Doppler or CT angiography** if there is a bruit or a creatinine rise on a RAS blocker. [Standard teaching]",
+        "**Echo**: if ECG shows LVH, there is a murmur or arm-leg difference, or treatment is uncertain in ISH. [Standard teaching]",
+        "**Do not send catecholamines or cortisol to everyone.** Order **plasma metanephrines** for spells and an **overnight 1 mg dexamethasone test** for Cushing features. [Standard teaching]",
+        "**Central BP or pulse wave analysis** can separate spurious from true ISH, but it is rarely available and not essential. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "When to hunt harder for a secondary cause",
+      points: [
+        "**Age under 30** without obesity or family history. [Standard teaching]",
+        "**BP 160/100 or more** at first diagnosis, sudden onset, or **180/110 or more with organ damage**. [Standard teaching]",
+        "**Potassium under 3.5 mmol/L** without a diuretic, or a marked fall on a low dose. [Standard teaching]",
+        "**Raised creatinine, proteinuria or haematuria.** Think of glomerulonephritis, reflux nephropathy and polycystic kidneys. [Standard teaching]",
+        "**BP above goal on three drugs**, including a diuretic, with good adherence. [Standard teaching]",
+        "**Creatinine rise over 30%** after an ACE inhibitor or ARB: suspect bilateral renal artery stenosis. [Standard teaching]",
+        "**Bruit, pulse difference, radio-femoral delay, paroxysms, cushingoid signs, or a pregnancy with severe early hypertension.** [Standard teaching]",
+        "Send these patients to a physician or hypertension clinic. For each disease in detail, see the Secondary and Resistant Hypertension topic. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "OPD treatment: lifestyle and when to start drugs",
+      points: [
+        "**Everyone** starts lifestyle change on day one. Each **kilogram lost lowers systolic BP by about 1 mmHg**; salt reduction and a DASH-style diet add about 5 mmHg or more each. [Standard teaching]",
+        "**150 minutes a week** of brisk activity plus **2-3 strength sessions**. Avoid heavy breath-holding lifts until BP is controlled. [Standard teaching]",
+        "**BP 140/90 or more, confirmed**: ICMR and ESC support drug treatment at any adult age. In low-risk grade 1, a short **3-month lifestyle trial** is a fair shared choice. [Standard teaching]",
+        "**BP 160/100 or more, organ damage, diabetes, CKD or cardiovascular disease**: start drugs **now**, with lifestyle change. [Standard teaching]",
+        "**NICE**: under 40 with grade 1 and no organ damage, **consider specialist evaluation**. It states that 10-year scores may **underestimate lifetime risk** and that trial evidence on a threshold is lacking. [NICE NG136]",
+        "**AHA/ACC 2025**: at 130-139/80-89 with 10-year **PREVENT risk under 7.5%**, add a drug if BP is still 130/80 or more after **3-6 months** of lifestyle change. [AHA/ACC 2025]",
+        "**PREVENT** also gives a **30-year risk** from age 30 to 59, which helps explain to a young person why treatment matters. [Standard teaching]",
+        "**Targets, ICMR 2026**: under **140/90**; under **130/80** with diabetes, CKD or cardiovascular disease if tolerated. [ICMR STW 2026]",
+        "ESC 2024 aims lower, at systolic **120-129** if tolerated. Young adults usually tolerate this. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "OPD treatment: isolated systolic hypertension of the young",
+      points: [
+        "**Step 1**: repeat with the correct cuff, then do **home or ambulatory BP**. [Standard teaching]",
+        "**Step 2**: look for anaemia, thyrotoxicosis, aortic regurgitation, coarctation, stimulants and pregnancy. [Standard teaching]",
+        "**Step 3**: check for **organ damage**: albuminuria, LVH on ECG or echo, fundus. [Standard teaching]",
+        "**Out-of-office BP normal, no organ damage, low risk**: lifestyle advice, **no tablets**, home BP every 6 months and clinic review yearly. [Standard teaching]",
+        "**Out-of-office BP high, or organ damage, smoking, obesity or diabetes**: treat as true hypertension. [Standard teaching]",
+        "It is not harmless as a group. Over **31 years**, ISH at a younger age carried higher cardiovascular mortality: hazard ratio **1.23 in men and 1.55 in women**. [Yano 2015]",
+        "The authors could **not** say whether drugs help this group, because it was an observational study. [Yano 2015]",
+        "In a viva say: \"I will not dismiss it, and I will not treat a single arm reading.\" [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Drug choice in men and in women not planning pregnancy",
+      points: [
+        "**ACE inhibitor or ARB** is a good first choice, since renin is often high: **telmisartan 40 mg**, losartan 50 mg or enalapril 5 mg daily. [Standard teaching]",
+        "**Add amlodipine 5 mg** early. ICMR 2026 accepts a **two-drug start from different classes** for most adults. [ICMR STW 2026]",
+        "**Third drug**: chlorthalidone 12.5 mg or indapamide SR 1.5 mg. Watch potassium, glucose and urate. [Standard teaching]",
+        "**Beta-blockers are not first line**, unless there is migraine, angina, thyrotoxicosis, AF or a fast symptomatic pulse. [Standard teaching]",
+        "**Never combine an ACE inhibitor with an ARB.** [Standard teaching]",
+        "Check **creatinine and potassium 1-2 weeks** after starting a RAS blocker. Accept a creatinine rise up to 30%. [Standard teaching]",
+        "**Any woman who could become pregnant** needs reliable contraception **recorded in the notes** before a RAS blocker is prescribed. Otherwise choose nifedipine ER or labetalol. [Standard teaching]",
+        "**Once daily, single pill, cheap generic, same time each day** gives the best chance of adherence. Review monthly until controlled. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Women: contraception, planning pregnancy and after delivery",
+      points: [
+        "**Contraception**: avoid **combined pill, patch and ring** in hypertension. **Copper or levonorgestrel IUD, implant or progestogen-only pill** are suitable. Avoid DMPA if BP is 160/100 or more. [Standard teaching]",
+        "**At the pre-conception visit**: confirm the diagnosis, look for a secondary cause, check urine albumin and creatinine, control weight and glucose, and start **folic acid**. [Standard teaching]",
+        "**Stop ACE inhibitor, ARB, spironolactone and statin** before conception or at the first missed period. RAS blockers cause **oligohydramnios, fetal kidney failure and skull defects**. [Standard teaching]",
+        "An accidental early exposure is **not** by itself a reason to end the pregnancy. Change the drug and arrange a detailed scan. [Standard teaching]",
+        "**Change to**: **labetalol 100 mg twice daily** (up to 2400 mg a day), **nifedipine ER 30-60 mg daily**, or **methyldopa 250 mg two or three times daily**. [Standard teaching]",
+        "In pregnancy with chronic hypertension, **treat when BP is 140/90 or more**. [AHA/ACC 2025]",
+        "Counsel about **low-dose aspirin** to reduce pre-eclampsia (81 mg in the USA). Indian tablets are **75 or 150 mg**, started at 12-16 weeks. [AHA/ACC 2025]",
+        "**After delivery**: BP peaks at **days 3-6**. Nifedipine, labetalol and **enalapril** suit breastfeeding. Methyldopa is best changed because of low mood. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Emergency, complications, referral and follow-up",
+      points: [
+        "**BP 180/110-120 or more with** headache and vomiting, visual loss, confusion, chest pain, breathlessness or haematuria: **hypertensive emergency**; admit. [Standard teaching]",
+        "Lower mean BP by **no more than 25% in the first hour** with IV labetalol 20 mg boluses or nicardipine 5 mg/hour. Dissection and eclampsia need faster, specific targets. [Standard teaching]",
+        "In stimulant toxicity give a **benzodiazepine first** and avoid a beta-blocker alone. In suspected phaeochromocytoma give an **alpha-blocker first**. [Standard teaching]",
+        "**Malignant hypertension** in a young adult often hides **IgA nephropathy, renal artery disease or stopped medicines**. [Standard teaching]",
+        "**Long-term harm**: LVH, heart failure, stroke in the 40s, CKD, pregnancy complications and later cognitive decline. [Standard teaching]",
+        "**Refer** for the clues listed above, pregnancy or its planning on RAS blockers, BP above goal on three drugs, or doubt about ISH. [Standard teaching]",
+        "**Follow-up**: every 2-4 weeks until controlled, then every 3-6 months. Yearly creatinine, potassium, urine albumin, glucose, lipids and weight. [Standard teaching]",
+        "If BP stays normal for a year after major weight loss or after removing the cause, a **supervised step-down** can be tried. [Standard teaching]"
+      ]
+    },
+    {
+      heading: "Prevention, latest updates and exam angle",
+      points: [
+        "**Counselling line**: \"You feel well, and that is the best time to protect your brain, heart and kidneys.\" [Standard teaching]",
+        "**Family approach**: check parents and siblings, change the household salt and oil, and cook one meal for all. [Standard teaching]",
+        "**Programme**: opportunistic screening under NP-NCD centres on **age 30 and over**, so clinics must actively look for younger patients. **Ayushman Arogya Mandirs** give tests and tablets free. [Standard teaching]",
+        "**ESC 2024**: screening for secondary causes under 40, with sleep apnoea first in the obese, and wider use of aldosterone-renin ratio. [ESC 2024]",
+        "**AHA/ACC 2025**: PREVENT replaces the older risk equations, and drugs follow after 3-6 months if low-risk stage 1 does not settle. [AHA/ACC 2025]",
+        "**ICMR May 2026**: two visits, or one visit at 160/100 or more, and combination therapy can be the default start. [ICMR STW 2026]",
+        "**NICE**: the February 2026 review added healthy-living advice for people with raised BP who are **not yet hypertensive**. [NICE NG136 2026]",
+        "**Common mistakes**: diagnosing from one job medical, missing the pill or NSAID, no leg pulse, and an ARB for a woman planning pregnancy. [Standard teaching]"
+      ]
+    }
+  ],
+  tables: [
+    {
+      heading: "Who needs drugs? Decision by BP and risk",
+      columns: [
+        "Confirmed BP and setting",
+        "First action",
+        "Drug timing"
+      ],
+      rows: [
+        [
+          "120-139/70-89, no risk factors",
+          "Lifestyle; repeat yearly",
+          "None in Indian practice"
+        ],
+        [
+          "130-139/80-89, low PREVENT risk (AHA/ACC 2025)",
+          "Lifestyle 3-6 months",
+          "Add a drug if still 130/80 or more"
+        ],
+        [
+          "140-159/90-99, no organ damage",
+          "Lifestyle; look for causes",
+          "Now, or after a trial of up to 3 months"
+        ],
+        [
+          "160/100 or more",
+          "Search for a secondary cause",
+          "Start now, usually two drugs"
+        ],
+        [
+          "Any hypertension with organ damage, diabetes, CKD or CVD",
+          "Full work-up",
+          "Start now"
+        ],
+        [
+          "ISH, normal home BP, no organ damage",
+          "Lifestyle; home BP every 6 months",
+          "None"
+        ],
+        [
+          "180/110 or more with acute organ symptoms",
+          "Admit",
+          "IV treatment"
+        ]
+      ]
+    },
+    {
+      heading: "Drug table: adults under 40",
+      columns: [
+        "Drug",
+        "Dose and route",
+        "Duration / titration",
+        "Key adverse effects / contraindications"
+      ],
+      rows: [
+        [
+          "Telmisartan",
+          "40-80 mg oral once daily",
+          "Review at 2-4 weeks",
+          "High potassium; never in pregnancy"
+        ],
+        [
+          "Enalapril",
+          "5-20 mg oral daily",
+          "Review at 2-4 weeks",
+          "Cough, angioedema; never in pregnancy; allowed in breastfeeding"
+        ],
+        [
+          "Amlodipine",
+          "5-10 mg oral once daily",
+          "Review at 2-4 weeks",
+          "Ankle oedema"
+        ],
+        [
+          "Chlorthalidone",
+          "12.5-25 mg oral once daily",
+          "Third drug",
+          "Low potassium and sodium, gout"
+        ],
+        [
+          "Labetalol",
+          "100-200 mg oral twice daily, maximum 2400 mg a day",
+          "Pregnancy or planning",
+          "Asthma, heart block, postural fall"
+        ],
+        [
+          "Nifedipine ER",
+          "30-60 mg oral daily, maximum 120 mg",
+          "Pregnancy or planning",
+          "Headache, oedema"
+        ],
+        [
+          "Methyldopa",
+          "250 mg oral 2-3 times daily, maximum 3 g a day",
+          "Pregnancy",
+          "Drowsiness, low mood, hepatitis"
+        ],
+        [
+          "Spironolactone",
+          "25-50 mg oral daily",
+          "Aldosteronism or fourth drug",
+          "High potassium, gynaecomastia; not in pregnancy"
+        ]
+      ]
+    },
+    {
+      heading: "Secondary cause: clue and first test",
+      columns: [
+        "Cause",
+        "Clue in a young adult",
+        "First test"
+      ],
+      rows: [
+        [
+          "Kidney disease",
+          "Frothy urine, childhood swelling",
+          "Urine albumin, creatinine, ultrasound"
+        ],
+        [
+          "Primary aldosteronism",
+          "Low potassium, resistant BP",
+          "Aldosterone-renin ratio"
+        ],
+        [
+          "Obstructive sleep apnoea",
+          "Obese, snoring, sleepy",
+          "STOP-Bang, sleep study"
+        ],
+        [
+          "Fibromuscular dysplasia",
+          "Woman 20-50, bruit, headache",
+          "CT or MR renal angiography"
+        ],
+        [
+          "Takayasu arteritis",
+          "Weak arm pulse, raised ESR",
+          "CT or MR aortography"
+        ],
+        [
+          "Coarctation",
+          "Radio-femoral delay",
+          "Arm-leg BP, echo"
+        ],
+        [
+          "Phaeochromocytoma",
+          "Headache, sweating, palpitations in spells",
+          "Plasma or urine metanephrines"
+        ],
+        [
+          "Cushing syndrome",
+          "Bruising, purple striae, weak thighs",
+          "1 mg overnight dexamethasone test"
+        ],
+        [
+          "Thyroid disease",
+          "Tremor or slow reflexes",
+          "TSH"
+        ]
+      ]
+    },
+    {
+      heading: "Isolated systolic hypertension: young versus older",
+      columns: [
+        "Feature",
+        "Spurious ISH of the young",
+        "True ISH of the young",
+        "ISH of older people"
+      ],
+      rows: [
+        [
+          "Typical person",
+          "Tall, thin, active",
+          "Overweight, smoker, fast pulse",
+          "Over 60 years"
+        ],
+        [
+          "Mechanism",
+          "Wave amplified on the way to the arm",
+          "High stroke volume or early stiffness",
+          "Stiff aorta"
+        ],
+        [
+          "Central pressure",
+          "Normal",
+          "High",
+          "High"
+        ],
+        [
+          "Home BP",
+          "Normal or near normal",
+          "High",
+          "High"
+        ],
+        [
+          "Organ damage",
+          "Absent",
+          "May be present",
+          "Common"
+        ],
+        [
+          "Treatment",
+          "Lifestyle and review",
+          "Lifestyle and drugs",
+          "Drugs, start low"
+        ]
+      ]
+    },
+    {
+      heading: "Substances that raise BP",
+      columns: [
+        "Group",
+        "Examples",
+        "What to do"
+      ],
+      rows: [
+        [
+          "Hormones",
+          "Combined pill, steroids, anabolic steroids",
+          "Change to non-oestrogen contraception; taper steroids"
+        ],
+        [
+          "Pain and cold remedies",
+          "Diclofenac, ibuprofen, pseudoephedrine",
+          "Paracetamol, saline nasal drops"
+        ],
+        [
+          "Stimulants",
+          "Energy drinks, cocaine, methylphenidate",
+          "Stop or review with the prescriber"
+        ],
+        [
+          "Mental health drugs",
+          "Venlafaxine",
+          "Lower dose or change to an SSRI"
+        ],
+        [
+          "Immune drugs",
+          "Ciclosporin, tacrolimus",
+          "Specialist review; amlodipine"
+        ],
+        [
+          "Traditional products",
+          "Liquorice, unlabelled powders",
+          "Stop; check potassium"
+        ]
+      ]
+    }
+  ],
+  redFlags: [
+    "BP 180/110 mmHg or more with headache and vomiting, visual loss, confusion, chest pain or breathlessness.",
+    "Flame haemorrhages, cotton-wool spots or papilloedema at any age.",
+    "Pregnant or recently delivered woman with BP 160/110 mmHg or more - treat within 30-60 minutes.",
+    "Potassium under 3.0 mmol/L, or muscle weakness, with hypertension.",
+    "Haematuria, heavy proteinuria or rising creatinine in a young hypertensive.",
+    "Unequal pulses, radio-femoral delay, or tearing chest or back pain.",
+    "Spells of headache, sweating and palpitations with very high BP - no beta-blocker alone.",
+    "A positive pregnancy test while on an ACE inhibitor, ARB or spironolactone."
+  ],
+  pearls: [
+    "Under 40, ask four Ps: **Pill, Painkillers, Powders and Pregnancy plans**.",
+    "**Every young hypertensive deserves a femoral pulse and a potassium.**",
+    "Obese and under 40: look for **sleep apnoea first**.",
+    "ISH in a tall thin youth: **trust the home BP**, not one arm reading.",
+    "**10-year risk is low, lifetime risk is high**: do not be falsely reassured.",
+    "**No RAS blocker without a contraception note.**",
+    "Pregnancy-safe trio: **\"Lovely New Mother\"** - Labetalol, Nifedipine, Methyldopa.",
+    "Normal potassium does **not** exclude primary aldosteronism."
+  ],
+  mcqs: [
+    {
+      id: "cardiovascular-young-hypertension-q1",
+      stem: "A 29-year-old teacher with BP 150/96 mmHg takes telmisartan and now wants to conceive. What is the best plan?",
+      options: [
+        "Continue telmisartan until 12 weeks of pregnancy",
+        "Change to enalapril",
+        "Change to labetalol or extended-release nifedipine before conception",
+        "Stop all treatment until delivery"
+      ],
+      answer: 2,
+      explanation: "RAS blockers can cause fetal kidney failure and oligohydramnios, so she should change before conception to labetalol, nifedipine ER or methyldopa. Enalapril is also a RAS blocker. Stopping all treatment leaves BP above 140/90, the level at which treatment is advised.",
+      difficulty: "easy"
+    },
+    {
+      id: "cardiovascular-young-hypertension-q2",
+      stem: "A tall, thin 21-year-old athlete has clinic BP 146/72 mmHg. Home BP averages 122/70 mmHg. ECG, urine albumin and femoral pulses are normal. What next?",
+      options: [
+        "Lifestyle advice and periodic home BP review, without drugs",
+        "Start amlodipine 5 mg",
+        "Start atenolol 50 mg",
+        "Urgent renal angiography"
+      ],
+      answer: 0,
+      explanation: "Normal home BP with no organ damage in a tall thin youth fits amplified brachial pressure or white-coat effect, so he needs advice and review. Drugs are not indicated by one clinic reading, and angiography needs a clue such as a bruit or kidney impairment.",
+      difficulty: "moderate"
+    },
+    {
+      id: "cardiovascular-young-hypertension-q3",
+      stem: "A 36-year-old obese man snores and is sleepy. BP is 154/98 mmHg, potassium 4.1 mmol/L, urine normal. According to ESC 2024 advice, which secondary cause should be assessed first?",
+      options: [
+        "Phaeochromocytoma",
+        "Coarctation of the aorta",
+        "Cushing syndrome",
+        "Obstructive sleep apnoea"
+      ],
+      answer: 3,
+      explanation: "For obese young adults the first step is to evaluate sleep apnoea, and he has typical symptoms. Phaeochromocytoma needs spells, coarctation needs a pulse or leg BP difference, and Cushing syndrome needs bruising, purple striae or proximal weakness.",
+      difficulty: "moderate"
+    },
+    {
+      id: "cardiovascular-young-hypertension-q4",
+      stem: "A 33-year-old woman has BP 168/104 mmHg, potassium 3.0 mmol/L without any drug, and normal creatinine. Which is the best next test?",
+      options: [
+        "Serum uric acid",
+        "Aldosterone-renin ratio",
+        "Urinary VMA once",
+        "Exercise stress test"
+      ],
+      answer: 1,
+      explanation: "Hypertension with unprovoked low potassium suggests primary aldosteronism, and the aldosterone-renin ratio is the screening test, ideally after potassium is corrected. Uric acid and stress testing do not find the cause, and VMA is a less sensitive test for a tumour she has no symptoms of.",
+      difficulty: "hard"
+    },
+    {
+      id: "cardiovascular-young-hypertension-q5",
+      stem: "A 34-year-old man has confirmed BP 136/86 mmHg, no diabetes, CKD or organ damage, and 10-year PREVENT risk of 1.5%. What does AHA/ACC 2025 advise?",
+      options: [
+        "Start two drugs today",
+        "Lifestyle change for 3-6 months, then add a drug if BP is still 130/80 or more",
+        "No action because the 10-year risk is low",
+        "Refer for renal denervation"
+      ],
+      answer: 1,
+      explanation: "He has stage 1 hypertension with PREVENT risk under 7.5%, so lifestyle comes first, with a drug if BP stays at or above 130/80 after 3-6 months. Two drugs suit stage 2. Ignoring him overlooks lifetime risk, and denervation is for selected resistant cases.",
+      difficulty: "hard"
+    }
+  ],
+  theory: [
+    {
+      id: "cardiovascular-young-hypertension-t1",
+      paper: "I",
+      kind: "long",
+      marks: 10,
+      minutes: 18,
+      frequency: "common",
+      question: "A 32-year-old man has BP 156/100 mmHg at a job medical examination. Discuss your evaluation, when you would suspect secondary hypertension, and your management plan.",
+      openingLines: [
+        "Hypertension under 40 must first be confirmed, then examined for lifestyle, drug and secondary causes.",
+        "Most cases are primary, but secondary causes are commoner than in older adults and 10-year risk scores underestimate lifetime risk."
+      ],
+      answer: [
+        {
+          heading: "Confirm",
+          points: [
+            "Correct cuff, three readings, both arms.",
+            "Second visit plus home BP (135/85 or more) or ambulatory BP."
+          ]
+        },
+        {
+          heading: "History and examination",
+          points: [
+            "Salt, alcohol, sleep, NSAIDs, steroids, gym products, stimulants.",
+            "Snoring, cramps, spells, frothy urine and family history.",
+            "BMI, waist, femoral pulses, leg BP, bruits, fundus."
+          ]
+        },
+        {
+          heading: "Investigations",
+          points: [
+            "Urine albumin-creatinine ratio, creatinine, potassium, HbA1c, lipids, TSH, ECG.",
+            "Renal ultrasound and aldosterone-renin ratio; sleep study if obese and snoring."
+          ]
+        },
+        {
+          heading: "Suspect secondary disease if",
+          points: [
+            "Under 30 without risk factors, BP 160/100 or more, sudden onset.",
+            "Potassium under 3.5, abnormal urine, bruit, pulse delay, paroxysms.",
+            "Uncontrolled on three drugs or creatinine rise over 30% on a RAS blocker."
+          ]
+        },
+        {
+          heading: "Management",
+          points: [
+            "Lifestyle: salt under 5 g, weight loss, 150 minutes of exercise, limit alcohol.",
+            "His diastolic of 100 mmHg is grade 2, so once confirmed start drugs now: telmisartan 40 mg plus amlodipine 5 mg.",
+            "A 3-month lifestyle trial alone suits only low-risk grade 1 (140-159/90-99).",
+            "Target under 140/90 (ICMR); systolic 120-129 if tolerated (ESC)."
+          ]
+        },
+        {
+          heading: "Follow-up",
+          points: [
+            "Every 2-4 weeks until controlled, then 3-6 monthly.",
+            "Potassium and creatinine 1-2 weeks after the RAS blocker.",
+            "Screen the family and discuss lifetime risk."
+          ]
+        }
+      ],
+      mustDraw: [
+        "Flow chart: BP raised under 40",
+        "Table: secondary cause, clue and test"
+      ],
+      markSplit: [
+        {
+          part: "Confirmation and assessment",
+          marks: 3
+        },
+        {
+          part: "Secondary causes",
+          marks: 3
+        },
+        {
+          part: "Management",
+          marks: 3
+        },
+        {
+          part: "Follow-up",
+          marks: 1
+        }
+      ],
+      keywords: [
+        "home BP",
+        "under 40",
+        "secondary hypertension",
+        "potassium",
+        "lifetime risk"
+      ]
+    },
+    {
+      id: "cardiovascular-young-hypertension-t2",
+      paper: "I",
+      kind: "short-note",
+      marks: 5,
+      minutes: 9,
+      frequency: "common",
+      question: "Write a short note on the management of a hypertensive woman planning pregnancy.",
+      openingLines: [
+        "Pre-conception care aims to control BP with safe drugs, find secondary disease and reduce the risk of pre-eclampsia.",
+        "ACE inhibitors, ARBs and spironolactone must be stopped before conception or as soon as pregnancy is recognised."
+      ],
+      answer: [
+        {
+          heading: "Assess",
+          points: [
+            "Confirm BP; check urine albumin, creatinine, potassium, glucose and ECG.",
+            "Look for a secondary cause and past pre-eclampsia."
+          ]
+        },
+        {
+          heading: "Change drugs",
+          points: [
+            "Labetalol 100 mg twice daily, nifedipine ER 30-60 mg daily or methyldopa 250 mg two or three times daily.",
+            "Use contraception until BP is controlled on a safe drug."
+          ]
+        },
+        {
+          heading: "Prepare",
+          points: [
+            "Folic acid, weight, salt and tobacco advice.",
+            "Low-dose aspirin from 12-16 weeks."
+          ]
+        },
+        {
+          heading: "During and after pregnancy",
+          points: [
+            "Treat at 140/90 or more; urgent care at 160/110 or more.",
+            "BP peaks on days 3-6 after delivery; enalapril is allowed in breastfeeding."
+          ]
+        }
+      ],
+      mustDraw: [
+        "Table: antihypertensives to stop and to use"
+      ],
+      markSplit: [
+        {
+          part: "Assessment",
+          marks: 1
+        },
+        {
+          part: "Drug change",
+          marks: 2
+        },
+        {
+          part: "Preparation and aspirin",
+          marks: 1
+        },
+        {
+          part: "Follow-through",
+          marks: 1
+        }
+      ],
+      keywords: [
+        "pre-conception",
+        "labetalol",
+        "nifedipine",
+        "aspirin",
+        "RAS blocker"
+      ]
+    }
+  ],
+  references: [
+    "2024 ESC Guidelines for the management of elevated blood pressure and hypertension. European Heart Journal, 2024",
+    "2025 AHA/ACC multisociety Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults, 2025",
+    "ICMR Standard Treatment Workflow: Hypertension in Adults, May 2026",
+    "NICE guideline NG136: Hypertension in adults: diagnosis and management",
+    "Yano Y et al. Isolated systolic hypertension in young and middle-aged adults and 31-year risk for cardiovascular mortality. JACC, 2015",
+    "Harrison's Principles of Internal Medicine, 22nd edition, 2025"
   ]
 });
 

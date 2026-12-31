@@ -1,7 +1,7 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
-"preventive-salt-sugar-transfat-nutrition-label": {
+  "preventive-salt-sugar-transfat-nutrition-label": {
     checked: "2026-12",
     updated: [
       "Supreme Court, November 2026 (2026 INSC 1275): FSSAI directed to bring mandatory red hexagon front-of-pack warnings; check the final rule",
@@ -187,6 +187,205 @@ const revision: RevisionSet = {
         "Rock salt is still salt.",
         "Rotate, reduce, do not reheat oil.",
         "Potassium salt and CKD do not mix.",
+      ],
+    },
+  },
+  "preventive-road-safety": {
+    checked: "2026-12",
+    updated: [
+      "MoRTH report for 2025: 1,84,769 deaths, highest on record; two-wheelers 47.7%",
+      "PM RAHAT, February 2026: new name of the cashless scheme; Rs 1.5 lakh for 7 days, dial 112",
+      "Rah-Veer, April 2025: reward Rs 25,000 for golden-hour help",
+      "Draft rule, December 2026: two helmets with each new two-wheeler and ABS from April 2028; not yet law",
+    ],
+    master: {
+      heading: "Road traffic injuries in one table",
+      columns: ["Heading", "What to write"],
+      rows: [
+        ["Definition", "Injury from a crash on a public road with a moving vehicle; death within 30 days"],
+        ["India 2025", "5.04 lakh crashes, 1.85 lakh deaths, 506 a day"],
+        ["Victims", "Two-wheelers 47.7%, pedestrians 20.4%"],
+        ["Risk factors", "Speed (about 70% of deaths), alcohol, phone, no helmet or belt, poor roads"],
+        ["Haddon matrix", "Pre-crash, crash, post-crash x host, vehicle, physical and social environment"],
+        ["Safe System", "Safe roads, speeds, vehicles, users and post-crash care"],
+        ["4 Es", "Education, Enforcement, Engineering, Emergency care"],
+        ["Protection", "Helmet cuts deaths about 40%; seat belt about half in front seats"],
+        ["Law", "129 helmet, 185 alcohol 30 mg/100 mL, 134A Good Samaritan, 162 cashless, 199A juvenile"],
+        ["PM RAHAT", "Rs 1.5 lakh, 7 days, any road, designated hospital, dial 112"],
+        ["Black spot", "500 m, 3 years, 5 fatal or grievous crashes or 10 deaths"],
+        ["Family physician", "Fitness to drive, counselling, first aid training, register, PTSD screening"],
+      ],
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "From roadside to cashless care",
+        steps: [
+          { label: "Make scene safe and call 112", detail: "108 or 1033 also work; any bystander can call" },
+          { label: "Stop bleeding, open airway", detail: "Do not remove helmet unless breathing is blocked", tone: "warn" },
+          { label: "Right hospital within the golden hour", detail: "Phone ahead; good Samaritan may leave" },
+          { label: "Treat first, then paperwork", detail: "ABCDE; tranexamic acid 1 g within 3 hours if bleeding", tone: "decision" },
+          { label: "Register under PM RAHAT", detail: "Police confirm on eDAR; hospital claims on TMS" },
+          { label: "Cashless care", detail: "Up to Rs 1.5 lakh for 7 days", tone: "good" },
+        ],
+      },
+      {
+        kind: "cycle",
+        heading: "Black-spot correction",
+        steps: [
+          { label: "Identify", detail: "500 m, 3 years, 5 serious crashes or 10 deaths" },
+          { label: "Visit and draw collisions", detail: "Police, PWD and health together" },
+          { label: "Quick fixes", detail: "Signs, rumble strips, lights, close median gaps" },
+          { label: "Permanent fixes", detail: "Junction redesign, underpass, barrier" },
+          { label: "Evaluate", detail: "Three-year count with a comparison site", tone: "good" },
+        ],
+      },
+      {
+        kind: "compare",
+        heading: "Haddon matrix in brief",
+        columns: ["Phase", "Host", "Vehicle", "Environment"],
+        rows: [
+          ["Pre-crash", "Sober, rested", "Brakes, ABS", "Lights, footpath, speed law"],
+          ["Crash", "Helmet, belt", "Airbag", "Barrier, enforcement"],
+          ["Post-crash", "First-aid skill", "Easy extrication", "Ambulance, PM RAHAT, Good Samaritan"],
+        ],
+      },
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Say road traffic **injury**, not accident, because it is preventable.",
+            "India 2025: **1,84,769 deaths**, about 506 a day.",
+            "Two-wheeler users are **47.7%** of deaths and pedestrians 20.4%.",
+            "Worldwide it is the leading killer at 5-29 years.",
+          ],
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "**Speed** is linked to about 70% of Indian road deaths.",
+            "Host: young men, alcohol, phone, fatigue, no helmet.",
+            "Vehicle: bad brakes, overloading, no reflectors.",
+            "Environment: mixed traffic, poor light, weak enforcement.",
+          ],
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Energy rises with the **square of speed**.",
+            "A helmet spreads force and lengthens stopping time.",
+            "Deaths have three peaks: minutes, hours and weeks.",
+            "The second peak is where **golden hour** care saves lives.",
+          ],
+        },
+        {
+          title: "Classification that matters",
+          points: [
+            "**Haddon matrix**: three phases by host, vehicle and environment.",
+            "Pre-crash stops the event; crash reduces injury; post-crash reduces death.",
+            "**Safe System**: roads, speeds, vehicles, users and post-crash care.",
+            "4 Es: Education, Enforcement, Engineering, Emergency care.",
+          ],
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Black spot: **500 m, 3 years, 5 serious crashes or 10 deaths**.",
+            "eDAR collects crash data with GPS.",
+            "Rates: deaths per lakh population, per 10,000 vehicles, per 100 crashes.",
+            "Regression to the mean can fake success after repairs.",
+          ],
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Counsel on a strapped ISI helmet for rider and pillion.",
+            "Seat belts in all seats; child seat in the rear.",
+            "Child 9 months to 4 years on a two-wheeler: helmet, harness, under 40 km/h.",
+            "Legal alcohol limit is **30 mg per 100 mL** of blood.",
+            "Warn about sedating drugs and record it.",
+          ],
+        },
+        {
+          title: "Inpatient / emergency care",
+          points: [
+            "Call **112**, control bleeding, open the airway, protect the neck.",
+            "Tranexamic acid 1 g IV within **3 hours** if bleeding.",
+            "Treat first; police papers come later.",
+            "**PM RAHAT** pays up to Rs 1.5 lakh for 7 days.",
+            "Stabilisation cover is 24 hours, or 48 hours if life-threatening.",
+          ],
+        },
+        {
+          title: "Special groups",
+          points: [
+            "Epilepsy bars a driving licence in India.",
+            "Pregnancy: lap belt below the bump; check after any crash.",
+            "Commercial drivers: screen vision, BP, glucose and sleep apnoea.",
+            "Juvenile driver: guardian or owner is punished under **Section 199A**.",
+          ],
+        },
+        {
+          title: "Referral and follow-up",
+          points: [
+            "Refer head, neck, chest, abdominal, pelvic and long bone injury.",
+            "Screen for stress disorder and depression at 1 and 3 months.",
+            "**Section 134A** protects the Good Samaritan.",
+            "Hit-and-run: Rs 2 lakh for death, Rs 50,000 for grievous hurt.",
+          ],
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "The cashless scheme became **PM RAHAT** in February 2026.",
+            "Rah-Veer reward is **Rs 25,000** since April 2025.",
+            "Two-helmet and ABS rules are still a draft in December 2026.",
+          ],
+        },
+      ],
+      tables: [
+        {
+          heading: "Drugs in the first hour",
+          columns: ["Drug", "Dose and route", "Duration", "Key side effects / cautions"],
+          rows: [
+            ["Tranexamic acid", "1 g IV over 10 min, then 1 g over 8 h", "Start within 3 h", "Harm if late"],
+            ["Crystalloid", "250 mL IV boluses", "To radial pulse", "Early blood in shock"],
+            ["Fentanyl", "25-50 microgram IV", "Every 5-10 min to comfort", "Low BP, slow breathing"],
+            ["Td vaccine", "0.5 mL IM", "If due", "Add immunoglobulin 250 IU if unimmunised, dirty wound"],
+          ],
+        },
+        {
+          heading: "Motor Vehicles Act sections",
+          columns: ["Section", "Subject", "Key point"],
+          rows: [
+            ["129", "Helmet", "Above 4 years"],
+            ["134A", "Good Samaritan", "No liability"],
+            ["161", "Hit and run", "Rs 2 lakh, Rs 50,000"],
+            ["162", "Cashless care", "PM RAHAT"],
+            ["185", "Alcohol", "30 mg/100 mL"],
+            ["199A", "Juvenile", "Guardian liable"],
+          ],
+        },
+        {
+          heading: "India in two years",
+          columns: ["Measure", "2024", "2025"],
+          rows: [
+            ["Crashes", "4,87,707", "5,03,945"],
+            ["Deaths", "1,77,175", "1,84,769"],
+            ["Per day", "485", "506"],
+          ],
+        },
+      ],
+      remember: [
+        "**500-3-5-10** for a black spot.",
+        "1.5 lakh, 7 days, any road, dial 112.",
+        "134A protects, 162 pays, 185 punishes alcohol.",
+        "Energy rises with speed squared.",
+        "An unstrapped helmet is a hat.",
+        "Passive protection beats advice.",
+        "Treat first, police papers later.",
       ],
     },
   },

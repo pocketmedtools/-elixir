@@ -1163,9 +1163,418 @@ const revision: RevisionSet = {
         "125 in clinic, 300 in casualty.",
         "Clinic 125-250-500; emergency 450-900-1800.",
         "On ARNI, pick the one with N: NT-proBNP.",
-        "Fat hides failure; AF and CKD exaggerate it.",
+        "Obesity hides failure; AF and CKD exaggerate it.",
         "0.04 ng/mL is 40 ng/L.",
         "In CKD, change matters more than the number."
+      ]
+    }
+  },
+  "cardiovascular-young-hypertension": {
+    checked: "2026-12",
+    updated: [
+      "ESC 2024: screen for secondary causes when hypertension is diagnosed before 40; start with sleep apnoea if obese.",
+      "AHA/ACC 2025: PREVENT risk; low-risk stage 1 gets a drug if BP is still 130/80 or more after 3-6 months.",
+      "ICMR STW May 2026: diagnose on two visits, or one visit at 160/100 or more; two-drug start can be the default.",
+      "NICE NG136 review, February 2026: healthy-living advice for raised BP below the diagnostic level."
+    ],
+    master: {
+      heading: "Hypertension under 40 in one table",
+      columns: [
+        "Heading",
+        "What to write"
+      ],
+      rows: [
+        [
+          "Definition",
+          "Confirmed 140/90 or more at age 18-39"
+        ],
+        [
+          "Burden",
+          "Over 1 in 10 younger Indian adults; half unaware"
+        ],
+        [
+          "Lifestyle causes",
+          "Obesity, salt, alcohol, poor sleep, inactivity"
+        ],
+        [
+          "Drug causes",
+          "Pill, NSAIDs, decongestants, steroids, stimulants"
+        ],
+        [
+          "Secondary causes",
+          "Kidney, aldosteronism, OSA, FMD, Takayasu, coarctation"
+        ],
+        [
+          "Must examine",
+          "Femoral pulses, both arms, leg BP, bruits, fundus"
+        ],
+        [
+          "Basic tests",
+          "Urine albumin, creatinine, potassium, HbA1c, lipids, TSH, ECG"
+        ],
+        [
+          "Extra tests",
+          "Aldosterone-renin ratio, renal ultrasound, sleep study"
+        ],
+        [
+          "ISH of the young",
+          "Decide by home BP and organ damage"
+        ],
+        [
+          "Start drugs now",
+          "160/100 or more, organ damage, diabetes, CKD, CVD"
+        ],
+        [
+          "Drugs",
+          "Telmisartan plus amlodipine; chlorthalidone third"
+        ],
+        [
+          "Target",
+          "Under 140/90; 130/80 in high risk (ICMR)"
+        ],
+        [
+          "Planning pregnancy",
+          "Labetalol, nifedipine ER, methyldopa"
+        ],
+        [
+          "Emergency",
+          "180/110-120 with acute organ damage: admit"
+        ]
+      ]
+    },
+    flows: [
+      {
+        kind: "flow",
+        heading: "High BP in an adult under 40",
+        steps: [
+          {
+            label: "Repeat correctly, right cuff, both arms",
+            detail: "Then home or ambulatory BP"
+          },
+          {
+            label: "Home average 135/85 or more?",
+            detail: "No: white-coat, review yearly",
+            tone: "decision"
+          },
+          {
+            label: "Ask about pill, NSAIDs, stimulants, alcohol",
+            detail: "Stop and recheck in 4-8 weeks"
+          },
+          {
+            label: "Femoral pulses, urine, creatinine, potassium",
+            detail: "ECG, HbA1c, lipids, TSH"
+          },
+          {
+            label: "Any clue to a secondary cause?",
+            detail: "Targeted test and referral",
+            tone: "warn"
+          },
+          {
+            label: "Under 160/100 and low risk",
+            detail: "Lifestyle for up to 3 months"
+          },
+          {
+            label: "160/100 or more, or organ damage",
+            detail: "Start two drugs now",
+            tone: "good"
+          }
+        ]
+      },
+      {
+        kind: "branch",
+        heading: "Isolated systolic hypertension of the young",
+        root: "Systolic 140 or more, diastolic under 90",
+        arms: [
+          {
+            label: "Home BP normal, no organ damage",
+            tone: "good",
+            steps: [
+              "Likely spurious or white-coat",
+              "Lifestyle advice, no tablets",
+              "Home BP every 6 months, clinic yearly"
+            ]
+          },
+          {
+            label: "Home BP high or organ damage",
+            tone: "warn",
+            steps: [
+              "True hypertension",
+              "Look for a secondary cause",
+              "Lifestyle plus drugs"
+            ]
+          },
+          {
+            label: "Wide pulse pressure with another illness",
+            tone: "decision",
+            steps: [
+              "Check anaemia, thyroid, aortic regurgitation",
+              "Pregnancy test when relevant",
+              "Treat the cause"
+            ]
+          }
+        ]
+      },
+      {
+        kind: "ladder",
+        heading: "Woman on an ARB who wants a baby",
+        steps: [
+          {
+            label: "Confirm BP and find the cause",
+            detail: "Urine albumin, creatinine, potassium"
+          },
+          {
+            label: "Stop ARB, ACE inhibitor, spironolactone, statin",
+            detail: "Before conception",
+            tone: "warn"
+          },
+          {
+            label: "Start labetalol or nifedipine ER",
+            detail: "100 mg twice daily or 30 mg daily"
+          },
+          {
+            label: "Folic acid, weight and tobacco advice",
+            detail: "Contraception until BP is controlled"
+          },
+          {
+            label: "Low-dose aspirin at 12-16 weeks",
+            detail: "Reduces pre-eclampsia"
+          },
+          {
+            label: "Treat at 140/90 or more",
+            detail: "Watch days 3-6 after delivery",
+            tone: "good"
+          }
+        ]
+      }
+    ],
+    notes: {
+      sections: [
+        {
+          title: "Definition and key facts",
+          points: [
+            "Confirmed BP of **140/90 or more** at 18-39 years.",
+            "**ICMR 2026**: two visits, or one visit at 160/100 or more.",
+            "More than **1 in 10** younger Indian adults; about half are unaware.",
+            "**10-year risk** looks low, but lifetime risk is high.",
+            "Check BP at least every **3 years** under 40."
+          ]
+        },
+        {
+          title: "Causes and risk factors",
+          points: [
+            "Lifestyle: **obesity, salt, alcohol**, poor sleep and inactivity.",
+            "Drugs: **combined pill, NSAIDs**, decongestants and steroids.",
+            "Gym and street: anabolic steroids, **energy drinks**, cocaine.",
+            "Secondary: **kidney disease**, aldosteronism and sleep apnoea.",
+            "Vascular: fibromuscular dysplasia, **Takayasu** and coarctation."
+          ]
+        },
+        {
+          title: "Pathophysiology",
+          points: [
+            "Early disease has high **sympathetic drive** and cardiac output.",
+            "Obesity adds sodium retention and aldosterone.",
+            "In tall thin youths the pulse wave is **amplified** at the arm.",
+            "Their **central aortic pressure** may be normal."
+          ]
+        },
+        {
+          title: "Clinical features",
+          points: [
+            "Most have **no symptoms**.",
+            "Ask about cramps, spells, **snoring** and frothy urine.",
+            "Ask every woman about **contraception and pregnancy plans**.",
+            "Feel **femoral pulses**, compare both arms and measure leg BP.",
+            "Listen for bruits and check the **fundus**."
+          ]
+        },
+        {
+          title: "Investigations",
+          points: [
+            "Confirm with **home BP (135/85 or more)** or ambulatory BP.",
+            "Test urine albumin, creatinine, **potassium**, HbA1c, lipids, TSH and ECG.",
+            "ESC 2024: look for **secondary causes** under 40.",
+            "Obese patients: assess **sleep apnoea** first.",
+            "**Aldosterone-renin ratio**: a normal potassium does not exclude aldosteronism.",
+            "Order metanephrines or cortisol tests only for **clues**."
+          ]
+        },
+        {
+          title: "Treatment - first line",
+          points: [
+            "Salt under **5 g** daily, weight loss and 150 minutes of weekly exercise.",
+            "Remove the **offending drug** and recheck in 4-8 weeks.",
+            "Low-risk 140-159/90-99: drugs now, or after up to **3 months** of lifestyle.",
+            "BP **160/100 or more** or organ damage: start drugs now.",
+            "Start **telmisartan 40 mg**, usually with amlodipine 5 mg."
+          ]
+        },
+        {
+          title: "Treatment - next steps",
+          points: [
+            "Third drug: **chlorthalidone 12.5 mg**.",
+            "Never combine an **ACE inhibitor with an ARB**.",
+            "Beta-blocker only for a **specific reason**, such as migraine or AF.",
+            "Check potassium and creatinine **1-2 weeks** after a RAS blocker.",
+            "Target **under 140/90**, or under 130/80 in high-risk patients (ICMR)."
+          ]
+        },
+        {
+          title: "Special groups",
+          points: [
+            "**ISH of the young**: normal home BP and no organ damage means no tablets.",
+            "**Planning pregnancy**: labetalol, nifedipine ER or methyldopa.",
+            "Stop **ARB, ACE inhibitor and spironolactone** before conception.",
+            "Avoid the **combined pill**; use an IUD or progestogen-only pill.",
+            "After delivery, BP peaks on **days 3-6**."
+          ]
+        },
+        {
+          title: "Complications and red flags",
+          points: [
+            "**180/110-120 with organ symptoms**: admit; lower by up to 25% in the first hour.",
+            "Pregnant with **160/110 or more**: treat within 30-60 minutes.",
+            "**Papilloedema or haemorrhages**: malignant hypertension.",
+            "Low potassium, haematuria, bruit or pulse delay: **refer**."
+          ]
+        },
+        {
+          title: "Latest updates",
+          points: [
+            "**ESC 2024**: secondary screening under 40, sleep apnoea first if obese.",
+            "**AHA/ACC 2025**: low-risk stage 1 gets a drug after 3-6 months.",
+            "**ICMR 2026**: two-drug start can be the default.",
+            "**Yano 2015**: ISH raised 31-year risk, more in women."
+          ]
+        }
+      ],
+      tables: [
+        {
+          heading: "Doses to remember",
+          columns: [
+            "Drug",
+            "Dose and route",
+            "Duration",
+            "Key side effects / cautions"
+          ],
+          rows: [
+            [
+              "Telmisartan",
+              "40-80 mg oral daily",
+              "Long term",
+              "High potassium; not in pregnancy"
+            ],
+            [
+              "Amlodipine",
+              "5-10 mg oral daily",
+              "Long term",
+              "Ankle oedema"
+            ],
+            [
+              "Chlorthalidone",
+              "12.5-25 mg oral daily",
+              "Long term",
+              "Low potassium, gout"
+            ],
+            [
+              "Labetalol",
+              "100-200 mg oral twice daily",
+              "Planning or pregnant",
+              "Avoid in asthma"
+            ],
+            [
+              "Nifedipine ER",
+              "30-60 mg oral daily",
+              "Planning or pregnant",
+              "Headache, oedema"
+            ],
+            [
+              "Methyldopa",
+              "250 mg oral 2-3 times daily",
+              "Pregnancy",
+              "Low mood, drowsiness"
+            ]
+          ]
+        },
+        {
+          heading: "Secondary cause and first test",
+          columns: [
+            "Cause",
+            "Clue",
+            "Test"
+          ],
+          rows: [
+            [
+              "Kidney disease",
+              "Frothy urine",
+              "Urine albumin, ultrasound"
+            ],
+            [
+              "Aldosteronism",
+              "Low potassium",
+              "Aldosterone-renin ratio"
+            ],
+            [
+              "Sleep apnoea",
+              "Snoring, obese",
+              "Sleep study"
+            ],
+            [
+              "Takayasu",
+              "Weak arm pulse",
+              "CT or MR aortography"
+            ],
+            [
+              "Coarctation",
+              "Radio-femoral delay",
+              "Echo, arm-leg BP"
+            ],
+            [
+              "Phaeochromocytoma",
+              "Spells",
+              "Metanephrines"
+            ]
+          ]
+        },
+        {
+          heading: "Spurious or true ISH",
+          columns: [
+            "Point",
+            "Spurious",
+            "True"
+          ],
+          rows: [
+            [
+              "Person",
+              "Tall, thin, active",
+              "Overweight, smoker"
+            ],
+            [
+              "Home BP",
+              "Normal",
+              "High"
+            ],
+            [
+              "Organ damage",
+              "No",
+              "Possible"
+            ],
+            [
+              "Treatment",
+              "Review",
+              "Lifestyle and drugs"
+            ]
+          ]
+        }
+      ],
+      remember: [
+        "Four Ps: Pill, Painkillers, Powders, Pregnancy plans.",
+        "Every young hypertensive: femoral pulse and potassium.",
+        "Obese and under 40: sleep apnoea first.",
+        "Trust home BP in a tall thin youth.",
+        "Lovely New Mother: Labetalol, Nifedipine, Methyldopa.",
+        "No RAS blocker without a contraception note.",
+        "Low 10-year risk is not low lifetime risk."
       ]
     }
   },

@@ -1,7 +1,7 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
-"geriatrics-ethics-acute-functional-decline": {
+  "geriatrics-ethics-acute-functional-decline": {
     checked: "2026-12",
     updated: [
       "AGS Beers 2023: avoid three or more CNS-active drugs together, a common hidden cause of decline",
@@ -205,7 +205,7 @@ const revision: RevisionSet = {
       ],
     },
   },
-"geriatrics-ethics-pain-older-adult": {
+  "geriatrics-ethics-pain-older-adult": {
     checked: "2026-12",
     updated: [
       "AGS Beers 2023: warnings on NSAID interactions; no opioid with benzodiazepine or gabapentinoid; muscle relaxants count as CNS-active drugs",

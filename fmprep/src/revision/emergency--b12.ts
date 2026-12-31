@@ -1,7 +1,7 @@
 import type { RevisionSet } from "./index";
 
 const revision: RevisionSet = {
-"emergency-peri-arrest-arrhythmias": {
+  "emergency-peri-arrest-arrhythmias": {
     checked: "2026-12",
     updated: [
       "AHA 2025: first shock for atrial fibrillation at least 200 J; otherwise follow the device setting or use the maximum",
@@ -207,7 +207,7 @@ const revision: RevisionSet = {
       ],
     },
   },
-"emergency-choking-adult-child": {
+  "emergency-choking-adult-child": {
     checked: "2026-12",
     updated: [
       "AHA 2025: adults and children now get 5 back blows, then 5 abdominal thrusts, in cycles",

@@ -1492,7 +1492,8 @@ topics.push({
         "**Contraception**: ask at every refill. Offer an intrauterine device or implant, because pills are forgotten. [Standard teaching]",
         "**Accidental pregnancy on methotrexate**: stop at once, start folic acid 5 mg daily, and refer urgently for fetal medicine counselling and an early detailed scan. Termination is not automatic, and the choice is hers. [Standard teaching]",
         "**Men**: current European advice lists **methotrexate among options compatible with fathering a child**. Evidence showed no harm to sperm or birth outcome. [EULAR 2024]",
-        "**Hydroxychloroquine is compatible** with pregnancy and breastfeeding. **Do not stop it in lupus**, because a flare is the greater danger. [EULAR 2024]",
+        "**Hydroxychloroquine is compatible** with pregnancy and breastfeeding. [EULAR 2024]",
+        "**Do not stop hydroxychloroquine in lupus** because of pregnancy. A flare is the greater danger to mother and baby. [Standard teaching]",
         "**Switch before conception**: sulfasalazine, hydroxychloroquine or azathioprine are pregnancy-compatible. [EULAR 2024]",
         "**Breastfeeding**: methotrexate is avoided. [Standard teaching]"
       ]
@@ -2040,19 +2041,12 @@ topics.push({
       ]
     },
     {
-      heading: "Who gets it: risk factors",
+      heading: "Risk factors, pathophysiology and the window of opportunity",
       points: [
         "**Genes**: the **shared epitope** on HLA-DRB1 is the strongest genetic risk, above all for antibody-positive disease. [Standard teaching]",
-        "**Smoking** is the strongest avoidable risk. It interacts with the shared epitope to raise anti-CCP disease. [Standard teaching]",
-        "**Gum disease and lung irritants** such as silica and dust can trigger citrullination at mucosal surfaces. [Standard teaching]",
-        "**Female sex, the year after delivery, obesity and a first-degree relative** with RA add risk. [Standard teaching]",
+        "**Smoking** is the strongest avoidable risk. It multiplies the genetic risk and weakens the response to treatment. [Standard teaching]",
+        "**Others**: female sex, the year after delivery, obesity, gum disease, silica dust and a first-degree relative with RA. [Standard teaching]",
         "**Anti-CCP can appear years before the first swollen joint.** A positive test without swelling is a warning, not a diagnosis. [Standard teaching]",
-        "**Tobacco in any form** also lowers the response to treatment, so stopping it is part of therapy. [Standard teaching]"
-      ]
-    },
-    {
-      heading: "Pathophysiology and the window of opportunity",
-      points: [
         "**Step 1, loss of tolerance**: enzymes (PAD) turn arginine into **citrulline** in lung and gum tissue, and the immune system makes anti-CCP. [Standard teaching]",
         "**Step 2, joint attack**: a second trigger brings T cells, B cells and macrophages into the synovium. [Standard teaching]",
         "**Step 3, cytokine loop**: **TNF, IL-6 and IL-1** cause pain, stiffness, fatigue and a raised CRP. These are the targets of later drugs, and JAK inhibitors block their signals. [Standard teaching]",
