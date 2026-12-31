@@ -5152,14 +5152,6 @@
   "pyq": 0
  },
  {
-  "subject": "pediatrics",
-  "id": "paediatric-uti",
-  "title": "First Urinary Infection in a Child",
-  "frequency": "core",
-  "scope": "Sample collection, dipstick by age, oral cefixime, scan need, bowel habits; leave reflux to renal",
-  "pyq": 0
- },
- {
   "subject": "obstetrics",
   "id": "abnormal-liquor",
   "title": "Oligohydramnios and Polyhydramnios",
@@ -5197,14 +5189,6 @@
   "title": "Reversible Dementia and Normal Pressure Hydrocephalus",
   "frequency": "core",
   "scope": "B12, thyroid, syphilis, subdural, depression, drugs, gait-bladder-memory triad, tap test",
-  "pyq": 0
- },
- {
-  "subject": "dermatology",
-  "id": "lepra-reactions-disability-care",
-  "title": "Leprosy Reactions, Nerve Function and Disability Care",
-  "frequency": "core",
-  "scope": "Type 1 and 2, prednisolone course, thalidomide, voluntary muscle test, self-care, footwear, reconstructive surgery; leave MDT to leprosy",
   "pyq": 0
  },
  {
@@ -5325,14 +5309,6 @@
   "title": "Protecting Health Workers: Vaccines, Needlesticks and TB",
   "frequency": "core",
   "scope": "Pre-joining check, HBV titre, sharps, N95 fit, pregnancy, violence cell; leave post-exposure drug detail to infectious",
-  "pyq": 0
- },
- {
-  "subject": "renal-urology",
-  "id": "nsaid-herbal-nephropathy",
-  "title": "Painkiller and Herbal Medicine Kidney Injury",
-  "frequency": "core",
-  "scope": "Analgesic nephropathy, triple whammy, bhasma heavy metals, aristolochic acid, interstitial nephritis; leave contrast to its topic",
   "pyq": 0
  },
  {
