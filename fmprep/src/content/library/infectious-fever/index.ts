@@ -36,8 +36,9 @@ import b34 from "./b34";
 import b35 from "./b35";
 import b36 from "./b36";
 import b37 from "./b37";
+import b38 from "./b38";
 
 /** infectious-fever master library: textbook-depth topics, written in batches. */
-const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07, ...b08, ...b09, ...b10, ...b11, ...b12, ...b13, ...b14, ...b15, ...b16, ...b17, ...b18, ...b19, ...b20, ...b21, ...b22, ...b23, ...b24, ...b25, ...b26, ...b27, ...b28, ...b29, ...b30, ...b31, ...b32, ...b33, ...b34, ...b35, ...b36, ...b37];
+const topics: Topic[] = [...b01, ...b02, ...b03, ...b04, ...b05, ...b06, ...b07, ...b08, ...b09, ...b10, ...b11, ...b12, ...b13, ...b14, ...b15, ...b16, ...b17, ...b18, ...b19, ...b20, ...b21, ...b22, ...b23, ...b24, ...b25, ...b26, ...b27, ...b28, ...b29, ...b30, ...b31, ...b32, ...b33, ...b34, ...b35, ...b36, ...b37, ...b38];
 
 export default topics;

@@ -1,0 +1,16 @@
+# Fix list 7: settle conflicts between topics in the FM Prep library
+Work in /home/user/-elixir/fmprep. For each point: search the web to settle it (current Indian national guidance first, then WHO/major society), grep EVERY place it appears (src/content incl. library, rewrite, extra; src/revision; diagrams; MCQ stems, options, keys, explanations; theory answers) and make them agree. Where guidelines truly differ, say so in the text and label each source. Name a source tag only if your search confirmed it; otherwise use [Standard teaching]. If you cannot confirm a figure, say so in the text and in your report rather than guessing. If you change an MCQ, recheck the key and every option. Do not edit the newest batch files listed in scripts/library/plan/today.json (others are writing them). Small exact edits only: another agent is editing other lines. Do not commit. Finish with `npx tsc -b` and `npm run -s verify`, both clean. Report under 300 words: each point, decision, source, anything unconfirmed.
+
+- library/gynaecology/b17.ts:202 and three ferritin lines in content/gynaecology.ts tagged [FIGO 2023]: confirm wording ('test regularly') or retag.
+- Metformin with antipsychotics: library/psychiatry/b05.ts (>7% gain) vs b19 (2024 guideline: start with olanzapine/clozapine, or >3% gain). Confirm BMI cut-off for medium-risk drugs.
+- CBT-I sleep window: rewrite/psychiatry.ts 15-20 min when SE >85-90% vs b19 15 min at >=85%.
+- Dialysis/access planning threshold: library/renal-urology/b08.ts "eGFR about 20-30 [KDIGO 2024]" vs b20 (under 15-20 or 2-year KFRE >40%). Confirm, retag.
+- THOTA: check whether new Rules were notified in Feb 2026 (NOTTO/gazette); renal-urology b20 cites 2014 Rules.
+- Spironolactone in acne: content/dermatology.ts ~1557 "needs potassium checks" vs rewrite/dermatology.ts and b15 (only higher-risk women). Align.
+- DOACs and dental extraction: library/eye-ent/b08.ts (miss/delay morning dose, no risk split) vs b22 (SDCEP 2022: do not interrupt for low bleeding risk, 1-3 simple extractions; miss/delay for higher risk).
+- Avulsed tooth in water: eye-ent/b08.ts "never water" vs b22 IADT 2020 "poor, but better than drying". Say clearly: milk best, water last resort. Check MCQs.
+- OSMF malignant change: preventive/b08.ts 7-13% vs eye-ent b22 4.2%/6% pooled, 8% Indian. Give classic exam figure and pooled figure, labelled. Also psychiatry/b13.ts.
+- DVT repeat scan: content/cardiovascular.ts:3902 5-7 days vs rewrite + cardiovascular b20 6-8 days (NICE NG158).
+- Reduced-dose extended anticoagulation: content/cardiovascular.ts:3936 "same protection" vs b20 (RENOVE 2025 non-inferiority not shown, less bleeding).
+
+Last part: these batches were finished without a conflict report. For each, skim its doses, cut-offs and timings and grep the older topics for the same facts; settle any real disagreement the same way. Skip style differences. Batches (src/content/library/<subject>/<batch>.ts): obstetrics/b19, fm-principles/b14, infectious-fever/b37, preventive/b16, gynaecology/b20, symptom-approach/b14, surgery-office/b19, endocrine/b20, respiratory/b21, gastro-hepatology/b19, neurology/b19, musculoskeletal/b18, pediatrics/b22, geriatrics-ethics/b13, emergency/b14. If time is short, do emergency, obstetrics, pediatrics, endocrine and infectious-fever first, and say in your report which batches you did not check.
