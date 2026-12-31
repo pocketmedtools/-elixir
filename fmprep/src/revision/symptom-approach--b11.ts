@@ -457,7 +457,7 @@ const revision: RevisionSet = {
         ] },
         { title: "Differential diagnosis", points: [
           "**FAILED**: Forgotten, Absorption, Inflammation, Loss, Error, Drug or dose.",
-          "**Thalassaemia trait**: high red count, Mentzer under 13, HbA2 over 3.5%.",
+          "**Thalassaemia trait**: high red count, Mentzer under 13, HbA2 over 3.5% (3.5-3.9% borderline).",
           "**Inflammation**: ferritin normal or high with low TSAT.",
           "**IRIDA**: rare TMPRSS6 defect, lifelong, very low TSAT.",
         ] },

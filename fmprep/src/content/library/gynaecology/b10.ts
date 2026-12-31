@@ -1256,7 +1256,7 @@ topics.push({
       heading: "Special situations",
       points: [
         "**Pregnancy**: torsion is commonest in the first trimester; **operate at any gestation**. If the corpus luteum is removed before about 10-12 weeks, give progesterone support. [Berek and Novak 16e]",
-        "**Rh-negative woman with a pregnancy-related bleed or ectopic**: check the need for **anti-D**; practice below 12 weeks varies between guidelines, so follow the unit policy. [FOGSI; NICE NG126]",
+        "**Rh-negative woman with a pregnancy-related bleed or ectopic**: check the need for **anti-D**; before 12 weeks Indian practice gives 50 microgram, while NICE 2026 and WHO advise none, so follow the unit policy. [FOGSI; NICE NG126 2026]",
         "**Adolescent**: scan transabdominally, conserve the ovary, screen for a bleeding disorder; a positive pregnancy test **under 18 years brings the POCSO reporting duty**. [POCSO Act 2012]",
         "**After menopause**: a twisted mass is more often neoplastic, and any bleeding is endometrial cancer until excluded. [Berek and Novak 16e]",
         "**On DOAC or warfarin**: hold the drug and reverse if life-threatening; tranexamic acid and progestogen are preferred to oestrogen. [ACOG CO 557]",
@@ -1283,7 +1283,7 @@ topics.push({
       heading: "Latest guideline updates and exam angle",
       points: [
         "**ACOG CO 783 (2019)** remains the reference on torsion: conserve the ovary and do not let Doppler decide; no newer dedicated torsion guideline was found. [ACOG CO 783 2019]",
-        "**NICE NG126** on ectopic pregnancy and miscarriage was updated in **August 2023** and again in **June 2026 (anti-D prophylaxis)**; check the current text for anti-D. [NICE NG126]",
+        "**NICE NG126** on ectopic pregnancy and miscarriage was updated in **August 2023** and again in **June 2026: no anti-D up to 11+6 weeks**. [NICE NG126 2026]",
         "**AABB 2023** keeps a restrictive transfusion threshold of **7 g/dL** in stable adults. [AABB 2023]",
         "**A 2022 meta-analysis** put numbers on ultrasound signs of torsion: Doppler misses almost half. [Meta-analysis UOG 2022]",
         "**Classic long question**: a 24-year-old with sudden lower abdominal pain and vomiting. Write ABC, pregnancy test, differential table, scan, then management of each cause.",
@@ -1372,7 +1372,7 @@ topics.push({
     "Untwist and keep it: a black ovary often recovers.",
     "Luteal phase plus intercourse plus sudden pain: ruptured corpus luteum.",
     "Pain and vomiting together is torsion; pain then vomiting is appendicitis.",
-    "20 x 3 x 7: medroxyprogesterone 20 mg, three times a day, for 7 days.",
+    "20 x 3 x 7: medroxyprogesterone 20 mg, three times a day, for 7 days (ICMR maximum: 40 mg a day).",
     "Pulse rises before pressure falls; do not wait for hypotension.",
     "Flooding since menarche: test for von Willebrand disease.",
     "Foley with 30 mL in the uterus buys time to reach a theatre.",

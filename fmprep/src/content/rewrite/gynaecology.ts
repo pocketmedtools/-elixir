@@ -72,7 +72,7 @@ const rewrites: Record<string, TopicRewrite> = {
         "heading": "Minimal investigations",
         "points": [
           "**Urine pregnancy test** in every woman of reproductive age with AUB, before any imaging or drug. [NICE NG88 2021]",
-          "**Full blood count** in all women with HMB; add **serum ferritin** only if the FBC suggests iron deficiency - **ferritin under 15 microgram/L** means depleted iron stores. [NICE NG88 2021]",
+          "**Full blood count** in all women with HMB; **serum ferritin** is useful, as stores fall before Hb: FIGO 2023 favours it, while NICE dropped its old 'not routinely' advice in July 2026. **Under 30 microgram/L** means iron deficiency; under 15 means empty stores. [FIGO 2023; NICE NG88 2026]",
           "**TSH** only with thyroid symptoms or irregular cycles, **prolactin** only with galactorrhoea or amenorrhoea - not routinely for regular HMB. [NICE NG88 2021]",
           "**Coagulation tests (vWF antigen, ristocetin cofactor activity, factor VIII)** only when the coagulopathy screen is positive, ideally before surgery and not on estrogen. [FIGO 2018]",
           "**Transvaginal ultrasound** is first-line imaging when the uterus is enlarged, a mass or pelvic pathology is suspected, or medical treatment fails; it shows fibroids (with FIGO type), adenomyosis, polyps and **endometrial thickness**. [NICE NG88 2021]",
@@ -122,7 +122,7 @@ const rewrites: Record<string, TopicRewrite> = {
         "points": [
           "**Acute AUB with haemodynamic compromise**: two wide-bore cannulae, blood for Hb, group and cross-match, coagulation and UPT, crystalloid and **transfuse if Hb under 7 g/dL** or unstable - resuscitate first, diagnose second. [ACOG 2020]",
           "**Exclude pregnancy complications** on the same visit - a ruptured ectopic or incomplete miscarriage can present as acute heavy bleeding. [Shaw 18e]",
-          "**High-dose progestogen**: **medroxyprogesterone acetate 20 mg orally three times a day for 7 days** (or norethisterone 5-10 mg three times a day until bleeding stops, then twice daily to complete 10-21 days) stabilises the endometrium. [ACOG 2020]",
+          "**High-dose progestogen**: **medroxyprogesterone acetate 20 mg orally three times a day for 7 days** (or norethisterone 5-10 mg three times a day until bleeding stops, then twice daily to complete 10-21 days) stabilises the endometrium. The **ICMR workflow caps either drug at 40 mg a day**, so 60 mg a day exceeds it; follow local protocol. [ACOG 2020; ICMR STW 2025]",
           "**High-dose COC**: a monophasic **30-35 microgram EE pill three times a day for 7 days** (then daily) re-epithelialises the denuded surface; add an antiemetic, and check VTE contraindications. [ACOG 2020]",
           "**IV conjugated equine oestrogen 25 mg every 4-6 hours for up to 24 hours** where available, or **tranexamic acid 10 mg/kg IV (max 600 mg/dose) 8-hourly or 1.3 g orally three times a day for 5 days** as adjuncts. [ACOG 2020]",
           "**If medical treatment fails**: **Foley catheter balloon tamponade** (30 mL) buys time, **suction curettage** stops acute bleeding temporarily and gives tissue, and uterine artery embolisation or hysterectomy are last resorts. [ACOG 2020]",
@@ -291,7 +291,7 @@ const rewrites: Record<string, TopicRewrite> = {
           [
             "Medroxyprogesterone acetate (oral)",
             "Progestogen, protects endometrium",
-            "AUB-O: 10 mg daily 12-14 days a month; acute: 20 mg three times daily 7 days",
+            "AUB-O: 10 mg daily 12-14 days a month; acute: 20 mg three times daily 7 days (ICMR maximum 40 mg a day)",
             "Bloating, breast tenderness",
             "Withdrawal bleed 2-7 days after last tablet"
           ],
@@ -1749,7 +1749,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Urine pregnancy test** in any sexually active woman with pelvic pain, and **chlamydia and gonorrhoea NAAT** if infection is possible. [ESHRE 2022]",
           "**Transvaginal ultrasound** (transabdominal in virgins) is the first imaging test: it shows **fibroids with FIGO type**, adenomyosis (asymmetric wall, cysts, fan-shaped shadowing), **endometrioma (ground-glass cyst)** and obstructed outflow; a normal scan **does not exclude** peritoneal endometriosis. [ESHRE 2022]",
           "**MRI** when ultrasound is inconclusive: **junctional zone 12 mm or more** (adenomyosis), mapping of **deep endometriosis** (bowel, bladder, ureter) and fibroid mapping before myomectomy. [ESHRE 2022]",
-          "**Hb and ferritin** in heavy bleeding; **renal ultrasound** if a large fibroid or deep endometriosis may obstruct the ureters. [NICE NG88 2021]",
+          "**Hb and ferritin** in heavy bleeding; **renal ultrasound** if a large fibroid or deep endometriosis may obstruct the ureters. [Standard teaching]",
           "**Laparoscopy** is no longer required before treatment; it is done when imaging is negative and empirical treatment fails, or when surgery is planned - histology remains the reference standard. [ESHRE 2022]",
           "**Do not use CA-125** to diagnose or exclude endometriosis (it rises in infection, fibroids, adenomyosis, pregnancy and menstruation); it is for **suspected ovarian malignancy**, especially after menopause. [ESHRE 2022]"
         ]

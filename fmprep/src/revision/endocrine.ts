@@ -981,7 +981,7 @@ const revision: RevisionSet = {
           title: "Referral and follow-up",
           points: [
             "Recheck **TSH 6-8 weeks** after any dose change, then every 6-12 months.",
-            "Target TSH about **0.5-2.5 mIU/L**; accept 4-6 over age 70.",
+            "Target TSH about **0.5-2.5 mIU/L**; over 70 accept 4-6 (ATA) or 1-5 (ETA).",
             "Pregnancy: TSH every 4 weeks until 20 weeks, and 6 weeks post-partum.",
             "High TSH on a large dose is non-adherence or malabsorption until proved otherwise.",
             "Refer central disease, children, cardiac disease and difficult pregnancy control.",
@@ -1042,7 +1042,7 @@ const revision: RevisionSet = {
         ["Key examination", "Puffy face, **loss of outer eyebrows**, **bradycardia**, diastolic hypertension, **delayed ankle-jerk relaxation**, non-pitting oedema, firm bosselated goitre; newborn - jaundice, macroglossia, umbilical hernia."],
         ["Investigations", "**TSH first**, free T4 if abnormal; **anti-TPO once**; **repeat raised TSH in 6-12 weeks** before treating subclinical (in pregnancy confirm **within 3 weeks**); no T3; avoid testing in acute illness; newborn heel-prick TSH at **48-72 h**."],
         ["Diagnostic criteria", "Overt = high TSH + low FT4; subclinical marked if **TSH 10+**; central - FT4 low with inappropriate TSH; pregnancy - trimester-specific range, **about 0.1-4.0 in the first trimester if no local range** (ATA 2026)."],
-        ["Treatment - first line", "**Levothyroxine 1.6 mcg/kg/day** (about 100 mcg for 60 kg), **empty stomach 30-60 min before breakfast**, 4 h from calcium/iron/PPI; **elderly or IHD 12.5-25 mcg**, up 12.5-25 mcg every 4-6 weeks; subclinical 25-50 mcg."],
+        ["Treatment - first line", "**Levothyroxine 1.6 mcg/kg/day** (about 100 mcg for 60 kg), **empty stomach 30-60 min before breakfast**, 4 h from calcium/iron (PPI: recheck TSH, adjust dose); **elderly or IHD 12.5-25 mcg**, up 12.5-25 mcg every 4-6 weeks; subclinical 25-50 mcg."],
         ["Treatment - escalation", "Persistent high TSH on over 2 mcg/kg = **adherence or malabsorption** (coeliac, H. pylori) -> **supervised weekly dose**; **no routine T3 or combination**; central - titrate to FT4 upper-half, **cortisol before thyroxine**."],
         ["Devices / procedures", "Keep the same brand (recheck TSH 6-8 weeks after a switch); newborn - crush tablet in breast milk, not soy formula; myxoedema coma - IV levothyroxine or NG crushed tablets."],
         ["Special groups", "**Pregnancy**: +25-30% (**2 extra tablets/week**) once confirmed, **TSH within trimester range**, 4-weekly to 20 weeks; **TPOAb alone does not decide treatment**; planning pregnancy on LT4 - TSH 0.5-2.5; over 70 - accept TSH 4-6, do not treat TSH under 10 (TRUST); **congenital 10-15 mcg/kg/day within 2 weeks**."],

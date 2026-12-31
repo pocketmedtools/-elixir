@@ -248,7 +248,7 @@ revision["cardiovascular-nste-acs"] = {
       ["Antiplatelets", "Aspirin 150-300 mg then 75-100; **ticagrelor 180/90 bd or prasugrel 60/10** (after anatomy); clopidogrel with OAC; no routine pretreatment."],
       ["Anticoagulants", "**Fondaparinux 2.5 mg SC** if no early angiography (UFH bolus at PCI), enoxaparin 1 mg/kg bd, UFH; stop after PCI."],
       ["Anti-ischaemic", "Nitrates (not with PDE5i, SBP under 90), oral beta-blocker within 24 h if no HF, **CCB for spasm**, oxygen if SpO2 under 90%."],
-      ["MINOCA and type 2 MI", "MINOCA: **CMR Class I**, treat cause (CCB for spasm, conservative SCAD); type 2: **fix trigger, no routine DAPT**."],
+      ["MINOCA and type 2 (secondary) MI", "MINOCA: **CMR Class I**, treat cause (CCB for spasm, conservative SCAD); type 2: **fix trigger, no routine DAPT**."],
       ["Special groups", "Elderly invasive reasonable with dose care; CKD adjust enoxaparin, fondaparinux off under 20; AF: short triple then DOAC + clopidogrel."],
       ["Latest updates", "ESC 2023 early invasive IIa; **ACC/AHA 2025** ticagrelor monotherapy after 1 month; SENIOR-RITA 2024."],
     ],
@@ -281,8 +281,8 @@ revision["cardiovascular-nste-acs"] = {
       heading: "Troponin rise: what kind is it?",
       root: "Troponin above 99th percentile",
       arms: [
-        { label: "Rise or fall plus ischaemia, thrombus", tone: "warn", steps: ["Type 1 MI", "DAPT, anticoagulant", "Angiography by risk"] },
-        { label: "Rise or fall plus clear trigger", tone: "decision", steps: ["Type 2 MI", "Anaemia, tachycardia, hypotension, hypoxia", "Treat trigger, no routine DAPT"] },
+        { label: "Rise or fall plus ischaemia, thrombus", tone: "warn", steps: ["Type 1 (primary) MI", "DAPT, anticoagulant", "Angiography by risk"] },
+        { label: "Rise or fall plus clear trigger", tone: "decision", steps: ["Type 2 (secondary) MI", "Anaemia, tachycardia, hypotension, hypoxia", "Treat trigger, no routine DAPT"] },
         { label: "Rise without ischaemia", tone: "neutral", steps: ["Acute non-ischaemic injury", "Myocarditis, PE, sepsis"] },
         { label: "Stable raised value, no delta", tone: "good", steps: ["Chronic injury", "CKD, heart failure"] },
       ],
@@ -366,7 +366,7 @@ revision["cardiovascular-nste-acs"] = {
         points: [
           "**MINOCA**: no 50% stenosis; cardiac MRI finds myocarditis, Takotsubo or true MI.",
           "Coronary spasm: use **calcium-channel blockers**, avoid beta-blockers.",
-          "**Type 2 MI**: treat the trigger; no routine DAPT or heparin.",
+          "**Type 2 MI (2026 name: secondary MI)**: treat the trigger; no routine DAPT or heparin.",
           "**Elderly**: invasive care still helps; avoid prasugrel 10 mg, reduce enoxaparin.",
           "**CKD**: enoxaparin once daily under eGFR 30; avoid fondaparinux under 20.",
         ],
@@ -416,7 +416,7 @@ revision["cardiovascular-nste-acs"] = {
         ],
       },
       {
-        heading: "Type 1 versus type 2 MI",
+        heading: "Type 1 (primary) versus type 2 (secondary) MI",
         columns: ["Feature", "Type 1", "Type 2"],
         rows: [
           ["Mechanism", "Plaque rupture with thrombus", "Supply-demand mismatch"],

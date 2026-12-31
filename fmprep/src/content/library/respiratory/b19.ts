@@ -478,13 +478,13 @@ topics.push({
         "**Suitable drugs**: **budesonide-formoterol or beclometasone-formoterol 100/6**. Do not use the 400/12 budesonide or 200/6 beclometasone strength for this. [GINA 2026]",
         "**Alarm count, adults**: need for **more than 12 puffs in 24 hours** means seek care the same day; in children 6-11 years the count is **8**.  [Standard teaching]",
         "**Wording change**: GINA 2026 replaced \"maximum daily dose\" with advice to **seek medical care** at the stated count. [GINA 2026]",
-        "**Beclometasone-formoterol limit**: older labels say 8 puffs a day; GINA 2024 suggested up to 12 in adults. Follow the product label and seek help early. [GINA 2024]"
+        "**Beclometasone-formoterol limit**: with the 100/6 strength, seek care if more than **8 puffs in 24 hours** are needed. Some short-term advice allows up to 12; the count of 12 is for budesonide-formoterol. [GINA 2026]"
       ]
     },
     {
       heading: "COPD: choosing the inhaler",
       points: [
-        "**Group A** (few symptoms, no attacks): a **LAMA** is now the preferred start. [GOLD 2027]",
+        "**Group A** (few symptoms, no attacks): a **LAMA** is now the preferred start (GOLD 2026: LAMA or LABA). [GOLD 2027]",
         "**Group B** (more symptoms): **LABA plus LAMA in one inhaler**.  [Standard teaching]",
         "**Group E** (any attack in the past year): **LABA plus LAMA**; start **triple therapy if eosinophils are 300/microlitre or more**.  [Standard teaching]",
         "**ICS reduces attacks but raises pneumonia risk**; it is never given alone in COPD.  [Standard teaching]",

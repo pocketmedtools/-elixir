@@ -4898,7 +4898,7 @@ const revision: RevisionSet = {
         },
       ],
       remember: [
-        "HbA2 over 3.5% on HPLC means beta-thalassaemia trait.",
+        "HbA2 over 3.5% on HPLC means beta-thalassaemia trait; 3.5-3.9% is borderline.",
         "Never long-term iron for microcytosis without a ferritin.",
         "No HPLC within 3 months of transfusion.",
         "Pre-transfusion Hb 9.5-10.5; chelate after 10-20 units or ferritin over 1000.",

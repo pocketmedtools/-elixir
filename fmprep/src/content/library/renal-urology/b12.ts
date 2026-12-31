@@ -566,7 +566,7 @@ topics.push({
         "**Viper bite with systemic signs**: **polyvalent ASV 8-10 vials IV over 1 hour**, same dose in children; repeat 20WBCT at 6 hours and redose while blood stays incoagulable, usually to a maximum of 25-30 vials. [MoHFW STG Snakebite 2017]",
         "**ASV does not reverse established AKI**; give it for ongoing envenomation, not for the creatinine alone once clotting is normal. The dose needs no renal adjustment. [WHO SEARO 2016]",
         "**Snakebite microangiopathy** (schistocytes, low platelets, AKI after clotting has corrected): supportive care and dialysis; benefit of **plasma exchange is unproven**. [Harrison 22e]",
-        "**Dengue**: no antiviral, **no steroids, no prophylactic platelets**; careful fluid and blood for bleeding. [WHO 2025]",
+        "**Dengue**: no antiviral, **no steroids, no prophylactic platelets** (Indian guidance allows them below 10,000); careful fluid and blood for bleeding. [WHO 2025]",
         "**Paracetamol 1 g every 6 hours for 72 hours** reduced kidney injury in trials of severe malaria by limiting haem oxidation; it is promising, not yet standard, and unsuitable with liver failure. [Plewes et al, CID 2018]",
       ],
     },

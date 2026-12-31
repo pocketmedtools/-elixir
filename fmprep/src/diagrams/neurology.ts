@@ -290,7 +290,7 @@ const diagrams: DiagramSet = {
         {
           label: "Give the bolus",
           detail:
-            "Alteplase 0.9 mg/kg to a maximum of 90 mg - 10% over 1 minute then the remainder over 60 minutes; or tenecteplase 0.25 mg/kg as a single bolus, maximum 25 mg",
+            "Alteplase 0.9 mg/kg to a maximum of 90 mg - 10% over 1 minute then the remainder over 60 minutes; or tenecteplase 0.25 mg/kg as a single bolus, maximum 25 mg (Indian licence 0.2 mg/kg)",
         },
         {
           label: "The next 24 hours",

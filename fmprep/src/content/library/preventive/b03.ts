@@ -1097,7 +1097,7 @@ topics.push({
     {
       heading: "Investigations - carrier, prenatal and newborn testing",
       points: [
-        "**Thalassaemia carrier screening**: CBC with **MCV under 80 fL and MCH under 27 pg**, NESTROFT as a cheap field screen, and **HbA2 over 3.5% on HPLC** to confirm beta-thalassaemia trait (iron deficiency can lower HbA2). [MoHFW Haemoglobinopathies 2016]",
+        "**Thalassaemia carrier screening**: CBC with **MCV under 80 fL and MCH under 27 pg**, NESTROFT as a cheap field screen, and **HbA2 over 3.5% on HPLC** to confirm beta-thalassaemia trait (4% or more is clear, 3.5-3.9% borderline; iron deficiency can lower HbA2). [MoHFW Haemoglobinopathies 2016]",
         "**Sickle cell screening**: **solubility test or point-of-care test** in the field, confirmed by **HPLC or electrophoresis**; screen the partner when one is positive. [NSCAEM 2023]",
         "**First-trimester combined screening (11 to 13+6 weeks)**: nuchal translucency + free beta-hCG + PAPP-A detects about **85-90% of trisomy 21 at 5% false-positive rate**; the **quadruple test (15-20 weeks)** detects about 80%. [ACOG 2020]",
         "**Cell-free DNA (NIPT)** from 10 weeks detects **over 99% of trisomy 21** with false-positive rate under 0.1%, but it is still a **screening test - a positive result needs invasive confirmation**. [ACMG 2023]",

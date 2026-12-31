@@ -342,7 +342,7 @@ topics.push({
             "Rickettsial and leptospiral disease: **doxycycline**; enteric fever: ceftriaxone or azithromycin - each organism has one first-line drug. [ICMR 2022]",
             "Dengue: **crystalloid guided by the haematocrit** - the leak is plasma, not blood. [WHO 2023]",
             "**Do not transfuse platelets on a count alone** - transfuse for clinically significant bleeding. [WHO 2023]",
-            "Prophylactic platelets only below **10,000 per cubic millimetre**, or below 20,000 with a bleeding risk factor - transfused platelets are consumed. [WHO 2023]",
+            "Platelets for bleeding or a procedure. Indian guidance also allows prophylaxis below **10,000 per cubic millimetre**; WHO 2025 advises none without bleeding - transfused platelets are consumed. [NVBDCP 2014; WHO 2025]",
             "Avoid NSAIDs, aspirin, intramuscular injections and invasive procedures while the count is low - bleeding follows any puncture. [WHO 2023]",
           ],
         },
@@ -644,8 +644,8 @@ topics.push({
       points: [
         "**Platelet transfusion is not given on a count alone** in dengue - the count does not predict bleeding. [WHO 2023]",
         "Transfuse platelets for **clinically significant bleeding** - only bleeding justifies the risk. [WHO 2023]",
-        "Prophylactic platelets when the count is below **10,000 per cubic millimetre** - spontaneous bleeding rises below that. [NVBDCP 2024]",
-        "Prophylactic platelets below **20,000 per cubic millimetre** if a bleeding risk factor exists - an invasive procedure or peptic ulcer. [NVBDCP 2024]",
+        "Prophylactic platelets below **10,000 per cubic millimetre** are allowed by Indian guidance; WHO 2025 advises none without bleeding or a procedure. [NVBDCP 2014; WHO 2025]",
+        "Prophylactic platelets below **20,000 per cubic millimetre** if a bleeding risk factor exists - an invasive procedure or peptic ulcer. [Indian practice]",
         "**Fresh whole blood or packed cells for significant bleeding with haemodynamic compromise** - the loss is now blood, not plasma. [WHO 2023]",
         "Transfusion is guided by a falling haematocrit in a patient still in shock - a falling haematocrit in shock means bleeding. [WHO 2023]",
         "Fresh frozen plasma and cryoprecipitate are reserved for documented coagulopathy with bleeding - they do not correct thrombocytopenia. [WHO 2023]",
@@ -800,7 +800,7 @@ topics.push({
           heading: "5. Blood products, monitoring and discharge",
           points: [
             "Transfuse platelets only for **clinically significant bleeding** - the count alone does not bleed. [WHO 2023]",
-            "Prophylactic platelets below **10,000 per cubic millimetre** - spontaneous bleeding rises below that. [NVBDCP 2024]",
+            "Prophylactic platelets below **10,000 per cubic millimetre** by Indian guidance; none without bleeding by WHO 2025. [NVBDCP 2014; WHO 2025]",
             "**Fresh whole blood or packed cells** for bleeding with haemodynamic compromise - the loss is blood, not plasma. [WHO 2023]",
             "Monitor pulse, blood pressure with pulse pressure, capillary refill and urine output in Group B and C patients - shock is compensated first. [WHO 2023]",
             "Monitor the haematocrit **4-6 hourly** in Group B and C patients - the haematocrit tracks the leak. [WHO 2023]",

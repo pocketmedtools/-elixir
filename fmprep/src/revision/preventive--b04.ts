@@ -115,7 +115,7 @@ const revision: RevisionSet = {
           points: [
             "**Digital haemoglobinometer** for screening at T3 camps and health centres.",
             "CBC with indices, smear, **malaria RDT** and stool for ova at PHC.",
-            "**Ferritin under 15** microgram/L confirms iron deficiency; under 70 counts in inflammation.",
+            "**Ferritin under 15** microgram/L confirms iron deficiency; under 100 (WHO: under 70) counts in inflammation.",
             "**Mentzer index under 13** with normal ferritin needs HPLC for thalassaemia trait.",
             "A **1 g/dL rise in 4 weeks** on iron confirms the diagnosis.",
           ],

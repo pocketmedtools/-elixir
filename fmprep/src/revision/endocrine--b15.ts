@@ -128,7 +128,7 @@ const revision: RevisionSet = {
             "**High TSH below 10, under 65, with symptoms**: consider a 6-month trial, then stop if no better.",
             "**High TSH below 10, no symptoms**: observe.",
             "**Dose**: 25-50 mcg a day; 25 mcg in the elderly or heart disease.",
-            "Check TSH at **6-8 weeks**; aim for 0.4-2.5, or 1-5 over 70-75 years.",
+            "Check TSH at **6-8 weeks**; aim for 0.5-2.5; over 70 accept 4-6 (ATA) or 1-5 (ETA).",
             "**BMJ 2019** advises against routine treatment in adults.",
           ],
         },

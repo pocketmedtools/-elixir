@@ -35,7 +35,7 @@ topics.push({
       heading: "Definition and epidemiology",
       points: [
         "**STEMI** is a working diagnosis made on the ECG: ischaemic symptoms with **persistent ST elevation** (or an equivalent) signalling acute total occlusion - reperfusion starts before troponin is back. [ESC 2023 ACS]",
-        "The **Fourth Universal Definition of MI** requires a rise and/or fall of cardiac troponin with at least one value above the **99th percentile upper reference limit** plus clinical evidence of acute ischaemia. [UDMI-4 2018]",
+        "The **Fifth Universal Definition of MI (2026)**, like the Fourth (2018), requires a rise and/or fall of cardiac troponin with at least one value above the **99th percentile upper reference limit** plus evidence of acute ischaemia. [5th UDMI 2026]",
         "**Ischaemic heart disease is the leading cause of death worldwide** (about 9 million deaths a year, 16% of all deaths); in high-income countries STEMI is now the minority of ACS presentations. [WHO 2020]",
         "In India **cardiovascular disease causes about 28% of all deaths** and ischaemic heart disease is the single leading cause of death and DALYs. [India State-Level Disease Burden Initiative 2018]",
         "The **CREATE registry** (20,468 ACS patients, 89 Indian centres) found **about 61% were STEMI** - much higher than in Western registries - with a median symptom-to-hospital time of about 5 hours. [CREATE, Lancet 2008]",
@@ -567,6 +567,7 @@ topics.push({
     "Harrison's Principles of Internal Medicine, 22nd edition, 2025 - ST-Segment Elevation Myocardial Infarction",
     "Braunwald's Heart Disease, 12th edition, 2022 - STEMI: pathophysiology and management",
     "Thygesen K et al. Fourth Universal Definition of Myocardial Infarction (2018). European Heart Journal 2019;40:237-269",
+    "Fifth Universal Definition of Myocardial Infarction. ESC, ACC, AHA and WHF, 2026",
     "Cardiological Society of India: position statement for the management of ST elevation myocardial infarction in India. Indian Heart Journal 2017",
     "ICMR Standard Treatment Workflows - Acute Coronary Syndrome / STEMI (ICMR-DHR)",
     "Xavier D et al. Treatment and outcomes of acute coronary syndromes in India (CREATE). Lancet 2008;371:1435-1442",
@@ -617,8 +618,8 @@ topics.push({
     {
       heading: "Aetiology and causes of troponin rise",
       points: [
-        "**Type 1 MI**: atherothrombotic event - plaque rupture or erosion with a non-occlusive (or occluded with collaterals) thrombus. [UDMI-4 2018]",
-        "**Type 2 MI**: ischaemia from **supply-demand mismatch** without acute atherothrombosis - tachyarrhythmia, severe anaemia, hypotension or shock, hypoxaemia, severe hypertension, coronary spasm or embolism. [UDMI-4 2018]",
+        "**Type 1 MI (primary MI in the 2026 Fifth Universal Definition)**: atherothrombotic event - plaque rupture or erosion with a non-occlusive (or occluded with collaterals) thrombus. [UDMI-4 2018]",
+        "**Type 2 MI (secondary MI in the 2026 definition)**: ischaemia from **supply-demand mismatch** without acute atherothrombosis - tachyarrhythmia, severe anaemia, hypotension or shock, hypoxaemia or severe hypertension. The 2018 scheme also put coronary **spasm, embolism and SCAD** here; the 2026 scheme calls them **primary MI**. [UDMI-4 2018; 5th UDMI 2026]",
         "**Non-ischaemic myocardial injury** raises troponin without ischaemia: myocarditis, sepsis, pulmonary embolism, heart failure, CKD, stroke, cardiac contusion, cardiotoxic chemotherapy and strenuous exercise. [UDMI-4 2018]",
         "**Risk factors** for type 1 events mirror STEMI: diabetes, hypertension, smoking, dyslipidaemia, family history, CKD and South Asian ethnicity. [Harrison 22e]",
         "**Spontaneous coronary artery dissection (SCAD)** causes ACS mainly in **women under 50**, around pregnancy and in fibromuscular dysplasia. [ESC 2023 ACS]",
@@ -838,14 +839,14 @@ topics.push({
       ],
     },
     {
-      heading: "Universal definition: types of MI and myocardial injury",
+      heading: "Types 1-5 (2018, classic exam answer) and their 2026 names",
       columns: ["Type", "Mechanism", "Example", "Treatment focus"],
       rows: [
-        ["Type 1", "Atherothrombosis (plaque rupture or erosion)", "Classic NSTEMI or STEMI", "Antithrombotics, revascularisation"],
-        ["Type 2", "Supply-demand mismatch", "Anaemia, AF with fast rate, shock, hypoxia, spasm", "Correct the trigger; no routine DAPT"],
+        ["Type 1 (2026: primary)", "Atherothrombosis (plaque rupture or erosion)", "Classic NSTEMI or STEMI", "Antithrombotics, revascularisation"],
+        ["Type 2 (2026: secondary)", "Supply-demand mismatch", "Anaemia, AF with fast rate, shock, hypoxia (spasm is primary in 2026)", "Correct the trigger; no routine DAPT"],
         ["Type 3", "Sudden cardiac death before biomarkers", "Death with ischaemic symptoms and new ECG change", "Autopsy diagnosis"],
-        ["Type 4a / 4b / 4c", "PCI-related (over 5x URL), stent thrombosis, restenosis", "Post-PCI troponin rise", "Interventional review"],
-        ["Type 5", "CABG-related (over 10x URL)", "Graft occlusion", "Surgical review"],
+        ["Type 4a / 4b / 4c (2026: procedure-related)", "PCI-related (over 5x URL), stent thrombosis, restenosis", "Post-PCI troponin rise", "Interventional review"],
+        ["Type 5 (2026: procedure-related)", "CABG-related (over 10x URL)", "Graft occlusion", "Surgical review"],
         ["Non-ischaemic injury", "Troponin rise without ischaemia", "Myocarditis, sepsis, PE, CKD, HF", "Treat the cause"],
       ],
     },
@@ -1051,8 +1052,8 @@ topics.push({
       frequency: "common",
       question: "Differentiate type 1 from type 2 myocardial infarction.",
       openingLines: [
-        "Both meet the Fourth Universal Definition: a rise and/or fall of troponin above the 99th percentile with clinical evidence of ischaemia.",
-        "Type 1 is caused by acute atherothrombosis; type 2 by an imbalance of oxygen supply and demand without acute atherothrombosis.",
+        "Both meet the universal definition: a rise and/or fall of troponin above the 99th percentile with clinical evidence of ischaemia.",
+        "Type 1 is caused by acute atherothrombosis; type 2 by an imbalance of oxygen supply and demand without acute atherothrombosis. The Fifth Universal Definition (2026) renames them primary and secondary MI.",
       ],
       answer: [
         {
@@ -1098,6 +1099,7 @@ topics.push({
     "Byrne RA et al. 2023 ESC Guidelines for the management of acute coronary syndromes. European Heart Journal 2023;44:3720-3826",
     "Rao SV et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes. Circulation/JACC 2025",
     "Thygesen K et al. Fourth Universal Definition of Myocardial Infarction (2018). European Heart Journal 2019;40:237-269",
+    "Fifth Universal Definition of Myocardial Infarction. ESC, ACC, AHA and WHF, 2026",
     "Harrison's Principles of Internal Medicine, 22nd edition, 2025 - Non-ST-Segment Elevation Acute Coronary Syndrome",
     "Braunwald's Heart Disease, 12th edition, 2022 - NSTE-ACS",
     "Tamis-Holland JE et al. Contemporary diagnosis and management of MINOCA: AHA Scientific Statement. Circulation 2019",

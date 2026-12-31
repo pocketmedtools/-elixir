@@ -73,7 +73,7 @@ const scores: Record<string, NoteTable[]> = {
       heading: "GOLD ABE assessment classification for initial therapy (GOLD 2026)",
       columns: ["Group", "Exacerbation history (past year)", "Symptoms", "Initial therapy"],
       rows: [
-        ["Group A", "0-1 moderate, none needing admission", "mMRC 0-1 and CAT under 10", "A bronchodilator (long-acting preferred)"],
+        ["Group A", "0-1 moderate, none needing admission", "mMRC 0-1 and CAT under 10", "One long-acting bronchodilator (LAMA preferred, GOLD 2027)"],
         ["Group B", "0-1 moderate, none needing admission", "mMRC 2 or more or CAT 10 or more", "LABA plus LAMA"],
         ["Group E", "2 or more moderate, or 1 or more needing admission", "Any", "LABA plus LAMA; add ICS if eosinophils 300 cells/mcL or more"],
       ],

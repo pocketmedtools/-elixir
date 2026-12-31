@@ -3960,7 +3960,7 @@ topics.push({
         "It has **six white cups, one black cup**, two pipettes, starch-iodide indicator and a 2 g bleaching powder measure - the black cup holds the stock. [Park 28e]",
         "The stock solution is made from **2 g of bleaching powder** in the black cup - a known weight, so each cup represents a known dose. [Park 28e]",
         "The **first white cup showing a distinct blue after 30 minutes** gives the demand - blue means free chlorine survived the contact time. [Park 28e]",
-        "**Each cup number means 2.5 g of bleaching powder per 455 litres** - so the cup number converts directly into the weight required. [Park 28e]",
+        "**Each cup number means 2 g of bleaching powder per 455 litres** - so the cup number converts directly into the weight required. [Park 28e]",
         "Volume of a circular well = **pi x radius squared x depth of water** in metres - depth of water, not depth of the well. [Park 28e]",
         "Multiply cubic metres by **1000** to convert to litres - the dose table is written per 455 litres, so litres are needed. [Park 28e]",
         "Make the calculated bleaching powder into a paste, dissolve it and let the lime settle - undissolved lime clouds the water without disinfecting. [Park 28e]",
@@ -4138,7 +4138,7 @@ topics.push({
   ],
   pearls: [
     "Free residual chlorine of 0.5 mg/L after one hour of contact is the standard; 1 mg/L when viral disease is feared; at least 0.2 mg/L at the consumer's tap.",
-    "Each Horrock's cup equals 2.5 g of bleaching powder per 455 litres; well volume is pi x r squared x depth in cubic metres, times 1000 for litres.",
+    "Each Horrock's cup equals 2 g of bleaching powder per 455 litres; well volume is pi x r squared x depth in cubic metres, times 1000 for litres.",
     "The vital layer belongs to the slow sand filter; coagulation and back-washing belong to the rapid sand filter.",
     "Temephos at 1 ppm is the only larvicide for drinking-water containers; DDT is 1 g/m2 for two rounds, malathion 2 g/m2 for three.",
     "API below 1 per 1000 means elimination phase; Breteau above 5 means dengue risk; microfilaria rate below 1% is the filaria target.",
@@ -4185,8 +4185,8 @@ topics.push({
             "Step 2: measure the chlorine demand with **Horrock's apparatus** - dissolve **2 g bleaching powder** in the black cup. [Park 28e]",
             "Add one, two, three and more drops of stock to the **six white cups** of well water - each cup is a trial dose. [Park 28e]",
             "Wait **30 minutes**, add starch-iodide; the **first cup with a distinct blue** gives the number - blue means chlorine survived the contact. [Park 28e]",
-            "Step 3: dose = **2.5 g bleaching powder per 455 litres for each cup number** - so the cup number converts straight to a weight. [Park 28e]",
-            "If the third cup is first to turn blue, the dose is **7.5 g per 455 litres** - three cups, so three times the unit dose. [Park 28e]",
+            "Step 3: dose = **2 g bleaching powder per 455 litres for each cup number** - so the cup number converts straight to a weight. [Park 28e]",
+            "If the third cup is first to turn blue, the dose is **6 g per 455 litres** - three cups, so three times the unit dose. [Park 28e]",
             "Step 4: make a paste, dilute in a bucket, let the lime settle **5-10 minutes** - undissolved lime clouds the water without disinfecting. [Park 28e]",
             "Pour the supernatant in and mix by drawing and returning water - mixing is what spreads chlorine through the whole column. [Park 28e]",
             "Allow **one hour of contact**, ideally at night - at night, because nobody draws water then. [Park 28e]",
@@ -4282,11 +4282,11 @@ topics.push({
     {
       id: "preventive-water-sanitation-vector-q1",
       stem: "A circular village well has a diameter of 4 m and the depth of water is 5 m. With Horrock's apparatus the second cup is the first to show a distinct blue colour. Approximately how much bleaching powder is needed to disinfect the well?",
-      options: ["345 g", "690 g", "1380 g", "3450 g", "6900 g"],
+      options: ["276 g", "552 g", "1104 g", "2208 g", "5520 g"],
       difficulty: "hard",
       answer: 1,
       explanation:
-        "Volume = pi x r squared x depth = 3.14 x 2 x 2 x 5 = 62.8 m3 = 62,800 litres. Each Horrock's cup number requires 2.5 g of bleaching powder per 455 litres, so the second cup means 5 g per 455 litres. Number of 455-litre units = 62,800 / 455 = about 138; 138 x 5 g = 690 g, roughly 0.7 kg. Taking only one cup gives 345 g (too little to leave a residual), and using the diameter instead of the radius in the formula quadruples the volume and gives the 2.7 kg-scale answers. The powder is made into a paste, diluted in a bucket, the lime allowed to settle, the supernatant poured in, and the well left for one hour before the residual chlorine is checked with orthotolidine.",
+        "Volume = pi x r squared x depth = 3.14 x 2 x 2 x 5 = 62.8 m3 = 62,800 litres. Each Horrock's cup number requires 2 g of bleaching powder per 455 litres, so the second cup means 4 g per 455 litres. Number of 455-litre units = 62,800 / 455 = about 138; 138 x 4 g = 552 g, roughly 0.55 kg. Taking only one cup gives 276 g (too little to leave a residual), and using the diameter instead of the radius in the formula quadruples the volume and gives 2208 g. The powder is made into a paste, diluted in a bucket, the lime allowed to settle, the supernatant poured in, and the well left for one hour before the residual chlorine is checked with orthotolidine.",
     },
     {
       id: "preventive-water-sanitation-vector-q2",

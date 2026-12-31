@@ -154,7 +154,7 @@ const diagrams: DiagramSet = {
         },
         { label: "Exclude pregnancy on the same visit", detail: "And its complications" },
         {
-          label: "MPA 20 mg PO TDS for 7 days then taper",
+          label: "MPA 20 mg PO TDS for 7 days then taper (ICMR cap 40 mg/day)",
           detail: "Or a monophasic combined pill three times a day for 7 days",
         },
         {

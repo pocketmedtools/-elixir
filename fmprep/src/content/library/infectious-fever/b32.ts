@@ -160,7 +160,7 @@ topics.push({
         "**Dengue without warning signs**: oral fluids, paracetamol and daily review with CBC until 48 hours after the fever settles. [Standard teaching]",
         "WHO 2025 advises **protocol-based oral fluids and paracetamol**, avoiding **NSAIDs whatever the severity**. [WHO Arboviral Guideline 2025]",
         "**Warning signs** (abdominal pain, repeated vomiting, bleeding, fluid collection, lethargy, enlarged liver, rising haematocrit with falling platelets) need admission and careful isotonic fluid. [Standard teaching]",
-        "**No prophylactic platelets**: transfuse for active significant bleeding; corticosteroids do not help. [WHO Arboviral Guideline 2025]",
+        "**No prophylactic platelets**: transfuse for active significant bleeding; corticosteroids do not help. The Indian national guideline still allows them below 10,000 without bleeding. [WHO Arboviral Guideline 2025; NVBDCP 2014]",
         "**Uncomplicated enteric fever**: **azithromycin 500 mg-1 g daily for 7 days**, or cefixime 20 mg/kg/day for 14 days if the strain is likely to be susceptible. [Standard teaching]",
         "**Severe enteric fever**: **ceftriaxone 2 g IV daily for 10-14 days**. For travel to **Pakistan** or failure of ceftriaxone suspect **XDR typhoid**: meropenem 1 g IV 8-hourly, with or without azithromycin. [Standard teaching]",
         "**Rickettsial infection and scrub typhus**: doxycycline 100 mg twice daily for 7 days; rapid response in 48 hours supports the diagnosis. [Standard teaching]",

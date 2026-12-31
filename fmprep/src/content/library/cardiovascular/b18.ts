@@ -1494,7 +1494,7 @@ topics.push({
         "**Chronic injury**: a **stable** raised value, as in CKD, chronic heart failure or LVH. A change of **20% or less** between samples is the usual working rule. [Standard teaching]",
         "**Acute myocardial infarction**: acute injury **plus evidence of ischaemia**. [5th UDMI 2026]",
         "Evidence of ischaemia: **symptoms, new ischaemic ECG change, new Q waves, new wall-motion loss on imaging, or coronary thrombus**. One is enough. [Standard teaching]",
-        "The **Fifth Universal Definition (2026)** groups infarction as **primary, secondary and procedure-related**, replacing the numbered types 1-5. [5th UDMI 2026]",
+        "The **Fifth Universal Definition (2026)** groups infarction as **primary, secondary and procedure-related**, replacing the numbered types 1-5 of 2018, which remain the classic exam answer. [5th UDMI 2026]",
         "**Natriuretic peptides** (BNP and NT-proBNP) are released by stretched heart muscle. They measure **wall stress**, not a diagnosis. [Standard teaching]",
         "For ACS and heart failure treatment, see those topics. This topic covers **how to order, time and read the tests**. [Standard teaching]"
       ]

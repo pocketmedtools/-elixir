@@ -159,7 +159,7 @@ topics.push({
         "Take it **on an empty stomach with water, 30-60 minutes before breakfast** or at bedtime 3 hours after food. [ATA 2014]",
         "Keep **iron, calcium, antacids and soy at least 4 hours apart**. [ATA 2014]",
         "**Recheck TSH at 6-8 weeks** after each dose change, because T4 has a half-life of about 7 days. [ATA 2014]",
-        "**Target TSH**: lower half of the range (**0.4-2.5 mIU/L**) in most adults; about **1-5 mIU/L over 70-75 years**. [ETA 2013]",
+        "**Target TSH**: lower half of the range (about **0.5-2.5 mIU/L**; ETA writes 0.4-2.5) in most adults. In older people accept more: **4-6 mIU/L over 70** (ATA) or 1-5 over 70-75 (ETA). [ETA 2013; ATA 2014]",
         "**Review symptoms 3-4 months after TSH is in range**: if there is no benefit in mild SCH, **stop and recheck TSH 6-8 weeks later**. [ETA 2013]",
         "**Over-treatment is common**; a suppressed TSH on levothyroxine is iatrogenic SHyper with AF and fracture risk, so lower the dose. [ETA 2015]",
         "**Access**: levothyroxine is on the **National List of Essential Medicines**; ask the patient to keep to **one brand**. [NLEM 2022]",

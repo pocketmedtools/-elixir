@@ -1162,8 +1162,8 @@ topics.push({
       heading: "Pathophysiology of peri-operative cardiac events",
       points: [
         "Surgery triggers a **stress response**: catecholamine surge, tachycardia, hypertension, hypercoagulability (raised fibrinogen, platelet activation, reduced fibrinolysis) and inflammation. [Braunwald 12e]",
-        "Most peri-operative MIs are **type 2 (supply-demand mismatch)** from tachycardia, hypotension, anaemia or hypoxaemia on fixed coronary stenoses - hence the focus on heart rate, BP and Hb. [ESC 2022]",
-        "**Type 1 MI** (plaque rupture with thrombosis) also occurs, promoted by the prothrombotic state and by stopping antiplatelet drugs. [ESC 2022]",
+        "Most peri-operative MIs are **type 2 (supply-demand mismatch; called secondary MI since 2026)** from tachycardia, hypotension, anaemia or hypoxaemia on fixed coronary stenoses - hence the focus on heart rate, BP and Hb. [ESC 2022]",
+        "**Type 1 (primary) MI** (plaque rupture with thrombosis) also occurs, promoted by the prothrombotic state and by stopping antiplatelet drugs. [ESC 2022]",
         "Peak events occur in the **first 48-72 hours**, when analgesia masks chest pain - the reason for scheduled troponin measurement rather than waiting for symptoms. [ESC 2022]",
         "**Anaesthetic agents** cause vasodilatation and myocardial depression; **neuraxial block** causes sympathectomy and hypotension, poorly tolerated in fixed-output lesions such as severe AS and MS. [Braunwald 12e]",
         "**Fluid shifts**: large-volume infusion and third-spacing precipitate pulmonary oedema in HF, and mobilisation of fluid on days 2-3 can cause late decompensation. [Harrison 22e]",

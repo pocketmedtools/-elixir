@@ -127,7 +127,7 @@ topics.push({
         "**No NSAID, no intramuscular injection, no steroid or immunoglobulin for dengue itself**. The exception is steroid for a separate proven indication such as dengue HLH. [Standard teaching]",
         "**Protocolised oral fluid** is the first treatment when the patient can drink: ORS, rice kanji, coconut water, soup. [WHO 2025]",
         "Restrict **coconut water and fruit juice** in CKD or on potassium-retaining drugs (hyperkalaemia), and sugary drinks in diabetes. [Standard teaching]",
-        "**Prophylactic platelet transfusion is not recommended**; transfuse for significant bleeding or to cover an unavoidable delivery or procedure. [CDC dengue clinical care page]",
+        "**Prophylactic platelet transfusion is not recommended** by WHO 2025 and CDC; transfuse for significant bleeding or to cover an unavoidable delivery or procedure. The Indian national guideline allows it below 10,000 even without bleeding. [CDC dengue clinical care page; WHO 2025; NVBDCP 2014]",
         "**Sick-day rules**: withhold SGLT2 inhibitors, diuretics and ACE inhibitors or ARBs while intake is poor or perfusion is low, and metformin if AKI, shock or liver failure is present. Restart after recovery. [Standard teaching]",
         "**Do not stop a beta-blocker abruptly** in ischaemic heart disease; reduce or hold it only for shock, bradycardia or heart block. [Standard teaching]"
       ]

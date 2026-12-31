@@ -193,15 +193,15 @@ const scores: Record<string, NoteTable[]> = {
       ],
     },
     {
-      heading: "Fourth Universal Definition of MI - types classification (ESC/ACC/AHA/WHF 2018)",
+      heading: "Types of MI: 2018 numbers (classic) and 2026 names",
       columns: ["Type", "Mechanism", "Example"],
       rows: [
-        ["Type 1", "Atherothrombotic: plaque rupture or erosion with thrombus", "Classical STEMI or NSTEMI"],
-        ["Type 2", "Supply-demand mismatch without acute atherothrombosis", "Tachyarrhythmia, anaemia, hypotension, spasm, SCAD"],
+        ["Type 1 (2026: primary MI)", "Atherothrombotic: plaque rupture or erosion with thrombus", "Classical STEMI or NSTEMI"],
+        ["Type 2 (2026: secondary MI)", "Supply-demand mismatch without acute atherothrombosis", "Tachyarrhythmia, anaemia, hypotension; spasm and SCAD were type 2 in 2018 but are primary MI in 2026"],
         ["Type 3", "Cardiac death with symptoms and new ischaemic ECG before biomarkers obtained", "Sudden death with typical history"],
-        ["Type 4a", "PCI-related MI within 48 hours: troponin over 5 times 99th centile plus ischaemic evidence", "Periprocedural MI"],
+        ["Type 4a (2026: procedure-related)", "PCI-related MI within 48 hours: troponin over 5 times 99th centile plus ischaemic evidence", "Periprocedural MI"],
         ["Type 4b / 4c", "Stent or scaffold thrombosis (4b); restenosis (4c)", "Angiographic or autopsy proof"],
-        ["Type 5", "CABG-related MI within 48 hours: troponin over 10 times 99th centile plus evidence", "New Q waves, graft occlusion, new wall-motion loss"],
+        ["Type 5 (2026: procedure-related)", "CABG-related MI within 48 hours: troponin over 10 times 99th centile plus evidence", "New Q waves, graft occlusion, new wall-motion loss"],
       ],
     },
     {

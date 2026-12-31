@@ -1245,7 +1245,7 @@ topics.push({
       points: [
         "**Minimum before IV iron**: Hb, red cell indices and smear; do not wait weeks for ferritin in a typical microcytic picture. [FOGSI 2016]",
         "**Ferritin under 30 ng/mL** confirms iron deficiency in pregnancy; it is falsely normal in infection, where **transferrin saturation under 20%** helps. [BSH 2019]",
-        "**HPLC (HbA2 over 3.5%)** when MCV is low with a high red cell count or Mentzer index under 13. [BSH 2019]",
+        "**HPLC (HbA2 over 3.5%; 3.5-3.9% is borderline)** when MCV is low with a high red cell count or Mentzer index under 13. [BSH 2019]",
         "**B12 and folate** if MCV is over 100 fL, neutrophils are hypersegmented, or she is vegetarian with poor response. [Harrison 22e]",
         "**Urine culture, CRP or other tests** if there is fever; infection both causes poor response and delays iron. [MoHFW 2018]",
         "**Phosphate** is not routine for one dose; check if FCM is repeated, or with bone pain, weakness or marked fatigue. [EMA]",

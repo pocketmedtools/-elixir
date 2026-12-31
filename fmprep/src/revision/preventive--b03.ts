@@ -522,7 +522,7 @@ const revision: RevisionSet = {
         {
           title: "Investigations",
           points: [
-            "**HbA2 over 3.5%** on HPLC confirms beta-thalassaemia trait.",
+            "**HbA2 over 3.5%** on HPLC confirms beta trait; 3.5-3.9% is borderline.",
             "Combined test at **11 to 13+6 weeks**; quadruple test at 15-20 weeks.",
             "**NIPT** from 10 weeks detects over 99% of trisomy 21 but is screening.",
             "**CVS** at 10-13 weeks; amniocentesis from 15 weeks; loss risk 0.1-0.3%.",

@@ -145,7 +145,7 @@ topics.push({
       heading: "Management in OPD / primary care",
       points: [
         "**Remove the exposure first**: switch to **LPG, electricity (induction) or biogas** for all cooking, enrol under **PMUY** if eligible, and if a chulha is still used, cook outdoors or in a separate ventilated kitchen with a chimney. [WHO IAQ guidelines 2014]",
-        "**Group A**: a bronchodilator - preferably a **long-acting one** (e.g. **tiotropium 18 microgram DPI once daily**) unless symptoms are very occasional, with **salbutamol 100 microgram 1-2 puffs as needed**. [GOLD 2025]",
+        "**Group A**: a bronchodilator - a **LAMA** is preferred since GOLD 2027 (e.g. **tiotropium 18 microgram DPI once daily**; earlier reports allowed LAMA or LABA) unless symptoms are very occasional, with **salbutamol 100 microgram 1-2 puffs as needed**. [GOLD 2025; GOLD 2027]",
         "**Group B**: **LABA + LAMA** combination, e.g. **tiotropium 18 microgram once daily plus formoterol 12 microgram twice daily**, or **glycopyrronium 50 microgram + indacaterol 110 microgram once daily**. [GOLD 2025]",
         "**Group E**: **LABA + LAMA**; consider **LABA + LAMA + ICS** if blood eosinophils are **300/microlitre or more** (e.g. fluticasone furoate/umeclidinium/vilanterol 100/62.5/25 microgram once daily). [GOLD 2025]",
         "**LABA + ICS without LAMA is not recommended** in COPD; if a patient is on it and stable, keep it, but add a LAMA if exacerbations continue. [GOLD 2025]",
@@ -469,7 +469,7 @@ topics.push({
           heading: "Management",
           points: [
             "Remove exposure: exclusive LPG/electricity/biogas.",
-            "Group A bronchodilator; B LABA + LAMA; E LABA + LAMA, triple if eosinophils 300/microlitre or more.",
+            "Group A LAMA preferred (GOLD 2027); B LABA + LAMA; E LABA + LAMA, triple if eosinophils 300/microlitre or more.",
             "Vaccines, pulmonary rehabilitation, anaemia treatment, inhaler technique with spacer.",
             "Exacerbation: oxygen to 88-92%, nebulised salbutamol-ipratropium, prednisolone 40 mg 5 days, antibiotic if purulent, NIV if pH 7.35 or less.",
             "LTOT if PaO2 55 mmHg or less, at least 15 h a day.",

@@ -173,7 +173,7 @@ topics.push({
       heading: "Biochemical and functional tests - cut-offs",
       points: [
         "**Haemoglobin** is best on **venous blood by automated analyser**; digital haemoglobinometer is acceptable in the field, and capillary samples vary more. [WHO 2024]",
-        "**Ferritin**: iron deficiency below **12 microgram/L under 5 years** and **15 microgram/L** in older people; with infection use **30 (under 5) and 70**. [WHO 2020]",
+        "**Ferritin**: iron deficiency below **12 microgram/L under 5 years** and **15 microgram/L** in older people; with infection use **30 (under 5) and 70**; for a clinic adult ASH 2026 uses under 100 with TSAT. [WHO 2020; ASH 2026]",
         "**Serum retinol** below **20 microgram/dL (0.7 micromol/L)** is low; a public health problem is **severe if 20% or more** of children are low. [WHO 2011]",
         "**Median urinary iodine**: **100-199 microgram/L is adequate** in school children; **150-249 is adequate in pregnancy**. [WHO 2013]",
         "**Serum 25-hydroxyvitamin D** below **12 ng/mL** is deficiency by the IOM limit; many clinicians use 20 ng/mL. [Harrison 22e]",

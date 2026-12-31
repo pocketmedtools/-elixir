@@ -2164,7 +2164,7 @@ topics.push({
   pearls: [
     "TSH is the screening test, free T4 is the confirmatory test, and T3 has no role in diagnosing hypothyroidism.",
     "Six to eight weeks is the interval for rechecking a TSH after any dose change - testing at two weeks generates needless dose changes.",
-    "Levothyroxine goes in on an empty stomach, and calcium, iron, antacids and proton pump inhibitors must be at least four hours away from it.",
+    "Levothyroxine goes in on an empty stomach, and calcium, iron and antacids must be at least four hours away from it; spacing does not fix a proton pump inhibitor, so recheck TSH and adjust the dose.",
     "Two extra tablets a week is the practical way to deliver the 25-30% dose increase a hypothyroid woman needs the moment she becomes pregnant.",
     "Do not treat mild subclinical hypothyroidism in an antibody-negative person over 65 with no symptoms - TRUST showed no benefit and there is real harm.",
     "In myxoedema coma give hydrocortisone before the thyroxine; thyroxine alone can precipitate an adrenal crisis.",
@@ -2224,7 +2224,7 @@ topics.push({
             "**Levothyroxine 1.6 mcg/kg/day** as one morning dose on an empty stomach - the long half-life lets a single daily dose hold a steady level. [ATA 2014]",
             "Take it 30-60 minutes before breakfast, or at bedtime 3 hours after food - food and gastric contents both cut levothyroxine absorption. [ATA 2014]",
             "**Start at 12.5-25 mcg daily in the elderly and in ischaemic heart disease**, up by 12.5-25 mcg every 4-6 weeks - a full dose can provoke angina. [ATA 2014]",
-            "Separate by 4 hours from calcium, iron, antacids, PPIs, cholestyramine and soya - they chelate levothyroxine or raise the gastric pH. [ATA 2014]",
+            "Separate by 4 hours from calcium, iron, antacids, cholestyramine and soya - they bind levothyroxine. A PPI works by raising gastric pH, so spacing does not fix it: recheck TSH in 6-8 weeks and adjust the dose. [ATA 2014]",
             "**Recheck TSH 6-8 weeks** after starting or changing dose; target 0.5-2.5 mIU/L, and 4-6 mIU/L over 70 - TSH takes that long to reach steady state. [ATA 2014]",
             "Subclinical disease: **treat if TSH is 10 mIU/L or more**, or 4.5-10 with pregnancy, anti-TPO, goitre, symptoms or cardiac risk - those predict progression. [ATA 2014]",
             "Otherwise monitor 6-12 monthly; counsel on lifelong therapy and adherence, and **avoid routine combination T4 plus T3** - T4 converts to T3 in tissue. [ATA 2014]",
@@ -2299,7 +2299,7 @@ topics.push({
           heading: "Treatment and follow-up",
           points: [
             "**Levothyroxine 25-50 mcg daily**, titrated by 12.5-25 mcg every 6-8 weeks - TSH takes that long to settle at a new steady state. [ATA 2014]",
-            "Target TSH 0.5-2.5 mIU/L in younger adults and 4-6 mIU/L in the elderly - TSH rises physiologically with age, and over-treatment harms. [ATA 2014]",
+            "Target TSH 0.5-2.5 mIU/L in younger adults and 4-6 mIU/L over 70 (ETA: 1-5) - TSH rises physiologically with age, and over-treatment harms. [ATA 2014]",
             "Reassess symptoms after 3-6 months of an adequate dose - tissue effects lag well behind the biochemistry, so an earlier review misleads. [ATA 2014]",
             "**If treatment was started for symptoms alone and there is no benefit, stop and re-test** rather than continue lifelong - the symptoms had another cause. [ATA 2014]",
           ],
@@ -2409,7 +2409,7 @@ topics.push({
       ],
       answer: 0,
       explanation:
-        "Calcium and iron bind levothyroxine in the gut and proton pump inhibitors raise gastric pH and reduce its dissolution, so taking all three with the tablet markedly reduces absorption - the fix is to separate them by at least four hours, not to increase the dose. True thyroid hormone resistance is a rare genetic disorder and does not appear in adulthood in this way. Hashimoto progression raises the requirement gradually and would not produce this magnitude of failure on a near-replacement dose. Assay error is a diagnosis of exclusion, and a simple explanation is present.",
+        "Calcium and iron bind levothyroxine in the gut and proton pump inhibitors raise gastric pH and reduce its dissolution, so taking all three with the tablet markedly reduces absorption - the first fix is to take calcium and iron at least four hours away and to stop pantoprazole if it is not needed; spacing does not correct the PPI effect, so recheck TSH and adjust the dose if it must continue. True thyroid hormone resistance is a rare genetic disorder and does not appear in adulthood in this way. Hashimoto progression raises the requirement gradually and would not produce this magnitude of failure on a near-replacement dose. Assay error is a diagnosis of exclusion, and a simple explanation is present.",
       difficulty: "easy",
     },
     {

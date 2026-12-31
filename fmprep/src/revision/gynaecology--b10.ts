@@ -443,7 +443,7 @@ const revision: RevisionSet = {
         ["Torsion: treat", "Same-day laparoscopic detorsion, keep the ovary even if black"],
         ["Ruptured cyst: clues", "Luteal phase, after intercourse; echogenic free fluid"],
         ["Ruptured cyst: treat", "Stable: observe, Hb every 4-6 hours. Unstable or falling Hb: laparoscopy"],
-        ["Acute AUB: drugs", "MPA 20 mg TDS for 7 days, or combined pill TDS for 7 days; tranexamic acid"],
+        ["Acute AUB: drugs", "MPA 20 mg TDS for 7 days (ICMR cap 40 mg/day), or combined pill TDS for 7 days; tranexamic acid"],
         ["Acute AUB: fails", "Foley with 30 mL, curettage with hysteroscopy, embolisation, hysterectomy last"],
         ["Pelvic abscess", "Ceftriaxone, doxycycline and metronidazole for 14 days; drain if large or no better at 48-72 hours"],
         ["Transfuse", "Hb under 7 g/dL if stable; by clinical state if actively bleeding"],
@@ -555,7 +555,7 @@ const revision: RevisionSet = {
           points: [
             "**Torsion**: same-day laparoscopic detorsion; keep the ovary even if black.",
             "**Cyst**: observe if stable; about 81% of one series avoided surgery.",
-            "**Acute AUB**: MPA 20 mg TDS for 7 days, or combined pill TDS.",
+            "**Acute AUB**: MPA 20 mg TDS for 7 days (ICMR cap 40 mg/day), or combined pill TDS.",
             "Bleeding continues: **Foley 30 mL**, then curettage with hysteroscopy.",
             "**Abscess**: IV triple antibiotics; drain if large or failing at 48-72 hours.",
             "**Haematocolpos**: hymenectomy in theatre, never a needle.",

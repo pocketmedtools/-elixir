@@ -1420,7 +1420,7 @@ const revision: RevisionSet = {
             "Rule 3B includes rape survivors, minors, widowed or divorced, disability, and fetal malformation.",
             "Beyond 24 weeks a **State Medical Board** decides, for substantial fetal abnormality.",
             "Only the woman's consent is needed; **the husband's consent is never required**.",
-            "Rh-negative women get **anti-D 50 microgram before 12 weeks**, 300 microgram after (India).",
+            "Rh-negative women get **anti-D 50 microgram before 12 weeks**, 300 microgram after (India); **NICE 2026 and WHO advise none before 12 weeks**.",
           ],
         },
         {
@@ -1482,7 +1482,7 @@ const revision: RevisionSet = {
       ],
     },
     updated: [
-      "ACOG 2024 (clinical practice update): routine Rh testing and anti-D can be forgone for spontaneous, medical or surgical loss/abortion before 12+0 weeks, decided individually; India (FOGSI) still gives 50 microgram before 12 weeks.",
+      "ACOG 2024 (clinical practice update): routine Rh testing and anti-D can be forgone for spontaneous, medical or surgical loss/abortion before 12+0 weeks, decided individually; NICE June 2026 and WHO advise none before 12 weeks; India (FOGSI) still gives 50 microgram before 12 weeks.",
     ],
     master: {
       heading: "Master revision table - early pregnancy bleeding, ectopic and MTP",
@@ -1500,7 +1500,7 @@ const revision: RevisionSet = {
         ["Treatment - septic abortion and mole", "Septic: **ampicillin 2 g 6-hourly + gentamicin 5 mg/kg + metronidazole 500 mg 8-hourly**, evacuate within hours; mole: **suction evacuation**, oxytocin after dilatation, hCG every 2 weeks to normal then monthly 6 months; no IUCD till hCG normal."],
         ["Programme - MTP (Amendment) Act 2021", "**One RMP to 20 weeks**, **two RMPs 20-24 weeks for Rule 3B** (rape, minors, widowed/divorced, disability, mental illness, fetal malformation, humanitarian); **beyond 24 weeks - Medical Board for fetal anomaly**; Section 5 - any time to save life; **no husband's consent**."],
         ["Treatment - medical abortion", "**Up to 9 weeks: mifepristone 200 mg then misoprostol 800 microgram 24-48 h later**; 9-12 weeks then 400 every 3 h; review at 2 weeks; contraception same day; doxycycline 200 mg before surgical procedures."],
-        ["Special groups", "**Anti-D: India 50 microgram before 12 weeks, 300 after**, within 72 h; NICE/WHO limit pre-12-week anti-D to surgical cases and **ACOG 2024 forgoes it before 12+0 weeks**; heterotopic about 1 in 100 after IVF."],
+        ["Special groups", "**Anti-D: India 50 microgram before 12 weeks, 300 after**, within 72 h; NICE 2026 and WHO advise none before 12 weeks; **ACOG 2024 forgoes it before 12+0 weeks**; heterotopic about 1 in 100 after IVF."],
         ["Complications", "Haemorrhagic shock, **cervical shock**, sepsis, perforation, Asherman, Rh sensitisation, GTN after mole (15-20% complete, 0.5-5% partial), recurrence of ectopic 10-15%, psychological morbidity."],
         ["Red flags & referral", "Positive test with **pain, fainting or shoulder-tip pain** = ruptured ectopic; soaking 2+ pads/h for 2 h, fever, foul discharge, suspected mole, septic abortion, MTP beyond your approval - **same-day referral**."],
         ["Follow-up & monitoring", "Rescan in **7-14 days** for uncertain viability; **UPT at 3 weeks** after expectant/medical management; serial hCG after methotrexate; mole - FIGO GTN criteria (plateau over 3 weeks, 10% rise over 2 weeks); RPL - APS screen, **aspirin + LMWH** if APS."],
@@ -2716,7 +2716,7 @@ const revision: RevisionSet = {
           rows: [
             ["Anti-D (antenatal)", "300 microgram (1500 IU) IM", "Once at 28 weeks", "Draw 28-week ICT first"],
             ["Anti-D (postnatal)", "300 microgram IM", "Within 72 h, up to 10 days", "Useless if already sensitised"],
-            ["Anti-D (event under 12 weeks)", "50 microgram (250 IU) IM", "Within 72 h", "ACOG 2024 allows omission"],
+            ["Anti-D (event under 12 weeks)", "50 microgram (250 IU) IM", "Within 72 h", "Indian practice; NICE 2026 and WHO advise none"],
             ["Anti-D (large FMH)", "Extra 300 microgram per 30 mL", "Guided by Kleihauer", "Recheck after 48-72 h"],
             ["IVIG (neonatal)", "0.5-1 g/kg IV over 2 h", "Repeat after 12 h if needed", "Volume overload, thrombosis"],
             ["IVIG (maternal)", "1 g/kg IV weekly", "From 12-14 weeks", "Fetal medicine unit only"],
@@ -2767,7 +2767,7 @@ const revision: RevisionSet = {
         ["Key examination", "Pallor, BP; trauma, tense tender uterus (abruption, large FMH); **SFH larger than dates (hydrops/polyhydramnios)**; FHR, **sinusoidal CTG**; mirror syndrome; newborn - jaundice within 24 h, hepatosplenomegaly, encephalopathy signs."],
         ["Investigations", "**ABO, RhD and ICT at booking; repeat ICT at 28 weeks before anti-D**; husband's group; **Kleihauer within 2 h** of event or birth after 20 weeks (flow cytometry if high HbF); cord blood group, **DCT**, Hb, bilirubin; cfDNA RHD genotyping where available."],
         ["Treatment - prophylaxis", "**Anti-D 300 microgram (1500 IU) IM at 28 weeks** and **within 72 h of birth of an RhD-positive baby** (deltoid); **after 12 weeks any event - 300 microgram**; extra **10 microgram per mL fetal blood** for large FMH; missed 72 h - still give up to 10 days."],
-        ["Treatment - anti-D before 12 weeks", "India: **50 microgram (250 IU) within 72 h** after miscarriage, MTP, ectopic or mole; NICE/WHO - surgical procedures only; **ACOG 2024 - may be forgone before 12+0 weeks** after individual discussion."],
+        ["Treatment - anti-D before 12 weeks", "India: **50 microgram (250 IU) within 72 h** after miscarriage, MTP, ectopic or mole; NICE 2026 and WHO - none before 12 weeks, even after surgery; **ACOG 2024 - may be forgone before 12+0 weeks** after individual discussion."],
         ["Treatment - sensitised woman", "**Anti-D quantification/titre every 4 weeks to 28 weeks, then 2-weekly**; critical **4 IU/mL or titre 1:16**; **MCA-PSV every 1-2 weeks from 16-18 weeks - over 1.5 MoM = moderate-severe anaemia** -> fetal blood sampling and **IUT (O neg, Kell neg, irradiated)**; IVIG 1 g/kg weekly in selected."],
         ["Neonatal treatment", "**Intensive phototherapy**, **IVIG 0.5-1 g/kg** when bilirubin rises despite phototherapy, **double-volume exchange (2 x 80-90 mL/kg)** at threshold or encephalopathy; late anaemia - top-up transfusion, folic acid."],
         ["Special groups", "**Anti-Kell - monitor at any titre** (suppresses erythropoiesis); ABO HDFN affects first baby but is mild and protects against Rh sensitisation; give women of reproductive age **RhD-negative, Kell-negative blood**."],

@@ -1580,7 +1580,7 @@ topics.push({
         "**After hemithyroidectomy** check TSH at 6-8 weeks, then at about 6 and 12 months; hypothyroidism develops in about one in five or more, especially with thyroid antibodies or high-normal TSH before surgery. [Standard teaching]",
         "**Take on an empty stomach** with water, 30-60 minutes before breakfast or at bedtime 3 hours after food. [Standard teaching]",
         "**Adjust by 12.5-25 mcg** every 6-8 weeks; once stable check TSH every 6-12 months. [Standard teaching]",
-        "**Benign disease target**: TSH in the normal range, about 0.5-4 mIU/L. [Standard teaching]",
+        "**Benign disease target**: TSH in the normal range, about 0.5-2.5 mIU/L in most adults and higher over 70. [Standard teaching]",
         "**After radioiodine planning** the cancer team may delay T4 or use recombinant TSH; do not start or stop T4 without their plan. [Standard teaching]",
         "**Over-replacement** causes atrial fibrillation and bone loss, especially after menopause. [Standard teaching]",
         "**If TSH stays high**, check missed doses, calcium, iron, soy, PPI, coeliac disease and new oestrogen before raising the dose. [Standard teaching]"

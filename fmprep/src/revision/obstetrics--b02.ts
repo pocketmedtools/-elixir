@@ -183,7 +183,7 @@ const revision: RevisionSet = {
             ["Methotrexate two-dose", "50 mg/m2 IM days 0 and 4", "hCG day 4 and 7", "As single dose; for higher hCG"],
             ["Methotrexate multi-dose", "1 mg/kg IM days 1, 3, 5, 7", "Until hCG falls 15%", "More toxicity; needs folinic acid"],
             ["Folinic acid", "0.1 mg/kg IM days 2, 4, 6, 8", "With multi-dose only", "Rescues marrow and mucosa"],
-            ["Anti-D immunoglobulin", "50 microgram (250 IU) IM", "Once within 72 hours", "Rh-negative only; NICE surgical cases only"],
+            ["Anti-D immunoglobulin", "50 microgram (250 IU) IM", "Once within 72 hours", "Rh-negative; Indian practice, NICE 2026 gives none to 11+6 weeks"],
             ["Paracetamol", "1 g oral 6-hourly, max 4 g/day", "As needed", "Avoid NSAIDs with methotrexate"],
           ],
         },

@@ -2225,7 +2225,7 @@ topics.push({
     "Yusuf S et al, INTERHEART study, Lancet 2004, and the South Asian INTERHEART analysis, JAMA 2007",
     "STEMI India hub-and-spoke model and the Tamil Nadu STEMI programme reports, 2014-2020",
     "NICE Clinical Guideline CG95: Recent-onset chest pain of suspected cardiac origin, updated 2016",
-    "Fourth Universal Definition of Myocardial Infarction, ESC/ACC/AHA/WHF, 2018",
+    "Fourth Universal Definition of Myocardial Infarction, ESC/ACC/AHA/WHF, 2018 (superseded by the Fifth Universal Definition, 2026)",
   ],
 });
 

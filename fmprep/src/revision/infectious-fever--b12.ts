@@ -166,7 +166,7 @@ const revision: RevisionSet = {
         {
           title: "Latest updates",
           points: [
-            "**WHO arboviral guideline 2025**: no prophylactic platelets in stable dengue.",
+            "**WHO 2025**: no prophylactic platelets in stable dengue; Indian guidance allows them below 10,000.",
             "Older Indian 2014 guidance allowed platelets below 10,000; follow the newer advice.",
             "**INTREST 2025**: combination IV therapy for severe scrub typhus.",
             "**SSC 2026**: do not screen for sepsis with qSOFA alone.",

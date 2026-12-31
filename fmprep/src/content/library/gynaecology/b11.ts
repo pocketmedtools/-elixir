@@ -1276,7 +1276,7 @@ topics.push({
       points: [
         "**Admit** for haemodynamic instability, **Hb under 7 g/dL**, or continuing heavy flow with symptoms. [ACOG 2019]",
         "**First**: ABC, two cannulae, pregnancy test, CBC, group and cross-match, coagulation and von Willebrand tests before transfusion if possible. [ACOG 2019]",
-        "**Stop the bleed**: **monophasic pill with EE 30-35 microgram three times daily for 7 days**, or **medroxyprogesterone acetate 20 mg three times daily for 7 days** if oestrogen is contraindicated. [ACOG 2013]",
+        "**Stop the bleed**: **monophasic pill with EE 30-35 microgram three times daily for 7 days**, or **medroxyprogesterone acetate 20 mg three times daily for 7 days** if oestrogen is contraindicated (the ICMR workflow caps it at 40 mg a day). [ACOG 2013; ICMR STW 2025]",
         "**Add tranexamic acid 1 g orally three times daily for up to 5 days** when there is no clotting risk. [ACOG 2019]",
         "**Then taper to one pill daily** and treat iron deficiency for at least 3 months. [ACOG 2019]",
         "**Do not perform dilatation and curettage** as routine care in a teenager. [ACOG 2019]",

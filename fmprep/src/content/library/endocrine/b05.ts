@@ -249,7 +249,7 @@ topics.push({
       heading: "Drugs used in thyroid cancer",
       columns: ["Drug", "Dose and route", "Duration/titration", "Key adverse effects / contraindications"],
       rows: [
-        ["Levothyroxine", "1.6-2 microgram/kg/day orally, empty stomach", "Lifelong; titrate every 6-8 weeks to the risk-based TSH target", "Over-suppression causes AF and bone loss; separate from calcium, iron, PPIs"],
+        ["Levothyroxine", "1.6-2 microgram/kg/day orally, empty stomach", "Lifelong; titrate every 6-8 weeks to the risk-based TSH target", "Over-suppression causes AF and bone loss; separate from calcium and iron; adjust dose if on a PPI"],
         ["Radioiodine (I-131)", "30 mCi ablation; 30-150 mCi adjuvant; 100-200 mCi for known disease, orally", "Single dose; repeat only for RAI-avid persistent disease", "Sialadenitis, dry mouth, taste loss; contraindicated in pregnancy and lactation"],
         ["Recombinant TSH (thyrotropin alfa)", "0.9 mg IM daily for 2 days", "Before RAI or stimulated Tg", "Nausea, headache; avoids hypothyroid withdrawal; costly"],
         ["Calcium carbonate plus calcitriol", "Elemental calcium 1-3 g/day plus calcitriol 0.25-1 microgram/day orally", "Post-thyroidectomy hypocalcaemia; taper by calcium and PTH", "Hypercalcaemia, hypercalciuria, stones"],
@@ -1691,7 +1691,7 @@ topics.push({
         "Monitoring calendar: **amiodarone every 3-6 months**, **lithium every 6-12 months**, **ICI before each cycle**, **TKI monthly at first**, **alemtuzumab every 3 months for 4 years** after the last course. [ETA 2018]",
         "**Prevent** contrast-induced thyrotoxicosis in high-risk patients (untreated Graves, autonomous nodules): avoid unnecessary contrast, check TSH first, and consider **prophylactic methimazole** in selected cases. [ETA 2021 contrast]",
         "Before RAI scans or therapy, **delay 1-2 months after iodinated contrast** (longer after amiodarone) because iodine blocks uptake. [ETA 2021 contrast]",
-        "Counsel patients on **steroid sick-day rules and a steroid card** after hypophysitis, and on **timing levothyroxine** away from calcium, iron and PPIs. [Society for Endocrinology 2018]",
+        "Counsel patients on **steroid sick-day rules and a steroid card** after hypophysitis, and on **timing levothyroxine** away from calcium and iron (a PPI needs a TSH recheck, not spacing). [Society for Endocrinology 2018]",
         "Ask about **biotin supplements** before any thyroid test, and stop them 2-3 days before. [FDA 2019]",
       ],
     },

@@ -997,7 +997,7 @@ const diagrams: DiagramSet = {
         {
           label: "Calculate the dose",
           detail:
-            "2.5 g of bleaching powder per 455 litres for each cup number - second cup means 5 g per 455 litres, so about 690 g for 62,800 litres",
+            "2 g of bleaching powder per 455 litres for each cup number - second cup means 4 g per 455 litres, so about 552 g for 62,800 litres",
         },
         {
           label: "Make a paste and let the lime settle",

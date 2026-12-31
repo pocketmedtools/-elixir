@@ -151,7 +151,7 @@ const revision: RevisionSet = {
           title: "Treatment - first line",
           points: [
             "**Remove the exposure**: switch to exclusive LPG, electricity or biogas.",
-            "Group A: one **long-acting bronchodilator**, such as tiotropium 18 microgram once daily.",
+            "Group A: one **long-acting bronchodilator**, LAMA preferred, such as tiotropium 18 microgram once daily.",
             "Group B: **LABA plus LAMA**, such as tiotropium plus formoterol 12 microgram twice daily.",
             "Group E: LABA plus LAMA; add **ICS only if eosinophils are 300 or more**.",
             "**LABA plus ICS alone is not recommended** as a COPD controller.",

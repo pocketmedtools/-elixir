@@ -94,7 +94,7 @@ topics.push({
       heading: "Investigations and who needs a biopsy",
       points: [
         "Every woman with AUB needs a **full blood count with peripheral smear** - iron deficiency anaemia is the treatable harm here. [NICE NG88 2018]",
-        "Add a urine pregnancy test and **serum ferritin** where affordable - ferritin falls before haemoglobin does, so it catches earlier depletion. [NICE NG88 2018]",
+        "Add a urine pregnancy test and **serum ferritin** where affordable - ferritin falls before haemoglobin does, so it catches earlier depletion. [FIGO 2023]",
         "Haemoglobin alone underestimates iron deficiency in Indian women - **ferritin under 15 micrograms/L means depleted stores** despite a normal Hb. [WHO 2020]",
         "Order **TSH** only with thyroid symptoms or irregular cycles - hypothyroidism causes anovulatory HMB, but blanket testing has no yield. [NICE NG88 2018]",
         "Order **prolactin** with galactorrhoea or amenorrhoea - a prolactinoma suppresses GnRH pulses and so stops ovulation. [Shaw 17e]",
@@ -140,7 +140,7 @@ topics.push({
       points: [
         "**Acute AUB with haemodynamic compromise** - two wide-bore cannulae, crystalloid, cross-match and transfuse; treat shock first, diagnose second. [Shaw 17e]",
         "Exclude pregnancy and its complications on the **same visit** as acute AUB resuscitation - a ruptured ectopic can present as acute AUB. [Shaw 17e]",
-        "Medical arrest of acute AUB: **MPA 20 mg PO three times a day for 7 days then taper** - high-dose progestogen stabilises the endometrium. [ACOG 2023]",
+        "Medical arrest of acute AUB: **MPA 20 mg PO three times a day for 7 days then taper** - high-dose progestogen stabilises the endometrium. ICMR caps it at 40 mg a day. [ACOG 2013; ICMR STW 2025]",
         "The alternative is a **monophasic COC three times a day for 7 days** - oestrogen re-epithelialises the denuded endometrial surface. [ACOG 2023]",
         "Add **tranexamic acid 1 g three times a day**, and IV conjugated oestrogen 25 mg 4-6 hourly where available - the two act by different routes. [ACOG 2023]",
         "If medical control fails, try **Foley catheter balloon intrauterine tamponade** - direct pressure on the cavity buys time without curettage. [Shaw 17e]",
@@ -247,7 +247,7 @@ topics.push({
         {
           heading: "4. Investigations",
           points: [
-            "**Urine pregnancy test in every case** - then complete blood count with peripheral smear and serum ferritin. [NICE NG88 2018]",
+            "**Urine pregnancy test in every case** - then complete blood count with peripheral smear and serum ferritin. [FIGO 2023]",
             "TSH, and a coagulation screen with **von Willebrand studies** if the bleeding screen is positive - vWD is the commonest inherited cause. [FIGO 2018]",
             "**Transvaginal ultrasound** to assess endometrium, fibroids, adenomyosis and adnexa - one test covers the entire PALM group. [NICE NG88 2018]",
             "Saline sonohysterography or hysteroscopy if an **intracavitary lesion** is suspected - a collapsed cavity hides polyps on plain TVS. [NICE NG88 2018]",
@@ -2878,7 +2878,7 @@ topics.push({
             "**50-80% of fibroids are asymptomatic and need no treatment** - so a scan finding alone never justifies an operation. [FIGO 2018]",
             "Transvaginal ultrasound maps the fibroids by **FIGO type 0-8**, because position decides both the bleeding and the operation. [FIGO 2018]",
             "Add **saline sonohysterography or hysteroscopy** for an intracavitary lesion, since ultrasound alone can miss a type 0 or 1 fibroid. [FIGO 2018]",
-            "Check **blood count and serum ferritin** - anaemia from chronic loss is the finding that changes management first. [NICE NG88 2018]",
+            "Check **blood count and serum ferritin** - anaemia from chronic loss is the finding that changes management first. [FIGO 2023]",
             "Biopsy the endometrium if she is **over 45**, bleeds between periods or has failed medical treatment - fibroids do not exclude cancer. [NICE NG88 2018]",
           ],
         },

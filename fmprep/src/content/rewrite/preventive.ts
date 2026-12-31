@@ -1178,7 +1178,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Boiling** at a rolling boil for 1 minute kills bacteria, viruses, cysts and ova; store covered in the same vessel and draw with a **long-handled ladle** - recontamination in storage is the commonest failure. [Park 28e]",
           "**Chlorine tablets (NaDCC 0.5 g for 20 litres)**, or a **1% chlorine solution** made from bleaching powder (about 33% available chlorine when fresh, stored dry and dark), give 30 minutes' contact before drinking. [Park 28e]",
           "**Ceramic candle filters** remove bacteria but not viruses and need weekly scrubbing and boiling; **SODIS** (6 hours of sun in a clear PET bottle) and UV units leave no residual. [Park 28e]",
-          "**Horrock's apparatus** (6 white cups, 1 black cup, 2 g bleaching powder) finds the chlorine demand of a well - the **first cup showing distinct blue after 30 minutes** gives the dose, each cup number meaning **2.5 g bleaching powder per 455 litres**. [Park 28e]",
+          "**Horrock's apparatus** (6 white cups, 1 black cup, 2 g bleaching powder) finds the chlorine demand of a well - the **first cup showing distinct blue after 30 minutes** gives the dose, each cup number meaning **2 g bleaching powder per 455 litres**. [Park 28e]",
           "**Well volume = pi x r squared x depth of water (m) x 1,000 litres**; make bleaching powder into a paste, let lime settle, pour the supernatant into the well, agitate and allow **1 hour of contact (preferably overnight)**, aiming for a free residual of 0.5 mg/L. [Park 28e]",
           "In an outbreak, **chlorinate every source daily**, distribute chlorine tablets house to house, and issue a boil-water advisory. [Park 28e]",
         ],
@@ -1244,7 +1244,7 @@ const rewrites: Record<string, TopicRewrite> = {
         heading: "How to use disinfectants and insecticides",
         columns: ["Agent", "Use", "Dose", "How to apply", "Cautions"],
         rows: [
-          ["Bleaching powder (about 33% available chlorine)", "Well and tank disinfection", "Horrock's cup number x 2.5 g per 455 litres; residual 0.5 mg/L at 1 hour", "Paste, settle lime, pour supernatant, agitate, 1 hour contact overnight", "Loses strength in air and light - store dry and dark"],
+          ["Bleaching powder (about 33% available chlorine)", "Well and tank disinfection", "Horrock's cup number x 2 g per 455 litres; residual 0.5 mg/L at 1 hour", "Paste, settle lime, pour supernatant, agitate, 1 hour contact overnight", "Loses strength in air and light - store dry and dark"],
           ["NaDCC chlorine tablet", "Household water", "One 0.5 g tablet per 20 litres", "Dissolve, wait 30 minutes, keep covered, use ladle", "Filter or settle turbid water first"],
           ["Temephos (Abate)", "Larvicide in drinking water containers", "1 ppm (1 mg/L), repeat weekly in outbreaks", "Add to containers that cannot be emptied", "Only larvicide safe for potable water"],
           ["DDT / malathion / alphacypermethrin", "Indoor residual spray", "1 g/m2 (2 rounds); 2 g/m2 (3 rounds); 25 mg/m2 (2 rounds)", "Spray walls and cattle sheds before transmission season", "Check local insecticide resistance; do not wash walls"],
@@ -1273,7 +1273,7 @@ const rewrites: Record<string, TopicRewrite> = {
     ],
     pearls: [
       "Free residual chlorine 0.5 mg/L after 1 hour; 1 mg/L if viral disease feared; at least 0.2 mg/L at the tap.",
-      "Horrock's: each cup = 2.5 g bleaching powder per 455 litres; well volume = pi r squared x water depth x 1,000.",
+      "Horrock's: each cup = 2 g bleaching powder per 455 litres; well volume = pi r squared x water depth x 1,000.",
       "Vital layer = slow sand filter; alum and back-washing = rapid sand filter.",
       "Fluoride 1.0 acceptable, 1.5 mg/L permissible; arsenic 0.01 mg/L; nitrate 45 mg/L.",
       "Temephos 1 ppm is the only larvicide for drinking water; DDT 1 g/m2 x 2 rounds, malathion 2 g/m2 x 3 rounds.",

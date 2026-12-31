@@ -1059,7 +1059,7 @@ const diagrams: DiagramSet = {
       kind: "branch",
       heading: "Bleeding in early pregnancy: the three that matter",
       caption:
-        "Anti-D goes to every Rh-negative woman after any bleed, miscarriage, ectopic or termination: 50 microgram before 12 weeks, 300 microgram after, within 72 hours.",
+        "Anti-D goes to every Rh-negative woman after any bleed, miscarriage, ectopic or termination: 50 microgram before 12 weeks (India; NICE 2026 and WHO advise none), 300 microgram after, within 72 hours.",
       root: "Bleeding before 20 weeks",
       arms: [
         {

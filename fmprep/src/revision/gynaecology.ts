@@ -99,7 +99,7 @@ const revision: RevisionSet = {
           title: "Complications and red flags",
           points: [
             "Acute AUB with shock or **Hb under 7 g/dL**: two cannulae, cross-match, transfuse, admit.",
-            "Acute bleed drugs: **MPA 20 mg TDS for 7 days** or a monophasic COC TDS for 7 days.",
+            "Acute bleed drugs: **MPA 20 mg TDS for 7 days** (ICMR cap 40 mg/day) or a monophasic COC TDS for 7 days.",
             "Positive pregnancy test with bleeding and pain is **ectopic** until excluded.",
             "Postmenopausal bleeding is endometrial cancer until proved otherwise.",
             "A fibroid growing after menopause suggests **sarcoma**; refer to gynae-oncology.",
@@ -185,7 +185,7 @@ const revision: RevisionSet = {
         ["Treatment - first line", "**LNG-IUS 52 mg** first (cuts loss 70-95%, 5 years for HMB) if no structural cause or fibroids under 3 cm not distorting cavity; else **tranexamic acid 1 g TDS up to 4 days** (cuts 40-50%), **mefenamic acid 500 mg TDS** (25-35%), **COC EE 30 + LNG 150** or **norethisterone 5 mg TDS day 5-26**."],
         ["Escalation / second line", "AUB-O: **MPA 10 mg daily 12-14 days/month**; DMPA 150 mg IM 12-weekly; **ormeloxifene 60 mg twice weekly x 12 weeks then weekly**; **leuprolide 3.75 mg monthly preoperatively** with tibolone add-back beyond 3 months; ulipristal restricted (liver)."],
         ["Devices / procedures", "Hysteroscopic polypectomy/myomectomy (types 0-2), **endometrial ablation** (family complete, normal cavity, under 10 weeks), UAE, myomectomy; **hysterectomy last** - only after LNG-IUS trial and endometrial assessment."],
-        ["Acute AUB (emergency)", "ABC, 2 wide-bore cannulae, cross-match, **transfuse if Hb under 7**; **MPA 20 mg TDS x 7 days** or **monophasic COC TDS x 7 days**; IV CEE 25 mg 4-6 hourly; **tranexamic acid 10 mg/kg IV (max 600 mg/dose) 8-hourly**; Foley balloon tamponade, suction curettage."],
+        ["Acute AUB (emergency)", "ABC, 2 wide-bore cannulae, cross-match, **transfuse if Hb under 7**; **MPA 20 mg TDS x 7 days** (ICMR cap 40 mg/day) or **monophasic COC TDS x 7 days**; IV CEE 25 mg 4-6 hourly; **tranexamic acid 10 mg/kg IV (max 600 mg/dose) 8-hourly**; Foley balloon tamponade, suction curettage."],
         ["Special groups", "**Adolescent**: anovulation common but **screen for vWD**; **trying to conceive**: tranexamic acid/NSAID only; renal impairment: **halve tranexamic acid**; anticoagulated: continue anticoagulant, add LNG-IUS or tranexamic acid with care; **perimenopause**: biopsy at 45 or over."],
         ["Iron", "Oral **60-120 mg elemental iron daily or alternate days** for 3 months after Hb normalises; **IV ferric carboxymaltose 20 mg/kg (max 1000 mg)** if Hb under 8 with ongoing loss, intolerance or surgery near; recheck Hb at 4 weeks (rise 1-2 g/dL)."],
         ["Red flags & referral", "**2-week pathway**: PMB 55 or over, visible cervical lesion, suspicious pelvic mass; refer for failed 3-6 months treatment, fibroids over 3 cm or cavity distortion, **atypical hyperplasia**; **admit** acute AUB with Hb under 7 or shock; haematology if vWD."],

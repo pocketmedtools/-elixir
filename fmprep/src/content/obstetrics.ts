@@ -995,7 +995,7 @@ topics.push({
             "**Serum ferritin below 30 ng/mL in iron deficiency**; normal or raised in thalassaemia trait - but ferritin rises in inflammation. [FOGSI IDA 2016]",
             "Smear in iron deficiency: anisopoikilocytosis and **pencil cells** - unequal, elongated cells mean an iron-starved marrow. [Williams 26e]",
             "Smear in thalassaemia trait: **target cells and basophilic stippling** - the membrane excess comes from too little haemoglobin. [Williams 26e]",
-            "**HbA2 normal or low in iron deficiency; above 3.5% in beta-thalassaemia trait** - so correct the iron before reading the HbA2. [Williams 26e]",
+            "**HbA2 normal or low in iron deficiency; above 3.5% in beta-thalassaemia trait** (3.5-3.9% is borderline, 4% or more clear) - so correct the iron before reading the HbA2. [Williams 26e]",
             "Response to oral iron: haemoglobin rises **1 g/dL in 4 weeks** in iron deficiency, but none in thalassaemia trait, as iron was never short. [FOGSI IDA 2016]",
           ],
         },
@@ -3138,7 +3138,7 @@ topics.push({
         "A sac shows transvaginally above an hCG of **1500-2000 mIU/mL**, 3500 transabdominally - resolution, not gestation, sets the number. [Williams Obstetrics 26e]",
         "An empty uterus above that level is **ectopic until proven otherwise** - calling it a completed miscarriage is the error that kills. [Williams Obstetrics 26e]",
         "**Anti-D after any bleed, miscarriage, ectopic or termination in an Rh-negative woman** - the item most often forgotten in the emergency room. [FOGSI 2022]",
-        "Anti-D **50 micrograms (250 IU) IM before 12 weeks, 300 (1500 IU) after**, within 72 hours - it clears fetal cells before memory B cells form. [FOGSI 2022]",
+        "Anti-D **50 micrograms (250 IU) IM before 12 weeks, 300 (1500 IU) after**, within 72 hours - it clears fetal cells before memory B cells form. NICE 2026 and WHO 2022 advise none before 12 weeks. [FOGSI 2022; NICE NG126 2026]",
       ],
     },
     {
@@ -3315,7 +3315,7 @@ topics.push({
     "Misoprostol 600 microgram orally for an incomplete miscarriage; mifepristone 200 mg then misoprostol 800 microgram vaginally for a missed miscarriage; MVA, not curettage, if surgery is needed.",
     "One RMP to 20 weeks, two RMPs to 24 weeks for the seven categories, a Medical Board beyond - and the contraceptive-failure ground now covers any woman or her partner.",
     "The husband's consent is never required for an MTP; the woman's is, and a guardian's for a minor or a mentally ill woman.",
-    "Anti-D after every bleed, miscarriage, ectopic or termination in the Rh-negative woman: 50 microgram before 12 weeks, 300 microgram after, within 72 hours.",
+    "Anti-D after every bleed, miscarriage, ectopic or termination in the Rh-negative woman: 50 microgram before 12 weeks (Indian practice; NICE 2026 and WHO advise none before 12 weeks), 300 microgram after, within 72 hours.",
     "Products in the os cause bleeding and bradycardia - a sponge holder removes both problems in ten seconds.",
   ],
   theory: [
@@ -3358,7 +3358,7 @@ topics.push({
             "Incomplete or inevitable: remove products from the os; **misoprostol 600 microgram orally single dose**; manual vacuum aspiration if bleeding is heavy, sepsis is present or size exceeds 12 weeks - an open os bleeds until empty. [FOGSI 2022]",
             "Missed: **mifepristone 200 mg then misoprostol 800 microgram vaginally at 24-48 hours**, or MVA, or expectant management by choice - antiprogestin priming beats misoprostol alone. [MifeMiso 2020]",
             "Septic: **IV ampicillin, gentamicin and metronidazole**, tetanus prophylaxis, fluid resuscitation, evacuation and referral - antibiotics alone fail while the uterus is still the source. [MoHFW CAC 2018]",
-            "**Anti-D 50 microgram IM within 72 hours** for the Rh-negative woman before 12 weeks (300 microgram after 12 weeks) - later it cannot prevent sensitisation. [FOGSI 2022]",
+            "**Anti-D 50 microgram IM within 72 hours** for the Rh-negative woman before 12 weeks (300 microgram after 12 weeks) by Indian practice - later it cannot prevent sensitisation. NICE 2026 and WHO advise none before 12 weeks. [FOGSI 2022; NICE NG126 2026]",
           ],
         },
         {
@@ -3519,7 +3519,7 @@ topics.push({
       ],
       answer: 1,
       explanation:
-        "Sensitisation can occur from about 6 weeks onward, so every Rh-negative woman receives anti-D after a termination, miscarriage or ectopic pregnancy; the dose is 50 microgram (250 IU) before 12 weeks and 300 microgram (1500 IU) at or after 12 weeks, given within 72 hours. The 300 microgram dose at 28 weeks is routine antenatal prophylaxis in an ongoing pregnancy, not the response to a sensitising event. The Kleihauer test quantifies large fetomaternal haemorrhage after 20 weeks and is not needed before a first-trimester dose, and waiting for the partner's group only delays a cheap intervention.",
+        "Sensitisation can occur from about 6 weeks onward, so in Indian practice every Rh-negative woman receives anti-D after a termination, miscarriage or ectopic pregnancy; the dose is 50 microgram (250 IU) before 12 weeks and 300 microgram (1500 IU) at or after 12 weeks, given within 72 hours (NICE 2026 and WHO 2022 now advise none before 12 weeks). The 300 microgram dose at 28 weeks is routine antenatal prophylaxis in an ongoing pregnancy, not the response to a sensitising event. The Kleihauer test quantifies large fetomaternal haemorrhage after 20 weeks and is not needed before a first-trimester dose, and waiting for the partner's group only delays a cheap intervention.",
       difficulty: "easy",
     },
     {

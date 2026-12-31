@@ -98,7 +98,7 @@ topics.push({
         "**Worked example 1**: Hb 10.6, RBC 5.8, MCV 61 gives 61 / 5.8 = **10.5** - suspect trait and send HPLC. [Standard teaching]",
         "**Worked example 2**: Hb 8.4, RBC 3.9, MCV 68 gives 68 / 3.9 = **17.4** - suspect iron deficiency and send ferritin. [Standard teaching]",
         "**It is a clue, not a diagnosis**: it misclassifies a sizeable minority, is unreliable in children, pregnancy, after transfusion and when iron deficiency and trait coexist. [Standard teaching]",
-        "**Confirm trait by HPLC: HbA2 over 3.5%**. Severe iron deficiency can lower HbA2 to borderline, so replete iron and repeat when HbA2 is about 3.2-3.5% and suspicion stays. [Standard teaching]",
+        "**Confirm trait by HPLC: HbA2 over 3.5%** (4% or more is clear; 3.5-3.9% is borderline). Severe iron deficiency can lower HbA2 to borderline, so replete iron and repeat when HbA2 is about 3.2-3.9% and suspicion stays. [Standard teaching]",
         "**Alpha-thalassaemia trait** gives microcytosis with **normal ferritin and normal HbA2**; it needs DNA testing. **HbE** (north-east India, Bengal) shows a large HbA2/E peak of about 25-30% in trait. [Standard teaching]",
         "**Green and King index** = MCV squared x RDW / (Hb x 100); under 65 favours trait. It adds RDW to the calculation, but still needs HPLC. [Standard teaching]",
       ],

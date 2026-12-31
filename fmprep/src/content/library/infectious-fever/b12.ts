@@ -219,7 +219,7 @@ topics.push({
       heading: "Latest guideline updates (2023-2026)",
       points: [
         "**WHO Guidelines for clinical management of arboviral diseases (2025)** cover dengue, chikungunya, Zika and yellow fever together and recommend **against prophylactic platelet transfusion** in dengue without bleeding. [WHO 2025]",
-        "The older **Indian national dengue guideline (NVBDCP 2014)** allowed prophylactic platelets below 10,000; current WHO and ICMR practice reserves transfusion for **significant bleeding** - follow the newer advice and document the reason if you transfuse. [WHO 2025]",
+        "The **Indian national guideline (NVBDCP 2014)** allows prophylactic platelets **below 10,000** without bleeding, and this is still quoted in India. WHO 2025 reserves transfusion for **significant bleeding** or a procedure. In an exam, give both and document the reason if you transfuse. [NVBDCP 2014; WHO 2025]",
         "**INTREST trial (NEJM 2025)**: in severe scrub typhus, **combined IV doxycycline and azithromycin** reduced the composite of death, persistent complications and fever compared with either drug alone. [NEJM 2025]",
         "**Surviving Sepsis Campaign 2026** recommends against **qSOFA as a single screening tool**, favouring NEWS2, MEWS or SIRS, and keeps antibiotics within 1 hour when shock is likely. [SSC 2026]",
         "**NCVBDC National Drug Policy on Malaria** and the **National Strategic Plan for Malaria Elimination 2023-2027** keep artesunate-based ACT and target zero indigenous cases by 2027 and elimination by 2030. [NCVBDC 2023]",
@@ -372,7 +372,7 @@ topics.push({
       ],
       answer: 0,
       explanation:
-        "WHO arboviral guidance (2025) recommends against prophylactic platelet transfusion in stable dengue without bleeding; it does not prevent bleeding and risks fluid overload. Steroids and IV immunoglobulin have no proven benefit in dengue thrombocytopenia. The older Indian 2014 threshold of 10,000 is superseded and would not apply at 14,000 anyway.",
+        "WHO arboviral guidance (2025) recommends against prophylactic platelet transfusion in stable dengue without bleeding; it does not prevent bleeding and risks fluid overload. Steroids and IV immunoglobulin have no proven benefit in dengue thrombocytopenia. The Indian (NVBDCP 2014) threshold of below 10,000 would not apply at 14,000 either.",
       difficulty: "easy",
     },
     {

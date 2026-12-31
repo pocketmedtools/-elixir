@@ -70,7 +70,7 @@ const topics: Topic[] = [
           "**Serum ferritin under 15 microgram/L** is diagnostic of iron deficiency, and under 30 microgram/L is used in primary care. [BSG 2021]",
           "Ferritin is an acute-phase reactant - with inflammation, **ferritin under 100 microgram/L plus TSAT under 20 per cent** still suggests iron deficiency. [BSG 2021]",
           "Iron deficiency: **low serum iron, high TIBC, TSAT under 16 per cent**; anaemia of chronic disease: low iron, **low or normal TIBC**, normal or high ferritin. [Harrison 22e]",
-          "**Mentzer index (MCV/RBC count) under 13** favours thalassaemia trait, over 13 favours iron deficiency; confirm with HPLC (HbA2 over 3.5 per cent). [Harrison 22e]",
+          "**Mentzer index (MCV/RBC count) under 13** favours thalassaemia trait, over 13 favours iron deficiency; confirm with HPLC (HbA2 over 3.5 per cent; 3.5-3.9 is borderline, 4 or more clear). [Harrison 22e]",
           "Haemolysis screen: **reticulocytosis, raised indirect bilirubin and LDH, low haptoglobin**, then direct antiglobulin test and G6PD assay. [Harrison 22e]",
         ],
       },

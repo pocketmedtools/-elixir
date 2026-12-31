@@ -687,7 +687,7 @@ const revision: RevisionSet = {
         ["ICIs", "PD-1: thyroiditis then hypothyroidism; CTLA-4: hypophysitis; hydrocortisone before levothyroxine"],
         ["TKIs", "Sunitinib and others: hypothyroidism 20-50%; levothyroxine, continue TKI"],
         ["Others", "Interferon, alemtuzumab (Graves), bexarotene (central), contrast (Jod-Basedow)"],
-        ["Levothyroxine absorption", "Calcium, iron, PPIs, sequestrants; separate by 4 hours; enzyme inducers raise dose"],
+        ["Levothyroxine absorption", "Calcium, iron, sequestrants: separate by 4 hours; PPI: adjust dose; enzyme inducers raise dose"],
         ["Monitoring", "Amiodarone 3-6 monthly, lithium 6-12 monthly, ICI each cycle, TKI monthly at first"],
       ],
     },

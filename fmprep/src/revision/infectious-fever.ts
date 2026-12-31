@@ -428,7 +428,7 @@ const revision: RevisionSet = {
         ["Red flags & referral", "Any warning sign, pulse pressure 20 or less, SBP under 90, Hct rise 20% or more, bleeding, SpO2 under 94%, pregnancy - admit or refer after first bolus."],
         ["Follow-up & monitoring", "Discharge: **afebrile 48 h without antipyretic**, stable Hct off fluids 24 h, good urine, **platelets rising above 50,000**; post-dengue fatigue for weeks."],
         ["Prevention / programme", "**Weekly dry day**, source reduction, day-time repellent, bed net in viraemic first 5 days; notify on IHIP; **Qdenga 2 doses 3 months apart, 4-60 years** (CDSCO 2026, not in UIP)."],
-        ["Latest guideline change", "**WHO 2025** arboviral guideline: crystalloid over colloid, CRT-guided fluids, no steroids or immunoglobulin, no prophylactic platelets; **Qdenga approved in India July 2026**."],
+        ["Latest guideline change", "**WHO 2025** arboviral guideline: crystalloid over colloid, CRT-guided fluids, no steroids or immunoglobulin, no prophylactic platelets (India still allows below 10,000); **Qdenga approved in India July 2026**."],
         ["Exam one-liners", "Worsening at defervescence = leak, not recovery; people die of leak, not platelets; shocked with falling Hct = bleeding, give blood; NS1 early, IgM after day 5."],
       ],
     },

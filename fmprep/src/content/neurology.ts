@@ -799,7 +799,7 @@ topics.push({
         "Give **10% as a bolus over 1 minute and the remainder over 60 minutes** - the bolus opens the vessel, the infusion keeps it open. [AHA/ASA 2019]",
         "The window is **within 4.5 hours of symptom onset** - beyond it the penumbra has infarcted and only the bleeding risk remains. [ESO 2021]",
         "Eligibility needs a **disabling deficit (whatever the NIHSS)** and a CT that excludes haemorrhage - a non-disabling deficit gets DAPT, not lysis. [AHA/ASA 2026]",
-        "**Tenecteplase 0.25 mg/kg as a single bolus (max 25 mg)** is now equally recommended - a single bolus avoids the hour-long infusion before transfer. [AHA/ASA 2026]",
+        "**Tenecteplase 0.25 mg/kg as a single bolus (max 25 mg)** is now equally recommended (Indian licensed stroke dose: 0.2 mg/kg) - a single bolus avoids the hour-long infusion before transfer. [AHA/ASA 2026]",
         "Tenecteplase is increasingly used in India because a single bolus is far simpler. [ISA-IAN 2022]",
         "**Mechanical thrombectomy within 6 hours of onset** for a proven large-vessel occlusion - a big clot rarely dissolves with lysis alone. [AHA/ASA 2019]",
         "Large-vessel occlusion means internal carotid or proximal middle cerebral artery on angiography - smaller vessels cannot be reached. [AHA/ASA 2019]",
@@ -1074,7 +1074,7 @@ topics.push({
             "Blood pressure controlled **below 185/110 mmHg** before the bolus - above that the haemorrhagic transformation risk rises sharply. [AHA/ASA 2019]",
             "Use intravenous labetalol boluses to reach that target - it lowers pressure predictably and is easily titrated. [AHA/ASA 2019]",
             "**Alteplase 0.9 mg/kg, maximum 90 mg** - 10% as a bolus over one minute, the rest over 60 minutes. [AHA/ASA 2019]",
-            "Or **tenecteplase 0.25 mg/kg as a single bolus** - a single bolus is far easier before an inter-hospital transfer. [ESO 2021]",
+            "Or **tenecteplase 0.25 mg/kg as a single bolus** (Indian licensed dose 0.2 mg/kg) - this is far easier before an inter-hospital transfer. [ESO 2021]",
           ],
         },
         {

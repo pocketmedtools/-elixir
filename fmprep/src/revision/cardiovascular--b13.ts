@@ -133,7 +133,7 @@ const revision: RevisionSet = {
             "Elderly: **amlodipine** or chlorthalidone/indapamide SR first, then add ACEi or ARB.",
             "Elderly 85-plus or frail: **start low-dose monotherapy**, titrate every 2-4 weeks.",
             "CKD with albuminuria: **ACEi or ARB at maximum tolerated dose**.",
-            "Diabetes: ACEi or ARB first if **UACR 30 or more**; two-drug pill if BP 150/90 or more.",
+            "Diabetes: ACEi or ARB first if **UACR 30 or more**; two-drug pill if BP **140/90 or more** (ADA 2027; earlier 150/90).",
             "Young: **ACEi/ARB plus CCB** pill, unless pregnancy is possible.",
             "Salt **under 5 g a day**, weight loss, exercise, no tobacco, little alcohol.",
           ],

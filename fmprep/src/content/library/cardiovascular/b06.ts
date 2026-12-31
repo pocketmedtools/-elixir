@@ -217,7 +217,7 @@ topics.push({
       points: [
         "**Refer to cardiology** every patient with heart failure and thick walls plus a red flag; **refer to haematology the same week** for any monoclonal protein or abnormal light chain ratio - AL kills within months untreated. [ESC position statement 2021]",
         "**ATTRv**: genetic counselling and **cascade testing of first-degree relatives**; carriers are followed with ECG, echo, NT-proBNP and neuropathy review. [ESC 2023]",
-        "**Thalassaemia prevention**: carrier screening (**HbA2 over 3.5%** on HPLC) in adolescents, premarital and antenatal clinics with prenatal diagnosis - the core of the NHM haemoglobinopathy programme. [NHM Haemoglobinopathy Guidelines 2016]",
+        "**Thalassaemia prevention**: carrier screening (**HbA2 over 3.5%** on HPLC; 3.5-3.9% is borderline) in adolescents, premarital and antenatal clinics with prenatal diagnosis - the core of the NHM haemoglobinopathy programme. [NHM Haemoglobinopathy Guidelines 2016]",
         "**Counsel**: daily weight, salt about 5 g/day with a flexible diuretic plan, rise slowly from bed, **avoid NSAIDs, verapamil and diltiazem**, and carry a card listing the diagnosis and drugs. [ACC ECDP 2023]",
         "**Vitamin A at the recommended daily allowance** is advised with TTR silencers, because they lower serum vitamin A. [Harrison 22e]",
         "**Takotsubo**: explain that recovery is expected, address the trigger and screen for anxiety and depression (psychiatric comorbidity is common), and offer psychological support. [InterTAK 2018]",

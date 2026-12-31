@@ -1835,7 +1835,7 @@ const rewrites: Record<string, TopicRewrite> = {
           "**Refractory status** (over 40 minutes, two second-line drugs): **midazolam infusion** in PICU with airway support - refer early from primary care rather than waiting. [IAP 2022 status epilepticus]",
           "**Very severe febrile disease**: give the first dose of antibiotic, artesunate where indicated, paracetamol if 38.5 or more, prevent hypoglycaemia, keep warm and **refer urgently with a referral note**. [IMNCI MoHFW 2023]",
           "**Fever with petechial or purpuric rash**: **ceftriaxone 100 mg/kg IV or IM (max 2 g) immediately**, fluid bolus 10-20 mL/kg if shocked, and transfer - do not wait for an LP. [NICE NG143 2021]",
-          "**Dengue with warning signs** (abdominal pain, persistent vomiting, mucosal bleed, lethargy, liver over 2 cm, rising haematocrit): admit for monitored IV crystalloid; **no ibuprofen, no IM injections, no prophylactic platelets**. [NCVBDC 2023]",
+          "**Dengue with warning signs** (abdominal pain, persistent vomiting, mucosal bleed, lethargy, liver over 2 cm, rising haematocrit): admit for monitored IV crystalloid; **no ibuprofen, no IM injections, no prophylactic platelets** (WHO 2025; Indian guidance allows them only below 10,000). [NCVBDC 2023]",
           "**After a simple febrile seizure**, if the child is alert, back to baseline in about an hour and the focus is clear, **observe and send home with counselling** - admission adds nothing. [AAP 2011]",
         ],
       },
@@ -2087,7 +2087,7 @@ const rewrites: Record<string, TopicRewrite> = {
         points: [
           "**Haemoglobin by digital haemoglobinometer** at the point of care - Anemia Mukt Bharat tests and starts treatment in the same visit. [Anemia Mukt Bharat 2018]",
           "**CBC with red cell indices and peripheral smear**: iron deficiency shows **low MCV and MCH with high RDW**, pencil cells and anisopoikilocytosis. [Nelson 22e]",
-          "**Mentzer index (MCV divided by RBC count in millions)**: **over 13 suggests iron deficiency, under 13 suggests thalassaemia trait** - confirm trait by **HPLC (HbA2 over 3.5%)**. [Nelson 22e]",
+          "**Mentzer index (MCV divided by RBC count in millions)**: **over 13 suggests iron deficiency, under 13 suggests thalassaemia trait** - confirm trait by **HPLC (HbA2 over 3.5%)**; 3.5-3.9% is borderline, 4% or more clear. [Nelson 22e]",
           "**Serum ferritin under 12 micrograms/L** (under 30 with infection or inflammation) confirms depleted stores; it is an acute phase reactant, so a normal value does not exclude deficiency in a sick child. [WHO 2024]",
           "**A therapeutic trial is a test**: reticulocytes rise by day 5-10 and **haemoglobin by at least 1 g/dL in 4 weeks** - proof of iron deficiency where ferritin is unavailable. [Anemia Mukt Bharat 2018]",
           "**Stool for ova** (hookworm, Ascaris, Trichuris) and occult blood, and a **malaria RDT** in endemic areas - both are treatable causes. [Anemia Mukt Bharat 2018]",

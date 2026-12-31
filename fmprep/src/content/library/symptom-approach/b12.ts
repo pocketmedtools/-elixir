@@ -463,7 +463,7 @@ topics.push({
       heading: "Reading the HPLC report",
       points: [
         "**Order of reading**: transfusion history, CBC, HbA2, HbF, any variant peak and its percentage, then the comment. [Standard teaching]",
-        "**HbA2 4.0% or more with low MCV**: beta-thalassaemia trait. Many laboratories use **3.5%** as the lower limit. [Standard teaching]",
+        "**HbA2 4.0% or more with low MCV**: beta-thalassaemia trait. The classic exam cut-off is **over 3.5%**, which many laboratories use as the lower limit. [Standard teaching]",
         "**HbA2 3.5-3.9% is a grey zone** (some laboratories start at 3.2%): check iron, B12 and folate, repeat, test the partner, and send DNA if the partner is a carrier. [Standard teaching]",
         "**Peak of about 25-30% in the HbA2 window is HbE trait**, not a very high HbA2; HbE and HbA2 come out together on HPLC. Real HbA2 almost never exceeds 8-10%. [Standard teaching]",
         "**HbE over 80% with little HbF** is homozygous HbE; **HbE 40-60% with high HbF and no or little HbA** is HbE-beta thalassaemia. [Standard teaching]",

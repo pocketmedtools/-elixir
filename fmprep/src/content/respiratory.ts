@@ -535,7 +535,7 @@ topics.push({
     {
       heading: "Inhaled treatment: what to start and how to escalate",
       points: [
-        "**Group A: one long-acting bronchodilator** - tiotropium 18 microgram daily or a LABA; SABA alone only for very mild intermittent symptoms. [GOLD 2024]",
+        "**Group A: one long-acting bronchodilator** - a LAMA such as tiotropium 18 microgram daily is preferred since GOLD 2027 (LAMA or LABA before that); SABA alone only for very mild intermittent symptoms. [GOLD 2027]",
         "**Group B: start with LABA plus LAMA** - dual bronchodilation beats either alone on symptoms and lung function, so it is the start, not a step-up. [GOLD 2024]",
         "Indian dual options: **formoterol-glycopyrronium, indacaterol-glycopyrronium, vilanterol-umeclidinium** - all marketed as fixed-dose inhalers. [GOLD 2024]",
         "**Group E: LABA plus LAMA, adding ICS if blood eosinophils are 300 cells/microlitre or more**, or with a history of asthma - eosinophils predict ICS response. [GOLD 2024]",

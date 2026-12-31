@@ -173,7 +173,7 @@ const revision: RevisionSet = {
         ["Pathophysiology", "Cytokines (IL-1, IL-6, TNF) -> hypothalamus -> **sickness behaviour**; IL-6 -> **hepcidin** -> anaemia of inflammation; low Hb -> low O2 content -> early anaerobic metabolism -> effort fatigue."],
         ["Key history", "**Describe a typical day**; onset after fever; **worst on waking = depression**, worse after effort = organic; menses, diet, pica; polyuria; **STOP-BANG**; **PHQ-2 then PHQ-9**; drugs and tonics taken; red flags; **ICE**; baseline function in numbers."],
         ["Key examination", "Weight trend, **lying-standing BP**, pallor, koilonychia, jaundice, pigmentation, goitre, nodes, liver and spleen, heart and chest, **squat-rise and sustained upgaze**, neck circumference, affect."],
-        ["Investigations", "**One panel together** after 1 month: **CBC with smear, HbA1c, TSH, creatinine/eGFR, ALT, urine**; **ferritin under 30 ng/mL = iron deficiency** (under 70 with raised CRP); tier 2 only on clues (CXR plus sputum NAAT, HIV, calcium, B12)."],
+        ["Investigations", "**One panel together** after 1 month: **CBC with smear, HbA1c, TSH, creatinine/eGFR, ALT, urine**; **ferritin under 30 ng/mL = iron deficiency** (under 100 or TSAT under 20% with raised CRP; WHO under 70); tier 2 only on clues (CXR plus sputum NAAT, HIV, calcium, B12)."],
         ["Diagnostic criteria", "**ME/CFS (NICE NG206)**: debilitating fatigue with **post-exertional malaise, unrefreshing sleep, cognitive difficulty for 3 months or more** after exclusion; HbA1c 6.5% or more = diabetes; TSH over 10 = overt hypothyroidism."],
         ["Treatment - first line", "**No tonic, no drug for fatigue itself**; explain, sleep hygiene, **graded activity +10% a week**; oral iron **ferrous sulphate 200 mg once daily or alternate days** for 3 months after Hb normal; levothyroxine **1.6 microgram/kg/day** (25-50 microgram if over 60 or cardiac)."],
         ["Treatment - escalation", "**Escitalopram 5-10 mg** or **sertraline 50 mg** for PHQ-9 10 or more, continue 6 months after remission; **IV ferric carboxymaltose 20 mg/kg (max 1000 mg)** if oral iron fails; B12 1000 microgram IM; vitamin D **60,000 IU weekly for 8 weeks**."],
@@ -514,7 +514,7 @@ const revision: RevisionSet = {
             "Vestibular migraine prophylaxis: propranolol, amitriptyline or flunarizine for 2-3 months.",
             "Orthostatic hypotension: fludrocortisone 100 microgram or midodrine if simple steps fail.",
             "PPPD and panic: an SSRI with rehabilitation and CBT for 6-12 months.",
-            "Suspected stroke: refer within 4.5 hours for **tenecteplase 0.25 mg/kg** if disabling.",
+            "Suspected stroke: refer within 4.5 hours for **tenecteplase 0.25 mg/kg** (Indian licence 0.2) if disabling.",
           ],
         },
         {
@@ -807,7 +807,7 @@ const revision: RevisionSet = {
       columns: ["Aspect", "High-yield points"],
       rows: [
         ["Definition", "Discomfort between neck and upper abdomen; first split **acute possibly life-threatening vs stable/recurrent**; ACS is **1-3% in GP but 15-25% in ED**."],
-        ["Relevant classification", "Angina: **typical (3 features), atypical (2), non-anginal (0-1)**; ACS: **STEMI, NSTEMI, unstable angina**; MI by **Fourth Universal Definition** (troponin rise/fall above 99th centile plus ischaemia)."],
+        ["Relevant classification", "Angina: **typical (3 features), atypical (2), non-anginal (0-1)**; ACS: **STEMI, NSTEMI, unstable angina**; MI by the **universal definition (Fifth, 2026)** (troponin rise/fall above 99th centile plus ischaemia)."],
         ["Aetiology & risk factors", "Five killers - **ACS, aortic dissection, PE, tension pneumothorax, oesophageal rupture**; common - **chest wall 25-35%, reflux 10-20%, panic 7-15%**; Indians have MI **5-10 years earlier**; diabetes, tobacco, hypertension, family history."],
         ["Pathophysiology", "Plaque rupture -> platelet adhesion (GP Ib), activation (**TXA2, ADP-P2Y12**) -> thrombus -> occlusive = **ST elevation**, subtotal = ST depression; necrosis from 20-30 min - **time is muscle**."],
         ["Key history", "Onset (sudden maximal = dissection/PE), duration (**over 20 min at rest = ACS**), character (Levine sign, tearing, pleuritic, burning), radiation, exertion, **PDE-5 inhibitor use**, risk factors; **Marburg Heart Score 0-2 = NPV 97-98%**."],
@@ -1063,7 +1063,7 @@ const revision: RevisionSet = {
         heading: "COPD pharmacotherapy - GOLD 2026",
         steps: [
           { label: "All: stop tobacco and biomass, vaccinate", detail: "LPG, influenza, pneumococcal, RSV; SABA for relief; rehabilitation" },
-          { label: "Group A: one bronchodilator", detail: "LAMA (tiotropium 18 microgram OD) or LABA" },
+          { label: "Group A: one bronchodilator", detail: "LAMA preferred (tiotropium 18 microgram OD), else LABA" },
           { label: "Group B (mMRC 2+ or CAT 10+): LABA-LAMA", detail: "Single inhaler preferred" },
           { label: "Group E: 1 or more moderate/severe exacerbation", detail: "LABA-LAMA; add ICS if eosinophils 300/microlitre or more", tone: "decision" },
           { label: "Persistent exacerbations on triple therapy", detail: "Eos 300+: dupilumab then mepolizumab; else roflumilast or azithromycin (specialist)", tone: "warn" },
@@ -2024,9 +2024,9 @@ const revision: RevisionSet = {
           points: [
             "Start with **CBC with indices, smear, reticulocytes and ferritin**.",
             "**Ferritin under 15** is diagnostic; under 30 microgram/L is used in primary care.",
-            "With inflammation, ferritin up to 100 with **TSAT under 20%** still means iron deficiency.",
+            "With inflammation, ferritin under 100 with **TSAT under 20%** still means iron deficiency.",
             "**B12 under 180 ng/L** is deficiency; 180-350 needs methylmalonic acid.",
-            "Microcytosis with normal ferritin needs **HPLC; HbA2 over 3.5%** is beta-thalassaemia trait.",
+            "Normal ferritin: **HPLC; HbA2 over 3.5%** is beta trait (3.5-3.9% borderline).",
             "Every man and postmenopausal woman with iron deficiency needs **OGD plus colonoscopy**.",
             "**Draw haematinics before any transfusion**.",
           ],
