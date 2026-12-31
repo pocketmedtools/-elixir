@@ -5792,14 +5792,6 @@
   "pyq": 0
  },
  {
-  "subject": "surgery-office",
-  "id": "fistula-perianal-abscess",
-  "title": "Perianal Abscess and Fistula-in-Ano",
-  "frequency": "common",
-  "scope": "Drain early, Goodsall, MRI, seton, ksharsutra, TB and Crohn, diabetes",
-  "pyq": 0
- },
- {
   "subject": "eye-ent",
   "id": "vestibular-neuritis-migraine",
   "title": "Vestibular Neuritis and Vestibular Migraine",
